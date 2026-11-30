@@ -16,7 +16,7 @@ Full reading of the 18 inputs (20,439 LF-terminated lines, 2,706,150 bytes) plus
 | 04 | DYAD | `dyad-v6.4.24` | 1638 | same tag | FULL READ; 155-ID inventory; endpoint/artifact reconciliation pending |
 | 05 | TRIAD | `triad-v1.7` | 1117 | same tag | FULL READ; 46-ID inventory; endpoint/artifact reconciliation pending |
 | 06 | GEN | `gen-v2.10` | 1420 | same tag | FULL READ; 66-ID inventory; endpoint/artifact reconciliation pending |
-| 07 | UVM | `uvm-v0.7.2` | 609 | moved | PENDING FULL READ |
+| 07 | UVM | `uvm-v0.7.2` | 609 | moved | FULL READ; 57-ID inventory; endpoint reconciliation pending |
 | 08 | RECOG | `recog-v0.3.27` | 1480 | same tag | PENDING FULL READ |
 | 09 | TDRG | `tdrg-v2.13` | 1199 | same tag | PENDING FULL READ |
 | 10 | NUMGEN | `numgen-v1.22` | 2990 | moved | PENDING FULL READ |
@@ -912,8 +912,112 @@ GEN.D3 and F14 REWORD precise original custody vs current name-only access and n
 
 Ten open GEN inbox payloads at freeze: public LIT Regge input request (A-GEN-19/25); PROG v1.4/v1.5 context and IF updates (02); DYAD v6.4.24 label (02,26); UVM Jperp proposal (13; C3 stage-2 block, merged #366 but SESSION only); NUMGEN v1.22 IF37/38 (02); OFN v0.13 factor scope (02,10); UVM identity query (21); UVM v0.7.2 scope/actual imports (07,13,17,18,21); RRF GIIL identity (22). Do not disposition or infer adoption from notice. Actual RRF v0.9 I-58 keeps gen-v2.8.9 proof pin for transported theorem; current gen-v2.10 G-20 supplies existence context. UVM resolved QH-NOGO and norm definition RIDs, retains module locators for source pairing and 9C. GEN has not selected source bundle/action/metric and has not adopted JP1–JP7. No private LIT content or external SAT inventory used. All 17 GEN guards, current frontier and historical rejection states read; remaining endpoint artifact/claim-level reconciliation pending UVM/RECOG/NUMGEN/RRF/RER/ER2B/FMS/PREL passes. No owner edits or review request.
 
-## 8. Checkpoint and next action
 
-Current progress: 6/18 input documents fully read (METH, PROG, OFN, DYAD, TRIAD, GEN), Atlas Method fully read; all 20 frozen identities independently checked. Full Atlas and 12 other inputs remain. First six passes record 12 A-METH +16 A-PROG +27 A-OFN +24 A-DYAD +24 A-TRIAD +26 A-GEN = 129 proposed findings. 38/38 Programme IF preliminary dispositions, 44/44 OFN, 155/155 DYAD, 46/46 TRIAD and 66/66 GEN registered ID inventories. Not a whole-Atlas semantic coverage PASS. Frozen manifest unchanged. No canonical DSN, noncanonical source, Atlas file, BASELINE, original evidence, pipe state or tag edited. No review request to Claude. Earlier RECOG ref transcription error and corrected Q403 numerator transcription are audit issues, not source defects. Fresh GEN checks: independently reconstructed six-step cubic in declared incidence model, four quartic identities, G2, d-zero seed derivative, exact scalar-zero/ vector-nonzero witness, primitive linear consequence, moment rank and leading term, 9A projector and 9C spectrum, singular pole classification. Original census/UV/phase/race scripts not executed, historical byte identities not inferred from name-only. No scientific adoption or campaign authorized. All new deductions are SESSION; owner review, especially HYP-A and C3/metric interfaces, required.
+## 8. Seventh pass — OPEN M / UVM v0.7.2
 
-**Next source:** OPEN-M `uvm-v0.7.2` (609 lines), complete tag and release/post-tag records. Reconcile GEN A-GEN-13–21/25–26 and TRIAD T6/CN scope, source bundle C3, chart-dependent mechanism tests, finite-g and state/normalization gates, R16 constitutive/physical source distinction, actual owner imports and remaining OPENs. Continue same frozen branch; no intermediate Claude review or Atlas edition. At final reconciliation compare new source movement explicitly; request one consolidated independent review.
+**Identity and extent:** `uvm-v0.7.2`, tag object `8e52b1db74ff9ee0e30cc89792aa6bcc742b9975` → `085e567be4c522f4b7e62044e2755e3af9d7a9b0`, blob `c596a6cddd38bf9cb76fedc6f1a0e2f540cea227`, SHA-256 `2bd854dfd0168906159f8add900ad70c86782bc8d06b420614308959f807880f`, 103,683 bytes, 609 LF lines. Full read 1–155,156–305,306–455,456–609; all §§0–9 and Appendices A/B. Release record at tag read (prior review 6042021923 ACCEPT, candidate 4a916c2d7e09156828656a56a402466e98d509c1, PI adoption 24 Nov); post-tag closeout targeted sections, actual frozen UVM inbox index and sole open Programme notice read. Prior 119/119 structural block check and publication check source-reported, not rerun. Stage-1 record §§2–4,6–9 inspected, custody audit targeted headings and findings, original R11 assembly script targeted assumptions/checks. Atlas v0.15 D4b L1155–1194,1210–1222,1244–1254 and H2/H10/H11 compared, whole-file literal ID scan. No owner campaign execution, no private LIT. Release record reports 50+7 registered identities; naive explicit bracket-only predecessor scan yields 44, not the full historical identity census (other declaration forms); no contrary claim of 13 new IDs. Current explicit bracket census 57, 35 lexical Atlas matches. Initial manual count 34 corrected before committing.
+
+### 8.1 Findings
+
+| Key | Destination | Observation and proposed treatment |
+|---|---|---|
+| A-UVM-01 | source / coverage | Move current UVM Atlas pin from v0.7.1 to v0.7.2; seven new native RIDs replace local R1/R2/R4/R5/R6/R7/central heads, not duplicate claims. 57/57 proposed inventory below; 22 absent tokens include governance artifacts legitimately outside live scientific nodes. |
+| A-UVM-02 | OPENM.U1/H10 | Old absence of smooth chart reference resolved by §2 and §7. Retire that assertion, replace with actual C3 blocker: lifted action, group, dual/lowering, restoring block, observable, common domain and normalization. Exact smooth chart qualitative radius only; analytic open. |
+| A-UVM-03 | OPENM.U3/GEN.D7 | R14 now UVM-NUM-2F-TRAJ, OPEN-2F separate; QH-NOGO and norm RID resolved; remaining GEN module/definition identity queries actually filed, PREL request filed. Delete old duplicate-ID finding; retain scoped owner response debt. |
+| A-UVM-04 | OPENM.U8 | R1–R6 PI-attested audit 23 Nov, original certificate/output missing, no independent replay of whole package. Replace pending-audit wording; Stage-1 SESSION reproduces weight classification under its stipulated action, not original certificate. |
+| A-UVM-05 | OPENM.U9/H11 | R12 corrected PREL v0.8 §1.9 cooled N=175 0.403 NUM strong source grade, separate HEUR Four Pillars/Machian and NUM toy gravity. Retire UVM attribution defect; PREL/Legacy actual scope comparison later. No absence of beta1 implies absence of vacuum. |
+| A-UVM-06 | OPENM.U10 | M3A now DEF + distinct OPEN bridge, THM-3G owner-reported and only two synthetic cases/6 checks rerun. Replace compound grade diagnostic for this node, preserve historical incomplete proof registration; K_vac=1 not g=1. |
+| A-UVM-07 | R14/OPEN-2E | Correct mixed T100 values: ultra .2949/.5273/nm2/density .8381; gentle .2521/.3425/nm0/density 1.4884. Neither clean A-candidate. Nine stage-labelled packs, several continuations, no common byte-identical bootstrap; +.654,+.326,+.488 descriptive only, not causal or single-run. Weighted split source-reported, not I-4 reproduced. T103/RUN05 historical. |
+| A-UVM-08 | R12/R13 | Distinguish harmonic dimension as algebraic null-space on RUN10 from topological manifold interpretation; Hodge formula requires actual chain complex, compatible inner products and ranks. A nonmanifold simplicial complex can have Betti numbers; do not infer absence of algebraic topology merely from nonmanifold status. Capacity trace average not carried localization; require dimH>0, z_h nonzero. Panel floor .28 not upper .35 check, consequence sigma_int≥.8 not optimization objective; masks/projectors need definition and proof. |
+| A-UVM-09 | R15/H2 | Retain cancellation on g C_m h≠0; measured ell proxy only, Cm,g,Qs choices, no deficit magnitude/direction. Band fractions ≤1 imply sub-gate attribution automatically, not independent tests. Preserve singular exclusion, no h=0 continuation as physical gate. |
+| A-UVM-10 | R11/SG-M-7 | Atlas target chain omits explicit single-jet premise and source/metric/clock matching. Restore all eight SG-M-7 rows; conditional arithmetic only. Remove identity between angular optimum and DYAD/OFN angles (comparison only). R11 norm formula uses positive h and declared nonnegative sine angle domain (assembly script positive symbols); outside that domain magnitude needs abs. |
+| A-UVM-11 | OPEN-M-3C / finite-g | Conditional exact-target rearrangement in §8.2A gives a state-dependent norm ratio, not fixed 4/125. At real w and two signed soft branches it differs by factor 3. No physical branch or state selected; owner may review candidate, no new adopted M3C. |
+| A-UVM-12 | R5/HINDEX / A-GEN-13 | R5 formula is consistent for the numerical array of complex conjugation with the displayed B in the same coordinates. In W orthonormal frame with covector and input metrics I, conjugation norm is |Lambda|, not the R5 range. Require explicit bases and lowering before calling chi-collapse a physical source norm. Exact check §8.2B. No contradiction of R5 array algebra. |
+| A-UVM-13 | R1/R2/R10 | R1 degree 1/3/5 is through degree 5 (not exhaustive tower); unique monomial free complex coefficient. R10 degree-three single sandwich and specified projection only; distinct sectors do not preclude one deeper mechanism, nor establish all higher-degree no-go. R3 j-only result NUM vs full-basis degree≤2 ALG; preserve original audit states. |
+| A-UVM-14 | R6/R8/HYP-IDENT | Carry positive m,r,nonzero w, mu r²=m|w| and selected K-minus/9C; cos equation alone needs feasible RHS and nonzero denominator. Negative m not transferred; g_soft magnitude correct for signed arrays but K singularity distinct from constrained multiplier pole (A-GEN-17). No physical minimum proof. |
+| A-UVM-15 | R9 / Stage1 | Replace COR-only head with legacy ALG RID carrying actual NUM archive-chart scope. Stage1 SESSION finite jets through six, independent subset documented, section equivalence all-order conditional and distinct from update equivalence. Reference reviewed record, not new adopted result or UV profile. |
+| A-UVM-16 | C3 / A-GEN-13 | JP1–JP7 proposal not adopted. Vector update source lives at image fibre, covector acts contragredient; same gauge transforms restoring/action/observable. No arbitrary identification of projected vector update and covariant Hessian. Preserve GL1(C) vs GL2(R) conditional comparison, not a physical preference. See §8.2C. |
+| A-UVM-17 | R16/HYP-B | Both ESM→physical source and energy∝amplitude² bridge required for conditional 2×; 4× energy not amplitude. GEN HYP-B reduced wrapper only; A-GEN-04 challenges scalar-zero rationale, not physical cascade proof. Keep no deficit and no sole channel. |
+| A-UVM-18 | OPENM.U7 / consumer synchronization | Four incoming notices closed in frozen index, one PROG v1.5 open; post-tag closeout eight notices and two queries, existing GEN Jperp request not duplicated. Actual GEN/DYAD/TRIAD/PREL/OFN/RRF pins as §7; RRF v0.8.4 reference only, current v0.9 not automatic repin. Candidate-era labels preserved by publication intentionally, update at next natural maintenance. |
+| A-UVM-19 | OPEN registry / governance | Preserve 2B/2C/2D/2F executed vs physical OPEN, 4/4a category-closed, 3/5 PARTIAL, 2G redefined, 6 C3-blocked, 2E-a prerequisite to pure topology, 7 HYP and 8 higher tower. §9 priority and all SG-M guards retained. Do not treat old audit/queue closure as research closure. |
+| A-UVM-20 | evidence custody | Distinguish 31 original files and 24 microstate manifest, I-3 synthetic rerun, I-4 three panels and nine-pack original-script run, earlier PI-reported R10/BCH/R11/R8, missing June certificate and RUN05/10/11/T103 data/outputs; no blanket original campaign recovery. Prior checker results structural. Add provenance links or reasoned exclusions for governance artifacts rather than live claims. |
+
+### 8.2 Bounded independent deductions (SESSION; hand algebra, no original scripts executed)
+
+**A. Finite-g target.** With the stipulated single-jet relation, g>0 and M nonzero, alpha=||H||_B |w|/||M||_B in magnitude. Define C=||M||_B/g>0. For supplied alpha_min=.012, R11 positive assembly at its angular optimum gives |alpha|=(3/4)rho r^4/C. Consequently the pointwise target is rho r^4 ≥ (2/125) C (for the supplied exact decimal). This is not an optimization over theta when C itself depends on theta/state; it is the conditional test at the specified angle. For real w and D/g=-1/2,0,+1/2, the owner M3B gives C=1,2,3, so thresholds .016,.032,.048 respectively (at Qs=.1, rho≥1.6,3.2,4.8). This is exact conversion only; the middle case is not a nonzero soft-branch point with D=-m Re w, and the two extreme cases are signed conditional branches. No physical state or normalization, no certified mismatch. For general theta with f(theta)=sin theta sin²(theta/2)>0 the bound is rho r^4 ≥ .012 C sqrt(3)/(2 f(theta)); if C varies, optimizing f alone is not optimization of alpha. Source/constitutive/metric/clock/window and reduced-wrapper conditions remain.
+
+**B. R5 array check.** In one fixed real basis write C_chi=[[cos chi,sin chi],[sin chi,-cos chi]], H=lambda C_chi, B=[[1,-1/2],[-1/2,1]]. The squared covector operator norm is largest eigenvalue of B^-1 H^T B^-1 H. Its determinant is 16 lambda^4/9 and trace = (8 lambda²/9)(3+2 sin² chi), yielding the printed R5 eigenvalue and range. This is array-level algebra. Under simultaneous orthonormalization of domain/codomain, covector array transforms by L^-T H L^-1; it is not in general the same numerical C_chi. If instead a native W-frame conjugation with metric I is stipulated, its norm is lambda. Both are consistent, but transporting the first array and reimposing the second are different contracts. R11 chi-collapse relies on the declared array, not a coordinate-free physical normalization.
+
+**C. C3 transport.** For real-linear fibre update y'=s(x)+M(x)y, under ytilde=g(x)y the actual source is g(fx)s(x) and Mtilde=g(fx) M(x) g(x)^-1. For a covector at the output fibre, transform by g(fx)^-T instead; a covariant map V_x→V_fx* transforms by g(fx)^-T M_cov(x) g(x)^-1. If lowering B at the output is chosen, its transported array is g(fx)^-T B_fx g(fx)^-1. These identities follow by substitution and do not identify an update derivative with a Hessian. For the stipulated P=A^-1 and GEN primitive B, P^T B P=B by GEN linear invariance; this is not a physical transverse metric choice. The Stage1 GL2 section matching theorem and GL1 obstruction remain SESSION with actual assumptions; no equivalence of full UV models.
+
+### 8.3 RID inventory (57/57 planned dispositions)
+
+| Owner RID | Source line | Atlas v0.15 literal hits | Proposed treatment |
+|---|---:|---|---|
+| `UVM-OPEN-SOURCE` | 116 | 1211 | Retain typed home; update scope per findings |
+| `UVM-OPEN-W` | 119 | 1217 | Retain typed home; update scope per findings |
+| `UVM-OPEN-2B` | 122 | 1218 | Retain typed home; update scope per findings |
+| `UVM-OPEN-2C` | 125 | 1218 | Retain typed home; update scope per findings |
+| `UVM-OPEN-2D` | 128 | 1218 | Retain typed home; update scope per findings |
+| `UVM-OPEN-2E` | 131 | 1214, 1215 | Retain typed home; update scope per findings |
+| `UVM-OPEN-2E-A` | 136 | 1214 | Retain typed home; update scope per findings |
+| `UVM-OPEN-2F` | 139 | 1187, 1218, 1246 | Retain typed home; update scope per findings |
+| `UVM-OPEN-APEX` | 142 | 1216 | Retain typed home; update scope per findings |
+| `UVM-OPEN-G` | 145 | 1212 | Retain typed home; update scope per findings |
+| `UVM-OPEN-SINGLEJET` | 148 | 1159 | Retain typed home; update scope per findings |
+| `UVM-OPEN-SECTORSELECT` | 151 | 1160 | Retain typed home; update scope per findings |
+| `UVM-OPEN-PHASELOCK` | 154 | 1213 | Retain typed home; update scope per findings |
+| `UVM-HYP-IDENT` | 157 | 1167 | Retain typed home; update scope per findings |
+| `UVM-OPEN-H3AUDIT` | 160 | 1173, 1210 | Retain typed home; update scope per findings |
+| `UVM-OPEN-OPA-LINK` | 165 | 1219 | Retain typed home; update scope per findings |
+| `UVM-OPEN-TOWER` | 168 | 1220 | Retain typed home; update scope per findings |
+| `UVM-ALG-SOURCE-TOWER` | 274 | — | Rename local head to owner RID: L1155 R1 |
+| `UVM-ALG-SPIN2-JET` | 276 | — | Rename local head to owner RID: L1156 R2 |
+| `UVM-COR-R3` | 278 | 1157, 1158 | Retain typed home; update scope per findings |
+| `UVM-THM-WORDSECTOR` | 287 | 1158, 1159 | Retain typed home; update scope per findings |
+| `UVM-HYP-FRACTURE` | 291 | 1170 | Retain typed home; update scope per findings |
+| `UVM-ALG-CENTRAL-WEIGHTS` | 293 | — | Rename local head to owner RID: L1161 central weights |
+| `UVM-CAND-BCH` | 295 | 1162 | Retain typed home; update scope per findings |
+| `UVM-ALG-2B-ASSEMBLY` | 301 | 1163 | Retain typed home; update scope per findings |
+| `UVM-HEUR-SINGLEJET-NATURALNESS` | 306 | — | Rename local head to owner RID: L1169 R4 |
+| `UVM-NUM-2D-HODGE` | 308 | 1185 | Retain typed home; update scope per findings |
+| `UVM-NUM-2E-LINT` | 312 | 1186 | Retain typed home; update scope per findings |
+| `UVM-NUM-2F-TRAJ` | 314 | 1187, 1246 | Retain typed home; update scope per findings |
+| `UVM-NUM-2F-RHO` | 319 | 1188 | Retain typed home; update scope per findings |
+| `UVM-RESULT-M3A` | 323 | 1189, 1253 | Retain typed home; update scope per findings |
+| `UVM-RESULT-M3B` | 326 | 1120, 1146 | Retain typed home; update scope per findings |
+| `UVM-RESULT-AUDIT1` | 330 | 471, 1177, 1178 | Retain typed home; update scope per findings |
+| `UVM-HYP-PREFRACTURE` | 332 | 1190 | Retain typed home; update scope per findings |
+| `UVM-ALG-HINDEX` | 336 | — | Rename local head to owner RID: L1164 R5 |
+| `UVM-ALG-LOCK-EQUATION` | 338 | — | Rename local head to owner RID: L1165 R6 |
+| `UVM-THM-LOCK` | 340 | 1166 | Retain typed home; update scope per findings |
+| `UVM-ALG-H3AUDIT` | 343 | 1173 | Retain typed home; update scope per findings |
+| `UVM-HYP-PARAMETER-COUNT` | 346 | — | Rename local head to owner RID: L1168 R7 |
+| `UVM-ART-EQUIV-CLASS` | 496 | 1155 | Retain typed home; update scope per findings |
+| `UVM-ART-CONSTRAINT-SCOPE` | 497 | — | Typed evidence link; preserve custody and scope |
+| `UVM-ART-PHASE-CLOSE` | 498 | — | Typed evidence link; preserve custody and scope |
+| `UVM-ENG-DOCLINT` | 502 | — | Governance evidence link or reasoned exclusion from live science |
+| `UVM-ENG-INGROW` | 507 | — | Governance evidence link or reasoned exclusion from live science |
+| `UVM-NUM-CARRIER` | 508 | — | Typed evidence link; preserve custody and scope |
+| `UVM-CONV-QPAIR` | 509 | 1158 | Retain typed home; update scope per findings |
+| `UVM-LEM-RJ` | 509 | 1158 | Retain typed home; update scope per findings |
+| `UVM-ENG-V07-DRAFT2-VALIDATION` | 516 | — | Governance evidence link or reasoned exclusion from live science |
+| `UVM-ENG-V07-DRAFT3-VALIDATION` | 517 | — | Governance evidence link or reasoned exclusion from live science |
+| `UVM-ENG-V07-CHANGE-RECORD` | 518 | — | Governance evidence link or reasoned exclusion from live science |
+| `UVM-ENG-V07-DRAFT31-VALIDATION` | 519 | — | Governance evidence link or reasoned exclusion from live science |
+| `UVM-ENG-V07-ADOPTION` | 520 | — | Governance evidence link or reasoned exclusion from live science |
+| `UVM-ENG-V07-RELEASE` | 521 | — | Governance evidence link or reasoned exclusion from live science |
+| `UVM-ENG-V071-CHANGE` | 523 | — | Governance evidence link or reasoned exclusion from live science |
+| `UVM-ENG-V071-VALIDATION` | 524 | — | Governance evidence link or reasoned exclusion from live science |
+| `UVM-ENG-V071-ADOPTION` | 525 | — | Governance evidence link or reasoned exclusion from live science |
+| `UVM-ENG-V071-RELEASE` | 526 | — | Governance evidence link or reasoned exclusion from live science |
+
+### 8.4 Existing diagnostics and next obligations
+
+OPENM.U1 old absence resolved, replace with C3; U2 REWORD full target and finite-g; U3 split resolved duplicate/RID cases from remaining producer queries; U4 retain reduced-wrapper HYP-B plus A-GEN-04; U5 retain typed symbol dictionary; U6 retain only heuristic angular correspondence; U7 update actual receiving and owner pins; U8 retire pending PI audit but retain evidence limitation; U9 retire UVM attribution defect; U10 remove resolved M3A grade defect, preserve other GEN compound heads for owner; U11 retain both calibration bridges. H2/H10/H11 update accordingly. No new L5 identities assigned; no owner disposition or pipe edits. Actual PREL scope and AZ/DYAD use comparisons remain cross-pass obligations. Full Atlas read still pending.
+
+## 9. Checkpoint and next action
+
+Current progress: 7/18 input documents fully read (METH, PROG, OFN, DYAD, TRIAD, GEN, UVM); Atlas Method fully read; all 20 frozen identities checked. Total 149 proposed findings (129 prior +20 A-UVM). 57 UVM RID inventory; 35 literal hits, typed treatment for all. Manifest unchanged. No native campaign rerun, no owner document or pipe change, no Claude review request. UVM deductions are new bounded SESSION algebra, not C3 decision or physical model adoption. Historical source and original execution identity remain separately limited.
+
+**Next source:** RECOG `recog-v0.3.27`, 1,480 lines, full owner source and adoption record, R9/C7 conditions, record readout and decoder scopes, NUMGEN/DZT interfaces. Continue same frozen branch and final consolidated review.
