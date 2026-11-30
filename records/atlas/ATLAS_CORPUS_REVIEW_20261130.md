@@ -355,9 +355,9 @@ Comparison: Atlas v0.15 D2 and targeted cross-domain lines, full RID token/head 
 
 **Q403 amplitude and FC-DYAD-31 (A-DYAD-17).** Start solely from [OWNER: DYAD v6.4.24 §6.11 / DYAD-THM-Q403-PHASELAW], for p=4s, s≥2, L=e^{iθ}, θ=2π/p, I=i:
 ```
-Q_p = L^5 ((1+i)L^2+(1-i))/(2(L+1)^4(L^2+L+1)).
+Q_p = L^5 ((i-1)L^2+(i+1))/(2(L+1)^4(L^2+L+1)).
 M_p = Q_p/(i L^3).
-((1+i)L^2+(1-i)) = 2L(cos θ−sin θ).
+((i-1)L^2+(i+1)) = 2i L(cos θ−sin θ).
 (L+1)^4 = 16 L^2 cos^4(θ/2).
 L^2+L+1 = L(1+2 cos θ).
 M_p = (cos θ−sin θ)/(16 cos^4(θ/2)(1+2 cos θ))
