@@ -1,0 +1,799 @@
+{
+  "format": "RER_STAGE1_LINE_EDITS_v1",
+  "input_ref": "rer-v0.2",
+  "input_path": "noncanonical/RTG_RELATIONAL_EMERGENCE_REGISTRY.md",
+  "input_sha256": "58feee5ff1f16a37fc4ee029f24499928ea7439731de0a090d8794c1cbe57ad0",
+  "output_sha256": "1dfef0a4b84167f9c59b8155584c646e8d9b7011d3520c266efb342280ebc8c8",
+  "record_keys": [
+    "RER-GEN-C01",
+    "RER-GEN-C02",
+    "RER-GEN-C03",
+    "RER-GEN-C04",
+    "RER-GEN-C05",
+    "RER-GEN-C06",
+    "RER-GEN-C07",
+    "RER-GEN-C08",
+    "RER-GEN-C09",
+    "RER-TRIAD-FORMAL-AGE",
+    "RER-TRIAD-AGE-CURVATURE",
+    "RER-TRIAD-REGULAR-3FOLD",
+    "RER-ER2B-T6D",
+    "RER-ER2B-CARRIER",
+    "RER-F3-N7N8",
+    "RER-RRF-CND01",
+    "RER-GEN-K3-MODAL",
+    "RER-DYAD-FORMAL-INVOLUTION",
+    "RER-TRIAD-FORMAL-INVOLUTION",
+    "RER-TRIAD-BIRTH-GRAPH-INVOLUTION"
+  ],
+  "legacy_keys": [
+    "RER-T01",
+    "RER-T02",
+    "RER-T03",
+    "RER-T04",
+    "RER-T05",
+    "RER-D01",
+    "RER-D02",
+    "RER-D03",
+    "RER-C01",
+    "RER-C02",
+    "RER-P01",
+    "RER-N01",
+    "RER-N02",
+    "RER-N03",
+    "RER-E01",
+    "RER-G01"
+  ],
+  "gap_keys": [
+    "RER-G7",
+    "RER-G8",
+    "RER-G9",
+    "RER-G10"
+  ],
+  "expected_open_changes": [
+    109,
+    184,
+    709,
+    1139
+  ],
+  "edits": [
+    {
+      "line": 1,
+      "gate": "S2-01",
+      "before_sha256": "452f56ddf0ed72ace07e49deff5c734e63562dc9fba5aed68a8387e999684089",
+      "replacement": "# RTG — Relational Emergence Registry v0.3 — DRAFT Stage 1 (NONCANONICAL working registry)\n"
+    },
+    {
+      "line": 4,
+      "gate": "S2-01",
+      "before_sha256": "0d9b2ef04ddafb295b6c82003249ba06c911d282ae1c7639dba3efeb562c906f",
+      "replacement": "**Date:** 30 November 2026  \n"
+    },
+    {
+      "line": 7,
+      "gate": "S2-01",
+      "before_sha256": "c5ef6f460d8672f17a72e8238c870d359e20b7903968d23c4d94e9a0fb2dd66d",
+      "replacement": "**Document status:** **DRAFT — corrected Stage-1 intermediate; NOT ADOPTED.** PI-authorized target 20 scoped supplementary records, zero exclusions (20+0); CARRIER/T6D included only at reconciled R1 scope, with exact-candidate review pending. Governing rer-v0.2 remains 18+2 until separate PI adoption and publication of successor. 18 inherited accepted payloads retain original scope; all 16 legacy entries, four gap entries, source/evidence limits and scientific OPENs preserved except resolved R1 source verification. [PI scope decision](../records/rer/RER_S2_PI_SCOPE_DECISION_20261130.md); [R1 review](../records/rer/RER_R1_ER2B_RECORDS_REVIEW_20261126.md); [S2 preparation](../records/rer/RER_S2_MAINTENANCE_PREPARATION_20261130.md). R2/age-pair are reviewed SESSION context only; no new record IDs, owner adoption, physical carrier/clock, RRF profile or global certificate. Layout and machine-semantic release gates pending. Original header and review chain remain retrievable at rer-v0.2.  \n"
+    },
+    {
+      "line": 8,
+      "gate": "S2-01",
+      "before_sha256": "c2fa4cdbf759324dd0455dc978d5f55f49b0513efe3a5a9bd963d54e4cd39076",
+      "replacement": "**Supersedes:** rer-v0.2 (adopted 21 October 2026; SHA-256 `58feee5ff1f16a37fc4ee029f24499928ea7439731de0a090d8794c1cbe57ad0`; [original adoption record](../records/rer/RER_v0_2_ADOPTION_RECORD_20261021.md)), only on future adoption/publication.  \n"
+    },
+    {
+      "line": 9,
+      "gate": "S2-07",
+      "before_sha256": "73d1f371884e25e6cf4d94ce79aac7fbc7ae141adb636ae150eff8c5907be83b",
+      "replacement": "**Companion documents:** Current checked editions gen-v2.10, dyad-v6.4.24, triad-v1.7, recog-v0.3.27, ofn-v0.13, rrf-v0.9, programme-v1.5; PI-confirmed er2b-v0.3 Part B is a noncanonical reference, not an owner DSN. Exact historical proof pins remain in records and §7.  \n"
+    },
+    {
+      "line": 10,
+      "gate": "S2-07",
+      "before_sha256": "9ef36c122f481148ae06dc1598ec04c44ae6b3dbaf89dfdc0a07895d5e551926",
+      "replacement": "**DSN Methodology:** [v1.4](https://github.com/MustafaAksu/rtg-corpus/blob/methodology-v1.4/dsn/DSN_METHODOLOGY.md), §§0.5,12,13; grades, scope, evidence, task and adoption are separate.  \n"
+    },
+    {
+      "line": 11,
+      "gate": "S2-01",
+      "before_sha256": "656cb9b0a43c8860351cc1445eb90c8fc13e135f101c33379491f17d8f40cc48",
+      "replacement": "**Status summary:** 16 legacy machine entries, 20 supplementary contracts, four gap entries; candidate target 20+0. G5 CLOSED_AT_OWNER_GRADE under stated hypotheses; G6 six-step-only centralizer, all-order birth-graph completion, G2 carrier identification, physical realization, RRF OPEN-A/B/E1/E2, Stage-2 regional/global certificate and multistep errors remain OPEN. R1 source verification resolved at stated scope. K=6 pilot 8/8 (4/904 per N), K=8 stopped; no campaign.  \n"
+    },
+    {
+      "line": 14,
+      "gate": "S2-07",
+      "before_sha256": "59c570da1d9120c2a5eb8f1764d3a67ac8685822a2b7ca3cf3f51d84665de674",
+      "replacement": "**Notation (r4):** `kappa` is the Triadic birth coefficient (kappa=sqrt3 kappa~); `gamma` is Genesis's mean-feedback family parameter (v2.8.7 §6.3b); `D={w1=w2=w3}` is the Genesis mean mode. The three are never interchanged, and \"closure plane\" is not used for D.\nFor class-C comparisons only OFN coupling κ=GEN γ; historical birth coefficient kappa, C20 interpolation σ and native trial b are distinct.\n"
+    },
+    {
+      "line": 27,
+      "gate": "S2-07",
+      "before_sha256": "7f402415f7b7e50a4e27e28a44dc0e69de062c2e6b33bbeeb590b965dd478291",
+      "replacement": "[DEF] RRF v0.9 is the current working representation standard. Its §6.4 is a NON-NORMATIVE reference to adopted rer-v0.2 and recovered optional proposal, not mandatory fields or scientific adoption. Historical proof pins remain. R1 CARRIER/T6D source-scoped acceptance is reconciled; PI authorized candidate inclusion. Raw projected γ=1 is OFN's flat-sector reference, not a genuine-triad model; class C reimposes addition, not passive transport. R2 tests only native flat κ=1, not Q4-capable κ≠1. See [R2](../records/rer/RER_R2_FLAT_SECTOR_RELEVANCE_20261127.md) and [age-pair](../records/rer/RER_R2_AGE_PAIR_PROOF_REVIEW_20261130.md) reviewed SESSION records.\n"
+    },
+    {
+      "line": 41,
+      "gate": "S2-01",
+      "before_sha256": "afadd968f793e84a9950c663d8c17f366536d63b2f789c84e537406f8fe68aa8",
+      "replacement": "| Adoption | Registry review, scientific-owner adoption, RRF registration and physical model selection are separate. Candidate REVIEWED_SCOPED and PI-authorized inclusion are not v0.3 adoption, owner adoption or physical selection. |\n"
+    },
+    {
+      "line": 78,
+      "gate": "S2-07",
+      "before_sha256": "11b21b335b2807ca64ac5f26eb82e8a80bd2abe599b6f583a0325dc4e275a988",
+      "replacement": "Source: [JETPRODUCER: Complete source/record (bounded note or machine artifact)](sources/upstream/RER_GENESIS_TRIAD_HARMONIC_STUDY_20261008/scripts/make_jet.py); lines 1–87; RID unavailable; exact section pinned; SHA-256 `b5394eb7f93aca847a86fcce5c1ede6210718df792daee3452fdd427236b9443`.\n[DEF] Current OFN v0.13 §§5.5.2–5.5.5: Standard C requires positive-dimensional embedded invariant C³ germ through null, one common punctured local domain and uniform O(norm(full state)^4) for all edge remainders; FMS update test class real C∞, Q6 comparison C³. Raw γ=1 lacks Q4, retained as flat reference; class C reimposes mean feedback in native equivariant chart. DYAD v6.4.24 §6.17 supplies smooth local chart with qualitative radius; analytic B-an/B-6 and physical selection OPEN. [S1](../records/rer/RER_S1_SOURCE_INTERFACE_MATRIX_20261126.md); [R2](../records/rer/RER_R2_FLAT_SECTOR_RELEVANCE_20261127.md).\n"
+    },
+    {
+      "line": 81,
+      "gate": "S2-06",
+      "before_sha256": "2dfc554c587b8bff28dc0b5dc7372249d74d2e14d441d1902c8a73bec1544db3",
+      "replacement": "[DEF] Full v0.1 body and 16 original machine entries are preserved. [Recovered original v0.1 text](../upload/corpus-originals-20261123/RTG_RELATIONAL_EMERGENCE_REGISTRY_v0_1_DRAFT.md), SHA-256 `886a249ad41f97b99c3473cc06bb0b3e27dcfe2946053539518228e23babbbdb`; frozen v0.1/Phase A archives in [S0 manifest](../evidence/rer/s0/custody_manifest.json). Original TRIAD_CLOSURE_REQUEST.json and later equivariance-first request remain distinct historical package objects. No original machine data rewritten.\n"
+    },
+    {
+      "line": 109,
+      "gate": "S2-06",
+      "before_sha256": "53f51eef1b1603807a0dfbbaf9beff9ad304577834af5b9015f4cb84a1dc8269",
+      "replacement": "[OPEN] The separate C10 regular-reachable-factor theorem is not merged with the three-fold containment theorem: it assumes an observable-preserving factor whose birth-graph restriction is a local diffeomorphism at the origin. Its [original proof note](sources/upstream/TRIAD_F3_REGULAR_REACHABLE_FACTOR_OBSTRUCTION_20261009/notes/F3_REGULAR_REACHABLE_NO_GO.md) is a historical related source pin; original not found in inspected intake scope (expected hash in §7). No new proof authentication. Singular/punctured/reachable-only factor classes remain distinct.\n"
+    },
+    {
+      "line": 111,
+      "gate": "S2-07",
+      "before_sha256": "cdcf7cc930846581c5264cffb4d77127298253894d49310265a226f1371a2a65",
+      "replacement": "## 5. RRF-facing guards: current v0.9 reference and preserved historical pins\n"
+    },
+    {
+      "line": 115,
+      "gate": "S2-07",
+      "before_sha256": "4084a3a899f96fd23ab4a730ebb7cc796a33a1aaae623c021668d8e280f7137a",
+      "replacement": "**Historical source/receipt snapshot (rer-v0.2, not current):** [DEF] **r4.6 current-use overlay (RRF editor Q1, Q6).** Per the RRF editor response v0.2 (19 Oct 2026, NONCANONICAL written interface response, SHA-256 `413a869b49a295652af1379510fbece2d10619daffd5874c1320e1d686113084`): RRF v0.8.3 §0.3 is SAME-SCOPE with v0.8; §6.2 is CHANGED-SCOPE (`b393657e75e78ce46aea8920f4e5c25480e523caaa105589920a34ee55d4a187`), so the v0.8 §6.2 pins below are historical and not a same-section repin. The general fixed-set lemma is unchanged and remains mathematics; applied physically, a physical coincidence exclusion requires a realization contract that declares: (i) the complete physical state, including all transition-relevant data; (ii) σ as the node exchange acting on that complete state — an edge-slot permutation, a zero edge or equal coordinates do not qualify; (iii) F as the same selected full update, with Fσ = σF for that update; (iv) the encoding/action intertwining Eσ = RE and EF = KE at one shared clock; (v) an actually admissible fixed-state witness; and (vi) explicit `regularity:`, `clock:` and `domain:` declarations. This overlay asserts no realization.\n"
+    },
+    {
+      "line": 119,
+      "gate": "S2-07",
+      "before_sha256": "74976fec08c696f5ae5b5db93a08f3a22647a9efb6b2966724d0a37cf1a0ab63",
+      "replacement": "[DEF] Current G7: RRF v0.9 §6.2 keeps four notions distinct, complete-state action, actual full-update equivariance, encoding/action and clock/map intertwiners, actual admissible fixed-state witness, explicit regularity/domain/clock, separate merge. General fixed-set implication is mathematical, not RRF-owned science. Existing smooth isolated-dyad actions do not identify primitive and six-step physical factor contracts. Historical v0.8 bytes recovered and exact ranges checked in S1; no whole-edition equivalence or physical bridge.\nReference: [RRF09: §6.2 coincidence admissibility](https://github.com/MustafaAksu/rtg-corpus/blob/rrf-v0.9/dsn/RTG_RRF_REPRESENTATION_REGISTRY.md#L403-L426); lines 403–426; local RRF-CND-01; proposed interface; SHA-256 `28c9c101c715b402b5ed60eeab8bfa2c7e5e637fef3cd2b00961dfa60553075d`.\n"
+    },
+    {
+      "line": 124,
+      "gate": "S2-03",
+      "before_sha256": "2137df3ddae7e2434f51b6a4b62eb6dc93c9c642610bf2c94f167eb3e041fbd8",
+      "replacement": "[DEF] Passive transport moves state, update, readout, action, closure/incidence, events and domain together. Fresh linear addition/closure changes the conditional coupled model. ER-2B v0.3 Part B C15A/B,C19,C20 is PI-confirmed noncanonical reference; R1 source verification resolved at stated scope; no physical carrier or all-order equivalence.\n"
+    },
+    {
+      "line": 126,
+      "gate": "S2-07",
+      "before_sha256": "28996d945271eb0744d0544b1cc6817b6fd5c8533b22a3c7086db5f485524f3d",
+      "replacement": "**Historical source/receipt snapshot (rer-v0.2, not current):** [DEF] **r4.6 current-use overlay (RRF editor Q1).** The §0.3 passive-versus-new-model rule is SAME-SCOPE in RRF v0.8.3. Where the passive/new-model distinction is used for a physical coincidence inference, the G7 realization contract applies; otherwise G8 is unchanged.\n"
+    },
+    {
+      "line": 131,
+      "gate": "S2-07",
+      "before_sha256": "a11dc292d3d5e3abae0f24680b3e33dc4eb60829766a9ef9f22ed3308284cf21",
+      "replacement": "[DEF] Current G8: RRF v0.9 §0.3 RRF-DEF-PASSIVE-TRANSPORT preserves the passive-chart paragraph from v0.8.4; §6.2a class C is reimposed addition, not native RRF-NET-W-RAW. Keep exact historical pins and no automatic transfer.\nReference: [RRF09: §0.3 passive-chart rule](https://github.com/MustafaAksu/rtg-corpus/blob/rrf-v0.9/dsn/RTG_RRF_REPRESENTATION_REGISTRY.md#L72-L79); lines 72–79; local RRF-DEF-PASSIVE-TRANSPORT; SHA-256 `28c9c101c715b402b5ed60eeab8bfa2c7e5e637fef3cd2b00961dfa60553075d`.\nReference: [RRF09: §6.2a class-C model contract](https://github.com/MustafaAksu/rtg-corpus/blob/rrf-v0.9/dsn/RTG_RRF_REPRESENTATION_REGISTRY.md#L428-L448); lines 428–448; RID unavailable; exact section pinned; SHA-256 `28c9c101c715b402b5ed60eeab8bfa2c7e5e637fef3cd2b00961dfa60553075d`.\nReference: [ER03: Part B C15A/B,C19,C20](https://github.com/MustafaAksu/rtg-corpus/blob/er2b-v0.3/noncanonical/RTG_ER2B_CONSOLIDATED_STUDY.md#L583-L663); lines 583–663; local ER-2B keys, noncanonical reference; SHA-256 `80669c69ada042230c36883f5f1de7a0738e637793a4d1cf4b590990da57a134`.\n"
+    },
+    {
+      "line": 137,
+      "gate": "S2-07",
+      "before_sha256": "eefc292e07d99f193df9c6c4e34a35358f5877483526644d29ef31bd620a70f6",
+      "replacement": "**Historical source/receipt snapshot (rer-v0.2, not current):** [DEF] **r4.10 W3 source note** (RRF editor reply to RECOG RF-1, 20 Oct 2026, SHA-256 `3092fd5a808c023869319fb991d5e87f89dab95096ddfeeb3911d81f24196053`; receiver ACCEPT SCOPED). RRF v0.8.3 §6.3 states W3 as \"comparison/transport between *pre- and post-birth* cohomology spaces before forming `\\Delta[a]`\"; the RRF editor classifies this wording as an unmarked extension, not a faithful statement of W3 (RF-1 option (a)). RER reads W3 only as the owner's same-space condition above. Comparison between different spaces — cohomology groups H^-, H^+, a common H and typed maps j^-: H^- → H, j^+: H^+ → H (or one specified comparison map) — is a separate OPEN RRF proposal: no such comparison map is registered, and RER does not treat it as a registered mechanism or as part of W3. RRF v0.8.3 remains the adopted text and is not changed by this note; the non-adopted RRF v0.8.4 review candidate is neither a source nor a pin here. r4.11: RRF v0.8.4 has since been adopted (20 Oct 2026, SHA-256 `2fb0a0fe9d998be91618cb731e2dee7301952ffdbe374f4889dd5e61c5cbafce`, owner-reported by its adoption record; bytes not held here); per that record its §6.3 states W3 at owner scope and keeps different-space transport as an explicitly OPEN additional RRF interface. RER pins are unchanged (RRF v0.8 / v0.8.3); v0.8.4 is not a pin here.\n"
+    },
+    {
+      "line": 139,
+      "gate": "S2-07",
+      "before_sha256": "7210c842a314997f2d10438e6e7f2ca1ad1c199e954c86c8ca96fb071d2faf13",
+      "replacement": "**Historical source/receipt snapshot (rer-v0.2, not current):** [DEF] **r4.6 current-use overlay (RRF editor Q2: SAME-SCOPE, owner-first).** Scientific owner first: RECOG v0.3.20 §6.6a, `RECOG-ALG-SHEAR-ORIENTATION-CONJUGACY` (frozen 19 Oct 2026, G1 record `RECOG_v0_3_20_FREEZE_DECISION_PROVENANCE.md`, SHA-256 `5c00f66dae7d4de6ccd4a04d642a23edfc861bbd6bd55e432513747fbd679b55`; r4.11, was \"freeze candidate\"). OFN v0.9 IMP-O09-03 is a consumer cross-reference only. RRF v0.8.3 §4.2a is the representation-interface pin; RRF v0.8.3 §6.3 is byte-identical with v0.8 §6.3. The v0.8 pins below are historical. r4.10: the byte identity of RRF v0.8 §6.3 and v0.8.3 §6.3 is recorded as EDITOR_VERIFIED — RECEIVER_NOT_REPLAYED (RRF editor reply `3092fd5a…6053`): the block from the line beginning \"### 6.3 \" up to the line beginning \"### 6.4 \" is 1 906 bytes with SHA-256 `0db65928574b3702be16b3cf9fcd6817c8457c8ef9c8766b71117e53392a8c24` in both files, and without its final separator newline 1 905 bytes with SHA-256 `588f37a0adcacd1a3150846a98e067a12713c63f59c4657712ab34c3191105a3` in both; the RER preparer and the receiver reproduced both values on the v0.8.3 bytes (`b393657e…a187`); the v0.8 bytes are not held by RER. The identical text still carries the W3 wording that the editor classifies as an unmarked extension (W3 source note above). This does not close the per-reference audit of G9/1 or G9/3. r4.11 (RECOG G3 notice to RER, SHA-256 `53341b9a85d9073d7ec22a2ef280b4fe206fbc5f7597256362fa5b880ca414b5`, received by the RER preparer via the PI on 21 Oct 2026): current RECOG authority v0.3.21 (`a3459522…0ae3`, adopted 20 Oct 2026, byte-verified in Phase A r13; the cited §6.6a and §6.16g are byte-identical to v0.3.20, at lines 521–546 and 1006–1046), and later v0.3.22 (`0dcce9e4…bcd9`, adopted 20 Oct 2026, owner-reported; its release changes no RID consumed by RER); the v0.3.20 pins, line ranges and hashes below are kept.\n"
+    },
+    {
+      "line": 145,
+      "gate": "S2-07",
+      "before_sha256": "8c0c5b8d428b1007e7885c53925781cbea7c3571c1ebe6fb10b9a07b50904fc0",
+      "replacement": "[DEF] Current G9: RECOG v0.3.27 §§6.6a,6.16g owns orientation conjugacy and W1–W5 registry-relative not-yet-well-posed network result; S1 compared v0.3.20 statements. RRF v0.9 §4.2a cross-model T_k/T_-k, not fixed-map exchange; §6.3 W3 same-space clause matches owner verbatim; different-space j-/j+ extension OPEN. No token write-through, physical exchange, inherited child or multiplicative network carrier. Historical pins retained.\nReference: [RRF09: §4.2a orientation conjugacy](https://github.com/MustafaAksu/rtg-corpus/blob/rrf-v0.9/dsn/RTG_RRF_REPRESENTATION_REGISTRY.md#L343-L354); lines 343–354; RID unavailable; exact section pinned; SHA-256 `28c9c101c715b402b5ed60eeab8bfa2c7e5e637fef3cd2b00961dfa60553075d`.\nReference: [RRF09: §6.3 network inheritance gates](https://github.com/MustafaAksu/rtg-corpus/blob/rrf-v0.9/dsn/RTG_RRF_REPRESENTATION_REGISTRY.md#L450-L468); lines 450–468; RID unavailable; exact section pinned; SHA-256 `28c9c101c715b402b5ed60eeab8bfa2c7e5e637fef3cd2b00961dfa60553075d`.\n"
+    },
+    {
+      "line": 150,
+      "gate": "S2-07",
+      "before_sha256": "0c342b878fe9648fb719e5d8fc94279356d9080c71ccca8bd108657bf4b9c844",
+      "replacement": "[DEF] RRF v0.9 adopted working standard; recovered closure proposal NON-NORMATIVE, not mandatory RRF-profile fields, proof or physical selection. RER K_closure descriptive. RRF reference to adopted rer-v0.2 is not acceptance of v0.3. Preserve OPEN-A/B/E1/E2 and finite-order versus formal all-orders distinction.\n"
+    },
+    {
+      "line": 152,
+      "gate": "S2-07",
+      "before_sha256": "a2101f9c75ffe22407bdb108dfd512e0048b13ea283aaf7096b1476a3bbac091",
+      "replacement": "**Historical source/receipt snapshot (rer-v0.2, not current):** [DEF] **r4.6 current-use overlay (RRF editor Q3, Q4).** The v0.8 §6.4 pins below are historical. From RRF v0.8.1 on, the closure taxonomy is the separate noncanonical proposal `RTG_RRF_RER_DYNAMICAL_CLOSURE_PROPOSAL_v0_1.md` (SHA-256 `65186f393985ed502512c875601891cec999830abc2cc7db2fe01dd94f554e86`, as recorded by the RRF editor); RRF v0.8.3 §6.4 is a non-normative pointer, not the taxonomy. The RER closure taxonomy remains NON-NORMATIVE: not a mandatory RRF profile field, owner theorem, numerical certificate, physical test or physical selection.\n"
+    },
+    {
+      "line": 158,
+      "gate": "S2-07",
+      "before_sha256": "75fed131dbc328ccc71a339947ababb7fa2ed937dd34d0e16a2c8c2121706311",
+      "replacement": "[DEF] Current G10: RRF v0.9 §6.4 recognizes rer-v0.2 18+2 and recovered closure proposal, §7.1 reference-only; historical v0.8/v0.8.2/v0.8.3/v0.8.4 source-pending snapshots are predecessor history. S0/S1 recovered and read source; S2 preparation ACCEPT SCOPED 7282931911 on notice content only. No RRF theorem import of F3, formal age or candidate factors; no global certificate or new axiom.\nReference: [RRF09: §6.4 closure-interface pointer](https://github.com/MustafaAksu/rtg-corpus/blob/rrf-v0.9/dsn/RTG_RRF_REPRESENTATION_REGISTRY.md#L470-L473); lines 470–473; RID unavailable; exact section pinned; SHA-256 `28c9c101c715b402b5ed60eeab8bfa2c7e5e637fef3cd2b00961dfa60553075d`.\nReference: [RRF09: §7.1 reference-only consumers](https://github.com/MustafaAksu/rtg-corpus/blob/rrf-v0.9/dsn/RTG_RRF_REPRESENTATION_REGISTRY.md#L492-L500); lines 492–500; RID unavailable; exact section pinned; SHA-256 `28c9c101c715b402b5ed60eeab8bfa2c7e5e637fef3cd2b00961dfa60553075d`.\n"
+    },
+    {
+      "line": 164,
+      "gate": "S2-06",
+      "before_sha256": "c3aea1065fb8eb0412c74e9319cbe859daba2b4b3052ab561aa5c88af8010e6d",
+      "replacement": "[DEF] Earlier RRF source-access and review-pending statements describe dated snapshots, not current absence of actual RER bytes. S0/S1/S2 verify recovered v0.8 source and v0.9 tag/release identity; historical authorization/QA limits remain. No RRF scientific adoption of actual RER records.\n"
+    },
+    {
+      "line": 166,
+      "gate": "S2-07",
+      "before_sha256": "543e07e3bc342555cc9a6e5d29bd61fe607ac9275de69b27f327aeeb7750ba07",
+      "replacement": "**Historical source/receipt snapshot (rer-v0.2, not current):** **RER-G10 r4.4 overlay — RRF v0.8.3.** Adopted RRF v0.8.3 (19 Oct 2026, `b393657e75e78ce46aea8920f4e5c25480e523caaa105589920a34ee55d4a187` as reported by its adoption record) governs. Its §2.4c correction matches RER; G2 v0.4 is a noncanonical interface note; the RRF-side RER proposal remains nonnormative; profiles, R11/VF-1 guards and OPEN-A/B/E are unchanged. The r4 overlay below is retained as history.\n"
+    },
+    {
+      "line": 167,
+      "gate": "S2-07",
+      "before_sha256": "92228d88e472f71e5004b03fa9d2c128ed91cde032343bca930ebf0d7e4d7f23",
+      "replacement": "**Historical source/receipt snapshot (rer-v0.2, not current):** **RER-G10 r4 overlay — RRF v0.8.2.** Adopted RRF v0.8.2 (17 Oct 2026) governs; v0.8 and v0.8.1 are historical and the exact v0.8 line pins above are retained as historical references. v0.8.2 §2.4b imports the Dyadic formal involution at RRF scope (`R_0`, finite `S_h` only through degree 6, OPEN 20), §6.2 pins `DYAD-THM-LOCAL-INVOLUTION-GERM`, `DYAD-THM-FORMAL-INVOLUTION-UNIQUE` and `DYAD-THM-ANALYTIC-CLOCK-BRIDGE`, and §8.1 states that RER F3, the formal age family, w13 and candidate factors are not imported as RRF theorems — no RER change follows. The v0.8.2 file hash is not printed in the source; the project copy is header-authenticated only (gap G1). Genesis v2.8.7 §7 exports both K3 clocks to RRF G2-CLOCK; the planned RRF v0.8.3 citation is RRF's decision.\n"
+    },
+    {
+      "line": 180,
+      "gate": "S2-07",
+      "before_sha256": "9681ef802b151bb49636412f1dc9cc900a7d443dff43b421da3c0cb2094b81a5",
+      "replacement": "**r4.14 current RRF v0.8.4 locations (gap-reference audit, Phase B batch):** RER-G7 — §6.2 lines 403–424, §0.2 lines 68–86; RER-G8 — §0.3 lines 88–94, §6.2 lines 403–424; RER-G9 — §4.2a lines 348–358, §6.3 lines 442–458; RER-G10 — front matter lines 1–17, §6.4 lines 460–462 (pointer), §8.1 lines 491–499, §10.1 lines 554–576; RER-RRF-CND01 — §6.2; RER-ER2B-CARRIER — §0.3. The \"Adopted v0.8 locations\" column above is historical.\n**Current crosswalk (rrf-v0.9):** G7/CND01 §6.2 L403–426; G8/CARRIER §0.3 L72–79, §6.2a L428–448; G9 §4.2a L343–354, §6.3 L450–468; G10 §6.4 L470–473, §7.1 L492–500. Historical ranges above remain exact pins.\n"
+    },
+    {
+      "line": 182,
+      "gate": "S2-07",
+      "before_sha256": "3adbc7fe3e3163226819769649afe15907fe223a756c23e09a768af65be2964e",
+      "replacement": "**RER-G3 current-use reference:** RRF v0.9 §§2,3,6,7; original guard and historical v0.8 proof pins retained. DYAD-W to NET-W-RAW OPEN; discrete and multiplicative network profiles unregistered.\n"
+    },
+    {
+      "line": 184,
+      "gate": "S2-07",
+      "before_sha256": "8615ab23fa94b129b84bff50b86abfa7648d2b3bbf16c18e29474f9710385080",
+      "replacement": "[OPEN] Recovered [nonnormative closure proposal](../records/rrf/RTG_RRF_RER_DYNAMICAL_CLOSURE_PROPOSAL_v0_1.md), SHA-256 `65186f393985ed502512c875601891cec999830abc2cc7db2fe01dd94f554e86`, includes finite jets under FORMAL_ONLY and also FINITE_ORDER_CLOSURE. RER keeps its distinction; [terminology question](../pipes/RRF/20261130-RER-closure-exactness-terminology-question.md) filed on review branch; no reply or transmitted-notice claim, no unilateral RRF amendment.\n"
+    },
+    {
+      "line": 187,
+      "gate": "S2-01",
+      "before_sha256": "a7a2b4fa4a2e6807f78dce568812f753c9fe4aa3db4340003a0bf944abec1073",
+      "replacement": "[DEF] Same 20 complete supplementary record contracts, 16 legacy machine entries and four gap entries. Candidate target: 20 REVIEWED_SCOPED, zero excluded, not 20 independently verified or owner-adopted theorems. Exact-candidate adoption pending; R1 scope acceptance and PI inclusion distinct from adoption. Claims sharing a record may have different grades/exactness and OPEN tasks. R2/age-pair SESSION comparisons add no adopted record.\n"
+    },
+    {
+      "line": 191,
+      "gate": "S2-01",
+      "before_sha256": "927460fe47df2edb84ed55d7976366b0ec501ff2af49787fa3ed07b59bf37c4c",
+      "replacement": "**Primary grade:** [ALG]. **Exactness:** `EXACT_SURROGATE`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 215,
+      "gate": "S2-06",
+      "before_sha256": "c47671cf14e24994a213f32b1827cd839b296b853b318cc38f4b910814470bc9",
+      "replacement": "**Evidence:** original scientific source pins and earlier verification scopes are retained from r2. R3 checks the changed source/wording interfaces and separate Stage-2 metadata behavior; no historical mathematical certificate is rerun.\n**Current evidence (S0/S1):** recovered HARM bytes match pinned hash, §§1–2 targeted read. Original unavailable-at-adoption and incomplete replay receipts remain historical; no proof grade or producer execution added.\n"
+    },
+    {
+      "line": 226,
+      "gate": "S2-01",
+      "before_sha256": "927460fe47df2edb84ed55d7976366b0ec501ff2af49787fa3ed07b59bf37c4c",
+      "replacement": "**Primary grade:** [ALG]. **Exactness:** `EXACT_SURROGATE`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 250,
+      "gate": "S2-06",
+      "before_sha256": "c47671cf14e24994a213f32b1827cd839b296b853b318cc38f4b910814470bc9",
+      "replacement": "**Evidence:** original scientific source pins and earlier verification scopes are retained from r2. R3 checks the changed source/wording interfaces and separate Stage-2 metadata behavior; no historical mathematical certificate is rerun.\n**Current evidence (S0/S1):** recovered HARM bytes match pinned hash, §§1–2 targeted read. Original unavailable-at-adoption and incomplete replay receipts remain historical; no proof grade or producer execution added.\n"
+    },
+    {
+      "line": 261,
+      "gate": "S2-01",
+      "before_sha256": "06382988724a247d783c66b044b73e10d6729276d5f1814593127e0c91f76e32",
+      "replacement": "**Primary grade:** [ALG]. **Exactness:** `EXACT_LOCAL`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 285,
+      "gate": "S2-06",
+      "before_sha256": "c47671cf14e24994a213f32b1827cd839b296b853b318cc38f4b910814470bc9",
+      "replacement": "**Evidence:** original scientific source pins and earlier verification scopes are retained from r2. R3 checks the changed source/wording interfaces and separate Stage-2 metadata behavior; no historical mathematical certificate is rerun.\n**Current evidence (S0/S1):** recovered HARM bytes match pinned hash, §§1–2 targeted read. Original unavailable-at-adoption and incomplete replay receipts remain historical; no proof grade or producer execution added.\n"
+    },
+    {
+      "line": 297,
+      "gate": "S2-01",
+      "before_sha256": "06382988724a247d783c66b044b73e10d6729276d5f1814593127e0c91f76e32",
+      "replacement": "**Primary grade:** [ALG]. **Exactness:** `EXACT_LOCAL`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 324,
+      "gate": "S2-06",
+      "before_sha256": "c47671cf14e24994a213f32b1827cd839b296b853b318cc38f4b910814470bc9",
+      "replacement": "**Evidence:** original scientific source pins and earlier verification scopes are retained from r2. R3 checks the changed source/wording interfaces and separate Stage-2 metadata behavior; no historical mathematical certificate is rerun.\n**Current evidence (S0/S1):** HARM targeted §§1–2 and opening §3 read; ANGLE_DATA complete JSON read, fixed-shape rank witness, not global minimality. No original generator rerun.\n"
+    },
+    {
+      "line": 337,
+      "gate": "S2-01",
+      "before_sha256": "6e712ca72c81faf4490aba542d1b6ef40aa13c47477d24ac2e2652e03e78a17e",
+      "replacement": "**Primary grade:** [THM]. **Exactness:** `EXACT_LOCAL`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 361,
+      "gate": "S2-06",
+      "before_sha256": "c47671cf14e24994a213f32b1827cd839b296b853b318cc38f4b910814470bc9",
+      "replacement": "**Evidence:** original scientific source pins and earlier verification scopes are retained from r2. R3 checks the changed source/wording interfaces and separate Stage-2 metadata behavior; no historical mathematical certificate is rerun.\n**Current evidence (S0/S1):** recovered RANKDATA exact hash and complete JSON read; recorded contributions sum to degree-17 coefficient. Not a new Jacobian or certificate replay.\n"
+    },
+    {
+      "line": 373,
+      "gate": "S2-01",
+      "before_sha256": "6e712ca72c81faf4490aba542d1b6ef40aa13c47477d24ac2e2652e03e78a17e",
+      "replacement": "**Primary grade:** [THM]. **Exactness:** `EXACT_LOCAL`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 408,
+      "gate": "S2-01",
+      "before_sha256": "06382988724a247d783c66b044b73e10d6729276d5f1814593127e0c91f76e32",
+      "replacement": "**Primary grade:** [ALG]. **Exactness:** `EXACT_LOCAL`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 445,
+      "gate": "S2-01",
+      "before_sha256": "06382988724a247d783c66b044b73e10d6729276d5f1814593127e0c91f76e32",
+      "replacement": "**Primary grade:** [ALG]. **Exactness:** `EXACT_LOCAL`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 481,
+      "gate": "S2-01",
+      "before_sha256": "06382988724a247d783c66b044b73e10d6729276d5f1814593127e0c91f76e32",
+      "replacement": "**Primary grade:** [ALG]. **Exactness:** `EXACT_LOCAL`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 520,
+      "gate": "S2-01",
+      "before_sha256": "52de8bf89aed80ee03c74210c9ef3067ee517590afc9b9be860c59f85926d4f4",
+      "replacement": "**Primary grade:** [ALG] (formal; source grade, r4.11). **Exactness:** `FORMAL_ONLY`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 564,
+      "gate": "S2-01",
+      "before_sha256": "aa8e50bf3e1eac72f967d6de5dc3fa2c235654af5ac2cacec717ea27846240ca",
+      "replacement": "**Primary grade:** [ALG]. **Exactness:** `FINITE_ORDER`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 601,
+      "gate": "S2-01",
+      "before_sha256": "6e712ca72c81faf4490aba542d1b6ef40aa13c47477d24ac2e2652e03e78a17e",
+      "replacement": "**Primary grade:** [THM]. **Exactness:** `EXACT_LOCAL`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 638,
+      "gate": "S2-01",
+      "before_sha256": "06382988724a247d783c66b044b73e10d6729276d5f1814593127e0c91f76e32",
+      "replacement": "**Primary grade:** [ALG]. **Exactness:** `EXACT_LOCAL`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (R1 reconciled source scope, PI candidate inclusion authorized; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 644,
+      "gate": "S2-04",
+      "before_sha256": "ecce7fd244708fd25eadf60740d246d53457664fc01372906a24a57518696b1a",
+      "replacement": "| Constraints | Identified planar components only: Q_T=2Q_G, Q_cT=2Q_cG, I_T=2I_G, Omega_T=-2OmegaG (normalization, not model identity). Parity comparison preserves modes and is reflection-equivariant in (Q_s,Q_c,I,Omega), admits both reflected inputs with transformed root branch sign, uses fixed or reflection-even positive clock. Root model K=1 on regular root domain; not independent-K<1. |\n"
+    },
+    {
+      "line": 645,
+      "gate": "S2-04",
+      "before_sha256": "6729b204ddeeb8a56dafcab3618ff58ef4f815007fda87d03e54611415be664c",
+      "replacement": "| Transformation law | Exact edge-slot swap 2↔3 gives F(s,-c)=(F_s(s,c),-F_c(s,c)); modal Qs/Qc successors reflection-even, historical T6d r⁰ radial coefficient has reflection-odd terms. Not physical pole/node exchange. Single fixed root branch not reflection-invariant; non-equivariant identification or reflection-odd clock outside parity scope. |\n"
+    },
+    {
+      "line": 646,
+      "gate": "S2-04",
+      "before_sha256": "6460b2ed96b77ab86bd38935296143ac772a763b061785e2b29b23396469b81e",
+      "replacement": "| Closure status | NAMED_DESCENT_REJECTED_IN_DECLARED_BRIDGE: degree-four modal radial increment cannot match historical T6d r⁰ diagnostic coefficient under declared reflection/readout/mode/clock correspondence. Separate matched-readout sign witness rejects even a positive scalar multiplier at that point. Own-producer descent OPEN. |\n"
+    },
+    {
+      "line": 649,
+      "gate": "S2-04",
+      "before_sha256": "bfd7a3adbdb16871b9792f026095e06feba22161331c1f717db74c7af8d5182d",
+      "replacement": "[ALG] **EXACT_LOCAL.** Modal-to-T6d coefficient comparison is negative at r⁰ under declared reflection-equivariant readout/mode identification and fixed or reflection-even positive clock on a reflection-paired domain. Definition and own-producer descent of T6d remain separate.\n"
+    },
+    {
+      "line": 650,
+      "gate": "S2-04",
+      "before_sha256": "e5e78df1a9512df7bc0f559bbdc65fb64159bc41cad8d37b18af3db1e915c928",
+      "replacement": "Formula/witness: `modal Delta QT^[4]=QT^2/8+IT^2/6+OmegaT^2/2+2sqrt(3)IT OmegaT/9`; `D=-24QT^2+18IT QT-18IT^2-12sqrt(3)IT OmegaT+6sqrt(3)QT OmegaT-6OmegaT^2` is the T6d r⁰ coefficient. Under (IT,OmegaT)→(-IT,-OmegaT), modal is even and D-D_reflected=36IT QT+12sqrt(3)QT OmegaT.\n\n[ALG] **EXACT_LOCAL (matched-readout sign witness).** At matched planar readouts Q_T=Q_cT=q>0, I_T=0, Omega_T=±q (positive root radicand), modal Delta QT^[4]=5q²/8>0 versus T6d r⁰ D=(-30±6sqrt(3))q²<0; no positive scalar factor matches at that point. This witness depends on the explicit normalization bridge but needs no reflection-paired domain. Neither comparison is a trajectory on r=0 (event guard) or full-r matching.\n"
+    },
+    {
+      "line": 652,
+      "gate": "S2-04",
+      "before_sha256": "873ad938442d4ea1f53e0cda1b59b3d632bc8603e4a469f4c254fcb031fca11d",
+      "replacement": "**Domain / admissibility:** Local coefficient comparison, Qs>0, regular positive root radicand, matched planar readouts; parity requires both reflected states admitted with branch sign transformed. Sign witness needs the stated matched readout only. Not arbitrary redefinitions.\n"
+    },
+    {
+      "line": 654,
+      "gate": "S2-04",
+      "before_sha256": "ba60f68f808467ae1fafe35be4873b06e502b1314b44c8d3ac19ba8ecf6bdf19",
+      "replacement": "**Map / clock:** `source raw analytic F=N^6 with projection after each primitive step versus historical T6d r^0 root diagnostic coefficient`; fixed or reflection-even positive clock for parity; no identity of discrete map and ODE time-one map, no flow rescaling or r=0 trajectory.\n"
+    },
+    {
+      "line": 656,
+      "gate": "S2-04",
+      "before_sha256": "d028b552142b90a598ebf65ef177f8fa8e9280d3a3ee2a76c83c856b8ed631f6",
+      "replacement": "**Factor or parametrization tested:** specified reflection-equivariant mode/readout correspondence for parity, explicit normalized readout pairing for sign witness; not arbitrary conjugacy, arbitrary state-dependent clocks or the full T6d ODE.\n"
+    },
+    {
+      "line": 658,
+      "gate": "S2-05",
+      "before_sha256": "d6a6954c24f3bb4cdb86989b2676073d3b4f96e379d54ca07ae56c4c9312c8c6",
+      "replacement": "**Order / error:** degree-four modal observable coefficient versus r⁰ diagnostic coefficient, exact slot reflection. No numerical radius, historical ODE sweep, full-r conclusion or flow rescaling. R-1 remains conditional: extension in r needs owner confirmation that superscripts index powers of r and r is reflection-even.\n"
+    },
+    {
+      "line": 662,
+      "gate": "S2-05",
+      "before_sha256": "c47671cf14e24994a213f32b1827cd839b296b853b318cc38f4b910814470bc9",
+      "replacement": "**Evidence:** Historical pins retained; ERADD and historical ODE producer not located in inspected intake scope. R1 #419 exact projected jets, C12, Gram differential, reflection, normalized sign witness; #416 independent high-precision recurrence and PI native rerun reported in §6. [Preparer T6D](../records/rer/RER_R1_T6D_PREPARER_20261126.md), [R1 review](../records/rer/RER_R1_ER2B_RECORDS_REVIEW_20261126.md) §§4,6,7, evidence/rer/r1 manifests. Original checker inspected, not executed; no ODE/trajectory certificate.\n"
+    },
+    {
+      "line": 664,
+      "gate": "S2-04",
+      "before_sha256": "85a4013cf437315e9d132dbd975c87047c5593abd14b8ac55a8ae4ff1bf7b288",
+      "replacement": "**Review receipt:** r2 contributor ACCEPT SCOPED; exact r3 acceptance remains pending. [TRIAD_R2_REVIEW: Triadic contributor review of RER v0.2 DRAFT r2 — record-by-record scope check](sources/current/TRIAD_RER_v0_2_r2_RECORD_REVIEW_20261014.md); lines 1–30; RID unavailable; exact section pinned; SHA-256 `d388d7eb0e0855051d0a783383b69254be17f64102e6568fdc37c5d3e907e1ab`.\n**Current receiving receipt:** R1 #419 ACCEPT SCOPED 7212583496 at ccfba6ff; #416 §7 reconciled, PI Part B and inclusion authorization 30 Nov (candidate only); T-1/T-2/T-3 applied. Older contributor receipt historical.\n"
+    },
+    {
+      "line": 668,
+      "gate": "S2-04",
+      "before_sha256": "7a51dc7fd88c54790b8c5d776b401c753b805ea7184a9027a4ba24cf3470839c",
+      "replacement": "Import/reference: [TRIAD: §6.4 Generalized T-6d Root-Model Ledger `[ALG diagnostic / mixed]` {#sec-6-4-ode}](sources/RTG_TRIADIC_BIRTH_LIFT_DSN_v1_6.md); lines 367–402; RID unavailable; exact section pinned; SHA-256 `c768687cec6d52ffd358dc362cee4348f076160943564adaa461e6c7c4595b36`.\nImport/reference: [ER03: Part B C12 signed-Gram coefficients](https://github.com/MustafaAksu/rtg-corpus/blob/er2b-v0.3/noncanonical/RTG_ER2B_CONSOLIDATED_STUDY.md#L498-L528); lines 498–528; local ER-2B keys, noncanonical reference; SHA-256 `80669c69ada042230c36883f5f1de7a0738e637793a4d1cf4b590990da57a134`.\nImport/reference: [TRIAD17: §6.4 ledger](https://github.com/MustafaAksu/rtg-corpus/blob/triad-v1.7/dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md#L385-L419); lines 385–419; [§6.18 normalization](https://github.com/MustafaAksu/rtg-corpus/blob/triad-v1.7/dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md#L745-L762); lines 745–762; SHA-256 `506f3403628ca01d5a904f885df055d9bfbdf1ef5e474e24e83d4797c122e64a`.\n"
+    },
+    {
+      "line": 677,
+      "gate": "S2-01",
+      "before_sha256": "d2ae29432450480cc19765aac94a7a44f1dc5fa634cf6c59cb53570d0c8dcb32",
+      "replacement": "**Primary grade:** [ALG]. **Exactness:** `EXACT_CONDITIONAL`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (R1 reconciled source scope, PI candidate inclusion authorized; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 681,
+      "gate": "S2-02",
+      "before_sha256": "d86038c425a25b37f01aad16eccd41b04cdbdbac99bad9f4c55f618226defe12",
+      "replacement": "| Carrier | declared closed edge triples and invertible local H; ABSTRACT_CARRIER_TRANSPORT_WITH_ER2B_V01 (historical contract key), ER03 Part B current reference; reimposed addition distinct; profile UNREGISTERED_CONDITIONAL_OR_ABSTRACT_NO_PROFILE_CREATED. |\n"
+    },
+    {
+      "line": 683,
+      "gate": "S2-03",
+      "before_sha256": "9f54f1aefce34ebdbabc997c739fb1d4b2f72ca5fe3c7f6d3ff9ce80e88acb12",
+      "replacement": "| Constraints | Passive H transports incidence, closure, action, readout, events and clock with map; sum H(z_e)=0 is transported raw closure, N_H=sum norm(H(z_e))². Reimposed sum z_e=0 changes model. C20 H_sigma=id+sigma h2+O(3), sigma∈[0,1], k=1−sigma, L_A h2=−q_G, conjugated isolated T with reimposed addition, new-chart N,S, per-step projection and six-step strobe. |\n"
+    },
+    {
+      "line": 685,
+      "gate": "S2-02",
+      "before_sha256": "e5975925b97f58c28e30919f2b09174f27ae0bcaa2dc3a5c6b26f45abc4837b1",
+      "replacement": "| Closure status | MODEL_DEFINITION_DISTINCTION_NO_PHYSICAL_CARRIER_SELECTION: C15A passive transport retains raw dynamics; C15B reimposed addition defines distinct model. R1 C19/C20 source and quartic response audited; distinct sign thresholds, no numeric radius. A.4 endpoint agreement cubic-order only; C16 selection OPEN. |\n"
+    },
+    {
+      "line": 688,
+      "gate": "S2-02",
+      "before_sha256": "684f9f2f95f61f5381f202fd81c2d41836da7714411262fe443f504545d39e33",
+      "replacement": "[ALG] **EXACT_CONDITIONAL.** ER03 Part B C15A/B distinguishes passive model transport from reimposed additive closure; passive conjugacy retains raw outward quartic response with transported readouts; C19/C20 concern a distinct conditional family and do not choose a physical carrier.\n"
+    },
+    {
+      "line": 689,
+      "gate": "S2-02",
+      "before_sha256": "9df68dc4c3b35c9881694d1eaffdc1b4659787e9837146de436ca5102a1e6eb1",
+      "replacement": "Formula/witness: `transported closure sum H(z_e)=0 need not equal newly imposed sum z_e=0`.\n\n[THM] **EXACT_CONDITIONAL (ER03 Part B C19 source scope).** With lambda=exp(i pi/3), L_A h=A h−h∘A is invertible on real quadratic chart jets: output eigenvalues lambda, conjugate(lambda) differ from degree-two lambda²,1,conjugate(lambda)². Arbitrary real six-parameter quadratic jets are possible at this order, not physical carrier classification.\n\n[ALG] **FINITE_ORDER (ER03 Part B C20, R1 checked).** For the declared reimposed-addition family, N_sigma=sum norm(z_e)², S_sigma=Im(z_1 conjugate(z_2)), k=1−sigma:\n```\nDelta4 N_sigma=(-1/2+2k²/3)N_sigma²+2S_sigma²\nDelta4 S_sigma=(2/3)(-1/2+k²)N_sigma S_sigma\n0 <= S_sigma² <= N_sigma²/12\n``\nThresholds sigma_out=1−sqrt(3)/2 and sigma_in=1−1/sqrt(2). Below sigma_out the quartic norm response is uniformly positive for nonzero states; between thresholds mixed (negative collinear, positive maximum-area); above sigma_in uniformly negative. Leading signed-area term amplifies when k²>1/2, attenuates when k²<1/2 for S_sigma≠0. At sigma_out collinear directions have zero quartic response; at sigma_in maximum-area directions have zero quartic response. Strict signs away from thresholds imply sufficiently small neighbourhood per fixed sigma for analytic local charts; no numeric radius, threshold-zero higher-order resolution, global basin or uniform-in-sigma bound.\n\n[DEF] **A.4 / C-2 naming guard (PI-confirmed).** Sigma=1 coincides at cubic order with the FMS/OFN transported coupling κ-family's closure-plane/centre-manifold cubic, not C15A passive transport of the raw outward model. No full-map identity, sigma=κ identification or raw→class-C transfer. A.4 historical formal-realization wording is read through current DYAD C∞ equivariant chart and OFN smooth class-C candidate; analytic and physical realization OPEN. Native κ=1 itself flat, no Q4 capacity.\n"
+    },
+    {
+      "line": 691,
+      "gate": "S2-03",
+      "before_sha256": "9f5cac686bb63c45800702fe2fc1e122ee13550df0c8d1fa2f06ec229efe2111",
+      "replacement": "**Domain / admissibility:** Invertible local H and fully transported domains for passive identity; C19/C20 local chart jet and analytic interpolation at fixed sigma with reimposed closure and new readout. No physical carrier or new RRF profile.\n"
+    },
+    {
+      "line": 697,
+      "gate": "S2-02",
+      "before_sha256": "f7af4408a7c70b297f3fb050df135d1fe96b3598782720625a2494acd2775577",
+      "replacement": "**Order / error:** exact conditional passive transport identity; finite-order cubic return/quartic response of distinct C20 family. C19 homological freedom at quadratic order only; higher chart jets can affect higher return orders. Exact source coefficients and thresholds at declared scope, no certified radius. General μ22/ν22/χ(q) check remains in R1 evidence, not an additional import.\n"
+    },
+    {
+      "line": 701,
+      "gate": "S2-02",
+      "before_sha256": "c47671cf14e24994a213f32b1827cd839b296b853b318cc38f4b910814470bc9",
+      "replacement": "**Evidence:** ER-2B v0.2 text and ZIP recovered/hash-checked; selected members inspected, no archived script executed. ER03 Part B reviewed blocks line-identical. R1 exact algebra, independent 80-digit recurrence, PI rerun reported; [CARRIER preparer](../records/rer/RER_R1_CARRIER_PREPARER_20261126.md), [R1 review](../records/rer/RER_R1_ER2B_RECORDS_REVIEW_20261126.md) §§3,6,7 and evidence/rer/r1 manifests. Historical unavailable-at-adoption receipt preserved at rer-v0.2; no owner proof re-audit or original package replay inferred.\n"
+    },
+    {
+      "line": 708,
+      "gate": "S2-02",
+      "before_sha256": "a6e24774702e6a91eba5e7cd7ec69608c524d14fb7087c420a7af23adc512653",
+      "replacement": "Import/reference: [ER03: Part B C15A/B,C19,C20,C16](https://github.com/MustafaAksu/rtg-corpus/blob/er2b-v0.3/noncanonical/RTG_ER2B_CONSOLIDATED_STUDY.md#L583-L683); lines 583–683; local ER-2B keys, noncanonical reference; SHA-256 `80669c69ada042230c36883f5f1de7a0738e637793a4d1cf4b590990da57a134`.\nImport/reference: [ER03: Part A.4 cubic comparison (C-2 reading)](https://github.com/MustafaAksu/rtg-corpus/blob/er2b-v0.3/noncanonical/RTG_ER2B_CONSOLIDATED_STUDY.md#L74-L99); lines 74–99; local ER-2B keys, noncanonical reference; SHA-256 `80669c69ada042230c36883f5f1de7a0738e637793a4d1cf4b590990da57a134`.\nImport/reference: [RRF09: §0.3 passive-transport rule](https://github.com/MustafaAksu/rtg-corpus/blob/rrf-v0.9/dsn/RTG_RRF_REPRESENTATION_REGISTRY.md#L72-L79); lines 72–79; local RRF-DEF-PASSIVE-TRANSPORT; SHA-256 `28c9c101c715b402b5ed60eeab8bfa2c7e5e637fef3cd2b00961dfa60553075d`.\n**Current receiving receipt:** #419 ACCEPT SCOPED 7212583496, #416 §7 reconciled; PI confirms ER03 Part B/A.4 and candidate inclusion, C-1/C-2/C-3 applied. Historical missing-source receipt at rer-v0.2 retained; no source-unverified exclusion for this scope.\n"
+    },
+    {
+      "line": 709,
+      "gate": "S2-02",
+      "before_sha256": "292538af1e520722cd01cf36b80ce75079e3fdfbca30c2cb5458b4be836a1924",
+      "replacement": "**Resolved source task (R1):** C19/C20 scoped receiving verification complete, not owner adoption or global certification. [OPEN] Full analytic behavior on the two quartic-zero threshold directions.\n"
+    },
+    {
+      "line": 712,
+      "gate": "S2-03",
+      "before_sha256": "8ba67e7adbe4c183b3ddeb53187a5e8825fab557c1cff8ee582139620adfe082",
+      "replacement": "**Next test:** Separately justify physical carrier/model choice or a new scoped higher-order comparison; no campaign authorized. Raw reference controls retained.\n"
+    },
+    {
+      "line": 718,
+      "gate": "S2-01",
+      "before_sha256": "6c1308ae0a207f8df87447f6554cd25df40d9de185436a84c5f1f37535646e60",
+      "replacement": "**Primary grade:** [ALG]. **Exactness:** `FINITE_ORDER`. **Task:** `GLOBAL_CERTIFICATE_PENDING`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 793,
+      "gate": "S2-01",
+      "before_sha256": "05ab126b46f08f8f74586c33e0835e5349f83ac53f91f7b6c92b2155ea752638",
+      "replacement": "**Primary grade:** [THM]. **Exactness:** `EXACT_CONDITIONAL`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none.\n"
+    },
+    {
+      "line": 823,
+      "gate": "S2-06",
+      "before_sha256": "b2e25f0c1ef1f17eeafb2488270b6f614c70e5d0bf1046119b626a26a58b2e98",
+      "replacement": "**Source custody:** recovered RRF coincidence response v0.2, SHA-256 `897bfad065aa20c995b471c09cab564d4c1b6ac610769ae5b3f0fa1eb401126d`; RRF admissibility review v0.1 also recovered; §7/S0. Identity not direct coincidence proof audit.\n"
+    },
+    {
+      "line": 824,
+      "gate": "S2-06",
+      "before_sha256": "c40198f448ccfb3f7cbdabd9126e2ae3faee9e26072f87a741e9e9d166a852b2",
+      "replacement": "**Source custody:** recovered COINC_CERT archive, present SHA-256 `ac9ddaf1b9b5e966684325693cf6bd53ae713ea25a42718d1e272da9352d7fea`; historical expected hash and producer/execution unverified.\n"
+    },
+    {
+      "line": 825,
+      "gate": "S2-06",
+      "before_sha256": "42e9cdab4c447299d9083ca86e9097ae2eabb9e389bee35b4ea4a37d460b5848",
+      "replacement": "**Source custody:** recovered ER-2B v0.2 text/archive, §7/R1 selected-member inspection. R1 scope C12/C15A/B/C19/C20, not coincidence-certificate replay or broader CND01 physical conclusion.\n"
+    },
+    {
+      "line": 830,
+      "gate": "S2-07",
+      "before_sha256": "6b29402c4054919745087a420a4b3fe3f2c2f292d955c72d3879ce0b9eb298c9",
+      "replacement": "**Current CND01 source:** RRF v0.9 §6.2 preserves complete transition-relevant state, actual node-exchange action, same full-update equivariance, encoding/action and clock/map intertwiners, actual admissible fixed-state witness, regularity/domain/clock, separate merge. General fixed-set implication is RER-native standard mathematics, not RRF theorem import. Historical Q1/Q6/Q7 receipt in rer-v0.2 §6 and original pins; byte custody ≠ proof execution or admissibility.\nImport/reference: [RRF09: §6.2 coincidence admissibility](https://github.com/MustafaAksu/rtg-corpus/blob/rrf-v0.9/dsn/RTG_RRF_REPRESENTATION_REGISTRY.md#L403-L426); lines 403–426; local RRF-CND-01; proposed interface; SHA-256 `28c9c101c715b402b5ed60eeab8bfa2c7e5e637fef3cd2b00961dfa60553075d`.\n"
+    },
+    {
+      "line": 831,
+      "gate": "S2-06",
+      "before_sha256": "f704071e9ebeb064dea556ab1f7b109f553ed8d1ca554c3355333a291944739b",
+      "replacement": "**Next test:** Supply complete state/action/encoding/physical clock and genuine admissible witness; authenticate original producer and inspect/replay specific coincidence proof if importing its polynomial/numerical witness.\n"
+    },
+    {
+      "line": 837,
+      "gate": "S2-01",
+      "before_sha256": "cf0ec2de9591c45c4bb30c0181f0e9116573c4a3b0c0a8b80669cecb0de1ce1e",
+      "replacement": "**Primary grade:** [THM] (owner import) with an [ALG] transport step. **Exactness:** `EXACT_LOCAL`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / owner theorems adopted in Genesis v2.8.6 (primitive clock) and v2.8.7 (six-step clock).\n"
+    },
+    {
+      "line": 867,
+      "gate": "S2-07",
+      "before_sha256": "7e1166a0f39c82ccb571e7b61d3213f631568e687908e0a6fdc6c7c3185a6bf1",
+      "replacement": "**Review receipt:** RER editor ACCEPT SCOPED (17 Oct) with the primitive-clock boundary; six-step extension recorded 18 Oct after Genesis v2.8.7 adoption. r4.14: the owner theorems carry their Genesis adoption; the Phase B-01 receiving review (19 Oct 2026, SHA-256 `15b5c0cbbeb443fc…`) assessed relevance only (CONTEXT_ONLY) — the RER-native E-conjugacy transport step (E∘N = F_1∘E, E∘N^6 = F_1^6∘E; `TRIAD_EC_PY`, `TRIAD_SB_PY`) has no independent receiver receipt by a reviewer other than its author and is carried into the Phase B batch review; this record is not presented as independently reviewed. r4.14-L1: batch receiving review (21 Oct 2026, SHA-256 `bd80f89de36cc5f7df744a23dbdbd122bf783df8de53d104f941504dc36b07fd`): E-conjugacy transport step **ACCEPT SCOPED [ALG]** — independent exact proof with the scalar incidence matrix E_0 (3×2), its left inverse P_0, the block maps Ē = E_0⊗I_2: R^4 → C_raw and P̄ = P_0⊗I_2 (P̄Ē = I_4, ĒP̄ = Π_C), giving ĒN = F_raw Ē and ĒN^6 = F_raw^6 Ē, and the Genesis W-frame encoding E_W = (I_3⊗L)Ē; local submersive factors and C^r regularity transport in both directions; the two clocks stay separate; independent exact cubic corroboration (rational Jacobian algebra of dimension 16, control 8). Owner certificates not rerun by the receiver; no physical carrier, exchange or global factor statement added.\n**Current owner check (S1):** gen-v2.10 §6.3a/a.1, SG-15/16 retains named no-go declaration lines from v2.8.7. Preserve historical proof pins and E-conjugacy receipt. §6.3c full transported theorem is a distinct real C³ R6 result under H-JET/H-μ, gamma not 0 or 2, local submersion d=1,2,3 and H_spec for six-step; primitive ALG uses H_prim separately. [S1](../records/rer/RER_S1_SOURCE_INTERFACE_MATRIX_20261126.md); [R2](../records/rer/RER_R2_FLAT_SECTOR_RELEVANCE_20261127.md).\n"
+    },
+    {
+      "line": 883,
+      "gate": "S2-01",
+      "before_sha256": "bc20a378b1e359a18170faefedae86ca811646b6cf48697df2ed86b9bf8a6175",
+      "replacement": "**Primary grade:** [THM] (owner grade). **Exactness:** `FORMAL_ONLY`. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / owner theorems adopted in Dyadic v6.4.12 (released as v6.4.12.1; retained unchanged in adopted v6.4.13).\n"
+    },
+    {
+      "line": 908,
+      "gate": "S2-06",
+      "before_sha256": "1201aed216599b9d7c1984daa570f1c31add35205f12ac4a714246038a4956dd",
+      "replacement": "**Evidence:** owner theorem SOURCE-READ (project copy); owner-reported certificates `dyad_open19_kernel_check.py` (`1cb40446…291e`) and `dyad_open19_R0_identity_cert.py` (`c8c14442…cf8`), not rerun here; independent polar-coordinate proof of the kernel lemma in the G2 consolidated note v0.4 §2a, SOURCE-READ. r4.7 source-access boundary: that SOURCE-READ receipt is historical (r4 build). The note's bytes are not held by the RER preparer or receiver (G2NOTE04: no hash printed, UNAUTHENTICATED_NO_HASH; G2 §5b carrier identification pending), so it is not a current byte-access claim. The Dyadic owner records this proof as a citation candidate, not an import (DYAD v6.4.12 adoption interface note); the record does not rest on it. RRF v0.8.2 §2.4b records the same import at RRF working-standard scope. r4.9: the DYAD-THM-SMOOTH-EMBEDDING statement, its scope labels and recorded distinctions are SOURCE-READ from the byte-verified v6.4.18 (DYAD6418) and imported at owner grade (receiving decision D-C); the owner's seven SESSION proof records (DYAD-ART-OPEN20-BINF-RECORDS) and checks (DYAD-ART-OPEN20-BINF-CHECKS) are owner-reported, not read or rerun here, and the import is not an independent proof certification.\n**Current access:** G2NOTE04 recovered filename only, historical expected hash absent; old SOURCE-READ receipt does not authenticate these bytes or G2 §5b carrier. DYAD v6.4.13/v6.4.18 recovered and hashed at S1; current owner named statements checked, proof packages not rerun.\n"
+    },
+    {
+      "line": 918,
+      "gate": "S2-07",
+      "before_sha256": "cc8bb8b4645f044c22d1d37c280744fc0a4a87fb1ee5af307515fa82c85b305f",
+      "replacement": "[THM] `[import: RTG_DYADIC_OSCILLATOR_DSN_v6.4.13 §6.17 | RID: DYAD-CAND-FLAT-CENTRALIZER, DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES]` (r4.1, erratum E1) OPEN 20 B-∞ flat uniqueness is CLOSED at the C^∞ scope for existing objects: Lemma F [THM]; F1–F3 [THM — conditional] on Lemma F and on existence. An existing C^∞ local involution R with R(0) = 0, RF = FR in the sense of the owner's §6.15 domain convention, and DR(0) = −I commutes with T near 0 and is unique (F1, F2; r4.7 carries these owner hypotheses). Lemma F itself is stated on a forward-invariant ball B_r ⊂ {Q ≤ 1/400} under a flat-contact hypothesis. F1–F3 themselves assert no existence (owner grades unchanged in v6.4.18); since Dyadic v6.4.18 the existence of the objects they concern — the roots K_m, J and R — is supplied at owner level by DYAD-THM-SMOOTH-EMBEDDING E1–E4 (owner §6.17 recorded distinction (iv); line above), so F1–F3 apply to them (r4.9; r4.1–r4.8: \"No existence is asserted\"). The RID word CAND is an identifier, not a status. r4's line \"[OPEN] OPEN 20 B-∞: C^∞ flat uniqueness\" is superseded. Not transferred to the triad: Lemma F uses the isolated-dyad contraction DYAD-THM-PRIM-CTR; G6 is OPEN and no triad contraction theorem exists.\n**Current DYAD interface (S1):** dyad-v6.4.24 §6.9 DYAD-ALG-KP-FRAME-SCALE, W_p=i cot(pi/p) Z, μ_p^Z=cot²(pi/p) μ_p^W_p (same scale for ν3), p=6 W=i sqrt(3) Z and μ6^Z=3 μ6^W; declare frame. §6.17 DYAD-THM-SMOOTH-EQUIVARIANT-CHART supplies real C∞ local Phi=(1/6)sum A^-k J^k, Phi(0)=0, D Phi(0)=I, Phi J=A Phi, Phi T Phi^-1 commuting with A. Qualitative radius; no analytic convergence, finite-chart bounds, exact finite S_h, triadic realization or physical exchange. B-an/B-6 OPEN; historical proof pins remain.\n"
+    },
+    {
+      "line": 927,
+      "gate": "S2-01",
+      "before_sha256": "386c5db83c438dd2d293d40431a72d2709e89df405732e27254f2d11d5927570",
+      "replacement": "**Primary grade:** [THM] for (i); [ALG] for (ii). **Exactness:** `FORMAL_ONLY` for (i); `FINITE_ORDER` for (ii). **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none (Triadic co-owner result; not owner-adopted; the preparer is not its reviewer).\n"
+    },
+    {
+      "line": 971,
+      "gate": "S2-01",
+      "before_sha256": "ffba67e895a0e17ee80f819b391d9bdcad3d1f9d899d68cd65eab9ffac924806",
+      "replacement": "**Primary grade:** [ALG]. **Exactness:** `FORMAL_ONLY` with exact jets through degree 5. **Task:** `SOURCE_SCOPED_RESULT_RECORDED`. **Registry/owner adoption:** REVIEWED_SCOPED (v0.2 adopted scoped payload; v0.3 exact-candidate review/adoption pending) / none (Triadic co-owner result; not owner-adopted; the preparer is not its reviewer).\n"
+    },
+    {
+      "line": 985,
+      "gate": "S2-07",
+      "before_sha256": "8e3f216c5817167091ec0215017786796b25e81c42d3be34416fdc6964ee6690",
+      "replacement": "[ALG] **(d) Remainder-order bookkeeping under a stated child contract.** Child contract used here: the child functional is the graph value itself — a birth places the state on c=C(s) over the current parent inside the conditional modal model; its remainder order p is the leading degree of C(s)-kappa Qs J_Q s. Under this contract the S^-invariant completion has p=4 (C_4 != 0 for kappa~ != 0) and every formal age sheet has p ≥ 5 (C_4 ≡ 0). So, under this contract, S^-compatibility of the birth graph and the Genesis fifth-order branch (OPEN 5/2B, GCL-06) are mutually exclusive. [OPEN] Which child functional, if any, is physical; whether birth is a graph initialization at all; whether either graph is the post-birth law; selection of the p=4 or p=5 branch. An S^-compatible graph existing does not select p=4, and the age family does not select p=5. Adopted Triadic v1.6.1 (§6.1, §6.15, §6.17.2, §7.2, CN-02) states the complete-child remainder and the full-child phase/ratio estimates conditionally on Genesis GCL-06 and the selected child functional. It does not adopt the RER formal-involution graph contract of this record or select the physical p=4 / p≥5 branch. The r4–r4.4 reference to Triadic v1.6.1 DRAFT r1 at this point is historical.\n**Current child-contract check (S1):** GEN v2.10 GCL-06, TRIAD v1.7 §§6.1,6.15,7.2 retain conditional fifth-order remainder of complete selected child functional preserving cubic leading term and inheriting order. TRIAD v1.7 §7.2 L819 names this RER graph as reference-only noncanonical formal instance (also v1.6.1 L814); no graph-contract adoption or physical branch. p=4 even completion and p≥5 formal-age construction remain distinct.\n"
+    },
+    {
+      "line": 1012,
+      "gate": "S2-08",
+      "before_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "replacement": "\n**Reviewed SESSION comparison context (not a further adopted record).** [R2 matrix](../records/rer/RER_R2_FLAT_SECTOR_RELEVANCE_20261127.md), #421/#423 integrated, corrected-head ACCEPT SCOPED 7279385448, tests only native flat κ=1. Polynomial C1 exact common U(1) quotient and scalar Q update on d=0; C2 smooth C6 symmetry does not establish U(1), exact full signed-Gram closure or observability. Raw witnesses valid at original scope and not transferable; Q4-capable κ≠1 untested.\n\n**Age-pair contribution (reviewed SESSION).** Alfonso Gomez (Dot), originator of the two proposed proofs (PI-relayed proposal, 29 November 2026); [source receipt](../records/rer/RER_R2_AGE_PAIR_SOURCE_RECEIPT_20261130.md) identifies conversation capture, not authenticated upstream original. [Proof review](../records/rer/RER_R2_AGE_PAIR_PROOF_REVIEW_20261130.md), [independent verdict](../records/rer/RER_R2_AGE_PAIR_REVIEWER_VERDICT_PR429_20261130.md), #429/#431 merged, ACCEPT SCOPED 7275355224; native full-C1 reviewer numeric EV-RUN separate from preparer exact algebra. In native flat κ=1 C1/C2 only, exact trial B(z)=ibQz, Q=norm(z)², fixed real b≠0, fixed finite nonnegative integer ages n≠m, F=G^6, small common domain: C¹ origin-containing embedded threefold obstruction and parent-only z/Q successor nonclosure. C1 polynomial and C2 C∞ supply derivative Taylor regularity, general C³ insufficient for remainder. Graph degree five, parent degree nine, norm degree ten; Delta Q^+=−14(n−m)b²Q^5/9+O(norm(z)^12). No κ≠1, abstract factor, singular set, arbitrary trial, uniform age, physical dimension or unmatched raw/native numerical ratio. No new adopted key or scope transfer.\n"
+    },
+    {
+      "line": 1015,
+      "gate": "S2-06",
+      "before_sha256": "08d418cdc6cf146088d13036b4e482e927cc591a0ea1d8a722ffe60ebb74700e",
+      "replacement": "[DEF] Source grade at stated scope. Identity ≠ execution ≠ independent derivation ≠ certificate acceptance ≠ owner adoption. Historical evidence paragraphs and package-relative proof locators describe dated snapshots, not current absence or fresh execution. [S0 custody](../records/rer/RER_S0_SOURCE_CUSTODY_20261126.md) and [archive locators](../evidence/rer/s0/custody_manifest.json), [S1](../records/rer/RER_S1_SOURCE_INTERFACE_MATRIX_20261126.md), R1/R2 and S2 records give current access and limits. Old package paths need archive-member resolution; not every original exists in inspected scope. Native Phase A successor rebuild and semantic mapping pending; no unchanged campaign rerun.\n"
+    },
+    {
+      "line": 1033,
+      "gate": "S2-06",
+      "before_sha256": "a76c96c466bf92752d24e41729e71f6707a59acc91976da923dea21d5802f889",
+      "replacement": "| `HARM` | 0.1; NONCANONICAL_SOURCE | [TRIAD_RECEIVING_REVIEW_AND_HARMONICS.md](../upload/corpus-originals-20261123/TRIAD_RECEIVING_REVIEW_AND_HARMONICS.md); `7a888515c95c53c35e37eea348dacc3c1ecb44aa545e3c0f860207494e832acd` | Recovered and hash-checked in S0; S1 targeted read, no producer replay.\n"
+    },
+    {
+      "line": 1040,
+      "gate": "S2-06",
+      "before_sha256": "f15d558c262293ee7557256212a24f8827ddb2e3586975ba35088ed0064ee1e0",
+      "replacement": "| `ERREVIEW` | 2026-10-10; NONCANONICAL_SOURCE | [TRIADIC_ER2B_RECEIVING_DECISION.md](sources/upstream/ER2B_TRIADIC_RECEIVING_NOTE_20261010/notes/TRIADIC_ER2B_RECEIVING_DECISION.md); `f72ca2a0867da0237fd72d9fc7ff7346ed1c297975173e0637887e44e7948d76` | Original not found in inspected intake scope; historical expected hash retained.\n"
+    },
+    {
+      "line": 1041,
+      "gate": "S2-06",
+      "before_sha256": "97c865bacef946e592c0ab61dc676ffbe25fd1ad7913d80903358274bee9c1f9",
+      "replacement": "| `ERADD` | 2026-10-10; NONCANONICAL_SOURCE | [RER_T03_PROPOSED_ADDENDUM.md](sources/upstream/ER2B_TRIADIC_RECEIVING_NOTE_20261010/notes/RER_T03_PROPOSED_ADDENDUM.md); `73245cb33ccfc38e871d6c44074bc7cae82669e67222106671b27021550241f7` | Original not found in inspected intake scope; historical expected hash retained.\n"
+    },
+    {
+      "line": 1045,
+      "gate": "S2-06",
+      "before_sha256": "dc6e350caf15ae36b8e23cddeaaefa7ce316c0b264c8a2d9b086b40583cd0448",
+      "replacement": "| `RANKDATA` | C05; NONCANONICAL_SOURCE | [EXACT_RANK_CERTIFICATE.json](../upload/corpus-originals-20261123/EXACT_RANK_CERTIFICATE.json); `3daa611c7002cb862445baf89964678f0cfd3e7affbe1c92d67b64708ac5ac33` | Recovered and hash-checked in S0; S1 targeted read, no producer replay.\n"
+    },
+    {
+      "line": 1046,
+      "gate": "S2-06",
+      "before_sha256": "68e6cd14a4d98ab57e580f55226b958bcdbe58b42528b660566ecf2dc63ece5f",
+      "replacement": "| `ANGLE_DATA` | C04; NONCANONICAL_SOURCE | [COMMON_ANGLE_JET.json](../upload/corpus-originals-20261123/COMMON_ANGLE_JET.json); `8b558388adb2cc40f5766c9dd65affce891342a44c7642fc84d92c2def853483` | Recovered and hash-checked in S0; S1 targeted read, no producer replay.\n"
+    },
+    {
+      "line": 1048,
+      "gate": "S2-06",
+      "before_sha256": "87bcc484b6acdd1e7ebace959279d10b263d90c6fcb937ad87ea1dcc2baeff50",
+      "replacement": "| `C10` | 2026-10-09; NONCANONICAL_SOURCE | [F3_REGULAR_REACHABLE_NO_GO.md](sources/upstream/TRIAD_F3_REGULAR_REACHABLE_FACTOR_OBSTRUCTION_20261009/notes/F3_REGULAR_REACHABLE_NO_GO.md); `6799794aebf6cb3a9dcf25f58a282324f73d7d0c22888244ecaf02f0aee13de5` | Original not found in inspected intake scope; historical expected hash retained.\n"
+    },
+    {
+      "line": 1070,
+      "gate": "S2-06",
+      "before_sha256": "aaea6287b1284643278fb9bf2e816b68d8ddc66a00d1dc959522fad5cc3806f2",
+      "replacement": "| `ER02` | historical v0.2 noncanonical body/evidence recovered | [study](../upload/corpus-originals-20261123/RTG_ER2B_CONSOLIDATED_STUDY_v0_2.md), `ea26d3d1a4853ac88d1938dcb66c76eda4d55980ebf6f4d61091b97d67b2bb5e`; [archive](../upload/corpus-originals-20261123/RTG_ER2B_CONSOLIDATED_v0_2.zip), `8c6352906143653a1736848e289da9765876927e3d2f089389c3a29326a048ee`; S0/R1 byte/selected-member checks, not archived execution |\n"
+    },
+    {
+      "line": 1071,
+      "gate": "S2-06",
+      "before_sha256": "40df4e3d7bd2b17c5b9e476c67a356ff9e3faf87e031caec23111fb2d0cad35f",
+      "replacement": "| `COINC_RESPONSE` | recovered RRF response v0.2 | [source](../upload/corpus-originals-20261123/RTG_RRF_RESPONSE_TO_OFN_COINCIDENCE_v0_2.md), `897bfad065aa20c995b471c09cab564d4c1b6ac610769ae5b3f0fa1eb401126d`; identity verified, not coincidence proof audit |\n"
+    },
+    {
+      "line": 1072,
+      "gate": "S2-06",
+      "before_sha256": "080ac55ab764d16151f533b4b063510050ea75c6445c8d0a491c0f43b6912e8f",
+      "replacement": "| `COINC_CERT` | recovered name, present digest only | [archive](../upload/corpus-originals-20261123/ER2B_COINCIDENCE_SIXSTEP_AUDIT_v0_1.zip), `ac9ddaf1b9b5e966684325693cf6bd53ae713ea25a42718d1e272da9352d7fea`; historical expected hash/producer/replay unverified |\n"
+    },
+    {
+      "line": 1073,
+      "gate": "S2-06",
+      "before_sha256": "92d7dee67d82e0ed6d344831ba2ea21fac88438a8e340f51ebcfc88d06dcdd66",
+      "replacement": "| `COINC_REVIEW` | recovered RRF admissibility review v0.1 | [source](../upload/corpus-originals-20261123/RTG_RRF_COINCIDENCE_ADMISSIBILITY_REVIEW_v0_1.md), `ef89db5c9aa6544c286cdc62b3841f4c7787ac90bf6512594865af122d472a53`; identity verified, no promotion |\n"
+    },
+    {
+      "line": 1074,
+      "gate": "S2-06",
+      "before_sha256": "c6306bb2d3dee75e642c21577bb76102498cbf6a0955003573805f9231e838b3",
+      "replacement": "| `RRF08_ADOPTED` | historical v0.8 standard, separate historical authorization/QA limits retained | [recovered source](../upload/corpus-originals-20261123/RTG_RRF_REPRESENTATION_REGISTRY_v0_8.md), `c4ec1f10da0cdf3b95a84b3013909e04db49212e0119b858c170e5fd8f42b44a`; S0 verified bytes, S1 twelve exact pinned occurrences located |\n"
+    },
+    {
+      "line": 1075,
+      "gate": "S2-07",
+      "before_sha256": "4a4cb460c827dbd7c5b0a64c7f8a4586e2291097721912f01bc359b6b12dbd4f",
+      "replacement": "| `RRF084` | 0.8.4 adopted working standard (20 Oct 2026); ADOPTED_PER_ADOPTION_RECORD; historical r4.14 reference of G7–G10, RER-RRF-CND01 and RER-ER2B-CARRIER (r4.14); bytes held and byte-verified (Phase A r19) | [RTG_RRF_REPRESENTATION_REGISTRY_v0_8_4.md](sources/current/RTG_RRF_REPRESENTATION_REGISTRY_v0_8_4.md); `2fb0a0fe9d998be91618cb731e2dee7301952ffdbe374f4889dd5e61c5cbafce` |\n| `RRF09` | current adopted working standard | [rrf-v0.9](https://github.com/MustafaAksu/rtg-corpus/blob/rrf-v0.9/dsn/RTG_RRF_REPRESENTATION_REGISTRY.md), `28c9c101c715b402b5ed60eeab8bfa2c7e5e637fef3cd2b00961dfa60553075d`; S2 tag/release/digest/targeted interface checks |\n| `ER03` | PI-confirmed noncanonical Part B reference, NOT OWNER-ADOPTED | [er2b-v0.3](https://github.com/MustafaAksu/rtg-corpus/blob/er2b-v0.3/noncanonical/RTG_ER2B_CONSOLIDATED_STUDY.md), `80669c69ada042230c36883f5f1de7a0738e637793a4d1cf4b590990da57a134`; R1 source comparison, A.4 C-2 reading |\n| `RRF_CLOSURE_PROPOSAL` | recovered NON-NORMATIVE v0.1 | [proposal](../records/rrf/RTG_RRF_RER_DYNAMICAL_CLOSURE_PROPOSAL_v0_1.md), `65186f393985ed502512c875601891cec999830abc2cc7db2fe01dd94f554e86`; S0/S1/S2 custody/read checks; terminology OPEN |\n"
+    },
+    {
+      "line": 1084,
+      "gate": "S2-06",
+      "before_sha256": "76a5d90313015ca733cdba7dc30234cb0e743481e9ef674e3fcf8011c9bed789",
+      "replacement": "| `R3_REQUEST` | 14 Oct 2026 current user communication; USER_REPORTED_NOT_ENGINE_RECEIPT | [R3_REQUEST_AND_STATUS_RECEIPT.md](sources/current/R3_REQUEST_AND_STATUS_RECEIPT.md); `472f5a38cb52c10f20194c1a1e2b8faceb08e381285129b5d83e66f4f779aaa8` | Original not found in inspected intake scope; historical expected hash retained.\n"
+    },
+    {
+      "line": 1121,
+      "gate": "S2-06",
+      "before_sha256": "32c19b0f52e5879247a7506924a76bf801b6f9b60e07d8caed361b115284eba5",
+      "replacement": "| `RRF083` | RRF v0.8.3 ADOPTED working standard 19 Oct (§2.4c correction; G2 v0.4 noncanonical note) | `b393657e75e78ce46aea8920f4e5c25480e523caaa105589920a34ee55d4a187` | OWNER-REPORTED (adoption record `claude/RTG_RRF_REPRESENTATION_REGISTRY_v0_8_3_ADOPTION_RECORD.md`); §3.1 SOURCE-READ (identical to v0.8.2); historical governing pin from r4.4; recovered bytes hashed in S1 |\n"
+    },
+    {
+      "line": 1122,
+      "gate": "S2-07",
+      "before_sha256": "f0fdea9ed4912319cb296915dff9f783b9045765d2b742ceed43eb45ee256c6a",
+      "replacement": "| `RRF084` | RRF v0.8.4 ADOPTED working standard 20 Oct (DYAD v6.4.18 C∞ existence recorded; RECOG RF-1 W3 owner alignment in §6.3; OFN v0.10 class-C contract §6.2a; Genesis v2.8.9 Q6 pin) | `2fb0a0fe9d998be91618cb731e2dee7301952ffdbe374f4889dd5e61c5cbafce` | BYTE-VERIFIED (Phase A r19; hash equal to the adoption record and to the receiving co-owner's identity receipt); §§0.2, 0.3, 4.2a, 6.2, 6.3, 6.4, 8.1, 10.1 SOURCE-READ (gap-reference audit); historical governing pin from r4.14; v0.8.3 → v0.8.4: 9 blocks identical, 11 changed, 2 new (OWNER_SECTION_CHECK_r1) |\n"
+    },
+    {
+      "line": 1123,
+      "gate": "S2-06",
+      "before_sha256": "1daf933d75c7747ab15a80da755b2645af312dda4b8d52133b9b03913039878e",
+      "replacement": "| `G2NOTE04` | noncanonical G2 note v0.4 | no historical expected hash | historical SOURCE-READ receipt; [recovered filename](../upload/corpus-originals-20261123/DYAD_RRF_OFN_G2_CONSOLIDATED_NOTE_v0_4.md) only; G2 §5b carrier identity OPEN |\n"
+    },
+    {
+      "line": 1124,
+      "gate": "S2-07",
+      "before_sha256": "4f6fc7750c0d82d8a611f2ca72792e56dcc0fcd73fb2a927d05206c968ef9e3d",
+      "replacement": "| `GIIL019` | Genesis Identification & Inheritance Ledger v0.19 DRAFT, as pinned by queue v0.4 §0; noncanonical working draft with GEN v2.8.4 baseline | `f6320914190b434332058b69fe0974ce584d1a8167ae40e2650091be5bdbe2f8` | [recovered bytes](../upload/corpus-originals-20261123/RTG_GENESIS_IDENTIFICATION_INHERITANCE_LEDGER_v0_19_DRAFT.md) match full queue digest; editorial correction of old …0be8 suffix, GEN owner disposition OPEN; not imported |\n"
+    },
+    {
+      "line": 1135,
+      "gate": "S2-07",
+      "before_sha256": "5cf9bdab5a0f64e9f323eac15a957d50a227e0f7237590e7bed28061d6095e5a",
+      "replacement": "| `TRIAD_RCPT` / `TRIAD_R4CAND` / `TRIAD_ADD1` / `TRIAD_ADD2` | Triadic receipt 17 Oct / r4 candidate note / addendum 1 / addendum 2 | `90a171d7…2242` / `80b4e20e…238b` / `f1a0dfad…21a6` / (see package manifest) | review-trail notes; SOURCE-READ |\n| `GEN210` | current checked gen-v2.10 | `63c3b020d9c63a43a2e5e9a43c411fad2d07dfcab33995bd928683435bb13d62` | [tagged source](https://github.com/MustafaAksu/rtg-corpus/blob/gen-v2.10/dsn/RTG_GENESIS_GEOMETRY_DSN.md); §§6.3a/a.1/c, SG-15/16, GCL-06; S1/R1/R2 targeted reading, historical proof pins remain |\n| `DYAD6424` | current checked dyad-v6.4.24 | `10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16` | [tagged source](https://github.com/MustafaAksu/rtg-corpus/blob/dyad-v6.4.24/dsn/RTG_DYADIC_OSCILLATOR_DSN.md); §§6.9,6.15–6.17, OPEN 20; S1/R1/R2 targeted reading, historical proof pins remain |\n| `TRIAD17` | current checked triad-v1.7 | `506f3403628ca01d5a904f885df055d9bfbdf1ef5e474e24e83d4797c122e64a` | [tagged source](https://github.com/MustafaAksu/rtg-corpus/blob/triad-v1.7/dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md); §§6.1,6.4,6.15,6.18,7.2; S1/R1/R2 targeted reading, historical proof pins remain |\n| `RECOG0327` | current checked recog-v0.3.27 | `19556f913f51b98599faa6ad88c363dda0a278345677f3bd69f3b892d810e1f1` | [tagged source](https://github.com/MustafaAksu/rtg-corpus/blob/recog-v0.3.27/dsn/RTG_RELATIONAL_RECOGNITION_DSN.md); §§6.6a,6.16g; owner W1–W5; S1/R1/R2 targeted reading, historical proof pins remain |\n| `OFN013` | current checked ofn-v0.13 | `4a2d266bf89cd2130e901b7543bacbaf7fa3e844c60e355a2e3c23ef4f075a49` | [tagged source](https://github.com/MustafaAksu/rtg-corpus/blob/ofn-v0.13/dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md); §§5.5.2–5.5.5; S1/R1/R2 targeted reading, historical proof pins remain |\n| `STAGE2_TM_REVIEW` | reported independent lemma review 19 Oct; missing original | expected digest unavailable | RECEIVER-REPORTED only; per-stage 0≤a≤1 guard, no regional certificate |\n"
+    },
+    {
+      "line": 1137,
+      "gate": "S2-07",
+      "before_sha256": "3b06b8c4c5094c7db5f72ff559dcb3ac0350e523482788accf1bb1f75c60dea2",
+      "replacement": "Superseded as governing pins, kept as history: `GEN` (v2.8.5) by `GEN287`; `RRF08_ADOPTED` (v0.8) by `RRF082`, itself by `RRF083` (r4.4) and `RRF083` by `RRF084` (r4.14; the historical v0.8 / v0.8.2 / v0.8.3 line pins are kept as references); `DYAD` (v6.4.10 archived pin) by `DYAD6412_1` (r4), itself superseded by `DYAD6413` (r4.1); `OFN` (v0.8) by `OFN9`. Retained unchanged: `RECOG` v0.3.20 (frozen 19 Oct 2026, G1 record; r4.11, was: freeze candidate, no later release assumed — Dyadic v6.4.12.1 cites v0.3.20; later releases v0.3.21 and v0.3.22, see the RER-G9 overlay), `POLY`, `SERIES2`, `FORMALSCRIPT`, all Stage-2 sources. Custody: the primitive map has one definition, `DYAD-DEF-PRIMITIVE-MAP`, with `GEN-DEF-PRIMITIVE-MAP` as its recognized alias (Genesis v2.8.6 §1); RER cites it as one object.\nCurrent working standard RRF09 supersedes RRF084; new owner reference rows supplement, not replace, exact historical proof pins.\n"
+    },
+    {
+      "line": 1139,
+      "gate": "S2-06",
+      "before_sha256": "17030426f0aec4739bfa730b469297915750b9c21f438b960e5270897aa38f71",
+      "replacement": "**Current custody/disposition:** S0/S1/R1 resolve ER-2B v0.2 text/archive, RRF v0.8, HARM, ANGLE_DATA, RANKDATA and closure-proposal byte conditions; R1 scoped CARRIER/T6D receiving verification accepted. Historical 21 Oct NOT_FOUND_IN_SEARCHED_SNAPSHOT remains in rer-v0.2 §7; no inference of loss or proof failure. RRF coincidence response/review bytes verified; COINC_CERT present digest only, historical expected hash and producer/execution unverified. G2NOTE04 name-only; GIIL019 quotation corrected, GEN status deferred; STAGE2_TM_LEMMA_REVIEW_20261019.md missing RECEIVER-REPORTED. S2REPLAY historical manifest self-entry discrepancy, missing C10/ERADD/ERREVIEW, original SERIES2 archive identity, twelve-basis and exact-kernel replay limits retained. [OPEN] Specific coincidence producer authentication, G2 §5b carrier identity and all physical bridges remain unresolved. No full ZIP re-search/replay. [S0](../records/rer/RER_S0_SOURCE_CUSTODY_20261126.md); [S1](../records/rer/RER_S1_SOURCE_INTERFACE_MATRIX_20261126.md); [R1](../records/rer/RER_R1_ER2B_RECORDS_REVIEW_20261126.md).\n"
+    },
+    {
+      "line": 1141,
+      "gate": "S2-07",
+      "before_sha256": "e899f5ea2e49f6dedd92407ae9d716c793c0078d9def18dd8e4005ab2a853454",
+      "replacement": "[DEF] Historical TRIAD v1.6/v1.6.1 pins preserved; governing v1.7 retains relevant ledger/conditional child contract. Historical RRF v0.7/integration draft/v0.8/v0.8.2/v0.8.3/v0.8.4 identities remain distinct. Current RRF v0.9 working-standard adoption is not RER scientific adoption.\n"
+    },
+    {
+      "line": 1146,
+      "gate": "S2-09",
+      "before_sha256": "e10624ec86bb187250d0d5264919343b39505d16248578d243333ea0d98bf8c5",
+      "replacement": "| P0 | RER/RRF | v0.9 IF33 scoped notice reviewed at S2 prep; candidate reference use only. Terminology question filed on review branch; no normative profile or automatic adopted use. |\n"
+    },
+    {
+      "line": 1147,
+      "gate": "S2-01",
+      "before_sha256": "8352b20f16ba29c52e5d4e65fc26cb0316512ffadc675517c38e994116f8d407",
+      "replacement": "| P0 | RER co-owners + PI | Stage-1 exact content review, then layout-only/machine semantic gates and separate PI adoption/publication. R1/R2/age-pair records integrated; no new claim adoption inferred. |\n"
+    },
+    {
+      "line": 1150,
+      "gate": "S2-02",
+      "before_sha256": "ea31a2c82077f9bd01cc1c8a1601977dca675361157c0200f7b352c4c4996f0f",
+      "replacement": "| P1 | ER-2B / Genesis | R1 scoped source verification complete; retain threshold-zero higher-order OPENs and C16 physical selection. |\n"
+    },
+    {
+      "line": 1152,
+      "gate": "S2-07",
+      "before_sha256": "deb7164dd2339361fb551f75e8bfe2c7e460e03f99c07bb1c1395e0c1d405950",
+      "replacement": "| P0 (owner) | Triadic owners | D3 closed at owner grade in v1.6.1, retained in v1.7. Preserve complete-child/remainder hypotheses and historical pins; no physical branch selection. |\n"
+    },
+    {
+      "line": 1153,
+      "gate": "S2-09",
+      "before_sha256": "cdbdae0203dfd53cb0d1eccdc077a5fcf844a51c17d5926e85950e36c9e184a9",
+      "replacement": "| P0 (historical) | RER co-owners | B-07 scoped review recorded and v0.2 adopted; original independent alternative exact kernel certificate receiver-reported; full identical-script replay optional. No G6 closure, all-order completion or physical exchange. |\n"
+    },
+    {
+      "line": 1154,
+      "gate": "S2-09",
+      "before_sha256": "b6301f8e7e9a188ec8ce6d075684990b6d9cf7944a7dd0f7710369450ea64bf0",
+      "replacement": "| P1 (r4) | Triadic | HELD — G6: 4D formal centralizer of F — does span{A,B} extend to all orders? Degree-7 extension of the even completion; no new execution without PI authorization. |\n"
+    },
+    {
+      "line": 1155,
+      "gate": "S2-07",
+      "before_sha256": "e0fed26e61077bf64c9679378924368c40fc80f9bf25aa729a18f9d2c900ea5d",
+      "replacement": "| P1 | RRF/GEN | Current v0.9 checked, old proof pins retained; GEN GIIL source-status question OPEN, editorial quotation correction not GEN disposition. |\n"
+    },
+    {
+      "line": 1157,
+      "gate": "S2-01",
+      "before_sha256": "7d43f75ae0ba7a4bff7f24a3d70baa90067e0867e12f8caee9581d8a35d9c10a",
+      "replacement": "| P0 (scope) | PI / independent reviewer | PI-authorized target 20+0 after R1 C-1–C-3/T-1–T-3 applied; governing rer-v0.2 18+2. Exact candidate review/adoption separate; Phase A machine rebuild and semantic checks still required. |\n"
+    },
+    {
+      "line": 1159,
+      "gate": "S2-09",
+      "before_sha256": "232d5344053340a85c56f76633415182ec42766c89e9d447d6fc480728337da3",
+      "replacement": "[HEUR] R2 recommends native flat C2 higher-degree angular dependence, signed-Gram exact closure and observability as future separately declared question. Q4-capable κ≠1 separate. Raw G6/Stage-2 campaigns held, no K=8 restart. [R2](../records/rer/RER_R2_FLAT_SECTOR_RELEVANCE_20261127.md).\n"
+    },
+    {
+      "line": 1161,
+      "gate": "S2-01",
+      "before_sha256": "655f2c73544be872cfa601a5a140de342aa41567b42eec6829cb1933fa20dc62",
+      "replacement": "## 9. Revision history, source limitations and non-adoption\n**Current release boundary (v0.3 Stage 1):** draft intermediate only; proposed scope 20+0, governing v0.2 18+2. All text below records dated v0.2 history, not current statuses. Layout-only stage may relocate it to exact predecessor locators.\n"
+    },
+    {
+      "line": 1188,
+      "gate": "S2-01",
+      "before_sha256": "385bfb00db84e6836ae06584b9a1db51fd02bcdcc10fba346464d838713e4a42",
+      "replacement": "**Validation:** See evidence/VALIDATION_R3_1.json, evidence/STAGE2_REPLAY/records/FRESH_REGRESSION_EXECUTION.json and notes/REVISION_RECORD_R3_1.md. The 41-suite was rerun unchanged, including its one coarse K=4 retry; worker enclosures and both pilots were not recomputed. Historical r3/source notes and verification receipts retain their original limits.\n\n**Current Stage-1 validation:** `records/rer/RER_S2_STAGE1_BUILD_20261130.md`. Native Phase A parser/semantic equivalence and Stage-2 movement-map checks pending, not waived. No new engine, pilot or certificate run.\n"
+    }
+  ]
+}
