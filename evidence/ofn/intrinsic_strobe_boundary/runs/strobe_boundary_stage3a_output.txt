@@ -1,0 +1,6 @@
+SymPy 1.14.0
+PERIOD_ROOT_PASS 62 horizons; 159 attained lengths; 145 coprime, 14 obstructable; 52 squarefree horizons
+ALPHA_PASS 6 horizons; norm witnesses, invariance, short-orbit zeros
+RAW_BETA_PASS p=36 d=12 D=5; exact pure-V return contrast
+HIGH_DEGREE_PATH_PASS p=36 d=12 D=29; exact linear-source sum
+ALL_STAGE3A_CHECKS_PASS
