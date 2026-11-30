@@ -1,0 +1,5 @@
+degree-five graph defect coefficient: PASS
+complex parent-successor coefficient K: PASS
+parent cubic difference through degree 10, generic corrections: PASS
+squared-parent-norm degree-ten coefficient: PASS
+PASS; coefficient algebra only; analytic remainder and embedding proofs in review record
