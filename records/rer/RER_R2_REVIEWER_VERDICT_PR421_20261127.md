@@ -69,3 +69,19 @@ This keeps the comparisons from reading as evidence about the genuine-triad clas
 - **N-3.** The R3 hold (raw G6 higher-order, Stage-2; K = 8 stopped; no new campaign without separate PI authority) is agreed.
 
 18 + 2 is unchanged. The R1 custodian and scope decisions and the GIIL019 GEN disposition remain pending with their owners.
+
+## 6. Addendum — corrected-head readback (30 November 2026)
+
+**Object:** PR #421, exact head `8dfb002fc555c856021dd6d9e5cb3fb60479430c`. Preparer response: comment 7275523576.
+
+**Verdict: ACCEPT SCOPED** at `8dfb002f`. This supersedes the §2 verdict.
+
+- **C-1 resolved.** All three required parts are applied:
+  1. §2's preamble and comparison column now read "native flat κ = 1 class-C slice", and the preamble states that this slice has no Q4 capacity.
+  2. §§2–4 state that the Q4-capable κ ≠ 1 regime (mean mode or centre-manifold reduction) is not tested by §3.
+  3. The C02, C05 and C06 rows and §3.3 attribute the exact quotient and scalar closure to C1 at κ = 1 only. Full C2 signed-Gram closure stays OPEN.
+- **N-2 applied.** The C03 row now says the raw witness remains valid in raw scope and does not transfer to the native chart.
+- **Delta.** `da62695a..8dfb002f` changes exactly one file, the R2 record: 10 lines replaced, no other content changed. The evidence `SHA256SUMS.txt` is 2/2 OK at the head. Native `tools/pipes_index.py --check`: "pipes OK: 197 items in 20 inboxes".
+- **Related.** The age-pair proofs that close the two §3.4 comparisons are recorded and integrated separately: #429 and #431, merged in `df400aa` and `62737be`. Reviewer verdict: `RER_R2_AGE_PAIR_REVIEWER_VERDICT_PR429_20261130.md` (ACCEPT SCOPED).
+
+18 + 2 is unchanged. The R1 custodian and scope decisions and the attribution wording remain with the PI.
