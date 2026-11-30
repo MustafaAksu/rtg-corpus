@@ -1,0 +1,141 @@
+# Intrinsic strobe-boundary structure — Stage 2E: relational observable algebra and clock-resolved presentation tests
+
+**Date:** 30 November 2026.
+**Status:** SESSION / NONCANONICAL. ChatGPT prepares; Claude independent review requested; PI decides. No owner RID, canonical adoption, physical gauge selection or owner OPEN closure.
+**Decision:** In the fixed Stage 2B comparator, the first derivative of every full-register product conjugacy changes sign under register complement. Classify the leading fibre-only polynomial observations that can remain fibre-only under reduction, and the formal lag resolutions that can preserve a native Hermitian self-comparison at leading order. A native independent-input Hermitian pair contract through total degree three already excludes q-jet product reduction. Conversely the existing faithful 2-primary register factor supplies an everywhere nonzero compensating character of the exact relative phase order. With unrestricted observable transport, reduction is therefore not contradicted by these readouts. None of the stricter native-readout contracts is selected by the current ontology or identified with an owner observable on the enlarged carrier.
+
+## 1. Source and evidence boundary
+
+Repository checkpoint 41f14723bd7dab301a1e2f541476e76eadadfa99. CONVENTIONS.md read; entry note and OFN inbox inspected; no open OFN PR at entry. The UVM and Programme notices remain a separate receiving task. Stage 2D #424 merged at 68ac9c8132b888bbfd0df4d90f7e2da2c3b31b1f (final head 05c6ced20d9e308ccc8807c3eb5efbea42e29b0c), review #425 at 41f14723bd7dab301a1e2f541476e76eadadfa99. Stage 2D record blob eefd404e5133d26fefc4abb924202b36e622a017; review blob 4dad12f5da39722d13a056b7dd567920f8c1a953 at head 7cef32970584a784174cbb8f62a87679076ee3f8. Read §§2–4 and 6–7 and the full independent review. Claude's APPROVE was for fbc6cdb2b81eab4db8f48a80ae62bc194722dc0f; the merged R1 clarification was included under PI authorization without a separate reviewer readback. The present derivations use the Stage 2C and 2D mathematical claims only at their declared scope. Stage 2C record blob 0ccae599949696682893153582ac2e6db2d12ecb (§§2,4,5). Stage 2B record blob 2b7277dcc9b0b223e7a02a7e058b0635787ce891 (§2, fixed comparator). Binary Recognition wrap-up blob c34b0921fcbccc186ea4e4149562ab98a8337bc0, §§2,3C,3F (fixed character and 2-primary fold). These are SESSION records, not adopted owner results.
+
+Governing owner and methodological sources; annotated tag identities, BASELINE and release/adoption passages checked, not fresh full-file SHA-256 computations or full owner-proof audits:
+- OFN v0.13, tag ofn-v0.13, target 3f266eb4337c10d6e88a0ea90527dbe732922319, recorded SHA-256 4a2d266bf89cd2130e901b7543bacbaf7fa3e844c60e355a2e3c23ef4f075a49, release records/ofn/OFN_v0_13_RELEASE_RECORD.md. SG-OFN-STATE/PRESENTATION/SELECTION/TIME/INFORMATION; §1 RTG-OFN-DEF-RELATIONAL-CONTENT, PHASE-GAUGE, BACKGROUND-TIME, PRESENTATION-COVARIANCE; §4.1 RTG-OFN-DEF-STATE-COMPLETENESS. These require complete state and specified covariance, not one unique observable or physical clock.
+- RRF **v0.9**, tag rrf-v0.9, target 0d79defef39d8fa87ba3c84bf5d13b6d55739615, recorded SHA-256 28c9c101c715b402b5ed60eeab8bfa2c7e5e637fef3cd2b00961dfa60553075d. Release records/rrf/RRF_v0_9_RELEASE_RECORD.md and post-tag records/rrf/RRF_V0_9_POST_TAG_RECORD_20261127.md. §§3,4.1,4.2,4.3: registered transport graph, native versus transported comparators, RRF-DEF-TYPED-COVARIANCE and RRF-DEF-EVENT-TRANSPORT. Working representation standard only; OPEN-A/B/E1/E2 remain active. Neither BR-Q2 nor a register-to-continuous-fibre transport is adopted by that edition. Do not retain v0.8.4 as governing; its historical use in Stage 2D is not a scientific error. The open BR-Q2 reconciliation #414 is not used as authority here.
+- RECOG v0.3.27, tag recog-v0.3.27, target 7bad433b1cea32c34c4c24f24c26b895998e735d, recorded SHA-256 19556f913f51b98599faa6ad88c363dda0a278345677f3bd69f3b892d810e1f1; release records/recog/RECOG_v0_3_27_RELEASE_RECORD.md. OPEN R6 RECOG-OPEN-EVENT-RULE, SG-R6 and SG-R14. The pole comparator exp(i eta) and raw Hermitian comparison C_W are named tracks; they are not automatically defined on this enlarged state. A retained comparison is not by itself an event or an independent memory-write mechanism.
+- DYAD v6.4.24, tag dyad-v6.4.24, target f0af6392ed560b55aedc640bc166f0b87f612f7c, recorded SHA-256 10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16; release records/dyad/RTG_DYADIC_v6_4_24_RELEASE_RECORD.md. §6.9 DYAD-ALG-KP-FRAME-SCALE, declared raw W_p frame. The comparator is the changed Stage 2B family member, not the adopted owner map. Stage 2C's radial and angular cubic premises are retained.
+- Methodology v1.4, tag methodology-v1.4, target 72d8a838db04f249bbb93a0930804e9ec8b9d289, release records/methodology/DSN_METHODOLOGY_v1.4_RELEASE_RECORD.md; §12.2 evidence separation and CONVENTIONS §§5,6,9. No owner extraction or prior campaign rerun.
+
+EV-SRC-READ / EV-NOT-RERUN as scoped above. No novelty claim; LIT dependencies: none. This is a new bounded investigation of presentation contracts, not receiving adoption of any registered observable.
+
+## 2. State, chart and observation contracts
+
+[DEF] [SESSION] Retain the Stage 2B full register X_n, F=F_n, C=F^n, p=4s>=12, n=p/2=hm, h=2^{v_2(n)}, m odd, q=n-1, L=zeta_p, K_p=2-L-L^{-1}, sigma=(-1)^pi_n, epsilon!=0. In the common raw fibre (rho,eta) use
+$$f_\sigma(\rho,\eta)=(\rho-\sin\eta,\ \eta+K_p(e^\rho-1+\epsilon\sigma\rho^q-\sin\eta)),\qquad W=\rho+\frac{L-1}{K_p}\eta,\quad V=\bar W.$$
+The total update is (X,W)->(FX,f_sigma W), with f_sigma expressed in the stated frame when W is its input. Its common derivative is R(W)=LW. A=f_- o f_+, P=A^n, B=A^h; composition is right to left. Use the complete carrier; in particular the shortest register orbits are NOT discarded by requiring Z_n!=0. The independent continuous fibre is still a model assumption. The step index is formal.
+
+The tested conjugacy H(X,W)=(X,H_X(W)), H_X(0)=0, satisfies H_{FX} f_sigma=g H_X with a common autonomous target g, in the real formal or invertible q-jet category. The base, its labels and one primitive update are unchanged. Stage 2D source/target complement actions may differ. No physical action or exact smooth/analytic conjugacy is assumed. The notation j^k for jets will always distinguish a total polynomial degree from a time lag.
+
+Two observation contracts must be separated.
+1. **Transport:** for a one-point O_s(X,W), use O_t(X,w)=O_s(X,H_X^{-1}w). For two points, pull back both arguments and all declared reference/clock data. If a source symmetry and observable are covariant, then their transported counterparts are covariant for the transported action, by conjugation. This does not require the transported observation to remain fibre-only or retain the same native formula. It gives formal equality (or matching jets), not convergence.
+2. **Native-retention tests:** ask whether a reduction admits a fibre-only observable in both presentations with the same values through a stated leading order; in the Hermitian pair/lag tests below additionally retain the indicated native formula and common frame/metric/clock convention. This is a proposed mathematical restriction, not a consequence of OFN relational primacy, RRF typing or RECOG OPEN R6.
+
+No owner bridge between a physical pole or W-track comparator and these independently added register/fibre variables has been established. The new comparison tests are model-local, even when their algebraic shape matches an owner track.
+
+## 3. Linear chart cocycle and complete leading-observable algebra
+
+[THM] [SESSION] Let B_X=DH_X(0) (real linear map), S=Dg(0). For every q-jet reduction of the fixed nonzero comparator,
+$$S^n=I,\qquad B_{CX}=-B_X.$$
+Proof. Normalize H at a positive-parity start by a common target change. The full p-step equation gives g^p=P as q-jets. Hence g commutes with P; Stage 2C §4, with both nonzero owner cubic parts and the nonzero degree-q contrast, forces its linear part to be a rotation of order dividing n. Thus S^n=I also before normalization. The n-step linear equation B_{CX}R^n=S^n B_X and R^n=-I give the result. It is independent of whether complement is a gauge and of the source/target fibre-action signs.
+
+Corollary: if fibre-only real or complex vector observables O_s and O_t obey O_t(H_X(W))=O_s(W) at first-jet order on all X, then DO_s(0)=0. Indeed DO_t(0)B_X=DO_s(0) and the complementary state gives its negative. If DO_s is nonzero, no reduction with these observations exists, even if O_t is allowed a different fibre-only formula and no complement type is stipulated. Transported O_t(X,w) instead has D_w O_t(CX,0)=-D_w O_t(X,0), necessarily retaining register dependence at first order. This extends Stage 2D §6's sufficient fixed-type restriction. The form exp(i eta) has a nonzero first derivative; using it as a physical discriminator would require a registered bridge and the fibre-only retention contract. No such import is made.
+
+[THM] [SESSION] Normalize the chart at a shortest positive-parity orbit start to identity. Then any q-jet product target has derivative omega=L^{2j}, with 2j=1 mod m (j modulo n), because g^{2h}=A^h and the Stage 2C rotation bound applies. Define
+$$r_j=\omega/L=L^{2j-1},\qquad a_j=(2j-1)/m.$$
+The integer a_j is odd, so r_j has exact order 2h. This is the order of the RELATIVE rotation; the target's rotation itself can have various orders. The same congruence and order hold for all h normalized formal roots of Stage 2D. No finite-jet nonlinear root count is asserted here.
+
+At any other positive orbit start Y of period 2ell, ell=h k, k|m odd, g^{2ell}=A^ell. Orbit closure gives H_Y A^ell=A^ell H_Y through the same jet order. Raising to n/ell shows H_Y commutes with P, so its derivative is a unit complex multiplication by Stage 2C. Consequently in the normalized coordinates all B_X are rotations b_X, with
+$$b_{FX}=r_j b_X,\qquad b_{F^aY}=r_j^a b_Y.$$
+Conversely the explicit formal root construction of Stage 2D allows H_Y=id at every chosen positive orbit start, and thus these linear phases are realized by an actual formal product reduction. They close on each orbit since 2h divides every period. This statement does not assert that every assignment of linear phases extends nonlinearly.
+
+Let P_d(W,V) be the first nonconstant homogeneous term of a fibre-only formal/polynomial observation, d>=1 (treat real-vector components by complexification). The leading part of its transported observation is
+$$P^t_{d,X}(w,\bar w)=P_d(b_X^{-1}w,\bar b_X^{-1}\bar w).$$
+It is independent of X within an orbit only if P_d is invariant under multiplication by r_j. Conversely, if it is invariant, choose the formal product charts with identity at each positive start; then P^t_{d,X}=P_d for all X. Independence of X is unaffected by any common target normalization. Thus the necessary and sufficient condition for the existence of a formal reduction retaining this leading fibre-only term (or for compatibility of the leading term with q-jet reduction) is
+$$P_d(r_j W,\bar r_j V)=P_d(W,V)
+\quad\Longleftrightarrow\quad
+2h\mid u-v\text{ for every nonzero monomial coefficient of }W^uV^v.$$
+It is the same condition for all normalized root indices j; the sufficiency uses the specified chart construction. A particular choice of different orbit start phases can introduce extra cross-orbit dependence, not needed for this existence claim.
+
+[ALG] [SESSION] Put a=2h. The complex polynomial invariant algebra of this leading relative phase group is
+$$\mathbb C[W,V]^{\mu_a}\simeq\mathbb C[U,A_+,A_-]/(A_+A_- - U^a),\qquad U=WV,\ A_+=W^a,\ A_-=V^a.$$
+Proof: take c=min(u,v); every allowed monomial is U^c A_+^r A_-^t with r,t>=0 and r t=0. Distinct such normal-form monomials have distinct (u,v), proving the presentation. Real scalar invariants correspond to Q=|W|^2, Re W^a, Im W^a with (Re W^a)^2+(Im W^a)^2=Q^a. Below degree a only radial even powers can occur; all odd-degree homogeneous invariant polynomials vanish, even above a. First allowed nonradial degree is a. This is the invariant algebra for the relative chart phases, NOT the physical gauge-invariant observable algebra and NOT the full nonlinear observable centralizer. In particular existence of an allowed leading term does not prove that the entire transported observable can be made fibre-only at all higher degrees. The quadratic radial norm is compatible at leading order, whereas first-order fibre information necessarily moves into the register dependence of the observation.
+
+## 4. Native self-comparison resolution and native independent-pair rigidity
+
+[DEF] [SESSION] In the fixed raw W-frame let U_{X,ell}(W) be the actual fibre after ell>=0 simultaneous primitive updates from (X,W), and define the model-local delayed Hermitian comparison D_ell(X,W)=bar W U_{X,ell}(W). The target native comparison is bar w g^ell(w); its genuine transported counterpart under H need not have this formula. The source leading quadratic term is L^ell |W|^2. The lag index is a formal history comparison, not an event-selection or duration rule. The leading comparison is even under simultaneous complement of both inputs on one orbit for either lift bit, since their derivative signs coincide. Higher-order exact covariance of the raw comparator with a nontrivial lift is not inferred.
+
+[THM] [SESSION] Impose a native metric contract |H_X(W)|^2=|W|^2 at degree 2 for all X. For any set of nonnegative integer lags E, a q-jet product reduction preserving the native self-comparison at degree 2 for all ell in E exists iff
+$$2h\mid \ell\quad\text{for every }\ell\in E.$$
+The same criterion holds when only the real part of each native comparison is retained. The sufficiency is attained by formal charts, at the stated observation order only.
+
+Proof. The metric contract makes all B_X orthogonal. Normalizing at a shortest positive start conjugates S to a rotation omega=L^{2j} as in §3. In the original target frame S is rotation omega or omega^{-1}, according to the orientation sign delta=+1 or -1 of the orthogonal initial chart. Hence the target leading comparison after H is omega^{delta ell}|W|^2. The complex equality for delta=+1 is equivalent to r_j^ell=1, i.e. 2h|ell. For delta=-1 it requires p | (2j+1)ell, which implies 2h|ell since 2j+1 is odd and 2h is the full 2-power part of p. Real equality is equivalent to either p | (2j-1)ell or p | (2j+1)ell, by cos(A)=cos(B) iff A=+/- B mod 2pi, giving the same necessary condition. Sufficiency follows by taking the normalized orientation-preserving formal construction of §3, with all B_X unit rotations, so all allowed lags agree simultaneously through degree 2. This theorem classifies existence; a reflected target need not agree at every allowed lag as a complex value. A modulus-only comparison is blind to every lag at degree 2 under the native metric contract. No higher-order amplitude comparison is classified.
+
+Examples: ell=1 always discriminates. The quarter strobe ell=s=n/2 gives source leading coefficient i and target coefficient +/-1 (including either orientation), since omega^s=(-1)^j. Half-return ell=n gives -1 versus +1. Full return ell=p is invisible at this order. The shortest invisible positive lag for normalized orientation-preserving roots is 2h; in the faithful sector m=1 this is p. For m>1 it is shorter than p. DZT's cubic norm equality from Stage 2B is unaffected: this is a distinct, proposed quadratic delayed comparator, not the owner cascade norm or a registered DZT observation. Neither the existence of a retained reference nor the common temporal comparison law follows from the raw update by itself.
+
+[THM] [SESSION] A second, independent mathematical contract uses two independently variable fibre inputs W_a,W_b over each same register state X (not a single delayed trajectory). Impose
+$$\overline{H_X(W_a)}H_X(W_b)=\bar W_a W_b
+\quad\text{through total degree }3\text{ in the two inputs, for every }X.$$
+Then no q-jet product reduction exists. At total degree 2 alone this contract is compatible with formal reduction.
+
+Proof. The degree-2 equality for all independent inputs forces DH_X to be multiplication by a unit complex number b_X: the value with a fixed nonzero input identifies the other input complex-linearly and the diagonal identifies the norm. Reflections do not preserve the full complex Hermitian comparison. Write H_X(W)=b_X W+H_{X,2}(W,V)+..., where H_{X,2} is homogeneous quadratic. The total cubic defect splits into bidegrees (1,2) and (2,1) of the independent inputs:
+$$\bar b_X V_a H_{X,2}(W_b,V_b)+
+b_X W_b\,\overline{H_{X,2}(W_a,V_a)}.$$
+Their vanishing forces H_{X,2}=0. This can be checked in the complexified polynomial ring since equality on the two real input planes implies the polynomial identity. The primitive source W^2 coefficient in either parity is the nonzero
+$$c_{20}=\frac{L-1}{2(1+L)^2},$$
+by substituting rho=(W+LV)/(1+L) in the raw W quadratic term (L-1)rho^2/2; the sine source has no quadratic term and q>=5. The linear conjugacy equation gives b_{FX}L=S b_X with S a complex scalar omega (the displayed unit rotations and R imply it is a rotation; its normalization does not change it). With H_2=0, the conjugacy equation's W^2 coefficient gives
+$$[g]_{20}=\frac{\omega}{L}\frac{c_{20}}{b_X}.$$
+It is common across all X and c_{20}!=0. Hence all b_X are equal, implying omega=L. This contradicts S^n=I, R^n=-I from §3. Necessity uses only cubic pair retention and the degree-2 map equation in addition to the q-jet dynamical reduction obstruction; it is not a claim that the source dynamics is non-autonomous at degree 2 or 3. Conversely the normalized formal product reduction has unit derivative in every fibre, so the pair comparison through total degree 2 is retained. Thus degree three is the first obstructing observation order for this specifically declared independent-input contract. It requires a comparison of independent states with one common register value and a fixed native Hermitian track; neither comparison access nor physical retention of this track is inferred. No registered RRF W comparator is identified with it by the shared algebraic form.
+
+## 5. The 2-primary register already provides a compensator
+
+[THM] [SESSION] Use the existing Boolean fold of Binary Recognition §3F, \varphi:X_n->X_h, formed by XOR of m blocks of length h. It is F- and C-equivariant, since m is odd and the twisted shifts complement the same last bit at wrap. It preserves native parity. Write \lambda_h=e^{i\pi/h}, and Z_h(Y)=1-(1-\lambda_h)\sum_{j<h} y_j \lambda_h^j. For h a power of 2 the minimal polynomial is t^h+1. In its degree<h representation the coefficients of Z_h are (1-y_0-y_{h-1}, y_0-y_1,...,y_{h-2}-y_{h-1}). They cannot all be zero: the last h-1 equations force all bits equal, when the first is +/-1. Thus Z_h is nowhere zero on X_h (also a consequence of the wrap-up's faithful readout and complement oddness). Its equivariance gives Z_h(F_hY)=\lambda_h Z_h(Y), Z_h(C_hY)=-Z_h(Y).
+
+For each normalized root index j define the base-only unit complex function
+$$\chi_j(X)=\left(\frac{Z_h(\varphi X)}{|Z_h(\varphi X)|}\right)^{a_j},\qquad a_j=(2j-1)/m\text{ odd}.$$
+Then
+$$\chi_j(FX)=r_j\chi_j(X),\qquad \chi_j(CX)=-\chi_j(X).$$
+This is an everywhere-defined phase compensator in the already retained 2-primary observation factor, not a new continuum or clock. At the linear level w=\chi_j(X)W converts R to omega and reverses the fibre derivative sign of either complement lift upon transport. For the actual formal product charts with identity at each orbit start Y, their derivatives instead have the relative form b_X=\chi_j(X)/\chi_j(Y). The distinction matters: \chi_j itself need not have a root-of-unity value at the chosen start, so we do not assert that this particular unnormalized function is the derivative of a globally normalized full formal chart. Its orbit ratios are exact; they reproduce those derivatives. No nonlinear correction is inferred from this algebraic phase function alone.
+
+For a genuine leading self-comparison transport the correction in §4 is
+$$[D^t_{\ell,\mathrm{transport}}]_2
+=\frac{\chi_j(X)}{\chi_j(F^\ell X)}\,\bar w\,\omega^\ell w
+=r_j^{-\ell}\omega^\ell |w|^2=L^\ell |w|^2.$$
+Here degree two is taken in w in the normalized formal chart. The formula follows from pulling back both fibre inputs: \bar b_X^{-1}b_{F^\ell X}^{-1}=b_X/b_{F^\ell X}=r_j^{-\ell}. The lag correction is a register-derived relative character; it is not the same native lag comparator. It may even be written as a fixed lag-dependent factor at leading order, so mere base independence of that scalar at this order is not a phase-alignment contract. Beyond leading order, nonlinear chart corrections can make the transported observation depend on X. Full formal equality is obtained by the full pullback, not by using just this leading phase factor.
+
+[ALG] [SESSION] The relative character has exact order 2h>=4. It cannot be supplied by a nonzero function of the alternating Boolean parity alone: applying F twice would force r_j^2=1. More generally, if such a nowhere-zero character factors through an F-equivariant finite observation quotient, every orbit in its image has period divisible by 2h, so that quotient contains at least 2h states. This is a lower bound, not a claim that the folded h-bit register is the unique or minimal carrier. The primitive Z_n alone is not an everywhere nonzero reference for m>1: on the shortest orbit of length 2h<p its covariance forces Z_n=0. The 2-primary fold supplies the compensator also there. The faithful and generic sectors are not conflated, and no character argument is based on a collision after silently discarding the zero fibre.
+
+## 6. Disposition: what selects a presentation?
+
+[THM] [SESSION] The mathematical boundary in this comparator class is sharper than Stage 2D's fixed complement-type test. Even without selecting complement gauge, native nonzero-linear fibre-only observations or a clock-resolved native lag comparison (with the stated metric) preclude the formal product reduction. The independent-input native pair test already precludes it at observation degree 3. Quadratic amplitude and leading polynomial invariants of the relative phase group do not suffice. The native quarter-strobe comparator would discriminate, but is not the DZT norm.
+
+[ALG] [SESSION] If observable transport is unrestricted, the Stage 2D reduction transports the whole specified observable algebra (including comparisons and their base/clock labels) as a formal pullback. This is an isomorphism of the chosen observable data, not a reduction to a fibre-only observable algebra. The existing folded character shows how the missing phase can be stored in a register-relative observation even at a purely linear level. Thus retaining a measurable relative phase does not force its allocation to the autonomous fibre update. The new conditional no-go results depend on which native formula, reference access and fibre-only structure is required to remain fixed. In particular one may not conclude that a clock comparison selects the original R merely because a different presentation has a different native linear phase.
+
+[OPEN] No current OFN/RRF/RECOG commitment independently selects one of these stronger contracts on the enlarged carrier. RRF's native versus transported distinction and RECOG's event/memory boundary preclude treating the new proposed readouts as registered physical observables. A primitive clock comparison of the fibre requires an admissible retained reference and the rule that a raw or specified covariant track is preserved rather than reselected. A physical mixed register/fibre comparison needs an explicit bridge; an algebraic phase compensator is not a proof of that bridge. No exact smooth/analytic reduction, recognition event, memory write-through, physical gauge or generator selection follows.
+
+Recommended next gate: do NOT choose a native contract just to preserve the coupling. Seek an independent relation/reference/transport law with a specified complete carrier, tested against the compensator and unrestricted pullback. Alternatively, if only unrestricted transport is intended, pursue a richer history-dependent law with incompatible orbit monodromies (or a nonperiodic carrier); parity-only gates are insufficient in the existing formal class. The intrinsic source epsilon sigma rho^q, q(p), epsilon, continuous fibre and physical duration remain unselected. No cross-stream pipe state or owner OPEN is changed.
+
+## 7. Exact finite checks and requested independent review
+
+EV-CODE / EV-RUN / EV-COVER: native Python/SymPy 1.14.0, isolated python3 -I invocation from /tmp, exit 0. New checker, no imports from earlier project checkers. It uses exact integer congruences, integer coefficient arithmetic in Z[t]/(t^h+1), exact cyclotomic polynomial remainder, and symbolic rational/polynomial checks. No floating-point predicates. Coverage:
+- p=12,16,...,256: 62 horizons, all 506 normalized root indices, 81,880 root-lag pairs ell=0,...,p-1; exact order of the relative phase, complement twist, quarter-lag real target, parity-only negative control, complex and real lag equality criteria. These are linear tests, not root convergence tests.
+- Same horizons: 52,770 monomials of degree 0 through 2h+2, one representative relative generator per horizon; invariant charge and normal-form generator decomposition; radial-only lower degrees. All root orders separately checked.
+- Full binary cubes at n=6,8,10,12,14,16: 87,360 states, folded nonzero character, F/C equivariance, parity preservation. 136 selected powered-character samples using exact signed convolution; four shortest-orbit primitive-zero witnesses in m>1 sectors verified by cyclotomic remainder, fold survives. Normalized unit character covariance follows algebraically from the unnormalized identity and unit rotation. No floating normalization or physical readout test.
+- Symbolic raw W quadratic coefficient and rank-six coefficient test for the independent-input cubic pair defect, plus inverse-phase scaling identity. The full no-go is the written proof; this is not a nonlinear conjugacy search or all-order readout classification.
+
+Intake branch upload/ofn-strobe-boundary-stage2e-20261130 at 0734e826c803351f707e63cad343e2670e5ae128. Native SHA-256 and Git blob identities computed on the executed bytes before upload; connector readback content and blob identities matched; placement reuses exactly those blobs.
+
+| File under evidence/ofn/intrinsic_strobe_boundary/ | SHA-256 |
+|---|---|
+| scripts/strobe_boundary_stage2e_check.py | 5c496217a37e2d9743c2e86b35e1f80e316c058db2e9c39a7afcb680682753a6 |
+| runs/strobe_boundary_stage2e_output.txt | f6c928684c54fd5b01ecb0bda241149111423bfb5f9ab1a2fd25e848c608c5e2 |
+
+Reproduce from repository checkout, or by absolute path in a separate directory: python3 -I evidence/ofn/intrinsic_strobe_boundary/scripts/strobe_boundary_stage2e_check.py
+
+Requested independent review:
+1. Verify evidence intake/placement hashes and byte-identical native replay.
+2. Check the derivative sign, shortest-orbit normalization and all-orbit relative phase classification at q-jet level; distinguish root existence from complete finite-jet centralizer classification.
+3. Check necessity and sufficiency of the leading polynomial condition and its algebraic presentation, including choice of orbit start charts and common target normalization.
+4. Check lag classification including reflected targets and the real-part case, native metric assumption, quarter/half-lag contrast, and the independent-pair degree-three rigidity argument (independent inputs, not delayed trajectory).
+5. Check the folded character, primitive-zero sector, minimal quotient-size bound and genuine pullback compensation, including the distinction between absolute chi and normalized orbit ratios.
+6. Review source scope and the nonselection disposition. The comparison contracts are not registered physical profiles, no owner claim or event rule is changed. PI decides archival integration and future research scope.
+
+*END OF STAGE 2E SESSION RECORD.*

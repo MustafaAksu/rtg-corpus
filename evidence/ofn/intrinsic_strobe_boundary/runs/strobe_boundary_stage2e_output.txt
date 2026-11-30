@@ -1,0 +1,6 @@
+SymPy 1.14.0
+ROOT_LAG_PASS 62 horizons; 506 roots; 81880 root-lag pairs
+LEADING_ALGEBRA_PASS 52770 monomials; quarter/half-lag and parity controls
+FOLDED_CHARACTER_PASS 87360 states; 136 powered samples; 4 primitive-zero witnesses
+PAIR_RIGIDITY_PASS; quadratic-source coefficient and rank-6 cubic pair defect
+ALL_STAGE2E_CHECKS_PASS
