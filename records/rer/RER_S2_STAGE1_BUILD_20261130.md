@@ -5,8 +5,8 @@
 | Object | SHA-256 |
 |---|---|
 | Input rer-v0.2 | 58feee5ff1f16a37fc4ee029f24499928ea7439731de0a090d8794c1cbe57ad0 |
-| Corrected Stage-1 output | 1dfef0a4b84167f9c59b8155584c646e8d9b7011d3520c266efb342280ebc8c8 |
-| Build plan | 2bc0b5370af8d74dca3946dd0d92b15a005bb6a07d491c4ac999f4d0edb1a8d8 |
+| Corrected Stage-1 output | bc61e97427b5236ac882e8d4f9d8f39ff3312fe765b442176f69ce04abbcfa11 |
+| Build plan | 433cab070fab027365f625806e3a4179a7f05883d27463cc15f45c948d50aeb4 |
 | Native replay script | ad589966fee828b763e416b6b0606ed36573bf48068d31fec65ebb36445071d3 |
 
 Build from exact governing input (Git blob 5c0897a08da373ac1943bcd77f5781d0d293ae88). 123 disjoint original line edits with original-span digest and exact replacement text in evidence/rer/v0.3/s2a_build_plan.json; connector-side deterministic execution and positional inverse reconstruct original exactly. Python replay adapter supplied, native run pending: `python3 evidence/rer/scripts/build_rer_s2a.py --check`. The intermediate is the fixed-name registry in this commit, not a duplicate document.
@@ -26,3 +26,7 @@ Executed connector checks: SHA-256 known-answer test; exact input digest; unique
 1. Claude independent exact-head Stage-1 content review, native build replay. Old preparation acceptance is not candidate review. Current pipe delta unchanged.
 2. Native Phase A original ZIP not accessible in connector (base64 empty for blob 593e4d4c89a1ecd9cf35b510fbd31e0d0e06bcae); local runtime has exact v0.2 Markdown but no archive. No archived parser run, catalog generation or semantic validation claimed. Retrieve S0 pinned archive on reviewer/PI server, inspect and execute original parser or reviewed adaptation; verify candidate 20+0 status, same 20+16+4 keys, six fields, grades, exactness, evidence, hypotheses/clocks, OPENs and negative controls. Original 18+2 image unchanged. This gate blocks final release, not Stage-1 content review.
 3. Stage-2 layout-only movement map and appropriate profile/checker; compact history and audit locators, §1 size/header; no scientific additions through compaction. Recheck owner/GEN/RRF dependencies. PI exact-candidate adoption/publication separate. No tag/merge/campaign.
+
+## Stage-1 readback adjustment
+
+Input intermediate 1dfef0a4b84167f9c59b8155584c646e8d9b7011d3520c266efb342280ebc8c8 (commit ee66d95969038d5cf582b0a3783620df4a7738e0); corrected intermediate bc61e97427b5236ac882e8d4f9d8f39ff3312fe765b442176f69ce04abbcfa11. Nine existing plan lines adjusted (original L81, L1012, L1033, L1040, L1041, L1045, L1046, L1048, L1084): restored historical equivariance request locator, separated reviewed SESSION context under §6.1 (not a supplementary key), and moved seven availability annotations inside their existing source-table cells. No formula, scope, grade, reference-line, key or OPEN change. Replayed complete updated plan from rer-v0.2; inverse exact, same ordered key sets, 107 old reference lines, primary metadata and OPEN delta. Original intermediate remains retrievable at its commit. Native replay and machine semantic gates still pending.

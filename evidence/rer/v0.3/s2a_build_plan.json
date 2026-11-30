@@ -3,7 +3,7 @@
   "input_ref": "rer-v0.2",
   "input_path": "noncanonical/RTG_RELATIONAL_EMERGENCE_REGISTRY.md",
   "input_sha256": "58feee5ff1f16a37fc4ee029f24499928ea7439731de0a090d8794c1cbe57ad0",
-  "output_sha256": "1dfef0a4b84167f9c59b8155584c646e8d9b7011d3520c266efb342280ebc8c8",
+  "output_sha256": "bc61e97427b5236ac882e8d4f9d8f39ff3312fe765b442176f69ce04abbcfa11",
   "record_keys": [
     "RER-GEN-C01",
     "RER-GEN-C02",
@@ -127,7 +127,7 @@
       "line": 81,
       "gate": "S2-06",
       "before_sha256": "2dfc554c587b8bff28dc0b5dc7372249d74d2e14d441d1902c8a73bec1544db3",
-      "replacement": "[DEF] Full v0.1 body and 16 original machine entries are preserved. [Recovered original v0.1 text](../upload/corpus-originals-20261123/RTG_RELATIONAL_EMERGENCE_REGISTRY_v0_1_DRAFT.md), SHA-256 `886a249ad41f97b99c3473cc06bb0b3e27dcfe2946053539518228e23babbbdb`; frozen v0.1/Phase A archives in [S0 manifest](../evidence/rer/s0/custody_manifest.json). Original TRIAD_CLOSURE_REQUEST.json and later equivariance-first request remain distinct historical package objects. No original machine data rewritten.\n"
+      "replacement": "[DEF] Full v0.1 body and 16 original machine entries are preserved. [Recovered original v0.1 text](../upload/corpus-originals-20261123/RTG_RELATIONAL_EMERGENCE_REGISTRY_v0_1_DRAFT.md), SHA-256 `886a249ad41f97b99c3473cc06bb0b3e27dcfe2946053539518228e23babbbdb`; frozen v0.1/Phase A archives in [S0 manifest](../evidence/rer/s0/custody_manifest.json). Original TRIAD_CLOSURE_REQUEST.json and later [equivariance-first request](sources/upstream/RER_TRIAD_CLOSURE_REQUEST_v0_2_20261008/TRIAD_CLOSURE_REQUEST_v0_2.json) remain distinct historical package objects. No original machine data rewritten.\n"
     },
     {
       "line": 109,
@@ -595,7 +595,7 @@
       "line": 1012,
       "gate": "S2-08",
       "before_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-      "replacement": "\n**Reviewed SESSION comparison context (not a further adopted record).** [R2 matrix](../records/rer/RER_R2_FLAT_SECTOR_RELEVANCE_20261127.md), #421/#423 integrated, corrected-head ACCEPT SCOPED 7279385448, tests only native flat κ=1. Polynomial C1 exact common U(1) quotient and scalar Q update on d=0; C2 smooth C6 symmetry does not establish U(1), exact full signed-Gram closure or observability. Raw witnesses valid at original scope and not transferable; Q4-capable κ≠1 untested.\n\n**Age-pair contribution (reviewed SESSION).** Alfonso Gomez (Dot), originator of the two proposed proofs (PI-relayed proposal, 29 November 2026); [source receipt](../records/rer/RER_R2_AGE_PAIR_SOURCE_RECEIPT_20261130.md) identifies conversation capture, not authenticated upstream original. [Proof review](../records/rer/RER_R2_AGE_PAIR_PROOF_REVIEW_20261130.md), [independent verdict](../records/rer/RER_R2_AGE_PAIR_REVIEWER_VERDICT_PR429_20261130.md), #429/#431 merged, ACCEPT SCOPED 7275355224; native full-C1 reviewer numeric EV-RUN separate from preparer exact algebra. In native flat κ=1 C1/C2 only, exact trial B(z)=ibQz, Q=norm(z)², fixed real b≠0, fixed finite nonnegative integer ages n≠m, F=G^6, small common domain: C¹ origin-containing embedded threefold obstruction and parent-only z/Q successor nonclosure. C1 polynomial and C2 C∞ supply derivative Taylor regularity, general C³ insufficient for remainder. Graph degree five, parent degree nine, norm degree ten; Delta Q^+=−14(n−m)b²Q^5/9+O(norm(z)^12). No κ≠1, abstract factor, singular set, arbitrary trial, uniform age, physical dimension or unmatched raw/native numerical ratio. No new adopted key or scope transfer.\n"
+      "replacement": "\n### 6.1 Reviewed SESSION comparisons (not further adopted records)\n\n**R2 scope.** [R2 matrix](../records/rer/RER_R2_FLAT_SECTOR_RELEVANCE_20261127.md), #421/#423 integrated, corrected-head ACCEPT SCOPED 7279385448, tests only native flat κ=1. Polynomial C1 exact common U(1) quotient and scalar Q update on d=0; C2 smooth C6 symmetry does not establish U(1), exact full signed-Gram closure or observability. Raw witnesses valid at original scope and not transferable; Q4-capable κ≠1 untested.\n\n**Age-pair contribution (reviewed SESSION).** Alfonso Gomez (Dot), originator of the two proposed proofs (PI-relayed proposal, 29 November 2026); [source receipt](../records/rer/RER_R2_AGE_PAIR_SOURCE_RECEIPT_20261130.md) identifies conversation capture, not authenticated upstream original. [Proof review](../records/rer/RER_R2_AGE_PAIR_PROOF_REVIEW_20261130.md), [independent verdict](../records/rer/RER_R2_AGE_PAIR_REVIEWER_VERDICT_PR429_20261130.md), #429/#431 merged, ACCEPT SCOPED 7275355224; native full-C1 reviewer numeric EV-RUN separate from preparer exact algebra. In native flat κ=1 C1/C2 only, exact trial B(z)=ibQz, Q=norm(z)², fixed real b≠0, fixed finite nonnegative integer ages n≠m, F=G^6, small common domain: C¹ origin-containing embedded threefold obstruction and parent-only z/Q successor nonclosure. C1 polynomial and C2 C∞ supply derivative Taylor regularity, general C³ insufficient for remainder. Graph degree five, parent degree nine, norm degree ten; Delta Q^+=−14(n−m)b²Q^5/9+O(norm(z)^12). No κ≠1, abstract factor, singular set, arbitrary trial, uniform age, physical dimension or unmatched raw/native numerical ratio. No new adopted key or scope transfer.\n"
     },
     {
       "line": 1015,
@@ -607,37 +607,37 @@
       "line": 1033,
       "gate": "S2-06",
       "before_sha256": "a76c96c466bf92752d24e41729e71f6707a59acc91976da923dea21d5802f889",
-      "replacement": "| `HARM` | 0.1; NONCANONICAL_SOURCE | [TRIAD_RECEIVING_REVIEW_AND_HARMONICS.md](../upload/corpus-originals-20261123/TRIAD_RECEIVING_REVIEW_AND_HARMONICS.md); `7a888515c95c53c35e37eea348dacc3c1ecb44aa545e3c0f860207494e832acd` | Recovered and hash-checked in S0; S1 targeted read, no producer replay.\n"
+      "replacement": "| `HARM` | 0.1; NONCANONICAL_SOURCE | [TRIAD_RECEIVING_REVIEW_AND_HARMONICS.md](../upload/corpus-originals-20261123/TRIAD_RECEIVING_REVIEW_AND_HARMONICS.md); `7a888515c95c53c35e37eea348dacc3c1ecb44aa545e3c0f860207494e832acd`; Recovered and hash-checked in S0; S1 targeted read, no producer replay. |\n"
     },
     {
       "line": 1040,
       "gate": "S2-06",
       "before_sha256": "f15d558c262293ee7557256212a24f8827ddb2e3586975ba35088ed0064ee1e0",
-      "replacement": "| `ERREVIEW` | 2026-10-10; NONCANONICAL_SOURCE | [TRIADIC_ER2B_RECEIVING_DECISION.md](sources/upstream/ER2B_TRIADIC_RECEIVING_NOTE_20261010/notes/TRIADIC_ER2B_RECEIVING_DECISION.md); `f72ca2a0867da0237fd72d9fc7ff7346ed1c297975173e0637887e44e7948d76` | Original not found in inspected intake scope; historical expected hash retained.\n"
+      "replacement": "| `ERREVIEW` | 2026-10-10; NONCANONICAL_SOURCE | [TRIADIC_ER2B_RECEIVING_DECISION.md](sources/upstream/ER2B_TRIADIC_RECEIVING_NOTE_20261010/notes/TRIADIC_ER2B_RECEIVING_DECISION.md); `f72ca2a0867da0237fd72d9fc7ff7346ed1c297975173e0637887e44e7948d76`; Original not found in inspected intake scope; historical expected hash retained. |\n"
     },
     {
       "line": 1041,
       "gate": "S2-06",
       "before_sha256": "97c865bacef946e592c0ab61dc676ffbe25fd1ad7913d80903358274bee9c1f9",
-      "replacement": "| `ERADD` | 2026-10-10; NONCANONICAL_SOURCE | [RER_T03_PROPOSED_ADDENDUM.md](sources/upstream/ER2B_TRIADIC_RECEIVING_NOTE_20261010/notes/RER_T03_PROPOSED_ADDENDUM.md); `73245cb33ccfc38e871d6c44074bc7cae82669e67222106671b27021550241f7` | Original not found in inspected intake scope; historical expected hash retained.\n"
+      "replacement": "| `ERADD` | 2026-10-10; NONCANONICAL_SOURCE | [RER_T03_PROPOSED_ADDENDUM.md](sources/upstream/ER2B_TRIADIC_RECEIVING_NOTE_20261010/notes/RER_T03_PROPOSED_ADDENDUM.md); `73245cb33ccfc38e871d6c44074bc7cae82669e67222106671b27021550241f7`; Original not found in inspected intake scope; historical expected hash retained. |\n"
     },
     {
       "line": 1045,
       "gate": "S2-06",
       "before_sha256": "dc6e350caf15ae36b8e23cddeaaefa7ce316c0b264c8a2d9b086b40583cd0448",
-      "replacement": "| `RANKDATA` | C05; NONCANONICAL_SOURCE | [EXACT_RANK_CERTIFICATE.json](../upload/corpus-originals-20261123/EXACT_RANK_CERTIFICATE.json); `3daa611c7002cb862445baf89964678f0cfd3e7affbe1c92d67b64708ac5ac33` | Recovered and hash-checked in S0; S1 targeted read, no producer replay.\n"
+      "replacement": "| `RANKDATA` | C05; NONCANONICAL_SOURCE | [EXACT_RANK_CERTIFICATE.json](../upload/corpus-originals-20261123/EXACT_RANK_CERTIFICATE.json); `3daa611c7002cb862445baf89964678f0cfd3e7affbe1c92d67b64708ac5ac33`; Recovered and hash-checked in S0; S1 targeted read, no producer replay. |\n"
     },
     {
       "line": 1046,
       "gate": "S2-06",
       "before_sha256": "68e6cd14a4d98ab57e580f55226b958bcdbe58b42528b660566ecf2dc63ece5f",
-      "replacement": "| `ANGLE_DATA` | C04; NONCANONICAL_SOURCE | [COMMON_ANGLE_JET.json](../upload/corpus-originals-20261123/COMMON_ANGLE_JET.json); `8b558388adb2cc40f5766c9dd65affce891342a44c7642fc84d92c2def853483` | Recovered and hash-checked in S0; S1 targeted read, no producer replay.\n"
+      "replacement": "| `ANGLE_DATA` | C04; NONCANONICAL_SOURCE | [COMMON_ANGLE_JET.json](../upload/corpus-originals-20261123/COMMON_ANGLE_JET.json); `8b558388adb2cc40f5766c9dd65affce891342a44c7642fc84d92c2def853483`; Recovered and hash-checked in S0; S1 targeted read, no producer replay. |\n"
     },
     {
       "line": 1048,
       "gate": "S2-06",
       "before_sha256": "87bcc484b6acdd1e7ebace959279d10b263d90c6fcb937ad87ea1dcc2baeff50",
-      "replacement": "| `C10` | 2026-10-09; NONCANONICAL_SOURCE | [F3_REGULAR_REACHABLE_NO_GO.md](sources/upstream/TRIAD_F3_REGULAR_REACHABLE_FACTOR_OBSTRUCTION_20261009/notes/F3_REGULAR_REACHABLE_NO_GO.md); `6799794aebf6cb3a9dcf25f58a282324f73d7d0c22888244ecaf02f0aee13de5` | Original not found in inspected intake scope; historical expected hash retained.\n"
+      "replacement": "| `C10` | 2026-10-09; NONCANONICAL_SOURCE | [F3_REGULAR_REACHABLE_NO_GO.md](sources/upstream/TRIAD_F3_REGULAR_REACHABLE_FACTOR_OBSTRUCTION_20261009/notes/F3_REGULAR_REACHABLE_NO_GO.md); `6799794aebf6cb3a9dcf25f58a282324f73d7d0c22888244ecaf02f0aee13de5`; Original not found in inspected intake scope; historical expected hash retained. |\n"
     },
     {
       "line": 1070,
@@ -679,7 +679,7 @@
       "line": 1084,
       "gate": "S2-06",
       "before_sha256": "76a5d90313015ca733cdba7dc30234cb0e743481e9ef674e3fcf8011c9bed789",
-      "replacement": "| `R3_REQUEST` | 14 Oct 2026 current user communication; USER_REPORTED_NOT_ENGINE_RECEIPT | [R3_REQUEST_AND_STATUS_RECEIPT.md](sources/current/R3_REQUEST_AND_STATUS_RECEIPT.md); `472f5a38cb52c10f20194c1a1e2b8faceb08e381285129b5d83e66f4f779aaa8` | Original not found in inspected intake scope; historical expected hash retained.\n"
+      "replacement": "| `R3_REQUEST` | 14 Oct 2026 current user communication; USER_REPORTED_NOT_ENGINE_RECEIPT | [R3_REQUEST_AND_STATUS_RECEIPT.md](sources/current/R3_REQUEST_AND_STATUS_RECEIPT.md); `472f5a38cb52c10f20194c1a1e2b8faceb08e381285129b5d83e66f4f779aaa8`; Original not found in inspected intake scope; historical expected hash retained. |\n"
     },
     {
       "line": 1121,
