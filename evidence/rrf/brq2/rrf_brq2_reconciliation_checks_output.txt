@@ -1,0 +1,11 @@
+PASS V1 dyadic decoder n=2 pairs=16
+PASS V1 dyadic decoder n=4 pairs=256
+PASS V1 dyadic decoder n=8 pairs=65536
+PASS V1 dyadic decoder n=16 pairs=20000
+PASS V1 dyadic decoder n=32 pairs=20000
+PASS NC corrupted decoder fails at n=8
+PASS V2 composite collision (identical nonzero Z, opposite sign) cases=38 n<=60
+PASS V3 odd-prime collision Gamma(X,Y)=Gamma(U,V), products +1/-1 primes=[5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47]
+PASS V4 zero fibre with both signs (non-dyadic n<=40) cases=34
+PASS V5 singleton(2): u^n != -1 = r; arg in (0, pi/n) for n>5; real positive at n=5 n=5..200
+PASS V6 hexagon Z = lambda*W on the 6-cycle
