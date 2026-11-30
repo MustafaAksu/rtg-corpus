@@ -1,0 +1,43 @@
+Bu, Alfonso Gomez önerisi için hazırlanmış bir inceleme. Önce önerinin kendisinin repoda olup olmadığına ve #421/#423'ün güncel durumuna bakıyorum.
+
+
+
+İki aday ispatı da bağımsız olarak kontrol ettim ve incelemenin **VERIFIED** sonucuna katılıyorum. Bu kontrolü GitHub'a henüz kaydetmedim, çünkü önerinin kendisi repoda yok.
+
+
+
+**Aday 1 — Regular embedded threefold obstruction.** Argümanı adım adım okudum ve doğru.
+
+- ℝ⁴ içindeki C¹ gömülü bir 3-fold, yerelde dH₀≠0 olan bir H'nin sıfır kümesi olarak yazılabilir. Bu yüzden ispat genel durumu kapsıyor.
+- İki graph da O(3) olduğundan dH₀ parent düzleminde sıfır.
+- İki graph arasındaki fark `t⁵·a·u + o(t⁵)`. a sıfırdan farklı bir kompleks sayı olduğu için u'yu çarpmak child düzlemindeki bütün yönleri tarıyor. Buradan dH₀=0 çıkıyor, bu da çelişki.
+- Gereken regularity C¹ ve o(|z|⁵) kalıntısı; inceleme bunu doğru söylüyor.
+
+**Aday 2 — Parent-only successor separation.** Önce cebiri elle kontrol ettim. `iba + 2Re(ibā) = ibā` özdeşliği, b gerçel olduğundan doğru. Buradan `K = (n−m)b²(−7/9 − i√3/3)` ve `ΔQ⁺ = 2Re(K)Q⁵ = −(14/9)(n−m)b²Q⁵` çıkıyor.
+
+
+
+Ardından tam C1 map'ini doğrudan altı adım iterasyonla çalıştırdım; burada aday ispatın formüllerini kullanmadım. Sayısal sonuçlar ispatla örtüşüyor:
+
+| (n,m) | K (sayısal)         | ΔQ⁺/Q⁵ (sayısal) | İddia        |
+| ----- | ------------------- | ---------------- | ------------ |
+| (1,0) | −0.38111 − 0.28290i | −0.762222        | −14/9 · b² ✓ |
+| (2,0) | −0.76222 − 0.56580i | −1.524444        | ✓            |
+| (3,1) | −0.76222 − 0.56580i | −1.524444        | ✓            |
+
+Kalıntı argümanı da doğru. R'nin 4-jet'i sıfır ve R child değişkeninde çift; bunlardan `D_dR = O(|z|⁶)` ve fark için `O(|z|¹¹)` çıkıyor. Bu tahmin türev regularity'si gerektiriyor. İncelemedeki C³ uyarısı bu yüzden yerinde: C1'de ve C^∞ olan C2'de sorun yok, ama yalnızca C³ jet hipotezi yetmez.
+
+
+
+**Kapsam notları:**
+
+1. **κ=1 dilimi:** İki sonuç da flat κ=1 class-C diliminde geçerli. #421 için istediğim C-1 düzeltmesi burada da aynen uygulanır: bu sonuçlar Q4 kapasitesi olan κ≠1 rejimi hakkında bir şey söylemiyor.
+2. **Raw ile karşılaştırma:** RER C09'daki raw katsayı `−(n−m)(2κ²/9)Qs⁵` (C09 kaydı, ilgili bölümün 50. satırı). Ancak raw kayıttaki trial graph `B_κ` ile native trial `C_b = ibQz` aynı normalizasyonda değil. Bu nedenle −2/9 ile −14/9 arasındaki 7 kat fark anlamlı bir karşılaştırma değil. Söylenebilecek tek şey, katsayının her iki modelde de sıfırdan farklı olduğu. "Katsayı model bağımlıdır" ifadesi ancak trial'lar eşleştirilirse kullanılabilir.
+3. **Sınıflandırma:** Aday 1 için önerilen [THM] EXACT_LOCAL, aday 2 için [ALG] EXACT_LOCAL uygun görünüyor. Sınırlar: sabit cubic trial, b≠0, iki sabit sonlu yaş ve küçük bir ortak yerel domain.
+
+**Kayıt için eksik olanlar:**
+
+- **Kaynak kaydı:** Alfonso Gomez'in özgün önerisi repoda değil, ve elimdeki inceleme metninin yazarını da bilmiyorum. Bir bilimsel kayıt açılabilmesi için önce özgün metnin bir `upload/...` branch'ine değiştirilmeden konması ve hash'inin alınması gerekiyor.
+- **Atıf:** Kaynak repoya girdikten sonra Alfonso Gomez'in katkısının nasıl atfedileceğine siz karar verin.
+
+Bundan sonra bu bağımsız kontrolü, betik ve çıktısıyla birlikte #423'e ya da ayrı bir PR'a kaydederim. Bu kontrol #421 §3.4'teki iki açık karşılaştırmayı kapatıyor; ama #421'in C-1 düzeltmesini ya da 18+2 kapsamını değiştirmiyor.
