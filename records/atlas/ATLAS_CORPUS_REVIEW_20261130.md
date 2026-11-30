@@ -13,7 +13,7 @@ Full reading of the 18 inputs (20,439 LF-terminated lines, 2,706,150 bytes) plus
 | 01 | METH | `methodology-v1.4` | 983 | same tag | FULL READ; first findings recorded |
 | 02 | PROG | `programme-v1.5` | 641 | moved | FULL READ; 38 IF dispositions recorded; endpoint reconciliation pending |
 | 03 | OFN | `ofn-v0.13` | 1613 | moved | FULL READ; 44-ID inventory; endpoint reconciliation pending |
-| 04 | DYAD | `dyad-v6.4.24` | 1638 | same tag | PENDING FULL READ |
+| 04 | DYAD | `dyad-v6.4.24` | 1638 | same tag | FULL READ; 155-ID inventory; endpoint/artifact reconciliation pending |
 | 05 | TRIAD | `triad-v1.7` | 1117 | same tag | PENDING FULL READ |
 | 06 | GEN | `gen-v2.10` | 1420 | same tag | PENDING FULL READ |
 | 07 | UVM | `uvm-v0.7.2` | 609 | moved | PENDING FULL READ |
@@ -315,8 +315,259 @@ Each administrative ID is accounted for below at the producer class/consumer sco
 
 Unnumbered current content also reviewed: K2/K3/network hypotheses and build spine, orientation/event vocabulary, shortest-arc label facts, IQP-E/FSP/FSP-U capacity implication, Gram bound, tetrad coincidence, candidate generator constraints, six-step selection, class-C lock/defect/cubic/causal/realization/canonicity/shape and isolation/independence frame, conditional census example. Atlas carries most as local or shared labels; new missing/overstated scopes in A-OFN-02/09/15–21. Preserve exact domain/grade and avoid presenting SESSION/CAND as adopted technical RIDs. Nine OFN guards and high-risk table have D1.L4 home. Appendix A/B/C historical material reviewed; only operative rejection and nonclaim boundaries belong in live Atlas. Do not copy all older proof and release chronology. Detailed artifact availability, actual historical-source comparisons and all downstream edges remain to be reconciled in endpoint passes. OFN.O9 and O14 proposed retired after checking all old-key uses; O6 proposed scoped retention/rewording under A-METH-04, O10 reword, O11 retain. No new L5 key allocated before consolidation.
 
-## 5. Checkpoint and next action
 
-Current progress: 3/18 input documents fully read (METH, PROG, OFN), Atlas Method fully read; all 20 frozen file identities independently checked. Full Atlas and 15 other inputs remain. First three passes record 12 A-METH, 16 A-PROG and 27 A-OFN proposed findings (55 total), 38/38 preliminary Programme IF dispositions, 44/44 OFN registered IDs inventoried (43/44 lexical coverage, one missing and one duplicate home). This is not a whole-Atlas semantic coverage PASS. The freeze manifest remains byte-identical. No canonical DSN, noncanonical source, Atlas file, BASELINE, source archive, pipe state or tag is edited. No review request to Claude. The review branch is an accumulation checkpoint only. The first-pass RECOG ref transcription error was resolved as recorded earlier. Independent bounded exact SymPy checks in §4.3 (swapped diagnostic rays), plus short algebraic checks; no native Atlas checker, publication builder or owner certificate replay. The stronger normalized chirality remainder is a new proposed scientific-scope finding, not an adopted correction or a full-map counterexample.
+## 5. Fourth pass — Dyadic Oscillator v6.4.24
 
-**Next source:** Dyadic Oscillator `dyad-v6.4.24` (all 1,638 lines), release/adoption record and relevant interfaces. Reconcile all owner claim IDs/OPENs, primitive vs wrapped/NF/return frames, p-family/cascade, OPEN3/21 premises and analytic OPEN20, OFN class-C dependencies, RECOG/NUMGEN interfaces, and actual Atlas D2/L5. Continue same branch and frozen inputs. Full reading, typed coverage and cross-source checks remain separate. Consolidate only after all documents; no intermediate Claude review, no new Atlas edition yet.
+**Identity and reading extent.** [OWNER: DYAD v6.4.24] `dsn/RTG_DYADIC_OSCILLATOR_DSN.md`, annotated tag object `99a10e998b52222bdece08518d1e38032865f400`, peeled commit `f0af6392ed560b55aedc640bc166f0b87f612f7c`, file blob `1ab27d7fe0e95b2777fa0698e87d3e34782144f3`, SHA-256 `10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16`, 285,321 bytes / 1,638 LF lines, same as the Atlas v0.15 source pin. Identity checked at freeze. Full text read in contiguous ranges 1–130, 131–280, 281–410, 411–535, 536–665, 666–790, 791–865, 866–945, 946–1050, 1051–1170, 1171–1300, 1301–1450, 1451–1540, 1541–1638, including all of §§1–9, Local Tag Aliases, Appendices A–G, 17 scope guards (SG-1–16 and SG-19; 17/18 unassigned), the §2 lifecycle registry, §7 imports, §8 artifacts, and the complete Appendix E claim/evidence matrices. Release record `records/dyad/RTG_DYADIC_v6_4_24_RELEASE_RECORD.md` at tag read in full. PI adoption on 11 Nov 2026 of exact r2 candidate SHA-256 `014e1ac3be8c21d0e70afb72f23f7592528b01ffc5cd6390628721cc69e98958`, review PR #213 / 5857204402; three publication status lines only; 38 edits, four result registrations including S1 and three artifact registrations; displayed NOT-AREA-PRESERVING grade THM→ALG. Prior C0–C11 and Q1–Q17 checks are release-reported, not rerun here.
+
+Comparison: Atlas v0.15 D2 and targeted cross-domain lines, full RID token/head enumeration against actual text, targeted §2/§6/§7/§8/E claims; DZT v0.19 §§6.3,7; OFN v0.13 and Programme v1.5 as read in previous passes; DYAD inbox index at frozen checkpoint (targeted read) and full NUMGEN v1.22, DZT v0.19, OFN v0.13, UVM v0.7.2 notices and OFN BR-Q6 finding; historical `DYAD_SOURCE_RECOVERY_LIST.md` selected entries, v6.4.24 backlog, corpus intake 23 Nov record/CSV selected entries. The old 140-file missing count belongs to a prior recovery snapshot and must not be copied as current. Consumer notices are scoped evidence, not substitute endpoint full reads. Current source-only check covers all registered result IDs; does not execute the Atlas checker, the owner build, Arb, original exact certificates, or LIT proof campaigns. Later receiving, historical-source and full semantic link checks remain separate.
+
+### 5.1 Proposed findings
+
+| Key | Class / destination | Observation | Proposed action / acceptance criterion |
+|---|---|---|---|
+| A-DYAD-01 | coverage / D2 | 155 unique registered DYAD tags: 65 result/definition IDs, 15 OPEN IDs, 75 artifact IDs. All 65 have exactly one Atlas record head; E.1 and E.2 each contain exactly the same 65. All OPEN IDs occur in shared lifecycle homes. Only 14/75 artifact IDs occur as exact tokens in Atlas (many file-name pointers exist). | Retain mathematical heads, preserve lifecycle aliases, require reasoned typed artifact coverage per Method §4 and checks. Do not equate exact-ID counts with semantic or evidence PASS. Inventory in §5.4. |
+| A-DYAD-02 | D-PIN / owner maintenance | §Local Tag Aliases L24 and CAND lookup L33 name Methodology v1.3 as governing, whereas header §7.0 pins adopted v1.4. Historical provenance in §6.14 is explicitly v1.3. | Align only current governance citations to v1.4, retain historical tag normalization mapping. Keep declared alias expansions and actual displayed grades, especially CAND-prefixed THMs. |
+| A-DYAD-03 | D-RID / DYAD.X4 | Three previous missing result RIDs are present since v6.4.24; remaining cubic radial rate across p is a RECOG-ALG-NU3-CLOSED-FORM statement-level import (L699) per owner decision, not a missing DYAD-owned proposition. | Propose retire X4 as missing-owner-RID diagnostic; keep typed RECOG source and DYAD application, no invented DYAD RID. Reassess under A-METH-04 when consolidating. |
+| A-DYAD-04 | D-LINK / DYAD.X6 | DYAD-ALG-BRIDGE-LEMMA has a settled statement RID and its general-p proof is attributed to RECOG-ALG-LEADING-RETURN-EQUIVARIANCE. Programme IF17 documents custody. | Retain as typed proof/reference edge, not unresolved transfer. Remove duplicate administrative diagnostic if no residual issue. Do not re-own the general proof. |
+| A-DYAD-05 | D-PROOF(b) / L416–417 | Historical DYAD-THM-OPEN18 has a scope restriction L602: footprint predicate and branch legality not substantiated, unavailable for new downstream use; Atlas L416 merely calls it historical and refers to the current step-indexed result. The latter is not equivalent to historical footprint branch legality. | Explicitly preserve non-export scope and separate evidence obligation. Retain the current overlapping derivative intervals, rho4-zero uniqueness only in G, unwrapped angle and principal-lift agreement condition. Original program exits 0 unconditionally; printed results and owner O1/O3 evidence distinct. No new IA run. |
+| A-DYAD-06 | D-CONV / D2–NUMGEN | NC-17 is disambiguated in adopted NUMGEN v1.22 notice: q_* solves eta6(q)-q=0 numerically; q_{3/4} isolates rho4=0 at step 4, not the same quantity. Atlas L352 still records v1.21 deferral. | Update state of disambiguation; retain NUM and scan-limited status of q_* and certified interval scope of q_{3/4}. No proof repin from companion edition. |
+| A-DYAD-07 | D-SCOPE / L263,268, L6.1/6.4 | Q_min(C0)≈2.9159 and the P2 escape approximation are printed alongside ALG entries; mathematical identity of rank-one locus/eigenvalues does not certify the approximate minimizer or global escape law. Qc critical bound needs SG-8 strict pre-cross predicate. | Retain exact critical curve/kernel and saddle eigenvalues; annotate numerical approximation and local escape scope, seek source evidence before certifying global minimum/escape law. Qc exact threshold sufficient under named pre-cross, not an actual hitting proof. See §5.2. |
+| A-DYAD-08 | D-SCOPE / SG-3,19; L345–347 | Primitive wrapped Q_true, local lifted Q_prim and NF q differ outside their named equivalence. Raw fixed-radius angular coefficient 47/54, positive-ray coefficient 37/40, chart observable 245/216 and cubic-vector truncation 19/12 are not one scalar recurrence. | Retain guard and separate four objects. Historical fitted logarithmic coefficient 7/54 not certified exact long-orbit law. Retain RECOG-owned reciprocal-amplitude theorem on U and certified leading decay; no fitted-offset universality. |
+| A-DYAD-09 | D-SCOPE / OPEN3/21 | OPEN3 closure is scoped; exact static-offset identity and per-block residuals are DYAD-owned, primitive asymptotic T1/T2 and memory law use R9 at its declared track/rows. R9-free RECOG explicit-U phase existence and A1c D5B do not erase these theorem premises. | Keep distinction at each claim; no cycle in named chain DYAD NF/CTR → RECOG R9 → DYAD conditional T1/T2/OPEN21 → RECOG CD. Reconcile endpoints at RECOG pass. Preserve A-OFN-17/25 as separate proposed questions, not evidence against the smooth theorem. |
+| A-DYAD-10 | D-SCOPE / L380–381, owner L906 | Original OPEN21 rows remain adopted and S1 sharp rows are a separate conditional THM. C2' uses unconditional RECOG sharpened rows, not -C7 rows, and K'_j held at statement level. Old 'sharper C2' remains listed as not established despite S1. | Replace stale frontier wording with further/optimal C2 (RECOG-owned); keep unconditional-in-R9 and other remainder questions OPEN. Exact ceiling recheck in §5.2. No replacement of old K_j, no row mixing. |
+| A-DYAD-11 | D-LINK / DYAD.X10 + NUMGEN.N-A | L-PHASE row A (R) is at base points in U; (B) branch bound throughout U_T. I1–I5 in §7.0a compare historical NUMGEN v1.20.8; NUMGEN v1.22 actual import remains v6.4.22 (producer v6.4.19), 403/250, no R9 input. | Update actual consumer record. Do not claim U_NG inclusion, row B, optimality, or (R) on U_T\U before a basepoint enters U. Keep older historical I4 (no constant yet) in its historical context only. |
+| A-DYAD-12 | D-LINK / X1 + OFN/RRF | Adopted smooth embedding and averaging chart meet GEN C2 hypothesis, not physical choice. Current OFN v0.13 confirms scoped use; RRF v0.9 successor requires endpoint comparison. DYAD §7.0 old OFN/RRF versions are source-of-record at its release. | Refresh Atlas current consumer relationships without automatic proof repin. E2 uniqueness only among generators with zero linear part, F1–F3 exact germ scope, qualitative radius, no quantitative chart bounds from NF-REM. Keep analytic and physical OPEN. |
+| A-DYAD-13 | D-SCOPE / OPEN20 L553 | B-an (formal tangent-to-identity square root convergence), B-3 and B-6 (sixth root, exact equivariant analytic chart) distinct: B-6 iff B-an and B-3. Negative B-an excludes analytic involutions only under the named local germ hypotheses. Smooth embedding proof uses G∞^{-n} F^n, not unproved F^{-n} R∞ F^n route. | Add missing distinctions to frontier/typed proof edges; retain all remaining analytic, finite-C^k and radius gaps. Do not treat log F convergence as equivalent to root convergence without proof. |
+| A-DYAD-14 | D-PROOF / OPEN20 pilot | v6.4.24 SESSION pilot records exact stage 1, inconclusive stage 2, negative stage-3a route in declared m=2 chart, stage-2b finite-radius NUM slopes on one branch/overlap/direction. Literature basis carries FL-Q1/IMRN-Q1, complexified germ, separate 3-sum identification, arXiv v1 scope. Later LIT records not adopted DYAD results. | Retain qualifications, add P'(u)=α(c40+μu) exact owner-run SESSION only where useful. No certified jump, no theorem about analytic roots, no authorized campaign inferred from a notice. A certified nonzero jump would have only decision-rule scope. |
+| A-DYAD-15 | D-SCOPE / OPEN9 and Appendix B boundary note | L1377 says nonzero at p=b+1 and extra small p 'for b≥3', clean vanishing p≥b+2 without b upper limit; actual proved vanishing is b=2,3,4; b=5 nonzero all p≥6, all higher b still open. | Owner wording correction: restrict boundary note to proved degrees 2–4 (explicit p=3,b=3; p=4,b=4) and keep b=5 result separately. Do not infer universal high-degree survival/vanishing from direct resonance or finite scan. SG-16 likewise needs scoped phrasing preserving adopted b=5 route. |
+| A-DYAD-16 | D-SCOPE / OPEN9, raw/normalized frame | DYAD-THM-RAW-CUBIC current formula verified, historical source identity unresolved. RECOG normalized radial contraction p≥5 only, in Z frame; transport to W_p uses scale tan²(π/p). Header/summary 'all-p' shorthand must not extend across p=3,4 or arbitrary generators. | Retain finite p=5,6,7 quintic ledger and exact p ranges; separate raw one-step coefficient, normalized one-step ν3, p-step μ and subgroup strobe. No extrapolation to general coefficients. |
+| A-DYAD-17 | SESSION exact algebra / FC-DYAD-31 | Owner §2 L222 and Atlas L554 leave large-p behaviour of |Q_p| open, although adopted Q403 closed form directly gives explicit positive real amplitude and asymptotic. | §5.2 supplies a bounded derivation and independent symbolic expansion. Propose owner referral at consolidation; not an adopted closure, novelty claim or additional RID. DZT signed field norm unaffected. |
+| A-DYAD-18 | D-PROOF(b) / source recovery | 23 Nov intake CSV records full-digest matches for degree-ten verification record (renamed), dyad_return_qchi_exact.py, OPEN19 formal proof and selected OPEN20 B∞ records, Lemma F proof, OPEN3 P3 cert and output. Q403 extractor short-digest match and certificate name-only; P0/P1 ZIP name-only. Atlas L450 says extractor/certificate not in repository. | Replace blanket absence with precise located identity level and access path from intake manifest; link each cert to owner record, no proof replay inferred. Preserve uncertain original identity for name-only or ambiguous duplicate files. |
+| A-DYAD-19 | D-PROOF(b) / unresolved exact source pins | Intake records P5 remainder script under same name but DIFFERENT SHA-256 (wanted 80452d8a…787c, located 0d260838…bb50); P5 output, Lambda1 check and original P4 outputs not found in inspected scope. Beta-graded engine digest differs (wanted short dec08174…d774; candidate d35cb31c…dd1c); degree_b_vanishing_cert.py short-match, v2 absent. L-PHASE row-A script absent in 23 Nov intake but earlier verified ZIP member is documented in recovery list (30 Oct). | Do not count differing bytes as recovered original proof. Keep P5, beta-engine and original-source comparison obligations; use earlier existing verified ZIP/member evidence where applicable. No 'all missing' statement based on limited later search. |
+| A-DYAD-20 | D-LINK / DZT, AZ, PROG, OFN, NUMGEN, UVM | §7.0 and Appendix F reflect old DYAD publication checkpoint. DZT v0.19 actual conditional norm theorem consumes Q403 at v6.4.24; NUMGEN and OFN now answered via their adopted editions; AZ v0.10, Programme v1.5 and UVM v0.7.2 current notice entries. | Current Atlas cross-links to latest actual source use (verify owner ledger in later pass), preserve historical crosswalk by tag and old explicit proof pins. Do not treat filed notice as acceptance or automatic repin. |
+| A-DYAD-21 | D-CONV / DYAD.X8 | Exact SU(2) half/full energy ratio 4 and 0.024→4/125 conversion are bookkeeping with declared premises; Pre-Legacy face flux is an external input. UVM v0.7.2 retains no certified deficit, single-jet and state/metric/source conditions, reference-only smooth chart. | Reconcile with UVM pass; keep five existing hypotheses and no h-transfer or amplitude correction. Preserve candidate grade; no physical source or geometry theorem. |
+| A-DYAD-22 | SESSION / OFN BR-Q6 interface | Frozen DYAD inbox has OFN finding on finite binary register linear resonance and local obstruction to exact intertwining with nonlinear T. Not adopted in DYAD v6.4.24 or OFN v0.13. | Record pending owner-interface question, not canonical Atlas result. Six-cycle and parasitic two-cycle match J(P1), not T; contraction forbids nonzero periodic image inside named local domain. Independent short scope check §5.2. No global or physical bridge inferred. |
+| A-DYAD-23 | scope/history / D2 L3–5 | Old queue snapshot L598 (NUMGEN.N-I1), previous version annotations, repeated release chronology, and mixed artifact-result entries exceed live Atlas remit. OPEN 14/15 optional; missing definitions in Appendix D remain missing despite partial recovery. | Remove obsolete queue snapshot after mapping genuine blockers to their owner frontier; retain exact operational guards, closed module aliases, adopted FAIL/RETRACTED distinctions (including 'not confirmed' itinerary mechanism not proved false), and source-level exceptions. Do not delete provenance needed for a live evidence limit. |
+| A-DYAD-24 | D-SYM / DYAD.X2 | J=Jacobian, J_NF, J_Z6 and extra raw jet; W vs W_DSN vs Z vs z; q family/subgroup/NF; G, κ, h, M, U used with distinct meanings. | Retain/reword X2, concise typed symbols and cross-domain collision references. No new symbol normalization of owner files; name chart, gauge, clock and physical amplitude at each use. |
+
+### 5.2 Bounded independent checks [SESSION]
+
+**Q403 amplitude and FC-DYAD-31 (A-DYAD-17).** Start solely from [OWNER: DYAD v6.4.24 §6.11 / DYAD-THM-Q403-PHASELAW], for p=4s, s≥2, L=e^{iθ}, θ=2π/p, I=i:
+```
+Q_p = L^5 ((1+i)L^2+(1-i))/(2(L+1)^4(L^2+L+1)).
+M_p = Q_p/(i L^3).
+((1+i)L^2+(1-i)) = 2L(cos θ−sin θ).
+(L+1)^4 = 16 L^2 cos^4(θ/2).
+L^2+L+1 = L(1+2 cos θ).
+M_p = (cos θ−sin θ)/(16 cos^4(θ/2)(1+2 cos θ))
+    = (cos θ−sin θ)/(4(1+cos θ)^2(1+2 cos θ)).
+```
+For p=8 this vanishes; for every p=4s≥12 it is strictly positive in the named embedding, since 0<θ≤π/6 and denominator positive. Therefore |Q_p|=M_p on that family. Exact checks: p=12 gives M_12=13−15√3/2=1/(52+30√3); Q_12=−M_12. The cancellation has the exact product identity (13−15√3/2)(13+15√3/2)=1/4. The real-analytic expansion at θ=0, independently evaluated by SymPy exact series arithmetic in this turn, is
+```
+M(θ)=1/48−θ/48+θ²/144−θ³/72+O(θ⁴)
+|Q_p|=1/48−π/(24p)+π²/(36p²)−π³/(9p³)+O(p^(-4))
+lim_(p→∞, 4|p) |Q_p| = 1/48.
+```
+This is an exact algebraic consequence of the adopted family closed form and a bounded analytic expansion, not new independent proof of the closed form, not a generic-s result, not a claim about normalized/other-frame coefficients. Positive M_p at the specified embedding does NOT determine the sign of its field norm; DZT's conditional absolute norm law remains unchanged. This meets the stated exact large-p target on the declared subsequence as a proposed SESSION deduction; the broader meaning of near-cancellation and owner closure criteria require owner disposition. No scientific adoption or novelty inference.
+
+**OPEN21 ceiling spot-check (A-DYAD-10).** Using the printed constants as exact rationals, independently executed Fraction arithmetic:
+```
+row A: K' + 517(256/225)^2(3/64) = 4768649/135000 → 8831/250
+       K' + (1296/5)(256/225)^2(3/64) = 491991/25000 → 492/25
+row B: K' + 163(256/225)^2(3/128) = 297997/33750 → 883/100
+       K' + (8149/100)(256/225)^2(3/128) = 5363269/843750 → 6357/1000.
+```
+All four published three-decimal ceilings agree; sharp bounds improve the old ceilings in both rows. Inputs K', R9 C2 and C2' are adopted statement-level data, not independently reproduced certificates. This does not certify P5, NF-INV, R9 or an unconditional theorem.
+
+**Critical ISP sufficient threshold (A-DYAD-07).** Under SG-8 write ρ=−x<0, η_wrap=−a∈(−π,0), x>0. To reach the critical curve in the crossing step requires ρ'=sin a−x≥ln 2, hence a≥a0=arcsin(ln 2), x≤sin a−ln 2≤a−a0 by the Lipschitz bound on sin. Then Q=x²−ax+a²≥a a0+x²≥a0²=Qc. This establishes the printed exclusion for Q<Qc at the named pre-cross; no converse, global minimizer or independent IA certification.
+
+**Finite periodic source obstruction (A-DYAD-22).** For a map H satisfying HF3=TH with image in the declared small local chart 0≤Q≤1/400, F3^6=id implies T^6 H=H. DYAD-THM-PRIM-CTR contradicts Q>0. Thus H is constant at P1. For a finite cyclic source and integer positive stride k, use the common multiple of its period and six in the target primitive clock, with the strict six-step return estimate along an admissible local orbit (the image stays in the chart at sampled times; additional intermediate-step domain must be checked for a stride contract if needed). No exact finite-register intertwiner to nontrivial local nonlinear T without changing contract; unit-Q hexagon lies outside proof radius. This is a SESSION scope check of the pending finding, not a new bridge.
+
+### 5.3 Existing diagnostic and endpoint disposition proposals
+
+- DYAD.X1 RETAIN scoped link, refresh OFN and RRF endpoints at their actual uses. DYAD.X2 RETAIN typed symbol guard. DYAD.X4 propose DELETE after link census (RID registration resolved; remaining item is imported RECOG result). DYAD.X6 RELOCATE to settled typed proof/ownership relation, not an open custody problem. DYAD.X8 RETAIN, update UVM conditions at actual endpoint. DYAD.X10 RETAIN scope and NUMGEN v1.22 source-use update with X10/NUMGEN.N-A shared home. Check every old key reference before any retirement; no key reuse or assignment in this working record.
+- D2 NUMGEN-related diagnostics N-A, N-B, N-C, N-D, N-E, N-F, N-L*, N-S*, N-R*, D1, T1, I1 remain pending NUMGEN pass except disambiguation and removal proposal for stale queue snapshot. DZT imports and AZ references pending their own full passes; A-OFN-17/25 concern class-C reduction and normalized remainder, not proof defects in the DYAD germ theorem. RRF and RECOG endpoints will check actual profiles and exact conditional premises, not force broad repins. No pipe disposition, owner edit or review request made.
+
+### 5.4 Registered-ID inventory and typed coverage worklist
+
+Full enumerated declarations in the tagged source (§2, §6, §8; 155 distinct). Atlas line numbers refer to v0.15. 65/65 result/definition IDs have one exact head each; E.1 and E.2 each have all 65. Identifier category THM=24, ALG=35, DEF=3, CAND=3 is NOT actual grade count (two CAND-prefixed results are adopted THM, one of them conditional; several compound/conditional grades in E.1). Shared OPEN rows preserve aliases/closed lifecycle IDs: seven ACTIVE, four PARTIAL, three CLOSED, one ALIAS. Untagged closed OPEN 1, 11, 13 (archived), 17, 18 and B5-ALLP are lifecycle metadata, not invented new RIDs. Artifact column records exact lexical RID hits and candidate filename mentions only; neither implies typed cert correctness or byte identity. Absence of exact RID is not a missing scientific claim. All 75 require link/custody check or justified exclusion in the eventual coverage map; use §8/E as owner evidence registry and do not inflate claim nodes. 17 scope guards all have D2.L4 home (SG-17/18 unassigned), export contract and Programme ceiling preserved. This pass is complete source reading with preliminary coverage, not final mechanical/semantic PASS.
+
+#### Results and definitions
+
+| RID | DYAD line | Owner Appendix E.1 grade | Atlas head line | Preliminary disposition |
+|---|---:|---|---:|---|
+| `DYAD-THM-RAW-CUBIC` | 190 | THM | 436 | retain home; apply scoped findings |
+| `DYAD-ALG-P567-LEDGER` | 192 | ALG | 437 | retain home; apply scoped findings |
+| `DYAD-ALG-DIRECT-WEIGHT` | 204 | ALG | 441 | retain home; apply scoped findings |
+| `DYAD-ALG-CROSS-IDENTITY` | 205 | ALG | 442 | retain home; apply scoped findings |
+| `DYAD-ALG-ALIAS-PHASE` | 284 | ALG | 371 | retain home; apply scoped findings |
+| `DYAD-ALG-LIEGAUGE-NORM` | 307 | ALG | 369 | retain home; apply scoped findings |
+| `DYAD-DEF-PRIMITIVE-MAP` | 438 | DEF | 260 | retain home; apply scoped findings |
+| `DYAD-ALG-NOT-AREA-PRESERVING` | 449 | ALG — RID new in v6.4.24 | 315 | retain home; apply scoped findings |
+| `DYAD-DEF-CRITICAL-CURVE` | 451 | DEF — new in v6.4.20 | 263 | retain home; apply scoped findings |
+| `DYAD-ALG-P6-FACEFLUX` | 465 | ALG | 322 | retain home; apply scoped findings |
+| `DYAD-THM-C21` | 469 | THM | 319 | retain home; apply scoped findings |
+| `DYAD-ALG-Q-INVARIANT-FORM` | 490 | ALG | 317 | retain home; apply scoped findings |
+| `DYAD-ALG-TAU-DETB` | 492 | ALG | 318 | retain home; apply scoped findings |
+| `DYAD-ALG-CUBIC-PARABOLIC` | 494 | ALG | 320 | retain home; apply scoped findings |
+| `DYAD-ALG-ISP-MAPS` | 502 | ALG — new in v6.4.20 | 267 | retain home; apply scoped findings |
+| `DYAD-ALG-QC-CRITICAL-AMPLITUDE` | 515 | ALG — new in v6.4.20 | 268 | retain home; apply scoped findings |
+| `DYAD-ALG-RAW-ANGULAR-MEAN` | 523 | ALG — new in v6.4.20 | 345 | retain home; apply scoped findings |
+| `DYAD-ALG-ONE-BLOCK-BURST` | 533 | ALG — new in v6.4.20 | 346 | retain home; apply scoped findings |
+| `DYAD-ALG-P6-LINEAR-ORDER` | 545 | ALG — RID new in v6.4.24 | 326 | retain home; apply scoped findings |
+| `DYAD-ALG-HOMOLOGICAL-RESONANCE` | 547 | ALG — RID new in v6.4.24 | 327 | retain home; apply scoped findings |
+| `DYAD-ALG-SIXSTEP-CUBIC-JET` | 577 | ALG — new in v6.4.20 | 337 | retain home; apply scoped findings |
+| `DYAD-THM-OPEN18` | 602 | THM-ALG via IA | 416 | retain home; apply scoped findings |
+| `DYAD-THM-OPEN18-STEP-MONOTONE` | 604 | THM-ALG via IA — new in v6.4.23 | 417 | retain home; apply scoped findings |
+| `DYAD-ALG-A1A2-LIEGAUGE` | 631 | ALG | 370 | retain home; apply scoped findings |
+| `DYAD-ALG-BRIDGE-LEMMA` | 633 | ALG | 362 | retain home; apply scoped findings |
+| `DYAD-ALG-KP-FRAME-SCALE` | 635 | ALG — new in v6.4.20 | 363 | retain home; apply scoped findings |
+| `DYAD-THM-OPEN11` | 646 | THM-ALG via IA | 415 | retain home; apply scoped findings |
+| `DYAD-ALG-NU5-P5` | 657 | ALG | 438 | retain home; apply scoped findings |
+| `DYAD-ALG-GLATTICE5` | 660 | ALG | 439 | retain home; apply scoped findings |
+| `DYAD-ALG-VANISH-B2` | 666 | ALG | 443 | retain home; apply scoped findings |
+| `DYAD-ALG-VANISH-B3` | 668 | ALG | 444 | retain home; apply scoped findings |
+| `DYAD-ALG-VANISH-B4` | 670 | ALG | 445 | retain home; apply scoped findings |
+| `DYAD-ALG-B5-ALLP-NONVANISHING` | 674 | ALG — new in v6.4.20 | 447 | retain home; apply scoped findings |
+| `DYAD-CAND-P0-DYADIC` | 676 | CAND | 471 | retain home; apply scoped findings |
+| `DYAD-ALG-Q3-DEG2-CANCEL` | 683 | ALG — new in v6.4.20 | 459 | retain home; apply scoped findings |
+| `DYAD-THM-Q403-PHASELAW` | 689 | THM | 449 | retain home; apply scoped findings |
+| `DYAD-ALG-PROTECTION-MATRIX` | 703 | ALG | 462 | retain home; apply scoped findings |
+| `DYAD-DEF-BRIDGE-EXPORT-CONTRACT` | 714 | DEF | 468 | retain home; apply scoped findings |
+| `DYAD-ALG-NF6` | 776 | ALG | 357 | retain home; apply scoped findings |
+| `DYAD-ALG-NF6-OBS` | 783 | ALG | 359 | retain home; apply scoped findings |
+| `DYAD-ALG-P5-RADIAL` | 787 | ALG — new in v6.4.20 | 340 | retain home; apply scoped findings |
+| `DYAD-THM-PRIM-CTR` | 789 | THM | 341 | retain home; apply scoped findings |
+| `DYAD-THM-NF-INV` | 793 | THM | 364 | retain home; apply scoped findings |
+| `DYAD-THM-NF-REM` | 797 | THM | 365 | retain home; apply scoped findings |
+| `DYAD-THM-NF-REM-C7-SHARP` | 806 | THM — new in v6.4.23 | 366 | retain home; apply scoped findings |
+| `DYAD-ALG-NF6-DEG10` | 808 | ALG | 367 | retain home; apply scoped findings |
+| `DYAD-ALG-OPEN3-LEADING` | 816 | ALG | 375 | retain home; apply scoped findings |
+| `DYAD-THM-OPEN3-SPIRAL-REM` | 825 | THM | 376 | retain home; apply scoped findings |
+| `DYAD-ALG-OPEN3-PHASE-OFFSET` | 845 | ALG | 377 | retain home; apply scoped findings |
+| `DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS` | 850 | THM | 378 | retain home; apply scoped findings |
+| `DYAD-THM-OPEN3-ASYMPTOTIC-PHASE` | 859 | THM | 379 | retain home; apply scoped findings |
+| `DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER` | 882 | THM | 380 | retain home; apply scoped findings |
+| `DYAD-THM-OPEN21-SHARP-ROWS` | 894 | THM [assuming: RECOG-THM-R9-SHARPENED-ROWS] — new in v6.4.24 | 381 | retain home; apply scoped findings |
+| `DYAD-THM-LPHASE-ROWA-REMAINDER` | 912 | THM | 385 | retain home; apply scoped findings |
+| `DYAD-THM-LPHASE-ROWA-BRIDGE` | 924 | THM (part (i) ALG) — new in v6.4.23 | 386 | retain home; apply scoped findings |
+| `DYAD-THM-LOCAL-INVOLUTION-GERM` | 953 | THM | 423 | retain home; apply scoped findings |
+| `DYAD-THM-ANALYTIC-CLOCK-BRIDGE` | 972 | THM | 429 | retain home; apply scoped findings |
+| `DYAD-ALG-CENT-KERNEL` | 992 | ALG | 424 | retain home; apply scoped findings |
+| `DYAD-THM-FORMAL-CENTRALIZER` | 1005 | THM | 425 | retain home; apply scoped findings |
+| `DYAD-THM-FORMAL-INVOLUTION-UNIQUE` | 1009 | THM | 426 | retain home; apply scoped findings |
+| `DYAD-THM-FORMAL-Z6-GENERATOR` | 1019 | THM | 427 | retain home; apply scoped findings |
+| `DYAD-CAND-FLAT-CENTRALIZER` | 1037 | THM | 430 | retain home; apply scoped findings |
+| `DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES` | 1041 | THM | 431 | retain home; apply scoped findings |
+| `DYAD-THM-SMOOTH-EMBEDDING` | 1050 | THM | 432 | retain home; apply scoped findings |
+| `DYAD-THM-SMOOTH-EQUIVARIANT-CHART` | 1056 | THM — new in v6.4.20 | 433 | retain home; apply scoped findings |
+
+#### Lifecycle registry
+
+| RID | DYAD line | Owner status (short) | Atlas shared reference line(s) | Preliminary disposition |
+|---|---:|---|---|---|
+| `DYAD-OPEN-TRANSPORT-HIGH-Q` | 131 | ACTIVE | 556 | shared lifecycle home; check status/scope |
+| `DYAD-OPEN-BREAKOUT-PHASE` | 138 | ALIAS of OPEN 5 [v6.4.20]. The identifier DYAD-OPEN-BREAKOUT-PHASE is kept | 556 | shared lifecycle home; check status/scope |
+| `DYAD-OPEN-SPIRAL-RESIDUAL` | 145 | CLOSED | 382 | shared lifecycle home; check status/scope |
+| `DYAD-OPEN-MORPHOLOGY` | 155 | ACTIVE | 556 | shared lifecycle home; check status/scope |
+| `DYAD-OPEN-LOW-Q-TRANSITION` | 162 | ACTIVE | 556 | shared lifecycle home; check status/scope |
+| `DYAD-OPEN-PHASE-MATCH` | 169 | ACTIVE | 556 | shared lifecycle home; check status/scope |
+| `DYAD-OPEN-INTERMEDIATE` | 176 | ACTIVE | 556 | shared lifecycle home; check status/scope |
+| `DYAD-OPEN-P-RESONANCE` | 183 | PARTIAL | 554 | shared lifecycle home; check status/scope |
+| `DYAD-OPEN-P2-SADDLE` | 241 | PARTIAL | 556 | shared lifecycle home; check status/scope |
+| `DYAD-OPEN-FORMAL-CENTRALIZER` | 248 | CLOSED | 382 | shared lifecycle home; check status/scope |
+| `DYAD-OPEN-INVOLUTION-REALIZATION` | 258 | PARTIAL | 553 | shared lifecycle home; check status/scope |
+| `DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER` | 271 | CLOSED | 382 | shared lifecycle home; check status/scope |
+| `DYAD-OPEN-PROJECTION` | 279 | PARTIAL | 556 | shared lifecycle home; check status/scope |
+| `DYAD-OPEN-WEDGE-IA` | 291 | ACTIVE | 556 | shared lifecycle home; check status/scope |
+| `DYAD-OPEN-MICROREGIME-IA` | 297 | ACTIVE | 556 | shared lifecycle home; check status/scope |
+
+#### Artifact registry
+
+| RID | DYAD line | Atlas exact RID reference line(s) | Candidate filename mention line(s) | Required follow-up |
+|---|---:|---|---|---|
+| `DYAD-ART-IA-CERT-FIXED` | 1183 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-IA-BULK` | 1184 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-STRIP1` | 1185 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-STRIP2` | 1186 | — | 415 | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-QMAX` | 1187 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-T1-TAYLOR` | 1188 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-T1-SIGN` | 1189 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-T2-BOUND` | 1190 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-OPEN18` | 1191 | 417 | 416 | verify typed cert/link & source identity |
+| `DYAD-ART-INBOX-20261030` | 1192 | 366, 386, 417 |  | verify typed cert/link & source identity |
+| `DYAD-ART-OPEN21-SHARP-ROWS` | 1193 | 381 |  | verify typed cert/link & source identity |
+| `DYAD-ART-BRIDGE-NOTE-CHECK` | 1194 | 315, 326 |  | verify typed cert/link & source identity |
+| `DYAD-ART-OPEN20-AN-PILOT` | 1195 | 553 |  | verify typed cert/link & source identity |
+| `DYAD-ART-NORM-P6` | 1198 | 369 | 277, 369 | verify typed cert/link & source identity |
+| `DYAD-ART-HOM-P6` | 1199 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-ACCUM-P56` | 1200 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-NORM-PSTEP` | 1201 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-GAUGE-BRIDGE` | 1202 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-BLOCK-CSV` | 1203 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-SPIRAL-FIT` | 1204 | — | 390 | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-JET6` | 1205 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-JET1` | 1206 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-RE-P0P1` | 1209 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-RE-P2B2` | 1210 | 366 | 361 | verify typed cert/link & source identity |
+| `DYAD-ART-RE-REVIEWS` | 1211 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-RE-REFEREE` | 1212 | — | 848 | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-RE-SUPPL` | 1213 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-NF6-DEG10` | 1214 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-OPEN19-SESSION` | 1215 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-OPEN19-KERNEL` | 1216 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-OPEN19-R0CERT` | 1217 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-NU5-P5` | 1218 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-LEMMA-F-RECORD` | 1219 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-OPEN3-P2` | 1220 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-OPEN3-P3` | 1221 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-OPEN3-RECORDS` | 1222 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-OPEN3-P4` | 1223 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-OPEN3-P4-RECORD` | 1224 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-OPEN3-P0` | 1225 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-OPEN21-P5` | 1226 | 380 |  | verify typed cert/link & source identity |
+| `DYAD-ART-OPEN21-P5-RECORDS` | 1227 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-OPEN20-BINF-RECORDS` | 1228 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-OPEN20-BINF-CHECKS` | 1229 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-LPHASE-ROWA` | 1230 | 386 |  | verify typed cert/link & source identity |
+| `DYAD-ART-LPHASE-P2B-PROV` | 1231 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-LPHASE-ROWA-RECORDS` | 1232 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-OPEN16` | 1233 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-OPEN17` | 1234 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-CYCLOTOMIC-P567` | 1235 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-P7-C06` | 1236 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-P5-LATTICE` | 1237 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-HOM-GEN` | 1238 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-ACCUM-GEN` | 1239 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-P-AUDIT` | 1240 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-P-CORE` | 1241 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-P-SUBGROUP` | 1242 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-Q403-CERT` | 1243 | 450 |  | verify typed cert/link & source identity |
+| `DYAD-ART-Q403-EXTRACT` | 1244 | 450 |  | verify typed cert/link & source identity |
+| `DYAD-ART-P-NORMALFORM` | 1245 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-P-CERTS` | 1246 | 459 | 459 | verify typed cert/link & source identity |
+| `DYAD-ART-SURGICAL` | 1247 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-B5-STEP3` | 1248 | — | 447 | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-B5-SEFF` | 1249 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-B5-ALLP-CERT` | 1250 | — | 447 | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-B5-DECOMP` | 1251 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-FRAW-B5-SWEEP` | 1252 | — | 447 | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-FRAW7-B5` | 1253 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-B5-SECULAR` | 1254 | 447 |  | verify typed cert/link & source identity |
+| `DYAD-ART-VANISH-CERT` | 1255 | — | 444, 563 | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-VANISH-BGRADED` | 1256 | — | 563 | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-VANISH-B234` | 1257 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-CHANNEL-CLASS` | 1258 | — |  | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-BRIDGE-NOTE` | 1259 | 315 |  | verify typed cert/link & source identity |
+| `DYAD-ART-ATLAS-P1` | 1262 | — | 327, 363 | resolve typed cert/link or reasoned exclusion |
+| `DYAD-ART-ATLAS-P2` | 1263 | — | 337, 340, 345, 346 | resolve typed cert/link or reasoned exclusion |
+
+Unregistered items also read and dispositioned in scope: lifted/wrapped fixed-point inventory, Jacobian, ISP definitions/critical threshold and saddle approximation, crossing/morphology/overshoot, exact return-vs-truncation expansions, fitted history, Lie-gauge/normalization distinctions, OPEN9 recovered-definition table and its unresolved names, local germ/clock hypotheses and proof subclaims, seven adoption/consumer sections/appendices. Keep operative claims at exact grades and named scopes; link imported results to actual owners. For unnumbered exported statements test required-ID rule at consolidation; preserve known settled custody and avoid fabricated RID. Historical evidence and closed notices belong to source/records; carry live evidence limits rather than version chronology. Recheck all dependent source uses on endpoint passes. No owner claim or artifact removed.
+
+
+## 6. Checkpoint and next action
+
+Current progress: 4/18 input documents fully read (METH, PROG, OFN, DYAD), Atlas Method fully read; all 20 frozen identities independently checked. Full Atlas and 14 other inputs remain. First four passes record 12 A-METH, 16 A-PROG, 27 A-OFN and 24 A-DYAD proposed findings (79 total). 38/38 Programme IF preliminary dispositions, 44/44 OFN registered IDs inventoried, DYAD 155/155 registered IDs inventoried (65/65 result heads, 15/15 lifecycle lexical references, 14/75 artifact exact-token references; typed links and exclusions pending). Not a whole-Atlas semantic coverage PASS. Frozen manifest unchanged. No canonical DSN, noncanonical source, Atlas file, BASELINE, archive, pipe state or tag edited. No review request to Claude. The review branch is an accumulation checkpoint only. The earlier RECOG ref transcription error remains recorded. New checks in §5.2 are independent bounded exact algebra, symbolic series and rational ceilings, not owner certificate replay. Q403 large-p result is a proposed consequence for FC-DYAD-31, not adopted closure. Source evidence recovery is scoped to the inspected manifest, not fresh archive extraction or proof authentication.
+
+**Next source:** Triadic Birth–Lift `triad-v1.7` (all 1,117 lines), governing release/adoption record and relevant interfaces. Review T6-series/physical-vs-diagnostic distinctions, bridge-note scope and exact DYAD pins, Genesis birth contract/physical metrics/UV source boundaries, identity inventory, evidence gaps and existing Atlas D4a/D4b links. Continue same branch/freeze; no intermediate Claude review or Atlas edition. Consolidate only after all documents and explicit divergence check.
