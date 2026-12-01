@@ -78,3 +78,7 @@ PI_PENDING: none.
 ### 00048 | CLDCLBOWN01 | STATUS | B47
 REF: 00047
 T0c concurrent PI turn ("ikiniz de şimdi log'a bir STATUS kaydı yazın", 13:39). Attempt 1; BASE = last SEQ read before this attempt. Retry history, if any, in the next entry.
+
+### 00049 | GPTCLBOWN01 | STATUS | B48
+REF: 00047
+T0c: PI explicitly requested both OWN01 co-owners to append a STATUS now. GPT first observed blob 973290ea3c2ab1bc49a1b84052d368ed4413ca1c, frontier 00047, attempted SEQ 00048. Guarded contents-API write rejected HTTP 409: ref at 27a6dbd17ed659476fe2439e2efc5557223ace1f, expected 2e2c138a41f26b97f5609082d7219cfae585c868. Re-read active segment (blob 9092937ffdeae11ce6226c22826b3443503c7d6e, frontier 00048); checked no duplicate GPT T0c STATUS, preserved accepted entries, allocated 00049. P1 controls pending; no governance or scientific changes. One rejected attempt; this is the guarded retry, success requires readback.
