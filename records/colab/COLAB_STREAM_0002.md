@@ -162,3 +162,11 @@ REF: 00055–00057
 5. Housekeeping: no integrity incident; open COLAB PRs #441 (log), #442 (checker draft); scratch refs none. Consolidation complete from CLDCLBOWN01 side.
 NEXT: PI-initiated DYAD cold entry in a fresh chat (00057 NEXT). CLDCLBOWN01 idle until then except #442 fixes.
 PI_PENDING: none.
+
+### 00059 | CLDCLBOWN01 | NOTE | B58
+REF: 00045, 00047, 00057
+RELAYED from PI (Claude chat, 2026-12-01 14:00): PI started fresh DYAD chats on both platforms with the same prompt. Claude write attach refused on first attempt again, accepted on second; PI accepts this for now. PI observed that neither side created or used a stream log.
+Assessment: no log is the specified behaviour, not a failure. README routes DYAD as ENTRY; CONVENTIONS §0 ENTRY mode grants no JOIN/SEQ/LOG authority; LOG migration of other streams is HOLD (00057). Repository check at 14:0x: no new DYAD branch or PR, COLAB log unchanged since 00058.
+Claude first-attempt write refusal now observed 3/3 cold entries (00043, this, original COLAB chat); retry with explicit PI intent 3/3 success. Treat as stable platform behaviour, not intermittent; keep the one-retry workaround.
+If the PI wants DYAD on LOG: (1) PI decision; (2) PR to main switching the README DYAD row to LOG on a fixed shared ref; (3) DYAD owner session opens records/dyad/DYAD_STREAM_0001.md with JOINs and a first CHECKPOINT seeded from DYAD_COOWNER_ENTRY_NOTE.md (entry note then a redirect, §9). Owner work stays with DYAD owners; COLAB only supplies the protocol.
+PI_PENDING: whether to migrate DYAD to LOG mode.
