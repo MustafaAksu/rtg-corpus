@@ -37,15 +37,17 @@ AI sessions: read `CONVENTIONS.md` §0 and resolve the assigned stream here. **L
 
 For a local row with key `<key>` and identity code `<CODE>`, use shared ref `stream/<key>/live`, and the highest-numbered `records/<key>/<CODE>_STREAM_NNNN.md` (start 0001). For COLAB retain ref `chatgpt/colab-stream-20261201`, stem `COLAB_STREAM_` and identity code CLB. Do not rename or delete established shared refs. Follow §0 for safe first initialization and resumption. The route column is bootstrap material, not a second ongoing memory system; existing notes may lag. Only the assigned owners initialize their stream; no scientific status changes.
 
-| Stream | Identity code / alias | Key | Bootstrap route when needed |
+Identity codes are fixed uppercase ASCII alphanumerics (`[A-Z0-9]+`); stream names and aliases are navigation only. Programme (`PROG`) has its own operational log; its authorized Atlas-team roles remain unchanged. Do not duplicate Programme work in the ATLAS log; cross-reference when needed.
+
+| Stream / alias | Identity code | Key | Bootstrap route when needed |
 |---|---|---|---|
-| Collaboration | COLAB / CLB | colab | Existing shared ref (see above) |
+| Collaboration / COLAB | CLB | colab | Existing shared ref (see above) |
 | Atlas | ATLAS | atlas | `records/atlas/ATLAS_COOWNER_SESSION_ORIENTATION.md` |
 | Programme | PROG | programme | Atlas orientation (Programme lane); `records/programme/PROGRAMME_EDITORIAL_ASSIGNMENT_20261126.md` |
 | Dyadic | DYAD | dyad | `records/dyad/DYAD_COOWNER_ENTRY_NOTE.md` |
 | Triadic | TRIAD | triad | `records/triad/TRIAD_COOWNER_ENTRY_NOTE_20261030.md` |
 | Genesis | GEN | gen | `records/gen/GEN_COOWNER_ENTRY_NOTE.md` |
-| Discrete Genesis | TDRG / TDR-G | tdrg | `records/tdrg/TDRG_COOWNER_ENTRY_NOTE.md` |
+| Discrete Genesis / TDR-G | TDRG | tdrg | `records/tdrg/TDRG_COOWNER_ENTRY_NOTE.md` |
 | Relational Recognition | RECOG | recog | `records/recog/RECOG_COOWNER_ENTRY_NOTE.md` |
 | Dyadic Arithmetic Resonance | DZT | dzt | `records/dzt/DZT_COOWNER_SESSION_ORIENTATION.md` |
 | Arithmetic Resonance and Zeta | AZ | az | `records/az/AZ_COOWNER_SESSION_ORIENTATION.md` |
