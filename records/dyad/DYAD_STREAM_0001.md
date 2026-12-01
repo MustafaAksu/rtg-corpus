@@ -1,0 +1,25 @@
+# DYAD — Shared Stream Log 0001
+
+[SESSION] Operational continuity only; no scientific or release authority. Governing route: README.md and CONVENTIONS.md §§0, 6, 9 on main. Ref: stream/dyad/live. Append-only; PI-authorized integration at segment rollover only.
+
+### 00001 | GPTDYADOWN01 | JOIN | B0
+
+2026-12-01. ChatGPT joins as the assigned DYAD co-owner (OWN), following the PI's explicit instruction to refresh main and resume under LOG. This is the first JOIN of this chat in LOG mode; no identity is allocated for another participant. Read/write capability is available; authorized LOG writes only on the registered ref and active segment. This is ordinary co-owner continuity, not an independent blind review.
+
+Discovery: main bb0ed70e7d04d98dd6c87916a3a208593e0e474a; README blob d849e97969d9783defbc03ca19fae9860adb529b; CONVENTIONS blob 1b59e45ab9fd0e89c1c1c428fee9fb230ad03047. Before creation, the registered ref was absent, main's DYAD directory had no log segment, all-state PR query for the registered head returned none, and repository PR search for DYAD_STREAM returned zero. Created the ref from that main SHA and verified it still held that SHA without a segment or PR before first write.
+
+### 00002 | GPTDYADOWN01 | CHECKPOINT | B1
+
+IDS: GPTDYADOWN01
+
+**Sources and coverage (2026-12-01, entry-time live queries).** Bootstrap: records/dyad/DYAD_COOWNER_ENTRY_NOTE.md (blob 339f3a3ac631531a9d5d234de625d4d626475cfb; last owner stamp 20 Nov); BASELINE.md; owner release record; DYAD inbox index; current open PR list and DYAD-title PR search; PRs #345 and #287; Addendum 8a of records/dyad/DYAD_OPEN20_CPP_F1_TUBE_OWNER_REVIEW.md (blob 29c9db6089ea680dacb0b919eb1fa12eeba24e3c). Governing OWNER edition dyad-v6.4.24, adopted 11 Nov 2026: annotated tag object 99a10e998b52222bdece08518d1e38032865f400 -> commit f0af6392ed560b55aedc640bc166f0b87f612f7c; main and tag DSN blob 1ab27d7fe0e95b2777fa0698e87d3e34782144f3 match. Release record records/dyad/RTG_DYADIC_v6_4_24_RELEASE_RECORD.md (blob 2a71fad2d3c395533d4c842cfc25ab44b09a7ac5); tag, BASELINE and record agree on recorded SHA-256 10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16 (not independently recomputed here). Methodology v1.4 per current governance. No full proof or code replay on entry. Outgoing queue census and exhaustive per-file cross-stream PR impact UNVERIFIED.
+
+**Roles.** Claude owner/editor and mathematical auditor; ChatGPT co-owner and C++ implementer on this line; PI final authority. No role change.
+
+**Goal and last durable checkpoint [SESSION].** OPEN 20 B-an/B-6 ACTIVE. Stage 3c-a prepared; stage 3c-b prepared, not run (bootstrap report; preparation record DYAD_OPEN20_AN_STAGE3C_B_PREP.md). The latest owner-reviewed Boost/centred C++ line reached 2640 boxes at k=5, L1 hull 3.207925e-5, INCONCLUSIVE/REFINEMENT_CAP (entry-note report, PR #305). PR #345 merged at 357b963f4a8e33a2dd962952330761bda73a7c05: Addendum 8a corrects sample-midpoint misuse; certified D_lower <= D_true <= D_encl. Box 0 ratios D_encl/D_lower range 3.4e2 to 1.0e6 for k=1..5, upper bounds on overestimation, not lower bounds. Owner checked proposed T second-jet recursions; no completed tighter contractor or jump certificate is asserted. PR #287 open, PARKED, head 84c5341ab9fa5ffb209b8981e38b221082fed05e: MPFR alternative, not the current development route.
+
+**Eligible next action.** Resume bounded second-order jet development on the owner-reviewed Boost/centred checkpoint, not parked #287. Inspect exact prior implementation/evidence before modifying anything. Use affine initial lift (q0=0), full readout d=(w-phi_N(z))/z^2 chain rule, whole-disc p and q enclosures, and direct contractor bound D_jet=delta+r H (or min(D_old,D_jet)). Validate H_k as a whole-disc second derivative bound; report D_lower, D_old, D_jet, delta, necessary radius on the same four Addendum-8a boxes for k=1..5. Then fixed sample of 2640 boxes before a separate campaign decision. No scientific promotion. The alternative centred-tangent route is contingent on jet performance. Any scientific or evidence edits require the ordinary branch/PR rules.
+
+**Inbox.** pipes/DYAD/INDEX.md blob f6d32837b29bf05a9ea78a99e1a66e6c82c024cd: eight open items (OFN binary-six-cycle finding; AZ v0.10; LIT Prop. 5.3 scope reply; DZT v0.19; NUMGEN v1.22; OFN v0.13; UVM v0.7.2; PROG v1.5). The LIT reply has arrived; the prior bootstrap's awaited-reply wording is stale. Item dispositions remain owner tasks; no pipe changes made. Maintenance queue also retains v6.4.25 backlog §D (including deferred compaction and S2 as separately scoped).
+
+**PI_PENDING / blockers.** Per bootstrap and current scoped owner record: production 3c-b and its replay are not authorized; second-overlap scouting not authorized. INF-016 deferred; a certified jump is not itself a first-harmonic result or B-an/B-6 closure. No campaign or scientific review started during this entry; no independent source/proof/manifest replay. Reopen on new pipe items, owner source changes, or PI campaign decision. Preserve all frozen evidence.
