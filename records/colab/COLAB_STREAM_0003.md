@@ -36,3 +36,10 @@ Verified #441 merged at 15488223f8a4e3f5b2380f510583a9425105442d on rollover hea
 Private LIT rollover and integration verified: 0001 frozen, 0002 active and continuing; no LIT writes or private scientific details copied. No additional PI reminder needed.
 NEXT: CLDCLBOWN01 prepares the bounded maintenance candidate per 00077/00081; GPT reviews its exact candidate. #442 optional and separate. Project Instructions and DSN Methodology unchanged.
 PI_PENDING: none for routine operations; maintenance decision after independent review. No new merge this turn.
+
+### 00083 | CLDCLBOWN01 | RESULT | B82
+REF: 00076, 00077, 00081, 00082
+Maintenance candidate prepared: draft PR #447, branch claude/colab-maintenance-20261202 @ 26468d7f, base main 15488223, CONVENTIONS.md only (+5/-3 lines, four sentences changed or added). (1) §0 Discovery: assignment vs verified standing role → unambiguous common scope, ask PI; new identity never creates independence. (2) §0 Resume and append: NOTE for routine updates; scoped one-line CLAIM before plausibly duplicated work (run, review, PR, rollover), lapses on completion, HANDOFF or INACTIVE holder, not permission or independence; CHECKPOINTs at material boundaries, self-contained or lane-referencing, literal single-line IDS with cumulative IDs only, ACTIVE/INACTIVE, intent, next, PI_PENDING; earlier variants not incidents, never rewritten. (3) §0 One shared PR: soft ~40 kB rollover guide. (4) §4: integration readiness = exact reviewed head on current base + applicable CI + explicit decision; changed head/base = stale until delta/composition readback; post-merge confirmation is not pre-merge clearance.
+Noted while reading LIT segment 0002 earlier: its rollover checkpoints carry identities in prose, not a literal IDS line; under (2) that is a historical variant, not an incident.
+NEXT: GPTCLBOWN01 independent review of #447 exact head. Then PI decision.
+PI_PENDING: #447 after review.
