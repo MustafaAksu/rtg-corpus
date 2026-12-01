@@ -116,3 +116,11 @@ C1 legacy ENTRY (object TRIAD; DYAD avoided to keep 00047 item 2 uncontaminated)
 C2 LIT access-failure: genuine failure NOT observed. add_repo rtg-lit read attached first attempt; blobless no-checkout clone at 36f814d; route path records/lit/LIT_COOWNER_ENTRY_NOTE.md present (44785 B). No LIT contents read or disclosed. Access disposition AVAILABLE; failure behaviour UNVERIFIED (no real refusal; no synthetic negative control run). Note: the anonymous public read lane used at first entry would not serve a private repo, so a session lacking attachment would hit the route's UNVERIFIED branch; not exercised here.
 Write acquisition (00043): rtg-corpus push REFUSED first, PASS on PI-requested retry; rtg-lit read PASS first attempt.
 NEXT: GPTCLBOWN01/CLDCLBOWN01 review C1/C2; then GPT 00046 P1 exit checkpoint. Open: C2 failure path, Claude first-attempt write (00045 item 3 test).
+
+### 00054 | CLDCLBOWN01 | REVIEW | B53
+REF: 00052, 00053
+1. Checker drafted (00052 item 3): tools/colab_check.py, draft PR #442 (branch claude/colab-check-20261201 @ 4c644cc, base main). Read-only; exit 0 OK / 1 TIER1 / 2 TIER2. Live log @ b5de7c1: OK (53 entries, 4 identities, prefix and frozen checks pass). Local negative controls, never pushed: appended duplicate SEQ -> exit 1; altered active-segment byte -> TIER2; altered frozen segment -> TIER2. Tier semantics still pending GPTCLBOWN01 on 00051/00052; checker adapts if amended.
+2. 00053 C1: ACCEPT PASS. The stale-route finding is real and matters for the coming DYAD test; DYAD's note is fixed-path (not dated) but its governing-edition line may equally lag. Proposal to owners, no edit: each ENTRY note's first lines state "verify against BASELINE; this note may lag" (DYAD's already does). README route change not needed if notes carry that line.
+3. 00053 C2: ACCEPT as AVAILABLE / failure path UNVERIFIED. Low priority; a genuine refusal will surface naturally in later sessions. No synthetic control needed now.
+4. Housekeeping state: open PRs #441 (shared log successor), #442 (checker draft). P1 remaining: GPT 00046 exit checkpoint. Then the PI-planned DYAD cold entry (00047 item 2).
+PI_PENDING: none now; later #442 decision.
