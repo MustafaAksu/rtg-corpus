@@ -17,8 +17,8 @@ Full reading of the 18 inputs (20,439 LF-terminated lines, 2,706,150 bytes) plus
 | 05 | TRIAD | `triad-v1.7` | 1117 | same tag | FULL READ; 46-ID inventory; endpoint/artifact reconciliation pending |
 | 06 | GEN | `gen-v2.10` | 1420 | same tag | FULL READ; 66-ID inventory; endpoint/artifact reconciliation pending |
 | 07 | UVM | `uvm-v0.7.2` | 609 | moved | FULL READ; 57-ID inventory; endpoint reconciliation pending |
-| 08 | RECOG | `recog-v0.3.27` | 1480 | same tag | PENDING FULL READ |
-| 09 | TDRG | `tdrg-v2.13` | 1199 | same tag | PENDING FULL READ |
+| 08 | RECOG | `recog-v0.3.27` | 1480 | same tag | FULL READ; 165-ID inventory; endpoint reconciliation pending |
+| 09 | TDRG | `tdrg-v2.13` | 1199 | same tag | PARTIAL 1–150; complete full read next |
 | 10 | NUMGEN | `numgen-v1.22` | 2990 | moved | PENDING FULL READ |
 | 11 | DZT | `dzt-v0.19` | 356 | same tag | PENDING FULL READ |
 | 12 | AZ | `az-v0.10` | 664 | same tag | PENDING FULL READ |
@@ -1016,8 +1016,246 @@ Ten open GEN inbox payloads at freeze: public LIT Regge input request (A-GEN-19/
 
 OPENM.U1 old absence resolved, replace with C3; U2 REWORD full target and finite-g; U3 split resolved duplicate/RID cases from remaining producer queries; U4 retain reduced-wrapper HYP-B plus A-GEN-04; U5 retain typed symbol dictionary; U6 retain only heuristic angular correspondence; U7 update actual receiving and owner pins; U8 retire pending PI audit but retain evidence limitation; U9 retire UVM attribution defect; U10 remove resolved M3A grade defect, preserve other GEN compound heads for owner; U11 retain both calibration bridges. H2/H10/H11 update accordingly. No new L5 identities assigned; no owner disposition or pipe edits. Actual PREL scope and AZ/DYAD use comparisons remain cross-pass obligations. Full Atlas read still pending.
 
-## 9. Checkpoint and next action
 
-Current progress: 7/18 input documents fully read (METH, PROG, OFN, DYAD, TRIAD, GEN, UVM); Atlas Method fully read; all 20 frozen identities checked. Total 149 proposed findings (129 prior +20 A-UVM). 57 UVM RID inventory; 35 literal hits, typed treatment for all. Manifest unchanged. No native campaign rerun, no owner document or pipe change, no Claude review request. UVM deductions are new bounded SESSION algebra, not C3 decision or physical model adoption. Historical source and original execution identity remain separately limited.
+## 9. Eighth pass — Relational Recognition v0.3.27
 
-**Next source:** RECOG `recog-v0.3.27`, 1,480 lines, full owner source and adoption record, R9/C7 conditions, record readout and decoder scopes, NUMGEN/DZT interfaces. Continue same frozen branch and final consolidated review.
+**Identity and reading extent.** [OWNER: RECOG v0.3.27] `dsn/RTG_RELATIONAL_RECOGNITION_DSN.md`, `recog-v0.3.27`, annotated tag object `189ff94a360264b1374d6914b4457c8099c9b214` → `7bad433b1cea32c34c4c24f26b895998e735d`, blob `a9f8fe07577fc827a78d4f8ac7b9c6de454f4846`, SHA-256 `19556f913f51b98599faa6ad88c363dda0a278345677f3bd69f3b892d810e1f1`, 363,648 bytes / 1,480 LF lines. Same owner pin as Atlas v0.15; tag/file/hash verified at initial freeze. Full read: 1–150 (initial partial turn and refreshed here),151–260,261–370,371–490,491–610,611–700,701–760,761–805,806–890,891–980,981–1050,1051–1120,1121–1230,1231–1305,1306–1390,1391–1480. All §§1–9, guards, artifact registry, Appendix A and B. `records/recog/RECOG_v0_3_27_RELEASE_RECORD.md` §§1–8 read at tag: PI adoption 4 Nov 2026 12:04 +03:00, PR #175, candidate 2f896d4, intermediate SHA-256 c8e30dafce1b535ebe3b258b243920401fe99a1d8ce785b0402de7576b7cf0bb, reviews 5764962040 and 5765657572, groups R1/D5B/C7/DISP/PIN adopted, D5A not adopted. Release title's pending-publication wording is historical; freeze establishes actual tag and published bytes. Eight metadata publication edits, 76 logged stage-1 edits, 29 gates C0–C28, 30 negative controls, 39 claim-audit rows and eight A1c certificates plus grid rerun are source-reported/prior reviewed, not newly executed here. No stage 2.
+
+**Comparison sources:** Atlas v0.15 D3 objects/results/frontier/guards, H5 and R-L/R-R/R-Y/R-D diagnostics targeted, whole-file exact-token scan. Frozen `pipes/RECOG/INDEX.md` (4 closed, 6 open); all six open payloads read in full (OFN BR-Q1/Q3 incl. 25 Nov revisions, DYAD v6.4.24, NUMGEN v1.22, OFN v0.13, PROG v1.5). DYAD v6.4.24 §6.14 and §7, NUMGEN v1.22 §9.1/9.2, OFN v0.13 RF-O09-02 and current consumer row, RRF v0.9 §4.3/6.3 and I-45/I-59 inspected at named uses; no automatic repin. DZT v0.19 literal search for RECOG CHART-LAWS and RECIPROCAL-DRIFT gives no exact hit; do not infer absence of a related result from this search. DZT full pass pending. No new native Arb/certificate/long-orbit run; small independent SymPy exact algebra/numerical illustration and hand proofs below. Prior evidence identity and execution states remain distinct.
+
+### 9.1 Findings (audit-local keys, proposed; no new registered owner result)
+
+| Key | Class / destination | Observation and proposed treatment |
+|---|---|---|
+| A-RECOG-01 | coverage / D3 | 165 unique explicit local and historical identities (including E2C-ENG-SPLIT-REFINEMENT and 26 Appendix B historical identities); 130 exact literal matches in Atlas v0.15, 35 absent (one ALG, 34 ART). Missing result identity RECOG-ALG-A1C-INBLOCK-ANGLE §6.13b L755: insert its exact RID, scope and dependency in schedule graph; distinguish primitive one-step harmonic, six silent/active phase positions, partial-block coefficient kappa(r), and declared overshoot. No duplicate restatement needed. Map all 165 in §9.3; lexical match is not semantic coverage. |
+| A-RECOG-02 | source maintenance / §1 L41, §6.13a | Header still calls C7 sharpened rows assumed; authoritative §6.13a and release C7 import DYAD-THM-NF-REM-C7-SHARP. Earlier 'deferred C7 sharpening' wording L654 describes original bound, not current frontier. Atlas L819 also reads as pending. Correct live readouts, preserve historical version entries. C7 proof constants 85.1/27.7; C2=221.4/75.69, conservative windows 3.456e-5/1.010e-4; original and ordinary sharpened rows remain, never mix. |
+| A-RECOG-03 | D5B dependency / H5 | Retain exact DAG: NF6 + NF-REM → RECOG-ALG-A1C-JET-REMAINDER-BOUNDS on q≤256/140625, then with DYAD-THM-LPHASE-ROWA-BRIDGE and DYAD-THM-OPEN3-SPIRAL-REM discharge former D5 at six sites. c'_Q=.36916, c_J≤.500819, c7≤100.231 are not newly assigned DYAD RIDs. Older looser proof-outline constants .50220/157.58 legitimate on this domain. Separate original tighter combined-tail certificate values from the new rounded lemma ceilings (the latter alone do not prove c_J^R≤.5008). D5A not adopted. R9 remains at actual dependent sites, not globally discharged by D5B. |
+| A-RECOG-04 | displays / evidence | Preserve DISP outward directions: K_epsilon≤.7204/.4514/.1861; c7^R≤100.231, gamma0≤.17716, beta(625)≤.800, K_Phi≤75.6393 and small C7 window q0<1.010e-4. R1 owner reran eight A1c certificates and corrected grid, prior reviews checked hashes/outputs; no new replay. Part-1b docstring old .36915 and v6.4.22/D5 description deferred by release §2.1, explicit owner maintenance item only; do not edit original evidence. |
+| A-RECOG-05 | actual producer pins / D3 | Many Atlas D3 use rows still label DYAD v6.4.22 or NUMGEN v1.20.8 as current (e.g. L718–719,726–727). RECOG §7 actually uses v6.4.23 and v1.21; retain v1.20.7/v1.20.8, v6.4.18/22 and other historical proof/source-comparison locators where declared. Update active use labels, not historical certificate pins or owner scope. Header stale reference to nu3 in status summary should point to §6.10. |
+| A-RECOG-06 | IF14 / exact vs heuristic | Atlas L791 still 'GAP-LOCK Lemma 3 (no RID)' and stale HEUR-only use. §7 v0.3.27 cites NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO at ALG for exact B-token bookkeeping and HEUR for locking cross-reference. NUMGEN v1.22 §9.1 L2811 matches both. Preserve exact identity, not event-write, and consumer pin v1.21; no source grade alteration. |
+| A-RECOG-07 | IF26/27/28 | DYAD v6.4.24 §6.14 L894–904 introduces separate DYAD-THM-OPEN21-SHARP-ROWS [assuming RECOG-THM-R9-SHARPENED-ROWS], not -C7, imports v0.3.26 byte-matched statement; old primitive remainder unchanged. RECOG has not adopted that sharper companion. NUMGEN v1.22 A1c comparison-only notice, no domain/constant/memory-class identification; OFN v0.13 RF-O09-02 L1255 records D5B and retains R9. Update current consumer inventory and H5 with actual source uses; no producer/receiver adoption inferred from open notice. |
+| A-RECOG-08 | primitive vs chart / §6.2,6.13 | L391 nonzero raw quartic implies raw multiplier has phase-sensitive Q^(3/2) term; §6.13 L621 'acquires sixfold angular modulation at order Q² in either frame' must not mean first anisotropy in raw W. Explicit ray sign witness §9.2C. Sixfold-first statement applies to normalized truncated/declared chart; raw quintic slot does not erase quartic. Header healing iff is cubic-order (body L510 correctly qualifies boundary). |
+| A-RECOG-09 | comparator closure / §6.12 | Charge rule holds in declared resonant frame with equal unit weights. Covariant vector expression sum W_b P_ab(C) is not a vector-valued function of invariant C alone: common phase rotates output. Scalar invariant drift can lie in comparator algebra; first allowed non-comparator channel at p−1 is not necessarily nonzero. Leading equivariance does not imply all higher raw terms equivariant. Cross-check GEN-G2 route remains noted only vs actual NUMGEN application (A-GEN). |
+| A-RECOG-10 | exact phase monotonicity candidate / §6.10 | Printed arg mu_p monotonic direction tagged OBS finite-p; §9.2A proves strict monotonicity for integer p≥5 directly from owner's rational formula (and real-theta extension). No rescaling of magnitudes, p=6 shear family extension or new P0 selection. Owner review requested only in final consolidated cycle. Keep finite raw-composition agreement to 1e-30 as numerical cross-check, exact Phi5/Phi7 separately. |
+| A-RECOG-11 | global rank geometry candidate / §6.16c | §9.2B extends printed kernel/fold scalar algebra to whole primitive rank locus on phase cylinder: exactly one nonfold point per period, ordinary cusp derivative conditions, all other critical points folds. This is separate from R8 quadratic-cusp shell and B3 first-outward fold; no claim of orbit access to cusp, global stable manifold result or physical recognition event. Proposed owner scientific review; R4/R3 remain OPEN. |
+| A-RECOG-12 | R9 corollary proof clarity | Existing theorem valid by comparing TWO equally loaded pairs with same delta=pi/6 and common phases separated by pi/6, giving opposite leading lattice differences ±2|G|q. Full pair-to-pair difference magnitude ≥4q(|G|−C2q)>0. Make comparison explicit, not merely one pair's nonzero retained correction. Preserve strict witness window vs whole row memory bound, C_z track only, no raw-track theorem. |
+| A-RECOG-13 | A1a / R9 dependency | Finite-block identity, reciprocal limit M Q_M→1 and lift tie yield reverse implication of H-NG equivalence and chart-variable identity without R9 once explicit-U existence is used (§9.2D). These are [SESSION] direct deductions, not new registered statements; do not replace R9 route of adopted CD-IDENTIFICATION or derive memory coefficients/OPEN21/comparator incompleteness from existence alone. |
+| A-RECOG-14 | known-a vs record-only | Keep distinct A1b tails (a-priori, not record-computable); A1c E''' corrected O_a(log n/n) with a known and declared slips; E^(5) O_a(1/n) with enclosed start offset, ten terms and explicit constants (not merely grid observed). Preserve v0.3.26 two retracted asymptotic-order sentences for old Lg and uniform slack, all inequalities retained, no universal finite-record error budget without stated input. |
+| A-RECOG-15 | decoder / §6.16e | First finite a interval uses uncentred digamma h difference and part-1b E'≤.31, two usable slips M_k≥1; not directly difference of shifted centres c''' without their shift terms. Then joint contractor intersects sharpened windows, circular arcs all 2pi branches, signed omega=a−b. Scalar admissible inner enclosure refers to relaxed inequalities, not proof of orbit realization; joint region outer only, stopping width 1/4 is not approximation distance. 12-record widths and least squares are NUM not uniform identification. |
+| A-RECOG-16 | record fibers / Q1′ | Infinite-record limit readout determines Psi∞ mod 2pi without a; record-fiber C1 result uses NF6/NF-REM/NF-INV and no R9/D5 bound, curve on q≤q*, fiber intersect U subset (not necessarily connected). 1-D threshold coding reduction only. Start-offset angle bound (iii) separately uses R9. No Q1′ conclusion from six partner illustrations or finite-prefix contractor. Preserve circle-vs-lift and n0 anchor conventions. |
+| A-RECOG-17 | R_ind classifier / R6 F2(d), A1c | L1023 defines R_ind as not a function of token history + Track-A; L1040 expressly says even positive injectivity would not lower R9 M's class because retrospective readout ≠ write-through. Literal full-infinite-record non-reconstructibility would conflict if Q1′ positive (M is state function). Clarify named history horizon/readout sigma-algebra or separate operational non-counting carrier criterion from informational reconstructibility. No conclusion that Q1′ positive or negative, no downgrading R9, no event mechanism. |
+| A-RECOG-18 | R6 C2 / OFN BR-Q1/3 | Actual registered analytic carrier update/no independent event-gated channel gives scoped no-write-through, not impossibility of all future smooth carriers. Separate readable comparison, transported token, distinguished transition, carrier, event-channel suppression test. BR-Q1/Q3 open requests read: alternating parity/finite register readouts do not by themselves establish C2 or physical event; minimum preserved information depends on declared observable, update and distinction task. Propose this scope to owner at consolidated review; no answer/notice disposition now. |
+| A-RECOG-19 | R4 / periodic inventory | Pole-stratum periodic inventory is orbits lying entirely in Sigma, not all orbits meeting Sigma or global cylinder inventory. Quadrature equals extremal primitive radial transfer and signed pullback T*Omega=Omega for declared Haar form; not absolute area-preservation class (det=-1 also preserves unsigned area), not a chart-independent one-step eigenvalue type or periodic multiplier signature. Keep independent fold/cusp rank geometry separate. |
+| A-RECOG-20 | P2, twins / IA evidence | Preserve first outward transverse B3 encounter only (exact rational box and lifted itinerary, monotonic eta NUM), negative branch convergence/avoidance, no later reintersections or W^s geometry. R7 radial access not universal rank-locus entry, time bound or crossing; stage-2 universal claim refuted by certified saddle/stable-graph crossing; rank-side existence at fixed N=200 not time sign-change or genericity. Q_c is pre-crossing guard. Original Arb gate execution, independent numerical endpoint checks and no second Arb execution distinguished per §8. |
+| A-RECOG-21 | C7 A1c local improvement candidate | §9.2E gives simple rational c7^sharp≤85.30 on q≤q* using already adopted DYAD-THM-NF-REM-C7-SHARP and existing jet bound formula; this is a SESSION local ceiling only, not a new K_epsilon, C2 or decoder error bound. Any affected closed-form proof/owner adoption separate. R1 source condition and existing envelopes unchanged. |
+| A-RECOG-22 | RRF / transport | RRF v0.9 §4.3 I-45 and §6.3 I-59 explicitly consume RECOG-ALG-BTOKEN-TRANSPORT and RECOG-RESULT-F4-NETWORK-WELLPOSEDNESS at v0.3.27, former RRF v0.8.4 historical/actual RECOG reference stays until receiver decision. W3 same cohomology space, no inter-space difference, W1–W5 and B→E1→E2 retain missing attachment; no physical action S_h/R or network z closure. Update Atlas L802 consumer use, not RECOG owner repin. |
+| A-RECOG-23 | R9 / raw phase / GEN and DZT | R-L5/R-L6 retain exact smooth R vs S_h finite-chart distinction, no chart radius or comparator-covariance transfer; GEN plateau surrogate not exact map and current GEN actual inputs must be checked at own use; refuse 47/54 and archival c_theta/a1/a2 as chart law. DZT exact-token search does not establish semantic correspondence: full DZT pass required. No cross-family calibration. |
+| A-RECOG-24 | evidence/governance | §8 full artifact and historical declarations read; 34 ART IDs not literally mapped but many filename references present. Add typed proof links and reasoned non-live exclusions, preserving missing-history custody, owner-adopted science and original hashes; no rerun of E2C/B3/R9 or heavy A1c campaigns. Prior Atlas R-D1 says named scripts/packages recovered except specified harness and historical items; do not extend to independently checked complete recovery. Historical consumer inventory and part-1b docstring remain nonblocking maintenance. Record new partial TDR-G read separately; no early completion claim. |
+
+### 9.2 Bounded independent deductions (SESSION; not adopted)
+
+**A. Strict monotonicity of the p-family phase (A-RECOG-10).** Start only from the adopted §6.10 closed form. Write theta=2pi/p, c=cos(theta), s=sin(theta), p≥5, so 0<c<1 and s>0. Multiplication by lambda^-1 gives i(lambda²−lambda−1−2lambda^-1+lambda^-3)/(4s(1+2c)). Therefore
+```text
+Re(mu_p/p) = (c−1)/2
+Im(mu_p/p) = −P/(2s(1+2c))
+P = 1+3c−c²−2c³ = (1+2c)(1−c²)+c > 0.
+R(theta) = (−Re mu_p)/(−Im mu_p)
+         = tan(theta/2) / [1+c/((1+2c)(1−c²))].
+arg(mu_p) = −pi/2 − atan R(theta).
+```
+Both factors of R increase strictly with theta on (0,2pi/5]: tan(theta/2) does; c/((1+2c)(1−c²)) increases strictly with c>0 (two positive increasing factors c/(1+2c), 1/(1−c²)), and c decreases with theta. Thus R strictly decreases with p, and arg(mu_p) strictly increases to −pi/2. As theta→0, R~(3/2)theta³, hence arg(mu_p)=−pi/2−12pi³/p³+O(p^-5). Exact polynomial real-identity and P-factor residuals zero in local SymPy; float checks p=5,6,7,12,100 respectively −120.958718°,−113.413224°,−108.325858°,−96.738034°,−90.021062°. Proof is analytic, samples illustration only. Scope: fixed shear K_p family, positive complex linear amplitude rescalings preserve arg (conjugation changes orientation), not p=6 varying (a,b) shear, not a new physical clock law. Existing finite-p OBS grade unchanged pending owner.
+
+**B. Global critical-locus fold/cusp classification (A-RECOG-11).** Let A=e^rho−1, c=cos eta, s=sin eta. From §6.16c, D=det DT=1+A c, kernel k=(c,1) and K=dD(k)=(A+1)c²−A s. On D=0: A≥1, c=−1/A, rank=1. K>0 if s≤0. For s>0, K=0 iff A+1=A²sqrt(A²−1), equivalently A⁴(A−1)=A+1 for A>1. A⁴(A−1)/(A+1) increases strictly from zero to infinity, so exactly one solution per period. Exact rational signs of A⁴(A−1)−A−1 at 149/100 and 3/2 are −748664351/10000000000 and 1/32. Local numeric root A*=1.49709404876279665, rho*=log(1+A*)≈0.915127675291101, eta*=acos(−1/A*)≈2.30226147193076 (mod 2pi); no interval-certified decimal beyond the exact rational bracket.
+At this point kK=(A+1)c³−3(A+1)c s−A c; substituting s=(A+1)/A³, c=−1/A gives (A⁴+2A²+5A+3)/A⁴>0 (SymPy exact). The rank locus is regular since D_rho=(A+1)c≠0. In local coordinates u=rho−sin eta, v=eta, the map is triangular (u,F(u,v)) with F=v+exp(u+sin v)−1−sin v; F_v=D, F_vv=K, F_vvv=kK, F_uv=(A+1)c≠0. These are the standard ordinary cusp derivative conditions for a smooth plane-map germ; all other critical points satisfy fold condition K≠0. Thus one ordinary cusp per wrapped period and folds elsewhere, at the postulated primitive map, independently of orbit accessibility. This is not a statement that a P2 branch meets the cusp, not the R8 invariant-manifold cusp-shaped enclosure, not a recognition event and not an answer to global dynamical type-change. Owner to review singularity classification and intended use separately.
+
+**C. Raw comparator phase witness (A-RECOG-08).** §6.2 L391 gives F_W(t)=t+mu t³−(5+25i sqrt3)t⁴/48+O(t⁵) on real ray. Division by t≠0 gives chi(t)=1+mu t²−(5+25i sqrt3)t³/48+O(t⁴). Consequently chi(t)−chi(−t)=−(5+25i sqrt3)t³/24+O(t⁴)≠0 for sufficiently small nonzero t. Same primitive Q=t², different raw phase dependence at order Q^(3/2); no first-sixfold claim in raw. Post-H2/NF first sixfold quintic multiplier order Q² remains valid. This is direct algebra on existing certified jet, not a new map computation.
+
+**D. Existence-only chart identity (A-RECOG-13).** On U, finite-block identity D_M^U−tau log M = Theta_W(0)−Psi_W(M)−tau log(MQ_M), and MQ_M→1; therefore H-NG iff Psi_W(M) converges. Adopted explicit-U theorem supplies existence without R9/INF-1. P4-0 and offset bounds plus chart contraction give Psi_z∞=Psi_W∞; under the source lift tie Theta_W(0)=Theta_z(0)+D_Theta(z0) and definition M(z0)=Psi_z∞−(Theta_z(0)−tau log q0), obtain C_D^ext=tau log q0+D_Theta(z0)−M(z0). This is an existence-only equality without R9, not the quantitative R9 memory law or OPEN21. The original source explicitly excludes this chart-variable form from the supplied v0.3.23 theorem; it is a separate immediate SESSION deduction. On the overlap, equality with NUMGEN C_D uses same sequence and its actual domain; no domain inclusion/extension, no Phi-star identification.
+
+**E. Local C7 refinement (A-RECOG-21).** The source jet bound has c7(q)=C7/(1−ubar−C7 q³) with ubar=|mu|q+(|a32|+|a05|)q². On q≤q*=256/140625 and row A of NF-REM-C7-SHARP, C7≤85.1. Exact squared comparisons give |mu|<1.259, |a32|<1.078, |a05|<.022 (owner coefficients §6.14, |mu|²=19/12). Then ubar≤(1259/1000)q+(11/10)q². At q*, the denominator lower bound is positive and exact rational comparison
+```text
+(851/10)/(1−(1259/1000)q*−(11/10)(q*)²−(851/10)(q*)³) < 853/10.
+```
+Local rational calculation: 85.29584765783292 (display), safe c7≤85.30. The same monotonic argument as owner lemma applies. No change to c_J, other remainders or prior envelopes; exact new conditional ceiling, not a physical result or certified improved K_epsilon. Original owner certificates not run.
+
+### 9.3 Full local/historical RID inventory (165/165 planned dispositions)
+
+First exact declaration/reference marker per identity, including Appendix B and local E2C identifier. Prefix is not a current grade. Exact literal hits at Atlas v0.15, not semantic proof coverage. Absent artifacts linked by filename where possible or reasoned historical/evidence disposition; all 26 Appendix B identities preserved at their own negative scope. Missing live ALG identity A1C-INBLOCK-ANGLE explicitly identified. No scientific RID invented.
+
+| Identity | Source first marker line | Atlas exact literal hits | Planned treatment |
+|---|---:|---|---|
+| `RECOG-THM-A1A-PHASE-EXISTENCE-U` | 12 | 47, 70, 241, 385, 391, 719, 723, 727, 729, 730, 838, 841 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-INVARIANT-FORM` | 27 | 635 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-SHEAR-JET` | 33 | 673, 677 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-CUBIC-RETURN-RIGIDITY` | 35 | 681, 832 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-OPEN-INTERSECTION` | 37 | 663, 817 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-LEADING-RETURN-EQUIVARIANCE` | 39 | 47, 70, 362, 590, 691, 842, 1038 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-COMPARATOR-CLOSURE` | 39 | 692 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-NU3-CLOSED-FORM` | 39 | 329, 436, 461, 589, 696, 809 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-NU3-NONVANISHING` | 39 | 461, 697, 809, 832 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-LATTICE-STRENGTH` | 41 | 706 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-LATTICE-CLOCK` | 41 | 405, 707 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-LATTICE-MEMORY` | 41 | 392, 708, 714 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-A1A-CD-IDENTIFICATION` | 43 | 482, 576, 585, 712, 724, 841 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-A1B-SLIP-SCHEDULE-U` | 43 | 47, 730, 734, 838 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-A1C-SHARPENED-SCHEDULE` | 43 | 47, 386, 730, 733 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-P2-C0-FIRST` | 47 | 420, 747, 754, 809 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-NUM-P2-C0-FIRST` | 47 | 748 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-NUM-P2-HET-NEG` | 47 | 749 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-P2-HET` | 47 | 419, 746 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-OPEN-RHO-PARITY` | 56 | 813 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-OPEN-KRET-P` | 77 | 804 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-OPEN-P2-BAND` | 91 | 815 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-OPEN-P2-HET-ENTRY` | 110 | 804 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-OPEN-TYPE-CHANGE` | 122 | 816 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-OPEN-ONESIDED-SHEAR` | 135 | 814 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-OPEN-EVENT-RULE` | 153 | 208, 817 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-OPEN-LATTICE-MEMORY-NF` | 187 | 804 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-OPEN-QUINTIC-FRAME` | 198 | 804 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-OPEN-RETURN-ENCLOSURE` | 221 | 804 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-OPEN-TWIN-ACCESS` | 228 | 804 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-DEF-POLE-COMPARATOR` | 360 | 102, 608, 638 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-DEF-STATE-COMPARATOR` | 362 | 102, 609, 638 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-POLE-STRATUM-PERIODIC-INVENTORY` | 409 | 662, 816, 838 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-SWAP-ODD-RHO` | 419 | 654 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-SELECTION-SIN` | 421 | 153, 655 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-QUADRATURE-TYPING` | 442 | 661, 816, 838 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-SWAP-SPLIT` | 456 | 110, 153, 668 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-SHEAR-COCYCLE-CLASSIFICATION` | 472 | 153, 670 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-SHEAR-INVERSION-PROJECTION` | 474 | 671 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-SHEAR-ORIENTATION-CONJUGACY` | 478 | 153, 672, 813, 981 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-SHEAR-WEIGHT-IDENTIFICATION` | 482 | 153, 673 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-FATE-BOUNDARY` | 516 | 682 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-R9-MEMORY` | 643 | 70, 153, 379, 380, 392, 687, 708, 712, 714, 724, 789, 796, 809, 844 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-R9-COMPARATOR-INCOMPLETENESS` | 647 | 713, 838 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-R9-SUM-LEMMA` | 658 | 712 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-R9-SHARPENED-ROWS` | 660 | 381, 712 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-R9-SHARPENED-ROWS-C7` | 662 | 366, 712 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-DEF-A1A-PHASE-INTERFACE` | 695 | 620, 718 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-A1A-LIFT-ALIGNMENT` | 697 | 47, 383, 719, 721, 727, 730 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-A1A-RECIPROCAL-AMPLITUDE` | 700 | 47, 341, 348, 351, 558, 577, 720, 727, 730 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-A1A-PHASE-EXISTENCE-ALT` | 707 | 722, 727, 730 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-RESULT-A1A-PHASE-EXISTENCE-NG` | 709 | 391, 723 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-RESULT-A1A-CD-AGREEMENT` | 713 | 47, 391, 725 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-A1A-CD-PRIMITIVE-EXPANSION` | 715 | 380, 726 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-A1C-TAIL-HARMONICS` | 753 | 730 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-A1C-INBLOCK-ANGLE` | 755 | — | Add dedicated result node or typed exact dependency at D3 schedule; keep in-block/primitive scope |
+| `RECOG-ALG-A1C-JET-REMAINDER-BOUNDS` | 757 | 47, 730, 732, 733, 734, 817 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-A1C-COMBINED-TAIL` | 760 | 730, 732 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-A1C-RECIPROCAL-DRIFT` | 772 | 47, 731, 733 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-A1C-LOGFREE-ENVELOPE` | 776 | 47, 386, 731, 733 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-CHART-LAWS` | 788 | 369, 372, 738, 809, 844 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-NUM-E1-TWIN-SURVEY` | 809 | 758 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-TWIN-EXPANSION` | 811 | 759 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-TWIN-ANNULUS` | 813 | 760 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-TWIN-ANNULUS-TRANSPORT` | 815 | 761 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-TWIN-RADIAL-ACCESS` | 817 | 153, 763 | Retain typed result/module home; corrections as §9.1 |
+| `E2C-ENG-SPLIT-REFINEMENT` | 819 | 762 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-TWIN-STAGE2-COMPACTNESS` | 827 | 764 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-NUM-E3A1-SURVIVOR-PROBE` | 829 | 765 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-TWIN-P9-SADDLE` | 831 | 766 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-TWIN-P9-STABLE-LOCAL` | 833 | 767 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-TWIN-STAGE2-NONUNIVERSAL` | 835 | 768, 808 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-THM-TWIN-C0-ACCESS` | 849 | 770 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-TWIN-CROSSING-RANK-SAFE` | 863 | 772 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-RESULT-TWIN-QC-DEGENERACY` | 867 | 773 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-RESULT-EVENT-UNDERDETERMINATION` | 875 | 746, 776 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-DEF-EVENT-TOKEN-SCHEMA` | 895 | 625, 778 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-CHART-SHADOW` | 923 | 779, 782 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-NUM-F2B-TOKEN-SHADOW` | 927 | 781 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-BTOKEN-TRANSPORT` | 939 | 179, 783, 784 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-SH-SECTION-SHADOW` | 954 | 785, 843 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-P2-C0-WHITNEY-FOLD` | 964 | 263, 747, 754 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-RESULT-P2-FOLD-NO-REGISTERED-RETENTION` | 999 | 788 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-RESULT-BTOKEN-LOG-EQUIVALENCE` | 1017 | 404, 791 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-RESULT-A1C-RECORD-PHASE-READOUT` | 1040 | 47, 730, 734, 838 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-A1C-THRESHOLD-CODING` | 1045 | 734 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-A1C-PHASE-C1-FIBER` | 1047 | 734, 817 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-A1C-ADMISSIBLE-REGION` | 1052 | 734 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-A1C-START-OFFSET` | 1054 | 386, 733, 734 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-A1C-JOINT-CONTRACTOR` | 1056 | 47, 734, 817 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ALG-CONTINUOUS-CARRIER-NOWRITE` | 1076 | 798, 818 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-RESULT-R9-NO-TOKEN-WRITETHROUGH` | 1078 | 799 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-RESULT-F4-NETWORK-WELLPOSEDNESS` | 1134 | 181, 802, 981 | Retain typed result/module home; corrections as §9.1 |
+| `RECOG-ART-SHEAR-JET-CERT` | 1231 | — | Typed §8 evidence/provenance; link existing filename readouts L634,L677 |
+| `RECOG-ART-CELL-A-P5` | 1232 | — | Typed §8 evidence/provenance; link existing filename readouts L698 |
+| `RECOG-ART-CELL-A-P7-RAW` | 1233 | — | Typed §8 evidence/provenance; link existing filename readouts L698 |
+| `RECOG-ART-CELL-A2` | 1234 | — | Typed §8 evidence/provenance; link existing filename readouts L696 |
+| `RECOG-ART-CELL-B` | 1235 | — | Typed §8 evidence/provenance; link existing filename readouts L748 |
+| `RECOG-ART-CELL-C` | 1236 | — | Typed §8 evidence/provenance; add evidence locator or reasoned historical exclusion; no separate scientific node |
+| `RECOG-ART-CELL-D` | 1237 | — | Typed §8 evidence/provenance; link existing filename readouts L705 |
+| `RECOG-ART-R8-TRANSPORT` | 1238 | — | Typed §8 evidence/provenance; link existing filename readouts L746 |
+| `RECOG-ART-R8-RESULTS` | 1239 | — | Typed §8 evidence/provenance; link existing filename readouts L746 |
+| `RECOG-ART-F2C0` | 1241 | — | Typed §8 evidence/provenance; link existing filename readouts L754 |
+| `RECOG-ART-F2A` | 1242 | — | Typed §8 evidence/provenance; link existing filename readouts L785 |
+| `RECOG-ART-F2B` | 1243 | — | Typed §8 evidence/provenance; link existing filename readouts L781 |
+| `RECOG-ART-E3A1` | 1244 | — | Typed §8 evidence/provenance; add evidence locator or reasoned historical exclusion; no separate scientific node |
+| `RECOG-ART-E3A3A` | 1245 | — | Typed §8 evidence/provenance; link existing filename readouts L766 |
+| `RECOG-ART-E3A3B` | 1246 | — | Typed §8 evidence/provenance; link existing filename readouts L767 |
+| `RECOG-ART-E3B` | 1247 | — | Typed §8 evidence/provenance; link existing filename readouts L770 |
+| `RECOG-ART-E3A4` | 1248 | — | Typed §8 evidence/provenance; link existing filename readouts L768 |
+| `RECOG-ART-E1` | 1249 | — | Typed §8 evidence/provenance; add evidence locator or reasoned historical exclusion; no separate scientific node |
+| `RECOG-ART-E2A` | 1250 | — | Typed §8 evidence/provenance; link existing filename readouts L759 |
+| `RECOG-ART-E2C-CORE` | 1251 | — | Typed §8 evidence/provenance; add evidence locator or reasoned historical exclusion; no separate scientific node |
+| `RECOG-ART-E2C-PRODUCTION` | 1252 | — | Typed §8 evidence/provenance; add evidence locator or reasoned historical exclusion; no separate scientific node |
+| `RECOG-ART-E2C-REFINEMENT` | 1253 | — | Typed §8 evidence/provenance; add evidence locator or reasoned historical exclusion; no separate scientific node |
+| `RECOG-ART-E2C-GATE-V2` | 1254 | — | Typed §8 evidence/provenance; add evidence locator or reasoned historical exclusion; no separate scientific node |
+| `RECOG-ART-B3-FIRST` | 1255 | — | Typed §8 evidence/provenance; link existing filename readouts L747 |
+| `RECOG-ART-B3-RESULT` | 1256 | — | Typed §8 evidence/provenance; link existing filename readouts L747 |
+| `RECOG-ART-R9-MEMORY` | 1257 | — | Typed §8 evidence/provenance; link existing filename readouts L712 |
+| `RECOG-ART-R8-GATE` | 1258 | — | Typed §8 evidence/provenance; link existing filename readouts L746 |
+| `RECOG-ART-R11-LEDGER` | 1259 | 175 | Typed §8 evidence/provenance; retain explicit identity |
+| `RECOG-ART-MEMO` | 1261 | — | Typed §8 evidence/provenance; add evidence locator or reasoned historical exclusion; no separate scientific node |
+| `RECOG-ART-MEMO-R6-ADDENDUM` | 1262 | — | Typed §8 evidence/provenance; add evidence locator or reasoned historical exclusion; no separate scientific node |
+| `RECOG-ART-FREEZE-0320` | 1263 | — | Typed §8 evidence/provenance; link existing filename readouts L223 |
+| `RECOG-ART-G2-AUDIT` | 1264 | — | Typed §8 evidence/provenance; add evidence locator or reasoned historical exclusion; no separate scientific node |
+| `RECOG-ART-A1A-C1-CHECK` | 1266 | 719 | Typed §8 evidence/provenance; retain explicit identity |
+| `RECOG-ART-A1A-NUM` | 1267 | — | Typed §8 evidence/provenance; add evidence locator or reasoned historical exclusion; no separate scientific node |
+| `RECOG-ART-A1A-EXISTENCE-U` | 1268 | 727 | Typed §8 evidence/provenance; retain explicit identity |
+| `RECOG-ART-A1B-SIXSTEP-DEFICIT` | 1269 | 730, 848 | Typed §8 evidence/provenance; retain explicit identity |
+| `RECOG-ART-A3-QUADRATURE-TYPING` | 1270 | 661, 662, 848 | Typed §8 evidence/provenance; retain explicit identity |
+| `RECOG-ART-R9-SHARPENED-ROWS` | 1271 | 712, 848 | Typed §8 evidence/provenance; retain explicit identity |
+| `RECOG-ART-A1C-SHARPENED-SCHEDULE` | 1272 | 730, 848 | Typed §8 evidence/provenance; retain explicit identity |
+| `RECOG-ART-A1C-DECODER` | 1273 | 734, 848 | Typed §8 evidence/provenance; retain explicit identity |
+| `RECOG-ART-A1C-Q1PRIME-FIBER` | 1274 | 734, 848 | Typed §8 evidence/provenance; retain explicit identity |
+| `RECOG-ART-A1C-CORRECTED-GRID` | 1275 | 730, 848 | Typed §8 evidence/provenance; retain explicit identity |
+| `RECOG-ART-A1C-JET-REMAINDER-BOUNDS` | 1276 | 732 | Typed §8 evidence/provenance; retain explicit identity |
+| `RECOG-ART-A1C-DRIFT-CENTERING` | 1277 | 731, 733, 848 | Typed §8 evidence/provenance; retain explicit identity |
+| `RECOG-ART-A1A-RECORDS` | 1278 | — | Typed §8 evidence/provenance; add evidence locator or reasoned historical exclusion; no separate scientific node |
+| `RECOG-ART-A1A-SOURCE-AND-GOVERNANCE` | 1279 | — | Typed §8 evidence/provenance; add evidence locator or reasoned historical exclusion; no separate scientific node |
+| `RECOG-DEF-SPECTRAL-RECOG` | 1426 | 664 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-DEF-CLOSURE-PREREQ` | 1428 | 664 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-ALG-QUADRATURE-GLOBAL` | 1430 | 660 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-DEF-BREAK-CAUSES-HEALING` | 1432 | 680 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-DEF-COMPARATOR-SIGN-V01` | 1434 | 634 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-ALG-IM-FLOOR-V01` | 1436 | 681 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-DEF-RETURN-DEFECT-V01` | 1438 | 642 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-DEF-COPRESENCE-V01` | 1440 | 639 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-NUM-P2-C0-FIRST-BASIS` | 1442 | 748 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-NUM-P2-HET-NEG-CONJ` | 1444 | 749 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-ALG-R8-STAGE1-LINEAR-CONE` | 1446 | 746 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-DEF-BACKBONE-V03` | 1448 | 739 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-DEF-R10-TEMPLATE` | 1450 | 807 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-ALG-LATTICE-RAWFRAME-V03` | 1452 | 705 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-DEF-FIX-TWO-POINTS` | 1454 | 652 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-DEF-ONLY-RANK-CHARTFREE` | 1456 | 658 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-DEF-PSILAT-GAUGE` | 1458 | 807 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-DEF-RAW-REMAINDER-O5` | 1460 | 644 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-NUM-P2-C0-FIRST-V1` | 1462 | 748 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-DEF-KRET-OPEN-V021` | 1464 | 697 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-DEF-LATTICE-ONSET-EVENT` | 1466 | 807 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-DEF-NEGATIVE-BRANCH-CONFINED` | 1468 | 750 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-OPEN-SATURATING-SHEAR` | 1470 | 807 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-FAIL-K-FROM-SADDLE` | 1472 | 753, 808 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-ALG-A1C-TAIL-HARMONICS-LIMITS-V0325` | 1474 | 730, 808 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+| `RECOG-THM-A1C-SHARPENED-SCHEDULE-ORDER-V0325` | 1476 | 730, 808 | Historical RET/SUPERSEDED/FAIL; preserve replacement and negative scope |
+
+### 9.4 Atlas diagnostics and receiving boundary
+
+R-L1b retain comparison-only C_D/phi* and U overlap, add existence-only candidate separately. R-L2 keep leading-equivariance proof route (GEN noted only) vs actual NUMGEN use. R-L5 retain finite-chart/smooth separation. R-L6 chart-native GEN proposal only; archival refusal. R-R2 reword per A-METH-04 required-ID rule, add missing Atlas link without forcing new owner RID. R-Y1/Y2 retain typed local dictionaries and primitive Q vs chart q; distinguish block M vs memory M and shear-family p vs clock. R-D1 reword evidence state from v0.3.27 owner rerun and exact artifact inventory, not new campaign replay. H5 correct source pins and consumer matrix; D3 frontier L819 remove outdated C7 deferral, retain B1 Stage C/second-order memory and sharper K_epsilon open. R1/R3 PARTIAL; R4/R5/R6 ACTIVE; R2/R7–R11 CLOSED at their scoped statuses; A1c-Q1′ OPEN, no new module closure. Six open inbox items read, none dispositioned. BR-Q1/Q3 scope proposal not official answer; no new owner/consumer science or pipe changes. RRF current source/reference status and TDR-G/NUMGEN/DZT full passes still pending. All negative controls and historical retractions kept.
+
+## 10. Checkpoint and next action
+
+Current progress: 8/18 core input documents fully read (METH, PROG, OFN, DYAD, TRIAD, GEN, UVM, RECOG); Atlas Method fully read; all 20 frozen identities checked. Total 173 proposed findings (149 prior +24 A-RECOG). RECOG full 1,480/1,480, 165/165 identity inventory, 130 literal hits. TDR-G first 150/1199 read in prior turn but not completed; no TDR-G findings added to total. Frozen manifest unchanged. Independent bounded SymPy/hand algebra (phase monotonicity, critical cusp conditions, raw ray, existence-only identity and local C7 refinement) is SESSION, not owner adoption. No original owner proof campaign or native checker rerun, no owner source modification, no Claude review request. Prior source and historical certificate limitations remain. No new Atlas edition.
+
+**Next source:** TDR-G `tdrg-v2.13` 1,199 lines, complete remaining reading and verify initial 150 line extent. Audit actual policy/tie/orientation and birth/closure boundaries, exact vs numerical certificate scopes and interfaces to NUMGEN/OFN. Then NUMGEN, DZT, AZ, RRF, PREL, LEGACY, ER2B, FMS, RER, full Atlas; final consolidation and one independent review.
