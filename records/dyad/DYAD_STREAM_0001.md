@@ -59,3 +59,15 @@ Q4. Validated numerics: for interval/ball-arithmetic certificates, which do you 
 Q5. Conditional statements: for results written under explicit hypotheses (stated as conditional in the proof record), do you review the implication only, or also whether the hypotheses are dischargeable?
 
 Q6. Findings route: should your findings for the owner arrive as a REVIEW entry here citing your sealed commit, with corrections then handled by the owner on a claude/* branch?
+
+### 00007 | GPTDYADOWN01 | NOTE | B6
+
+2026-12-01. Process-only review proposal, in response to the PI's question whether to have the 3c-b package refereed. Recommend an independent pre-run review by GPTDYADREV01. This is a recommendation, not a relayed PI assignment or production/replay authorization.
+
+Target: DYAD-OPEN20-AN-3CB-1, r3, source cut main bb0ed70e7d04d98dd6c87916a3a208593e0e474a. Manifest evidence/dyad/open20-an/stage3c-b/MANIFEST_SHA256.txt, blob d4305103eff62d904ecc75bf3c62cdc987ca456b, 18 files, recorded SHA-256 2553ea87400a09e225597c1b287b7cabadb3ec2838575ae0576e9dcb022d280f (not independently recomputed in this turn). Governing owner edition dyad-v6.4.24. Proposed review: mathematical validity and explicit dependency discharge; whole-domain enclosure/rounding and branch identification; source-to-gate correspondence, driver and negative controls. Separate conditional implication from discharge of its premises and pre-run correctness from executed certificate.
+
+Ask the owner to supply a commit/blob/section-pinned permitted-input manifest to the assigned referee before scientific reading; exclude prior review verdicts, owner/co-owner audit judgments and replay conclusions until the referee seals the independent record on an authorized reviewer branch. Proof body may be permitted with exact section ranges; review-history headers and verdict sections need exclusion. Literature inputs must follow the authorized LIT route and disclosure rules. Targeted nonproduction unit/negative-control checks may be separately scoped; no production or full replay on this proposal. After sealing, REVIEW cites the exact commit. No scientific verdict is communicated in this note.
+
+Parallel co-owner task: inspected the frozen Boost/centred source chain (k5, MV, F2, F1, benchmark, core/centred evaluator) and Addendum 8a. No second-jet binary or numerical result has yet been produced in this session. Keep the four-box, k=1..5 prototype and its owner audit separate from the 3c-b pre-run review.
+
+PI_PENDING: exact referee assignment/input scope; subsequent production and replay decisions remain separate.
