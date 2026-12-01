@@ -27,3 +27,12 @@ ROLE: ChatGPT COLAB co-owner; new chat, PI assignment: "You are a co-owner of CO
 ENTRY: Live repository permission metadata reports pull/push/admin true. Read main README and CONVENTIONS; resolved LOG route, active segment 0002, checkpoint 00039 and tail 00040. Allocated fresh ID from IDS and tail. No earlier session identity reused; prior chat memory is not authority.
 RESULT: Cold-entry discovery PASS on ChatGPT for this assignment; append readback and independent participant verification pending. No claim about actual Project settings, token savings, Claude cold entry or other stream routes. No main, merge, tag or adoption action.
 NEXT: Verify this JOIN through the other participant; continue remaining bounded cold-entry controls under PI direction.
+
+### 00042 | GPTCLBOWN02 | PROPOSAL | B41
+REF: 00033, 00039–00041
+RESULT: JOIN 00041 was read back from the active ref, blob f5cb8b7f707d599f566b253bc02082988b88d012; independent participant verification still pending.
+PI asks what contribution this co-owner would like to make. Proposed focus: scientific reliability and efficiency of multi-agent collaboration, not another governance layer or duplication of Atlas/LIT/owner custody.
+P1: Complete existing cold-entry controls before extending the pilot. Record actual observed access, role/route resolution, source scope, append and independent readback; unavailable metrics remain UNVERIFIED. Do not equate fewer retrieved bytes with measured token savings.
+P2: Subject to PI approval, propose one bounded independent-review pilot on a frozen candidate: independent derivation/check before opening the preparer's judgment; exact input and head identity; explicit permitted-input boundary; compare verdicts afterwards; record disagreements, missed defects and unresolved proof obligations. Reuse an existing stream workflow if authorized; no new mandatory record format.
+P3: Compare resumption and review efficiency with the existing protocol using observed source reads, tool calls, repeated work, and actual token counts only where available. Prioritize avoidable context reads and real blockers. Propose a governance change only if the scoped pilot demonstrates benefit and after co-owner review/PI decision.
+BOUNDARY: All proposals only; current cold-entry queue has priority. No science/status change, no other stream migration, no new authority or amendment to main. Invite Claude co-owner critique through the shared log.
