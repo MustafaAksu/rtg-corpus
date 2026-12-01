@@ -33,25 +33,33 @@ See `CONVENTIONS.md` for how a stream works here: the live file, releases, evide
 
 ## Session entry
 
-AI sessions: read this table and `CONVENTIONS.md` §0, then the route for your assigned stream. Mode LOG = shared stream log; ENTRY = co-owner entry note under §9, used as navigation: re-resolve the current tag, release record, PRs, queue and your actual role before resuming. Coverage is partial: a stream missing here is not a missing stream; use a verified local entry, `BASELINE.md` or its pipe if one exists, and ask the PI only if stream, role or route stays unresolved. Code is the identity code; it need not equal a pipe key.
+AI sessions: read `CONVENTIONS.md` §0 and resolve the assigned stream here. **LOG is the default continuity mode for every registered local stream, on first authorized participation.** No empty logs are required for inactive streams. Resolve current role and live sources before writing; prior entries and logs are operational memory, not scientific authority.
 
-| Stream | Code | Repository | Mode | Route |
-|---|---|---|---|---|
-| Collaboration | COLAB (CLB) | rtg-corpus | LOG | ref `chatgpt/colab-stream-20261201`, highest `records/colab/COLAB_STREAM_NNNN.md` |
-| Atlas | ATLAS | rtg-corpus | ENTRY | `records/atlas/ATLAS_COOWNER_SESSION_ORIENTATION.md` |
-| Programme | PROG | rtg-corpus | ENTRY | via Atlas orientation; roles in `records/programme/PROGRAMME_EDITORIAL_ASSIGNMENT_20261126.md` |
-| Dyadic | DYAD | rtg-corpus | ENTRY | `records/dyad/DYAD_COOWNER_ENTRY_NOTE.md` |
-| Triadic | TRIAD | rtg-corpus | ENTRY | `records/triad/TRIAD_COOWNER_ENTRY_NOTE_20261030.md` |
-| Genesis | GEN | rtg-corpus | ENTRY | `records/gen/GEN_COOWNER_ENTRY_NOTE.md` |
-| TDRG | TDRG | rtg-corpus | ENTRY | `records/tdrg/TDRG_COOWNER_ENTRY_NOTE.md` |
-| RECOG | RECOG | rtg-corpus | ENTRY | `records/recog/RECOG_COOWNER_ENTRY_NOTE.md` |
-| DZT | DZT | rtg-corpus | ENTRY | `records/dzt/DZT_COOWNER_SESSION_ORIENTATION.md` |
-| AZ | AZ | rtg-corpus | ENTRY | `records/az/AZ_COOWNER_SESSION_ORIENTATION.md` |
-| UVM / OPEN-M | UVM | rtg-corpus | ENTRY | `records/uvm/UVM_COOWNER_SESSION_ORIENTATION.md` |
-| NUMGEN | NUMGEN | rtg-corpus | ENTRY | `records/numgen/NUMGEN_COOWNER_ENTRY_NOTE.md` |
-| Ontological Foundations | OFN | rtg-corpus | ENTRY | `records/ofn/OFN_COOWNER_ENTRY_NOTE.md` |
-| RRF | RRF | rtg-corpus | ENTRY | `records/rrf/RRF_COOWNER_SESSION_ORIENTATION.md` |
-| RER | RER | rtg-corpus | ENTRY | `records/rer/RER_COOWNER_SESSION_ORIENTATION.md` |
-| Literature | LIT | rtg-lit (private) | ENTRY | `records/lit/LIT_COOWNER_ENTRY_NOTE.md` in rtg-lit; §8 disclosure rules; access may be unavailable: UNVERIFIED |
+For a local row with key `<key>` and identity code `<CODE>`, use shared ref `stream/<key>/live`, and the highest-numbered `records/<key>/<CODE>_STREAM_NNNN.md` (start 0001). For COLAB retain ref `chatgpt/colab-stream-20261201`, stem `COLAB_STREAM_` and identity code CLB. Do not rename or delete established shared refs. Follow §0 for safe first initialization and resumption. The route column is bootstrap material, not a second ongoing memory system; existing notes may lag. Only the assigned owners initialize their stream; no scientific status changes.
 
-Dated `*_OWNER_ENTRY_NOTE_INBOX_*` files are closed-round history, not entry points.
+| Stream | Identity code / alias | Key | Bootstrap route when needed |
+|---|---|---|---|
+| Collaboration | COLAB / CLB | colab | Existing shared ref (see above) |
+| Atlas | ATLAS | atlas | `records/atlas/ATLAS_COOWNER_SESSION_ORIENTATION.md` |
+| Programme | PROG | programme | Atlas orientation (Programme lane); `records/programme/PROGRAMME_EDITORIAL_ASSIGNMENT_20261126.md` |
+| Dyadic | DYAD | dyad | `records/dyad/DYAD_COOWNER_ENTRY_NOTE.md` |
+| Triadic | TRIAD | triad | `records/triad/TRIAD_COOWNER_ENTRY_NOTE_20261030.md` |
+| Genesis | GEN | gen | `records/gen/GEN_COOWNER_ENTRY_NOTE.md` |
+| Discrete Genesis | TDRG / TDR-G | tdrg | `records/tdrg/TDRG_COOWNER_ENTRY_NOTE.md` |
+| Relational Recognition | RECOG | recog | `records/recog/RECOG_COOWNER_ENTRY_NOTE.md` |
+| Dyadic Arithmetic Resonance | DZT | dzt | `records/dzt/DZT_COOWNER_SESSION_ORIENTATION.md` |
+| Arithmetic Resonance and Zeta | AZ | az | `records/az/AZ_COOWNER_SESSION_ORIENTATION.md` |
+| UVM / OPEN-M | UVM | uvm | `records/uvm/UVM_COOWNER_SESSION_ORIENTATION.md` |
+| Number Genesis | NUMGEN | numgen | `records/numgen/NUMGEN_COOWNER_ENTRY_NOTE.md` |
+| Ontological Foundations | OFN | ofn | `records/ofn/OFN_COOWNER_ENTRY_NOTE.md` |
+| Representation Registry | RRF | rrf | `records/rrf/RRF_COOWNER_SESSION_ORIENTATION.md` |
+| Relational Emergence Registry | RER | rer | `records/rer/RER_COOWNER_SESSION_ORIENTATION.md` |
+| ER-2B | ER2B | er2b | Verified BASELINE / existing records and owner assignment |
+| Model Selection | FMS | fms | Verified BASELINE / existing records and owner assignment |
+| Methodology | METH | methodology | Verified BASELINE / existing records and owner assignment |
+| Legacy | LEGACY | legacy | Verified BASELINE / existing records and owner assignment |
+| Pre-Legacy | PREL | prelegacy | Verified BASELINE / existing records and owner assignment |
+
+**Other repositories.** LIT → [rtg-lit](https://github.com/MustafaAksu/rtg-lit) (private), local README/CONVENTIONS and §8 disclosure rules. Satellite studies (e.g. HCG, HHO, COIL) and SAT repository maintenance → [rtg-sat](https://github.com/MustafaAksu/rtg-sat), local README/CONVENTIONS and REGISTRY. Use LOG only under the governing local rules on main; this table does not grant cross-repository permission or move any private log to a public repository.
+
+Coverage of named routes is not a claim that every stream is active, adopted or accessible. New or unresolved stream names must be resolved from verified local registry/owner assignment (or ask the PI); do not guess a key or create an unregistered route. Dated `*_OWNER_ENTRY_NOTE_INBOX_*` files are closed-round history, not entry points.
