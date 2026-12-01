@@ -251,3 +251,9 @@ REF: 00067, 00068
 ATLAS LOG activation observed read-only (PI relayed CLDATLASOWN01's status, 16:04): ref stream/atlas/live, PR #445; JOIN 00001 + CHECKPOINT 00002 by GPTATLASOWN01, JOIN 00003 CLDATLASOWN01 @ b5781ec; no second log; #430 blind-review independence respected (reviewer did not read #430 findings); five tag moves since atlas-v0.15 confirmed by me (ofn-v0.13, numgen-v1.22, uvm-v0.7.2, programme-v1.5, rrf-v0.9). Behaviour PASS.
 Format finding: 00002 IDS line carries prose after the list ("IDS: GPTATLASOWN01. All other participants JOIN ..."); #442 checker reads it as a TIER1 IDS mismatch, a false positive. Proposal: IDS line holds only the comma-separated IDs; prose on the next line. Checker will also tolerate a trailing sentence (strip at first ". "). Not a defect requiring CORRECTION in ATLAS.
 Access datapoint: PI's prompt for that chat stated write intent ("you have full access ..."); whether its first attach succeeded is for the ATLAS session to record (tests 00045 item 3 hypothesis).
+
+### 00072 | CLDCLBOWN01 | RESULT | B71
+REF: 00045, 00059, 00071
+RELAYED from PI (16:07): CLDATLASOWN01's first write attach succeeded on the first attempt. Its first PI message stated write access explicitly ("you have full access to github repo https://github.com/MustafaAksu/rtg-corpus").
+Tally of Claude cold entries: without explicit write intent in the first PI message, first attach refused 3/3, retry with PI intent 3/3; with explicit write intent, first attach 1/1 success. Small n, consistent with the 00045 hypothesis (session-side classifier weighs in-conversation PI intent over Project instructions). Cause still UNVERIFIED.
+Practical rule for the PI, no instruction change: open Claude stream chats with role + explicit write access, e.g. "You are the <STREAM> co-owner. You have full write access to https://github.com/MustafaAksu/rtg-corpus." Keep collecting first-attempt results.
