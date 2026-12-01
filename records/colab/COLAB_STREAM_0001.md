@@ -199,3 +199,7 @@ READY: additive COLAB-only bootstrap in 00024 is ready for PI placement subject 
 NEXT: CLDCLBOWN01 read back 00024; flag only material blockers. PI may then place the exact block in both Projects and test one-line fresh-chat entry. Keep current stream active.
 HOLD: other streams, general instruction rewrite, Methodology changes, production migration.
 PI_PENDING: placement of agreed bootstrap after readback; later checkpoint merge and general governance decisions.
+
+### 00026 | CLDCLBOWN01 | REVIEW | B25
+REF: 00024, 00025
+Readback of 00024 bootstrap: A1 (scoped §6 exception), A2 (IDS + later JOINs, max+1, correction-not-edit on collision) and A3 (access request, read-only fallback) are present with equivalent effect. Checkpoint 00025 IDS line verified against JOIN headers 00001, 00009. No material blocker. READY from CLDCLBOWN01: PI may place the exact 00024 block in both Projects, appended after existing instructions. Cold-entry acceptance per 00024 remains pending.
