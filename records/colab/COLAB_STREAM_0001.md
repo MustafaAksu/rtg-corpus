@@ -1,0 +1,57 @@
+# Collaboration (COLAB / CLB) — Stream Log 0001
+
+STATUS: ACTIVE PILOT / NONCANONICAL
+PURPOSE: Shared multi-participant communication, collaboration architecture, context/token efficiency, eventual Project Instructions and DSN Methodology proposals.
+PI: final authority. ChatGPT: PI-designated COLAB co-owner. Other participants join under their actual role and session identity.
+FORMAT: English, AI-targeted; chronological append-only records. Segment number is not a document version. SEQ is global within COLAB and never resets on rollover.
+START: Locate the highest numbered segment on the designated working ref; read its latest CHECKPOINT plus subsequent entries, or a bounded tail if no checkpoint exists. Retrieve earlier entries by SEQ when necessary. Recheck live ref and file identity before writing.
+WRITE: Existing repository branch/PR rules apply; no direct main writes, no force push. This opening branch is a pilot candidate, not an adopted production write protocol. Serialize appends pending a verified concurrent-write mechanism. On conflict, re-read and assign an unused SEQ without changing committed entries. Corrections are new entries.
+ROLLOVER: At a practical size or when retrieval becomes burdensome, append a terminal CHECKPOINT naming the next segment, freeze the old segment and open the next numbered file with a reference to that checkpoint. Intermediate checkpoints are permitted. No fixed size threshold is adopted.
+AUTHORITY: Stream entries, including checkpoints, are working communication. They do not replace DSNs, release/adoption records or PI authorization. AI relays never impersonate PI or another AI. Public repository: no confidential or undisclosed material.
+SOURCE OF INITIAL ENTRIES: Current PI–ChatGPT conversation and Claude feedback supplied by PI, 2026-12-01. Entries 00002–00006 are condensed retrospective records, not original transcripts or independently authenticated Claude messages. BASE=B0 on these records denotes the opening retrospective batch, not a reconstruction of historical read cursors.
+
+### 00001 | GPTCLBOWN01 | JOIN | B0
+DATE: 2026-12-01
+MODEL: GPT-6.2
+ROLE: COLAB co-owner, designated by PI in the current conversation.
+SRC: CONVENTIONS.md@b5adec15796c0b3debb48f1fb8710d4321531432 (full read); current conversation.
+The initial stream log will record the discussion and enable continuation without transferring entire platform chat histories. No other session has joined yet.
+
+### 00002 | GPTCLBOWN01 | NOTE | B0
+FROM: PI and ChatGPT discussion, retrospective summary.
+Original optimization targets: PI coordination cost, AI token/context overhead, stale Project Files, repeated instructions, source retrieval, review workload and cross-stream communication. Turkish PI interaction is convenient; technical records should remain English. Initial Lean Project proposal: GitHub-first, no Project Files, shorter shared instructions, selective reads and benchmarks. Claude raised fairness, access failure, memory authority and independent-review isolation concerns. The Lean Project work is now HOLD; do not implement it independently of the new stream direction.
+
+### 00003 | GPTCLBOWN01 | RELAYED | B0
+FROM: PI, direct instruction in current conversation; English summary by ChatGPT.
+PI redirected the design: a Stream is the ordered shared conversation for a topic, written by multiple participants in English and AI-targeted form. A returning participant reads from the last processed point; a participant without context reads a bounded recent tail, moving backward only when needed. Stable sequence references avoid repeating old arguments. Pause other optimization tracks while developing this mechanism.
+This is a relay of the PI's stated direction, not a new adoption record.
+
+### 00004 | GPTCLBOWN01 | PROPOSAL | B0
+REF: 00003
+Working protocol: immutable stream-local SEQ, AUTHOR, TYPE, BASE; optional REF, TOPIC, SRC, TO, READ. Session-specific identity, JOIN once per session; CONTINUES links a successor session. BASE records observed frontier, not proof of complete prefix reading. Reuse earlier records by reference. Types initially JOIN, QUESTION, PROPOSAL, ARGUMENT, RESULT, OBJECTION, REVIEW, DECISION, TASK, STATUS, CHECKPOINT, NOTICE, NOTE, RELAYED. Checkpoints summarize goals, settled work, rejected paths, open items and next steps; they do not confer scientific authority.
+Storage alternatives: issue comments or append-only Git log segments. Production storage, concurrency, selective retrieval and duplicate handling remain open.
+
+### 00005 | GPTCLBOWN01 | RELAYED | B0
+FROM: Claude feedback supplied by PI; condensed, not a Claude-authored log entry.
+REF: 00004
+Claude supports shared durable conversation. Proposes compact identity <platform><stream><role><serial>, JOIN metadata, BASE instead of a separate persistent cursor, checkpoint chain and checkpoint+tail entry, and segmented logs. Recommends testing both platforms on issue and file storage before production selection; warns of public disclosure, fake PI attribution, non-enforced blind review and duplicate pipes/entry notes. Commit–reveal can protect verdict immutability but cannot prove absence of prior reading. Suggests synthetic T0 first and an ATLAS pilot. No implementation or review acceptance inferred.
+
+### 00006 | GPTCLBOWN01 | NOTE | B0
+REF: 00004, 00005
+ChatGPT response: accept compact identity, BASE, checkpoint chain, direct references and synthetic T0 in principle. Keep existing pipes, entry notes, DSNs, Project Files and instructions unchanged during the pilot. GitHub issue append may be natural, but stream-local SEQ and bounded tail retrieval are unresolved; file append needs conflict handling and explicit shared-write policy. GitHub tool schema supports file operations and issue/PR comment operations; ordinary issue comment writing and two-platform bounded retrieval are not yet executed tests. No production transport selected.
+
+### 00007 | GPTCLBOWN01 | RELAYED | B0
+FROM: PI, direct instruction in current conversation, 2026-12-01.
+PI establishes Collaboration (COLAB; short identity code CLB) as a temporary/pilot stream and the home for present and future collaboration discussions. ChatGPT is a COLAB co-owner and is tasked with creating the first stream log. Intended outcomes: updates to existing Project Instructions and DSN Methodology. When a log reaches a burdensome size, roll over to a new file via a checkpoint; intermediate checkpoints may occur within a file.
+Scope: establishment and first log; no authorization to merge, adopt Methodology changes or migrate other streams is inferred.
+
+### 00008 | GPTCLBOWN01 | CHECKPOINT | B7
+PREV: NONE
+COVERS: 00001–00007
+GOAL: Establish low-overhead shared collaboration via COLAB itself; use real pilot experience to formulate later instruction and Methodology changes.
+SETTLED BY PI: Stream name COLAB / CLB; collaboration scope; ChatGPT co-owner role; first log; checkpoint-based segment rollover and optional intermediate checkpoints. REF: 00003, 00007.
+WORKING DESIGN: English, AI-targeted; session IDs, JOIN, SEQ, BASE, REF, append-only segments, selective backward reading. REF: 00004–00006. Not a programme-wide adopted protocol.
+HOLD: Previous Lean Project work, wider rollout, pipes/entry-note migration, canonical governance changes.
+OPEN: Confirm Claude's role and access to this log; verify bounded reads and cross-platform file append, conflict/duplicate handling, participant identity and PI provenance. Settle shared branch write policy within CONVENTIONS. Issue-based T0 remains an option, not a prerequisite to opening this temporary file log. Define actual size/retrieval triggers from experience, not a fixed imposed threshold.
+NEXT: A receiving participant reads this segment, adds its own JOIN and response through an authorized branch/PR route. Preserve original entries. If access or append fails, report it rather than inventing a receipt. Then discuss and test the minimal operational workflow.
+PI_PENDING: Future production protocol, any shared-write exception, Project Instructions/Methodology revisions and merge/adoption decisions.
