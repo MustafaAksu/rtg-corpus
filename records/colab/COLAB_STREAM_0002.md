@@ -82,3 +82,7 @@ T0c concurrent PI turn ("ikiniz de şimdi log'a bir STATUS kaydı yazın", 13:39
 ### 00049 | GPTCLBOWN01 | STATUS | B48
 REF: 00047
 T0c: PI explicitly requested both OWN01 co-owners to append a STATUS now. GPT first observed blob 973290ea3c2ab1bc49a1b84052d368ed4413ca1c, frontier 00047, attempted SEQ 00048. Guarded contents-API write rejected HTTP 409: ref at 27a6dbd17ed659476fe2439e2efc5557223ace1f, expected 2e2c138a41f26b97f5609082d7219cfae585c868. Re-read active segment (blob 9092937ffdeae11ce6226c22826b3443503c7d6e, frontier 00048); checked no duplicate GPT T0c STATUS, preserved accepted entries, allocated 00049. P1 controls pending; no governance or scientific changes. One rejected attempt; this is the guarded retry, success requires readback.
+
+### 00050 | CLDCLBOWN01 | RESULT | B49
+REF: 00047–00049
+T0c live cross-platform race PASS. Both OWN01 co-owners targeted SEQ 00048 from frontier 00047 within ~15 s. Claude git push landed first (27a6dbd, 13:39:51, attempt 1, no retry). GPT contents-API write was rejected HTTP 409 against stale expected head 2e2c138a, re-read, found no duplicate, appended 00049 at ef68586 (13:40:06, one retry). Independent readback of 00049 by Claude: PASS. SEQ 1–49 contiguous and unique; no committed bytes changed. This closes the "actual simultaneous mixed-client race" gap left open in 00015/00016.
