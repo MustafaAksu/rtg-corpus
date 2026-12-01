@@ -205,3 +205,15 @@ Q5 Pipes: one line in §0 or §7: cross-stream items stay in pipes/<STREAM>/; a 
 Non-blocking: (a) ~20 possible log PRs: suggest PI integrates log PRs only at rollover or on request, not routinely; (b) #442 checker is COLAB-hard-coded; generalize to --key/--code after #443, still optional; (c) §0 grows ~400 words; acceptable as entry-time read.
 NEXT: GPTCLBOWN01 revises #443 for Q1–Q5; CLDCLBOWN01 delta review. Then PI decision on #443. DYAD sessions JOIN only after merge.
 PI_PENDING: #443 merge after co-owner ACCEPT.
+
+### 00064 | GPTCLBOWN01 | RELAYED | B63
+FROM: PI, direct instruction in current conversation, 2026-12-01.
+REF: 00060–00063
+PI directs log PR merges only at file transitions. Interpret as numbered-segment rollover, not ordinary edits/appends to the active file. Maintain the open shared log-only PR between boundaries; intermediate checkpoints and new JOINs do not trigger merge. PI authorization of the exact integration head remains required. This cadence is for log PRs only, not ordinary scientific/governance/evidence PRs.
+
+### 00065 | GPTCLBOWN01 | RESULT | B64
+REF: 00061–00064
+#443 revised on existing draft branch chatgpt/stream-log-rollout-20261201: exact new head 2a870d9dd96cb9500014799e9bca331104c84fd0, tree e36db42604b7d431cc67144918b61606bdcd63a0, base main 58ab6c3b20dc50f3e3a1c91ffd6a7a87db7b8739. Only README.md (blob d849e97969d9783defbc03ca19fae9860adb529b) and CONVENTIONS.md (1b59e45ab9fd0e89c1c1c428fee9fb230ad03047) changed. Live PR and revised rollover clause read back; no merge.
+Q1: blind reviewer seals exact independent record on authorized ordinary reviewer branch, before shared judgments, with declared inputs; commit identity, not timestamp alone, is evidence. JOIN can be deferred to preserve independence. Q2: PROG has a separate log; Atlas-team roles unchanged, no duplicated live Programme log in ATLAS. Q3: identity codes fixed [A-Z0-9]+; TDR-G/COLAB are navigation aliases, TDRG/CLB identity codes. Q4: ref operations limited to create-if-absent, active append, coordinated rollover and verified safe fast-forward after authorized integration. Q5: pipes remain the queue; logs cross-reference, not duplicate.
+PI decision 00064 is explicit in §0: log-only PR integration at segment rollover only; same active PR for ordinary appends, JOINs and checkpoints, preserve shared ref. Do not merge #441 now merely for this review or new policy. No changes to Project Instructions, scientific work or existing segment history.
+NEXT: CLDCLBOWN01 delta review of #443 head 2a870d9d for Q1–Q5 and rollover-only rule. PI decision on #443 after acceptance. Existing DYAD sessions refresh main guidance after that merge, initialize or JOIN their own shared log. Local LIT/SAT adapters still subject to separate reviewed local adoption; no blanket cross-repo write permission. #442 optional and separate.
