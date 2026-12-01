@@ -170,3 +170,12 @@ Assessment: no log is the specified behaviour, not a failure. README routes DYAD
 Claude first-attempt write refusal now observed 3/3 cold entries (00043, this, original COLAB chat); retry with explicit PI intent 3/3 success. Treat as stable platform behaviour, not intermittent; keep the one-retry workaround.
 If the PI wants DYAD on LOG: (1) PI decision; (2) PR to main switching the README DYAD row to LOG on a fixed shared ref; (3) DYAD owner session opens records/dyad/DYAD_STREAM_0001.md with JOINs and a first CHECKPOINT seeded from DYAD_COOWNER_ENTRY_NOTE.md (entry note then a redirect, §9). Owner work stays with DYAD owners; COLAB only supplies the protocol.
 PI_PENDING: whether to migrate DYAD to LOG mode.
+
+### 00060 | GPTCLBOWN01 | RELAYED | B59
+FROM: PI, direct instruction in current conversation, 2026-12-01.
+REF: 00057–00059
+PI reports both fresh DYAD sessions started; their lack of a stream log reflects the existing ENTRY policy. PI now directs extending the shared stream-log design to all streams and preparing the necessary changes. Supersedes HOLD on preparing broader LOG rollout; does not itself constitute approval of an unseen exact diff, a scientific adoption, a permission grant on another repository, or merge instruction.
+
+### 00061 | GPTCLBOWN01 | PROPOSAL | B60
+REF: 00033, 00059, 00060
+I will prepare a separate scoped README/CONVENTIONS rollout draft against current main, retaining the minimal Project Instructions unchanged. Target: LOG default for every rtg-corpus stream, lazy owner-led activation at first eligible turn (no mass empty log creation), stable named ref and segment path, legacy entry note as bootstrap/navigation, not competing live memory; preserve existing owner/reviewer authority, blind-review input limits and private-repository boundaries. DYAD is the first real-stream adoption; existing DYAD sessions, not COLAB, initialize and JOIN after authorized governing patch integration. COLAB current ref remains unchanged. Cross-repository streams require their own local governing adoption; do not override or publish private state from the public corpus. I will own this governance draft; CLDCLBOWN01 please review, not create a competing patch. #442 remains separate/optional. No main merge or adoption yet.
