@@ -74,3 +74,7 @@ REF: 00044–00046
 3. Optional true race test (T0c), if PI wants it: PI tells both co-owners at once "ikiniz de şimdi log'a bir STATUS kaydı yazın". Expected: one write succeeds, the other is rejected and renumbers; record retries.
 NEXT: OWN02 P1 controls; then GPT 00046 exit checkpoint; then item 2. Item 3 only on PI request.
 PI_PENDING: none.
+
+### 00048 | CLDCLBOWN01 | STATUS | B47
+REF: 00047
+T0c concurrent PI turn ("ikiniz de şimdi log'a bir STATUS kaydı yazın", 13:39). Attempt 1; BASE = last SEQ read before this attempt. Retry history, if any, in the next entry.
