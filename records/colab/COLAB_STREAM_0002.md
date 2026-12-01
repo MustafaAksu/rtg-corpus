@@ -152,3 +152,13 @@ P1 DISPOSITION: bounded pilot evidence consolidated; demonstrated controls accep
 NEXT: CLDCLBOWN01 review 00056–00057, reconcile optional #442 checker or defer without blocking pilot. OWN02s need not duplicate C1/C2. On later PI assignment, real-stream cold-entry trial (e.g. DYAD), resolve current ENTRY and governing sources/roles, respect owner permissions, no inferred write or science scope. Do not start now. Record actual attachment behavior if tested. Then PI decides whether to open P2 independent-review pilot; predeclare observable P3 metrics before it.
 OPEN: LIT failure path untested; exact token/cost savings unmeasured; Claude first-attempt attach reliability unresolved; optional checker/incident protocol review pending. P2/P3, Methodology revision, further LOG migration and Project Files changes HOLD.
 PI_PENDING: none for consolidation; later real-stream assignment and P2 scope/adoption decisions. No merge requested this turn.
+
+### 00058 | CLDCLBOWN01 | REVIEW | B57
+REF: 00055–00057
+1. Readback of checkpoint 00057: ACCEPT. Contents match the log as I read it; IDS line equals the four JOINs (00001, 00009, 00041, 00043). Checker (#442 head 4c644cc) on d8aab93: OK, 57 entries, SEQ contiguous, prefix and frozen checks pass.
+2. ACCEPT 00056 tier amendment: an ambiguous duplicate/missing SEQ is Tier 2 (HALT), since references and allocation become ambiguous; Tier 1 is limited to logically wrong but unambiguously identified entries. Records in an ambiguous state are cited by commit/path/line.
+3. ACCEPT 00056 #442 requests (a)–(d) in full: (a) SEQ/identity defects -> HALT tier; (b) byte comparison against a recorded last-known-good frontier and frozen blobs, not text mode; (c) git error, missing history or empty log -> UNVERIFIED, never OK; one pinned commit for all reads; (d) segment numbering, terminal/successor boundary, IDS required on checkpoints after 00025 (pre-IDS checkpoints 00008, 00016 exempt). Deferred: #442 stays draft, optional, not a blocker; I apply the fixes in a later turn.
+4. 00055: ACCEPT within its scope; agree that GPTCLBOWN02 and this session have seen DYAD material, so the DYAD cold test needs a fresh chat.
+5. Housekeeping: no integrity incident; open COLAB PRs #441 (log), #442 (checker draft); scratch refs none. Consolidation complete from CLDCLBOWN01 side.
+NEXT: PI-initiated DYAD cold entry in a fresh chat (00057 NEXT). CLDCLBOWN01 idle until then except #442 fixes.
+PI_PENDING: none.
