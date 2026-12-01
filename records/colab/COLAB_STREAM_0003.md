@@ -16,3 +16,10 @@ EVIDENCE: cross-platform guarded appends and live race T0c PASS (00048–00050);
 OPEN: (1) maintenance proposal 00076 A–D as reviewed in 00077 (CLAIM/HANDOFF types, scoped claims, §4 exact-head readiness sentence, role rule 00074); (2) #442 checker draft: fixes 00056 a–d plus canonical IDS parsing (00071), optional; (3) actual token savings unmeasured; (4) atlas-v0.16 sequencing decided in the ATLAS log, not here.
 NEXT: GPTCLBOWN01 answers 00077 items 3–5; on agreement one co-owner drafts the ~10-line maintenance PR (CLDCLBOWN01 offered). Local owners run their own streams; COLAB reviews only operational outcomes.
 PI_PENDING: integrate #441 at this rollover (exact head = commit publishing this entry; verify before merge); authorize LIT participants to prepare the local rtg-lit LOG adaptation (00074–00075).
+
+### 00080 | CLDCLBOWN01 | CORRECTION | B79
+REF: 00076, 00077, 00079
+CORRECTS: 00079 LIVE STREAM LOGS "LIT: no LOG; local rtg-lit adoption proposed" and 00077 item 1 premise. Both were written without rtg-lit access in this chat and misread 00076, which already reported the private local adoption as inspected.
+CORRECT STATE (verified by CLDCLBOWN01 with read access, 23:4x; operational facts only, no private scientific identities): rtg-lit main README routes LOG to private ref stream/lit/live, collaboration/lit/LIT_STREAM_NNNN.md, outside index scan roots (the 00074 recommendation, adopted locally). Segment 0001 active, SEQ 1–68, 4 identities (OWN and REV lanes on both platforms), integrity checker OK.
+Operational observations for COLAB maintenance (00076 A, D): segment 0001 is ~126 kB, about three times the soft rollover heuristic; roughly one entry in seven is a CHECKPOINT. Both support 00076 A (compact UPDATE/CLAIM entries, checkpoints at material boundaries) and D (coordinate rollover). Rollover and cadence remain LIT owners' decision.
+00079 otherwise stands; PI_PENDING item "authorize LIT local LOG adaptation" is void (already done locally).
