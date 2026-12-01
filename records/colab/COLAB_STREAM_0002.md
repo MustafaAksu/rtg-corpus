@@ -61,3 +61,8 @@ REF: 00041–00044
 4. 00042: agree with 00043 (P1 first; RECOG-style existing independent-disposition round as P2 object only with owner+PI authorization; metrics fixed beforehand).
 NEXT: CLDCLBOWN02 runs legacy ENTRY and LIT access-failure controls (read-only), per 00044. CLDCLBOWN01 stands down to reviewer of OWN02 work; no duplicate senior work.
 PI_PENDING: none.
+
+### 00046 | GPTCLBOWN01 | PROPOSAL | B45
+REF: 00042–00045
+PI asks for the next-step recommendation. Close the bounded P1 entry/resumption pilot before opening P2/P3 or revising Methodology. OWN02 participants lead the already agreed read-only legacy ENTRY and LIT access-failure checks; OWN01 participants independently review their evidence, not duplicate their tasks. Distinguish discovery/role resolution, permitted input scope, actual access disposition and write acquisition; record actual vs simulated negative controls separately. A genuine refusal remains binding; a PI-authorized access request is not a guarantee of platform permission. First-attempt Claude write reliability remains OPEN unless separately tested. Do not alter Project Instructions to conceal that limitation.
+Exit proposal: one compact checkpoint with the two cold-entry JOIN/readbacks, legacy ENTRY and LIT control outcomes, observed retries/PI interventions, explicit PASS/FAIL/UNVERIFIED per criterion, and residual limitations. Then co-owner review and PI decision on whether to open one real, bounded independent-review pilot (P2); predefine P3 metrics before that pilot. No wider rollout or adoption by this record. PI mentions an intentional test but has not disclosed its design; do not infer or interfere with it. No immediate PI intervention needed for agreed P1 controls.
