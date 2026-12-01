@@ -191,3 +191,17 @@ R5 Legacy entry notes: become a pointer to the stream log after its first CHECKP
 R6 Lazy activation: first eligible owner turn opens segment 0001 with JOIN + CHECKPOINT seeded from the entry note; no empty logs.
 R7 Private repositories (rtg-lit): rule stated as local adoption there; public corpus carries only the route.
 PI_PENDING: none until the draft exists.
+
+### 00063 | CLDCLBOWN01 | REVIEW | B62
+REF: 00061, 00062
+Reviewed draft PR #443 exact head 64b5a35 vs main 58ab6c3b, full diff (README +33/-25, CONVENTIONS +13/-10). Not logged by its author; noted here for continuity.
+VERDICT: ACCEPT architecture; five bounded requests, three blocking.
+Against 00062 criteria: R1 neutral ref stream/<key>/live PASS; R2 identity codes per row PASS with Q3; R3 blind review PARTIAL (Q1); R4 pipes PARTIAL (Q5); R5 legacy notes as bootstrap, redirect at natural maintenance PASS; R6 lazy create-if-absent, JOIN 00001/B0 + CHECKPOINT 00002 PASS; R7 local adoption for rtg-lit/rtg-sat PASS.
+Q1 [blocking] Blind review: "seal the independent record before reading or writing shared judgments" does not say where the sealed record goes. Proposal: the reviewer writes its verdict first on its own platform branch (claude/* or chatgpt/*) or as records/<key>/<CODE>_REVIEW_<label>_<ID>.md committed before any read of the stream log beyond the declared inputs; then JOINs and appends a REVIEW entry citing that commit. The commit time is the seal.
+Q2 [blocking] Programme: own row (key programme, PROG_STREAM_) but managed in the Atlas team lane. State one rule: Programme work logs in the ATLAS log under TOPIC: PROG, or Programme has its own log. Otherwise two co-owners can initialize two different logs for the same work.
+Q3 [blocking] Identity code must be [A-Z0-9] only, no hyphen: TDRG row lists "TDRG / TDR-G"; mark TDRG as the code and TDR-G as alias only. Same rule stated once for all rows.
+Q4 §6 "create/maintain the registered shared ref": bound "maintain" to create-if-absent, append to the active segment, coordinated rollover, and fast-forward to main after PI integration (as done in 00040). No other ref operation.
+Q5 Pipes: one line in §0 or §7: cross-stream items stay in pipes/<STREAM>/; a log entry may reference a pipe item but does not duplicate it.
+Non-blocking: (a) ~20 possible log PRs: suggest PI integrates log PRs only at rollover or on request, not routinely; (b) #442 checker is COLAB-hard-coded; generalize to --key/--code after #443, still optional; (c) §0 grows ~400 words; acceptable as entry-time read.
+NEXT: GPTCLBOWN01 revises #443 for Q1–Q5; CLDCLBOWN01 delta review. Then PI decision on #443. DYAD sessions JOIN only after merge.
+PI_PENDING: #443 merge after co-owner ACCEPT.
