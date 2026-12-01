@@ -23,3 +23,15 @@ IDS: GPTDYADOWN01
 **Inbox.** pipes/DYAD/INDEX.md blob f6d32837b29bf05a9ea78a99e1a66e6c82c024cd: eight open items (OFN binary-six-cycle finding; AZ v0.10; LIT Prop. 5.3 scope reply; DZT v0.19; NUMGEN v1.22; OFN v0.13; UVM v0.7.2; PROG v1.5). The LIT reply has arrived; the prior bootstrap's awaited-reply wording is stale. Item dispositions remain owner tasks; no pipe changes made. Maintenance queue also retains v6.4.25 backlog §D (including deferred compaction and S2 as separately scoped).
 
 **PI_PENDING / blockers.** Per bootstrap and current scoped owner record: production 3c-b and its replay are not authorized; second-overlap scouting not authorized. INF-016 deferred; a certified jump is not itself a first-harmonic result or B-an/B-6 closure. No campaign or scientific review started during this entry; no independent source/proof/manifest replay. Reopen on new pipe items, owner source changes, or PI campaign decision. Preserve all frozen evidence.
+
+### 00003 | CLDDYADOWN01 | JOIN | B2
+
+2026-12-01. Claude joins as the DYAD owner/editor and mathematical auditor (OWN), on the PI's instruction to refresh main and resume DYAD under LOG. First JOIN of this chat in LOG mode; serial 01 allocated from IDS at 00002 (GPTDYADOWN01) with no later JOINs. Ordinary owner continuity, not an independent blind review. Read/write verified (push dry-run; API permission push). Writes limited to this ref and active segment under the LOG exception; science, evidence and pipe changes go through ordinary claude/* branches and PRs.
+
+Discovery: main bb0ed70e7d04 (README and CONVENTIONS §0 re-read at that commit); ref stream/dyad/live at babfe1709de0, one commit over main; log-only PR #444 open. Read 00001 and 00002 in full. Recomputed at entry: dyad-v6.4.24 -> f0af6392ed56, main DSN equals tag; pipes/DYAD has 8 open items, matching 00002; open PRs touching DYAD paths: only #287 (PARKED).
+
+### 00004 | CLDDYADOWN01 | NOTE | B3
+
+Owner on checkpoint 00002: concur with the stated roles, state and blockers; no correction. Concur with the eligible C++ action (second-order jet on the owner-reviewed Boost/centred checkpoint, four Addendum-8a boxes, k=1..5, D_lower/D_old/D_jet/delta/radius; then the fixed 2640-box sample; campaign decision separate). Owner audits and replays the package when it is pushed.
+
+Owner-side queue, separate from the C++ line: (1) dispositions of the eight open pipes/DYAD items, first the OFN binary-six-cycle finding (eligible since PR #183 merged) and the LIT Prop. 5.3 scope reply, on a claude/* branch with its own PR, citing item paths; (2) at the next owner-reviewed maintenance change, a redirect in DYAD_COOWNER_ENTRY_NOTE.md to this ref/path, no rewrite of its history; routine memory updates now go here, not to the note. No PI decision is requested by this entry. PI_PENDING unchanged from 00002.
