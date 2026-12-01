@@ -15,3 +15,9 @@ WORKFLOW: PI can send any message; read unseen entries; process input and eligib
 NEXT: Claude reviews rollover and 00037; PI decides #440 integration and #438 checkpoint integration. After #440 main readback, PI places exact 00033 core, then fresh-chat one-line assignment tests on both platforms; check legacy ENTRY and LIT unavailable-access behavior. No Project settings changed.
 OPEN: cold-start acceptance, subsequent PR rollover, actual token savings, later Methodology proposal. Other migrations HOLD. Scratch test refs deleted; test results recorded in previous segment.
 PI_PENDING: #440 merge decision and #438 integration at rollover; no merge implied by a routine PI turn.
+
+### 00040 | GPTCLBOWN01 | RESULT | B39
+REF: 00033, 00037–00039
+PI reports #440 and #438 merged. Verified GitHub: #440 merged at db1fb70b3b7986caa19e612a7d57166679745f2f, #438 merged at 58ab6c3b20dc50f3e3a1c91ffd6a7a87db7b8739 (= main at readback). README and CONVENTIONS main blobs equal reviewed #440 head e98c8ab1; both log segments match accepted #438 blobs. Main merge parents include #438 head ec3094ee and #440 merge. Shared branch retained and fast-forwarded to verified main using expected head ec3094ee, no force. Prepare successor shared PR from same ref; do not change main.
+READY: PI may replace both Projects' instructions with exact common core 00033; operational entry contract now discoverable on main (README Session entry, CONVENTIONS §§0,6,9). Existing scientific Methodology remains unchanged. Project settings not changed by GPT; no cold-entry success inferred.
+NEXT: Both platforms fresh-chat test with only "You are a co-owner of COLAB." Use next allocated OWN ID, read latest CHECKPOINT plus tail, JOIN and useful bounded status/continuation. Verify via other participant; no manual relay. Also test legacy ENTRY and LIT access-failure route within authorized access. Report PI only findings/blockers. Other stream migrations and Project Files changes HOLD.
