@@ -31,6 +31,24 @@ Documents keep their own DSN status (DRAFT, ADOPTED, …). Working notes are mar
 
 See `CONVENTIONS.md` for how a stream works here: the live file, releases, evidence, uploads and notices.
 
-RRF co-owner entry (CONVENTIONS §9): [RRF session orientation](records/rrf/RRF_COOWNER_SESSION_ORIENTATION.md).
+## Session entry
 
-RER co-owner entry (CONVENTIONS §9): [RER session orientation](records/rer/RER_COOWNER_SESSION_ORIENTATION.md).
+AI sessions: read this table and `CONVENTIONS.md` §0, then the entry for your assigned stream. Mode LOG = shared stream log (checkpoint + later entries); ENTRY = co-owner entry note (§9). Streams without an entry: `pipes/<CODE>/` and `BASELINE.md`, then ask the PI.
+
+| Stream | Code | Repository | Mode | Entry |
+|---|---|---|---|---|
+| Collaboration | COLAB (CLB) | rtg-corpus | LOG | ref `chatgpt/colab-stream-20261201`, highest `records/colab/COLAB_STREAM_NNNN.md` |
+| Atlas | ATLAS | rtg-corpus | ENTRY | `records/atlas/ATLAS_COOWNER_SESSION_ORIENTATION.md` |
+| Dyadic | DYAD | rtg-corpus | ENTRY | `records/dyad/DYAD_COOWNER_ENTRY_NOTE.md` |
+| Triadic | TRIAD | rtg-corpus | ENTRY | `records/triad/TRIAD_COOWNER_ENTRY_NOTE_20261030.md` |
+| Genesis | GEN | rtg-corpus | ENTRY | `records/gen/GEN_COOWNER_ENTRY_NOTE.md` |
+| TDRG | TDRG | rtg-corpus | ENTRY | `records/tdrg/TDRG_COOWNER_ENTRY_NOTE.md` |
+| RECOG | RECOG | rtg-corpus | ENTRY | `records/recog/RECOG_COOWNER_ENTRY_NOTE.md` |
+| DZT | DZT | rtg-corpus | ENTRY | `records/dzt/DZT_COOWNER_SESSION_ORIENTATION.md` |
+| AZ | AZ | rtg-corpus | ENTRY | `records/az/AZ_COOWNER_SESSION_ORIENTATION.md` |
+| UVM / OPEN-M | UVM | rtg-corpus | ENTRY | `records/uvm/UVM_COOWNER_SESSION_ORIENTATION.md` |
+| NUMGEN | NUMGEN | rtg-corpus | ENTRY | `records/numgen/NUMGEN_COOWNER_ENTRY_NOTE.md` |
+| Ontological Foundations | OFN | rtg-corpus | ENTRY | `records/ofn/OFN_COOWNER_ENTRY_NOTE.md` |
+| RRF | RRF | rtg-corpus | ENTRY | `records/rrf/RRF_COOWNER_SESSION_ORIENTATION.md` |
+| RER | RER | rtg-corpus | ENTRY | `records/rer/RER_COOWNER_SESSION_ORIENTATION.md` |
+| Literature | LIT | rtg-lit (private) | ENTRY | its own entry (§8, §9); access may be unavailable: UNVERIFIED |
