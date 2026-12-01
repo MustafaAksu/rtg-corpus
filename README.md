@@ -31,6 +31,27 @@ Documents keep their own DSN status (DRAFT, ADOPTED, …). Working notes are mar
 
 See `CONVENTIONS.md` for how a stream works here: the live file, releases, evidence, uploads and notices.
 
-RRF co-owner entry (CONVENTIONS §9): [RRF session orientation](records/rrf/RRF_COOWNER_SESSION_ORIENTATION.md).
+## Session entry
 
-RER co-owner entry (CONVENTIONS §9): [RER session orientation](records/rer/RER_COOWNER_SESSION_ORIENTATION.md).
+AI sessions: read this table and `CONVENTIONS.md` §0, then the route for your assigned stream. Mode LOG = shared stream log; ENTRY = co-owner entry note under §9, used as navigation: re-resolve the current tag, release record, PRs, queue and your actual role before resuming. Coverage is partial: a stream missing here is not a missing stream; use a verified local entry, `BASELINE.md` or its pipe if one exists, and ask the PI only if stream, role or route stays unresolved. Code is the identity code; it need not equal a pipe key.
+
+| Stream | Code | Repository | Mode | Route |
+|---|---|---|---|---|
+| Collaboration | COLAB (CLB) | rtg-corpus | LOG | ref `chatgpt/colab-stream-20261201`, highest `records/colab/COLAB_STREAM_NNNN.md` |
+| Atlas | ATLAS | rtg-corpus | ENTRY | `records/atlas/ATLAS_COOWNER_SESSION_ORIENTATION.md` |
+| Programme | PROG | rtg-corpus | ENTRY | via Atlas orientation; roles in `records/programme/PROGRAMME_EDITORIAL_ASSIGNMENT_20261126.md` |
+| Dyadic | DYAD | rtg-corpus | ENTRY | `records/dyad/DYAD_COOWNER_ENTRY_NOTE.md` |
+| Triadic | TRIAD | rtg-corpus | ENTRY | `records/triad/TRIAD_COOWNER_ENTRY_NOTE_20261030.md` |
+| Genesis | GEN | rtg-corpus | ENTRY | `records/gen/GEN_COOWNER_ENTRY_NOTE.md` |
+| TDRG | TDRG | rtg-corpus | ENTRY | `records/tdrg/TDRG_COOWNER_ENTRY_NOTE.md` |
+| RECOG | RECOG | rtg-corpus | ENTRY | `records/recog/RECOG_COOWNER_ENTRY_NOTE.md` |
+| DZT | DZT | rtg-corpus | ENTRY | `records/dzt/DZT_COOWNER_SESSION_ORIENTATION.md` |
+| AZ | AZ | rtg-corpus | ENTRY | `records/az/AZ_COOWNER_SESSION_ORIENTATION.md` |
+| UVM / OPEN-M | UVM | rtg-corpus | ENTRY | `records/uvm/UVM_COOWNER_SESSION_ORIENTATION.md` |
+| NUMGEN | NUMGEN | rtg-corpus | ENTRY | `records/numgen/NUMGEN_COOWNER_ENTRY_NOTE.md` |
+| Ontological Foundations | OFN | rtg-corpus | ENTRY | `records/ofn/OFN_COOWNER_ENTRY_NOTE.md` |
+| RRF | RRF | rtg-corpus | ENTRY | `records/rrf/RRF_COOWNER_SESSION_ORIENTATION.md` |
+| RER | RER | rtg-corpus | ENTRY | `records/rer/RER_COOWNER_SESSION_ORIENTATION.md` |
+| Literature | LIT | rtg-lit (private) | ENTRY | `records/lit/LIT_COOWNER_ENTRY_NOTE.md` in rtg-lit; §8 disclosure rules; access may be unavailable: UNVERIFIED |
+
+Dated `*_OWNER_ENTRY_NOTE_INBOX_*` files are closed-round history, not entry points.
