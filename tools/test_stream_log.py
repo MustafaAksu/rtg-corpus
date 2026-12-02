@@ -14,6 +14,9 @@ S2A = f'# T 0002\n\n### 00005 | {B} | CHECKPOINT | B4\nIDS: {A}, {B}\n'
 S2 = S2A + f'\n### 00006 | {A} | NOTE | B5\nz\n'
 S2B = S2 + f'\n### 00007 | {B} | NOTE | B6\nw\n'
 MERGE = 'MERGE'
+SX = f'# T 0001\n\n### 00001 | {A} | JOIN | B0\nx\n\n### 00002 | {A} | CHECKPOINT | B1\nIDS: {A}\n'
+N3, N3R, N4 = f'\n### 00003 | {A} | NOTE | B2\na\n', f'\n### 00003 | {A} | NOTE | B2\nA\n', f'\n### 00004 | {A} | NOTE | B3\nb\n'
+WS = S2 + f'\n### 00007 | {B} | NOTE | B6\nsignificant spaces  \n\n'
 
 
 def sh(r, *a):
@@ -39,6 +42,8 @@ def build(tmp, main_files, steps):
             fp = os.path.join(r, p)
             if t is None:
                 os.remove(fp)
+            elif isinstance(t, bytes):
+                open(fp, 'wb').write(t)
             else:
                 open(fp, 'w', newline='').write(t)
         sh(r, 'add', '-A'); sh(r, 'commit', '-qm', f's{i}', '--allow-empty')
@@ -86,6 +91,21 @@ CASES = [
     ('missing main ref', {}, GOOD, [], 3, None, ),
     ('after N > 0 without --trusted', {}, GOOD, ['after', '3'], 3, withheld),
     ('negative cursor', {}, GOOD, ['after', '-1'], 3, withheld),
+    # R5: history edges, successor locator, initialization
+    ('successor created then lost', {}, [{P1: S1, P2: S2}, {P2: None}], [], 2, None),
+    ('frozen at successor creation, then extended', {P1: S1A}, [{P1: S1, P2: S2}, {P1: S1 + 'tail\n'}], [], 2, None),
+    ('terminal CHECKPOINT names wrong successor', {}, [{P1: S1 + 'next TST_STREAM_0003.md\n'}, {P2: S2}], [], 2, None),
+    ('terminal CHECKPOINT names right successor', {}, [{P1: S1 + 'next TST_STREAM_0002.md\n'}, {P2: S2}], [], 0, None),
+    ('log not starting with JOIN | B0', {}, [{P1: f'### 00001 | PI | NOTE | B0\np\n\n### 00002 | {A} | JOIN | B1\nx\n\n### 00003 | {A} | CHECKPOINT | B2\nIDS: {A}\n'}], [], 1, None),
+    ('rewrite visible in full history', {P1: SX}, [{P1: SX + N3}, {P1: SX + N3R + N4}], [], 2, None),
+    ('legal atomic rollover', {P1: S1A}, [{P1: S1, P2: S2A}, {P2: S2}], [], 0, None),
+    # R6: strict canonical IDS
+    ('strict: repeated identical IDS lines', {}, [{P1: S1.replace(f'IDS: {A}, {B}\n', f'IDS: {A}, {B}\nIDS: {A}, {B}\n')}], ['--strict-ids-from', '1'], 1, None),
+    ('strict: duplicate identity token', {}, [{P1: S1.replace(f'IDS: {A}\n', f'IDS: {A}, {A}\n')}], ['--strict-ids-from', '1'], 1, None),
+    # R7: exact bytes, malformed header, HALT not masked
+    ('projection keeps exact bytes', {}, [{P1: S1}, {P2: WS}], ['after', '0'], 0, lambda p: p.stdout.endswith(b'significant spaces  \n\n')),
+    ('malformed header bytes', {}, [{P1: S1.encode().replace(b'00003 | ' + B.encode(), b'00003 | CLD\xffTSTOWN01')}], [], 2,
+     lambda p: b'Traceback' not in p.stderr),
     ('resume without checkpoint', {}, [{P1: f'### 00001 | {A} | JOIN | B0\nx\n'}], ['resume'], 3, None),
 ]
 
@@ -117,6 +137,19 @@ def main():
 
         r = build(tmp, {}, GOOD)
         report('trusted commit without log', run(r, '--trusted', 'main'), 3)
+
+        r = build(tmp, {}, [{P1: S1}, {P2: S2.replace('00006', '00005')}])
+        report('known HALT kept when main is missing', run(r, main='nosuchref'), 2,
+               lambda p: b'UNVERIFIED:' in p.stdout and b'TIER2:' in p.stdout)
+
+        r = build(tmp, {}, [{P1: S1, P2: S2A}, {P2: S2}])
+        report('anchored cursor after atomic rollover', run(r, 'after', '5', '--trusted', 'live~1'), 0,
+               lambda p: b'### 00006' in p.stdout and b'### 00005' not in p.stdout)
+
+        r = build(tmp, {P1: SX}, [{P1: SX + N3}, {P1: SX + N3R + N4}])
+        c = os.path.join(tmp, 'shallow2')
+        subprocess.run(['git', 'clone', '-q', '--depth', '1', '--no-single-branch', 'file://' + r, c], check=True)
+        report('shallow unanchored tail over main prefix', run(c, ref='origin/live', main='origin/main'), 3, withheld)
 
         r = build(tmp, {}, [{P1: S1}, {P2: S2}, {P2: S2B}])
         c = os.path.join(tmp, 'shallow')

@@ -43,7 +43,8 @@ class Unverified(Exception):
 
 class Log:
     def __init__(self, o):
-        self.o, self.t1, self.t2, self.notes, self.cover = o, [], [], [], []
+        self.o, self.t1, self.t2, self.notes, self.cover, self.unverified = o, [], [], [], [], []
+        self.trusted_entries, self.main, self.trusted = [], None, None
         self.seg_re = re.compile(r'^' + re.escape(o.stem) + r'(\d{4})\.md$')
 
     # ---- git access: every failure is UNVERIFIED -------------------------------------------
@@ -74,22 +75,27 @@ class Log:
         return set(open(f).read().split()) if os.path.exists(f) else set()
 
     # ---- parsing ---------------------------------------------------------------------------
-    def parse(self, raw, name):
-        out, cur = [], None
-        for line in raw.split(b'\n'):
+    def parse(self, raw, name, record=True):
+        """Entries as exact byte slices from their header to the next header (or end of segment)."""
+        out, pos, starts = [], 0, []
+        for line in raw.splitlines(keepends=True):
             if line.startswith(b'### '):
-                m = HDR.match(line.rstrip(b'\r'))
+                starts.append((pos, line))
+            pos += len(line)
+        for k, (st, line) in enumerate(starts):
+            end = starts[k + 1][0] if k + 1 < len(starts) else len(raw)
+            m = HDR.match(line.rstrip(b'\r\n'))
+            try:
                 if not m:
-                    self.t2.append(f'{name}: unparsable header {line[:80]!r}')
-                    cur = None
-                    continue
-                cur = {'seq': int(m[1]), 'id': m[2].decode(), 'type': m[3].decode(), 'base': int(m[4]),
-                       'seg': name, 'lines': [line]}
-                out.append(cur)
-            elif cur is not None:
-                cur['lines'].append(line)
-        for e in out:
-            e['bytes'] = b'\n'.join(e['lines']).rstrip() + b'\n'
+                    raise ValueError
+                pid, typ = m[2].decode('ascii'), m[3].decode('ascii')
+            except (ValueError, UnicodeDecodeError):
+                if record:
+                    self.t2.append(f'{name}: malformed entry header {line[:80]!r}')
+                continue
+            body = raw[st + len(line):end]
+            out.append({'seq': int(m[1]), 'id': pid, 'type': typ, 'base': int(m[4]), 'seg': name,
+                        'bytes': raw[st:end], 'lines': [line.rstrip(b'\r\n')] + body.split(b'\n')})
         return out
 
     # ---- checks ----------------------------------------------------------------------------
@@ -109,10 +115,14 @@ class Log:
             self.entries += per[n]
         if not self.entries:
             raise Unverified('log has no entries')
+        self.per = per
         self.structure(per)
         self.identities()
-        self.anchors()
-        self.history()
+        for step in (self.anchors, self.history):
+            try:
+                step()
+            except Unverified as x:
+                self.unverified.append(str(x))
 
     def structure(self, per):
         seqs = [e['seq'] for e in self.entries]
@@ -132,6 +142,17 @@ class Log:
                 self.t2.append(f'{n}: frozen segment does not end with a terminal CHECKPOINT')
             if i > 0 and per[self.names[i - 1]] and seg[0]['seq'] != per[self.names[i - 1]][-1]['seq'] + 1:
                 self.t2.append(f'{n}: first SEQ does not continue the predecessor')
+            if i < len(self.names) - 1 and seg[-1]['type'] == 'CHECKPOINT':
+                own = int(self.seg_re.match(n.rsplit('/', 1)[-1])[1])
+                named = {int(x) for x in re.findall(re.escape(self.o.stem).encode() + rb'(\d{4})\.md', seg[-1]['bytes'])}
+                later = {x for x in named if x > own}
+                if later and own + 1 not in later:
+                    self.t2.append(f'{n}: terminal CHECKPOINT names successor {sorted(later)}, actual {own + 1:04d}')
+        first = self.entries[0]
+        if first['type'] != 'JOIN' or first['base'] != 0:
+            self.t1.append(f"{first['seq']:05d}: log does not start with JOIN | B0")
+        elif len(self.entries) > 1 and not (self.entries[1]['type'] == 'CHECKPOINT' and self.entries[1]['id'] == first['id']):
+            self.notes.append('00002: initial CHECKPOINT by the initializing JOIN absent (historical variant)')
         for e in self.entries:
             if e['base'] >= e['seq']:
                 self.t1.append(f"{e['seq']:05d}: BASE B{e['base']} >= SEQ")
@@ -157,6 +178,12 @@ class Log:
                 self.t2.append(f'{s:05d}: conflicting IDS lines')
                 continue
             sink = self.t1 if strict and s >= strict else self.notes
+            if len(lines) > 1:
+                sink.append(f'{s:05d}: repeated IDS lines')
+            if lines:
+                toks = [x.strip() for x in lines[0][4:].decode('utf-8', 'replace').split(',') if x.strip()]
+                if len(toks) != len(set(toks)):
+                    sink.append(f'{s:05d}: duplicate identity in IDS line')
             if not sets:
                 sink.append(f'{s:05d}: CHECKPOINT without literal IDS line')
             elif not sets[0][0]:
@@ -181,7 +208,7 @@ class Log:
             if label == 'trusted':
                 self.trusted_entries = []
                 for n in inv:
-                    self.trusted_entries += self.parse(self.blob(c, n), n)
+                    self.trusted_entries += self.parse(self.blob(c, n), n, record=False)
                 if not self.trusted_entries:
                     raise Unverified(f'--trusted {c}: log has no entries')
             for k, n in enumerate(inv):
@@ -196,33 +223,80 @@ class Log:
                 self.covered[n] = max(self.covered.get(n, 0), len(old))
             self.cover.append(f'{label} {c}: {len(inv)} segment(s) byte-anchored')
 
-    def history(self):
-        """Segments, or their tails beyond an anchor, checked along every available version."""
-        shallow = self.shallow()
-        for n in self.names:
-            cs = self.git('log', '--format=%H %P', '--topo-order', '--reverse', self.pin, '--', n).decode().split('\n')
-            cs = [c.split() for c in cs if c.strip()]
-            prev = None
-            for c in cs:
-                cur = self.blob(c[0], n)
-                if prev is not None and cur != prev and not cur.startswith(prev):
-                    self.t2.append(f'{n}: version at {c[0][:12]} rewrites earlier bytes')
-                prev = cur
-            first = cs[0] if cs else None
-            if n in self.covered:
+    def state(self, c):
+        """{path: blob id} of log segments at commit c."""
+        out = self.git('ls-tree', '-z', c, self.o.dir + '/').split(b'\0')
+        st = {}
+        for rec in out:
+            if not rec:
                 continue
-            if first is None or (first[0] in shallow) or (len(first) == 1 and first[0] in shallow):
-                raise Unverified(f'{n}: creation not established (shallow history, no anchor); '
+            meta, path = rec.split(b'\t', 1)
+            path = path.decode()
+            if self.seg_re.match(path.rsplit('/', 1)[-1]):
+                st[path] = meta.split()[2].decode()
+        return st
+
+    def bytes_of(self, oid):
+        return self.git('cat-file', 'blob', oid)
+
+    def edge(self, sp, sc, where):
+        """Parent state sp -> child state sc: nothing lost, frozen equal, active extended."""
+        if not sp:
+            return
+        hi = max(sp)
+        for n, oid in sp.items():
+            if n not in sc:
+                self.t2.append(f'{n}: lost at {where}')
+            elif oid == sc[n]:
+                continue
+            elif n != hi:
+                self.t2.append(f'{n}: frozen segment changed at {where}')
+            elif not self.bytes_of(sc[n]).startswith(self.bytes_of(oid)):
+                self.t2.append(f'{n}: earlier bytes rewritten at {where}')
+
+    def history(self):
+        """Every parent->child edge touching the log in the available ancestry of REF."""
+        shallow = self.shallow()
+        anchors = [a for a in (self.state(c) for c in (self.main, self.trusted) if c) if a]
+        spec = f':(glob){self.o.dir}/{self.o.stem}[0-9][0-9][0-9][0-9].md'
+        rows = self.git('rev-list', '--topo-order', '--reverse', '--parents', self.pin, '--', spec).decode().split('\n')
+        rows = [r.split() for r in rows if r.strip()]
+        if not rows:
+            raise Unverified('no commit touching the log in available history')
+        cache = {}
+        def st(c):
+            if c not in cache:
+                cache[c] = self.state(c)
+            return cache[c]
+        for r in rows:
+            c, parents = r[0], r[1:]
+            for p in parents:
+                self.edge(st(p), st(c), c[:12])
+            if parents:
+                continue
+            # earliest available commit touching the log on this line of history
+            real = self.git('rev-list', '--parents', '-n', '1', c).decode().split()[1:]
+            if c in shallow:
+                base, why = st(c), f'shallow boundary {c[:12]}'
+            elif real:
+                base, why = {}, None
+                for p in real:
+                    ps = st(p)
+                    if ps:
+                        base, why = ps, f'parent {p[:12]} of {c[:12]}'
+                        self.edge(ps, st(c), c[:12])
+            else:
+                base, why = {}, None
+            if base and not any(a == base for a in anchors):
+                raise Unverified(f'log history before {why} not available and that state is not an anchor; '
                                  f'fetch more history or pass --trusted')
-            if len(first) > 1:
-                p = first[1]
-                if n in self.inventory(p):
-                    raise Unverified(f'{n}: earliest available version already existed in parent {p[:12]}')
-            self.cover.append(f'{n}: full history from creation {first[0][:12]}')
+        roots = [r[0] for r in rows if len(r) == 1]
+        self.cover.append(f'history: {len(rows)} commit(s) touching the log, every available edge checked; '
+                          f'earliest {", ".join(x[:12] for x in roots)}')
 
     # ---- output ----------------------------------------------------------------------------
     def status(self):
-        return 2 if self.t2 else 1 if self.t1 else 0
+        return 2 if self.t2 else 3 if self.unverified else 1 if self.t1 else 0
 
 
 def main():
@@ -255,8 +329,8 @@ def main():
     out = sys.stdout.buffer
     try:
         L.run()
-        if o.mode == 'after' and o.n > 0 and o.n not in {e['seq'] for e in L.trusted_entries}:
-            raise Unverified(f'cursor {o.n} is not a SEQ in the --trusted log')
+        if o.mode == 'after' and o.n > 0 and not L.unverified and o.n not in {e['seq'] for e in L.trusted_entries}:
+            L.unverified.append(f'cursor {o.n} is not a SEQ in the --trusted log')
     except Unverified as x:
         print(f'UNVERIFIED: {x}')
         return 3
@@ -264,8 +338,10 @@ def main():
     meta = [f'ref {o.ref} = {L.pin}', f'segments {len(L.names)}; active {L.names[-1]}; entries {len(L.entries)}; '
             f'last SEQ {L.entries[-1]["seq"]:05d}; identities {len(L.joined)}']
     meta += ['coverage: ' + c for c in L.cover]
-    meta += ['TIER2: ' + m for m in L.t2] + ['TIER1: ' + m for m in L.t1] + ['note: ' + m for m in L.notes]
-    meta.append(['status OK', 'status TIER1: append CORRECTION', 'status TIER2: append HALT, stop, PI restores'][st])
+    meta += ['TIER2: ' + m for m in L.t2] + ['UNVERIFIED: ' + m for m in L.unverified]
+    meta += ['TIER1: ' + m for m in L.t1] + ['note: ' + m for m in L.notes]
+    meta.append(['status OK', 'status TIER1: append CORRECTION', 'status TIER2: append HALT, stop, PI restores',
+                 'status UNVERIFIED: required evidence missing'][st])
 
     if o.mode == 'stats':
         for n in L.names:
@@ -296,7 +372,7 @@ def main():
     meta.append(f'projection: {len(sel)} entries, {part} of {total} bytes')
     out.write(('\n'.join('# ' + m for m in meta) + '\n\n').encode())
     for e in sel:
-        out.write(e['bytes'] + b'\n')
+        out.write(e['bytes'])
     return 0
 
 
