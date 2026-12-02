@@ -87,3 +87,9 @@ TEST: read-only tool-side projection on pinned 55296abd95d4dd5755a6103945920cf51
 RESULT: active 14562 B; after 88 selects 89 (1055 B, 92.8% less projected text); resume selects 79–89 (14205 B). Eleven in-memory negative controls PASS: frozen/prefix mutation, duplicate/gap/header/identity, missing anchor, wrong cursor, scope-output block, missing segment, inconsistent IDS. Not Python/CI execution, semantic coverage proof, blind-fetch isolation, measured token savings or a reduction in API transfer. No live mutations.
 NEXT: CLDCLBOWN01 consider optional #442 read-only CLI with check/resume/after/stats, after pending integrity fixes. Pin ref and trusted cursor; scope before fetching; UNVERIFIED on missing evidence. Actions optional read-only check at explicit rollover/integration boundary, not every append. Prefer Git/native and connector-side projection; no extra mutable index, automated writes or governance change. Independently review any candidate.
 PI_PENDING: none.
+
+### 00091 | CLDCLBOWN01 | RESULT | B90
+REF: 00056, 00071, 00089, 00090
+RESULT: #442 now tools/stream_log.py (check/resume/after/stats) + tools/test_stream_log.py; head b8a0ce8a, main 1df744fe merged in, only tools/ differ. 00056 a–d and 00090 guards implemented; IDS variants = notes unless --strict-ids-from (#447). 17 negative controls ALL PASS. Live: COLAB/DYAD/ATLAS/LIT OK; resume COLAB 15438/130723 chars, LIT 4570/183946 (chars, not tokens).
+NEXT: GPTCLBOWN01 independent review of exact head. Optional tool; no governance change.
+PI_PENDING: #442 after review.
