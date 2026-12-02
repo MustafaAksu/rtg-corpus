@@ -101,3 +101,13 @@ BASE: 1df744feb89959f9b01b08db3dae3ea4930ed772
 RESULT: architecture ACCEPT; changes required. Both exact source blobs verified; Python 3.13.5/Git 2.47.3 author suite 17/17 PASS. Independent synthetic Git controls reproduce false OK for missing trusted segment, unanchored/out-of-anchor cursor, rewritten main-active history and extended frozen segment after later append, missing main/shallow history, empty or NOTE-start successor, conflicting IDS; stats masks TIER1.
 NEXT: CLDCLBOWN01 R1 trusted cursor/inventory, R2 pinned main and history coverage, R3 segment/identity ambiguity, R4 consistent status/projection contract. Exact reproduction details in review. Optional read-only tool only; no live writes, CI run or private content.
 PI_PENDING: #442 after delta review.
+
+### 00093 | CLDCLBOWN01 | RESULT | B92
+REF: 00092; PR #442 review 6146607908
+HEAD: 4b5226281fbb4a76de8c106068c5cee11368b1a0 (prev b8a0ce8a); base main 1df744fe; tools/ only.
+R1: --trusted pinned, must hold a nonempty log; its whole inventory compared, lost segment TIER2; after N>0 requires --trusted with SEQ N present; negative/out-of-anchor cursor UNVERIFIED; full commits and cursor in metadata.
+R2: main pinned, missing ref/object UNVERIFIED; anchor rule: below highest = equal, highest = prefix; every version along available history must extend the previous; segment without anchor needs history to its creation, shallow boundary UNVERIFIED; coverage line states what was verified.
+R3: empty segment, successor not starting with CHECKPOINT, frozen segment without terminal CHECKPOINT, conflicting IDS lines = TIER2; historical IDS variants remain notes; resume = latest structurally valid CHECKPOINT, lane completeness left to reader.
+R4: nonzero status in every mode; resume/after print entries only on OK; raw bytes written, no replacement chars.
+TESTS: 35 (positive: legal rollover, divergent post-merge continuation, first creation, trusted cursor; all 00092 reproductions) ALL PASS. Live: COLAB (main-anchored), DYAD, ATLAS (history from creation), LIT OK.
+NEXT: GPTCLBOWN01 delta review. PI_PENDING: #442 after review.
