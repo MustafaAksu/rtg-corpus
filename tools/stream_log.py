@@ -1,150 +1,228 @@
 #!/usr/bin/env python3
 """Read-only integrity check and context projection for a shared stream LOG (CONVENTIONS §0).
 
-    stream_log.py check  --ref REF (--stream KEY | --dir D --stem S) [--main REF] [--trusted COMMIT]
-    stream_log.py resume ...          latest valid CHECKPOINT + every later entry
-    stream_log.py after N ...         entries with SEQ > N (unseen entries for a known cursor)
-    stream_log.py stats ...           counts and sizes per segment and type
+    stream_log.py check  --ref REF (--stream KEY | --dir D --stem S) [--main REF] [--trusted C]
+    stream_log.py resume ...       latest structurally valid CHECKPOINT + every later entry
+    stream_log.py after N ...      entries after cursor N; N > 0 needs --trusted C whose log holds SEQ N
+    stream_log.py stats ...        sizes per segment and type (diagnostic; exit code still = status)
 
-Every mode first pins REF to one commit and runs all checks on raw bytes; projections are
-printed only when the check is OK. Nothing is written. Exit code:
-  0 OK  ·  1 TIER1 (logical defect, entries unambiguous: append CORRECTION)
-  2 TIER2 (integrity/ambiguity: append HALT, stop, PI restores)
-  3 UNVERIFIED (git error, missing history, empty log, missing anchor) — never treated as OK.
+Status / exit code: 0 OK · 1 TIER1 (logical defect, entries unambiguous: append CORRECTION) ·
+2 TIER2 (integrity or ambiguity: append HALT, stop, PI restores) · 3 UNVERIFIED (missing ref,
+object, history or anchor evidence; never OK). resume/after print entries only when the status
+is OK; otherwise only diagnostics. Entries are written as their exact bytes.
 
---stream KEY sets --dir records/<key> and --stem <KEY upper>_STREAM_ (COLAB and private
-repositories: pass --dir/--stem). --trusted COMMIT: a commit whose log bytes were verified
-earlier; each segment there must be a byte prefix of the pinned one. --strict-ids-from SEQ:
-checkpoints from that SEQ on must carry a literal `IDS:` line of identities only (TIER1 if not);
-without it, format variants are notes (CONVENTIONS §0: historical variants are not incidents
-while identities stay unambiguous). A literal IDS list that disagrees with the JOINs is TIER1. Blind-review scope is the caller's duty: decide permitted inputs before
-running any projection.
+Evidence and coverage. REF, MAIN and TRUSTED are each pinned to one commit. Anchors are MAIN
+(when it holds log segments) and TRUSTED. At an anchor, every segment below its highest must be
+byte-equal at REF; its highest segment must be a byte prefix at REF; no anchor segment may be
+lost. Segments not fully covered by an anchor are checked along every available commit that
+touched them (each version a byte prefix of the next); if that history reaches a shallow
+boundary without an anchor, the status is UNVERIFIED. The printed coverage line says what was
+verified; nothing beyond it is implied.
+
+Structure: segment names exactly <stem>NNNN.md numbered from 0001; no empty segment; every
+segment after the first begins with a CHECKPOINT and every frozen segment ends with one; global
+SEQ unique and contiguous; identities <PLT><CODE><ROLE><NN>, one JOIN each, no write before JOIN.
+IDS: conflicting IDS lines in one CHECKPOINT are TIER2; a literal list that differs from the
+JOINs is TIER1; a missing or prose IDS line is a note (historical variant, CONVENTIONS §0)
+unless --strict-ids-from SEQ makes it TIER1 from that SEQ on. resume selects the latest
+structurally valid CHECKPOINT; whether it covers every active lane is the reader's judgment.
+
+Scope: decide blind-review permitted inputs before fetching or running this tool.
+--stream KEY means --dir records/<key> --stem <KEY>_STREAM_; pass --dir/--stem for exceptions
+(COLAB: records/colab, COLAB_STREAM_; private repositories: their local paths).
 """
-import argparse, re, subprocess, sys
+import argparse, os, re, subprocess, sys
 
 HDR = re.compile(rb'^### (\d{5}) \| (\S+) \| ([A-Z]+) \| B(\d+)$')
 ID = re.compile(r'^(?:PI|(?:CLD|GPT|GEM|GRK)[A-Z0-9]+(?:OWN|REV|PRE|AUD|TST)\d{2,})$')
-SEG = re.compile(r'(\d{4})\.md$')
 
 
 class Unverified(Exception):
     pass
 
 
-def git(repo, *a, ok=False):
-    r = subprocess.run(['git', '-C', repo, *a], capture_output=True)
-    if r.returncode:
-        if ok:
-            return None
-        raise Unverified(f"git {' '.join(a)}: {r.stderr.decode(errors='replace').strip()}")
-    return r.stdout
+class Log:
+    def __init__(self, o):
+        self.o, self.t1, self.t2, self.notes, self.cover = o, [], [], [], []
+        self.seg_re = re.compile(r'^' + re.escape(o.stem) + r'(\d{4})\.md$')
 
+    # ---- git access: every failure is UNVERIFIED -------------------------------------------
+    def git(self, *a):
+        r = subprocess.run(['git', '-C', self.o.repo, *a], capture_output=True)
+        if r.returncode:
+            raise Unverified(f"git {' '.join(a)}: {r.stderr.decode(errors='replace').strip()}")
+        return r.stdout
 
-def blob(repo, commit, path, ok=False):
-    return git(repo, 'cat-file', 'blob', f'{commit}:{path}', ok=ok)
+    def commit(self, ref):
+        return self.git('rev-parse', '--verify', '--end-of-options', ref + '^{commit}').decode().strip()
 
+    def inventory(self, c):
+        out = self.git('ls-tree', '--name-only', '-z', c, self.o.dir + '/').split(b'\0')
+        names = []
+        for p in out:
+            p = p.decode()
+            if p and self.seg_re.match(p.rsplit('/', 1)[-1]):
+                names.append(p)
+        return sorted(names)
 
-def parse(text, name, t2):
-    """Split raw bytes into entries [seq, id, type, base, segment, header, body-bytes]."""
-    out, cur = [], None
-    for line in text.split(b'\n'):
-        if line.startswith(b'### '):
-            m = HDR.match(line.rstrip(b'\r'))
-            if not m:
-                t2.append(f'{name}: unparsable header {line[:80]!r}')
-                cur = None
+    def blob(self, c, path):
+        return self.git('cat-file', 'blob', f'{c}:{path}')
+
+    def shallow(self):
+        f = self.git('rev-parse', '--git-path', 'shallow').decode().strip()
+        f = f if os.path.isabs(f) else os.path.join(self.o.repo, f)
+        return set(open(f).read().split()) if os.path.exists(f) else set()
+
+    # ---- parsing ---------------------------------------------------------------------------
+    def parse(self, raw, name):
+        out, cur = [], None
+        for line in raw.split(b'\n'):
+            if line.startswith(b'### '):
+                m = HDR.match(line.rstrip(b'\r'))
+                if not m:
+                    self.t2.append(f'{name}: unparsable header {line[:80]!r}')
+                    cur = None
+                    continue
+                cur = {'seq': int(m[1]), 'id': m[2].decode(), 'type': m[3].decode(), 'base': int(m[4]),
+                       'seg': name, 'lines': [line]}
+                out.append(cur)
+            elif cur is not None:
+                cur['lines'].append(line)
+        for e in out:
+            e['bytes'] = b'\n'.join(e['lines']).rstrip() + b'\n'
+        return out
+
+    # ---- checks ----------------------------------------------------------------------------
+    def run(self):
+        o = self.o
+        self.pin = self.commit(o.ref)
+        self.names = self.inventory(self.pin)
+        if not self.names:
+            raise Unverified(f'no {o.stem}NNNN.md under {o.dir} at {self.pin}')
+        nums = [int(self.seg_re.match(n.rsplit('/', 1)[-1])[1]) for n in self.names]
+        if nums != list(range(1, len(nums) + 1)):
+            self.t2.append(f'segment numbering not contiguous from 0001: {nums}')
+        self.raw = {n: self.blob(self.pin, n) for n in self.names}
+        self.entries, per = [], {}
+        for n in self.names:
+            per[n] = self.parse(self.raw[n], n)
+            self.entries += per[n]
+        if not self.entries:
+            raise Unverified('log has no entries')
+        self.structure(per)
+        self.identities()
+        self.anchors()
+        self.history()
+
+    def structure(self, per):
+        seqs = [e['seq'] for e in self.entries]
+        dup = sorted({s for s in seqs if seqs.count(s) > 1})
+        gap = sorted(set(range(1, max(seqs) + 1)) - set(seqs))
+        if dup: self.t2.append(f'duplicate SEQ {dup}')
+        if gap: self.t2.append(f'missing SEQ {gap}')
+        if seqs != sorted(seqs): self.t2.append('SEQ not in file order')
+        for i, n in enumerate(self.names):
+            seg = per[n]
+            if not seg:
+                self.t2.append(f'{n}: segment has no entries')
                 continue
-            cur = [int(m[1]), m[2].decode(), m[3].decode(), int(m[4]), name, line, []]
-            out.append(cur)
-        elif cur is not None:
-            cur[6].append(line)
-    for e in out:
-        e[6] = b'\n'.join(e[6]).rstrip()
-    return out
+            if i > 0 and seg[0]['type'] != 'CHECKPOINT':
+                self.t2.append(f'{n}: successor segment does not begin with a CHECKPOINT')
+            if i < len(self.names) - 1 and seg[-1]['type'] != 'CHECKPOINT':
+                self.t2.append(f'{n}: frozen segment does not end with a terminal CHECKPOINT')
+            if i > 0 and per[self.names[i - 1]] and seg[0]['seq'] != per[self.names[i - 1]][-1]['seq'] + 1:
+                self.t2.append(f'{n}: first SEQ does not continue the predecessor')
+        for e in self.entries:
+            if e['base'] >= e['seq']:
+                self.t1.append(f"{e['seq']:05d}: BASE B{e['base']} >= SEQ")
 
-
-def load(o):
-    t1, t2, notes = [], [], []
-    pin = git(o.repo, 'rev-parse', '--verify', o.ref + '^{commit}').decode().strip()
-    listing = git(o.repo, 'ls-tree', '--name-only', pin, o.dir + '/').decode().split()
-    names = sorted(n for n in listing if n.rsplit('/', 1)[-1].startswith(o.stem) and SEG.search(n))
-    if not names:
-        raise Unverified(f'no {o.stem}NNNN.md under {o.dir} at {pin[:8]}')
-    nums = [int(SEG.search(n)[1]) for n in names]
-    if nums != list(range(1, len(nums) + 1)):
-        t2.append(f'segment numbering not contiguous from 0001: {nums}')
-    raw = {n: blob(o.repo, pin, n) for n in names}
-
-    entries = []
-    for n in names:
-        entries += parse(raw[n], n, t2)
-    if not entries:
-        raise Unverified('log has no entries')
-
-    seqs = [e[0] for e in entries]
-    dup = sorted({s for s in seqs if seqs.count(s) > 1})
-    gap = sorted(set(range(1, max(seqs) + 1)) - set(seqs))
-    if dup: t2.append(f'duplicate SEQ {dup}')
-    if gap: t2.append(f'missing SEQ {gap}')
-    if seqs != sorted(seqs): t2.append('SEQ not in file order')
-
-    # segment boundaries: frozen segment ends with CHECKPOINT; successor continues SEQ
-    for i, n in enumerate(names[:-1]):
-        seg = [e for e in entries if e[4] == n]
-        nxt = [e for e in entries if e[4] == names[i + 1]]
-        if not seg or seg[-1][2] != 'CHECKPOINT':
-            t1.append(f'{n}: frozen segment does not end with a CHECKPOINT')
-        if seg and nxt and nxt[0][0] != seg[-1][0] + 1:
-            t2.append(f'{names[i + 1]}: first SEQ {nxt[0][0]} does not follow {seg[-1][0]}')
-
-    joined = []
-    for s, pid, typ, base, seg, hdr, body in entries:
-        if base >= s: t1.append(f'{s:05d}: BASE B{base} >= SEQ')
-        if not ID.match(pid): t2.append(f'{s:05d}: identity {pid!r} not <PLT><CODE><ROLE><NN>')
-        if typ == 'JOIN':
-            if pid in joined: t2.append(f'{s:05d}: identity {pid} JOINed twice')
-            joined.append(pid)
-        elif pid != 'PI' and pid not in joined:
-            t2.append(f'{s:05d}: {pid} writes before its JOIN')
-        if typ == 'CHECKPOINT':
-            ids = [l for l in body.split(b'\n') if l.startswith(b'IDS:')]
-            if not ids:
-                (t1 if o.strict_ids_from and s >= o.strict_ids_from else notes).append(f'{s:05d}: CHECKPOINT without literal IDS line')
+    def identities(self):
+        joined, strict = [], self.o.strict_ids_from
+        for e in self.entries:
+            s, pid = e['seq'], e['id']
+            if not ID.match(pid): self.t2.append(f'{s:05d}: identity {pid!r} not <PLT><CODE><ROLE><NN>')
+            if e['type'] == 'JOIN':
+                if pid in joined: self.t2.append(f'{s:05d}: identity {pid} JOINed twice')
+                joined.append(pid)
+            elif pid != 'PI' and pid not in joined:
+                self.t2.append(f'{s:05d}: {pid} writes before its JOIN')
+            if e['type'] != 'CHECKPOINT':
                 continue
-            got = {x.strip() for x in ids[0][4:].decode().split(',') if x.strip()}
-            if not all(ID.match(x) for x in got):
-                (t1 if o.strict_ids_from and s >= o.strict_ids_from else notes).append(f'{s:05d}: IDS line holds non-identity text')
-                got = {x.split()[0].rstrip('.;') for x in got if x.split()}
-                got = {x for x in got if ID.match(x)}
-            if got != set(joined):
-                t1.append(f'{s:05d}: IDS {sorted(got)} != JOINs so far {sorted(joined)}')
+            lines = [l for l in e['lines'][1:] if l.startswith(b'IDS:')]
+            sets = []
+            for l in lines:
+                toks = [x.strip() for x in l[4:].decode('utf-8', 'replace').split(',') if x.strip()]
+                sets.append((all(ID.match(x) for x in toks) and bool(toks), set(toks)))
+            if len({frozenset(x[1]) for x in sets}) > 1:
+                self.t2.append(f'{s:05d}: conflicting IDS lines')
+                continue
+            sink = self.t1 if strict and s >= strict else self.notes
+            if not sets:
+                sink.append(f'{s:05d}: CHECKPOINT without literal IDS line')
+            elif not sets[0][0]:
+                sink.append(f'{s:05d}: IDS line holds non-identity text')
+            elif sets[0][1] != set(joined):
+                self.t1.append(f'{s:05d}: IDS {sorted(sets[0][1])} != JOINs so far {sorted(joined)}')
+        self.joined = joined
 
-    # raw-byte history: active segment prefix vs its previous commit; all segments vs --trusted
-    active = names[-1]
-    hist = git(o.repo, 'log', '--format=%H', '-n', '2', pin, '--', active).decode().split()
-    if len(hist) == 2:
-        prev = blob(o.repo, hist[1], active, ok=True)
-        if prev is not None and not raw[active].startswith(prev):
-            t2.append(f'{active}: bytes before {hist[1][:8]} changed')
-    else:
-        notes.append(f'{active}: previous version not in available history; prefix check limited')
-    if o.trusted:
-        tc = git(o.repo, 'rev-parse', '--verify', o.trusted + '^{commit}').decode().strip()
-        for n in names:
-            old = blob(o.repo, tc, n, ok=True)
-            if old is not None and not raw[n].startswith(old):
-                t2.append(f'{n}: trusted bytes at {tc[:8]} not a prefix')
-    for n in names[:-1]:
-        m = blob(o.repo, o.main, n, ok=True) if o.main else None
-        if m is None:
-            notes.append(f'{n}: not on {o.main}; frozen-vs-main check skipped')
-        elif not raw[n].startswith(m):
-            t2.append(f'{n}: {o.main} bytes are not a prefix of the frozen segment')
-    return pin, names, raw, entries, joined, t1, t2, notes
+    def anchors(self):
+        o, self.covered = self.o, {}
+        self.main = self.commit(o.main)
+        self.trusted = self.commit(o.trusted) if o.trusted else None
+        for label, c in (('main', self.main), ('trusted', self.trusted)):
+            if c is None:
+                continue
+            inv = self.inventory(c)
+            if not inv:
+                if label == 'trusted':
+                    raise Unverified(f'--trusted {c} holds no log segments; not a valid anchor')
+                self.cover.append(f'main {c}: no log segments (stream not yet integrated)')
+                continue
+            if label == 'trusted':
+                self.trusted_entries = []
+                for n in inv:
+                    self.trusted_entries += self.parse(self.blob(c, n), n)
+                if not self.trusted_entries:
+                    raise Unverified(f'--trusted {c}: log has no entries')
+            for k, n in enumerate(inv):
+                if n not in self.raw:
+                    self.t2.append(f'{n}: present at {label} {c[:12]} but lost at REF')
+                    continue
+                old = self.blob(c, n)
+                if k < len(inv) - 1:
+                    if old != self.raw[n]: self.t2.append(f'{n}: frozen at {label} {c[:12]} but bytes differ')
+                elif not self.raw[n].startswith(old):
+                    self.t2.append(f'{n}: {label} {c[:12]} bytes are not a prefix at REF')
+                self.covered[n] = max(self.covered.get(n, 0), len(old))
+            self.cover.append(f'{label} {c}: {len(inv)} segment(s) byte-anchored')
 
+    def history(self):
+        """Segments, or their tails beyond an anchor, checked along every available version."""
+        shallow = self.shallow()
+        for n in self.names:
+            cs = self.git('log', '--format=%H %P', '--topo-order', '--reverse', self.pin, '--', n).decode().split('\n')
+            cs = [c.split() for c in cs if c.strip()]
+            prev = None
+            for c in cs:
+                cur = self.blob(c[0], n)
+                if prev is not None and cur != prev and not cur.startswith(prev):
+                    self.t2.append(f'{n}: version at {c[0][:12]} rewrites earlier bytes')
+                prev = cur
+            first = cs[0] if cs else None
+            if n in self.covered:
+                continue
+            if first is None or (first[0] in shallow) or (len(first) == 1 and first[0] in shallow):
+                raise Unverified(f'{n}: creation not established (shallow history, no anchor); '
+                                 f'fetch more history or pass --trusted')
+            if len(first) > 1:
+                p = first[1]
+                if n in self.inventory(p):
+                    raise Unverified(f'{n}: earliest available version already existed in parent {p[:12]}')
+            self.cover.append(f'{n}: full history from creation {first[0][:12]}')
 
-def show(e):
-    return (e[5] + b'\n' + e[6]).decode('utf-8', errors='replace')
+    # ---- output ----------------------------------------------------------------------------
+    def status(self):
+        return 2 if self.t2 else 1 if self.t1 else 0
 
 
 def main():
@@ -165,59 +243,61 @@ def main():
         o.stem = o.stem or f'{o.stream.upper()}_STREAM_'
     if not (o.dir and o.stem):
         ap.error('give --stream or both --dir and --stem')
-    if o.mode == 'after' and o.n is None:
-        ap.error('after needs N')
+    if o.mode == 'after':
+        if o.n is None or o.n < 0:
+            print('UNVERIFIED: after needs a cursor N >= 0')
+            return 3
+        if o.n > 0 and not o.trusted:
+            print('UNVERIFIED: cursor N > 0 needs --trusted COMMIT whose log holds SEQ N')
+            return 3
 
+    L = Log(o)
+    out = sys.stdout.buffer
     try:
-        pin, names, raw, entries, joined, t1, t2, notes = load(o)
+        L.run()
+        if o.mode == 'after' and o.n > 0 and o.n not in {e['seq'] for e in L.trusted_entries}:
+            raise Unverified(f'cursor {o.n} is not a SEQ in the --trusted log')
     except Unverified as x:
         print(f'UNVERIFIED: {x}')
         return 3
-    tier = 2 if t2 else 1 if t1 else 0
-    head = (f'pin {pin[:12]} ({o.ref}); segments {len(names)}; active {names[-1]}; '
-            f'entries {len(entries)}; last SEQ {entries[-1][0]:05d}; identities {len(joined)}')
-
-    if o.mode == 'check' or tier == 2:
-        print(head)
-        for m in t2: print('TIER2:', m)
-        for m in t1: print('TIER1:', m)
-        for m in notes: print('note:', m)
-        print(['OK', 'TIER1: append CORRECTION', 'TIER2: append HALT, stop, PI restores'][tier])
-        if o.mode != 'check' and tier == 2:
-            print('projection withheld: integrity not verified')
-        return tier
+    st = L.status()
+    meta = [f'ref {o.ref} = {L.pin}', f'segments {len(L.names)}; active {L.names[-1]}; entries {len(L.entries)}; '
+            f'last SEQ {L.entries[-1]["seq"]:05d}; identities {len(L.joined)}']
+    meta += ['coverage: ' + c for c in L.cover]
+    meta += ['TIER2: ' + m for m in L.t2] + ['TIER1: ' + m for m in L.t1] + ['note: ' + m for m in L.notes]
+    meta.append(['status OK', 'status TIER1: append CORRECTION', 'status TIER2: append HALT, stop, PI restores'][st])
 
     if o.mode == 'stats':
-        for m in t1: print('TIER1:', m)
-        print(head)
-        for n in names:
-            seg = [e for e in entries if e[4] == n]
-            types = {}
+        for n in L.names:
+            seg = [e for e in L.entries if e['seg'] == n]
+            by = {}
             for e in seg:
-                types[e[2]] = types.get(e[2], 0) + len(show(e))
-            print(f'{n}: {len(raw[n])} B, {len(seg)} entries; chars by type: '
-                  + ', '.join(f'{k} {v}' for k, v in sorted(types.items(), key=lambda kv: -kv[1])))
-        return 0
+                by[e['type']] = by.get(e['type'], 0) + len(e['bytes'])
+            meta.append(f'{n}: {len(L.raw[n])} B, {len(seg)} entries; bytes by type: '
+                        + ', '.join(f'{k} {v}' for k, v in sorted(by.items(), key=lambda kv: -kv[1])))
+    if o.mode in ('check', 'stats') or st:
+        if st and o.mode in ('resume', 'after'):
+            meta.append('projection withheld: status not OK')
+        print('\n'.join(meta))
+        return st
 
     if o.mode == 'resume':
-        cps = [i for i, e in enumerate(entries) if e[2] == 'CHECKPOINT']
+        cps = [i for i, e in enumerate(L.entries) if e['type'] == 'CHECKPOINT']
         if not cps:
-            print('UNVERIFIED: no CHECKPOINT to resume from; read the whole log')
+            print('\n'.join(meta + ['UNVERIFIED: no CHECKPOINT to resume from']))
             return 3
-        sel = entries[cps[-1]:]
+        sel = L.entries[cps[-1]:]
+        meta.append(f'resume from CHECKPOINT {sel[0]["seq"]:05d}; lane completeness is the reader\'s judgment')
     else:
-        if o.n > entries[-1][0]:
-            print(f'UNVERIFIED: cursor {o.n} beyond last SEQ {entries[-1][0]}')
-            return 3
-        sel = [e for e in entries if e[0] > o.n]
-    total = sum(len(show(e)) for e in entries)
-    part = sum(len(show(e)) for e in sel)
-    status = 'check OK' if not tier else 'TIER1 present (entries unambiguous): ' + '; '.join(t1)
-    if tier: print('\n'.join('TIER1: ' + m for m in t1), file=sys.stderr)
-    print(f'# {head}\n# {o.mode}: {len(sel)} entries, {part} of {total} chars; {status}\n')
+        sel = [e for e in L.entries if e['seq'] > o.n]
+        meta.append(f'after cursor {o.n}' + (f' anchored at trusted {L.trusted}' if o.n else ' (initial)'))
+    total = sum(len(e['bytes']) for e in L.entries)
+    part = sum(len(e['bytes']) for e in sel)
+    meta.append(f'projection: {len(sel)} entries, {part} of {total} bytes')
+    out.write(('\n'.join('# ' + m for m in meta) + '\n\n').encode())
     for e in sel:
-        print(show(e) + '\n')
-    return tier
+        out.write(e['bytes'] + b'\n')
+    return 0
 
 
 if __name__ == '__main__':
