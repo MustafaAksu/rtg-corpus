@@ -27,12 +27,6 @@ JOINs is TIER1; a missing or prose IDS line is a note (historical variant, CONVE
 unless --strict-ids-from SEQ makes it TIER1 from that SEQ on. resume selects the latest
 structurally valid CHECKPOINT; whether it covers every active lane is the reader's judgment.
 
-Repair-aware reporting: --cleared C (repeatable) names a commit at which the PI recorded clearance
-of a repaired incident; C must be an ancestor of REF. History-edge findings whose child commit is
-C or an ancestor of C are listed as "cleared historical incident" instead of TIER2; findings on
-later edges, current structure, identities and anchors are never waived. The tool cannot verify
-that the PI authorized C; take C only from the recorded clearance.
-
 Scope: decide blind-review permitted inputs before fetching or running this tool.
 --stream KEY means --dir records/<key> --stem <KEY>_STREAM_; pass --dir/--stem for exceptions
 (COLAB: records/colab, COLAB_STREAM_; private repositories: their local paths).
@@ -50,7 +44,7 @@ class Unverified(Exception):
 class Log:
     def __init__(self, o):
         self.o, self.t1, self.t2, self.notes, self.cover, self.unverified = o, [], [], [], [], []
-        self.trusted_entries, self.main, self.trusted, self.cleared = [], None, None, []
+        self.trusted_entries, self.main, self.trusted = [], None, None
         self.seg_re = re.compile(r'^' + re.escape(o.stem) + r'(\d{4})\.md$')
 
     # ---- git access: every failure is UNVERIFIED -------------------------------------------
@@ -248,20 +242,18 @@ class Log:
 
     def edge(self, sp, sc, where):
         """Parent state sp -> child state sc: nothing lost, frozen equal, active extended."""
-        out = []
         if not sp:
-            return out
+            return
         hi = max(sp)
         for n, oid in sp.items():
             if n not in sc:
-                out.append(f'{n}: lost at {where}')
+                self.t2.append(f'{n}: lost at {where}')
             elif oid == sc[n]:
                 continue
             elif n != hi:
-                out.append(f'{n}: frozen segment changed at {where}')
+                self.t2.append(f'{n}: frozen segment changed at {where}')
             elif not self.bytes_of(sc[n]).startswith(self.bytes_of(oid)):
-                out.append(f'{n}: earlier bytes rewritten at {where}')
-        return out
+                self.t2.append(f'{n}: earlier bytes rewritten at {where}')
 
     def history(self):
         """Every actual parent->child edge in REF's available ancestry where the log directory
@@ -283,25 +275,13 @@ class Log:
             if c not in cache:
                 cache[c] = self.state(c) if tree.get(c) else {}
             return cache[c]
-        cleared = {}
-        for c in self.o.cleared or []:
-            cc = self.commit(c)
-            r = subprocess.run(['git', '-C', self.o.repo, 'merge-base', '--is-ancestor', cc, self.pin])
-            if r.returncode:
-                raise Unverified(f'--cleared {cc} is not an ancestor of REF; clearance does not apply')
-            for a in self.git('rev-list', cc).decode().split():
-                cleared.setdefault(a, cc)
         edges, roots = 0, []
         for row in rows:
             c, parents = row[0], row[1:]
             for p in parents:
                 if tree.get(p) != tree.get(c):
                     edges += 1
-                    found = self.edge(st(p), st(c), f'{p[:12]}->{c[:12]}')
-                    if found and c in cleared:
-                        self.cleared += [f'{m} (cleared at {cleared[c][:12]})' for m in found]
-                    else:
-                        self.t2 += found
+                    self.edge(st(p), st(c), f'{p[:12]}->{c[:12]}')
             if parents or not st(c):
                 continue
             roots.append(c)
@@ -327,7 +307,6 @@ def main():
     ap.add_argument('--stem')
     ap.add_argument('--main', default='origin/main')
     ap.add_argument('--trusted')
-    ap.add_argument('--cleared', action='append', help='PI-cleared repair commit (repeatable)')
     ap.add_argument('--strict-ids-from', type=int)
     o = ap.parse_args()
     if o.stream:
@@ -357,9 +336,8 @@ def main():
             f'last SEQ {(L.entries[-1]["seq"] if L.entries else 0):05d}; identities {len(L.joined)}']
     meta += ['coverage: ' + c for c in L.cover]
     meta += ['TIER2: ' + m for m in L.t2] + ['UNVERIFIED: ' + m for m in L.unverified]
-    meta += ['cleared historical incident: ' + m for m in L.cleared]
     meta += ['TIER1: ' + m for m in L.t1] + ['note: ' + m for m in L.notes]
-    meta.append([f'status OK' + (f' with {len(L.cleared)} cleared historical incident(s)' if L.cleared else ''), 'status TIER1: append CORRECTION', 'status TIER2: append HALT, stop, PI restores',
+    meta.append(['status OK', 'status TIER1: append CORRECTION', 'status TIER2: append HALT, stop, PI restores',
                  'status UNVERIFIED: required evidence missing'][st])
 
     if o.mode == 'stats':

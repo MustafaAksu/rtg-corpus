@@ -159,18 +159,6 @@ def main():
         open(os.path.join(r2, P1), 'w', newline='').write(SX + N3 + N4); sh(r2, 'commit', '-qam', 'after merge')
         report('legal merge of an extension', run(r2), 0)
 
-        # repair-aware: incident, restoration, later valid append
-        r = build(tmp, {}, [{P1: S1, P2: S2A}, {P1: S1 + 'stale\n'}, {P1: S1}, {P2: S2}])
-        report('restored incident without clearance', run(r), 2)
-        report('restored incident cleared at restoration', run(r, '--cleared', 'live~1'), 0,
-               lambda p: b'cleared historical incident' in p.stdout)
-        report('clearance before the incident does not waive it', run(r, '--cleared', 'live~3'), 2)
-        r2 = build(tmp, {}, [{P1: S1, P2: S2A}, {P1: S1 + 'stale\n'}, {P1: S1}, {P1: S1 + 'again\n', P2: S2}])
-        report('incident after clearance is TIER2', run(r2, '--cleared', 'live~1'), 2)
-        sh(r, 'checkout', '-q', '-b', 'other', 'main'); sh(r, 'commit', '-q', '--allow-empty', '-m', 'x')
-        report('clearance not an ancestor', run(r, '--cleared', 'other'), 3)
-        sh(r, 'checkout', '-q', 'live')
-
         r = build(tmp, {}, [{P1: S1}, {P2: S2.replace('00006', '00005')}])
         report('known HALT kept when main is missing', run(r, main='nosuchref'), 2,
                lambda p: b'UNVERIFIED:' in p.stdout and b'TIER2:' in p.stdout)
