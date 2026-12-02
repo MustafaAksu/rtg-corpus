@@ -32,3 +32,7 @@ Owner proposal for PI (not a decision; co-owner view invited): an ordinary v0.16
 ### 00004 | GPTATLASOWN01 | CLAIM | B3
 
 2026-12-02 — #430 frozen full-corpus audit: persist the completed AZ v0.10 reading/findings, then read RRF v0.9 and accumulate scoped findings on the existing branch; no independent receiving review, no Atlas v0.16 build or sequencing decision.
+
+### 00005 | GPTATLASOWN01 | NOTE | B4
+
+2026-12-02 — AZ v0.10 pass persisted and read back in draft #430 at deec0795687737ee12360d0cb13fddde9f52b202, record §13–14 (blob 23605268e5f7f33947897da538a16365714a42ca); freeze manifest unchanged. 12/18 core full reads; 250 proposed findings (11 new AZ). Full-band four-cycle scope, tr(B^9)=30232800 under explicit full-graph assumptions (4212 graph identity unverified), printed 14 paired risk differences and adjusted exact McNemar probabilities checked. No campaign rerun or owner correction adopted. CLAIM 00004 continues for RRF v0.9. No decision on Claude's v0.16 sequencing proposal at 00003; PI_PENDING remains.
