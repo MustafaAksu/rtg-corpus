@@ -103,8 +103,6 @@ class Log:
         o = self.o
         self.pin = self.commit(o.ref)
         self.names = self.inventory(self.pin)
-        if not self.names:
-            raise Unverified(f'no {o.stem}NNNN.md under {o.dir} at {self.pin}')
         nums = [int(self.seg_re.match(n.rsplit('/', 1)[-1])[1]) for n in self.names]
         if nums != list(range(1, len(nums) + 1)):
             self.t2.append(f'segment numbering not contiguous from 0001: {nums}')
@@ -113,11 +111,14 @@ class Log:
         for n in self.names:
             per[n] = self.parse(self.raw[n], n)
             self.entries += per[n]
-        if not self.entries:
-            raise Unverified('log has no entries')
-        self.per = per
-        self.structure(per)
-        self.identities()
+        self.per, self.joined = per, []
+        if not self.names:
+            self.unverified.append(f'no {o.stem}NNNN.md under {o.dir} at {self.pin}')
+        elif not self.entries:
+            self.unverified.append('log has no parseable entries')
+        else:
+            self.structure(per)
+            self.identities()
         for step in (self.anchors, self.history):
             try:
                 step()
@@ -255,44 +256,40 @@ class Log:
                 self.t2.append(f'{n}: earlier bytes rewritten at {where}')
 
     def history(self):
-        """Every parent->child edge touching the log in the available ancestry of REF."""
+        """Every actual parent->child edge in REF's available ancestry where the log directory
+        changes (no history simplification: merges and TREESAME parents are all examined)."""
         shallow = self.shallow()
         anchors = [a for a in (self.state(c) for c in (self.main, self.trusted) if c) if a]
-        spec = f':(glob){self.o.dir}/{self.o.stem}[0-9][0-9][0-9][0-9].md'
-        rows = self.git('rev-list', '--topo-order', '--reverse', '--parents', self.pin, '--', spec).decode().split('\n')
-        rows = [r.split() for r in rows if r.strip()]
-        if not rows:
-            raise Unverified('no commit touching the log in available history')
+        rows = [r.split() for r in self.git('rev-list', '--topo-order', '--reverse', '--parents',
+                                            self.pin).decode().split('\n') if r.strip()]
+        commits = {c for r in rows for c in r}
+        q = ''.join(f'{c}:{self.o.dir}\n' for c in sorted(commits)).encode()
+        r = subprocess.run(['git', '-C', self.o.repo, 'cat-file', '--batch-check'], input=q, capture_output=True)
+        if r.returncode:
+            raise Unverified('git cat-file --batch-check failed')
+        tree = {}
+        for c, line in zip(sorted(commits), r.stdout.decode().split('\n')):
+            tree[c] = line.split()[0] if line.endswith(' tree') or ' tree ' in line else None
         cache = {}
         def st(c):
             if c not in cache:
-                cache[c] = self.state(c)
+                cache[c] = self.state(c) if tree.get(c) else {}
             return cache[c]
-        for r in rows:
-            c, parents = r[0], r[1:]
+        edges, roots = 0, []
+        for row in rows:
+            c, parents = row[0], row[1:]
             for p in parents:
-                self.edge(st(p), st(c), c[:12])
-            if parents:
+                if tree.get(p) != tree.get(c):
+                    edges += 1
+                    self.edge(st(p), st(c), f'{p[:12]}->{c[:12]}')
+            if parents or not st(c):
                 continue
-            # earliest available commit touching the log on this line of history
-            real = self.git('rev-list', '--parents', '-n', '1', c).decode().split()[1:]
-            if c in shallow:
-                base, why = st(c), f'shallow boundary {c[:12]}'
-            elif real:
-                base, why = {}, None
-                for p in real:
-                    ps = st(p)
-                    if ps:
-                        base, why = ps, f'parent {p[:12]} of {c[:12]}'
-                        self.edge(ps, st(c), c[:12])
-            else:
-                base, why = {}, None
-            if base and not any(a == base for a in anchors):
-                raise Unverified(f'log history before {why} not available and that state is not an anchor; '
-                                 f'fetch more history or pass --trusted')
-        roots = [r[0] for r in rows if len(r) == 1]
-        self.cover.append(f'history: {len(rows)} commit(s) touching the log, every available edge checked; '
-                          f'earliest {", ".join(x[:12] for x in roots)}')
+            roots.append(c)
+            if c in shallow and not any(a == st(c) for a in anchors):
+                raise Unverified(f'log history before shallow boundary {c[:12]} not available and that state '
+                                 f'is not an anchor; fetch more history or pass --trusted')
+        self.cover.append(f'history: {len(rows)} commit(s) in available ancestry, {edges} log-changing edge(s) '
+                          f'checked unsimplified; earliest log state {", ".join(x[:12] for x in roots) or "none"}')
 
     # ---- output ----------------------------------------------------------------------------
     def status(self):
@@ -335,8 +332,8 @@ def main():
         print(f'UNVERIFIED: {x}')
         return 3
     st = L.status()
-    meta = [f'ref {o.ref} = {L.pin}', f'segments {len(L.names)}; active {L.names[-1]}; entries {len(L.entries)}; '
-            f'last SEQ {L.entries[-1]["seq"]:05d}; identities {len(L.joined)}']
+    meta = [f'ref {o.ref} = {L.pin}', f'segments {len(L.names)}; active {L.names[-1] if L.names else "none"}; entries {len(L.entries)}; '
+            f'last SEQ {(L.entries[-1]["seq"] if L.entries else 0):05d}; identities {len(L.joined)}']
     meta += ['coverage: ' + c for c in L.cover]
     meta += ['TIER2: ' + m for m in L.t2] + ['UNVERIFIED: ' + m for m in L.unverified]
     meta += ['TIER1: ' + m for m in L.t1] + ['note: ' + m for m in L.notes]

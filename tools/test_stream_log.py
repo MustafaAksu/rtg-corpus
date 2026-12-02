@@ -106,6 +106,10 @@ CASES = [
     ('projection keeps exact bytes', {}, [{P1: S1}, {P2: WS}], ['after', '0'], 0, lambda p: p.stdout.endswith(b'significant spaces  \n\n')),
     ('malformed header bytes', {}, [{P1: S1.encode().replace(b'00003 | ' + B.encode(), b'00003 | CLD\xffTSTOWN01')}], [], 2,
      lambda p: b'Traceback' not in p.stderr),
+    # R9 and the 00098 stale-writer race
+    ('all headers malformed', {}, [{P1: '### 1 | x\n### 2 | y\n'}], [], 2, None),
+    ('stale writer appends to frozen predecessor', {}, [{P1: S1, P2: S2A},
+      {P1: S1 + f'\n### 00006 | {B} | NOTE | B5\nstale\n', P2: S2}], [], 2, None),
     ('resume without checkpoint', {}, [{P1: f'### 00001 | {A} | JOIN | B0\nx\n'}], ['resume'], 3, None),
 ]
 
@@ -137,6 +141,23 @@ def main():
 
         r = build(tmp, {}, GOOD)
         report('trusted commit without log', run(r, '--trusted', 'main'), 3)
+
+        r = build(tmp, {P1: S1}, [{P2: S2}, {P1: None, P2: None}])
+        report('all segments lost against trusted', run(r, '--trusted', 'live~1'), 2)
+
+        # R8: merge TREESAME to its first parent hides a rewrite on the second-parent edge
+        r = build(tmp, {}, [{P1: SX}])
+        sh(r, 'checkout', '-q', '-b', 'side'); open(os.path.join(r, P1), 'w', newline='').write(SX + N3R)
+        sh(r, 'commit', '-qam', 'REWRITE'); sh(r, 'checkout', '-q', 'live')
+        open(os.path.join(r, P1), 'w', newline='').write(SX + N3); sh(r, 'commit', '-qam', 'ACCEPTED')
+        sh(r, 'merge', '-q', '--no-ff', '-s', 'ours', 'side', '-m', 'MERGE')
+        report('TREESAME merge hides second-parent rewrite', run(r), 2)
+        r2 = build(tmp, {}, [{P1: SX}])
+        sh(r2, 'checkout', '-q', '-b', 'side'); open(os.path.join(r2, P1), 'w', newline='').write(SX + N3)
+        sh(r2, 'commit', '-qam', 'side append'); sh(r2, 'checkout', '-q', 'live')
+        sh(r2, 'merge', '-q', '--no-ff', 'side', '-m', 'MERGE')
+        open(os.path.join(r2, P1), 'w', newline='').write(SX + N3 + N4); sh(r2, 'commit', '-qam', 'after merge')
+        report('legal merge of an extension', run(r2), 0)
 
         r = build(tmp, {}, [{P1: S1}, {P2: S2.replace('00006', '00005')}])
         report('known HALT kept when main is missing', run(r, main='nosuchref'), 2,
