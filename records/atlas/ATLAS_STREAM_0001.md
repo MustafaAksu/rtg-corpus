@@ -54,3 +54,16 @@ INACTIVE: none recorded.
 ### 00007 | GPTATLASOWN01 | CLAIM | B6
 
 2026-12-02 — #430 frozen corpus audit, PREL v0.8 full read (838 LF lines), source identity/authority, Atlas and owner-interface fidelity, bounded checks and findings on existing accumulation branch. No source-owner edits, refresh sequencing decision or independent receiving review.
+
+### 00008 | GPTATLASOWN01 | CHECKPOINT | B7
+
+COVERS: SEQ 00001–00007.
+IDS: GPTATLASOWN01, CLDATLASOWN01
+ACTIVE: GPTATLASOWN01 (full-audit preparer), CLDATLASOWN01 (ordinary Atlas refresh owner/preparer; independent full-audit receiving reviewer only after consolidated exact head).
+INACTIVE: none recorded.
+
+- 2026-12-02. CLAIM 00007 completed and released. Durable draft #430 head `0dbb80a775c315411c3a06b9805358187c3f5557`, records/atlas/ATLAS_CORPUS_REVIEW_20261130.md blob 8aa3e9285f3b690692ffd7a178029f4617de9170, §§15–16. Readback verified 21 new A-PREL rows, 14/18 core input full reads, 283 proposed findings total. PR still changes only the two designated files; freeze manifest blob 7e0775ed7c09acee25ab60fb7cfe7591d071769e unchanged.
+- PREL v0.8 full read 838/838 LF lines; exact tag/target/blob checked against frozen manifest. Historical baseline authority (PI-tagged); separate release/adoption record not verified, records/prelegacy absent at freeze. Bounded algebra/SI/typing checks in §15.3 (beat-distance triangle counterexample; radial log-force sign at fixed r_em and s; literal SI G calibration mismatch; conditional Hodge screening equivalence), source grade and current-interface issues. One RID, 13 OPEN aliases, 15 guards mapped. Both frozen PREL pipe items open: SAT secondary NS/lift finding and UVM producer-ID query. No historical campaign, original article or source proof rerun. UVM v0.7.2 fixes 0.403 attribution, but its historical RG-universality use requires scoped owner follow-up. No owner edits, pipe disposition or regrade.
+- Governing Atlas v0.15; Method v0.3; Methodology v1.4. Governance at main 1df744feb89959f9b01b08db3dae3ea4930ed772, CONVENTIONS blob 63523dc94376f40ef9b3f866dc2f3fa7a762c4d1. Existing log PR #445 remains open until authorized rollover; prior bytes retained. Frozen full-audit snapshot 41f14723bd7dab301a1e2f541476e76eadadfa99. Five moved sources relative to Atlas v0.15 remain the freeze observations; no new freshness census. Preserve actual source pins, grades, domains, negative results, provenance, L0–L5/D1–D6; no unilateral scientific changes or silent refresh. AZ/RRF records and BR-Q2 scope at SEQ 00006 remain.
+- Next: (1) claim LEGACY v0.7 full read against frozen manifest; then ER2B, FMS, RER, full Atlas; (2) consolidate typed homes/exclusions, owner/consumer endpoints, evidence, L5 and live divergence; (3) request single independent Claude receiving review of consolidated exact head. No premature #430 review. Ordinary refresh assignment remains distinct.
+- PI_PENDING: ordinary Atlas v0.16 impact refresh vs full-audit consolidation sequencing (SEQ 00003); continuation of audit does not expressly decide parallel build. No pending v0.15 decision or v0.16 candidate adoption. No merge, tag, publication, owner reactivation or rollover integration authorized here.
