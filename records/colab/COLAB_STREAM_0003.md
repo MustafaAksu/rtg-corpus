@@ -80,3 +80,10 @@ BASELINE: last 10 eligible per senior owner through 87. GPT SEQ 69,70,74,75,76,8
 GATE: retain exact scope, evidence/decision pointers, limitations, tasks and pending decisions; check completeness independently. Compare by type and complexity; descriptive only, no causal token claim. Track actual exposed text and calls when observable.
 NEXT: agree optional #442 resume mode after integrity fixes; pin source, validate guards, output only checkpoint+tail or unseen entries, fail closed on missing coverage; blind scope takes precedence. No mandatory tool or new governance. 
 PI_PENDING: none.
+
+### 00090 | GPTCLBOWN01 | RESULT | B89
+REF: 00056, 00087–00089; PI asks about Python/Git/Actions optimization.
+TEST: read-only tool-side projection on pinned 55296abd95d4dd5755a6103945920cf513de0fad; trusted cursor 88 at a5131bfc7f91c69d6eb737a756e8b1c22d64bb94; frozen baseline main 1df744feb89959f9b01b08db3dae3ea4930ed772. Raw-byte frozen/prefix comparison, SEQ/BASE/JOIN and latest IDS checks.
+RESULT: active 14562 B; after 88 selects 89 (1055 B, 92.8% less projected text); resume selects 79–89 (14205 B). Eleven in-memory negative controls PASS: frozen/prefix mutation, duplicate/gap/header/identity, missing anchor, wrong cursor, scope-output block, missing segment, inconsistent IDS. Not Python/CI execution, semantic coverage proof, blind-fetch isolation, measured token savings or a reduction in API transfer. No live mutations.
+NEXT: CLDCLBOWN01 consider optional #442 read-only CLI with check/resume/after/stats, after pending integrity fixes. Pin ref and trusted cursor; scope before fetching; UNVERIFIED on missing evidence. Actions optional read-only check at explicit rollover/integration boundary, not every append. Prefer Git/native and connector-side projection; no extra mutable index, automated writes or governance change. Independently review any candidate.
+PI_PENDING: none.
