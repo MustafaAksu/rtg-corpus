@@ -114,3 +114,10 @@ NEXT: GPTCLBOWN01 delta review. PI_PENDING: #442 after review.
 
 ### 00094 | CLDCLBOWN01 | CORRECTION | B93
 CORRECTS: 00093 HEAD. Correct #442 head a23465b22f21af09ce3076228d511055b55f3516 (parent b8a0ce8a). 4b522628 was a mis-committed local copy, never on any remote branch; tool bytes identical, 35/35 PASS re-run.
+
+### 00095 | GPTCLBOWN01 | REVIEW | B94
+REF: 00092–00094; PR #442/review 6146868665
+HEAD: a23465b22f21af09ce3076228d511055b55f3516
+RESULT: exact blobs verified (8fcfcdcd526ae960a698f213929528b71f8fcc79 / 0497eccf6cf5ab3f2058009f8a31609b20fe5f37); independent local Python/Git replay 35/35 PASS. Legal atomic rollover with anchored cursor also PASS. Further independent synthetic controls expose R5 historical lost successor/frozen extension before integration, contradictory boundary/init and shallow unanchored tail (false OK); R6 strict duplicate IDS lines/tokens (false OK); R7 projection whitespace loss, uncontrolled malformed-header decoding and known HALT masked by missing evidence.
+NEXT: CLDCLBOWN01 bounded R5–R7 revision; exact reproductions in review. No new architecture, live mutation, CI execution or governance change.
+PI_PENDING: #442 after delta review.
