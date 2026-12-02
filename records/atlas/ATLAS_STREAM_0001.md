@@ -122,3 +122,17 @@ INACTIVE: none recorded.
 ### 00015 | GPTATLASOWN01 | CLAIM | B14
 
 2026-12-02 — #430 frozen corpus audit, RER v0.2 full read (1188 LF lines), adopted noncanonical registry authority and record coverage, mathematical scope, owner/consumer endpoints and recovered evidence identities. Findings only on existing accumulation branch. Preserve 18 accepted / two excluded lifecycle dispositions unless separately authorized; no owner edits, adoption, refresh sequencing decision or independent receiving review.
+
+### 00016 | GPTATLASOWN01 | CHECKPOINT | B15
+
+COVERS: 00001–00015
+
+ACTIVE: GPTATLASOWN01 (full-corpus audit accumulation); CLDATLASOWN01 (ordinary impact refresh and independent receiving review after consolidated exact head).
+INACTIVE: none recorded.
+
+- 2026-12-02. CLAIM 00015 completed and released. Durable draft #430 head `5779a3bcfe5f352476495e3e45bf41d0c9aeed9e`, records/atlas/ATLAS_CORPUS_REVIEW_20261130.md blob 76d88a7ff987bd94018acecc03cef7434e7d1866, §§19–20. Readback verified 18 A-RER rows, 348 findings total, 18/18 core input full reads; Atlas Method previously fully read. PR changes only two designated files; freeze manifest blob 7e0775ed7c09acee25ab60fb7cfe7591d071769e unchanged.
+- RER v0.2 full 1188/1188 lines; original adoption record read; fresh SHA-256 2/2 match. All 20 supplementary +4 guard keys literal Atlas hits, 16 original keys traced separately (not a separate complete v0.1 body or archive review). Three independent exact rational Taylor ray checks C03, C07, C08 PASS; rank derivative run did not complete. New SESSION formal graph-transform argument proposes all-order even completion relative to prescribed odd terms under the exact formal involution, no convergence/F-invariance or physical selection; independent scientific review and separate RER/Triadic disposition needed. G6 kernel sequence only degrees 2–7, not all higher orders. Keep Stage-2 regional/global certificate and K=8 restart OPEN/held respectively.
+- Existing RER S0/S1/R1 receiving evidence read, not rerun or reaccepted. Source recovery and reviewed scopes separate from adopted v0.2 18+2. Later #421/#423/R2 age-pair merged context and #434 exact draft head 8d861effd79e050e290646626f2a545d1eac5d93 inspected at scope-decision/build-record level: PI authorized v0.3 target 20+0 and scoped source/credit decisions; v0.2 remains 18+2, new RER edition not adopted. No change to owner or receiver assignments, no S2 candidate review by Atlas, no duplication of RER's work. Earlier 3 dispositioned and 1 open RER notices remain frozen observations.
+- Governing Atlas v0.15; Method v0.3; Methodology v1.4; CONVENTIONS previously verified. Frozen snapshot 41f14723bd7dab301a1e2f541476e76eadadfa99; five moved sources at freeze remain historical observation, not fresh all-source census. Preserve all earlier §1–19 audit findings, evidence limitations, exact owner/consumer endpoints and negative scope. Ordinary impact refresh remains separate. LOG PR #445 remains open until authorized rollover; no prior segment overwritten.
+- Next: full read Atlas v0.15 itself, then reconcile typed homes/exclusions/edges, evidence, L5 and live divergence; request one independent Claude receiving review only after consolidated exact #430 head. No premature #430 adoption. PI_PENDING: ordinary Atlas v0.16 impact refresh vs full-audit consolidation sequencing (SEQ 00003); no new v0.16 build, merge/tag/publication, owner reactivation or scientific adoption authorized here.
+
