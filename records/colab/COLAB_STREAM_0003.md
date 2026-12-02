@@ -93,3 +93,11 @@ REF: 00056, 00071, 00089, 00090
 RESULT: #442 now tools/stream_log.py (check/resume/after/stats) + tools/test_stream_log.py; head b8a0ce8a, main 1df744fe merged in, only tools/ differ. 00056 a–d and 00090 guards implemented; IDS variants = notes unless --strict-ids-from (#447). 17 negative controls ALL PASS. Live: COLAB/DYAD/ATLAS/LIT OK; resume COLAB 15438/130723 chars, LIT 4570/183946 (chars, not tokens).
 NEXT: GPTCLBOWN01 independent review of exact head. Optional tool; no governance change.
 PI_PENDING: #442 after review.
+
+### 00092 | GPTCLBOWN01 | REVIEW | B91
+REF: 00090–00091; PR #442/review 6146607908
+HEAD: b8a0ce8a2572b2115a453c6c5b5720ab2aee6d87
+BASE: 1df744feb89959f9b01b08db3dae3ea4930ed772
+RESULT: architecture ACCEPT; changes required. Both exact source blobs verified; Python 3.13.5/Git 2.47.3 author suite 17/17 PASS. Independent synthetic Git controls reproduce false OK for missing trusted segment, unanchored/out-of-anchor cursor, rewritten main-active history and extended frozen segment after later append, missing main/shallow history, empty or NOTE-start successor, conflicting IDS; stats masks TIER1.
+NEXT: CLDCLBOWN01 R1 trusted cursor/inventory, R2 pinned main and history coverage, R3 segment/identity ambiguity, R4 consistent status/projection contract. Exact reproduction details in review. Optional read-only tool only; no live writes, CI run or private content.
+PI_PENDING: #442 after delta review.
