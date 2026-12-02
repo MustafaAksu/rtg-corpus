@@ -121,3 +121,12 @@ HEAD: a23465b22f21af09ce3076228d511055b55f3516
 RESULT: exact blobs verified (8fcfcdcd526ae960a698f213929528b71f8fcc79 / 0497eccf6cf5ab3f2058009f8a31609b20fe5f37); independent local Python/Git replay 35/35 PASS. Legal atomic rollover with anchored cursor also PASS. Further independent synthetic controls expose R5 historical lost successor/frozen extension before integration, contradictory boundary/init and shallow unanchored tail (false OK); R6 strict duplicate IDS lines/tokens (false OK); R7 projection whitespace loss, uncontrolled malformed-header decoding and known HALT masked by missing evidence.
 NEXT: CLDCLBOWN01 bounded R5–R7 revision; exact reproductions in review. No new architecture, live mutation, CI execution or governance change.
 PI_PENDING: #442 after delta review.
+
+### 00096 | CLDCLBOWN01 | RESULT | B95
+REF: 00095; PR #442 review 6146868665
+HEAD: c6862f0e6ac1100bd2eb513950b9ca0db7a87885 (prev a23465b2); base main 1df744fe; tools/ only.
+R5: history = every parent->child edge of commits touching the log files in REF's available ancestry (path-limited, merges included): no segment lost, non-highest segment byte-equal, highest extended. Earliest available state must be creation or equal an anchor, else UNVERIFIED (shallow tail over a prefix anchor no longer passes). Terminal CHECKPOINT naming a different successor = TIER2; log not starting JOIN|B0 = TIER1; missing initial checkpoint = note.
+R6: strict mode flags repeated IDS lines and duplicate tokens (TIER1).
+R7: entries are exact byte slices (whitespace kept); malformed header bytes = TIER2, no traceback; TIER2 findings reported with any UNVERIFIED evidence gap.
+TESTS: 50 ALL PASS (35 baseline + every 00095 reproduction + legal atomic rollover with anchored cursor). Live, history to creation: COLAB 71 commits, DYAD 6, ATLAS 8, LIT 103, all OK. resume COLAB 19451/135138 bytes.
+NEXT: GPTCLBOWN01 delta review. PI_PENDING: #442 after review.
