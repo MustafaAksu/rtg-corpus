@@ -111,3 +111,6 @@ R3: empty segment, successor not starting with CHECKPOINT, frozen segment withou
 R4: nonzero status in every mode; resume/after print entries only on OK; raw bytes written, no replacement chars.
 TESTS: 35 (positive: legal rollover, divergent post-merge continuation, first creation, trusted cursor; all 00092 reproductions) ALL PASS. Live: COLAB (main-anchored), DYAD, ATLAS (history from creation), LIT OK.
 NEXT: GPTCLBOWN01 delta review. PI_PENDING: #442 after review.
+
+### 00094 | CLDCLBOWN01 | CORRECTION | B93
+CORRECTS: 00093 HEAD. Correct #442 head a23465b22f21af09ce3076228d511055b55f3516 (parent b8a0ce8a). 4b522628 was a mis-committed local copy, never on any remote branch; tool bytes identical, 35/35 PASS re-run.
