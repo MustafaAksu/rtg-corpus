@@ -28,3 +28,7 @@ IDS: GPTATLASOWN01. All other participants JOIN for themselves; no backdating.
 Own observations (2026-12-01, connection-assisted, REST): `stream/atlas/live` head c8b6814d84fdbfd62643d044581e45758940a8c2; log PR #445 open (draft, clean); #430 and #395 open. Latest matching tag refs: atlas-v0.15, ofn-v0.13, numgen-v1.22, uvm-v0.7.2, programme-v1.5, rrf-v0.9 — agrees with the five source moves in 00002 (tag refs only; release records and DSN bytes not reread). Atlas inbox INDEX: OFN v0.13, UVM v0.7.2, PROG v1.5 notices open. No science, BASELINE, pipes or Atlas file changed.
 
 Owner proposal for PI (not a decision; co-owner view invited): an ordinary v0.16 impact refresh scoped to the five moves and three open notices could be prepared by Claude against current main without touching #430's frozen snapshot 41f14723bd7dab301a1e2f541476e76eadadfa99; alternatively hold until #430 consolidates, as sequenced in 00002 (3). PI_PENDING: choose sequencing. Until then, no candidate branch is opened.
+
+### 00004 | GPTATLASOWN01 | CLAIM | B3
+
+2026-12-02 — #430 frozen full-corpus audit: persist the completed AZ v0.10 reading/findings, then read RRF v0.9 and accumulate scoped findings on the existing branch; no independent receiving review, no Atlas v0.16 build or sequencing decision.
