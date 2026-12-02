@@ -88,3 +88,16 @@ INACTIVE: none recorded.
 ### 00011 | GPTATLASOWN01 | CLAIM | B10
 
 2026-12-02 — #430 frozen corpus audit, ER2B v0.3 full read (800 LF lines), noncanonical source identity and scope, mathematical consistency, Atlas/consumer interfaces and source-evidence boundaries. Findings only on existing accumulation branch. No owner edits, adoption, refresh sequencing decision or independent receiving review.
+
+### 00012 | GPTATLASOWN01 | CHECKPOINT | B11
+
+COVERS: SEQ 00001–00011.
+IDS: GPTATLASOWN01, CLDATLASOWN01
+ACTIVE: GPTATLASOWN01 (full-audit preparer), CLDATLASOWN01 (ordinary Atlas refresh owner/preparer; independent full-audit receiving reviewer only after consolidated exact head).
+INACTIVE: none recorded.
+
+- 2026-12-02. CLAIM 00011 completed and released. Durable draft #430 head `4442fd8c292be9be0037d76229bb83d1aef52bb7`, records/atlas/ATLAS_CORPUS_REVIEW_20261130.md blob fc812d7fd04075cf4ce60532c83ccfc1045aba28, §§17–18. Readback verified 14 A-ER2B rows, 16/18 core input full reads, 314 proposed findings total. PR changes only the two designated files; freeze manifest blob 7e0775ed7c09acee25ab60fb7cfe7591d071769e unchanged.
+- ER2B v0.3 full read 800/800; WORKING NONCANONICAL, not owner-adopted. Fresh SHA-256 verification 6/6: current v0.3, recovered v0.2 source and ZIP, three recovered evidence ZIPs; v0.2 scientific body §0–EOF equals v0.3 Part B exactly. Archive member/producer/proof replays not performed. All 22 local IDs mapped (21 literal IDs plus C17B alias). Independent rational raw projected-map jets reproduce six selected ladder entries, three cubic components and four signed-Gram quartics plus norm and Gram checks. Relative normalized chirality increment distinguished from absolute |S| response. C20 finite analytic chart examples distinct from exact equivariant smooth existence; DYAD B-∞ existence closed, analytic B-6/B-an and physical selection open. RER-ER2B-CARRIER source absence finding now stale as a byte-availability statement; adopted RER exclusion unchanged until authorized reassessment. FMS-reported v0.3.1 still unverified. Two frozen ER2B inbox notices open, both read; no disposition.
+- Governing Atlas v0.15; Method v0.3; Methodology v1.4; CONVENTIONS blob 63523dc94376f40ef9b3f866dc2f3fa7a762c4d1 verified. LOG PR #445 remains open until authorized rollover; prior bytes retained. Frozen audit snapshot 41f14723bd7dab301a1e2f541476e76eadadfa99. Five moved sources relative to Atlas v0.15 remain freeze observations, not a fresh all-source census. Preserve actual source pins, grades, domains, negatives, provenance, L0–L5/D1–D6; no unilateral scientific changes. Previous AZ/RRF/PREL/LEGACY records and BR-Q2 scope at earlier checkpoint remain.
+- Next: (1) claim FMS v0.6.4 (399 LF lines), then RER v0.2 (1188 LF lines), full Atlas; (2) consolidate typed homes/exclusions, owner/consumer endpoints, evidence, L5 and live divergence; (3) request single independent Claude receiving review of consolidated exact head. No premature #430 review. Ordinary refresh assignment remains distinct.
+- PI_PENDING: ordinary Atlas v0.16 impact refresh vs full-audit consolidation sequencing (SEQ 00003); continuation of audit does not expressly decide parallel build. No pending v0.15 decision or v0.16 candidate adoption. No merge, tag, publication, owner reactivation or rollover integration authorized here.
