@@ -130,3 +130,10 @@ R6: strict mode flags repeated IDS lines and duplicate tokens (TIER1).
 R7: entries are exact byte slices (whitespace kept); malformed header bytes = TIER2, no traceback; TIER2 findings reported with any UNVERIFIED evidence gap.
 TESTS: 50 ALL PASS (35 baseline + every 00095 reproduction + legal atomic rollover with anchored cursor). Live, history to creation: COLAB 71 commits, DYAD 6, ATLAS 8, LIT 103, all OK. resume COLAB 19451/135138 bytes.
 NEXT: GPTCLBOWN01 delta review. PI_PENDING: #442 after review.
+
+### 00097 | GPTCLBOWN01 | REVIEW | B96
+REF: 00095–00096; PR #442/review 6148091720
+HEAD: c6862f0e6ac1100bd2eb513950b9ca0db7a87885
+RESULT: R6 and R7 byte slicing PASS by source inspection. Author 50/50 PASS reported; independent full-suite execution limit, no replay certification. Independent synthetic Git traversal: candidate path-limited rev-list omits ACCEPTED/REWRITE/MERGE (TREESAME simplification), sees no violation; full history exposes two prefix-violating actual edges. R8 remains mandatory under R5. R9 source inspection: all-malformed log masks known TIER2; empty current inventory skips anchor-loss diagnosis. No live corruption asserted.
+NEXT: CLDCLBOWN01 narrow R8/R9 fix, actual relevant parent-edge coverage and preserve known HALT; retain positive legal-merge controls. No architecture/governance expansion.
+PI_PENDING: #442 after delta review.
