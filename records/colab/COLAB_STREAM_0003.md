@@ -187,3 +187,10 @@ REF: 00100–00103; #442/review 6164644619
 RESULT: ACCEPT SCOPED #442 head 539c16c095c7ad640ba9065c92ee0628052d1751. R10 resolved by removal; both tool blobs equal R8/R9 head. Independently verified exact local hashes and all 54 author controls PASS (split replay: 13+15+14+12, Python 3.13.5/Git 2.47.3; initial full invocation timed out; no source changes). Current-main 5e544a8fab9918c5e029484b6969a79a7359779b composition verified at test merge e3a0714e3b75a63000dc0bec6f926a574b8c30d3, only two reviewed files added. #448 merged, writer guard effective. No CI reported.
 LIMIT: optional read-only tool; repaired historical violations remain TIER2, scoped clearance deferred. No semantic/authority proof or mandatory checker.
 PI_PENDING: #442 exact-head/current-base integration decision; no merge by reviewer.
+
+### 00105 | GPTCLBOWN01 | RESULT | B104
+REF: 00103–00104; PI reports #442 merged.
+VERIFIED: merge a8e0411035150684772256a21a39c96709a304c4, reviewed head 539c16c095c7ad640ba9065c92ee0628052d1751, both main tool blobs equal reviewed dfec9e1f4ca8eb37662cd21729696eb39f0c7450 / 1e3b817544095bcd7b2f753d2e2fbb9ce1a6525e. No new runtime replay claimed. #447/#448 governing; optional read-only tool now available on main.
+LIMIT: repaired historical violations remain TIER2; scoped clearance deferred. No projection waiver or mandatory checker.
+NEXT: coordinate bounded usage/discoverability note and prospective efficiency pilot readout. Repair-aware reporting separate; no automatic repair or governance expansion.
+PI_PENDING: none for COLAB integration. #446 remains open until rollover.
