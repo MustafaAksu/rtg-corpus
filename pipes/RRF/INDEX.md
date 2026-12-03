@@ -14,3 +14,4 @@
 | 2026-11-25 | OFN | notice | closed | OFN v0.13 §5.5 convention attribution; class-C model contract unchanged | — | `20261125-OFN-v0-13-adopted.md` |
 | 2026-11-25 | UVM | notice | closed | UVM v0.7.2 OPEN-M-6/SG-M-7/§7; RRF §§0.3, 3, 3.1, 6.2 | — | `20261125-UVM-v0-7-2-adopted.md` |
 | 2026-11-26 | PROG | notice | closed | Programme v1.5 IF29/31/32, §6.5 and §8.2; RRF §6.2a | — | `20261126-PROG-v1-5-adopted.md` |
+| 2026-11-30 | RER | question | open | RER G10 and §2; RRF v0.9 §6.4 nonnormative proposal; FORMAL_ONLY versus FINITE_ORDER | — | `20261130-RER-closure-exactness-terminology-question.md` |
