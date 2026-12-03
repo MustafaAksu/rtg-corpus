@@ -1,22 +1,28 @@
 # Atlas full-corpus audit — consolidation package
 
-**Status:** [SESSION] / NONCANONICAL; D1 CONTINUATION; NOT READY FOR INDEPENDENT RECEIVING REVIEW.
+**Status:** [SESSION] / NONCANONICAL; D2 CONTINUATION; NOT READY FOR INDEPENDENT RECEIVING REVIEW.
 **Preparer:** GPTATLASOWN01. Independent receiving reviewer after completion: CLDATLASOWN01. Ordinary Atlas refresh preparation remains Claude's separate lane.
 **PI direction:** 2 December 2026, current Atlas conversation: start preparing the consolidation package. This authorizes preparation, not an Atlas edition, owner-science correction, adoption, merge, tag or publication.
-**Coordination:** Initial increment: LOG CLAIM 00019 / B18. Current bounded increment (3 December 2026): CLAIM 00021 / B20, commit `f1b32d6622856f32a656e2205fe0f13a1e9e69b2`.
+**Coordination:** Initial increment: LOG CLAIM 00019 / B18; D1: CLAIM 00021 / B20. Current bounded D2 increment (3 December 2026): CLAIM 00023 / B22, commit `3820cae33f945ebc0ca43b5e7a2c0f132bf0150f`.
 **Purpose:** one entry point for reconciling the two existing audit records; preserve their finding identities and evidence, separate proposed treatments from owner decisions, and expose every unfinished gate.
 
-## Current continuation — 3 December 2026
+## Current continuation — D2, 3 December 2026
 
-D1 annex: `records/atlas/ATLAS_CONSOLIDATION_D1_20261203.md`, prepared from #430 head `afcdc6619ac9f49fd664dac8bfa19d0ead4164cf`. It adds draft treatments for **16 PROG +27 OFN +12 RRF =55** original keys. Together with the 18 rows in §3, **73/354 have draft treatments; 281 remain without a consolidation treatment**. Independent acceptances: zero. No original finding was dropped or newly counted; the two original audit records and source manifest remain unchanged.
+D2 annex: `records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md`, prepared from #430 head `2c0e2a20df6ecbf7248d1f7523681cc87febbedd`. It adds **24 DYAD +24 NUMGEN +17 DZT =65** original-key draft treatments. Together with the initial 18 and D1's 55, **138/354 have draft treatments; 216 remain untreated**. Independent acceptances: zero. No original finding is removed or newly counted; the two original audit records and source manifest remain unchanged.
 
-The annex resolves all fourteen D1 L5 row heads into stable keys: **5 RETIRE +7 REWORD +2 KEEP**, all proposed, not implemented. It records fourteen selected actual-use rows with separate consumer pins and source-read/audit-backed limits. This is not full-Atlas L5 or semantic graph closure. Current-source movement does not invalidate historical proof pins.
+D2 has **24 stable L5 keys on 23 physical rows**, including separate NUMGEN.N-A and DYAD.X10 obligations on one shared line: **3 RETIRE +11 REWORD +10 KEEP**, proposed only. D1's fourteen L5 keys remain separately recorded. These 38 keys are not the complete Atlas L5/headline inventory. D2 has sixteen selected actual-use rows; D1 has fourteen. The two sets are scoped work rows, not a census of unique graph edges or closed dependencies.
 
-**Execution:** the attached initial package's three Git blobs matched exactly; the unchanged initial inventory instrument's 15 synthetic tests passed again. Its invocation against the unavailable local Git checkout returned exit 2 before producing an inventory. **G0 remains EXECUTION_BLOCKED/PENDING**, not a failed scientific verdict. No complete source-input byte census was manufactured from summaries. See `evidence/atlas/corpus_review_20261130/execution_boundary.txt`.
+Priority D2 operations: correct the unsupported synthetic-control inference `13/2∉Q_RTG^bd,dyn`; preserve OPEN18 historical non-export scope separately from step-indexed certification; distinguish numerical q_* from certified q_{3/4}; update M4's hold reason to approved design/preregistration rather than unanswered P2. Owner-science questions and prior SESSION deductions remain referrals, not source corrections or adopted closures. No Atlas changes applied.
 
-New read-only `d1_key_check.py` executed on the actual annex: 55 finding keys, 14 L5 rows and 14 selected edge keys matched the intended sets. Fourteen synthetic positive/negative controls passed. Exact command and output: `python3 -I evidence/atlas/corpus_review_20261130/d1_key_check.py --self-test --annex records/atlas/ATLAS_CONSOLIDATION_D1_20261203.md`, retained in `d1_key_check_output.txt`. This checks local key accounting and proposal labels only, not the scientific truth or source coverage of those rows. The inventory/1 script retains its original hard-coded 18-key first batch; its historical tally is not the current package status.
+**Executed checks:** the attached D1 package's seven listed Git blobs match the published identities. New read-only `d2_key_check.py` executed on the actual D2 annex: 65 finding keys, 24 L5 keys on 23 source rows, sixteen selected edge keys; eighteen synthetic positive/negative controls PASS. Command/output are in the D2 annex and `evidence/atlas/corpus_review_20261130/d2_key_check_output.txt`. These check local accounting and labels against the preparer's catalogue, not science, source-wide completeness or independent review. No owner certificate or shared Atlas checker run.
 
-Sections 1 and 3–6 retain the first increment's inputs, proposals and execution context. Section 2 and the G0–G8 table below give current accounting. No source/Atlas edits, independent receiving review, new edition, adoption, merge or tag.
+**G0 remains EXECUTION_BLOCKED/PENDING:** the local checkout/pinned object set is still unavailable and the local GitHub DNS test still fails; connector source reading works. No full-corpus report is manufactured from excerpts. The initial inventory/1 script retains its original eighteen-key historical batch, not current package status. The previous failed run and its execution boundary remain preserved.
+
+## Prior continuation — D1, 3 December 2026
+
+D1 annex: `records/atlas/ATLAS_CONSOLIDATION_D1_20261203.md`, prepared from `afcdc6619ac9f49fd664dac8bfa19d0ead4164cf`, remains unchanged: 55 draft treatments (16 PROG,27 OFN,12 RRF); fourteen L5 keys (5 RETIRE,7 REWORD,2 KEEP); fourteen selected use rows. Its key checker passed fourteen controls and the actual 55/14/14 catalogue. The initial inventory's fifteen synthetic tests were rerun then; its full pinned-corpus invocation exited 2 before producing a report. See the retained D1 output and `execution_boundary.txt`; no later claim upgrades that execution.
+
+Sections 1 and 3–6 retain the first increment's inputs, proposals and execution context. Section 2 and G0–G8 below give current accounting. No source/Atlas edits, independent receiving review, new edition, adoption, merge or tag.
 
 ## 1. Input identity and boundaries
 
@@ -41,7 +47,7 @@ The 18 source tags and their exact hashes remain in the existing manifest and pa
 
 The preserved records report 348 parent findings plus six Atlas-local findings: **354 tracking items before final deduplication**. Reading completion is 20/20 texts as recorded in the self-review; it is not 354 completed reconciliations or 354 certified scientific errors. The parent table's Atlas row still says targeted-only; the self-review is its explicit reading-completion addendum, not a reason to rewrite historical bytes.
 
-The initial increment supplied **18 draft treatment rows** below: A-METH-01–12 and A-ATLAS-01–06. The D1 annex now supplies **55 additional draft treatment rows**, giving **73 treated / 281 not yet treated** at preparer level. No finding is independently accepted or closed by either increment. Shared references, sub-obligations and duplicate-home work rows are not additional findings. Do not reduce the 354 denominator until an explicit equivalence/disposition record accounts for every original key.
+The initial increment supplied **18 draft treatment rows** below: A-METH-01–12 and A-ATLAS-01–06. D1 supplies **55** and D2 **65** additional rows, giving **138 drafted / 216 not yet treated** at preparer level. No finding is independently accepted or closed by these increments. Shared references, sub-obligations and duplicate-home work rows are not additional findings. Do not reduce the 354 denominator until an explicit equivalence/disposition record accounts for every original key.
 
 Each completed reconciliation must eventually identify: original key(s); source and statement locus; object/model/domain/clock; claim and identifier type; actual producer and consumer pins; evidence state; proposed treatment; existing L5 relation; affected dependents; acceptance criterion; remaining gate; independent reviewer disposition; owner/PI decision where required. `DRAFT_TREATMENT`, `NOT_RECONCILED`, `UNVERIFIED` and an adopted scientific status are different fields.
 
@@ -183,13 +189,13 @@ A physical L5 row can contain several keys or a continuation; the instrument exp
 | Gate | State after this increment | Required before independent receiving review |
 |---|---|---|
 | G0 — input identity and finding census | EXECUTION_BLOCKED/PENDING; initial package authenticated, full corpus inputs unavailable locally | Execute against the exact objects; reconcile 348+6 row identities and every discrepancy. No borrowing previous PASS. |
-| G1 — finding treatment | 73 DRAFT_TREATMENT; 281 NOT_RECONCILED; zero independent acceptances | Every original key has a reasoned treatment; duplicates accounted for without orphaning evidence or obligations. |
-| G2 — L5/headlines | All 14 D1 row-head keys given draft dispositions; other domains/headlines pending | Every existing L5 key and headline has scoped KEEP/REWORD/RETIRE/NEW or OPEN/OWNER_REFERRAL; retired-key history preserved. |
+| G1 — finding treatment | 138 DRAFT_TREATMENT; 216 NOT_RECONCILED; zero independent acceptances | Every original key has a reasoned treatment; duplicates accounted for without orphaning evidence or obligations. |
+| G2 — L5/headlines | 14 D1 keys plus 24 D2 keys on 23 D2 rows given draft dispositions; other domains/headlines pending | Every existing L5 key and headline has scoped KEEP/REWORD/RETIRE/NEW or OPEN/OWNER_REFERRAL; retired-key history preserved. |
 | G3 — owner-item coverage | OPEN | Typed live claims/definitions/OPENs/artifacts/local keys/profiles, valid homes or justified exclusions; unparsed cases explicit. |
-| G4 — actual use graph | OPEN; 14 selected D1 use rows with explicit verification limits | Actual consumer pins, same-claim/scope joins, dependencies and affected exports checked; no automatic repin. |
+| G4 — actual use graph | OPEN; 14 D1 and 16 D2 selected use rows, scoped and not a unique-edge census | Actual consumer pins, same-claim/scope joins, dependencies and affected exports checked; no automatic repin. |
 | G5 — evidence and new deductions | OPEN | Recoveries, runs, source reports and independent checks distinguished; SESSION deductions not adopted by synthesis. |
-| G6 — correction/layout plan | Three exact-locus drafts, seven duplicate groups and D1 operation groups; none applied | Reviewed anchored correction operations separate from span/movement-only operations; preserve all qualifiers and evidence. |
+| G6 — correction/layout plan | Three initial exact-locus drafts, seven duplicate groups and D1/D2 scoped operations; none applied | Reviewed anchored correction operations separate from span/movement-only operations; preserve all qualifiers and evidence. |
 | G7 — live divergence / lane coordination | Operational main checked; scientific impact pass OPEN | Reconcile later owner releases and relevant completed work without changing the audit freeze or duplicating assigned tasks. Ordinary-refresh sequencing remains PI_PENDING. |
 | G8 — handoff | NOT READY | Freeze one self-contained exact-head package only after the preceding preparation gates, then request Claude's independent receiving review. Owner adoption and Atlas acceptance remain separate decisions. |
 
-Next bounded work: obtain and run the five exact G0 input objects; continue the D2 DYAD/NUMGEN/DZT treatments and L5 splitting, retaining D1 cross-domain obligations as open. G0 is not bypassed by the D1 annex. Maintain this file as the consolidation entry point. The two original audit records and original manifest are preserved, not reinitialized or replaced. No source DSN, noncanonical owner text, adopted Atlas/Method, BASELINE, pipe, owner review, adoption record or scientific status is changed by this package.
+Next bounded work: obtain and run the five exact G0 input objects; continue D3 RECOG treatments and L5/actual-use reconciliation, retaining D1/D2 cross-domain obligations as open. Neither annex bypasses G0. Maintain this file as the consolidation entry point. The two original audit records and original manifest are preserved, not reinitialized or replaced. No source DSN, noncanonical owner text, adopted Atlas/Method, BASELINE, pipe, owner review, adoption record or scientific status is changed by this package.
