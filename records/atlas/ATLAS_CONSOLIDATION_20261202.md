@@ -1,8 +1,8 @@
 # Atlas full-corpus audit — consolidation package
 
-**Status:** [SESSION] / NONCANONICAL; D4a CONTINUATION; NOT READY FOR INDEPENDENT RECEIVING REVIEW; DO NOT MERGE.
+**Status:** [SESSION] / NONCANONICAL; D4b CONTINUATION; NOT READY FOR INDEPENDENT RECEIVING REVIEW; DO NOT MERGE.
 **Preparer:** GPTATLASOWN01. **Independent receiver:** CLDATLASOWN01 only after one completed exact-head package. Ordinary Atlas refresh remains Claude's separate lane.
-**Authority:** PI direction of 2 December 2026 authorizes preparation, not a new Atlas edition, owner-science correction, adoption, merge, tag or publication. Current continuation: 3 December 2026, LOG CLAIM 00027 / B26 at `9a9438cb3c850acf5d02dab3bedaeb786d752d88`.
+**Authority:** PI direction of 2 December 2026 authorizes preparation, not a new Atlas edition, owner-science correction, adoption, merge, tag or publication. Current continuation: 3 December 2026, LOG CLAIM00029, carried into segment0002 CHECKPOINT00031 at `b165df43967074aa4ee7ea309d3bf711959cd2cf`. The coordinated rollover is published; its integration remains PI_PENDING.
 
 ## 1. Current state and single entry point
 
@@ -15,9 +15,10 @@ The 20/20 recorded readings (18 inputs + Atlas Method + Atlas) are complete. Con
 | `ATLAS_CONSOLIDATION_D2_20261203.md` | 65 DYAD/NUMGEN/DZT | 24 on23 physical rows: 3 RETIRE,11 REWORD,10 KEEP | 16 |
 | `ATLAS_CONSOLIDATION_D3_20261203.md` | 24 RECOG | 8: 0 RETIRE,4 REWORD,4 KEEP | 12 |
 | `ATLAS_CONSOLIDATION_D4A_20261203.md` | 98 TRIAD/GEN/ER2B/FMS/RER | 22: 1 RETIRE,14 REWORD,7 KEEP | 18 |
-| **Current total** | **260 DRAFT_TREATMENT;94 NOT_RECONCILED** | **68 scoped keys; not a full Atlas census** | **60 work rows; not a unique-edge census** |
+| `ATLAS_CONSOLIDATION_D4B_20261203.md` | 20 UVM;11 already-counted GEN shared-locus rows add zero | 16: 2 RETIRE,10 REWORD,4 KEEP | 14 |
+| **Current total** | **280 DRAFT_TREATMENT;74 NOT_RECONCILED** | **84 scoped keys; not a full Atlas census** | **74 work rows; not a unique-edge census** |
 
-**Independent acceptances: zero.** All corrections, retirements, new links and layout proposals are unapplied. No source or adopted Atlas change. D4a preserves raw/passively transported/reclosed model distinctions, source-custody versus adoption, actual producer/consumer pins and prior SESSION proof boundaries. Eleven GEN items explicitly retain SHARED_D4B obligations; their counted draft treatments do not complete D4b. See the annex section5 for proposed operations. Prior three exact-locus Atlas correction drafts and seven GEN duplicate-home groups remain intact in the snapshot below.
+**Independent acceptances: zero.** All corrections, retirements, new links and layout proposals are unapplied. No source or adopted Atlas change. D4b adds UVM treatment and draft locus/use/L5 operations for the eleven GEN items already counted in D4a; no duplicate original-key count. Exact integration and scientific owner/referee decisions remain open. It preserves map/covector typing, the full target contract, finite-g and calibration limits, historical actual-use pins and prior SESSION proof boundaries. See D4b sections3–6; D4a shared flags remain the historical handoff, not a second current status authority. Prior three exact-locus Atlas correction drafts and seven GEN duplicate-home groups remain intact in the snapshot below.
 
 ## 2. Traceable preparation-index movement
 
@@ -46,7 +47,7 @@ DRAFT_TREATMENT, NOT_RECONCILED, UNVERIFIED, source scientific grade, independen
 
 An Atlas correction repairs its derived representation against an identified source; it cannot change owner science. An owner/governance referral stays open pending its authority. A structure/evidence move needs exact span and movement records with qualifiers intact. A formula, grade, premise or diagnostic-semantics change is not layout-only.
 
-D4a local execution: fourteen listed files in the supplied D3 package authenticated against its SHA-256/Git-blob manifest, plus three exact original noncanonical sources authenticated locally. `d4a_key_check.py` checks the actual annex's98 finding keys,22 L5 keys/lines/proposals,18 selected use rows and eleven explicit shared-D4b flags, plus the260-key disjoint treatment union and unchanged earlier preparation blobs. Twenty synthetic positive/negative controls exercise structural predicates only. Output is retained. These checks do not certify the354-item original-source census, scientific proofs, semantic graph closure or readiness. Earlier D1–D3 results keep their original execution scope; no owner certificate or shared scientific checker is rerun.
+D4b local execution:17 listed files in the supplied D4a package authenticated against its SHA-256/Git-blob manifest. `d4b_key_check.py` checks the actual annex's20 UVM findings,11 non-counting shared GEN references,16 L5 keys/lines/proposals,14 selected use rows and eight target-contract keys, plus the280-key disjoint treatment union and five unchanged earlier treatment-home blobs. All26 synthetic positive/negative controls passed; output is retained. These checks do not certify the354-item original-source census, scientific proofs, semantic graph closure or readiness. Earlier outputs retain their original scope; no owner certificate or shared scientific checker is rerun.
 
 **G0 remains EXECUTION_BLOCKED/PENDING.** Local GitHub DNS and raw-download attempts did not provide the five complete pinned inputs; connector reading works. No new full-corpus report is claimed. Preserve `execution_boundary.txt` and the earlier exit-2 attempt. `consolidation_inventory.py` remains the historical inventory/1 instrument with its original 18-key batch, not a current-status evaluator. Any later full-corpus run must use its exact inputs and explicitly reconcile current treatment tables; excerpt reconstruction cannot replace exact bytes.
 
@@ -55,17 +56,17 @@ D4a local execution: fourteen listed files in the supplied D3 package authentica
 | Gate | State now | Required before independent receiving review |
 |---|---|---|
 | G0 — input identity and finding census | EXECUTION_BLOCKED/PENDING | Run on the five exact Git objects; reconcile 348+6 row identities and every discrepancy. No borrowing previous PASS. |
-| G1 — finding treatment | 260 DRAFT_TREATMENT;94 NOT_RECONCILED;zero independent acceptances | Every original key reasoned; deduplication retains evidence and sub-obligations. |
-| G2 — L5/headlines | D1 14 +D2 24 +D3 8 +D4a 22 draft keys; D4b/other domains/headlines pending | Every existing key/headline receives scoped KEEP/REWORD/RETIRE/NEW or OPEN/OWNER_REFERRAL; preserve retirement history. |
+| G1 — finding treatment | 280 DRAFT_TREATMENT;74 NOT_RECONCILED;zero independent acceptances | Every original key reasoned; deduplication retains evidence and sub-obligations. |
+| G2 — L5/headlines | D1 14 +D2 24 +D3 8 +D4a 22 +D4b 16 draft keys; D5/D6/cross-domain headlines pending | Every existing key/headline receives scoped KEEP/REWORD/RETIRE/NEW or OPEN/OWNER_REFERRAL; preserve retirement history. |
 | G3 — owner-item coverage | OPEN | Typed live claims/definitions/OPENs/artifacts/local keys/profiles, valid homes or justified exclusions; unparsed cases explicit. |
-| G4 — actual use graph | OPEN;60 scoped work rows, not unique-edge census | Actual consumer pins, same-claim/scope joins, dependencies and affected exports; no automatic repin. |
+| G4 — actual use graph | OPEN;74 scoped work rows, not unique-edge census | Actual consumer pins, same-claim/scope joins, dependencies and affected exports; no automatic repin. |
 | G5 — evidence and new deductions | OPEN | Recovery, runs, reports and independent checks separate; SESSION deductions not adopted by synthesis. |
-| G6 — correction/layout plan | Three initial anchored drafts,seven duplicate groups,D1/D2/D3/D4a scoped operations;none applied | Review exact anchored corrections separately from span-only moves; preserve all qualifiers/evidence. |
+| G6 — correction/layout plan | Three initial anchored drafts,seven duplicate groups,D1/D2/D3/D4a/D4b scoped operations;none applied | Review exact anchored corrections separately from span-only moves; preserve all qualifiers/evidence. |
 | G7 — live divergence / lane coordination | Operational README/CONVENTIONS read;scientific impact pass OPEN | Reconcile later owner releases and completed work without changing freeze or duplicating assignments. Ordinary-refresh sequencing remains PI_PENDING. |
 | G8 — handoff | NOT READY | Complete preceding preparation gates, freeze one self-contained exact-head package, then request Claude's independent receiving review. Owner adoption/Atlas acceptance remain separate. |
 
 ## 5. Next bounded work
 
-Continue D4b GEN/UVM actual-use and diagnostic reconciliation, including eleven GEN keys13–21,25–26 already drafted but explicitly shared, without recounting them. Then D5/D6 and cross-domain gates. Obtain the exact G0 inputs separately; D4a does not bypass this gate. Preserve every prior mathematical/evidence limit, original audit and manifest. No source DSN/noncanonical owner text, adopted Atlas/Method, BASELINE, pipe, owner review/adoption or scientific status is changed by this package.
+Continue D5 TDR-G/AZ treatment and diagnostics, then D6 and the cross-domain gates. The11 GEN shared-locus rows have a D4b draft operation, not an accepted scientific closure; do not recount them. Obtain the exact G0 inputs separately; D4b does not bypass this gate. Preserve every prior mathematical/evidence limit, original audit and manifest. No source DSN/noncanonical owner text, adopted Atlas/Method, BASELINE, pipe, owner review/adoption or scientific status is changed by this package.
 
-LOG segment0001 exceeds the soft size guide; rollover requires its own coordinated terminal/successor boundary and PI-authorized integration, not an automatic merge. This increment claims only bounded D4a consolidation. No new Atlas edition, merge, tag, publication or adoption authorized.
+LOG rollover was published atomically at b165df43967074aa4ee7ea309d3bf711959cd2cf: segment0001 received only CLAIM00029/terminal00030 additions, segment0002 starts with self-contained CHECKPOINT00031 and the same cumulative identities/roles. The rejected unreferenced pre-publication draft was not published. Segment0001 is frozen; future entries use the rediscovered highest segment. Existing log-only PR #445 remains open, integration requires PI authorization. No new Atlas edition, merge, tag, publication or adoption authorized.
