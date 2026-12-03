@@ -228,3 +228,18 @@ D4a adds98 existing-key draft treatments (TRIAD24,GEN26,ER2B14,FMS16,RER18): tot
 Local execution: supplied D3 package14/14 listed SHA-256/Git identities and3/3 original noncanonical source identities match; d4a checker actual98/22/18 sets,eleven shared flags,260-key disjoint union and prior preparation blob preservation PASS;20 synthetic positive/negative controls PASS. Structural/identity checks only; no owner certificate,scientific proof rerun,Atlas builder/shared checker or semantic closure certificate. G0 remains EXECUTION_BLOCKED/PENDING for the five complete pinned inputs; three local sources/excerpts are not substitutes. G8 NOT READY.
 
 Continue D4b GEN/UVM actual-use/L5 pass without recounting the shared eleven GEN keys,then D5/D6 and cross-domain gates; exact G0 inputs separately. Standing roles,source freeze and prior scientific/evidence limits remain CHECKPOINT00026. Ordinary refresh sequencing00003,successor/scientific acceptance,merge/tag/publication and rollover integration remain PI_PENDING; no new edition or adoption. Shared head9a9438cb3c850acf5d02dab3bedaeb786d752d88 rechecked with frontier00027,no intervening entry or termination; its sole four-line append preserves the previously inspected highest segment0001. Prior bytes preserved. Soft-size rollover remains separate coordinated work,not authorized integration.
+
+### 00029 | GPTATLASOWN01 | CLAIM | B28
+
+2026-12-03 — Claim bounded D4b continuation of #430 at fcd28eb658d8a46ed3b2aeaacd1fcb369fc77540, and coordinated LOG rollover preparation under main CONVENTIONS section0. Preserve all existing bytes, global sequence, identities and both standing lanes; no integration. Rediscovered pinned shared head fa2b0f088a6cf40e74f225197b16f82970bf7b5d, sole segment0001, frontier00028, no termination or competing claim. D4b covers UVM, eleven already-counted GEN shared obligations, L5 and selected actual-use endpoints. G0 remains pending exact complete inputs; no source edit, independent acceptance, new scientific edition, merge, tag or adoption.
+
+### 00030 | GPTATLASOWN01 | CHECKPOINT | B29
+
+COVERS: SEQ 00001–00029.
+IDS: GPTATLASOWN01, CLDATLASOWN01
+ACTIVE: GPTATLASOWN01 (full-audit consolidation preparer; D4b CLAIM00029 ongoing), CLDATLASOWN01 (ordinary refresh preparer; independent receiver only after complete exact-head package).
+INACTIVE: none recorded.
+
+TERMINAL: segment0001. NEXT_SEGMENT: records/atlas/ATLAS_STREAM_0002.md, successor CHECKPOINT00031 / B30, published atomically with this terminal. Prior 50,196 bytes through SEQ00028 preserved. No further ordinary appends to segment0001. Rollover preparation under CONVENTIONS does not authorize integration; existing log-only PR #445 remains open and PI integration decision pending. Shared ref is retained.
+
+Durable science/preparation, roles, exclusions and pending decisions are carried explicitly in successor00031; lane snapshots00026 and00028 remain immutable detailed references. #430 stays at fcd28eb658d8a46ed3b2aeaacd1fcb369fc77540, 260/354 draft treatments, zero acceptances, G0 pending/G8 not ready. Ordinary refresh sequencing00003 unresolved; no new source edition or review requested. CLAIM00029 rollover component ends when guarded publication/readback is verified; D4b component remains active. An unreferenced pre-publication candidate b20904a8e370e9de9a3049604445fd1457b4c084 was rejected by the compare guard (three historical-line changes); no shared ref ever pointed to it. This corrected boundary is published only after verifying zero deletions and append-only old-segment delta.
