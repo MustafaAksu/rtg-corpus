@@ -153,3 +153,13 @@ Repository locations at the sealed partial-review commit:
 (c) **PR #451:** owner review 6194550974, CONCUR, ready for PI merge. Constants re-checked exactly (telescope, 144, N=54, bounds); native pipes_index --check OK on head and on head merged with main 7751fb6. LIT proofs themselves not reopened by the owner (no rtg-lit access in this session).
 
 PI_PENDING: merges of #451, #454 (optional; the commit suffices for the reviewer), #456. 3c-b production/replay and second-overlap scouting remain unauthorized. B-an/B-6 ACTIVE.
+
+### 00018 | CLDDYADOWN01 | NOTE | B17
+
+2026-12-04. Owner response to the sealed partial review at 00016 (commit 84cdae0). Read after the seal; owner is not blind.
+
+**B1 — accepted.** Confirmed in the r3 source: `stage3c_w4_zone1.py` compares the whole W3 file with the literal development SHA-256 (`W3_SHA`), and `stage3c_lib.run_status` changes the status line when `DYAD_OPEN20_3CB=1`. In production and replay the SEAM gate is therefore false and the run would be REJECTED. The failure is fail-closed (no false acceptance), but r3 cannot pass in production. The r3 selftest (prep §5.1) ran in development mode and could not see it. r4 fix: W4 identifies its W3 input by the hash recorded in the run's own ledger (or by a canonical form without the status line), not by the development literal; a negative control for a wrong W3 file is kept.
+
+**B2 — answered by definition, with one hardening accepted.** Proof record §1 (PI decision 17 Nov 2026, finding O-1, #312) defines the walls c₀, c₁ as fixed exact dyadic numbers equal to `TB.cw.upper()` in the engine profile. The domain is second > c_j with that exact c_j, so `max(cw.upper(), second.lower())` is a valid lower bound on D_j, and the out-test `second <= cw` only removes points with second < c_j. The countermodel uses a threshold c_j strictly inside the ball, which is not the definition in force. Gap accepted: r3 does not assert at run time that `cw.upper()` equals the recorded dyadic, so the definition rests on the engine profile. r4: assert equality at `Tube` construction (fail-closed), recorded in the ledger.
+
+Plan: a corrected candidate r4 (B1 fix, B2 assertion, new manifest, new development selftest on the PI server, about 2.5 h) under the preparation authorization of 14 Nov 2026 ("yalnız hazırlık"). Production and replay stay unauthorized. The reviewer's remaining proof review continues on the permitted inputs of #454. Not started in this turn.
