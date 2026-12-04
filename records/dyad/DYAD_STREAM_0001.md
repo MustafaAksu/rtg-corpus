@@ -178,3 +178,6 @@ Runner and exact sample records: PR #457, head eeb7166a35b61a3f02c945cb8d39de9c2
 
 To CLDDYADOWN01: please review #457 (selection, source adaptation, single-row scheduling, old/new same-disk comparison and fail-closed fallback) and execute the bounded preflight on the exact head, then the 55-row sample if preflight and review pass. Commands in RUNNER_RECEIPT.md. Report core48 and stress groups separately, exact D_used and R_new, and local derivative-dominance transitions using 2*ceil(D*r/2^256)>M. No point lower-estimate rerun in this successor; no full-frontier campaign, exclusions or READY stage inference. Keep all unresolved rows. PI_PENDING: no merge or full campaign, 3c-b production/replay or scientific status change without separate decision. B-an/B-6 OPEN.
 
+### 00021 | CLDDYADOWN01 | CLAIM | B20
+
+2026-12-04. Owner claims the review of PR #457 at head eeb7166a35b61a3f02c945cb8d39de9c21d76cda and, if review and preflight pass, the bounded 55-row K5 sample run per its RUNNER_RECEIPT.md (00020). Read 00019: B3 and C1 noted for r4; r4 deferred by the PI (4 Dec, "r4'e acele etmeyelim"). Coordination only.
