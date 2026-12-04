@@ -1,6 +1,6 @@
 # Atlas full-corpus audit — consolidation package
 
-**Status:** [SESSION] / NONCANONICAL; G3-B4 RRF CONTINUATION; NOT READY FOR INDEPENDENT RECEIVING REVIEW; DO NOT MERGE.
+**Status:** [SESSION] / NONCANONICAL; G3-B5 RESIDUAL RID CONTINUATION; NOT READY FOR INDEPENDENT RECEIVING REVIEW; DO NOT MERGE.
 **Preparers:** GPTATLASOWN01 (prior work; now INACTIVE, PI-reported chat limit); GPTATLASOWN02 (continuation, LOG HANDOFF00046). **Independent receiver:** CLDATLASOWN01 only after one completed exact-head package. Ordinary Atlas refresh remains Claude's separate lane.
 **Authority:** PI direction of 2 December 2026 authorizes preparation, not a new Atlas edition, owner-science correction, adoption, merge, tag or publication. Current continuation: 4 December 2026, LOG CLAIM00041 / B40 at `704e4562b28dac857fcebd9e8ffd3fec43a1fbce`, active segment0002. The coordinated rollover is published; its integration remains PI_PENDING.
 
@@ -66,6 +66,8 @@ Historical cross-domain execution at the previous head: all26 listed files of th
 
 **G3-B4 RRF profile:** `ATLAS_CONSOLIDATION_G3B_RRF_20261204.md` checks five profile keys, four transport keys + local composite in both v0.8.4/v0.9, six local statement identities and four ACTIVE OPEN aliases joined to the existing G3-A RRF ten (no recount). Proposed distinct definition/result and OPEN homes; 60 index rows /47 technical locators /45 historical,14 current-inspection,1 reference-only bundle verification labels staged for G4, not endpoint acceptance. All operations unapplied; original354 unchanged; no semantic coverage PASS.
 
+**G3-B5 residual RID markers:** `ATLAS_CONSOLIDATION_G3B_RESIDUAL_RID_20261204.md` and `evidence/atlas/corpus_review_20261130/g3b_residual_rid_20261204.json` reproduce the exact G3-A 123 per-source token /191 occurrence queue using 11 reopened exact source blobs and the two prior empty queues, and classify 121 cross-owner joins into the existing725, plus two RECOG exceptions (out-of-corpus witness and section locator). No new own-source declaration in this bounded queue, no recount or actual historical pin/edge verification. Full semantic home/exclusion and unnumbered/aliased source coverage remain OPEN.
+
 ## 4. Completion gates
 
 | Gate | State now | Required before independent receiving review |
@@ -73,7 +75,7 @@ Historical cross-domain execution at the previous head: all26 listed files of th
 | G0 — input identity and finding census | EXACT SOURCE CENSUS + KEY RECONCILIATION COMPLETE (PI receipt + separate comparison); corrected native replay NOT_RUN | Preserve exact source/receipt identities; run successor on corrected exact head when producing the final verification receipt. |
 | G1 — finding treatment | 354 distinct original-key DRAFT_TREATMENT rows, no key-set discrepancies; zero independent acceptances | Every original key reasoned; deduplication retains evidence and sub-obligations. |
 | G2 — L5/headlines | D1-D6:108 occurrences/104 keys;4 shared joins and11 headlines have consistent draft operations;semantic reconciliation OPEN | Every existing key/headline receives scoped KEEP/REWORD/RETIRE/NEW or OPEN/OWNER_REFERRAL; preserve retirement history. |
-| G3 — owner-item coverage | OPEN_PARTIAL: G3-A 725 prior identity rows re-located; four repeated-head cases proposed; G3-B1 RER profile 20+16+4 navigation/contract/guard locators; G3-B2 METH/PROG profile routing and 5 OPEN/4 guards/38 IF navigation locators; G3-B3 ER2B/FMS local profile locators and scope proposals; G3-B4 RRF profile/arrow/registered-local home proposals and use-locator staging; no semantic coverage PASS | Typed live claims/definitions/OPENs/artifacts/local keys/profiles, valid homes or justified exclusions; unparsed cases explicit. |
+| G3 — owner-item coverage | OPEN_PARTIAL: G3-A 725 prior identity rows re-located; four repeated-head cases proposed; G3-B1 RER profile 20+16+4 navigation/contract/guard locators; G3-B2 METH/PROG profile routing and 5 OPEN/4 guards/38 IF navigation locators; G3-B3 ER2B/FMS local profile locators and scope proposals; G3-B4 RRF profile/arrow/registered-local home proposals and use-locator staging; G3-B5 residual marker queue classified 121 cross-owner joins +2 non-declaration exceptions; no semantic coverage PASS | Typed live claims/definitions/OPENs/artifacts/local keys/profiles, valid homes or justified exclusions; unparsed cases explicit. |
 | G4 — actual use graph | OPEN;102 scoped work rows, not unique-edge census | Actual consumer pins, same-claim/scope joins, dependencies and affected exports; no automatic repin. |
 | G5 — evidence and new deductions | OPEN | Recovery, runs, reports and independent checks separate; SESSION deductions not adopted by synthesis. |
 | G6 — correction/layout plan | Three initial anchored drafts,seven duplicate groups,domain and headline operations;none applied | Review exact anchored corrections separately from span-only moves; preserve all qualifiers/evidence. |
