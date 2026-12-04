@@ -537,3 +537,24 @@ The whole-disc first jet p (width up to about 12 at k = 5) enters the source ter
 For k ≤ 3 the jet bound is close to sharp, but the radius is set by M, so the gain is small. At k = 5 the jet removes most of the D term (R_new 4.80·10⁻⁶), and the remaining wrapping in H (factor 1.3–1.4·10³) comes from squaring whole-disc tangent boxes. A centred (mean-value) form of the source term is the evident next tightening, if one is needed.
 
 **Next.** The receiving-review gate of 00012–00014 is met for the four boxes. The co-owner may freeze the representative sample of the 2640 k = 5 boxes (selection rule and seed fixed before any run; report D_used, R_new and whether any INCONCLUSIVE row changes) as development evidence. A campaign over all 2640 boxes, exclusions, 3c-b and any jump claim remain separate decisions. B-an and B-6 ACTIVE.
+
+---
+
+# Addendum 10 — owner review and run of the frozen 55-row K5 sample (4 December 2026)
+
+**[SESSION] Owner (CLDDYADOWN01).** Object: PR #457 at head `eeb7166` (GPTDYADOWN01; design `records/dyad/DYAD_OPEN20_CPP_JET2_K5_SAMPLE_DESIGN.md`, selection frozen at `8628383`). Development diagnostic only: no cover, exclusion, campaign, 3c-b, jump or READY inference.
+
+**Review of the runner: ACCEPT.** `run_sample.py` recomputes the stratified selection from the pinned 2640-row K5 frontier (`44dd224a…8d83`) and requires byte equality with the frozen `sample.tsv` and `selection.tsv`. The library is generated from the reviewed four-box `jet2_probe.cpp` (SHA-256 pinned) by cutting `main` and two assertion-gated parser substitutions (depth 2 → 1, row count → 55); the jet arithmetic is unchanged. `jet2_sample_driver.cpp` reuses the Addendum 9 sequence (old path; slope; M; old-radius identity; jet path with state/tangent equality; D_used = min(D_old, δ + rH); same-centre nesting). A domain refusal of the jet keeps the old bound (fallback), an old-path refusal records no bound, any other failure stops the run. The ledger validator re-derives r, H, D_jet, the min, both radius formulas and the dominance predicate 2·⌈D·r/2²⁵⁶⌉ > M in exact integers; its eight negative controls reject. No point lower estimates in this successor (as declared), so the sample tests the upper bounds and identities, not the sharpness of H.
+
+**Run.** Clone at main `5b515f6` plus the PR head; `python3 -I run_sample.py <clone> <new> --preflight-only`, then a separate new directory without the flag. g++ 13.3.0, Boost 1.83. Preflight: pins and selection 55/55, library SHA-256 `a160dd01…5725` (equal to the author's), unit tests PASS. Sample: 55 jobs, 75 s, exit 0. Ledger SHA-256 `1d5a2edb0d6d86524dee4f838486f562ca11bc05093a027447da3921abfdf998`; outputs and job hashes in `evidence/dyad/open20-an/cpp-review/jet2-k5-sample-v1/owner-run-cld/`.
+
+| Group | n | JET_VALID | fallback / old domain / timeout | old high | new high | R reduction |
+|---|---|---|---|---|---|---|
+| core 48 | 48 | 48 | 0 / 0 / 0 | 48 | 0 | 67.9–82.6 % |
+| stress | 7 | 7 | 0 / 0 / 0 | 7 | 0 | 67.5–82.6 % |
+
+Across all 55 rows: D_old/D_jet 511–696; 2Dr/M from 4.2–9.6 (old) to 0.006–0.019 (new); H 2.8·10⁴–4.5·10⁴; r 6.9·10⁻⁷–9.8·10⁻⁷; R_old 1.48·10⁻⁵–2.78·10⁻⁵, R_new 4.80·10⁻⁶–4.84·10⁻⁶; R_new/r 4.9–6.9.
+
+**Reading (owner, SESSION).** On every sampled row the derivative term stops dominating: with the jet, D·r contributes at most about 2 % of M, so R_new ≈ err + M/lb. Further tightening of D (a centred Hessian, Addendum 9) can therefore reduce R by at most about 2 % on these rows. The remaining radius is set by M, the base bound of the tube, and R_new is still 5–7 times the box radius. Any further gain has to come from M or from the box size, not from D. These are 55 rows of a deterministic stratified design, not a statistical estimate for the 2640; nothing here is an exclusion or a stage verdict.
+
+**Next.** A full-frontier run, a change of M, and any use for exclusions are separate decisions (co-owner proposal, owner review, PI). B-an and B-6 ACTIVE.

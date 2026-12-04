@@ -1,0 +1,11 @@
+{
+  "scope": "SESSION_ONLY_NO_COVER_NO_EXCLUSIONS",
+  "freeze": "8628383a8d6fd5986dd26860de6de94d039f4fb8",
+  "sample_sha256": "61c65b5e0a9699afd2e3b37800809c3b95067dbfdaaeb208c4b1ca1a378a0b0d",
+  "selection_sha256": "146b2f1611b9aed80d81fac0564b7af031d87f075c1664aa5b91cf99b6dde9ad",
+  "source_package_sha256": "ac382b199e57febd9f6d5c7a5cff57b71cb38f6243ea8e50364b35d7fb629ac0",
+  "library_sha256": "a160dd01a8cef720efc5199124f7fe29d628f4738003c58a0ccb64f1dbfe5725",
+  "driver_sha256": "abd2b7c8e9b4736b796681f09561f3daea70ab82ce9ee454328c22736e9fd019",
+  "runner_sha256": "0fa657ac2b9b58f2989169d8424cedaab27678bc68e0ec9aa373dc647a911b8c",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
+}
