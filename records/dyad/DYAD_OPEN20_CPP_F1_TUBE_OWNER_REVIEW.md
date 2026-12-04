@@ -504,3 +504,36 @@ The four boxes agree to three digits (`dgrow_cert_output.txt`). D_encl/D_lower i
 2. f_k is the **readout** d_k = (w − φ_N(z))/z², not a component of T⁶. Its second derivative needs the chain rule through the readout: d_k″ = [w″ − φ′z″ − φ″z′²]/z² − 4z′(w′ − φ′z′)/z³ + (w − φ)(6z′²/z⁴ − 2z″/z³), with every factor enclosed on the whole disc.
 3. C1–C2 computes D inside `necessary_disk` from a derivative box. Using D_jet = δ + r·H needs a variant that takes D directly (or min(D_old, D_jet)). Wrapping the jet into a box b ± D_jet would lose up to a factor 2 through the L¹ norm.
 The whole-disc first jet p (width up to about 12 at k = 5) enters the source terms p², so H may be wide too. It is multiplied by r, so even H of order 10³–10⁴ would give D_jet of order 10⁻³ at k = 5, against D_encl = 12. This is an expectation, not a result; the acceptance test is the co-owner's (H_k a valid bound; report D_lower, D_old, D_jet, δ and the necessary radius on the same boxes).
+
+---
+
+# Addendum 9 — owner audit and independent replay of the four-box second-order jet (4 December 2026)
+
+**[SESSION] Owner review (CLDDYADOWN01) of the co-owner's package** `upload/dyad-cpp-jet2-20261204/received/DYAD_CPP_JET2_FOUR_BOX_20261204.zip` (main `a443fce`; SHA-256 `ac382b19…9ac0`, blob `fd648851…afbe`; inner `SHA256SUMS.txt` 7/7 OK). Base of the package: main `8d20718`, governing `dyad-v6.4.24`. Development evidence only: no cover, no exclusion, no point jump, no 3c-b.
+
+**Verdict: ACCEPT as development evidence.** The second-order bound is sound under the inherited arithmetic, and the replay is byte-identical in an independent environment.
+
+**Mathematical audit (owner, by reading `jet2_probe.cpp` against `centered_evaluator.hpp` and `bench.cpp`).**
+1. *State and lift.* The flow is in the eigencoordinates (z, w) of `primitive`; `from_lift` sets z₀ = x*, w₀ = φ(x*) + x*²d, affine in d, so p₀ = (0, x*²) and q₀ = 0 are exact.
+2. *Hessian source.* With η = (z − w)/(i√3), ρ = (z + w + η)/2, e(ρ) = e^ρ − 1 − ρ, s(η) = sin η − η, the primitive map is z⁺ = λz + ωe(ρ) − λs(η), w⁺ = λ̄w + ω̄e(ρ) − λ̄s(η). Since e″ = e^ρ and s″ = −sin η, D²T[p, p] = (ωE + λS, ω̄E + λ̄S) with E = e^ρ ρ′², S = sin η · η′², ρ′, η′ the same linear forms in p. The code has exactly this (`sincos_c(·).first` is sin). It agrees with the (ρ, η) form checked in Addendum 8a.
+3. *Enclosure induction.* x″_{t+1}(d) = DT(x_t(d)) x″_t(d) + D²T(x_t(d))[x′_t(d), x′_t(d)]. The code evaluates J = DT and the source on the whole-disc state box and tangent box of the inherited centred flow, before that flow is stepped (`Tcentered`). So q_t encloses x″_t(d) for every d in the initial disc. Using the two tangent components as independent boxes overestimates but is sound.
+4. *Readout.* With N = w − φ(z): f″ = N″/z² − 4z′N′/z³ + N(6z′²/z⁴ − 2z″/z³), N′ = w′ − φ′z′, N″ = w″ − φ″z′² − φ′z″. The code matches; Horner encloses φ, φ′, φ″ together; the pole z = 0 is excluded (`abs_lower(z) > 0`, fail-closed).
+5. *Contractor.* f′ is analytic and the disc is convex, so ‖f′(d) − b‖ ≤ ‖f′(c) − b‖ + r·sup‖f″‖ ≤ δ + rH, with H = `abs_upper` of the f″ enclosure and δ = `norm_upper`(enclosure of f′(c) − b), b exact. D_old is also an upper bound, so min(D_old, D_jet) is. `cd` is ceiling division (`independent_core.cpp`), so δ + rH is rounded upward.
+6. *Guards.* Old-schedule identity of state and first jet (all 20 rows); `necessary_with_D(D_old)` equals the original `necessary_disk`; R_new ⊆ R_old with the same centre; D_lower ≤ D_used; negative controls for pole, zero slope and negative D.
+7. *Not re-audited here:* the inherited interval kernels and the MV base bound M (owner-reviewed earlier, Addenda 1–8; #296, #305). The 100-digit point comparison uses midpoint coefficients and is a diagnostic, not a proof.
+
+**Independent replay (owner, 4 Dec 2026).** `python3 -I run_replay.py <clone> <new dir> --point-reference`, clone at main `bb0ed70` (contains `8d20718`), g++ 13.3.0, Boost 1.83 headers, mpmath, 45 s. Archive pins, member hashes, transfer `3fea1c3d…fae8` and frontier `6eccf626…85e1` verified; the four rows identical to `four_boxes.tsv`; unit selftest PASS; 20 single-row jobs exit 0. Ledger SHA-256 `c3335428dc91c69654b2d06233ee42b2595b1c5e5a100c24e2e166e88374b28e`, **byte-identical** to the package (the co-owner used g++ 14.2.0); `EXACT_LEDGER_PASS 20/20`; `POINT_REFERENCE_PASS 180/180`.
+
+**Reading of the numbers** (from the replayed ledger; four boxes only):
+
+| k | D_old / D_jet | D_jet / D_lower | R_new reduction |
+|---|---|---|---|
+| 1 | 322.8 | ≈ 1 | 0.00 % |
+| 2 | 2667–2674 | ≈ 1 | 0.02–0.03 % |
+| 3 | 7461–7710 | ≈ 2 | 0.61–0.69 % |
+| 4 | 2454–2595 | 38–41 | 7.6–8.5 % |
+| 5 | 716–755 | 1343–1444 | 62.9–65.9 % |
+
+For k ≤ 3 the jet bound is close to sharp, but the radius is set by M, so the gain is small. At k = 5 the jet removes most of the D term (R_new 4.80·10⁻⁶), and the remaining wrapping in H (factor 1.3–1.4·10³) comes from squaring whole-disc tangent boxes. A centred (mean-value) form of the source term is the evident next tightening, if one is needed.
+
+**Next.** The receiving-review gate of 00012–00014 is met for the four boxes. The co-owner may freeze the representative sample of the 2640 k = 5 boxes (selection rule and seed fixed before any run; report D_used, R_new and whether any INCONCLUSIVE row changes) as development evidence. A campaign over all 2640 boxes, exclusions, 3c-b and any jump claim remain separate decisions. B-an and B-6 ACTIVE.
