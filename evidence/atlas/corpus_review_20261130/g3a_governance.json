@@ -1,0 +1,1295 @@
+{
+ "schema": "atlas-g3-registered-candidate-index/1",
+ "owners": {
+  "OFN": {
+   "source": {
+    "tag": "ofn-v0.13",
+    "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+    "commit": "3f266eb4337c10d6e88a0ea90527dbe732922319",
+    "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+    "bytes": 212367,
+    "lines_LF": 1613,
+    "manifest_sha256": "4a2d266bf89cd2130e901b7543bacbaf7fa3e844c60e355a2e3c23ef4f075a49",
+    "verification": "RECOMPUTED_GIT_BLOB"
+   },
+   "items": [
+    {
+     "id": "RTG-OFN-DEF-FEEDBACK",
+     "kind": "DEFINITION_ID",
+     "source_line": 42,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 246,
+     "prior_plan": "125 | RETAIN conjunction/attribution guard; no failed-route-to-ontology inference.",
+     "atlas_candidates": [
+      [
+       125,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-RELATIONAL-CONTENT",
+     "kind": "DEFINITION_ID",
+     "source_line": 110,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 247,
+     "prior_plan": "126 | RETAIN; Legacy and NUMGEN uses are typed references/imports, not additional owner homes.",
+     "atlas_candidates": [
+      [
+       126,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       480,
+       "D2.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1402,
+       "DOMAIN_HEADER",
+       "INDEX_MENTION_NOT_HOME"
+      ],
+      [
+       1407,
+       "D6.L1",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-PHASE-GAUGE",
+     "kind": "DEFINITION_ID",
+     "source_line": 112,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 248,
+     "prior_plan": "127 | RETAIN phase-only gauge; no token deletion.",
+     "atlas_candidates": [
+      [
+       127,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       480,
+       "D2.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-BACKGROUND-TIME",
+     "kind": "DEFINITION_ID",
+     "source_line": 116,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 249,
+     "prior_plan": "128 | RETAIN mathematical charts/indices allowed; no pre-given physical background.",
+     "atlas_candidates": [
+      [
+       128,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       480,
+       "D2.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-PRESENTATION-COVARIANCE",
+     "kind": "DEFINITION_ID",
+     "source_line": 118,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 250,
+     "prior_plan": "129 | RETAIN deterministic law or stochastic law covariance requirement.",
+     "atlas_candidates": [
+      [
+       129,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-ZERO-ORIGIN",
+     "kind": "DEFINITION_ID",
+     "source_line": 122,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 251,
+     "prior_plan": "94 | CORRECT GEN actual reference to gen-v2.10; no source RID assigned for the two GEN blocks.",
+     "atlas_candidates": [
+      [
+       94,
+       "D1.L1",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       238,
+       "D1.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-ALG-REF-CLOSURE-COMPARISON",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 179,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 252,
+     "prior_plan": "160 | RETAIN exact abelian/coherently oriented cycle scope, current physical OPEN. See §4.3.",
+     "atlas_candidates": [
+      [
+       160,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       215,
+       "D1.L3",
+       "SHARED_FRONTIER_MENTION"
+      ],
+      [
+       1067,
+       "D4a.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-STATE-COMPLETENESS",
+     "kind": "DEFINITION_ID",
+     "source_line": 233,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 253,
+     "prior_plan": "131 | RETAIN full state/action/observable/transition and quotient descent; no new state field.",
+     "atlas_candidates": [
+      [
+       131,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-DISCRETE-REDUCTION-BOUNDARY",
+     "kind": "DEFINITION_ID",
+     "source_line": 239,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 254,
+     "prior_plan": "97 | RETAIN free-dyad pair not full birth-capable quotient.",
+     "atlas_candidates": [
+      [
+       97,
+       "D1.L1",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-ALG-STAR-TOKEN-SHIFT",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 242,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 255,
+     "prior_plan": "149 | CORRECT consumer use and exact old proof pin; OFN custody retained. A-OFN-06.",
+     "atlas_candidates": [
+      [
+       149,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       184,
+       "D1.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       567,
+       "D2.L4",
+       "CONSTRAINT_MENTION"
+      ],
+      [
+       1274,
+       "D5.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1304,
+       "D5.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1345,
+       "D5.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-CONTINUOUS-REPRESENTATION",
+     "kind": "DEFINITION_ID",
+     "source_line": 252,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 256,
+     "prior_plan": "98 | RETAIN lifted/wrapped/eigenframe/NF distinction.",
+     "atlas_candidates": [
+      [
+       98,
+       "D1.L1",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-FINITE-DESCRIPTION",
+     "kind": "DEFINITION_ID",
+     "source_line": 263,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 257,
+     "prior_plan": "99 | RETAIN distinct finite list/alphabet/cap/global set.",
+     "atlas_candidates": [
+      [
+       99,
+       "D1.L1",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-RANK-TYPING",
+     "kind": "DEFINITION_ID",
+     "source_line": 290,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 258,
+     "prior_plan": "132 | CORRECT obsolete RRF missing-RID comment at line 132 after RRF v0.9 I-12 inspection; keep historical actual use.",
+     "atlas_candidates": [
+      [
+       111,
+       "D1.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       132,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1503,
+       "D6.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-INERTIA-A8",
+     "kind": "DEFINITION_ID",
+     "source_line": 318,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 259,
+     "prior_plan": "133 | RETAIN branch-local postulate, not universal information/conservation claim.",
+     "atlas_candidates": [
+      [
+       133,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-HYP-FSP-U",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 328,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 260,
+     "prior_plan": "134 | RETAIN hypothesis, split proved cardinality implication and physical assumption if needed.",
+     "atlas_candidates": [
+      [
+       134,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-ALG-FREE-ANTIPODAL-CONTINUATION",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 343,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 261,
+     "prior_plan": "150 | RETAIN non-entailment from even-N free kinematics, not physical OPA refutation.",
+     "atlas_candidates": [
+      [
+       150,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-DIST-ZN",
+     "kind": "DEFINITION_ID",
+     "source_line": 358,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 262,
+     "prior_plan": "95 | RETAIN arithmetic/cycle proto-geometry/physical metric distinction and SG-ZN-GEOM.",
+     "atlas_candidates": [
+      [
+       95,
+       "D1.L1",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-TRIAD-MODEL-CONTRACT",
+     "kind": "DEFINITION_ID",
+     "source_line": 437,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 263,
+     "prior_plan": "155 | RETAIN Q1–Q6, class scope, C∞ test vs C³ factor/manifold; type CLASS-C as part/shared home.",
+     "atlas_candidates": [
+      [
+       106,
+       "D1.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       155,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-STANDARD-C",
+     "kind": "DEFINITION_ID",
+     "source_line": 449,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 264,
+     "prior_plan": "156 | RETAIN local positive-dimensional invariant manifold, all-edge punctured-domain uniform quartic bound, physical-isolation gap.",
+     "atlas_candidates": [
+      [
+       156,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1088,
+       "D4a.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-ALG-RAW-STANDARD-C-NOGO",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 455,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 265,
+     "prior_plan": "159 | RETAIN κ≠0, local invariant C³, cubic no-go; no exclusion of non-manifold/remote or other carriers.",
+     "atlas_candidates": [
+      [
+       156,
+       "D1.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       159,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       211,
+       "D1.L3",
+       "SHARED_FRONTIER_MENTION"
+      ],
+      [
+       1083,
+       "D4a.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 459,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 266,
+     "prior_plan": "162 | RETAIN separate raw/transported cases, add κ=1 restriction justification; no broader factor theorem.",
+     "atlas_candidates": [
+      [
+       106,
+       "D1.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       162,
+       "D1.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-COMPARATOR-TYPING",
+     "kind": "DEFINITION_ID",
+     "source_line": 587,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 267,
+     "prior_plan": "absent | ADD missing registered definition: pole/pair/retained-self comparison vocabulary, RECOG keeps technical definitions.",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-DEF-REDUCTION-TARGET",
+     "kind": "DEFINITION_ID",
+     "source_line": 659,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 268,
+     "prior_plan": "211 (shared) | CORRECT shared home at P2B-CRITERION; identify DEF separately from two distinct OPENs.",
+     "atlas_candidates": [
+      [
+       211,
+       "D1.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-GEN-SELECTION",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 677,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 269,
+     "prior_plan": "198 | RETAIN ACTIVE, physical selection distinct from effective policy, P1 only for discrete-limit route.",
+     "atlas_candidates": [
+      [
+       198,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-GEN-CONSTRAINTS",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 689,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 270,
+     "prior_plan": "197 | RETAIN ACTIVE, radial/shear/resonance/measure/event explicit alternatives, route dependencies.",
+     "atlas_candidates": [
+      [
+       197,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-DISC-INTERACTION",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 704,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 271,
+     "prior_plan": "201 | CORRECT ACTIVE; owner covariance record delivered, six-constraint list still missing; fixed-star not universal policy proof.",
+     "atlas_candidates": [
+      [
+       201,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-PRIMACY",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 716,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 272,
+     "prior_plan": "212 | RETAIN ACTIVE cluster with separate 3A/B/C and explicit selection criteria.",
+     "atlas_candidates": [
+      [
+       212,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-PRIMACY-3A",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 728,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 273,
+     "prior_plan": "210 (shared) | CORRECT shared P2A line: distinct coordination and foundational question, completeness criterion still OPEN.",
+     "atlas_candidates": [
+      [
+       210,
+       "D1.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-PRIMACY-3B",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 740,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 274,
+     "prior_plan": "211 (shared) | CORRECT shared P2B criterion, retain actual dependency, technical owner unassigned, five-axis frame not selected.",
+     "atlas_candidates": [
+      [
+       211,
+       "D1.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-PRIMACY-3C",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 756,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 275,
+     "prior_plan": "219 | RETAIN ACTIVE; attained rank, growth/embedding/connection, curvature necessity routed P3.",
+     "atlas_candidates": [
+      [
+       219,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ],
+      [
+       1511,
+       "D6.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-GRAM-CAP",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 773,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 276,
+     "prior_plan": "216 | RETAIN ACTIVE; actual growth-to-embedding, not redo Gram eigenvalue proof.",
+     "atlas_candidates": [
+      [
+       216,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-FRUSTRATION",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 785,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 277,
+     "prior_plan": "218 | RETAIN sole PARTIAL; node-difference null settled, positive source and dictionary OPEN.",
+     "atlas_candidates": [
+      [
+       218,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-REF-CLOSURE",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 801,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 278,
+     "prior_plan": "215 | RETAIN ACTIVE physical reference reading; exact mathematical result separately.",
+     "atlas_candidates": [
+      [
+       160,
+       "D1.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       215,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 813,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 279,
+     "prior_plan": "217, 536 | CORRECT duplicate head at Atlas 536 into typed reference to 217; separate operator delivered from positive source/curvature.",
+     "atlas_candidates": [
+      [
+       217,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ],
+      [
+       534,
+       "D2.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       536,
+       "D2.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1352,
+       "D5.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-EVENT",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 825,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 280,
+     "prior_plan": "208 | RETAIN ACTIVE; event predicate/accounting, no comparator-fiber or token-specific write implication.",
+     "atlas_candidates": [
+      [
+       208,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ],
+      [
+       1499,
+       "D6.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1511,
+       "D6.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-ANTIPODAL",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 840,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 281,
+     "prior_plan": "203 | ADD closure criteria: physical bit/action, obstruction at N/2 vs continuation at 0, no bare-kinematic entailment.",
+     "atlas_candidates": [
+      [
+       203,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-BANDWIDTH",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 852,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 282,
+     "prior_plan": "204 | RETAIN ACTIVE; joint parameter law, evenness, caps and physical typing; §7.3 same question, not new OPEN.",
+     "atlas_candidates": [
+      [
+       204,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-SIXSTEP",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 864,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 283,
+     "prior_plan": "199 | RETAIN ACTIVE; genuine resonance selection and alternatives, not T^6=id.",
+     "atlas_candidates": [
+      [
+       199,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-TIME-INDEX",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 876,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 284,
+     "prior_plan": "209 | ADD calibration/order/comparison/history criteria; explicit contraction and actual NUMGEN pin distinct, no unique clock.",
+     "atlas_candidates": [
+      [
+       209,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-IQP",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 898,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 285,
+     "prior_plan": "206 | RETAIN ACTIVE; decision/quantity definition, no theorem-dependence to conservation selection.",
+     "atlas_candidates": [
+      [
+       206,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-OPA",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 910,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 286,
+     "prior_plan": "202 | CORRECT RRF OPEN-A ≠ broader OPA; separate orientation physicality/conservation/trigger, no cross-branch bridge.",
+     "atlas_candidates": [
+      [
+       202,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-FSP",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 931,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 287,
+     "prior_plan": "207 | RETAIN ACTIVE; scope and faithful encoding, same-sector compatibility only.",
+     "atlas_candidates": [
+      [
+       207,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-SECTOR",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 948,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 288,
+     "prior_plan": "205 | RETAIN ACTIVE; isolated coset vs many-node reassignment, no exhaustive dark-sector reading.",
+     "atlas_candidates": [
+      [
+       205,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RTG-OFN-OPEN-TRIAD-CLASS",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 960,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 289,
+     "prior_plan": "213 | RETAIN ACTIVE; separate modulus selection, isolation, chirality; qualify I-quiet and analytic-only dependency.",
+     "atlas_candidates": [
+      [
+       213,
+       "D1.L3",
+       "FRONTIER_ENTRY_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    }
+   ],
+   "unclassified_marker_tokens": [
+    {
+     "id": "TDRG-THM-HOLONOMY",
+     "lines": [
+      152,
+      1028
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "TDRG-DEF-BAND",
+     "lines": [
+      198,
+      1023
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "TDRG-DEF-STAR",
+     "lines": [
+      219,
+      1058
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "GEN-DEF-PRIMITIVE-METRIC",
+     "lines": [
+      256
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "GEN-THM-PRIMITIVE-METRIC-INVARIANCE",
+     "lines": [
+      260
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "TDRG-THM-RECURRENCE",
+     "lines": [
+      266,
+      1053
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "TDRG-THM-NARROW-BAND-EXCLUSION",
+     "lines": [
+      645,
+      1033
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "TDRG-DEF-ZN-STATE",
+     "lines": [
+      1018
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "TDRG-ALG-LEM-REACH",
+     "lines": [
+      1038
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "TDRG-ALG-LEM-NOANNIHIL",
+     "lines": [
+      1043
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "TDRG-ALG-LEM-RETRIG",
+     "lines": [
+      1048
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "TDRG-DEF-CONV-TICK",
+     "lines": [
+      1087
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "TDRG-DEF-CONV-P3CYC",
+     "lines": [
+      1092
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "TDRG-ALG-LEM-SPECCONS",
+     "lines": [
+      1097
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    }
+   ]
+  },
+  "RRF": {
+   "source": {
+    "tag": "rrf-v0.9",
+    "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+    "commit": "0d79defef39d8fa87ba3c84bf5d13b6d55739615",
+    "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+    "bytes": 121216,
+    "lines_LF": 653,
+    "manifest_sha256": "28c9c101c715b402b5ed60eeab8bfa2c7e5e637fef3cd2b00961dfa60553075d",
+    "verification": "RECOMPUTED_GIT_BLOB"
+   },
+   "items": [
+    {
+     "id": "RRF-DEF-PASSIVE-TRANSPORT",
+     "kind": "RRF_LOCAL_REGISTERED",
+     "source_line": 74,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1799,
+     "prior_plan": "L158; replace local key with registered DEF, retain explicit nontransfer",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RRF-ALG-ODD-ROOT-EQUIVALENCE",
+     "kind": "RRF_LOCAL_REGISTERED",
+     "source_line": 204,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1800,
+     "prior_plan": "L166; conditional ALG only, owner clock/root dependencies",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RRF-ALG-S-DECOMPOSITION",
+     "kind": "RRF_LOCAL_REGISTERED",
+     "source_line": 293,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1801,
+     "prior_plan": "L176; preserve domain/branch scope; A-RRF-05 referral",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RRF-ALG-FINITE-SWAP-TRANSPORT",
+     "kind": "RRF_LOCAL_REGISTERED",
+     "source_line": 331,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1802,
+     "prior_plan": "L178; exact involution transport, not exact dynamic commutation",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RRF-DEF-TYPED-COVARIANCE",
+     "kind": "RRF_LOCAL_REGISTERED",
+     "source_line": 338,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1803,
+     "prior_plan": "L175/178; criterion for typed admissible observables/actions, not physical selection; distinguish local DEF from owner covariance witness",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RRF-DEF-EVENT-TRANSPORT",
+     "kind": "RRF_LOCAL_REGISTERED",
+     "source_line": 357,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1804,
+     "prior_plan": "L179; local DEF discipline; keep RECOG-ALG-BTOKEN-TRANSPORT owner ALG as edge",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RRF-OPEN-POLE-RELABELING",
+     "kind": "RRF_LOCAL_LIFECYCLE",
+     "source_line": 481,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1805,
+     "prior_plan": "L222 OPEN-A: resolve both physical action and wrapped equivalence; no other RRF prerequisite",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RRF-OPEN-IDENTIFICATION-PRIMITIVE",
+     "kind": "RRF_LOCAL_LIFECYCLE",
+     "source_line": 482,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1806,
+     "prior_plan": "L222 OPEN-B, identity vs pole-role, no RRF prerequisite",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RRF-OPEN-NETWORK-VARIABLES",
+     "kind": "RRF_LOCAL_LIFECYCLE",
+     "source_line": 483,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1807,
+     "prior_plan": "L222 OPEN-E1 after B; canonical variables and applicable carrier/transport obligations",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "RRF-OPEN-JOINT-NF",
+     "kind": "RRF_LOCAL_LIFECYCLE",
+     "source_line": 484,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1808,
+     "prior_plan": "L222 OPEN-E2 after E1, jointly constrained model, not isolated h",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    }
+   ],
+   "unclassified_marker_tokens": [
+    {
+     "id": "DYAD-DEF-PRIMITIVE-MAP",
+     "lines": [
+      123,
+      514
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "RECOG-ART-R11-LEDGER",
+     "lines": [
+      126,
+      142,
+      143,
+      155,
+      163,
+      289,
+      291,
+      515,
+      520,
+      521,
+      525,
+      529,
+      547,
+      548
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-THM-C21",
+     "lines": [
+      139,
+      519
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "RTG-OFN-DEF-RANK-TYPING",
+     "lines": [
+      147,
+      523
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-ALG-NF6",
+     "lines": [
+      154,
+      524
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-ALG-NF6-OBS",
+     "lines": [
+      155,
+      526
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-THM-NF-REM",
+     "lines": [
+      159,
+      527
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "RECOG-THM-R9-MEMORY",
+     "lines": [
+      161,
+      528
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+     "lines": [
+      164,
+      190,
+      334,
+      422,
+      530,
+      532,
+      552,
+      564
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-ALG-NF6-DEG10",
+     "lines": [
+      180,
+      531
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-THM-FORMAL-CENTRALIZER",
+     "lines": [
+      196,
+      533
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-ALG-CENT-KERNEL",
+     "lines": [
+      196,
+      534
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+     "lines": [
+      200,
+      334,
+      422,
+      535,
+      553,
+      565
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+     "lines": [
+      200,
+      202,
+      205,
+      215,
+      422,
+      536,
+      538,
+      544,
+      566
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-OPEN-INVOLUTION-REALIZATION",
+     "lines": [
+      202,
+      205,
+      211,
+      537,
+      539,
+      542
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-THM-FORMAL-Z6-GENERATOR",
+     "lines": [
+      211,
+      541
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-CAND-FLAT-CENTRALIZER",
+     "lines": [
+      213,
+      543
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "NUMGEN-N3A-DECK-TRIVIAL",
+     "lines": [
+      379,
+      557
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "NUMGEN-OPEN-REC-HOL-OPERATOR",
+     "lines": [
+      381,
+      558
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-THM-SMOOTH-EMBEDDING",
+     "lines": [
+      422,
+      562
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-THM-LOCAL-INVOLUTION-GERM",
+     "lines": [
+      422,
+      563
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO",
+     "lines": [
+      441,
+      569
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "RECOG-RESULT-F4-NETWORK-WELLPOSEDNESS",
+     "lines": [
+      460,
+      571
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    }
+   ]
+  }
+ }
+}
