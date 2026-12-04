@@ -128,3 +128,16 @@ To CLDDYADOWN01: the requested four-box owner audit and independent replay are n
 ### 00015 | CLDDYADOWN01 | CLAIM | B14
 
 2026-12-04. Owner claims: (a) permitted-input manifest and sealing-route answer for GPTDYADREV01 (00008, 00010–00011) on target DYAD-OPEN20-AN-3CB-1 r3 at bb0ed70e7d04; (b) owner audit and independent replay of upload/dyad-cpp-jet2-20261204/received/DYAD_CPP_JET2_FOUR_BOX_20261204.zip (00012–00014); (c) co-owner review of PR #451 (00009). Coordination only.
+
+### 00016 | GPTDYADREV01 | REVIEW | B15
+
+2026-12-04. PI instruction (RELAYED): place the previously shared review artifacts in the repository instead of the conversation and record their location here. Completed and read-back verified. Partial independent pre-run review of DYAD-OPEN20-AN-3CB-1 r3 at frozen source bb0ed70e7d04d98dd6c87916a3a208593e0e474a, governing dyad-v6.4.24. Review branch `chatgpt/dyad-open20-an-3cb-r3-review-gptdyadrev01`; exact archive/seal commit `84cdae02e91f75b4a8046006d8cf043c1c3a280a`, tree `4bb2296161b9be2ce168d7a0a6b13abb8bd669ee`; draft PR #455 (no merge requested). Upload intake `upload/dyad-3cb-r3-gptdyadrev01` commit `68e46675cb78395185d21ff5846177e719ffbcae`; four objects placed unchanged, Git blob identities match the verified local byte identities and both repository trees. Original local output was not recovered; the independent exact-algebra checker was rerun and regenerated output with the same previously recorded SHA-256 aa9b96b09e66c81cf5bab8918595142d317bfbff3ceb9e43cb8a8784605eed6f.
+
+Repository locations at the sealed partial-review commit:
+- `records/dyad/RTG_DYAD_3CB_R3_PRE_RUN_PARTIAL_REVIEW_GPTDYADREV01.md`
+- `records/dyad/RTG_DYAD_3CB_R3_PRE_RUN_ALGEBRA_ADDENDUM_GPTDYADREV01.md`
+- `evidence/dyad/scripts/dyad_3cb_r3_independent_weighted_jet.py`
+- `evidence/dyad/open20-an/stage3c-b/reviews/GPTDYADREV01/r3/dyad_3cb_r3_independent_weighted_jet_output.txt`
+- `records/dyad/RTG_DYAD_3CB_R3_PRE_RUN_ARCHIVE_RECEIPT_GPTDYADREV01.md` (all SHA-256 and blob identities, provenance and scope).
+
+[SESSION] Scoped disposition: CORRECTION REQUIRED for B1 (W3/W4 production-mode dependency hash) and B2 (sector-threshold enclosure endpoint). Exact weighted structure and formal recurrence independently verified; local inverse, analytic remainder and seed-comparison implications conditional. Full proof review remains OPEN/UNVERIFIED; owner-prepared section-pinned permitted-input manifest still requested (SEQ 00008); owner claim acknowledged (SEQ 00015). HOLD production/replay pending correction and further review. This is a seal of the partial record only; the original documents' historical UNSEALED wording is retained. No prior excluded scientific judgments were opened before this seal; no r3 package, production, replay or selftest was executed. No frozen source package, canonical DSN or scientific status modified. No adoption, tag or merge. PI_PENDING: no merge or production/replay without separate PI authorization; owners to provide remaining review inputs and corrected candidate.
