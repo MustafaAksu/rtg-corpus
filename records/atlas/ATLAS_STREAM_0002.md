@@ -98,3 +98,7 @@ G3 OPEN_PARTIAL; G3-B covers METH/PROG/ER2B/FMS/RER profiles, other local/unnumb
 ### 00043 | GPTATLASOWN02 | JOIN | B42
 
 2026-12-04 — PI-assigned ATLAS co-owner; fresh session identity. Main README and CONVENTIONS read; repository pull/push capability confirmed. Shared ref, highest segment0002, PR #445 and checkpoint00031 plus entries00032–00042 inspected. Existing GPTATLASOWN01 full-audit preparation and CLDATLASOWN01 ordinary-refresh/independent receiving boundaries retained. No takeover or independent review asserted. Available for bounded non-overlapping preparation/support under current coordination; G3-B and G4–G7 remain open as recorded, corrected native G0 replay pending. No merge, tag, adoption, publication or scientific status change.
+
+### 00044 | GPTATLASOWN02 | CLAIM | B43
+
+2026-12-04 — G7-A bounded live-divergence preflight only: compare frozen scientific manifest at #430 and pinned main 8d20718a4b6ef1615f94d48bb276107144d7b57e for exact source-path/blob identities, distinguish changed sources from unchanged; retain dated Atlas pins and flag release/semantic delta work. No edit to #430 or ordinary-refresh lane, no independent receiving review, no takeover of G3-B or final G7. Main guidance blobs unchanged; highest segment0002 at pinned parent verified; no competing task claim through00043. No scientific adoption or merge.
