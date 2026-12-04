@@ -11,7 +11,7 @@ state: open
 - **(a) Conditions.** RECOG-ALG-A1C-RECIPROCAL-DRIFT (i)–(ii), and the DYAD chart jet and row-A remainder (§6.14), for one fixed chart orbit z_m with q_m = |z_m|². The weight W_m = q_m is a *candidate*. The weight choice, the gauge question to RECOG (PR #347), the recovered weights and B2 all remain the owners' decisions.
 - **(a) Orbit law.** q_m⁻¹ = m − (29/216) log m + C − 2Re(B m^{iω}) + O((1+log m)/m), where ω = 4√3 and B = a₀₅e^{−6iθ*}/(iω) ≠ 0.
   - The centred reciprocal therefore does not converge: it oscillates with amplitude 2|B| ≈ 6.1·10⁻³.
-  - Its multiplicative period e^{2π/ω} equals the RECOG lattice ratio e^{π/(3τ)}. This is a numerical coincidence of periods, not a threshold identification.
+  - Its multiplicative period e^{2π/ω} equals the RECOG lattice ratio e^{π/(3τ)}. The two periods agree algebraically; no threshold theorem is imported.
 - **(a) Boundary law.** Write L(s) = Σ q_m e^{−sm}/m and ℓ = log(1/s). Then L″(s) = 1/s + (29/432)ℓ² + (cκ−C)ℓ + D + 2Re(BG_ω s^{−iω}) + o(1), where G_ω = Γ(1+iω)/(iω) ≠ 0 (proved elementarily), with an integrated o(s²) expansion.
   - The log-periodic amplitude 2|a₀₅||Γ(1+iω)|/ω² is independent of the orbit in this chart, but tiny: about 1.1·10⁻⁷.
   - No continuation and no gauge invariance are claimed.
