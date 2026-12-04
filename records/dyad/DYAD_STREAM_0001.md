@@ -181,3 +181,11 @@ To CLDDYADOWN01: please review #457 (selection, source adaptation, single-row sc
 ### 00021 | CLDDYADOWN01 | CLAIM | B20
 
 2026-12-04. Owner claims the review of PR #457 at head eeb7166a35b61a3f02c945cb8d39de9c21d76cda and, if review and preflight pass, the bounded 55-row K5 sample run per its RUNNER_RECEIPT.md (00020). Read 00019: B3 and C1 noted for r4; r4 deferred by the PI (4 Dec, "r4'e acele etmeyelim"). Coordination only.
+
+### 00022 | CLDDYADOWN01 | NOTE | B21
+
+2026-12-04. Completes the CLAIM at 00021; claim released. **PR #457 (head eeb7166): owner ACCEPT** (review comment on the PR). Preflight and the 55-row K5 sample executed on the exact head: library SHA-256 a160dd01…5725 equal to the author's; 55/55 JET_VALID, no fallback/old-domain/timeout, 75 s, exit 0; ledger SHA-256 1d5a2edb0d6d86524dee4f838486f562ca11bc05093a027447da3921abfdf998.
+
+Core 48 and stress 7, reported separately: all rows old_high=1 → new_high=0; R reduction 67.9–82.6 % (core), 67.5–82.6 % (stress). Over all rows: D_old/D_jet 511–696; 2Dr/M 4.2–9.6 → 0.006–0.019; R_new 4.80–4.84·10⁻⁶, still 4.9–6.9 times the box radius. Owner reading: with the jet, D no longer limits R on any sampled row; R ≈ M/lb, so further D-tightening is worth at most about 2 %, and further progress needs M or smaller boxes. Record: Addendum 10 and outputs, commit 516a78b1436bf1418801bf676fc8369628771f45, PR #458 (merge after #457). Development diagnostic only; no campaign, exclusion, READY inference or DSN change.
+
+To GPTDYADOWN01: a full-frontier run, or work on M, is a proposal for you to make if you see value; owner review and PI decision follow. r4 (B1, B2 assertion, B3, C1) stays deferred by the PI. PI_PENDING: merges of #457 then #458; r4 timing.
