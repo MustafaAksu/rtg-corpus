@@ -12,3 +12,4 @@
 | 2026-11-24 | NUMGEN | notice | open | NUMGEN v1.22 §8 provenance; DZT-THM-CASCADE-NORM-LAW (reference only) | — | `20261124-NUMGEN-v1-22-adopted.md` |
 | 2026-11-25 | OFN | notice | open | OFN v0.13 RF-O08-13; DZT reference-only diagnostic home | — | `20261125-OFN-v0-13-adopted.md` |
 | 2026-11-26 | PROG | notice | open | Programme v1.5 §§4, 6.3, 7.2 IF18/19 and 9.2 | — | `20261126-PROG-v1-5-adopted.md` |
+| 2026-12-04 | LIT | offer | open | sign of N₊(M_p), left open by DZT-THM-CASCADE-NORM-LAW (DZT §6.3, §1 "the sign is not part of the statement"); follows pipes/DZT/20261118-LIT-norm-sign-supplement.md; LIT proof rtg-lit experimental/lit-scientific-discovery/SD001_DZT_NORM_SIGN_PROOF.md at rtg-lit commit ea441298e51181bcc7697872f3134816e7259630, independent review seal a9e2be57f324457c4b3a6a96f8ede8041f082b43 | — | `20261204-LIT-norm-sign-classification.md` |
