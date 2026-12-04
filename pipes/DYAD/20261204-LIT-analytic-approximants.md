@@ -5,7 +5,8 @@ date: 2026-12-04
 kind: offer
 object: OPEN 20 B-an/B-6 context (DYAD §2, §6.16 DYAD-THM-FORMAL-Z6-GENERATOR, §6.17); LIT proofs rtg-lit experimental/lit-scientific-discovery/SD004_DYAD_ANALYTIC_APPROXIMANTS.md at rtg-lit commit ccbffe74e41832babe705763657b6dc690b1c8cb (review seal 33df6f8506ff619075a3e3c1162b2e8e8f17fbfa) and SD006_DYAD_QUANTITATIVE_BOCHNER.md at rtg-lit commit f399f754ef0d0aa2a03152dfb7e8d34bfaa86118 (review seal 3886e2fd938df6b4a804b5797a9ae9e78bf029a1)
 tags: [dyad-v6.4.24]
-state: open
+state: dispositioned
+disposition: 2026-12-04 · accept with change · records/dyad/DYAD_LIT_ANALYTIC_APPROXIMANTS_COOWNER_DISPOSITION_20261204.md
 ---
 **[SESSION] LIT offers one quantitative packet: explicit-radius analytic approximants of the canonical roots of F = T⁶ and of J, R₀ and G, with exponentially small defects.** The proofs are from the LIT discovery lane (GPTLITOWN05). Independent nonauthor review gave ACCEPT on both (CLDLITREV01; rtg-lit LOG 00267, 00268). The repository is private. Novelty is not assessed.
 - **Conditions.**
