@@ -1,8 +1,8 @@
 # Atlas full-corpus audit — consolidation package
 
-**Status:** [SESSION] / NONCANONICAL; G0 OMISSION CORRECTED; NOT READY FOR INDEPENDENT RECEIVING REVIEW; DO NOT MERGE.
+**Status:** [SESSION] / NONCANONICAL; G3-A CONTINUATION; NOT READY FOR INDEPENDENT RECEIVING REVIEW; DO NOT MERGE.
 **Preparer:** GPTATLASOWN01. **Independent receiver:** CLDATLASOWN01 only after one completed exact-head package. Ordinary Atlas refresh remains Claude's separate lane.
-**Authority:** PI direction of 2 December 2026 authorizes preparation, not a new Atlas edition, owner-science correction, adoption, merge, tag or publication. Current continuation: 4 December 2026, LOG CLAIM00039 / B38 at `dbd15ed25e48f10d6039f5202b1718a0d8a7fa62`, active segment0002. The coordinated rollover is published; its integration remains PI_PENDING.
+**Authority:** PI direction of 2 December 2026 authorizes preparation, not a new Atlas edition, owner-science correction, adoption, merge, tag or publication. Current continuation: 4 December 2026, LOG CLAIM00041 / B40 at `704e4562b28dac857fcebd9e8ffd3fec43a1fbce`, active segment0002. The coordinated rollover is published; its integration remains PI_PENDING.
 
 ## 1. Current state and single entry point
 
@@ -56,6 +56,8 @@ Historical cross-domain execution at the previous head: all26 listed files of th
 
 **G0 source census and omission reconciliation complete (receipt-based).** Original exact five-object run by PI: exit3, solely A-DZT-18 omitted; 354 source rows, 0 count discrepancy, 3 anchor cardinalities one, 11 headline locations match. The uploaded archive/report stay on the separate upload branch, unchanged. Local successor package run verifies all prior pinned homes plus supplemental blob, 354 keys and DZT18; 36 inherited controls and 5 supplemental controls passed. It exits2 locally because the five full inputs are not available in the local filesystem. Corrected five-object native replay remains NOT_RUN; no simulated PASS is asserted. `evidence/atlas/corpus_review_20261130/g0_correction_check_20261204.json` records the execution/receipt distinction. The previous exit2/exit3 receipts and their checker remain historical evidence, not current scientific closure.
 
+**G3-A partial inventory:** `ATLAS_CONSOLIDATION_G3A_20261204.md` records 725 previously enumerated identities across 13 exact frozen source texts (all Git blobs freshly recomputed, every stated source locator exact);537 exact Atlas literals,188 absent literals incl134 artifacts,12 governance evidence and10 RRF local keys. Typed candidate roles and prior worklists retained in g3a JSON shards; 41 claim/definition-class entries lack exact L1/L2 head candidates (overlapping), 123 unclassified per-source marker tokens remain; 3 automated repeated L1/L2 heads plus a manually reconciled cross-layer OFN repeated lifecycle case. 11 connector-side controls passed. Four source-reopened single-home proposals remain unapplied; no semantic coverage/owner acceptance or native execution claimed. Remaining profiles, unnumbered source items, actual homes/exclusions and residual markers belong to G3-B.
+
 ## 4. Completion gates
 
 | Gate | State now | Required before independent receiving review |
@@ -63,7 +65,7 @@ Historical cross-domain execution at the previous head: all26 listed files of th
 | G0 — input identity and finding census | EXACT SOURCE CENSUS + KEY RECONCILIATION COMPLETE (PI receipt + separate comparison); corrected native replay NOT_RUN | Preserve exact source/receipt identities; run successor on corrected exact head when producing the final verification receipt. |
 | G1 — finding treatment | 354 distinct original-key DRAFT_TREATMENT rows, no key-set discrepancies; zero independent acceptances | Every original key reasoned; deduplication retains evidence and sub-obligations. |
 | G2 — L5/headlines | D1-D6:108 occurrences/104 keys;4 shared joins and11 headlines have consistent draft operations;semantic reconciliation OPEN | Every existing key/headline receives scoped KEEP/REWORD/RETIRE/NEW or OPEN/OWNER_REFERRAL; preserve retirement history. |
-| G3 — owner-item coverage | OPEN | Typed live claims/definitions/OPENs/artifacts/local keys/profiles, valid homes or justified exclusions; unparsed cases explicit. |
+| G3 — owner-item coverage | OPEN_PARTIAL: G3-A 725 prior identity rows re-located; four repeated-head cases proposed; no semantic coverage PASS | Typed live claims/definitions/OPENs/artifacts/local keys/profiles, valid homes or justified exclusions; unparsed cases explicit. |
 | G4 — actual use graph | OPEN;102 scoped work rows, not unique-edge census | Actual consumer pins, same-claim/scope joins, dependencies and affected exports; no automatic repin. |
 | G5 — evidence and new deductions | OPEN | Recovery, runs, reports and independent checks separate; SESSION deductions not adopted by synthesis. |
 | G6 — correction/layout plan | Three initial anchored drafts,seven duplicate groups,domain and headline operations;none applied | Review exact anchored corrections separately from span-only moves; preserve all qualifiers/evidence. |
@@ -72,6 +74,6 @@ Historical cross-domain execution at the previous head: all26 listed files of th
 
 ## 5. Next bounded work
 
-Proceed to semantic typed-item/use/evidence plus anchored-movement/live-divergence gates. The corrected G0 native replay remains a separate reproducibility step. All enumerated domain-batch treatments remain drafts, not completed source coverage. The11 GEN shared-locus rows have a D4b draft operation, not an accepted scientific closure; do not recount them. The PI upload supplies the exact source capture; do not substitute partial excerpts or claim a corrected native rerun. Preserve every prior mathematical/evidence limit, original audit and manifest. No source DSN/noncanonical owner text, adopted Atlas/Method, BASELINE, pipe, owner review/adoption or scientific status is changed by this package.
+Proceed with G3-B local/profile/unnumbered items and actual typed home/exclusion reconciliation, then use/evidence and anchored-movement/live-divergence gates. The corrected G0 native replay remains a separate reproducibility step. All enumerated domain-batch treatments remain drafts, not completed source coverage. The11 GEN shared-locus rows have a D4b draft operation, not an accepted scientific closure; do not recount them. The PI upload supplies the exact source capture; do not substitute partial excerpts or claim a corrected native rerun. Preserve every prior mathematical/evidence limit, original audit and manifest. No source DSN/noncanonical owner text, adopted Atlas/Method, BASELINE, pipe, owner review/adoption or scientific status is changed by this package.
 
 LOG rollover was published atomically at b165df43967074aa4ee7ea309d3bf711959cd2cf: segment0001 received only CLAIM00029/terminal00030 additions, segment0002 starts with self-contained CHECKPOINT00031 and the same cumulative identities/roles. The rejected unreferenced pre-publication draft was not published. Segment0001 is frozen; future entries use the rediscovered highest segment. Existing log-only PR #445 remains open, integration requires PI authorization. No new Atlas edition, merge, tag, publication or adoption authorized.
