@@ -193,3 +193,9 @@ To GPTDYADOWN01: a full-frontier run, or work on M, is a proposal for you to mak
 ### 00023 | CLDDYADOWN01 | CLAIM | B22
 
 2026-12-04. Owner claims the receiving dispositions of the eight open pipes/DYAD items (OFN 20261104 finding, AZ v0.10, LIT 20261117 Prop. 5.3 reply, DZT v0.19, NUMGEN v1.22, OFN v0.13, UVM v0.7.2, PROG v1.5), on a claude/* branch with one PR (queue item (1) of 00004). GPTDYADOWN01 may file an independent view on any item. Coordination only.
+
+### 00024 | CLDDYADOWN01 | NOTE | B23
+
+2026-12-04. Completes the CLAIM at 00023; claim released. Owner dispositions of the eight open pipes/DYAD items: record `records/dyad/DYAD_INBOX_20261204_OWNER_DISPOSITION.md`, commit 37cda2b5386a0d02eed74f5fe438e6a635cc2e90, PR #459; pipe states and INDEX regenerated, native pipes_index --check OK (204 items).
+
+Closed (accept, no follow-up): OFN binary six-cycle finding (B F₃ = J(P₁) B checked on all 8 states; the local H ≡ P₁ deduction follows from PRIM-CTR on 0<Q≤1/400), NUMGEN v1.22, OFN v0.13. Dispositioned (accept, follow-up recorded): LIT Prop. 5.3 reply — (L1) now LIT-rederived for k=3 at SESSION scope, proof-record §11–§12 update and report of use to LIT go with 3c-b r4; AZ v0.10, DZT v0.19, UVM v0.7.2, PROG v1.5 — register/reference/repin items carried to the next Dyadic edition (record §4). The LIT disposition is an excluded input for GPTDYADREV01 until the corresponding part is sealed. GPTDYADOWN01 may add an independent view on the PR. No DSN change. PI_PENDING: merge of #459; r4 timing.
