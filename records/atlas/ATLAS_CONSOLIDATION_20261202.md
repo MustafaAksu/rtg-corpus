@@ -1,7 +1,7 @@
 # Atlas full-corpus audit — consolidation package
 
-**Status:** [SESSION] / NONCANONICAL; G3-A CONTINUATION; NOT READY FOR INDEPENDENT RECEIVING REVIEW; DO NOT MERGE.
-**Preparer:** GPTATLASOWN01. **Independent receiver:** CLDATLASOWN01 only after one completed exact-head package. Ordinary Atlas refresh remains Claude's separate lane.
+**Status:** [SESSION] / NONCANONICAL; G3-B1 RER CONTINUATION; NOT READY FOR INDEPENDENT RECEIVING REVIEW; DO NOT MERGE.
+**Preparers:** GPTATLASOWN01 (prior work; now INACTIVE, PI-reported chat limit); GPTATLASOWN02 (continuation, LOG HANDOFF00046). **Independent receiver:** CLDATLASOWN01 only after one completed exact-head package. Ordinary Atlas refresh remains Claude's separate lane.
 **Authority:** PI direction of 2 December 2026 authorizes preparation, not a new Atlas edition, owner-science correction, adoption, merge, tag or publication. Current continuation: 4 December 2026, LOG CLAIM00041 / B40 at `704e4562b28dac857fcebd9e8ffd3fec43a1fbce`, active segment0002. The coordinated rollover is published; its integration remains PI_PENDING.
 
 ## 1. Current state and single entry point
@@ -58,6 +58,8 @@ Historical cross-domain execution at the previous head: all26 listed files of th
 
 **G3-A partial inventory:** `ATLAS_CONSOLIDATION_G3A_20261204.md` records 725 previously enumerated identities across 13 exact frozen source texts (all Git blobs freshly recomputed, every stated source locator exact);537 exact Atlas literals,188 absent literals incl134 artifacts,12 governance evidence and10 RRF local keys. Typed candidate roles and prior worklists retained in g3a JSON shards; 41 claim/definition-class entries lack exact L1/L2 head candidates (overlapping), 123 unclassified per-source marker tokens remain; 3 automated repeated L1/L2 heads plus a manually reconciled cross-layer OFN repeated lifecycle case. 11 connector-side controls passed. Four source-reopened single-home proposals remain unapplied; no semantic coverage/owner acceptance or native execution claimed. Remaining profiles, unnumbered source items, actual homes/exclusions and residual markers belong to G3-B.
 
+**G3-B1 RER profile:** `ATLAS_CONSOLIDATION_G3B_RER_20261204.md` records all20 supplementary local keys with exactly one Atlas head each, source adoption partition18+2,16 original key navigation locators and four guard homes. This is bounded typed-home preparation, not archived v0.1 machine replay or semantic coverage PASS. All treatments remain unapplied; original354 unchanged. G7-A preflight LOG00045 verifies20/20 frozen/live blobs at observed main, with ancillary semantic impact still OPEN.
+
 ## 4. Completion gates
 
 | Gate | State now | Required before independent receiving review |
@@ -65,7 +67,7 @@ Historical cross-domain execution at the previous head: all26 listed files of th
 | G0 — input identity and finding census | EXACT SOURCE CENSUS + KEY RECONCILIATION COMPLETE (PI receipt + separate comparison); corrected native replay NOT_RUN | Preserve exact source/receipt identities; run successor on corrected exact head when producing the final verification receipt. |
 | G1 — finding treatment | 354 distinct original-key DRAFT_TREATMENT rows, no key-set discrepancies; zero independent acceptances | Every original key reasoned; deduplication retains evidence and sub-obligations. |
 | G2 — L5/headlines | D1-D6:108 occurrences/104 keys;4 shared joins and11 headlines have consistent draft operations;semantic reconciliation OPEN | Every existing key/headline receives scoped KEEP/REWORD/RETIRE/NEW or OPEN/OWNER_REFERRAL; preserve retirement history. |
-| G3 — owner-item coverage | OPEN_PARTIAL: G3-A 725 prior identity rows re-located; four repeated-head cases proposed; no semantic coverage PASS | Typed live claims/definitions/OPENs/artifacts/local keys/profiles, valid homes or justified exclusions; unparsed cases explicit. |
+| G3 — owner-item coverage | OPEN_PARTIAL: G3-A 725 prior identity rows re-located; four repeated-head cases proposed; G3-B1 RER profile 20+16+4 navigation/contract/guard locators; no semantic coverage PASS | Typed live claims/definitions/OPENs/artifacts/local keys/profiles, valid homes or justified exclusions; unparsed cases explicit. |
 | G4 — actual use graph | OPEN;102 scoped work rows, not unique-edge census | Actual consumer pins, same-claim/scope joins, dependencies and affected exports; no automatic repin. |
 | G5 — evidence and new deductions | OPEN | Recovery, runs, reports and independent checks separate; SESSION deductions not adopted by synthesis. |
 | G6 — correction/layout plan | Three initial anchored drafts,seven duplicate groups,domain and headline operations;none applied | Review exact anchored corrections separately from span-only moves; preserve all qualifiers/evidence. |
