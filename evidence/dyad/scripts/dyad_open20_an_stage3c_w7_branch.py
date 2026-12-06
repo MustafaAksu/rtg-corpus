@@ -46,7 +46,7 @@ def main():
 
 
     # ---- INJ: sup |b0' - 1| on a cover of S1 ----------------------------------------------------------------------------
-    TB = L.Tube(K, TAU, 1)
+    TB = L.Tube(K, TAU, 1, fixed_walls=True)
     X0 = L._assert_up(float((arb(RHO0) / arb(abs(K.c).lower()) * (1 + arb('1e-9'))).upper()), arb(RHO0) / arb(abs(K.c).lower()))
     Linner = L._fup(L._up(eng.b0p(acb(0), X0) - 1))            # checked float upper bounds: the gate compares them with 1
     GI = L.LogPolarGrid(K, repr(RHO0), repr(S_RAD), repr(S_LO), repr(S_HI), H0)   # r4 (B4): exact ideal cells

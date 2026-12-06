@@ -54,7 +54,7 @@ def main():
                            and all(m['theta'] < 1 for m in rep['remainder_constants']))
     TAU = L.tau_coefficients()
     j = o.side
-    TB = L.Tube(K, TAU, j, q=0 if o.control == 'QZERO' else 9)
+    TB = L.Tube(K, TAU, j, q=0 if o.control == 'QZERO' else 9, fixed_walls=True)
     if o.control == 'CORE':
         TB.core = (arb('0.44'), TB.core[1], TB.core[2])
     sigma = '0.5' if o.control == 'SIGMA' else SIGMA

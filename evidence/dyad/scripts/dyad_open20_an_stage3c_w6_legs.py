@@ -70,7 +70,7 @@ def main():
     xs = acb('0.4') * (acb(0, 1) * arb.pi() / 6).exp() / K.c
     res = {}
     for j, name, fn in ((0, 'LEGF_leg_F', L.leg_F), (1, 'LEGG_leg_G', L.leg_G)):
-        TB = L.Tube(K, TAU, j)
+        TB = L.Tube(K, TAU, j, fixed_walls=not model)       # r4 (B2): the model of design P11 has its own walls
         try:
             srcs = []                                           # r4 (B3): first source discs of leg G
             D0, hist, X, D = (fn(eng, TB, xs, n, ROUNDS, full_fibre=bool(o.full_fibre), src_log=srcs) if j == 1

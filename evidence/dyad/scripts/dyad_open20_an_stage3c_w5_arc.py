@@ -47,7 +47,7 @@ def main():
     K = L.Consts()
     ctx.prec = 160
     TAU = L.tau_coefficients()
-    TB = [L.Tube(K, TAU, 0), L.Tube(K, TAU, 1)]
+    TB = [L.Tube(K, TAU, 0, fixed_walls=True), L.Tube(K, TAU, 1, fixed_walls=True)]
     if o.control == 'CORE':
         TB[0].core = (TB[0].core[0], TB[0].core[1], arb('0.16'))
     if o.control == 'LOGBRANCH':

@@ -65,7 +65,7 @@ def main():
     sigma = '0.5' if o.control == 'SIGMA' else SIGMA
     core_hi0 = '0.10' if o.control == 'CORE' else '0.20'
     for j, name in ((0, 'Z1F_zone1_side_F'), (1, 'Z1G_zone1_side_G')):
-        TB = L.Tube(K, TAU, j)
+        TB = L.Tube(K, TAU, j, fixed_walls=True)
         if j == 0:
             TB.core = (TB.core[0], TB.core[1], arb(core_hi0))
         z = L.zone1_check(K, SER, MC, TB, xi0, sigma, kappa=KAPPA)

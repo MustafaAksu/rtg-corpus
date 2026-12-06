@@ -1,0 +1,75 @@
+{
+ "gates": {
+  "B1_canonical_seam_pin": true,
+  "B2_fixed_walls": true,
+  "B3_first_source_in_S1": true,
+  "B4_exact_ideal_cells": true
+ },
+ "info": {
+  "B1_canonical_seam_pin": {
+   "w3_zone2_F.json": {
+    "reference": true,
+    "production_status": true,
+    "tampered_refused": true
+   },
+   "w3_zone2_G.json": {
+    "reference": true,
+    "production_status": true,
+    "tampered_refused": true
+   }
+  },
+  "B2_fixed_walls": {
+   "accept_0": true,
+   "accept_1": true,
+   "refuse_0": true,
+   "refuse_1": true
+  },
+  "B3_first_source_in_S1": {
+   "positive": true,
+   "negative_refused": true,
+   "first_sources": [
+    {
+     "step": 1,
+     "ok": true,
+     "margins": [
+      0.07839406447485085,
+      0.15425574642606077,
+      0.3094799621030688
+     ]
+    },
+    {
+     "step": 2,
+     "ok": true,
+     "margins": [
+      0.09433923594653602,
+      0.17280285412445662,
+      0.2947561701294034
+     ]
+    },
+    {
+     "step": 3,
+     "ok": true,
+     "margins": [
+      0.10822300499305125,
+      0.18649378724396226,
+      0.2817613193765282
+     ]
+    }
+   ]
+  },
+  "B4_exact_ideal_cells": {
+   "witness_gap_positive": true,
+   "witness_located": true,
+   "shared_endpoint": true,
+   "discs_contain_ideal_cells": true,
+   "cut_radius_refused": true,
+   "children_tile_parent": true,
+   "witness_radial_index": 3,
+   "witness_gap": "14154884325943/230584300921369395200000000000"
+  }
+ },
+ "all_pass": true,
+ "control": null,
+ "status": "3c-b r4 regression check; development; not a certificate",
+ "script": "dyad_open20_an_stage3c_r4_regressions.py"
+}

@@ -132,6 +132,9 @@ def job_table():
     neg('legs_ZEROJUMP', W6, A + ['--control', 'ZEROJUMP'], 'legs_control_ZEROJUMP', REF4 + '/w6_control_ZEROJUMP.json')
     # r4: regressions of the review findings B1-B4 (positive process; its negative cases are internal)
     pos('r4_regressions', REG4, [], 'r4_regressions', REF4 + '/r4_regressions.json')
+    for j in T:                                          # r4 references are named by the output stem
+        if j['ref'].startswith(REF4 + '/'):
+            j['ref'] = REF4 + '/' + j['stem'] + '.json'
     known = {j['name'] for j in T}
     assert all(d in known for j in T for d in j['deps'])
     names = [j['name'] for j in T]

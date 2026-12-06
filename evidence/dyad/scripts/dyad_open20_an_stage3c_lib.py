@@ -768,8 +768,10 @@ def inverse_step(SER, TAU, MC, xcp, rp, Rp):
 # conditions give (first >= 1, second >= c_j).
 # r4 (finding B2).  The walls c_0, c_1 are fixed exact dyadic numbers (proof record \u00a71; PI decision 17 Nov 2026,
 # owner finding O-1): c_j = m_j * 2^e_j, defined as the upper endpoint of TB.cw in the engine profile.  Tube asserts
-# at construction that the upper endpoint computed in this run is exactly that number, so the definition does not
-# rest on the environment.  A different value stops the run (fail-closed).
+# at construction (fixed_walls=True, set by the engine scripts W3-W7, which run in the engine profile) that the upper
+# endpoint computed in this run is exactly that number, so the definition does not rest on the environment.  A
+# different value stops the run (fail-closed).  The seed check (200 bits) and the wall-constants check build Tube at
+# other precisions on purpose and do not assert.
 FIXED_WALLS = {0: (1086324957910094173414457875632740785514726345335, -158),
                1: (389963341406742017386679541510573444277057039337, -156)}
 
@@ -796,7 +798,7 @@ class Tube:
         second(x) = Re(rot tau),  rot = e^{i theta0} (j = 0), -e^{-i theta0} (j = 1);   wedge condition: second > c_j
         R(x) = eps |xi^alpha| first^(-q1/3) second^(-q2/3),  eps fixed by R(xi*) = rstar
     with theta0 = pi/2 - pi/8, s_j = Re tau* -+ 0.25, c_j = second(xi*) - 0.15, xi* = 0.40 e^{i pi/6}."""
-    def __init__(self, K, TAU, j, rstar='0.002', q=9):
+    def __init__(self, K, TAU, j, rstar='0.002', q=9, fixed_walls=False):
         self.j, self.K, self.TAU, self.q3 = j, K, TAU, q // 3
         assert q % 3 == 0
         th0 = arb.pi() / 2 - arb.pi() / 8
@@ -806,7 +808,8 @@ class Tube:
         ts = self.tau(xs)
         self.s = ts.real - self.sgn * arb('0.25')
         self.cw = (self.rot * ts).real - arb('0.15')
-        _check_wall(j, self.cw)
+        if fixed_walls:                                      # r4 (B2): set by the engine scripts W3-W7 (engine profile, 160 bits)
+            _check_wall(j, self.cw)
         self.eps = arb(rstar) / (self.xi_alpha(xs) * arb('1.25') ** (-self.q3) * (self.cw + arb('0.15')) ** (-self.q3))
         # chart sector and guard core (in xi): radius limits and argument limits in units of pi
         self.chart_s = ('0.60', '-0.20', '0.30') if j == 0 else ('0.60', '0.03', '0.50')   # r4 (B4): exact decimals

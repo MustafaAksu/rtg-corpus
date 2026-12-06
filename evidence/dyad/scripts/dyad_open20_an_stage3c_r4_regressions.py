@@ -48,7 +48,7 @@ def b2():
     TAU = L.tau_coefficients()
     ok = {}
     for j in (0, 1):
-        L.Tube(K, TAU, j)
+        L.Tube(K, TAU, j, fixed_walls=True)
         ok['accept_%d' % j] = True
     saved = dict(L.FIXED_WALLS)
     try:
@@ -56,7 +56,7 @@ def b2():
             m, e = saved[j]
             L.FIXED_WALLS[j] = (m + 2, e)
             try:
-                L.Tube(K, TAU, j); ok['refuse_%d' % j] = False
+                L.Tube(K, TAU, j, fixed_walls=True); ok['refuse_%d' % j] = False
             except AssertionError:
                 ok['refuse_%d' % j] = True
             L.FIXED_WALLS[j] = (m, e)
