@@ -1376,12 +1376,46 @@ def leg_F(eng, TB, xs, n, rounds):
     return D[0], hist, X, D
 
 
-def leg_G(eng, TB, xs, n, rounds, inner=1, full_fibre=False):
+def eng_K(eng, TB):
+    return TB.K
+
+
+# r4 (finding B3).  The convex sector S1 of W7 INJ, in xi = c x: |xi| <= 0.47, 0.03 pi <= arg xi <= 0.50 pi.  b0 is
+# injective on S1 (W7 INJ).  Shared by W7 and leg_G.
+INJ_SECTOR = (0.47, 0.03, 0.50)
+
+
+def source_in_inj_sector(K, xc, r, sector=None):
+    """r4 (B3).  Whether the whole closed square xc + [-r, r]^2 (in x), mapped by xi = K.c x, lies in S1.  Returns
+    (ok, margins) with margins = (0.47 - sup|xi|, inf arg/pi - 0.03, 0.50 - sup arg/pi) as lower bounds (floats
+    rounded down); ok is True only if all three are positive, decided in ball arithmetic."""
+    rad, lo, hi = sector or INJ_SECTOR
+    xi = K.c * (xc + _disc0(r))
+    m = abs(xi); a = xi.arg() / arb.pi()
+    d = (arb(rad) - m, a - arb(lo), arb(hi) - a)
+    ok = all(v > 0 for v in d)
+    return bool(ok), tuple(_fdown(v) for v in d)
+
+
+def _fdown(v):
+    """A float f <= v of either sign (verified in ball arithmetic); for reporting margins."""
+    import math
+    f = math.nextafter(float(arb(v).lower()), -math.inf)
+    if not arb(f) <= arb(v):
+        raise ArithmeticError('float lower bound not verified')
+    return f
+
+
+def leg_G(eng, TB, xs, n, rounds, inner=1, full_fibre=False, src_log=None):
     """Enclosure of d1* (leg G).  Returns (D_0 = (centre, radius), history of the radius, X, D).
     full_fibre=True: in the first round the local inverse lemma is called for the whole a-priori fibre over X_k, not
     only for the current disc D_k.  The proof record (inverse branch, leg) needs this form: the target set then
     contains the point of the reference curve at which the local inverse is identified with the branch G.  The
-    default keeps the behaviour of the W6 development run."""
+    default keeps the behaviour of the W6 development run.
+    r4 (B3): for the map, the source disc returned by the FIRST local inverse at each step (before any tightening, and
+    before the a-priori tube bound is applied to it) must lie in S1, so that the local inverse is the branch G
+    (proof record s4.3).  Otherwise AssertionError (fail-closed); later tightening cannot hide it.  The margins of
+    every first source disc are appended to src_log when it is given."""
     X = [(_mid(xs), _radc(xs))] + [None] * n
     D = [_apriori(TB, X[0])] + [None] * n; Q = [None] * (n + 1)
     hist = []
@@ -1390,6 +1424,12 @@ def leg_G(eng, TB, xs, n, rounds, inner=1, full_fibre=False):
             if X[k + 1] is None:
                 Rp = _ds(D[k]).max(_apriori(TB, X[k])[1]) if full_fibre else _ds(D[k])
                 c, r, rho = eng.inv0(X[k][0], _fup(X[k][1]), _fup(Rp) if full_fibre else float(Rp.upper()))
+                if isinstance(eng, MapEngine):
+                    ok, mg = source_in_inj_sector(eng_K(eng, TB), c, arb(r))
+                    if src_log is not None:
+                        src_log.append(dict(step=k + 1, ok=ok, margins=mg))
+                    if not ok:
+                        raise AssertionError('B3: source disc of the first local inverse at step %d not in S1' % (k + 1))
                 X[k + 1] = (c, arb(r)); D[k + 1] = _tighter((acb(0), arb(rho)), _apriori(TB, X[k + 1]))
             for _ in range(inner):
                 q, qc = _leg_data(eng, X[k + 1], D[k + 1])

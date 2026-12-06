@@ -9,6 +9,9 @@ DEVELOPMENT CHECK.  Not a certificate.  Each case reproduces the failure a findi
       replaced by the 3c-b run status; it changes when any other field changes (negative).
   B2  The walls c_j are fixed dyadic numbers (proof record s1).  Checks: Tube accepts the engine's walls; a recorded
       wall off by one unit in the last place is refused (negative).
+  B3  leg_G identified the local inverse with G only through its final, tightened discs.  Checks: on the first three
+      steps of leg G (full fibre) every first source disc lies in S1, and the margins are recorded; with S1 cut to
+      |xi| <= 0.30 the leg stops at the first step with AssertionError, before any tightening (negative).
 
 Usage: python3 -I -B dyad_open20_an_stage3c_r4_regressions.py --out OUT.json        (exit 0 iff every case passes)
 """
@@ -57,10 +60,28 @@ def b2():
     return all(ok.values()), ok
 
 
+def b3():
+    from flint import acb, arb
+    K, a, SER, MC, rep = L.build_engine()
+    TAU = L.tau_coefficients(); eng = L.MapEngine(SER, TAU, MC); TB = L.Tube(K, TAU, 1)
+    xs = acb('0.4') * (acb(0, 1) * arb.pi() / 6).exp() / K.c
+    src = []
+    L.leg_G(eng, TB, xs, 3, 1, full_fibre=True, src_log=src)
+    ok = dict(positive=len(src) == 3 and all(s['ok'] for s in src))
+    saved = L.INJ_SECTOR; L.INJ_SECTOR = (0.30,) + saved[1:]; neg = []
+    try:
+        L.leg_G(eng, TB, xs, 3, 1, full_fibre=True, src_log=neg); ok['negative_refused'] = False
+    except AssertionError:
+        ok['negative_refused'] = len(neg) == 1 and not neg[0]['ok']
+    finally:
+        L.INJ_SECTOR = saved
+    return all(ok.values()), dict(ok, first_sources=src)
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--out', required=True); o = ap.parse_args()
     g, info = {}, {}
-    for name, f in (('B1_canonical_seam_pin', b1), ('B2_fixed_walls', b2)):
+    for name, f in (('B1_canonical_seam_pin', b1), ('B2_fixed_walls', b2), ('B3_first_source_in_S1', b3)):
         g[name], info[name] = f()
     ok = all(g.values())
     json.dump({'gates': g, 'info': info, 'all_pass': ok, 'control': None,

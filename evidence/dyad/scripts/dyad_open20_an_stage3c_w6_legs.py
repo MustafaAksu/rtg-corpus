@@ -72,7 +72,9 @@ def main():
     for j, name, fn in ((0, 'LEGF_leg_F', L.leg_F), (1, 'LEGG_leg_G', L.leg_G)):
         TB = L.Tube(K, TAU, j)
         try:
-            D0, hist, X, D = fn(eng, TB, xs, n, ROUNDS, full_fibre=True) if (j == 1 and o.full_fibre) else fn(eng, TB, xs, n, ROUNDS)
+            srcs = []                                           # r4 (B3): first source discs of leg G
+            D0, hist, X, D = (fn(eng, TB, xs, n, ROUNDS, full_fibre=bool(o.full_fibre), src_log=srcs) if j == 1
+                              else fn(eng, TB, xs, n, ROUNDS))
         except (ArithmeticError, AssertionError) as e:
             g[name] = False; info[name] = dict(error=str(e) or type(e).__name__)
             continue
@@ -91,6 +93,10 @@ def main():
             worst = max(float((L._up(eng.dref(x + L._disc0(r))) / L.R_upper(TB, x + L._disc0(r))).upper()) for x, r in X)
             row['model_curve_over_tube_radius_max'] = float('%.4g' % worst)
             row['known_value'] = [dr.real.mid().str(30, radius=False), dr.imag.mid().str(30, radius=False)]
+        if j == 1 and not model:
+            row['first_source_discs_in_S1'] = dict(steps=len(srcs), all_in=all(s['ok'] for s in srcs),
+                                                   min_margins=[min(s['margins'][i] for s in srcs) for i in range(3)] if srcs else None)
+            incore = incore and bool(srcs) and all(s['ok'] for s in srcs)
         g[name] = bool(incore and (not model or (row['contains_the_known_value'] and worst <= 1)))
         info[name] = row; res[j] = D0
     sep = False

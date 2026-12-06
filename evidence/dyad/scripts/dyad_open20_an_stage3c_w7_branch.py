@@ -25,7 +25,7 @@ import dyad_open20_an_stage3c_lib as L
 
 STAGE2_SHA = '6ca8c663061ce2fa9e062938a1e6046c932da4cbddccc6e3e2c3de4df68c477e'
 H0, MAXDEPTH, SIGMA, KAPPA, RMAX, XENG, RHO0 = 0.02, 5, '0.05', '0.15', 0.60, 1.03, 0.05    # the cover of W3
-S_RAD, S_LO, S_HI = 0.47, 0.03, 0.50
+S_RAD, S_LO, S_HI = L.INJ_SECTOR                                 # r4: shared with leg_G (finding B3)
 
 
 def main():
