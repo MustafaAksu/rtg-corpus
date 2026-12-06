@@ -23,7 +23,7 @@ W2a (further down): first-order jets in d, the order-zero series, Cauchy constan
 W2b (last part): second-order jets, the remainder in d (d_remainder_constants), the step on a tube piece (tube_step),
 and the local inverse lemma (inverse_conditions, inverse_step).
 """
-import os, sys
+import os, sys, json
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fractions import Fraction as Fr
@@ -45,6 +45,19 @@ def run_status(dev):
 def run_tail(dev):
     """The same for the last printed line."""
     return '| stage 3c-b run; see the ledger of the run' if os.environ.get(RUN_ENV) == '1' else dev
+
+
+def canonical_digest(d):
+    """r4 (finding B1).  SHA-256 of an output object without its 'status' field, serialized with sorted keys and no
+    whitespace.  run_status makes 'status' differ between a development run and a 3c-b run; every other field of the
+    engine outputs is deterministic.  A consumer that pins another script's output (W4 SEAM pins W3) compares this
+    digest, so the pin holds in both kinds of run, while any change of content still breaks it."""
+    import hashlib
+    if not isinstance(d, dict):
+        raise TypeError('output must be a JSON object')
+    body = {k: v for k, v in d.items() if k != 'status'}
+    return hashlib.sha256(json.dumps(body, sort_keys=True, separators=(',', ':'), ensure_ascii=True,
+                                     allow_nan=False).encode('ascii')).hexdigest()
 
 
 class Consts:
@@ -753,6 +766,29 @@ def inverse_step(SER, TAU, MC, xcp, rp, Rp):
 # a wall of D_j is not cut.  Every inequality is verified for all points of the piece that satisfy the two wedge
 # conditions; the functionals enter through their enclosures on the piece and through the lower bounds that the
 # conditions give (first >= 1, second >= c_j).
+# r4 (finding B2).  The walls c_0, c_1 are fixed exact dyadic numbers (proof record \u00a71; PI decision 17 Nov 2026,
+# owner finding O-1): c_j = m_j * 2^e_j, defined as the upper endpoint of TB.cw in the engine profile.  Tube asserts
+# at construction that the upper endpoint computed in this run is exactly that number, so the definition does not
+# rest on the environment.  A different value stops the run (fail-closed).
+FIXED_WALLS = {0: (1086324957910094173414457875632740785514726345335, -158),
+               1: (389963341406742017386679541510573444277057039337, -156)}
+
+
+def _norm_dyadic(m, e):
+    if m == 0:
+        return 0, 0
+    while m % 2 == 0:
+        m //= 2; e += 1
+    return m, e
+
+
+def _check_wall(j, cw):
+    m, e = cw.upper().man_exp()
+    got = _norm_dyadic(int(m), int(e)); want = _norm_dyadic(*FIXED_WALLS[j])
+    if got != want:
+        raise AssertionError('fixed wall c_%d: TB.cw.upper() = %d*2^%d, recorded %d*2^%d' % ((j,) + got + want))
+
+
 class Tube:
     """Design objects for j = 0 (F on D0) or j = 1 (G on D1), as balls.
         tau(x) = A3 x^-3 + A2 x^-2 + A1 x^-1 + kappa log x          (principal log; x = xi / c)
@@ -770,6 +806,7 @@ class Tube:
         ts = self.tau(xs)
         self.s = ts.real - self.sgn * arb('0.25')
         self.cw = (self.rot * ts).real - arb('0.15')
+        _check_wall(j, self.cw)
         self.eps = arb(rstar) / (self.xi_alpha(xs) * arb('1.25') ** (-self.q3) * (self.cw + arb('0.15')) ** (-self.q3))
         # chart sector and guard core (in xi): radius limits and argument limits in units of pi
         self.chart = (arb('0.60'), arb('-0.20'), arb('0.30')) if j == 0 else (arb('0.60'), arb('0.03'), arb('0.50'))

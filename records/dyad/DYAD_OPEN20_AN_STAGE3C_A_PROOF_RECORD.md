@@ -177,7 +177,7 @@ With these, (B) for F follows from w(1 − wt) − λ − e₁/P_lo − ν₁ > 
 
 The four points of review `5871277385`:
 1. *Exact start.* The first disc is centred at the midpoint of the ball of x*; x* lies in it. The check of segment 0 is res + (t₁ − t₀) < rm with t₀ the float nearest to t* and res computed against w(t₀). The step factor 0.8 leaves 0.2rm; |w(t*) − w(t₀)| = |t* − t₀| ≤ 10⁻¹⁵. So w(t*) is in the disc of Lemma 8.1 and its unique preimage in B₀ is x*.
-2. *Tail for every t ≥ t_M.* The three sup bounds e₀, e₁, e₂ are sums of terms that increase with |x| on (0, 1). |x₀(w)| = (|A₃|/|w|)^{1/3} ≤ X_M when |w| ≥ |A₃|/X_M³, which holds for t ≥ t_M since |w| ≥ t. Branch: w(t) = Re τ* − it with Re τ* < 0 and t > 0 stays in the open third quadrant, so its principal logarithm is continuous in t; x₀(w(t)) is continuous, with arg ξ₀ → π/6.
+2. *Tail for every t ≥ t_M.* The three sup bounds e₀, e₁, e₂ are sums of terms that increase with |x| on (0, 1). |x₀(w)| = (|A₃|/|w|)^{1/3} ≤ X_M when |w| ≥ |A₃|/X_M³, which holds for t ≥ t_M: |w(t)|² = (Re τ*)² + t², and the implemented threshold is t_M = √(w_min² − (Re τ*)²) with w_min = |A₃|/X_M³ (rounded up), so t ≥ t_M gives |w| ≥ w_min. (r4, finding C1: the r3 text argued from |w| ≥ t, which does not give the implemented square-root threshold.) Branch: w(t) = Re τ* − it with Re τ* < 0 and t > 0 stays in the open third quadrant, so its principal logarithm is continuous in t; x₀(w(t)) is continuous. Since τ(ξ/c) = A₃c³ξ⁻³ + O(ξ⁻²) + O(log ξ) and τ = Re τ* − it, tξ(t)³ → iA₃c³, so arg ξ₀ → π/6 + arg(L)/3 with L = 3A₃c³. With the fixed decimal coefficients L is not real, so the limit is not exactly π/6 (r4, C1). The exact limit is not used: §13 needs only a continuous arc to 0 in D₀ ∩ D₁.
 3. *One branch.* Within a segment the solution is (τ|B_k)⁻¹(w(t)), analytic in t. At a common endpoint the solutions of B_k and B_{k+1} are the same point (checked). In the tail, for t′ near t the solution lies within ε′|x₀(t′)| of x₀(t′), ε′ < ε, hence in the disc at t, where τ is injective: the tail solution is locally (τ|disc)⁻¹(w), analytic. At t_K the chain solution lies in the tail disc (LINK), so it is the tail solution. The arc is the chain on [t*, t_K] and the tail on [t_K, ∞).
 4. *Rounding.* §10. The 173 inequalities are evaluated in ball arithmetic from exact float inputs; a second run reproduces them bit for bit.
 
@@ -272,7 +272,7 @@ First written by the co-owner in the same file; this is the design's §5 step 6 
 
 **Hypotheses.**
 - (i) The tube lemma holds on D₀ for F and on D₁ for G with the seeds of §12; φ₀, φ₁ are the resulting analytic graphs, and φ_j = u_j on D_j(H₁).
-- (ii) The arc γ(t), τ(γ(t)) = Re τ* − it, t ≥ t*, lies in D₀ ∩ D₁, tends to 0 with arg γ(t) → π/6, and has a connected open neighbourhood U ⊂ D₀ ∩ D₁ (§8).
+- (ii) The arc γ(t), τ(γ(t)) = Re τ* − it, t ≥ t*, lies in D₀ ∩ D₁, tends to 0 (with arg γ(t) → π/6 + arg(L)/3, L = 3A₃c³, by §8 step 2; the value of the limit is not used; r4, C1), and has a connected open neighbourhood U ⊂ D₀ ∩ D₁ (§8).
 - (iii) The values of the two graphs at ξ* lie in two disjoint certified discs of the same lifted coordinate d (§9).
 - (iv) (L3) Theorem 4.2(3) of the article as read, with LIT's conditions C1 and C2: on Δ_j(δ), δ ≤ δ₀, a holomorphic graph in the class \|u\| ≤ \|ξ\|, \|u′\| ≤ 1 that is invariant under F (j = 0), under F⁻¹ in the chart of D5 (j = 1), is u_j.
 

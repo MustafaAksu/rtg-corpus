@@ -14,7 +14,7 @@ Gates (exit 0 iff all pass):
   ENG    engine: structural zeros consistent, tails below 1e-6, theta < 1 on the remainder circle.
   Z1F    side F: preconditions and every margin of zone1_check positive.
   Z1G    side G: the same, with the three margins of the local inverse lemma.
-  SEAM   the two zone-II outputs of W3 are present with the recorded hashes, pass Z2, and start at rho0 <= xi0:
+  SEAM   the two zone-II outputs of W3 are present with the recorded canonical digests (lib canonical_digest; r4, B1), pass Z2, and start at rho0 <= xi0:
          zones I and II together cover 0 < |xi| <= 0.60 of each chart sector.
   SND    semantics, by an independent evaluation (mpmath, 110 digits; the full map and its numerical inverse from the
          stage-3b sampling module; own formulas): on a grid of |xi| in {xi0, 0.03, 0.01, 0.003} x 41 arguments across
@@ -39,7 +39,9 @@ import dyad_open20_an_stage3c_lib as L
 import dyad_open20_an_stage3b_tube_sampling as T
 
 STAGE2_SHA = '6ca8c663061ce2fa9e062938a1e6046c932da4cbddccc6e3e2c3de4df68c477e'
-W3_SHA = {'w3_zone2_F.json': 'bbfac730ec743056b6e2d36c1f60bdd7e2cd3e7d36440bb891eff7cddda029f3', 'w3_zone2_G.json': 'e8874133be8500f902d71c72b2fdcbe83fc2296da0030b8e1376624fd5f4cba0'}
+# r4 (finding B1): W3 is pinned by L.canonical_digest (the output without its 'status' field), equal in a development
+# run and in a 3c-b run.  The r3 pin compared raw file hashes, which differ between the two kinds of run.
+W3_CANON = {'w3_zone2_F.json': '2445344e656517c1e8b9a6778f34a1c81ea787c47411a650f46693c346b55761', 'w3_zone2_G.json': 'a3b5be6a582a29eec170c15c22033ebb411d1c1ae04e12089cf493efb494583a'}
 XI0, SIGMA, KAPPA = '0.05', '0.05', '0.15'
 MARGINS = ('guard_low', 'guard_high', 'A1_first', 'A1_second', 'A2', 'B')
 MARGINS_INV = ('inv_disc', 'inv_i', 'inv_ii')
@@ -73,11 +75,11 @@ def main():
 
     # ---- SEAM ---------------------------------------------------------------------------------------------------------
     seam = True; rows = {}
-    for fn, sha in W3_SHA.items():
+    for fn, sha in W3_CANON.items():
         p = os.path.join(o.w3dir, fn)
         try:
             rw = open(p, 'rb').read(); d = json.loads(rw.decode('utf-8'))
-            okf = (hashlib.sha256(rw).hexdigest() == sha and d['all_pass'] is True and d['control'] is None
+            okf = (L.canonical_digest(d) == sha and d['all_pass'] is True and d['control'] is None
                    and d['gates']['Z2_every_piece_out_or_pass'] is True and d['info']['Z2']['rho0'] <= float(xi0)
                    and d['info']['Z2']['rmax'] == 0.60)
             rows[fn] = dict(rho0=d['info']['Z2']['rho0'], rmax=d['info']['Z2']['rmax'], ok=bool(okf))
