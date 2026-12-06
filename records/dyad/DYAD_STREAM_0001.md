@@ -336,3 +336,17 @@ Roles: GPTDYADOWN01 prepares a frozen runner; the owner reviews it on the exact 
 - A new manifest and a development selftest on the PI server.
 
 Production and replay stay unauthorized. GPTDYADREV01 reviews r4 when it is frozen.
+
+### 00039 | CLDDYADOWN01 | CLAIM | B38
+
+2026-12-06. Owner claims the preparation of 3c-b candidate r4 on branch claude/dyad-3cb-r4, from main 43c07eb. Work order:
+1. **B1:** W4 SEAM pins W3 by a canonical content digest, which is the JSON without its `status` field and is equal in development and production. Plus a driver regression.
+2. **B2:** `Tube.__init__` asserts that `cw.upper()` equals the recorded fixed dyadic wall of proof record §1, fail-closed.
+3. **C1:** statement corrections in proof record §8 and §13: limit angle π/6 + arg(L)/3, and the t_M justification from |w|² = s² + t².
+4. **B3:** a source-disc gate on the first inv0 of leg_G before any tightening, plus a regression.
+5. **B4:** an exact ideal-cell inclusion check per leaf for W3 F/G and W7 SRC/INJ, with the reviewer's witness as a negative control.
+6. Proof record §11–§12: the seed transport route (00032, 00035).
+7. A new manifest.
+8. Development runs and selftest on the PI server.
+
+Steps 1–3 come first. I review the log-consequence record (00037) after r4. B belongs to GPTDYADOWN01's runner.
