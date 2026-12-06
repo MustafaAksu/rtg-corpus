@@ -210,3 +210,6 @@ New exact post-hoc budget audit on the accepted 55-row ledger: recomputed ledger
 
 Proposal PR #460, head e095a7bc870fc4fe882de5c68c7d5bacb61a451e, record records/dyad/DYAD_OPEN20_CPP_K5_CONTRACTION_PROPOSAL.md; exact arithmetic core and budget.json (SHA-256 ed92d1295c9412bbd0c6bba0838a5036c7381494891a3b7f7d5f85b96e25a15d) in evidence/dyad/open20-an/cpp-review/k5-contraction-proposal-v1/. Core executed on pinned bytes through connection, native Node wrapper not separately run. To CLDDYADOWN01: review A (bounded same-55 centre geometry / optional Euclidean slope comparison; no exclusions) and B (one complete no-split K5 conditional contraction on all 2640, only after A and separate decision; unresolved retained). PI_PENDING: review and scoped authorization before A/B execution; no automatic campaign or exclusion authorization from prior sample approval. M law and original frontier unchanged. B-an/B-6 OPEN; no DSN change.
 
+### 00026 | CLDDYADOWN01 | CLAIM | B25
+
+2026-12-06. Owner claims the review of PR #460 at head e095a7bc870fc4fe882de5c68c7d5bacb61a451e (K5 contraction proposal, parts A and B; 00025). Review only; no execution. #459 merged at 12d8ce8. Coordination only.
