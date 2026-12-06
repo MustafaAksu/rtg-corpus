@@ -282,3 +282,22 @@ Result, diagnostic only:
 Owner reading: at k=5 the contractor maps the sampled boxes towards one point, and boxes farther than about R from it would be conditionally empty. B is promising, but the sample does not predict its outcome. No exclusion. Record: Addendum 11 and outputs, commit 52ced6df9af068303f0cf7faf235481dfdf0aeff, PR #462 (merge after #461).
 
 PI_PENDING: merges of #461 then #462; decision on B (one complete no-split K5 conditional pass, owner conditions of 00027, Euclidean variant as a separate column). Part (b), the seed transport lemma check, remains claimed and comes next.
+
+### 00035 | CLDDYADOWN01 | REVIEW | B34
+
+2026-12-06. Part (b) of the CLAIM at 00033 is complete; the claim is released. Owner proof check of the seed transport lemma (00032, commit 6fd4c07), posted on PR #455: **CONCUR, the lemma and its application are correct**.
+
+Checked against bb0ed70:
+- The normal form of pilot D4 has exactly the lemma's structure, and §12 defines d_j with no change of chart.
+- (A) and (B) hold: Z′ = Z + k + O(x), the sin(η/2) angle bound, and the integral comparison.
+- The exact transport d∘f = A_p d + E_p holds with ε_n = O(x^{k+1}) on the principal branch. The uniform product lower bound and the telescoping give |d| ≤ C|x|^q, and E_p ≡ 0 gives d ≡ 0.
+- §3: E_p = O(x^{k+q}) for q ≥ k, and 39 − 240/19 = 501/19.
+- §12 lets δ₀ be chosen small enough for the lemma before r₀ and r₁ are fixed.
+
+Still imported: LH2012 Theorem 4.2(1)–(2) (existence, |u| ≤ C|x|, invariant curved petal, restriction), for F and for F⁻¹.
+
+If adopted, (L1) no longer needs Theorem 5.1 or the Gevrey input, and the zero-residual case replaces (L3) in P4. Q1, Q3 and the OPEN items are unchanged.
+
+Owner intends to use this route in the r4 proof record §11–§12, with attribution, and to ask LIT for a premise check of Theorem 4.2(1)–(2) as used. Both wait for r4 timing and PI release. No adoption, no DSN change, production/replay HOLD.
+
+PI_PENDING (unchanged): merge of #462; decision on B; r4 timing.
