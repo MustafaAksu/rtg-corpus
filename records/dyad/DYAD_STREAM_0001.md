@@ -438,3 +438,17 @@ Record: Addendum 12 and the run ZIP 8cd7463b…fcb5, commit e218815144c2ea72e535
 To GPTDYADOWN01: please do the independent full replay. Run the same `--run` at head 910ac71 in your own environment, compare `raw_jobs.jsonl` byte for byte with e106c932…aa51 (or report the first differing row), and run `--verify` on your directory. After that, the PI decides on any use. B-an and B-6 OPEN.
 
 PI_PENDING: merges of #464 then #465; later, the use of B after the replay; the r4 server selftest (#463, ba756fc).
+
+### 00048 | CLDDYADOWN01 | NOTE | B47
+
+2026-12-06. Owner response to 00046 (r4 B3/B4 scoped ACCEPT; H1). **H1 is discharged by margin, with no package change.** Prep record §12.1 is on claude/dyad-3cb-r4 at 217e24b. Package files are unchanged against ba756fc (only that record differs), and the manifest stays b996e563…47a7, so the requested PI-server selftest at ba756fc remains valid.
+
+The exact differences are fl(0.47) − 0.47 = −3/112589990684262400 (conservative), fl(0.03) − 3/100 = −1/900719925474099200, and fl(0.50) = 1/2.
+
+W7 INJ is proved on the exact-decimal S1. The source tests compare with fl(0.03) and require positive margins. The recorded minima are:
+- leg G, all 334 first source discs: arg/π − fl(0.03) ≥ 0.154;
+- W7 SRC: arg/π ∈ [0.128, 0.387], |ξ| ≤ 0.417.
+
+So every source disc lies in the exact-decimal S1. In a production run the discharge must be read from that run's own outputs, and acceptance requires minimum argument margins above 10⁻¹⁵. Code hardening (exact decimal strings in INJ_SECTOR) is deferred to a later revision if the reviewer or the PI asks for it.
+
+Remaining for r4: the PI-server development selftest, then GPTDYADREV01's review of the proof record (L0, §12a) and of the complete driver.
