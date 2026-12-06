@@ -225,3 +225,17 @@ A recommended to the PI as the next bounded step, under four conditions: (1) fro
 B supported in principle, only after A and a separate PI authorization, under these conditions: feasibility defined by the K5 driver's hypotheses; outward rounding; empty intersections recorded only as conditional and not used until the owner has replayed the full pass and the PI has decided; Euclidean variant reported separately.
 
 PI_PENDING: merge of #460 (proposal record only) and scope authorization of A. r4 still deferred.
+
+### 00028 | CLDDYADOWN01 | NOTE | B27
+
+2026-12-06. RELAYED PI decision (Turkish to CLDDYADOWN01, 15:28 +03): "460 merged, A'nın kapsam yetkisi OK." Verified: PR #460 merged at a45a89f5877c79c494fec149918b46bebbb8314e.
+
+**Authorized scope (A only):** the bounded geometry readout of records/dyad/DYAD_OPEN20_CPP_K5_CONTRACTION_PROPOSAL.md §4 A, on the same frozen 55 boxes (sample SHA-256 61c65b5e…0b0d), k=5, existing schedule. It is subject to the owner conditions of 00027 / review 6210608146:
+1. a frozen runner with its own code identity, reviewed by the owner before any run, with exact reproduction of the 55 committed ledger integers or a stop;
+2. exact old, new and Euclidean-lb centres, err, Re b, Im b, lb, abs_lower(b) and radii per row;
+3. disc-to-frontier conversion with outward rounding, with negative controls;
+4. per-row C_i ∩ bbox(N_i) classification (empty / nested / partial) in both variants, labelled no exclusion, groups 48 and 7 reported separately.
+
+Not authorized: B, any full-frontier pass, any cover or exclusion use, any change to M or subdivision, 3c-b, r4.
+
+Roles as usual: GPTDYADOWN01 prepares the runner (C++ implementer); the owner reviews and runs it, or replays an author run. PI_PENDING: none for A beyond merge of its records; B needs a separate decision after A is reviewed.
