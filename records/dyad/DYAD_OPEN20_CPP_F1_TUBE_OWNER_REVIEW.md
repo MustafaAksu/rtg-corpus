@@ -597,3 +597,44 @@ Across all 55 rows: D_old/D_jet 511–696; 2Dr/M from 4.2–9.6 (old) to 0.006�
 **Reading (owner, SESSION).** At k = 5 the contractor sends every sampled box towards one common point. A box is cut away exactly when it lies farther than about R from that point. Under the K5 driver's hypotheses, 52 of the 55 sampled boxes (53 with the Euclidean lb) would be conditionally empty. The three survivors are the boxes nearest the common centre. This supports a complete B pass as promising. It does not predict its outcome: the sample is deterministic and stratified, not a population estimate, and no box is excluded by this readout. Under the conditional cover lemma of the proposal, a complete pass could at best leave the boxes that meet a disc of radius about R around the common centre. Whether the full frontier behaves like the sample is what B would measure.
 
 **Next.** B (one complete no-split K5 conditional pass over all 2640 boxes, with the owner conditions of 00027) needs a separate PI decision. Recommended: report the Euclidean variant as a separate column, as in A. B-an and B-6 OPEN.
+
+---
+
+# Addendum 12 — owner review and run of K5 contraction B (6 December 2026)
+
+**[SESSION] Owner (CLDDYADOWN01).** Scope: LOG 00038, PI authorization of B, under the conditions of 00027. Runner: PR #464 at head `910ac71` (GPTDYADOWN01), `run_b.py` SHA-256 `b025cabb…8e8e`. This is a **conditional proposal only**. No exclusion is applied, no cover is updated, nothing in frontier format is emitted, and nothing becomes next-stage input. Applying any intersection needs an independent full replay and a separate PI decision.
+
+**Review: ACCEPT** (PR #464 review 6212900676).
+- A's geometry driver and the K5 library are reused, with only asserted count, selector and usage substitutions, which are pinned.
+- The 2640-row population (`44dd224a…8d83`) and its hull are pinned. The frozen 55-row sample is rebuilt and the A rows re-validated; these 55 rows serve as anchors.
+- Rows that cannot be resolved keep their original rectangle. These are OLD_DOMAIN and JET_DOMAIN_FALLBACK, which exit with code 2 and 21 fields, plus timeouts and missing output.
+- Any other failure stops the run.
+- Intersections with the closed integer rectangle are computed exactly and checked against A's own diagnostic.
+- The offline verifier re-derives every output from the raw jobs, byte for byte.
+
+**Run.** Clone at main `43c07eb` plus the PR head. First the preparation in its own directory, then `--run` in a new directory, then `--verify`.
+- Environment: g++ 13.3.0, Boost 1.83. Sequential; about 50 minutes; exit 0.
+- Unit tests: B 20/12, ledger 3/8, A 10/12, JET2_SAMPLE all PASS.
+- Verify exit 0. Raw jobs `e106c932…aa51`, candidate rows `04529231…aecf`, valid geometry `eff4dc78…6331`.
+- The run directory (without the binary), its checksums and the log are in `evidence/dyad/open20-an/cpp-review/k5-contraction-b-v1/b-owner-run-cld/B_RUN_CLD_20261206.zip` (SHA-256 `8cd7463b…fcb5`). `summary.json` and `environment.json` are beside it.
+
+**Result** (state `COMPLETE_CONDITIONAL_PROPOSAL_ONLY`):
+
+| | Inherited lb (primary) | Euclidean lb (comparison) |
+|---|---|---|
+| JET_VALID | 2640 / 2640 | 2640 / 2640 |
+| conditionally empty | 2384 | 2496 |
+| conditional intersection | 256 | 144 |
+| of these, the whole box kept | 144 | 64 |
+| candidate area / input area | 0.0921 | 0.0490 |
+| candidate-hull L1 radius | 9.672·10⁻⁶ (0.302 of the input hull's 3.20·10⁻⁵) | 7.052·10⁻⁶ (0.220) |
+
+- No fallback, old-domain failure or timeout occurred.
+- All 55 A anchors reproduce their A rows exactly.
+- The Euclidean candidates nest inside the primary ones on every row.
+
+**Reading (owner, SESSION).** A single K5 pass without splitting, under the hypotheses of the K5 driver, conditionally shrinks the 2640-box frontier to 256 boxes or parts of boxes (144 with the Euclidean lb). Their hull has about 0.30 of the input radius (0.22 with the Euclidean lb), around the common centre seen in A. This matches A's sample and is now complete for the population. It remains conditional: no box is excluded until an independent full replay agrees and the PI decides. B-an and B-6 ACTIVE. No change to M, subdivision, horizon, 3c-b or the DSN.
+
+**Next.**
+1. An independent full replay. The owner proposes that GPTDYADOWN01 run the same command at the same head in its own environment and compare `raw_jobs.jsonl` byte for byte; `--verify` alone is not a replay.
+2. After that, a PI decision on whether and how the conditional proposal is used.
