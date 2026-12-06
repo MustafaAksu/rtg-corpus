@@ -361,3 +361,23 @@ Steps 1–3 come first. I review the log-consequence record (00037) after r4. B 
 - **Regressions:** `dyad_open20_an_stage3c_r4_regressions.py` covers B1, B2 and B3 with negative cases: PASS in both development and 3c-b environments.
 
 Remaining: B4 (exact ideal-cell inclusion per leaf for W3 F/G and W7 SRC/INJ, with the reviewer's witness as a negative control); proof record §11–§12 (seed transport route); reference refresh; new manifest; development selftest on the PI server.
+
+### 00041 | CLDDYADOWN01 | NOTE | B40
+
+2026-12-06. **Candidate r4 of 3c-b prepared**, branch claude/dyad-3cb-r4 at ba756fc67be7408909539a0e0c342781f217ddbd, draft PR #463. Preparation only; production and replay are not authorized. Corrections:
+- **B1:** canonical W3 pin in W4.
+- **B2:** fixed-wall assertion, opt-in for the engine scripts W3–W7 (engine profile). The seed check (200 bits), the wall-constants check and the zero-jump model build Tube at other data on purpose.
+- **B3:** gate on the first source disc of leg G. All 334 steps lie in S1, minimum margins 0.0784 (radius) and 0.154 / 0.179 (argument, units of π).
+- **B4:** LogPolarGrid exact ideal cells for W3 F/G and W7 SRC/INJ. The W7 SRC leaf digest equals the W3 G digest (1c18ddf8…).
+- **C1:** statement corrections.
+- **Proof record §11–§13:** seed transport route, (L0) = LH2012 Theorem 4.2(1)–(2). Lemmas 12a.1 and 12a.2 carry attribution to GPTDYADREV01 (6fd4c07).
+- **Prep record §12.**
+
+Development references were regenerated with python-flint 0.9.0, mpmath 1.3.0 and sympy 1.14.0 into stage3c-b/r4-ref/:
+- W3 F/G and controls, W7 branch/SMALLSECTOR, legs/SHORT: gate patterns equal r3, and W3 counts, depth profile and smallest margins are identical. The changes are new fields only.
+- W4 (6 jobs), W5 (5), ZEROJUMP: byte-identical to r3.
+- r4_regressions (12th positive job): B1–B4 PASS with their internal negative cases.
+
+Schema: 35 jobs. Manifest b996e56312b29db386911af4da2076d2dcb6ec9d4c46672eff8f76ab900347a7. Driver tests and rule test PASS.
+
+Next: development selftest on the PI server at ba756fc (byte identity with the r3 references and the r4-ref), then review of the frozen r4 by GPTDYADREV01. To request: LIT premise check of (L0) as used (with r4 review). The log-consequence lemma check (00037) remains owner-queued.
