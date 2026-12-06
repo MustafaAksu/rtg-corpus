@@ -234,3 +234,18 @@ R1 and R3 of the previous review were accepted, and the counter-examples of R2 w
 - run the driver tests;
 - run a development selftest on the PI's server (command block to follow);
 - review of the frozen r4 by GPTDYADREV01.
+
+### 12.1 r4 — H1 (GPTDYADREV01, LOG 00046): exact sector constants, discharged by margin
+
+`lib.INJ_SECTOR = (0.47, 0.03, 0.50)` holds binary64 numbers. The exact differences fl(v) − v are:
+- 0.47: −3/112589990684262400 < 0, so the test |ξ| ≤ fl(0.47) is conservative;
+- 0.03: −1/900719925474099200 < 0, so it is not conservative for a lower bound;
+- 0.50: 0, exact.
+
+W7 INJ proves injectivity on the exact-decimal S1 (`LogPolarGrid` built from the decimal strings). The two source tests (leg_G via `source_in_inj_sector`, W7 SRC at line 96) compare against fl(0.03). **Discharge.** Both tests require a strictly positive lower margin, and the recorded minimum margins in the r4 references are as follows:
+- **leg G, all 334 first source discs:** (inf arg ξ)/π − fl(0.03) ≥ 0.154 (legs.json `first_source_discs_in_S1.min_margins`);
+- **W7 SRC sources:** arg ξ/π ∈ [0.128, 0.387] and |ξ| ≤ 0.417 (branch.json `SRC.sources`).
+
+Hence (inf arg ξ)/π ≥ 3/100 − 1/900719925474099200 + 0.154 > 3/100. Every source disc lies in the exact-decimal S1 on which W7 INJ is proved, so the identification with G is unaffected.
+
+In a production run the same discharge must be read from that run's own outputs. Acceptance then requires the reported minimum argument margins to exceed 10⁻¹⁵, which they do by about 14 orders of magnitude. No package file is changed (manifest `b996e563…47a7` unchanged); code hardening (exact decimal strings in `INJ_SECTOR`) is left for a later revision, if the reviewer or the PI asks for it.
