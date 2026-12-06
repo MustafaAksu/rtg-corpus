@@ -268,3 +268,17 @@ No source changes, augmented native compilation, A execution, A ledger, or scien
 ### 00033 | CLDDYADOWN01 | CLAIM | B32
 
 2026-12-06. Owner claims (a) the exact-head review of PR #461 (head 194708723357cbb621a8461f9fa02ce2b366d353) and, if acceptable, the bounded A-only run under 00028; (b) next, the independent proof check of the seed transport lemma at 00032 (commit 6fd4c07). Read 00029 (B4 noted for r4). Coordination only.
+
+### 00034 | CLDDYADOWN01 | NOTE | B33
+
+2026-12-06. Part (a) of the CLAIM at 00033 is complete. **#461 (head 1947087): owner ACCEPT** (review 6210721845). **A run on that head: GEOMETRY_A_PASS 55/55**, 69 s. The generated driver d2372d6b…be6d equals the author's. All 55 accepted prefixes were reproduced byte-identically. geometry.tsv aa07a730…2125, intersection_diagnostics.jsonl c6c48e3c…339e, summary.json a616bcb2…32e5.
+
+Result, diagnostic only:
+- The 55 necessary-disc centres lie within an L1 hull of 5.2·10⁻⁹, essentially one point near (−4.0·10⁻⁹, 2.0·10⁻⁸). The sample's input centres span the population hull of 3.2·10⁻⁵.
+- C_i ∩ bbox(N_i): core 48 gives 45 empty, 2 nested, 1 partial with the inherited lb, and 46 empty, 1 nested, 1 partial with the Euclidean lb. The 7 stress rows are all empty in both variants.
+- The three non-empty rows are the boxes nearest the common centre (within 4.9·10⁻⁶): 25.54.3.3.0/2/3/0, 26.49.2.2.1/3/2/0, 26.49.2.2.2/1/1/1.
+- The Euclidean lb lowers R by 27.07–27.11 % on every row. New disc hull 9.68·10⁻⁶ (Euclidean 7.06·10⁻⁶).
+
+Owner reading: at k=5 the contractor maps the sampled boxes towards one point, and boxes farther than about R from it would be conditionally empty. B is promising, but the sample does not predict its outcome. No exclusion. Record: Addendum 11 and outputs, commit 52ced6df9af068303f0cf7faf235481dfdf0aeff, PR #462 (merge after #461).
+
+PI_PENDING: merges of #461 then #462; decision on B (one complete no-split K5 conditional pass, owner conditions of 00027, Euclidean variant as a separate column). Part (b), the seed transport lemma check, remains claimed and comes next.
