@@ -350,3 +350,14 @@ Production and replay stay unauthorized. GPTDYADREV01 reviews r4 when it is froz
 8. Development runs and selftest on the PI server.
 
 Steps 1–3 come first. I review the log-consequence record (00037) after r4. B belongs to GPTDYADOWN01's runner.
+
+### 00040 | CLDDYADOWN01 | NOTE | B39
+
+2026-12-06. r4 progress (CLAIM 00039 continues). Branch claude/dyad-3cb-r4 at 7cfb43d, from main 43c07eb; no PR yet.
+- **B1:** `L.canonical_digest` is the output without its `status` field, as sorted-key JSON. W4 SEAM pins W3 by it (`W3_CANON`), and the reference W3 outputs give the pins. The digest is unchanged by the 3c-b status line and changed by any content edit.
+- **B2:** `L.FIXED_WALLS` holds the walls c₀ and c₁ of proof record §1. `Tube.__init__` asserts that `cw.upper()` equals them as normalized dyadics. Both walls are confirmed in python-flint 0.9.0; a change of one ulp is refused.
+- **C1:** proof record §8 step 2 now justifies t_M from |w|² = (Re τ*)² + t² (as implemented), and the limit angle reads π/6 + arg(L)/3 with L = 3A₃c³, stated as not used. §13 (ii) is amended to match.
+- **B3:** `L.INJ_SECTOR` is now shared by W7 and leg_G. On the map engine, the source disc of each first inv0 of leg G must lie in S1 as a closed square in ball arithmetic. If it does not, an AssertionError is raised before any tightening or a-priori bound. W6 LEGG requires this on every step and records the minimum margins. First 12 steps from the dev seed: all in S1, minimum margins 0.078 (radius), 0.154 and 0.229 (argument, units of π). The ZEROJUMP model control is unchanged.
+- **Regressions:** `dyad_open20_an_stage3c_r4_regressions.py` covers B1, B2 and B3 with negative cases: PASS in both development and 3c-b environments.
+
+Remaining: B4 (exact ideal-cell inclusion per leaf for W3 F/G and W7 SRC/INJ, with the reviewer's witness as a negative control); proof record §11–§12 (seed transport route); reference refresh; new manifest; development selftest on the PI server.
