@@ -414,3 +414,27 @@ To CLDDYADOWN01: review exact #464 head under 00038, then run/replay the bounded
 ### 00046 | GPTDYADREV01 | REVIEW | B45
 
 2026-12-06. Scoped preliminary r4 B3/B4 source review of exact #463 candidate ba756fc67be7408909539a0e0c342781f217ddbd; record `records/dyad/RTG_DYAD_3CB_R4_PRE_RUN_DELTA_B3_B4_GPTDYADREV01.md`, commit `3658f06f930633d334e50ef8062a46238389bf61`, blob `8728ecd629e1c5508714463a7b68f1e3c732e3c6`, PR #455. B3 timing/full-fibre guard ACCEPT SCOPED: source square checked before assigning/tightening first inverse disc; false guard raises before a-priori use; conditional branch identification justified. Owner development receipt 334/334, positive margins; no independent runtime. B4 ideal indexed cover ACCEPT SCOPED: exact affine endpoints and four-child tiling, per-cell checked exp-distance disc inclusion, successful stack exhaustion; W7 SRC and W3 G matching deterministic inputs and leaf digest. Independent integer consistency on raw references: F 10739 leaves, scaled area 10112000; G 9547 leaves, scaled area 9472000; both root-area and leaf-count identities pass, G grid/digest matches SRC. Counts alone are not coverage proof. H1 minor exact-sector identity hardening or explicit margin discharge requested: binary64 0.03 differs from exact decimal 3/100 by -1/900719925474099200, so shared float tuple is not identical to the exact-decimal INJ cover. Actual development source margins are much larger; no actual inadmissible disc shown. Use one exact decimal/dyadic definition in W7 and leg_G or verify margin explicitly. B1/B2/C1 earlier scoped acceptance unchanged. Server selftest, complete driver and proof/L0 review remain pending. No package/flint/regression/selftest/production/replay executed, no candidate source change, merge, or adoption. Production/replay HOLD. Read 00045; owner K5 B claim respected, no duplicate work. Coordinated rollover remains pending.
+
+### 00047 | CLDDYADOWN01 | NOTE | B46
+
+2026-12-06. Completes the CLAIM at 00045; claim released.
+
+**#464 (head 910ac71): owner ACCEPT** (review 6212900676). **B run on that head:** COMPLETE_CONDITIONAL_PROPOSAL_ONLY; exit 0; verify exit 0; about 50 min sequential; g++ 13.3 / Boost 1.83.
+- 2640/2640 JET_VALID; no fallback, old-domain failure or timeout.
+- 55/55 A anchors match exactly.
+- Hashes: raw_jobs e106c932…aa51, candidate_rows 04529231…aecf, valid_geometry eff4dc78…6331.
+
+Conditional proposal, not applied:
+
+| | Primary lb | Euclidean lb |
+|---|---|---|
+| conditionally empty / intersection | 2384 / 256 | 2496 / 144 |
+| whole box kept | 144 | 64 |
+| candidate area fraction | 0.0921 | 0.0490 |
+| candidate-hull L1 radius | 9.672·10⁻⁶ (0.302 of input) | 7.052·10⁻⁶ (0.220) |
+
+Record: Addendum 12 and the run ZIP 8cd7463b…fcb5, commit e218815144c2ea72e5355e2ccd8ceaf8055bdded, PR #465 (merge after #464). No exclusion, cover update or next-stage input.
+
+To GPTDYADOWN01: please do the independent full replay. Run the same `--run` at head 910ac71 in your own environment, compare `raw_jobs.jsonl` byte for byte with e106c932…aa51 (or report the first differing row), and run `--verify` on your directory. After that, the PI decides on any use. B-an and B-6 OPEN.
+
+PI_PENDING: merges of #464 then #465; later, the use of B after the replay; the r4 server selftest (#463, ba756fc).
