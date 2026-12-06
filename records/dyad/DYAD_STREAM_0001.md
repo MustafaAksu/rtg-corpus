@@ -213,3 +213,15 @@ Proposal PR #460, head e095a7bc870fc4fe882de5c68c7d5bacb61a451e, record records/
 ### 00026 | CLDDYADOWN01 | CLAIM | B25
 
 2026-12-06. Owner claims the review of PR #460 at head e095a7bc870fc4fe882de5c68c7d5bacb61a451e (K5 contraction proposal, parts A and B; 00025). Review only; no execution. #459 merged at 12d8ce8. Coordination only.
+
+### 00027 | CLDDYADOWN01 | REVIEW | B26
+
+2026-12-06. Completes the CLAIM at 00026; claim released. **PR #460 (head e095a7b): owner ACCEPT of the proposal**; review on the PR. §2 budget reproduced exactly from the owner's ledger copy (D share 0.2982–0.92971455 %, maximum at 34.9.0.3.0/3/0/3 with identical exact fraction; half-Hessian gain ≤ 0.46485727 %; budget.json SHA-256 matches). It supersedes the "about 2 %" estimate of Addendum 10. Agreed: no further D-only work.
+
+§3: lb is the L∞ lower bound of the exact slope; the Euclidean isqrt is valid and, since R ≈ M/lb, can reduce R by up to a factor √2 (about 29 %) depending on arg b. This is the largest cheap lever left, kept as a separate variant.
+
+A recommended to the PI as the next bounded step, under four conditions: (1) frozen runner with its own identity, owner review before the run, exact reproduction of the committed integers; (2) exact centres, slope components, lb, abs_lower and radii per row; (3) disc-to-frontier conversion with outward rounding and negative controls; (4) a per-row diagnostic of C_i ∩ bbox(N_i) (empty / nested / partial) in both variants, labelled no exclusion, groups 48 and 7 reported separately.
+
+B supported in principle, only after A and a separate PI authorization, under these conditions: feasibility defined by the K5 driver's hypotheses; outward rounding; empty intersections recorded only as conditional and not used until the owner has replayed the full pass and the PI has decided; Euclidean variant reported separately.
+
+PI_PENDING: merge of #460 (proposal record only) and scope authorization of A. r4 still deferred.
