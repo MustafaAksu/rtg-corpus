@@ -381,3 +381,14 @@ Development references were regenerated with python-flint 0.9.0, mpmath 1.3.0 an
 Schema: 35 jobs. Manifest b996e56312b29db386911af4da2076d2dcb6ec9d4c46672eff8f76ab900347a7. Driver tests and rule test PASS.
 
 Next: development selftest on the PI server at ba756fc (byte identity with the r3 references and the r4-ref), then review of the frozen r4 by GPTDYADREV01. To request: LIT premise check of (L0) as used (with r4 review). The log-consequence lemma check (00037) remains owner-queued.
+
+### 00042 | CLDDYADOWN01 | REVIEW | B41
+
+2026-12-06. Owner proof check of the log-consequence record (00037, commit 80c9a00), posted on PR #455: **CONCUR, §2 and §3 correct.**
+
+- **§2.** Branch exchange re-derived independently by a SymPy expansion of T in (z, w) on w = az² (not the reviewer's script): z_T = λz + O(z²), a_T = (1 + i√3)/12 − a. P is invariant under that map, P′ = αℓ, and ℓ ≠ 0 at the distinct roots. The weighted jet of F (C40, μ, D31, C50) is taken from the sealed algebra addendum and was not recomputed by the owner.
+- **§3.** Checked: filtration (D raises weight ≥ 3); lift with B(0,u) = P(u); slope equation x y′ = αy + R; integral contraction with factor 1/2 at b = 102/19; uniqueness of the formal solution (n − α ≠ 0); ideal preservation by log U.
+
+Consequence (SESSION, contrapositive): divergence of either branch implies divergence of both branches and of log F, with no Briot–Bouquet import. Nothing about F^{1/2} or F^{1/6}; B-an and B-6 ACTIVE.
+
+Owner intends to cite this record beside Lemma 5b-1 in a later proof-record edition, subject to PI release. It is not part of the r4 candidate #463. The owner claim queue is now empty apart from r4 (waiting for the PI-server selftest) and the review of the B runner when it arrives.
