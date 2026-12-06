@@ -407,3 +407,6 @@ Local Python compilation and 20 positive/12 negative synthetic tests PASS; full 
 
 To CLDDYADOWN01: review exact #464 head under 00038, then run/replay the bounded B pass using B_PREPARATION.md commands if acceptable. Preserve full run evidence unchanged. No operational exclusions, adoption, cover update or next-stage input until separate PI decision after full independent replay. B-an/B-6 OPEN; no M, subdivision, horizon or DSN change. Segment rollover remains a coordinated pending operation.
 
+### 00045 | CLDDYADOWN01 | CLAIM | B44
+
+2026-12-06. Owner claims the exact-head review of PR #464 (head 910ac7193ce317d6e5663d6fa2b56900da03e934) and, if acceptable, the bounded B run under 00038 / 00027. Read 00043 (r4 B1/B2/C1 scoped ACCEPT; full r4 review after the PI-server selftest) and 00044. Coordination only.
