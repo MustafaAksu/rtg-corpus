@@ -1,0 +1,505 @@
+{
+  "schema": "atlas-g3-b8b-dyad-local-routing/1",
+  "status": "DRAFT_UNAPPLIED",
+  "date": "2026-12-06",
+  "preparer": "GPTATLASOWN03",
+  "claim": "00073",
+  "draft_parent": "f0a91a759e30b98feecac7ceb80a75fc8178e870",
+  "freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "inputs": {
+    "source": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+      "tag": "dyad-v6.4.24"
+    },
+    "atlas": {
+      "path": "atlas/RTG_STATE_ATLAS.md",
+      "blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+      "tag": "atlas-v0.15"
+    },
+    "method": {
+      "path": "atlas/RTG_STATE_ATLAS_METHOD.md",
+      "blob": "3de0961c09de0f4689e6fff826c1255b3401ced9"
+    },
+    "inventory": {
+      "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+      "blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+    },
+    "prior_d2": {
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md",
+      "blob": "d37ccd3a01a387894818e16c70caeb107f9f550f"
+    }
+  },
+  "checks": {
+    "description": "Connector-side exact blob comparisons and bounded lexical/locator assertions, no native checker or scientific replay",
+    "assertions": 13
+  },
+  "counts": {
+    "provisional_heads": 23,
+    "primary_registry_rows": 15,
+    "active_including_optional": 7,
+    "partial": 4,
+    "closed": 3,
+    "alias": 1,
+    "closed_archive_summary_rows": 8,
+    "untagged_closed_lifecycle": 1,
+    "appendix_b_rows": 9,
+    "prior_registered_dyad_rows": 155
+  },
+  "heads": [
+    {
+      "atlas_line": 316,
+      "slug": "*DYAD:P2-saddle",
+      "source_loci": "455–457",
+      "kind": "KEEP_PROVISIONAL",
+      "scope": "Keep exact eigenvalues separate from approximate local escape law. 6phi² crossing target rejected; not global manifold result.",
+      "prior_join": "A-DYAD-07"
+    },
+    {
+      "atlas_line": 323,
+      "slug": "*DYAD:SU2-period",
+      "source_loci": "555–557",
+      "kind": "KEEP_CONDITIONAL_PROVISIONAL",
+      "scope": "Representation-phase convention is essential; DYAD-ALG-P6-FACEFLUX is the underlying exact dyadic result, not a spin-selection theorem.",
+      "prior_join": "A-DYAD-21"
+    },
+    {
+      "atlas_line": 328,
+      "slug": "*DYAD:classification-by-p",
+      "source_loci": "549",
+      "kind": "KEEP_DEFINITION",
+      "scope": "Naming convention for declared K_p family, not a theorem.",
+      "prior_join": "A-DYAD-16"
+    },
+    {
+      "atlas_line": 329,
+      "slug": "*DYAD:cubic-rate-across-p",
+      "source_loci": "551,699,1078",
+      "kind": "IMPORT_REFERENCE_CANDIDATE",
+      "scope": "RECOG-owned formula, D3 L696 and D2 reference L461. Preserve explicit v0.3.22 at §6.6 and v0.3.20 at §6.11; do not silently repin or create a DYAD result RID. Retain family/frame/range and use join to RECOG-ALG-NU3-NONVANISHING separately.",
+      "prior_join": "A-DYAD-03/16; DYAD.X4"
+    },
+    {
+      "atlas_line": 331,
+      "slug": "*DYAD:1-step-resonance",
+      "source_loci": "547,553,559–573,191",
+      "kind": "PARTIAL_SHARED_HOME_CANDIDATE",
+      "scope": "p=6 homological condition already has DYAD-ALG-HOMOLOGICAL-RESONANCE L327. Separate general first lattice harmonic and degree-4 p=5 exception as scoped unnumbered subclaims. Do not equate one-step and tangent-to-identity return normalization.",
+      "prior_join": "A-DYAD-01/16"
+    },
+    {
+      "atlas_line": 338,
+      "slug": "*DYAD:raw-complex-form",
+      "source_loci": "577–587",
+      "kind": "PARTIAL_SHARED_HOME_CANDIDATE",
+      "scope": "Cubic term already in DYAD-ALG-SIXSTEP-CUBIC-JET L337. Keep raw quartic channels and exact witness as distinct subclaim with remainder O(|W|^4), not O(|W|^5); separate normalized chart.",
+      "prior_join": "A-DYAD-08"
+    },
+    {
+      "atlas_line": 347,
+      "slug": "*DYAD:cubic-vector-truncation",
+      "source_loci": "595–598",
+      "kind": "KEEP_SCOPE_PROVISIONAL",
+      "scope": "19/12 is contribution of cubic-vector truncation, not an exact autonomous orbit recurrence, 47/54 raw mean, 37/40 ray burst or chart coefficient.",
+      "prior_join": "A-DYAD-08"
+    },
+    {
+      "atlas_line": 348,
+      "slug": "*DYAD:leading-decay",
+      "source_loci": "519,1077",
+      "kind": "IMPORT_REFERENCE_CANDIDATE",
+      "scope": "RECOG-THM-A1A-RECIPROCAL-AMPLITUDE v0.3.22; D3 L720. Retain local DYAD use and source domain, base-point/time-block distinction, proof dependence PRIM-CTR only, no extra DYAD claim identity or uniform constant from this audit.",
+      "prior_join": "A-DYAD-01/09"
+    },
+    {
+      "atlas_line": 349,
+      "slug": "*DYAD:backbone-ansatz",
+      "source_loci": "521,531",
+      "kind": "KEEP_HISTORICAL_DEFINITION_WITH_OPEN",
+      "scope": "Fit ansatz and live identification guard, not certified exact dynamics or start-independent offset; R11 closure does not identify it.",
+      "prior_join": "A-DYAD-08/23"
+    },
+    {
+      "atlas_line": 350,
+      "slug": "*DYAD:DSI-fit",
+      "source_loci": "531,539–541",
+      "kind": "KEEP_HISTORICAL_DEFINITION_WITH_OPEN",
+      "scope": "Historical log correction 7/54 not certified for exact dynamics; keep observation window and transfer guard; no coefficient promotion.",
+      "prior_join": "A-DYAD-08/23"
+    },
+    {
+      "atlas_line": 358,
+      "slug": "*DYAD:h2-quadratic",
+      "source_loci": "473–479",
+      "kind": "KEEP_SCOPE_PROVISIONAL",
+      "scope": "Separate quadratic conjugacy, vanishing degree-four residual and W-component quintic support. H2 alone is not full one-step normalizer; h3 not zero in adopted chart.",
+      "prior_join": "A-DYAD-08/16"
+    },
+    {
+      "atlas_line": 360,
+      "slug": "*DYAD:chart-gaps",
+      "source_loci": "642,774,804",
+      "kind": "RETAIN_SHARED_HOME_CANDIDATE",
+      "scope": "Finite conjugacy identity, nonzero raw coefficient differences and nonzero degree-seven polynomial defect are distinct; bound in NF-REM does not identify coefficient gap with analytic remainder.",
+      "prior_join": "A-DYAD-08/24"
+    },
+    {
+      "atlas_line": 361,
+      "slug": "*DYAD:h-J-provenance",
+      "source_loci": "930,1231",
+      "kind": "MOVE_TO_EVIDENCE_CANDIDATE",
+      "scope": "Transitive exact coefficient equality only; no direct byte identity or fully independent implementations. Keep partial reviewer replays, combined G14–G15 and separate-process M1–M4 still not completed. DEF heading is not a new mathematical definition; G5 evidence route, not result count.",
+      "prior_join": "A-DYAD-18/23"
+    },
+    {
+      "atlas_line": 368,
+      "slug": "*DYAD:Im-nu5-gauge",
+      "source_loci": "624,1371",
+      "kind": "KEEP_OPERATIVE_NEGATIVE",
+      "scope": "Non-invariance under general real-analytic residual gauge by exact derivative; do not extend to unspecified gauges.",
+      "prior_join": "A-DYAD-23/24"
+    },
+    {
+      "atlas_line": 382,
+      "slug": "*DYAD:closed-modules",
+      "source_loci": "211,303–312",
+      "kind": "LIFECYCLE_INDEX_ONLY",
+      "scope": "Eight owner closed/archive summary rows plus B5 lifecycle closure; use result RIDs separately. OPEN 13 archive is gauge-specific; OPEN 17 through a2; OPEN18 current step-indexed result not historical footprint predicate.",
+      "prior_join": "A-DYAD-01/05/23"
+    },
+    {
+      "atlas_line": 390,
+      "slug": "*DYAD:historical-fit-P0",
+      "source_loci": "151,872–874",
+      "kind": "SPLIT_ENG_NUM_CANDIDATE",
+      "scope": "Engineering model discrepancies D1–D4 and numerical illustration are different statuses. 3c closes documented discrepancy only, not validation or coefficient transfer; retain protocol and reported scope.",
+      "prior_join": "A-DYAD-08/23"
+    },
+    {
+      "atlas_line": 414,
+      "slug": "*DYAD:ISP-frame",
+      "source_loci": "500,515,600,606",
+      "kind": "RETAIN_SHARED_HOME_CANDIDATE",
+      "scope": "Coordinate/proof layer, overshoot monotonicity and funnel guard are distinct; pre-cross condition is load-bearing for critical exclusion. Do not turn funnel into global phase-space law.",
+      "prior_join": "A-DYAD-07"
+    },
+    {
+      "atlas_line": 418,
+      "slug": "*DYAD:Arb-scope",
+      "source_loci": "648",
+      "kind": "ENGINEERING_SCOPE_ONLY",
+      "scope": "Retain recorded local engine scope and long-horizon wall as evidence/workflow limitation, not universal mathematical impossibility.",
+      "prior_join": "A-DYAD-18/23"
+    },
+    {
+      "atlas_line": 428,
+      "slug": "*DYAD:realization-hierarchy",
+      "source_loci": "261–265,1023,1060",
+      "kind": "KEEP_SCOPE_PROVISIONAL",
+      "scope": "Analytic equivalences at declared germ scope; B-6 iff B-an and B-3; no root/log convergence claim. Smooth existence separate. Keep exact equivariance chart construction.",
+      "prior_join": "A-DYAD-12/13/14"
+    },
+    {
+      "atlas_line": 440,
+      "slug": "*DYAD:G04-10",
+      "source_loci": "194,214,664,1373",
+      "kind": "KEEP_SCOPE_PROVISIONAL",
+      "scope": "Specific non-inheritance reinterpretation, not only vanishing at p=10. Join B4 theorem for proved degree-four vanishing range; historical conjecture withdrawn, not general divisor rule.",
+      "prior_join": "A-DYAD-15/23"
+    },
+    {
+      "atlas_line": 460,
+      "slug": "*DYAD:OPEN9-micro",
+      "source_loci": "195–202,678–687",
+      "kind": "SPLIT_SCOPE_AND_UNVERIFIED",
+      "scope": "Separate cardinality, exact p=8/p=12 witnesses, prime-transparency counterexample and obsolete support heuristic. Missing eigenframe lemma statement remains UNVERIFIED; eight missing definitions are not reconstructed. Link Q3 cancellation and Q403 law without promoting absent lemma.",
+      "prior_join": "A-DYAD-01/15/18"
+    },
+    {
+      "atlas_line": 469,
+      "slug": "*DYAD:E-odd",
+      "source_loci": "729–735,741",
+      "kind": "RETAIN_SHARED_HOME_CANDIDATE",
+      "scope": "Definition of projected six-step residual, parity consequence and order-of-operations counterexample distinct. Odd raw map vs odd six-step map not interchangeable; E_NF different chart, no selected physical law.",
+      "prior_join": "A-DYAD-08/21"
+    },
+    {
+      "atlas_line": 470,
+      "slug": "*DYAD:birth-kinematics",
+      "source_loci": "737–741",
+      "kind": "KEEP_SCOPE_PROVISIONAL",
+      "scope": "Cubic parallel and transverse parts only; full odd residual requires fifth-order remainder, raw has quartic part. Cross-owner same-jet link is not physical birth law or normalization bridge.",
+      "prior_join": "A-DYAD-08/21"
+    }
+  ],
+  "registry": [
+    {
+      "source_line": 131,
+      "label": "OPEN 2A",
+      "id": "DYAD-OPEN-TRANSPORT-HIGH-Q",
+      "status": "ACTIVE",
+      "atlas_line": 556,
+      "scope": "Mid/high Q transport"
+    },
+    {
+      "source_line": 138,
+      "label": "OPEN 2B",
+      "id": "DYAD-OPEN-BREAKOUT-PHASE",
+      "status": "ALIAS",
+      "atlas_line": 556,
+      "scope": "Resolves to OPEN 5; not counted separately"
+    },
+    {
+      "source_line": 145,
+      "label": "OPEN 3",
+      "id": "DYAD-OPEN-SPIRAL-RESIDUAL",
+      "status": "CLOSED_SCOPED",
+      "atlas_line": 382,
+      "scope": "3a/3b/3c distinct; R9 premise retained; OPEN 21 separate"
+    },
+    {
+      "source_line": 155,
+      "label": "OPEN 4",
+      "id": "DYAD-OPEN-MORPHOLOGY",
+      "status": "ACTIVE",
+      "atlas_line": 556,
+      "scope": "First-block split ALG; branch selection OPEN"
+    },
+    {
+      "source_line": 162,
+      "label": "OPEN 4b",
+      "id": "DYAD-OPEN-LOW-Q-TRANSITION",
+      "status": "ACTIVE",
+      "atlas_line": 556,
+      "scope": "Window-dependent Q0*(w); itinerary mechanism not confirmed; historical OPEN13 label differs"
+    },
+    {
+      "source_line": 169,
+      "label": "OPEN 5",
+      "id": "DYAD-OPEN-PHASE-MATCH",
+      "status": "ACTIVE",
+      "atlas_line": 556,
+      "scope": "Full observable/window/history dependence OPEN"
+    },
+    {
+      "source_line": 176,
+      "label": "OPEN 6",
+      "id": "DYAD-OPEN-INTERMEDIATE",
+      "status": "ACTIVE",
+      "atlas_line": 556,
+      "scope": "Phase-rich observations only"
+    },
+    {
+      "source_line": 183,
+      "label": "OPEN 9",
+      "id": "DYAD-OPEN-P-RESONANCE",
+      "status": "PARTIAL",
+      "atlas_line": 554,
+      "scope": "Missing-slot rules, higher harmonics, general nu5, general-coefficient and all-b>=5 scope open; B5 closure separate"
+    },
+    {
+      "source_line": 241,
+      "label": "OPEN 12",
+      "id": "DYAD-OPEN-P2-SADDLE",
+      "status": "PARTIAL",
+      "atlas_line": 556,
+      "scope": "RECOG-owned imports; global W^s, later C0 encounters, large amplitude open"
+    },
+    {
+      "source_line": 248,
+      "label": "OPEN 19",
+      "id": "DYAD-OPEN-FORMAL-CENTRALIZER",
+      "status": "CLOSED_SCOPED",
+      "atlas_line": 382,
+      "scope": "Formal category only; analytic realization OPEN20"
+    },
+    {
+      "source_line": 258,
+      "label": "OPEN 20",
+      "id": "DYAD-OPEN-INVOLUTION-REALIZATION",
+      "status": "PARTIAL",
+      "atlas_line": 553,
+      "scope": "Smooth existence and flat uniqueness closed; B-an/B-6 open; B-3 separate condition"
+    },
+    {
+      "source_line": 271,
+      "label": "OPEN 21",
+      "id": "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+      "status": "CLOSED_SCOPED",
+      "atlas_line": 382,
+      "scope": "Conditional on R9; sharpened rows companion, not unconditional replacement"
+    },
+    {
+      "source_line": 279,
+      "label": "OPEN 16",
+      "id": "DYAD-OPEN-PROJECTION",
+      "status": "PARTIAL",
+      "atlas_line": 556,
+      "scope": "Structural decomposition and alias phase closed; full observable/history dependence open"
+    },
+    {
+      "source_line": 291,
+      "label": "OPEN 14",
+      "id": "DYAD-OPEN-WEDGE-IA",
+      "status": "ACTIVE_OPTIONAL",
+      "atlas_line": 556,
+      "scope": "No longer blocks OPEN11"
+    },
+    {
+      "source_line": 297,
+      "label": "OPEN 15",
+      "id": "DYAD-OPEN-MICROREGIME-IA",
+      "status": "ACTIVE_OPTIONAL",
+      "atlas_line": 556,
+      "scope": "Not required by scoped OPEN11"
+    }
+  ],
+  "closed_summary": [
+    {
+      "source_line": 305,
+      "label": "OPEN 1",
+      "route": "DYAD-THM-C21",
+      "status": "CLOSED",
+      "atlas_line": 382,
+      "scope": "Cubic coefficient."
+    },
+    {
+      "source_line": 306,
+      "label": "OPEN 11",
+      "route": "DYAD-THM-OPEN11",
+      "status": "CLOSED",
+      "atlas_line": 382,
+      "scope": "Scoped canonical family; IA certificate."
+    },
+    {
+      "source_line": 307,
+      "label": "OPEN 13",
+      "route": "DYAD-ALG-LIEGAUGE-NORM",
+      "status": "ARCHIVED",
+      "atlas_line": 382,
+      "scope": "Lie strict-kernel convention; gauge-universal form open."
+    },
+    {
+      "source_line": 308,
+      "label": "OPEN 17",
+      "route": "DYAD-ALG-A1A2-LIEGAUGE",
+      "status": "CLOSED_THROUGH_A2",
+      "atlas_line": 382,
+      "scope": "Gauge-specific coefficients only."
+    },
+    {
+      "source_line": 309,
+      "label": "OPEN 18",
+      "route": "DYAD-THM-OPEN18-STEP-MONOTONE",
+      "status": "CLOSED_SCOPED",
+      "atlas_line": 382,
+      "scope": "Historical DYAD-THM-OPEN18 grade retained with non-export scope, not equivalent predicates."
+    },
+    {
+      "source_line": 310,
+      "label": "OPEN 3",
+      "route": "DYAD-OPEN-SPIRAL-RESIDUAL",
+      "status": "CLOSED_SCOPED",
+      "atlas_line": 382,
+      "scope": "Lifecycle already counted; result routes 3a/3b and fit record 3c."
+    },
+    {
+      "source_line": 311,
+      "label": "OPEN 21",
+      "route": "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+      "status": "CLOSED_SCOPED",
+      "atlas_line": 382,
+      "scope": "Lifecycle already counted; R9 premise."
+    },
+    {
+      "source_line": 312,
+      "label": "OPEN 19",
+      "route": "DYAD-THM-FORMAL-CENTRALIZER",
+      "status": "CLOSED_SCOPED",
+      "atlas_line": 382,
+      "scope": "Lifecycle already counted; formal only."
+    }
+  ],
+  "b5_lifecycle": {
+    "source_line": 211,
+    "label": "DYAD-OPEN-B5-ALLP",
+    "result": "DYAD-ALG-B5-ALLP-NONVANISHING",
+    "atlas_lines": [
+      382,
+      447
+    ],
+    "kind": "UNTAGGED_CLOSED_LIFECYCLE",
+    "scope": "Result separately registered. b=5 p>=6, not all b>=5; no new result RID for module name."
+  },
+  "appendix_b": [
+    {
+      "source_line": 1366,
+      "kind": "WITHDRAWN_UNSUPPORTED_NOT_FALSIFIED",
+      "atlas_route": "L341,365,544",
+      "scope": "Undelivered contraction constants (64,1/256,1/1024) and 53.3157 not certified; looser delivered bound does not disprove them."
+    },
+    {
+      "source_line": 1368,
+      "kind": "RETIRED_WORDING",
+      "atlas_route": "L338,358,365; owner §6.5/6.9/6.14",
+      "scope": "Four wording corrections: raw one-step jet vs normalized dictionary; raw O(|W|^4), not O(|W|^5); ray burst includes Q0^(5/2); h3=0 archival gauge only. Keep corrective constraints, not four new claims."
+    },
+    {
+      "source_line": 1370,
+      "kind": "OPERATIVE_FAIL",
+      "atlas_route": "L316",
+      "scope": "6phi² crossing target rejected."
+    },
+    {
+      "source_line": 1371,
+      "kind": "OPERATIVE_FAIL",
+      "atlas_route": "L368",
+      "scope": "General real-analytic residual gauge invariance of Im(nu5) rejected."
+    },
+    {
+      "source_line": 1372,
+      "kind": "OPERATIVE_FAIL",
+      "atlas_route": "L460; Q403 law family",
+      "scope": "Universal q=4,(0,3) cancellation false by p=12 witness."
+    },
+    {
+      "source_line": 1373,
+      "kind": "RETRACTED_REFRAMED",
+      "atlas_route": "L440,544",
+      "scope": "G04(10) not divisor inheritance; B4 vanishing proved p>=6."
+    },
+    {
+      "source_line": 1374,
+      "kind": "OBSOLETE_HEURISTIC",
+      "atlas_route": "L460,554",
+      "scope": "Rectangular M(D) support counting replaced by reachable-basis projector; missing definitions still open."
+    },
+    {
+      "source_line": 1375,
+      "kind": "NOT_CONFIRMED",
+      "atlas_route": "L556",
+      "scope": "Itinerary-shift mechanism not confirmed; retain window-dependent problem, no universal impossibility claim."
+    },
+    {
+      "source_line": 1376,
+      "kind": "BOUNDARY_WORDING_REFERRAL",
+      "atlas_route": "L447,563",
+      "scope": "A-DYAD-15: restrict clean theorem to b=2,3,4 with p>=b+2; preserve b=5 nonvanishing and higher-b OPEN. Additional small-p examples only as stated; owner correction pending."
+    }
+  ],
+  "provisional_reference": {
+    "source": "Atlas L384",
+    "token": "*DYAD:six-step-cubic-jet",
+    "candidate": "DYAD-ALG-SIXSTEP-CUBIC-JET",
+    "atlas_line": 337,
+    "disposition": "NO_EXACT_PROVISIONAL_HEAD; typed leading-order reference candidate, not full phase-remainder equivalence",
+    "scope": "Replace dangling provisional link only with scoped leading-jet dependency/agreement; full NUMGEN L-PHASE has its own proof and scope. No owner repin; G4 verify."
+  },
+  "limits": [
+    "Overlapping route populations, not additive scientific claims or findings.",
+    "Original 354 findings and 725 prior identities unchanged; 155 DYAD rows already included.",
+    "All proposed typed homes/exclusions remain unapplied and require semantic review.",
+    "Not every unnumbered source statement scanned; no recovered missing lemma or definitions; no source proof or native checker replay.",
+    "No new owner RID, consumer repin, canonical edit, independent review, adoption, merge or publication."
+  ]
+}
