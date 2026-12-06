@@ -27,7 +27,7 @@ sys.path.insert(0, HERE)
 import dyad_open20_an_stage3c_lib as L
 import dyad_open20_an_stage3c_w4_zone1 as W4
 
-REF = os.path.join(HERE, '..', 'open20-an', 'stage3c-a')
+REF = os.path.join(HERE, '..', 'open20-an', 'stage3c-b', 'r4-ref')                # the r4 references of W3
 RUN_STATUS = 'stage 3c-b run; one output of the run; the verdict is the ledger of the run with its replay, not this file'
 
 

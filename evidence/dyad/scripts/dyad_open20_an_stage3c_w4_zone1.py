@@ -41,7 +41,7 @@ import dyad_open20_an_stage3b_tube_sampling as T
 STAGE2_SHA = '6ca8c663061ce2fa9e062938a1e6046c932da4cbddccc6e3e2c3de4df68c477e'
 # r4 (finding B1): W3 is pinned by L.canonical_digest (the output without its 'status' field), equal in a development
 # run and in a 3c-b run.  The r3 pin compared raw file hashes, which differ between the two kinds of run.
-W3_CANON = {'w3_zone2_F.json': '2445344e656517c1e8b9a6778f34a1c81ea787c47411a650f46693c346b55761', 'w3_zone2_G.json': 'a3b5be6a582a29eec170c15c22033ebb411d1c1ae04e12089cf493efb494583a'}
+W3_CANON = {'w3_zone2_F.json': 'c93ef1ecfad1f20ee88eeb61b5f3788de39dc0dffdfb59795388a4b25f650da9', 'w3_zone2_G.json': 'a7001c5a098e24ad4cc5250f7551a9d4ee75ccf99a83d7fd170f4e76c23f17ab'}
 XI0, SIGMA, KAPPA = '0.05', '0.05', '0.15'
 MARGINS = ('guard_low', 'guard_high', 'A1_first', 'A1_second', 'A2', 'B')
 MARGINS_INV = ('inv_disc', 'inv_i', 'inv_ii')
