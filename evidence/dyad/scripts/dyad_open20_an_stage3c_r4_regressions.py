@@ -12,6 +12,11 @@ DEVELOPMENT CHECK.  Not a certificate.  Each case reproduces the failure a findi
   B3  leg_G identified the local inverse with G only through its final, tightened discs.  Checks: on the first three
       steps of leg G (full fibre) every first source disc lies in S1, and the margins are recorded; with S1 cut to
       |xi| <= 0.30 the leg stops at the first step with AssertionError, before any tightening (negative).
+  B4  r3 justified the overlap of float cover rectangles by a relative margin 1e-12; the reviewer's witness (two
+      adjacent depth-5 radial cells of W3) has an exact positive gap.  Checks: the witness gap is positive in exact
+      rationals (the r3 argument fails); in r4 the two corresponding ideal cells of LogPolarGrid share their endpoint
+      (difference enclosed in a ball of radius < 1e-40 around 0) and each disc contains its ideal cell; a disc whose
+      radius is cut by 1 % is refused by the same check (negative); the four children of a cell tile it exactly.
 
 Usage: python3 -I -B dyad_open20_an_stage3c_r4_regressions.py --out OUT.json        (exit 0 iff every case passes)
 """
@@ -78,10 +83,44 @@ def b3():
     return all(ok.values()), dict(ok, first_sources=src)
 
 
+def b4():
+    from fractions import Fraction as Fr
+    from flint import arb
+    sl = Fr(float.fromhex('-0x1.7f2ce86be53eap+1')); sr = Fr(float.fromhex('-0x1.7f188d31cbd26p+1'))
+    h = Fr(float.fromhex('0x1.45b3a196c2768p-12')); q = 1 + Fr(1, 10 ** 12)
+    gap = (sr - q * h) - (sl + q * h)
+    ok = dict(witness_gap_positive=gap > 0 and gap == Fr(14154884325943, 230584300921369395200000000000))
+    K, a, SER, MC, rep = L.build_engine(rem=((0.90, 8000),))
+    TAU = L.tau_coefficients(); TB = L.Tube(K, TAU, 0)
+    G = L.LogPolarGrid(K, '0.05', TB.chart_s[0], TB.chart_s[1], TB.chart_s[2], 0.02)
+    # the depth-5 radial index whose float centre is the witness's left cell
+    i = min(range(G.ns << 5), key=lambda i: abs(G.floats((5, i, 0))[0] - float(sl)))
+    ok['witness_located'] = abs(G.floats((5, i, 0))[0] - float(sl)) < 1e-12 and abs(G.floats((5, i + 1, 0))[0] - float(sr)) < 1e-12
+    A, B = G.ideal((5, i, 0)), G.ideal((5, i + 1, 0))
+    ok['shared_endpoint'] = bool(abs(B[0] - A[1]) < arb('1e-40'))
+    for k in (0, (G.nt << 5) - 1):
+        G.disc((5, i, k)); G.disc((5, i + 1, k))
+    ok['discs_contain_ideal_cells'] = True
+    real_assert = L._assert_up
+    try:
+        L._assert_up = lambda f, v: real_assert(f * 0.99, v)
+        try:
+            G.disc((5, i, 0)); ok['cut_radius_refused'] = False
+        except ArithmeticError:                                 # _assert_up refuses
+            ok['cut_radius_refused'] = True
+    finally:
+        L._assert_up = real_assert
+    P = G.ideal((2, 7, 11)); C = [G.ideal(c) for c in G.children((2, 7, 11))]
+    tiny = arb('1e-40')
+    ok['children_tile_parent'] = bool(abs(C[0][0] - P[0]) < tiny and abs(C[3][1] - P[1]) < tiny and abs(C[0][2] - P[2]) < tiny
+                                      and abs(C[3][3] - P[3]) < tiny and abs(C[0][1] - C[2][0]) < tiny and abs(C[0][3] - C[1][2]) < tiny)
+    return all(ok.values()), dict(ok, witness_radial_index=i, witness_gap=str(gap))
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--out', required=True); o = ap.parse_args()
     g, info = {}, {}
-    for name, f in (('B1_canonical_seam_pin', b1), ('B2_fixed_walls', b2), ('B3_first_source_in_S1', b3)):
+    for name, f in (('B1_canonical_seam_pin', b1), ('B2_fixed_walls', b2), ('B3_first_source_in_S1', b3), ('B4_exact_ideal_cells', b4)):
         g[name], info[name] = f()
     ok = all(g.values())
     json.dump({'gates': g, 'info': info, 'all_pass': ok, 'control': None,

@@ -809,7 +809,8 @@ class Tube:
         _check_wall(j, self.cw)
         self.eps = arb(rstar) / (self.xi_alpha(xs) * arb('1.25') ** (-self.q3) * (self.cw + arb('0.15')) ** (-self.q3))
         # chart sector and guard core (in xi): radius limits and argument limits in units of pi
-        self.chart = (arb('0.60'), arb('-0.20'), arb('0.30')) if j == 0 else (arb('0.60'), arb('0.03'), arb('0.50'))
+        self.chart_s = ('0.60', '-0.20', '0.30') if j == 0 else ('0.60', '0.03', '0.50')   # r4 (B4): exact decimals
+        self.chart = tuple(arb(v) for v in self.chart_s)
         self.core = (arb('0.47'), arb('-0.08'), arb('0.20')) if j == 0 else (arb('0.42'), arb('0.09'), arb('0.43'))
 
     def tau(self, x):
@@ -1460,3 +1461,78 @@ def piece_disc(K, s, t, hs, ht):
     hmax = (arb(hs) ** 2 + arb(ht) ** 2).sqrt() * (1 + arb('1e-12')) + off
     _assert_up(r, _up(xc) * (hmax.exp() - 1))
     return xc, r
+
+
+# ----------------------------------------------------------------------------------------------------------------------
+# r4 (finding B4): covers by exact ideal cells.
+class LogPolarGrid:
+    """The cover of a log-polar rectangle  log r0 <= log|xi| <= log r1,  a0 pi <= arg xi <= a1 pi  by ideal cells.
+
+    A cell is an index triple (d, i, k): depth d >= 0, radial index 0 <= i < ns 2^d, angular index 0 <= k < nt 2^d, and
+    its ideal rectangle is
+        [s0 + i ds_d, s0 + (i + 1) ds_d] x [t0 + k dt_d, t0 + (k + 1) dt_d],   ds_d = (s1 - s0) / (ns 2^d),  likewise dt_d,
+    with s0 = log r0, s1 = log r1, t0 = a0 pi, t1 = a1 pi exact (here: balls that contain the exact values).  The four
+    children of (d, i, k) are (d + 1, 2i + e, 2k + f), e, f in {0, 1}; their ideal rectangles partition the parent's.  So
+    every set of leaves of the subdivision tree partitions the whole rectangle, by index arithmetic alone: no rounding
+    of rectangle edges enters the covering claim (r3 used float edges and a relative margin 1e-12; review B4 showed
+    that this does not imply overlap at depth 4-5).  Floats are used only to choose disc centres; disc() then checks
+    in ball arithmetic that the disc contains the ideal cell."""
+    def __init__(self, K, r0, r1, a0, a1, h0):
+        import math
+        self.K = K
+        self.r0, self.r1, self.a0, self.a1 = str(r0), str(r1), str(a0), str(a1)
+        self.s0, self.s1 = arb(self.r0).log(), arb(self.r1).log()
+        self.t0, self.t1 = arb(self.a0) * arb.pi(), arb(self.a1) * arb.pi()
+        self.ns = math.ceil((math.log(float(self.r1)) - math.log(float(self.r0))) / h0)
+        self.nt = math.ceil((float(self.a1) - float(self.a0)) * math.pi / h0)
+        assert self.ns >= 1 and self.nt >= 1
+
+    def roots(self):
+        return [(0, i, k) for i in range(self.ns) for k in range(self.nt)]
+
+    @staticmethod
+    def children(cell):
+        d, i, k = cell
+        return [(d + 1, 2 * i + e, 2 * k + f) for e in (0, 1) for f in (0, 1)]
+
+    def ideal(self, cell):
+        d, i, k = cell
+        assert 0 <= i < self.ns << d and 0 <= k < self.nt << d
+        ds = (self.s1 - self.s0) / (self.ns << d); dt = (self.t1 - self.t0) / (self.nt << d)
+        return (self.s0 + i * ds, self.s0 + (i + 1) * ds, self.t0 + k * dt, self.t0 + (k + 1) * dt)
+
+    def floats(self, cell):
+        """Float centre and half-sides of the cell (reporting and sampling only)."""
+        slo, shi, tlo, thi = self.ideal(cell)
+        return (float(((slo + shi) / 2).mid()), float(((tlo + thi) / 2).mid()),
+                float(((shi - slo) / 2).mid()), float(((thi - tlo) / 2).mid()))
+
+    def disc(self, cell):
+        """Centre xc (a point) and float radius r of a disc in x = xi / c that contains the ideal cell, with the check
+        in ball arithmetic: for log(c x) = sigma + i theta in the cell, x / xc = exp(delta), delta = sigma + i theta -
+        log(c xc), |delta| <= dmax = sqrt(max|sigma - Re L|^2 + max|theta - Im L|^2), L = log(c xc) (principal; the
+        cells lie in -pi < arg xi < pi), so |x - xc| <= |xc| (exp(dmax) - 1) <= r.  ArithmeticError (from _assert_up) if not."""
+        import math
+        s, t, hs, ht = self.floats(cell)
+        cabs = float(abs(self.K.c).mid()); carg = float(self.K.c.arg().mid())
+        xc = acb(arb(s - math.log(cabs)), arb(t - carg)).exp(); xc = acb(xc.real.mid(), xc.imag.mid())
+        r = float(abs(xc).upper()) * (math.exp(math.hypot(hs, ht)) - 1) * (1 + 1e-9)
+        slo, shi, tlo, thi = self.ideal(cell)
+        assert thi < arb.pi() and tlo > -arb.pi(), 'cell outside the principal sheet'
+        Lc = (self.K.c * xc).log()
+        ms = arb(abs(slo - Lc.real).upper()).max(arb(abs(shi - Lc.real).upper()))
+        mt = arb(abs(tlo - Lc.imag).upper()).max(arb(abs(thi - Lc.imag).upper()))
+        dmax = (ms * ms + mt * mt).sqrt()
+        _assert_up(r, _up(xc) * (dmax.exp() - 1))
+        return xc, r
+
+    def describe(self):
+        return dict(r0=self.r0, r1=self.r1, arg_over_pi=[self.a0, self.a1], ns=self.ns, nt=self.nt,
+                    cells='(d, i, k): ideal rectangle s0 + [i, i+1] ds/2^d x t0 + [k, k+1] dt/2^d')
+
+
+def leaf_digest(leaves):
+    """SHA-256 of the sorted leaf list [(d, i, k, status)] (r4, B4: identity of a cover, not only its counts)."""
+    import hashlib
+    body = json.dumps(sorted([list(c) + [st] for c, st in leaves]), separators=(',', ':'))
+    return hashlib.sha256(body.encode('ascii')).hexdigest()

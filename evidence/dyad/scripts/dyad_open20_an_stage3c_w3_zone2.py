@@ -58,16 +58,17 @@ def main():
     if o.control == 'CORE':
         TB.core = (arb('0.44'), TB.core[1], TB.core[2])
     sigma = '0.5' if o.control == 'SIGMA' else SIGMA
-    cabs = float(abs(K.c).mid()); carg = float(K.c.arg().mid())
-    alo, ahi = float(TB.chart[1]) * math.pi, float(TB.chart[2]) * math.pi
-    ns = math.ceil((math.log(RMAX) - math.log(o.rho0)) / H0); nt = math.ceil((ahi - alo) / H0)
-    hs = (math.log(RMAX) - math.log(o.rho0)) / ns / 2; ht = (ahi - alo) / nt / 2
-    stack = [(math.log(o.rho0) + (2 * i + 1) * hs, alo + (2 * k + 1) * ht, hs, ht, 0) for i in range(ns) for k in range(nt)]
-    cnt = collections.Counter(); bydepth = collections.Counter(); unresolved = []; passed = []
+    # r4 (B4): the cover is a tree of exact ideal cells of LogPolarGrid; every leaf's disc is checked to contain its
+    # ideal cell, and the leaves partition the zone-II rectangle by index arithmetic.
+    assert TB.chart_s[0] == '%.2f' % RMAX
+    G = L.LogPolarGrid(K, repr(o.rho0), TB.chart_s[0], TB.chart_s[1], TB.chart_s[2], H0)
+    stack = list(G.roots())                                  # same traversal order as r3
+    cnt = collections.Counter(); bydepth = collections.Counter(); unresolved = []; passed = []; leaves = []
     mins = dict(dre=None, dh=None, margin_B=None); where = {}; max_a2 = 0.0; max_rr = 0.0
     while stack:
-        s, t, hs_, ht_, dep = stack.pop()
-        xc, r = L.piece_disc(K, s, t, hs_, ht_)                # with the machine check of the covering claim (W8)
+        cell = stack.pop(); dep = cell[0]
+        s, t, hs_, ht_ = G.floats(cell)
+        xc, r = G.disc(cell)                                    # disc contains the ideal cell (ball arithmetic; r4 B4)
         if float(abs(xc).upper()) + r >= XENG:                  # outside the range of the engine: only 'out' is possible
             f, sec = TB.functionals(xc + acb(arb(0, r), arb(0, r)))
             st, inf = ('out', {}) if (f <= 1 or sec <= TB.cw) else ('guard', {})
@@ -75,15 +76,13 @@ def main():
             st, inf = L.piece_check(SER, MC, TB, xc, r, sigma, kappa=KAPPA, inverse=(j == 1))
         if st in ('fail', 'guard'):
             if dep < MAXDEPTH:
-                for ds in (-hs_ / 2, hs_ / 2):
-                    for dt in (-ht_ / 2, ht_ / 2):
-                        stack.append((s + ds, t + dt, hs_ / 2, ht_ / 2, dep + 1))
+                stack.extend(G.children(cell))
                 cnt['cut'] += 1
                 continue
             unresolved.append(dict(abs_xi=float('%.5g' % math.exp(s)), arg_over_pi=float('%.5g' % (t / math.pi)), status=st,
                                    why=inf.get('why')))
             break                                                # stop rule: the run ends at the first unresolved piece
-        cnt[st] += 1; bydepth['%s_depth%d' % (st, dep)] += 1
+        cnt[st] += 1; bydepth['%s_depth%d' % (st, dep)] += 1; leaves.append((cell, st))
         if st == 'pass':
             passed.append((s, t, hs_, ht_))
             for k in mins:
@@ -95,7 +94,8 @@ def main():
                       counts=dict(cnt), by_depth=dict(sorted(bydepth.items())),
                       smallest={k: (None if v is None else float('%.4g' % v)) for k, v in mins.items()}, smallest_at=where,
                       largest_relative_step=float('%.4g' % max_a2), largest_preimage_disc_ratio=float('%.4g' % max_rr),
-                      unresolved=unresolved, stopped_at_first_unresolved_piece=bool(unresolved))
+                      unresolved=unresolved, stopped_at_first_unresolved_piece=bool(unresolved),
+                      grid=G.describe(), leaves=len(leaves), leaf_digest=L.leaf_digest(leaves))
     info['ENG'] = dict(max_tail_at_1p02=float('%.3g' % rep['max_tail_at_1p02']),
                        remainder_constants=[{k: float('%.5g' % v) for k, v in m.items()} for m in rep['remainder_constants']])
 
