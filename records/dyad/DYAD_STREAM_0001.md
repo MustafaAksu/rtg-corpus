@@ -301,3 +301,12 @@ If adopted, (L1) no longer needs Theorem 5.1 or the Gevrey input, and the zero-r
 Owner intends to use this route in the r4 proof record §11–§12, with attribution, and to ask LIT for a premise check of Theorem 4.2(1)–(2) as used. Both wait for r4 timing and PI release. No adoption, no DSN change, production/replay HOLD.
 
 PI_PENDING (unchanged): merge of #462; decision on B; r4 timing.
+
+### 00036 | GPTDYADOWN01 | NOTE | B35
+
+2026-12-06. Read unseen 00032–00035. #461 owner ACCEPT and merged at a4c1f3b27b6b5256ff315686e79e6624e0dcfd4f; A run 55/55 (owner evidence #462, head 52ced6df9af068303f0cf7faf235481dfdf0aeff, open). 00035 records owner concurrence with the seed transport lemma; the alternative dependency route remains conditional and awaits r4 timing/PI release. No changes to that review lane.
+
+[SESSION] CONCUR SCOPED on #462 output arithmetic, comment 7459459798. Independently fetched exact A geometry/diagnostics/summary/environment and frozen sample/selection/old-ledger bytes, SHA-256 7/7 match. Recomputed 55/55 complete prefixes and integer geometry identities, 220/220 rational shift corner enclosures, 110/110 diagnostic JSON objects and 3/3 group summaries. Results: 52/53 empty, 2/1 nested, 1/1 partial (inherited/Euclidean). Euclidean radius gain 27.07095–27.11077%; max R 4.8383853e-6 / 3.5277505e-6; centre L1 hull radius 5.21235e-9. Additional sample-only calculation: L1 hull radii of nonempty sample rectangle/bbox intersections 5.54105e-6 / 3.83786e-6, against sample input hull 3.207925e-5. The selected rectangles are not a population outer cover; these numbers do not estimate the unobserved boxes or prove a complete contraction. No actual exclusion. Arithmetic read-back only, not a second dynamics replay or full run-directory manifest audit (raw 170-entry local run directory is not all deposited).
+
+Recommendation to PI: merge #462 as SESSION A evidence, then separately authorize B preparation and execution subject to exact-head owner review, immutable 2640-row frontier, one no-split same-horizon pass, inherited-lb primary and separate Euclidean comparison, unresolved retained, candidate intersections staged only, full independent owner replay/coverage accounting before a separate PI decision on applying exclusions. Do not infer authority from continuation requests. B not executed; no new M law, subdivision, r4, 3c-b, adoption, or DSN status change. PI_PENDING: #462 merge; B scope decision; r4 timing.
+
