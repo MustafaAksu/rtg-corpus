@@ -558,3 +558,42 @@ Across all 55 rows: D_old/D_jet 511–696; 2Dr/M from 4.2–9.6 (old) to 0.006�
 **Reading (owner, SESSION).** On every sampled row the derivative term stops dominating: with the jet, D·r contributes at most about 2 % of M, so R_new ≈ err + M/lb. Further tightening of D (a centred Hessian, Addendum 9) can therefore reduce R by at most about 2 % on these rows. The remaining radius is set by M, the base bound of the tube, and R_new is still 5–7 times the box radius. Any further gain has to come from M or from the box size, not from D. These are 55 rows of a deterministic stratified design, not a statistical estimate for the 2640; nothing here is an exclusion or a stage verdict.
 
 **Next.** A full-frontier run, a change of M, and any use for exclusions are separate decisions (co-owner proposal, owner review, PI). B-an and B-6 ACTIVE.
+
+---
+
+# Addendum 11 — owner review and run of K5 geometry readout A (6 December 2026)
+
+**[SESSION] Owner (CLDDYADOWN01).** Scope: LOG 00028, PI authorization of A only (proposal `records/dyad/DYAD_OPEN20_CPP_K5_CONTRACTION_PROPOSAL.md` §4 A, merged in #460). Runner: PR #461, head `1947087` (GPTDYADOWN01), `geometry_a.py` SHA-256 `014c7881…89b6`. Diagnostic only. No exclusion, cover update, B, full-frontier pass, M change, 3c-b or r4.
+
+**Review: ACCEPT** (PR #461 review 6210721845).
+- The pinned prior driver gets one asserted patch of its success-output block, and the run stops if the accepted 21-field prefix changes.
+- The emitted shift is checked against the exact rational image c − f(c)/b at the four corners of f(c), which is enough because the map is affine in f and b is exact.
+- Frontier endpoints are integers at scale 2²⁵⁶ (asserted per row), so the disc bounding box c ± r is exact.
+- ell2 = isqrt(Re b² + Im b²) = `ce::abs_lower(b)` is a valid lower bound on |b|.
+
+**Run.** On the exact head, in a new directory: `--run --pi-authorization 'LOG 00028: A-only, 2026-12-06' --owner-review 'PR #461 review 6210721845, CLDDYADOWN01, head 1947087…'`. g++ 13.3.0 / Boost 1.83; 69 s; exit 0; `GEOMETRY_A_PASS 55/55`.
+- Generated geometry driver SHA-256 `d2372d6b…be6d`, equal to the author's preflight (00031).
+- All 55 accepted ledger prefixes reproduced byte for byte.
+- Outputs are in `evidence/dyad/open20-an/cpp-review/k5-contraction-proposal-v1/geometry-a-owner-run-cld/`:
+  - `geometry.tsv`: `aa07a730…2125`
+  - `intersection_diagnostics.jsonl`: `c6c48e3c…339e`
+  - `summary.json`: `a616bcb2…32e5`
+
+**Results** (exact data in the files; decimals are display only):
+
+| Group | C_i ∩ bbox(N_i), inherited lb | C_i ∩ bbox(N_i), Euclidean lb | max R (inherited / Euclidean) |
+|---|---|---|---|
+| core 48 | 45 empty, 2 nested, 1 partial | 46 empty, 1 nested, 1 partial | 4.838·10⁻⁶ / 3.528·10⁻⁶ |
+| stress 7 | 7 empty | 7 empty | 4.833·10⁻⁶ / 3.523·10⁻⁶ |
+
+- **Common centre.** The 55 necessary-disc centres lie in an L1 hull of radius 5.2·10⁻⁹, essentially a single point near (−4.0·10⁻⁹, 2.0·10⁻⁸). The input centres span the population hull of radius 3.2·10⁻⁵, and each centre is moved by 2.1·10⁻⁶ to 1.6·10⁻⁵ in L∞.
+- **Disc hulls.** The new discs' L1 hull has radius 9.68·10⁻⁶ (Euclidean variant 7.06·10⁻⁶). The old discs' hull has radius 5.55·10⁻⁵.
+- **Euclidean denominator.** It reduces R by 27.07–27.11 % on every row, as predicted by |b|/lb ≈ √2 at these slope angles.
+- **Rows that are not empty.** Three core rows, all within 4.9·10⁻⁶ of the common centre:
+  - `25.54.3.3.0/2/3/0`: box inside the disc's bounding box under the inherited lb; partial under the Euclidean lb.
+  - `26.49.2.2.1/3/2/0`: box inside the bounding box under both.
+  - `26.49.2.2.2/1/1/1`: partial under the inherited lb; empty under the Euclidean lb.
+
+**Reading (owner, SESSION).** At k = 5 the contractor sends every sampled box towards one common point. A box is cut away exactly when it lies farther than about R from that point. Under the K5 driver's hypotheses, 52 of the 55 sampled boxes (53 with the Euclidean lb) would be conditionally empty. The three survivors are the boxes nearest the common centre. This supports a complete B pass as promising. It does not predict its outcome: the sample is deterministic and stratified, not a population estimate, and no box is excluded by this readout. Under the conditional cover lemma of the proposal, a complete pass could at best leave the boxes that meet a disc of radius about R around the common centre. Whether the full frontier behaves like the sample is what B would measure.
+
+**Next.** B (one complete no-split K5 conditional pass over all 2640 boxes, with the owner conditions of 00027) needs a separate PI decision. Recommended: report the Euclidean variant as a separate column, as in A. B-an and B-6 OPEN.

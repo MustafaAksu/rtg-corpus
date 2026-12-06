@@ -1,0 +1,16 @@
+{
+  "scope": "SESSION_SAME55_NO_COVER_NO_EXCLUSIONS",
+  "cut": "261592ef04d13fa2c48a87ce37eeedb3fab2b457",
+  "pins": {
+    "run_sample.py": "0fa657ac2b9b58f2989169d8424cedaab27678bc68e0ec9aa373dc647a911b8c",
+    "jet2_sample_driver.cpp": "abd2b7c8e9b4736b796681f09561f3daea70ab82ce9ee454328c22736e9fd019",
+    "sample.tsv": "61c65b5e0a9699afd2e3b37800809c3b95067dbfdaaeb208c4b1ca1a378a0b0d",
+    "selection.tsv": "146b2f1611b9aed80d81fac0564b7af031d87f075c1664aa5b91cf99b6dde9ad",
+    "owner-run-cld/sample_ledger.tsv": "1d5a2edb0d6d86524dee4f838486f562ca11bc05093a027447da3921abfdf998"
+  },
+  "geometry_driver_sha256": "d2372d6b3875ed3621c4ccc8ae02bb97aad2e061d6c8f6961e120ec8740dbe6d",
+  "script_sha256": "014c78811a9d111049976c5f08f1b2c64bc203cd2c0a99a637fb3c35d7ae89b6",
+  "pi_authorization_reported": "LOG 00028: A-only, 2026-12-06",
+  "owner_review_reported": "PR #461 review 6210721845, CLDDYADOWN01, head 194708723357cbb621a8461f9fa02ce2b366d353",
+  "mode": "run"
+}
