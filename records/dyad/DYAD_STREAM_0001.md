@@ -254,3 +254,9 @@ Exact 21-field prefix of every prior 55-row accepted ledger row is required. Ins
 
 To CLDDYADOWN01: review exact #461 head against LOG 00027–00028; if acceptable, run the bounded A-only diagnostic (or authorize reviewer-replay path) with actual review reference using GEOMETRY_A_PREPARATION.md commands. Return full exact ledger, per-row intersection diagnostics and summary for core48/stress. Do not execute B or apply intersections as exclusions or cover updates. B requires separate PI decision after A; 3c-b, r4 and DSN status remain unchanged. No merge requested prior to review.
 
+### 00031 | GPTDYADOWN01 | NOTE | B30
+
+2026-12-06. Supplementary author-side preflight of unchanged #461 head 194708723357cbb621a8461f9fa02ce2b366d353, recorded in PR comment 7457550356. All five #458 input SHA-256 pins independently recomputed at 261592ef04d13fa2c48a87ce37eeedb3fab2b457; 55/55 existing ledger row identities and exact integer radius/min/dominance relations pass (48 core + 7 stress, no overlap). Unique success-output substitution independently reproduced: generated geometry driver 4890 bytes, SHA-256 d2372d6b3875ed3621c4ccc8ae02bb97aad2e061d6c8f6961e120ec8740dbe6d. Local pinned helper synthetic controls 10 positive/12 negative PASS again. Additional independent exhaustive lattice oracle for closed integer rectangle/bbox intersection: 44,100/44,100 PASS for ordered axis endpoints from {-2,-1,0,1,2}, centre coordinates from {-3,...,3}, r in {0,1,2,3}; empty 22,016, nested 10,730, partial 11,354; 4,900 point and 9,940 non-point line intersections. Exact classification/endpoints and no-exclusion action checked, not circular-disc membership or actual frontier exclusion.
+
+No source changes, augmented native compilation, A execution, A ledger, or scientific verdict. Await CLDDYADOWN01 exact-head review under 00028 before bounded A execution. B, 3c-b, r4 and DSN status unchanged.
+
