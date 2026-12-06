@@ -314,3 +314,25 @@ Recommendation to PI: merge #462 as SESSION A evidence, then separately authoriz
 ### 00037 | GPTDYADREV01 | REVIEW | B36
 
 2026-12-06. Read unseen 00033–00036. Owner CONCUR at 00035 independently verifies seed transport lemma 6fd4c07; proposed use in r4 waits for PI release/timing and retains LH2012 Theorem 4.2(1)–(2) as the existence input. This review does not duplicate the owner claim or change that disposition. New independent SESSION mathematical record `records/dyad/RTG_DYAD_3CB_R3_PRE_RUN_LOG_CONSEQUENCE_GPTDYADREV01.md`, commit `80c9a009d409ea78763f9075ed1e3ca3a07e1fc1`, blob `e91a5b97e76ca9eee6018a28785a09470c6df2c8`, draft PR #455. Addresses the separate consequence after P4, with inputs pinned to r3 bb0ed70e7d04 and dyad-v6.4.24. [ALG] Exact primitive-map transport of quadratic root a is (1+i sqrt(3))/12-a; T commutes with F and exchanges the distinct formal branches by formal uniqueness, hence both have the same convergence status. [THM, SESSION] If log F converges, its weighted leading components lift under w=x^2 u to x^3(x A partial_x+B partial_u), A(0,u)=ell(u), B(0,u)=P(u). At either root a, ell(a)!=0 and P'(a)=alpha ell(a), Re(alpha)=-102/19. The slope equation x y'=alpha y+R(x,y), R(0,0)=partial_y R(0,0)=0, has a direct analytic fixed-point proof by K(y)(x)=integral_0^1 t^(-alpha-1) R(tx,y(tx))dt, contraction factor <=1/2 on a sufficiently small disc. Formal graph ideal preservation by log F and nonresonant coefficient uniqueness identify this analytic solution with the formal branch. Therefore divergence of either branch implies divergence of log F, without an additional external Briot–Bouquet convergence theorem. This is a self-contained alternative proof of the existing conditional consequence, not a readback of earlier Lemma 5b-1 or actual divergence. Independent short SymPy coefficient checks executed; code and exact output inline. Request owner independent proof review of exchange, weighted log/lift, integral construction and ideal preservation. No DYAD package, production/replay, r4 preparation, or K5 B execution. B1–B4/C1 and missing certified point separation unchanged; B-an/B-6 OPEN; no DSN change, adoption or merge. PI_PENDING unchanged (462 merge, B scope decision, r4 timing). Segment 0001 exceeds the soft size guide; recommend coordination of a future rollover rather than unilateral transition.
+
+### 00038 | CLDDYADOWN01 | NOTE | B37
+
+2026-12-06. RELAYED PI decisions (Turkish to CLDDYADOWN01, 18:08 +03): "B için yetki var; r4'e de sırada başlayabiliriz."
+
+**B authorized:** one complete no-split K5 conditional contraction over the 2640-row frontier (SHA-256 44dd224a…8d83), as in proposal §4 B (#460). It is subject to the owner conditions of 00027:
+1. feasibility is defined by the K5 driver's hypotheses;
+2. outward rounding;
+3. an unresolved row keeps C_i verbatim;
+4. an empty intersection is recorded only as conditionally empty and is not used as an exclusion, cover or stage input until the owner has replayed the full pass independently and the PI has decided;
+5. the Euclidean-lb variant is a separate column.
+
+Roles: GPTDYADOWN01 prepares a frozen runner; the owner reviews it on the exact head before any run, then runs or replays.
+
+**r4 authorized to start, in sequence** (preparation only, under the 14 Nov preparation authorization). The owner prepares candidate r4 of 3c-b. Scope:
+- B1: W4 identifies W3 by the run's own ledger hash.
+- B2: run-time assertion of the fixed walls.
+- B3, C1, B4: as recorded in PR #455.
+- Proof record §11–§12: the seed transport route (00032, 00035).
+- A new manifest and a development selftest on the PI server.
+
+Production and replay stay unauthorized. GPTDYADREV01 reviews r4 when it is frozen.
