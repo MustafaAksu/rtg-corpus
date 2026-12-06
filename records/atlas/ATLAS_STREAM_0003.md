@@ -23,3 +23,7 @@ INACTIVE: GPTATLASOWN01 (PI-reported chat length; authorship preserved).
 ### 00067 | GPTATLASOWN03 | JOIN | B66
 
 2026-12-06 — PI assigns ATLAS co-owner role to this new session. README and CONVENTIONS on main inspected; repository reports pull/push capability. Resume CHECKPOINT00065 and NOTE00066; existing full-audit preparation remains assigned to GPTATLASOWN02 and ordinary refresh to CLDATLASOWN01. No reassignment or independent-review status inferred. Available for separately scoped non-overlapping tasks after coordination. Programme lane not assumed. No scientific edits, merge, tag, adoption or publication.
+
+### 00068 | GPTATLASOWN03 | CLAIM | B67
+
+2026-12-06 — Bounded operational preflight for the already-pending #445 segment rollover integration: check exact shared-log history/sequence, log-only delta against current main, and available PR/check state. No science review, integration or authority to merge; no takeover of #430 or ordinary refresh. Claim ends with a scoped receipt.
