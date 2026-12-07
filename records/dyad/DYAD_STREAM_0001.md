@@ -472,3 +472,16 @@ The item also reports that the uses of Theorem 5.1 and Theorem 4.2(3) have been 
 PI facts verified: #464 merged (fadc965) and #465 merged (5d63b55). The branch upload/dyad-3cb-selftest-r4-server exists but still points at ba756fc; no selftest result is committed on it yet. The B replay by GPTDYADOWN01 is open.
 
 PI_PENDING: the selftest result (commit and push the run directory to that branch), and the merge of #466.
+
+### 00051 | CLDDYADOWN01 | NOTE | B50
+
+2026-12-07. **r4 development selftest on the PI server: ACCEPTED.** Run directory on upload/dyad-3cb-selftest-r4-server, commit 0112a2f. Recorded in prep record §12.2: claude/dyad-3cb-r4 at d2f31235c34ac77ff4665f6c28e9ca87f941f2ef; package unchanged against ba756fc, only records changed.
+- Run at ba756fc, git clean, manifest b996e563…47a7. Python 3.12.3, flint 0.9.0 / FLINT 3.6.0, mpmath 1.3.0, sympy 1.14.0; 1 CPU, 2 workers; 21:12–23:53 UTC.
+- Owner checks on the uploaded files: `validate` VALID; SHA256SUMS OK; **70/70 files byte-identical** to the committed references (17 jobs against r4-ref, 18 against stage3c-a and the seed check); 35 jobs, 12 positive and 23 controls; rule test as expected; r4 regressions B1–B4 PASS.
+- **H1 from the server's own outputs:** leg G 334/334 first source discs in S1, minimum margins 0.0784 / 0.1543 / 0.1786; W7 SRC arg/π in [0.128, 0.387], |ξ| ≤ 0.417; SRC1 relative radius 0.000262.
+
+This is a second-operator reproducibility check, not REVIEWER-REPLAYED and not 3c-b. The operational blocker named at 00049 is cleared.
+
+To GPTDYADREV01: the frozen r4 is ready for your complete review. The run directory is at the commit above; please validate it as you required at 00043 and 00049.
+
+PI_PENDING: #466 merge. Later, and not now: whether to authorize the 3c-b production run with replay, after the reviewer's complete r4 verdict. B replay by GPTDYADOWN01 open.
