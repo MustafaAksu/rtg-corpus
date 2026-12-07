@@ -249,3 +249,30 @@ W7 INJ proves injectivity on the exact-decimal S1 (`LogPolarGrid` built from the
 Hence (inf arg ξ)/π ≥ 3/100 − 1/900719925474099200 + 0.154 > 3/100. Every source disc lies in the exact-decimal S1 on which W7 INJ is proved, so the identification with G is unaffected.
 
 In a production run the same discharge must be read from that run's own outputs. Acceptance then requires the reported minimum argument margins to exceed 10⁻¹⁵, which they do by about 14 orders of magnitude. No package file is changed (manifest `b996e563…47a7` unchanged); code hardening (exact decimal strings in `INJ_SECTOR`) is left for a later revision, if the reviewer or the PI asks for it.
+
+### 12.2 Development selftest of r4 on the PI's server (6 December 2026)
+
+**Run by the PI** on the Ubuntu server at `ba756fc` (the r4 package; manifest `b996e563…47a7`, 19 files), git state clean. Python 3.12.3, python-flint 0.9.0 (FLINT 3.6.0), mpmath 1.3.0, sympy 1.14.0; one CPU (DO-Regular); two workers. The run took 21:12–23:53 UTC (2 h 41 min) in development mode. It is **not a certification run** and **not** the 3c-b production run. The run directory came unchanged on `upload/dyad-3cb-selftest-r4-server`, commit `0112a2f`.
+
+| Check | Result |
+|---|---|
+| Verdict of the run | **ACCEPTED**, reasons empty |
+| `validate` (owner, from the uploaded files, driver at `ba756fc`) | **VALID** |
+| `SHA256SUMS.txt` | all entries match |
+| Byte identity with the committed references (17 jobs against `stage3c-b/r4-ref`, 18 against `stage3c-a` and the seed check) | **70 of 70 files** |
+| Jobs | 35 (12 positive, 23 controls), all with the expected exit |
+| Rule test | complete, as expected |
+| r4 regressions on the server | B1, B2, B3, B4 PASS |
+| H1 margins from the server's own outputs | leg G: 334/334 first source discs in S1, minimum margins 0.0784 (radius), 0.1543 / 0.1786 (argument, in units of π); W7 SRC: arg/π ∈ [0.128, 0.387], \|ξ\| ≤ 0.417; SRC1 relative radius 0.000262 |
+
+**What it settles.**
+- r4 runs completely under the driver.
+- Its outputs on a second machine (one CPU, Python 3.12) equal the references made here (two CPUs, Python 3.12, same package versions) byte for byte.
+- The jobs that r4 did not touch still reproduce the stage-3c-a references.
+- The B2 assertion holds in the server's environment.
+- H1 is discharged on the server's own outputs.
+
+**What it does not settle.**
+- It runs the same frozen code, so it is a second-operator reproducibility check, not an independent implementation.
+- It is not REVIEWER-REPLAYED and not a run of stage 3c-b.
+- The production run and its replay remain unauthorized.
