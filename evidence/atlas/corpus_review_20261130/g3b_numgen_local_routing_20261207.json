@@ -1,0 +1,1035 @@
+{
+  "schema": "atlas-g3-b8b-numgen-local-routing/1",
+  "status": "DRAFT_UNAPPLIED",
+  "date": "2026-12-07",
+  "preparer": "GPTATLASOWN03",
+  "claim": "00079",
+  "draft_parent": "023b5db81ca5f4cf2989635e064380829ac78c1a",
+  "freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "inputs": {
+    "source": {
+      "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+      "blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+      "tag": "numgen-v1.22"
+    },
+    "atlas": {
+      "path": "atlas/RTG_STATE_ATLAS.md",
+      "blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+    },
+    "inventory": {
+      "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+      "blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+    },
+    "d2": {
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md",
+      "blob": "d37ccd3a01a387894818e16c70caeb107f9f550f"
+    }
+  },
+  "checks": {
+    "description": "Bounded structural and locator assertions, not native proof replay.",
+    "assertions": 11
+  },
+  "counts": {
+    "line_start_occurrences": 63,
+    "defining_occurrences": 62,
+    "distinct_keys": 60,
+    "repeated_key_groups": 3,
+    "explicit_reference_occurrences": 1,
+    "prior_ids": 43,
+    "lifecycle_rows": 24,
+    "navigation_rows": 21,
+    "local_exceptions": 7,
+    "appendix_rows": 21,
+    "rejected": 19,
+    "guarded": 2
+  },
+  "heads": [
+    {
+      "atlas_line": 332,
+      "slug": "*NUMGEN:N3C+-projector",
+      "source_loci": "1471–1499",
+      "role": "KEEP_ALG",
+      "scope": "Exact order p; vector charge includes output −1; not a coefficient theorem."
+    },
+    {
+      "atlas_line": 333,
+      "slug": "*NUMGEN:reachable-charge",
+      "source_loci": "1513",
+      "role": "KEEP_ALG_STRUCTURE",
+      "scope": "Charge adds mod p; permitted does not imply nonzero."
+    },
+    {
+      "atlas_line": 334,
+      "slug": "*NUMGEN:N3-boundary",
+      "source_loci": "1533",
+      "role": "GUARD",
+      "scope": "No universal raw vanishing, missing-slot rule or coefficient selection."
+    },
+    {
+      "atlas_line": 342,
+      "slug": "*NUMGEN:explicit-domain",
+      "source_loci": "2141,1069–1075",
+      "role": "IMPORT_COROLLARY",
+      "scope": "DYAD v6.4.18 theorem and ALG corollaries; explicit U_D distinct from U_NG; angular conditions separate."
+    },
+    {
+      "atlas_line": 343,
+      "slug": "*NUMGEN:six-phase-tube",
+      "source_loci": "1043–1067",
+      "role": "KEEP_SCOPE",
+      "scope": "Existential U_NG; F-invariance gives T-invariant tube, not maximal radius."
+    },
+    {
+      "atlas_line": 352,
+      "slug": "*NUMGEN:qstar-witness",
+      "source_loci": "906–921",
+      "role": "KEEP_NUM",
+      "scope": "HP scan candidate, not interval existence or global uniqueness; q_* distinct from q_3/4 and canonical seed."
+    },
+    {
+      "atlas_line": 353,
+      "slug": "*NUMGEN:qstar-identities",
+      "source_loci": "923–932",
+      "role": "KEEP_CONDITIONAL_ALG",
+      "scope": "Exact return-root hypothesis; future distinction when rho6 nonzero."
+    },
+    {
+      "atlas_line": 354,
+      "slug": "*NUMGEN:qstar-3000",
+      "source_loci": "934",
+      "role": "KEEP_NUM",
+      "scope": "Finite orbit; zero eta winding does not mean no internal phase."
+    },
+    {
+      "atlas_line": 387,
+      "slug": "*NUMGEN:remainder-exponent",
+      "source_loci": "2148",
+      "role": "KEEP_CORRECTION",
+      "scope": "Old O(Q²) phase remainder false; nonzero primitive Q^(3/2) term; raw/chart distinct."
+    },
+    {
+      "atlas_line": 388,
+      "slug": "*NUMGEN:LPHASE-exponent-NUM",
+      "source_loci": "2215",
+      "role": "EVIDENCE_ONLY",
+      "scope": "Sampled ratios, not proof input or fresh replay."
+    },
+    {
+      "atlas_line": 389,
+      "slug": "*NUMGEN:LPHASE-indep-NUM",
+      "source_loci": "2908",
+      "role": "EVIDENCE_OUTPUT_UNVERIFIED",
+      "scope": "Independent sampling artifact role verified in registry; exact numerical outputs not inspected here; G5."
+    },
+    {
+      "atlas_line": 393,
+      "slug": "*NUMGEN:imp-DYAD-phase",
+      "source_loci": "67",
+      "role": "IMPORT_REFERENCE",
+      "scope": "Actual DYAD v6.4.18 pin, RID unavailable; shared order-6 coefficient not identity of winding statements."
+    },
+    {
+      "atlas_line": 397,
+      "slug": "*NUMGEN:section-identity",
+      "source_loci": "2121–2127",
+      "role": "KEEP_SCOPE",
+      "scope": "Canonical section, certified one-chart tube."
+    },
+    {
+      "atlas_line": 398,
+      "slug": "*NUMGEN:gate1",
+      "source_loci": "2129–2131",
+      "role": "KEEP_SCOPE",
+      "scope": "Explicit counting predicate; not strict transition equivalence."
+    },
+    {
+      "atlas_line": 399,
+      "slug": "*NUMGEN:gate3",
+      "source_loci": "2137",
+      "role": "KEEP_SCOPE",
+      "scope": "B token on same T orbit; not second generator, numeric run not existential-domain proof."
+    },
+    {
+      "atlas_line": 400,
+      "slug": "*NUMGEN:gate4",
+      "source_loci": "2139",
+      "role": "KEEP_SCOPE",
+      "scope": "Common reachability order; not physical time parameter."
+    },
+    {
+      "atlas_line": 406,
+      "slug": "*NUMGEN:long-horizon",
+      "source_loci": "2074–2092",
+      "role": "KEEP_NUM",
+      "scope": "Finite slip observation and sweep; old negative gate-5 closure withdrawn."
+    },
+    {
+      "atlas_line": 407,
+      "slug": "*NUMGEN:LOGSLIP-NUM",
+      "source_loci": "2094–2117",
+      "role": "HISTORICAL_NUM",
+      "scope": "Finite orbit evidence; later certified closure distinct, no fresh run."
+    },
+    {
+      "atlas_line": 451,
+      "slug": "*NUMGEN:OPEN9-boundary",
+      "source_loci": "1515–1517",
+      "role": "IMPORT_CONSEQUENCE",
+      "scope": "Charge permits both p8 and p12; nonlinear DYAD cancellation/survival not representation selection."
+    },
+    {
+      "atlas_line": 463,
+      "slug": "*NUMGEN:Bessel-projector",
+      "source_loci": "1527–1533",
+      "role": "KEEP_ALG",
+      "scope": "Scalar Fourier pullback vs vector-jet projector; no coordinate bridge assumed."
+    },
+    {
+      "atlas_line": 474,
+      "slug": "*NUMGEN:central-thesis",
+      "source_loci": "49,351–359",
+      "role": "KEEP_HYP",
+      "scope": "Number representations as hypothesis, not ontology theorem."
+    },
+    {
+      "atlas_line": 475,
+      "slug": "*NUMGEN:ladder",
+      "source_loci": "79–111,349–359",
+      "role": "KEEP_DEF_HYP",
+      "scope": "Proof-dependency order not ontological priority."
+    },
+    {
+      "atlas_line": 476,
+      "slug": "*NUMGEN:three-tracks",
+      "source_loci": "112–125",
+      "role": "KEEP_DEF",
+      "scope": "Ordinal, cardinal, cyclic tracks distinct."
+    },
+    {
+      "atlas_line": 477,
+      "slug": "*NUMGEN:arrow-first",
+      "source_loci": "367–373",
+      "role": "KEEP_DEF",
+      "scope": "Admissible composition before labels; G_adm inverse not dynamical T inverse."
+    },
+    {
+      "atlas_line": 478,
+      "slug": "*NUMGEN:U1-quotient-nontest",
+      "source_loci": "375–379",
+      "role": "KEEP_MATH",
+      "scope": "Same invariant in two notations; cannot decide priority."
+    },
+    {
+      "atlas_line": 479,
+      "slug": "*NUMGEN:no-global-log",
+      "source_loci": "381–385",
+      "role": "KEEP_MATH",
+      "scope": "No nontrivial continuous homomorphism; local section and three additive mechanisms distinct."
+    },
+    {
+      "atlas_line": 480,
+      "slug": "*NUMGEN:imp-OFN",
+      "source_loci": "59–65",
+      "role": "IMPORT_REFERENCE",
+      "scope": "Actual OFN v0.10 DEF, not complete phase-state or physical time assertion."
+    },
+    {
+      "atlas_line": 481,
+      "slug": "*NUMGEN:firewall",
+      "source_loci": "75–77",
+      "role": "GUARD_IMPORT",
+      "scope": "Historical guard citations, no RID or cross-branch law transfer."
+    },
+    {
+      "atlas_line": 490,
+      "slug": "*NUMGEN:N1B-MIN",
+      "source_loci": "784–818",
+      "role": "KEEP_ALG",
+      "scope": "Fixed-support total abstract rotation; endpoint recurrence not identity of paths."
+    },
+    {
+      "atlas_line": 491,
+      "slug": "*NUMGEN:state-vs-history",
+      "source_loci": "810,827–877",
+      "role": "KEEP_HYP_GUARD",
+      "scope": "Compactness does not prove physical free histories."
+    },
+    {
+      "atlas_line": 493,
+      "slug": "*NUMGEN:N1C-free-monoid",
+      "source_loci": "836–847",
+      "role": "KEEP_MATH",
+      "scope": "Free monoid and trivial automorphism group; not physical realization proof."
+    },
+    {
+      "atlas_line": 495,
+      "slug": "*NUMGEN:additive-invariant-guard",
+      "source_loci": "877",
+      "role": "GUARD",
+      "scope": "Noncollapsing codomain for sufficient certificate; integer counter circular; not necessary."
+    },
+    {
+      "atlas_line": 496,
+      "slug": "*NUMGEN:block-freeness",
+      "source_loci": "1030–1041,1099–1128",
+      "role": "KEEP_ALG",
+      "scope": "Block contraction separates F powers; T transfer and puncture avoidance A-NUMGEN-07."
+    },
+    {
+      "atlas_line": 498,
+      "slug": "*NUMGEN:bounded-state-unbounded-history",
+      "source_loci": "1163",
+      "role": "KEEP_INTERP",
+      "scope": "Local counterexample, no global time or every bounded orbit statement."
+    },
+    {
+      "atlas_line": 502,
+      "slug": "*NUMGEN:N2-reading",
+      "source_loci": "1246",
+      "role": "KEEP_INTERP",
+      "scope": "Signed comparison of forward histories, not physical reversal."
+    },
+    {
+      "atlas_line": 504,
+      "slug": "*NUMGEN:P3-injectivity",
+      "source_loci": "1276–1294",
+      "role": "KEEP_ALG",
+      "scope": "Local convex-box derivative bound; reflection and orbit merge at stated scope."
+    },
+    {
+      "atlas_line": 513,
+      "slug": "*NUMGEN:N5-C1",
+      "source_loci": "1649–1673",
+      "role": "KEEP_ALG",
+      "scope": "Finite counts on certified common order, no external clock."
+    },
+    {
+      "atlas_line": 514,
+      "slug": "*NUMGEN:prefix-cofinal",
+      "source_loci": "1674–1683",
+      "role": "KEEP_DEF_ALG",
+      "scope": "Unbounded count by finite prefix extension, not elapsed time."
+    },
+    {
+      "atlas_line": 515,
+      "slug": "*NUMGEN:N5-C2",
+      "source_loci": "1684–1697",
+      "role": "KEEP_ALG",
+      "scope": "Finite origin change within one comparison sector."
+    },
+    {
+      "atlas_line": 516,
+      "slug": "*NUMGEN:N5-C3",
+      "source_loci": "1698–1709",
+      "role": "KEEP_ALG",
+      "scope": "Positive integer rescaling only."
+    },
+    {
+      "atlas_line": 517,
+      "slug": "*NUMGEN:N5-C4",
+      "source_loci": "1710–1731",
+      "role": "KEEP_ALG",
+      "scope": "Cofinal N_B forces unique reduced class; not realization."
+    },
+    {
+      "atlas_line": 518,
+      "slug": "*NUMGEN:N5-C5",
+      "source_loci": "1732–1773",
+      "role": "REWORD_PRIOR_REFERRAL",
+      "scope": "Synthetic 13/2 non-admission by control, not global nonmembership. A-NUMGEN-13 retained."
+    },
+    {
+      "atlas_line": 519,
+      "slug": "*NUMGEN:N5-C6",
+      "source_loci": "1775–1811",
+      "role": "KEEP_ALG",
+      "scope": "Density limit six does not bound defect; nonreblocking alone insufficient."
+    },
+    {
+      "atlas_line": 520,
+      "slug": "*NUMGEN:N5-PHYS-1",
+      "source_loci": "1812–1847",
+      "role": "KEEP_ALG",
+      "scope": "Opposite section predicates, scoped bounded 1:1, not dynamic admission."
+    },
+    {
+      "atlas_line": 521,
+      "slug": "*NUMGEN:C7A",
+      "source_loci": "1848–1888",
+      "role": "KEEP_ALG",
+      "scope": "Unique label on certified bounded pairs, not all rationals or field."
+    },
+    {
+      "atlas_line": 522,
+      "slug": "*NUMGEN:C7B-T1..T4",
+      "source_loci": "1982–1990",
+      "role": "KEEP_ALG_COMPOUND",
+      "scope": "Four distinct lemmas; raw vs reduced positive dual counts; no class-change claim where dual activity lost."
+    },
+    {
+      "atlas_line": 523,
+      "slug": "*NUMGEN:Qdyn-lower-bound",
+      "source_loci": "1917–1947,1971–1973",
+      "role": "KEEP_SCOPE",
+      "scope": "Ten labels lower bound only; 1 dynamic via DISC2 distinct from bounded control."
+    },
+    {
+      "atlas_line": 524,
+      "slug": "*NUMGEN:C7C-WD",
+      "source_loci": "1994–2001",
+      "role": "KEEP_DEF",
+      "scope": "Adopted framework, not fulfilled closure; interface-typed partial operation."
+    },
+    {
+      "atlas_line": 525,
+      "slug": "*NUMGEN:C7C-0",
+      "source_loci": "2003",
+      "role": "KEEP_ALG",
+      "scope": "Reciprocal Qbd, not Qdyn closure."
+    },
+    {
+      "atlas_line": 526,
+      "slug": "*NUMGEN:M-1A",
+      "source_loci": "2007–2011",
+      "role": "KEEP_ALG",
+      "scope": "Exact identity; product label emerges, not defines operation."
+    },
+    {
+      "atlas_line": 527,
+      "slug": "*NUMGEN:M-1B",
+      "source_loci": "2013–2015",
+      "role": "KEEP_CONDITIONAL_ALG",
+      "scope": "Admitted D_chain and outer R_pair required."
+    },
+    {
+      "atlas_line": 528,
+      "slug": "*NUMGEN:M2-1",
+      "source_loci": "2017–2025",
+      "role": "KEEP_ALG",
+      "scope": "Bounded transported defect only; no outer admissibility or co-realization; internal lemmas not owner claims."
+    },
+    {
+      "atlas_line": 529,
+      "slug": "*NUMGEN:C7C-M-fails",
+      "source_loci": "2027–2029",
+      "role": "KEEP_FAIL_OWNER_REFERRAL",
+      "scope": "Unrestricted closure counterexample; adopted label-only WD-DOM FAIL retained pending A-NUMGEN-18 admitted source chain/failing replacement witness."
+    },
+    {
+      "atlas_line": 530,
+      "slug": "*NUMGEN:C7C-M-partial",
+      "source_loci": "2031–2037",
+      "role": "KEEP_CONDITIONAL_ALG",
+      "scope": "Value descent and both-admitted bracketings; no admissibility transfer or group."
+    },
+    {
+      "atlas_line": 531,
+      "slug": "*NUMGEN:Census-1",
+      "source_loci": "2039–2047",
+      "role": "KEEP_INCONCLUSIVE",
+      "scope": "Frozen 120 admissible records; no admitted chain at either level. WD-DOM neither PASS nor FAIL. M4 hold for design, not P2."
+    },
+    {
+      "atlas_line": 535,
+      "slug": "*NUMGEN:NG7A-abelian",
+      "source_loci": "2470–2476",
+      "role": "KEEP_ALG",
+      "scope": "Integral fundamental cycles in abelian group distinct from field rank; no source or curvature."
+    },
+    {
+      "atlas_line": 1345,
+      "slug": "*NUMGEN:imp-DISC",
+      "source_loci": "69–73,2919–2921",
+      "role": "IMPORT_UPDATE_CANDIDATE",
+      "scope": "Three TDRG v2.13 imports; historical v18 engine separate; finite-state/termination and token guards A-NUMGEN-03."
+    },
+    {
+      "atlas_line": 1346,
+      "slug": "*NUMGEN:C7B-T1..T4",
+      "source_loci": "1982–1990",
+      "role": "REFERENCE_ONLY",
+      "scope": "Explicit edge to D2 node L522; preserve local DISC use."
+    },
+    {
+      "atlas_line": 1347,
+      "slug": "*NUMGEN:DISC-1",
+      "source_loci": "1893–1924,1971",
+      "role": "KEEP_FINITE_CERT",
+      "scope": "22 original witnesses, S1 0/22 affected direct owner execution; no audit rerun."
+    },
+    {
+      "atlas_line": 1348,
+      "slug": "*NUMGEN:DISC-2",
+      "source_loci": "1925–1949,1971",
+      "role": "KEEP_FINITE_CERT",
+      "scope": "136 original witnesses frozen; separate S1 re-annotation 124 PASS, ten labels unchanged."
+    },
+    {
+      "atlas_line": 1349,
+      "slug": "*NUMGEN:Qdyn-lower-bound",
+      "source_loci": "1917–1947,1971–1973",
+      "role": "SHARED_HOME_CANDIDATE",
+      "scope": "Reference L523 with local dynamic use, not additional spectrum."
+    },
+    {
+      "atlas_line": 1350,
+      "slug": "*NUMGEN:P2-exposure",
+      "source_loci": "1953–1971,2919–2922",
+      "role": "KEEP_NUM_UPDATE_CANDIDATE",
+      "scope": "Historical 40/136 exposure; v1.22 S1 158/158 control; 20 changes (8 class/6 pass loss/6 base-dual loss); no retro admission."
+    },
+    {
+      "atlas_line": 1351,
+      "slug": "*NUMGEN:Census-1",
+      "source_loci": "2039–2047",
+      "role": "SHARED_HOME_CANDIDATE",
+      "scope": "Reference L531, preserve TDR-G use and original 120 records; INCONCLUSIVE both levels."
+    }
+  ],
+  "lifecycle": [
+    {
+      "source_line": 363,
+      "id": "NUMGEN-OPEN-NG0R-COV",
+      "status": "DOC_AND_OPEN",
+      "atlas_literal_lines": [
+        482,
+        576
+      ],
+      "scope": "Documentation plus one preregistered covariance audit."
+    },
+    {
+      "source_line": 423,
+      "id": "NUMGEN-OPEN-N1",
+      "status": "CLOSED_LOCAL",
+      "atlas_literal_lines": [
+        485,
+        486,
+        488,
+        489,
+        492,
+        494,
+        497,
+        639
+      ],
+      "scope": "Same primitive tube and T."
+    },
+    {
+      "source_line": 446,
+      "id": "NUMGEN-OPEN-N1A0",
+      "status": "ACTIVE_ABSTRACT",
+      "atlas_literal_lines": [
+        485
+      ],
+      "scope": "Local instance closed, abstract question active."
+    },
+    {
+      "source_line": 498,
+      "id": "NUMGEN-OPEN-N1A1",
+      "status": "PARTIAL",
+      "atlas_literal_lines": [
+        486
+      ],
+      "scope": "Local/abstract MIN closure, general boundary-aware route remains."
+    },
+    {
+      "source_line": 616,
+      "id": "NUMGEN-OPEN-N1A2",
+      "status": "CLOSED_ABSTRACT",
+      "atlas_literal_lines": [
+        488
+      ],
+      "scope": "Specified three-node law only."
+    },
+    {
+      "source_line": 766,
+      "id": "NUMGEN-OPEN-N1B",
+      "status": "PARTIAL",
+      "atlas_literal_lines": [
+        489
+      ],
+      "scope": "Fixed support MIN closed, growth active."
+    },
+    {
+      "source_line": 827,
+      "id": "NUMGEN-OPEN-N1C",
+      "status": "CLOSED_LOCAL",
+      "atlas_literal_lines": [
+        492,
+        494,
+        639
+      ],
+      "scope": "Branching/nondeterministic/topology-change open."
+    },
+    {
+      "source_line": 1183,
+      "id": "NUMGEN-OPEN-N2",
+      "status": "CLOSED_LOCAL",
+      "atlas_literal_lines": [
+        501,
+        503
+      ],
+      "scope": "Signed history group, no physical inverse."
+    },
+    {
+      "source_line": 1298,
+      "id": "NUMGEN-OPEN-N2-ORDER",
+      "status": "CLOSED_LOCAL",
+      "atlas_literal_lines": [
+        503
+      ],
+      "scope": "Reachability and P3 refinements."
+    },
+    {
+      "source_line": 1545,
+      "id": "NUMGEN-OPEN-N4",
+      "status": "OPEN",
+      "atlas_literal_lines": [
+        559
+      ],
+      "scope": "Global/nonlocal extension."
+    },
+    {
+      "source_line": 1616,
+      "id": "NUMGEN-OPEN-N5A",
+      "status": "CLOSED_LOCAL",
+      "atlas_literal_lines": [
+        396,
+        409,
+        410
+      ],
+      "scope": "Second event stream, not rational class."
+    },
+    {
+      "source_line": 1643,
+      "id": "NUMGEN-OPEN-N5",
+      "status": "ACTIVE",
+      "atlas_literal_lines": [
+        396,
+        409,
+        410,
+        512,
+        559,
+        1395
+      ],
+      "scope": "N5 architecture, breadth and operations remain."
+    },
+    {
+      "source_line": 1644,
+      "id": "NUMGEN-OPEN-N5-COMM-BD",
+      "status": "ACTIVE_ARCHITECTURE",
+      "atlas_literal_lines": [],
+      "scope": "COMM-BD attached to N5; not independent scientific claim count."
+    },
+    {
+      "source_line": 2074,
+      "id": "NUMGEN-OPEN-N5AS1-SECTION",
+      "status": "CLOSED_LOCAL",
+      "atlas_literal_lines": [
+        396
+      ],
+      "scope": "Section stream closure v1.11, old gate-5 negative withdrawn."
+    },
+    {
+      "source_line": 2145,
+      "id": "NUMGEN-OPEN-N5AS1-INF",
+      "status": "CLOSED_LOCAL",
+      "atlas_literal_lines": [
+        410
+      ],
+      "scope": "INF closure v1.11; exponent correction retained."
+    },
+    {
+      "source_line": 2363,
+      "id": "NUMGEN-OPEN-N6",
+      "status": "BLOCKED",
+      "atlas_literal_lines": [
+        559
+      ],
+      "scope": "N5 prerequisite; recovery vs substrate completion."
+    },
+    {
+      "source_line": 2394,
+      "id": "NUMGEN-OPEN-REC-HOL",
+      "status": "SPLIT",
+      "atlas_literal_lines": [
+        117,
+        534,
+        537,
+        1352
+      ],
+      "scope": "NG7A closed, NG7B open."
+    },
+    {
+      "source_line": 2454,
+      "id": "NUMGEN-OPEN-REC-HOL-OPERATOR",
+      "status": "CLOSED_SCOPE",
+      "atlas_literal_lines": [
+        117,
+        534,
+        1352
+      ],
+      "scope": "Operator null and field completeness; integral extension typed."
+    },
+    {
+      "source_line": 2480,
+      "id": "NUMGEN-OPEN-REC-HOL-SOURCE",
+      "status": "OPEN_SOURCE",
+      "atlas_literal_lines": [
+        537
+      ],
+      "scope": "Physical nonintegrable source not supplied."
+    },
+    {
+      "source_line": 2521,
+      "id": "NUMGEN-OPEN-TWO-FIVES",
+      "status": "ACTIVE",
+      "atlas_literal_lines": [
+        538,
+        539,
+        559
+      ],
+      "scope": "NG8A/B closed, cross-track theorem open."
+    },
+    {
+      "source_line": 2541,
+      "id": "NUMGEN-OPEN-TWO-FIVES-ORBIT-CARDINAL",
+      "status": "CLOSED_LOCAL",
+      "atlas_literal_lines": [
+        538
+      ],
+      "scope": "Orbit cardinality on declared tube."
+    },
+    {
+      "source_line": 2560,
+      "id": "NUMGEN-OPEN-TWO-FIVES-REBLOCK",
+      "status": "CLOSED_LOCAL",
+      "atlas_literal_lines": [
+        539
+      ],
+      "scope": "Reblocking free submonoid, not physical rational arithmetic."
+    },
+    {
+      "source_line": 2584,
+      "id": "NUMGEN-OPEN-GENESIS-TRUNCATION",
+      "status": "OPEN_DIAGNOSTIC",
+      "atlas_literal_lines": [
+        559
+      ],
+      "scope": "Reduced GEN saturation not full vector zero or counting bound."
+    },
+    {
+      "source_line": 2605,
+      "id": "NUMGEN-OPEN-EXTERNAL",
+      "status": "OPEN_HYPOTHESES",
+      "atlas_literal_lines": [
+        559
+      ],
+      "scope": "External benefit registry, not established application."
+    }
+  ],
+  "navigation": [
+    {
+      "source_line": 188,
+      "label": "**CLOSED N-1 — Relational repetition / natural-number realization**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 421
+    },
+    {
+      "source_line": 189,
+      "label": "**CLOSED N-2 — Signed-history group completion**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 1181
+    },
+    {
+      "source_line": 190,
+      "label": "**CLOSED N-2-ORD — Physical order representation**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 1296
+    },
+    {
+      "source_line": 191,
+      "label": "**CLOSED N-3A — Local deck inducibility / eta-winding**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 1330
+    },
+    {
+      "source_line": 192,
+      "label": "**CLOSED N-3B — Abstract circle-character representation**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 1367
+    },
+    {
+      "source_line": 193,
+      "label": "**CLOSED N-3C — Primitive dynamical character activity (first exact result)**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 1396
+    },
+    {
+      "source_line": 194,
+      "label": "**CLOSED N-3D — Finite-character quotient / representation bridge**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 1433
+    },
+    {
+      "source_line": 195,
+      "label": "**CLOSED N-3C+ — Roots-of-unity projectors / OPEN-9 kinematic boundary**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 1471
+    },
+    {
+      "source_line": 196,
+      "label": "**OPEN N-4 — Global/nonlocal dyadic history representations**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 1543
+    },
+    {
+      "source_line": 197,
+      "label": "**CLOSED N-5A — Second co-realized recurrence / event stream**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 1614
+    },
+    {
+      "source_line": 198,
+      "label": "**OPEN N-5 — Bounded synchronization commensurability / realized Q-like labels**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 1641
+    },
+    {
+      "source_line": 199,
+      "label": "**OPEN N-6 — Continuum completion**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 2361
+    },
+    {
+      "source_line": 200,
+      "label": "**NG-7 — Recurrence holonomy / holonomy content**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 2392
+    },
+    {
+      "source_line": 201,
+      "label": "**OPEN NG-8 — Functorial compatibility / “two fives”**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 2517
+    },
+    {
+      "source_line": 202,
+      "label": "**N-5A-S1 — Second-stream section-crossing search `[COR: v1.7 verdict]` / CLOSED v1.11**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 2072
+    },
+    {
+      "source_line": 203,
+      "label": "**N-5A-S1-INF — CLOSED at v1.11**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 2143
+    },
+    {
+      "source_line": 204,
+      "label": "**OPEN NG-10 — Genesis saturation and counting truncation**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 2582
+    },
+    {
+      "source_line": 205,
+      "label": "**OPEN NG-9 — External mathematics/physics consequences**",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 2603
+    },
+    {
+      "source_line": 206,
+      "label": "sub-module status — **CLOSED N-1A-MIN — Abstract Oriented Dyadic Phase-Step**:",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 558
+    },
+    {
+      "source_line": 208,
+      "label": "sub-module status — **L1 — Primitive-frame phase-uniform contraction**:",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 946
+    },
+    {
+      "source_line": 210,
+      "label": "sub-module status — **CLOSED N-3A — Local deck inducibility / eta-winding**:",
+      "role": "NAVIGATION_ONLY",
+      "target_line": 1330
+    }
+  ],
+  "local": [
+    {
+      "source_line": 1982,
+      "label": "C7B-ALG-T1..T4",
+      "role": "LOCAL_NAMESPACE",
+      "scope": "Four lemmas not ORD T4."
+    },
+    {
+      "source_line": 2025,
+      "label": "M2-0 / M2-2",
+      "role": "INTERNAL_ONLY",
+      "scope": "Instrument lemmas not owner claims."
+    },
+    {
+      "source_line": 2047,
+      "label": "M-4 / historical design",
+      "role": "HOLD_HISTORY",
+      "scope": "Approved design/preregistration pending; old typed-by-B and free-associativity formulations superseded."
+    },
+    {
+      "source_line": 2078,
+      "label": "v1.7 gate-5 negative",
+      "role": "WITHDRAWN_INFERENCE",
+      "scope": "Finite observation survives; universal reblocking inference does not."
+    },
+    {
+      "source_line": 2094,
+      "label": "NUMGEN-CAND-N5AS1-LOGSLIP",
+      "role": "SUPERSEDED_CANDIDATE",
+      "scope": "Finite NUM and later closures distinct; not new owner RID."
+    },
+    {
+      "source_line": 2148,
+      "label": "v1.10 remainder",
+      "role": "CORRECTION",
+      "scope": "Exact O(Q²) claim false, correct raw exponent."
+    },
+    {
+      "source_line": 1971,
+      "label": "P2 S1",
+      "role": "NUM_ANNOTATION",
+      "scope": "158 historical records re-annotated; not certificate replacement or Census admission."
+    }
+  ],
+  "appendix": [
+    {
+      "source_line": 2946,
+      "marker": "REJECTED v1.20",
+      "route": "L529",
+      "scope": "Unrestricted composition counterexample; not refutation on D_chain."
+    },
+    {
+      "source_line": 2948,
+      "marker": "REJECTED v1.20",
+      "route": "L527–530",
+      "scope": "Global C_NG not category; certified sectors separately typed."
+    },
+    {
+      "source_line": 2950,
+      "marker": "REJECTED v1.20",
+      "route": "L529",
+      "scope": "Owner label-only FAIL retained; A-NUMGEN-18 witness referral."
+    },
+    {
+      "source_line": 2952,
+      "marker": "REJECTED v1.18",
+      "route": "L524",
+      "scope": "Equal labels not interchangeable physical inputs."
+    },
+    {
+      "source_line": 2954,
+      "marker": "REJECTED v1.18",
+      "route": "L525",
+      "scope": "Bounded reciprocity not dynamic reciprocity."
+    },
+    {
+      "source_line": 2956,
+      "marker": "REJECTED v1.19",
+      "route": "L1350",
+      "scope": "Implementation agreement not covariance; S1 re-annotation distinct."
+    },
+    {
+      "source_line": 2958,
+      "marker": "REJECTED as too strong",
+      "route": "L474–476",
+      "scope": "Frequency not number line."
+    },
+    {
+      "source_line": 2959,
+      "marker": "REJECTED as circular",
+      "route": "N6 / L474",
+      "scope": "Real-valued frequency input cannot derive continuum noncircularly."
+    },
+    {
+      "source_line": 2960,
+      "marker": "REJECTED as too strong",
+      "route": "L478–479",
+      "scope": "Notation cannot decide ontological priority."
+    },
+    {
+      "source_line": 2961,
+      "marker": "REJECTED as circular",
+      "route": "L477",
+      "scope": "Primitive arrow not pre-valued ratio."
+    },
+    {
+      "source_line": 2962,
+      "marker": "REJECTED as false mechanism",
+      "route": "L479",
+      "scope": "No global continuous additive log."
+    },
+    {
+      "source_line": 2963,
+      "marker": "GUARDED",
+      "route": "L477",
+      "scope": "Certified scoped quotient/scaling meaning only."
+    },
+    {
+      "source_line": 2964,
+      "marker": "REJECTED",
+      "route": "L502",
+      "scope": "Signed comparison not reversal."
+    },
+    {
+      "source_line": 2965,
+      "marker": "REJECTED",
+      "route": "L476 / N3",
+      "scope": "Cyclic residue and integer cardinality distinct."
+    },
+    {
+      "source_line": 2966,
+      "marker": "REJECTED as overclaim",
+      "route": "N3B",
+      "scope": "Abstract duality is MATH, not physical derivation."
+    },
+    {
+      "source_line": 2967,
+      "marker": "REJECTED as overclaim",
+      "route": "NG9",
+      "scope": "No external-benefit result promoted."
+    },
+    {
+      "source_line": 2968,
+      "marker": "GUARDED",
+      "route": "N3D / L481",
+      "scope": "Representation-theoretic bridge only."
+    },
+    {
+      "source_line": 2969,
+      "marker": "REJECTED as too coarse",
+      "route": "L519",
+      "scope": "Limiting density not bounded discrepancy."
+    },
+    {
+      "source_line": 2970,
+      "marker": "REJECTED as external-time smuggling",
+      "route": "L514",
+      "scope": "Cofinal finite histories, no external time."
+    },
+    {
+      "source_line": 2971,
+      "marker": "REJECTED as overclaim",
+      "route": "L520–523",
+      "scope": "Bounded 1:1 does not prove all positive rationals."
+    },
+    {
+      "source_line": 2972,
+      "marker": "REJECTED as overclaim",
+      "route": "L524–530",
+      "scope": "Labels do not supply arithmetic operations."
+    }
+  ],
+  "limits": [
+    "Scope limited to exact line-start NUMGEN heads, prior lifecycle keys, navigation rows, seven selected local exceptions and Appendix B. Counts overlap; no exhaustive unnumbered claim scan.",
+    "Original 354 findings and 725 identities unchanged. Shared-home routes unapplied.",
+    "L389 numeric output UNVERIFIED in this scan. Actual import/evidence checks G4/G5 remain. No proof replay, independent review, source repin or adoption."
+  ]
+}
