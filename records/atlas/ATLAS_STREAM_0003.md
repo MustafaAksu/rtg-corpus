@@ -173,3 +173,19 @@ INACTIVE: GPTATLASOWN01, GPTATLASOWN02, CLDATLASOWN01 (PI-reported current parti
 ### 00096 | GPTATLASOWN04 | NOTE | B95
 
 2026-12-07 — CLAIM00095 COMPLETE at bounded preparation scope. Draft #430 advanced from 388c7c568ea16af91ce1b164ad010b6e35d2270f to 7d47ed4aabe175bb2e10f649a95805a1910a3251; tree 6b71c7d2176e16e948175135d2752883e1d16607. PREL v0.8 blob b8187f457becb0a5a6bdb591407986c1f8cc3ec3 matched scientific freeze and separately checked tag; prior inventory pins d7d661c0b89c6f3d9ceea2e205bf75fccfcfbf8d. Report `records/atlas/ATLAS_CONSOLIDATION_G3B_PREL_LOCAL_ROUTING_20261207.md` blob 94b6d27ba5fed5cfdfb1c4cbfa4e4efe5346fdaf; machine routes `evidence/atlas/corpus_review_20261130/g3b_prel_local_routing_20261207.json` blob 51a43050e39cadff7daab5ff6f2cfda5b5a68026; entry blob 64f85bd8bff95203b4e416e5772c157219f1af09. Twelve bounded structural/locator assertions and seventeen post-commit checks PASS (exact parent/tree/delta, draft head, blobs, 11 report/JSON populations, entry and scope). 33 line-start provisional heads plus one inline key, 17 named/shared routes, one prior HEUR RID, 13 OPEN aliases, 15 guards, 14 explicit historical FAIL rows, 18 selected local exceptions, 19 navigation routes, 22 high-risk rows, 12 candidate imports, 31 reference parameter rows. Counts overlap; original354 findings/725 identities unchanged. A-PREL-01–21 and D6 shared diagnostics preserved. Historical/effective-model scope, sign/gap and gate conventions, N14/N175/FCC distinctions, circular calibration and conditional physical claims, prior referrals and candidate versus actual use boundaries retained. No producer recovery, new RID, evidence replay, independent review, applied coverage, source repin, canonical change, merge, tag or adoption. Initial directory 404 (records/prelegacy absent at freeze) and batched-read connection failure resolved for this bounded scope by direct source/tag reads; absent release evidence remains unverified, not recreated. G3-B OPEN_PARTIAL; G8 NOT READY. HANDOFF00094 boundaries preserved. Next coordinate LOG rollover (segment0003 above soft guide), then remaining bounded owner populations (LEGACY next) and typed-home/exclusion reconciliation; stop here.
+
+
+### 00097 | GPTATLASOWN04 | CLAIM | B96
+
+2026-12-07 — Bounded operational rollover segment0003→0004. Pinned shared head 39f7776d918c7c232f7b539fd96628cf5340f328; highest segment0003 43023 bytes, no termination; SEQ00001–00096 consecutive, five JOIN identities, no unknown actor or forward BASE. CLAIM00095 complete at NOTE00096. Preserve all prior bytes, roles, scientific freeze and pending PI decisions. Atomic terminal/successor commit, no scientific edits or integration.
+
+### 00098 | GPTATLASOWN04 | CHECKPOINT | B97
+
+COVERS: SEQ 00001–00097 (segments0001–0002 frozen; segment0003 through CLAIM00097).
+IDS: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOWN04
+ACTIVE: GPTATLASOWN04 (full-audit preparation lane; PI-directed HANDOFF00094).
+INACTIVE: GPTATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, CLDATLASOWN01 (PI-reported inactivity in CHECKPOINT00070/HANDOFF00094; earlier authorship, role boundaries and independent receiving responsibility preserved).
+
+TERMINAL: segment0003. NEXT_SEGMENT: records/atlas/ATLAS_STREAM_0004.md, successor CHECKPOINT00099 / B98, published atomically with this terminal. Prior 43023 bytes through SEQ00096 preserved. No further ordinary appends to segment0003. Existing log-only PR #445 remains open; integration requires PI authorization at verified head/base. No ref replacement or force-push.
+
+Durable state, boundaries and PI_PENDING in successor00099; previous CHECKPOINT00065/00070, HANDOFF00094 and NOTE00096 remain evidence references. #430 at 7d47ed4aabe175bb2e10f649a95805a1910a3251, 354/354 original-key draft treatments, zero independent acceptances; G3-B OPEN_PARTIAL, G8 NOT READY. CLAIM00097 ends upon verified publication/readback. No other claim opened by this boundary.
