@@ -1,0 +1,5 @@
+B1_canonical_seam_pin        PASS
+B2_fixed_walls               PASS
+B3_first_source_in_S1        PASS
+B4_exact_ideal_cells         PASS
+all_pass True 
