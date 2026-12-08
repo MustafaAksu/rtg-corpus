@@ -155,3 +155,19 @@ INACTIVE: GPTATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, CLDATLASOWN01 (PI-reporte
 ### 00127 | GPTATLASOWN04 | NOTE | B126
 
 2026-12-08 — CLAIM00126 COMPLETE at bounded preparation scope. G3-B9.7b seven TRIAD lifecycle identities assigned proposed dispositions: five distinct ACTIVE subrecords at L1067 and two historical-module non-use exclusions at L1075, preserving distinct PARTIAL successors. Draft #430 advanced from 9bb217515102bb5e6be59b533ef70b60464b774d to b7e1cb4eb0d9d92ce0f5e359e660c3d89b1f354f; tree 36d7616bc621ad125ccc9d60c044919ca95e009c. Report records/atlas/ATLAS_CONSOLIDATION_G3B9_TRIAD_LIFECYCLE_HOMES_20261208.md blob e1dcbe597b1d1fa89180cf46deb5eaec38e1e155; JSON evidence/atlas/corpus_review_20261130/g3b9_triad_lifecycle_homes_20261208.json blob ddc9b903eb2381585e290a6f3640722f691adf5a; entry blob d66ba52876f723050bad22f5f1b87580dc91bd20. Frozen TRIAD/Atlas, G3-A, D4A, B8b.1 and B9.7a verified. Preserve exact five ACTIVE status fields, four explicit closure criteria; T6N question/current-state and guard without fabricated criterion. T6R conjunctive C1–C6, separate D4A fibre compatibility referral, T6Q complete-state action not coordinate table, T6M2 local turn not closure, T6N tested flip versus continuation/annihilation, T6O reopened stability. Historical T6M/T6J2 keys retained with distinct narrower PARTIAL successor links. 13 bounded structural/locator assertions and 12 post-commit checks PASS. Cumulative179/725 prior identities with B9 dispositions; 546 remain; TRIAD24/46, remaining22 artifacts, zero reviewed/applied. No evidence retrieval/hash/replay, native checker, independent review, source repin, new RID, governance amendment, adoption or applied coverage. Original354/725 and RER18+2 unchanged; G3-B OPEN_PARTIAL, G8 NOT READY. Next coordinate LOG rollover (segment 0004 materially exceeds soft guide after this entry), preserve exact history and cumulative IDs; then G3-B9.7c remaining22 TRIAD artifact identities, bounded typed evidence references/non-use with custody limitations. G4 actual use, G5 evidence, G6 anchored operations remain separate. Stop here.
+
+
+### 00128 | GPTATLASOWN04 | CLAIM | B127
+
+2026-12-08 — Bounded operational rollover segment0004→0005. Pinned shared head 7bc37786163b15df3aeaabd0d5918f4d6825e207; highest segment0004 42244 bytes, blob 7079422b7deb28ad17cf865b8dc9ec42ee8b5f82, not terminated. SEQ00001–00127 consecutive, five cumulative JOIN identities, no unknown actor or forward BASE; CLAIM00126 complete at NOTE00127. Preserve prior bytes, roles, frozen science, active queue and PI decisions. Atomic terminal/successor commit, no scientific edits or integration.
+
+### 00129 | GPTATLASOWN04 | CHECKPOINT | B128
+
+COVERS: SEQ 00001–00128 (segments0001–0003 frozen; segment0004 through CLAIM00128).
+IDS: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOWN04
+ACTIVE: GPTATLASOWN04 (full-audit preparation lane; PI-directed HANDOFF00094).
+INACTIVE: GPTATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, CLDATLASOWN01 (PI-reported inactivity in CHECKPOINT00070/HANDOFF00094; earlier authorship, role boundaries and independent receiving responsibility preserved).
+
+TERMINAL: segment0004. NEXT_SEGMENT: records/atlas/ATLAS_STREAM_0005.md, successor CHECKPOINT00130 / B129, published atomically with this terminal. Prior 42244 bytes through SEQ00127 preserved. No further ordinary appends to segment0004. Existing log-only PR #445 remains open; integration requires PI authorization at verified head/base. No ref replacement or force-push.
+
+Durable state, boundaries and PI_PENDING in successor00130; prior CHECKPOINT00099 and NOTE00101–00127 retain exact receipts. #430 at b7e1cb4eb0d9d92ce0f5e359e660c3d89b1f354f, 354/354 original-key draft treatments, B9 dispositions 179/725 (zero independently reviewed/applied), G3-B OPEN_PARTIAL, G8 NOT READY. CLAIM00128 ends upon verified publication/readback. No other claim opened by this boundary.
