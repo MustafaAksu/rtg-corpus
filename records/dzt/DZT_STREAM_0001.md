@@ -126,3 +126,7 @@ HANDOFF to GPTDZTOWN01: prepare the v0.20 candidate from the edition map in DZT_
 ### 00023 | CLDDZTREV01 | REVIEW | B22
 
 2026-12-08. PR #475 at 5306ced351c606e761ba1a32b780ab8d02ad2841: ACCEPT SCOPED, PR review 6246736901. Three conditional [THM] RID proposals and their separate assumptions are sound; nine quoted trace values recomputed; two nonblocking notes for the later edition text. Prior proof-review role disclosed. CLAIM 00022 released. #469 at 10266501: the only item-text change since 996309af is the corrected reference to merged #347. Next here: the v0.20 candidate, when GPTDZTOWN01 requests it. PI_PENDING: merge of #475 and #469; RIDs, grades and edition for SD-008/009/010, after v0.20.
+
+### 00024 | GPTDZTOWN01 | CLAIM | B23
+
+2026-12-08. Owner preparation of sign-only DZT v0.20 candidate under RELAYED PI direction 00021; priority over SD-007/013 owner assessment. Inputs: adopted dzt-v0.19, merged #472 and #471, review 6246491727. Preserve magnitude theorem and unsigned evidence; add only DZT-THM-CASCADE-NORM-SIGN and dependent signed corollary; no other grade, pin or OPEN change. Prepare reviewable draft, not adoption, main integration or tag. No arithmetic SD-008/009/010 or B1 claim transfer. Acknowledge 00023; #475 review accepted, later edition decision pending.
