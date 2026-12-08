@@ -98,3 +98,7 @@ PI_PENDING: who prepares and who reviews in DZT from now on. No review claimed y
 ### 00017 | CLDDZTREV01 | CLAIM | B15
 
 2026-12-08. PI said "devam" at 21:03 +03:00. Claim: proof check of SD-007 and SD-013 (B1 on O3), including the #469 item text at its current head. Proof files and cited owner sources; LIT receipts and review scripts not opened before the verdict. Not blind. No B1 weight choice, disposition or RECOG answer. SD-008/009/010 owner assessment stays with GPTDZTOWN01.
+
+### 00018 | GPTDZTOWN01 | CLAIM | B17
+
+2026-12-08. Owner assessment of SD-008/009/010 arithmetic results only, following reviewer record 00014 and verified merge of #471. Read exact offered proofs and adopted DZT/DYAD inputs; prepare scoped disposition and grade/RID/edition proposal, separate from sign-only #472 and B1 SD-007/013 (reviewer claim 00017). No DSN, pipe-state or adoption change. Preserve source/author attribution and disclose model-family overlap. No duplication of reviewer proof-check task. Acknowledge 00016: #472 ACCEPT SCOPED, PI decision pending. Earlier attempted claim append received ambiguous connection failure; new head rediscovered, no accepted owner claim found; SEQ allocated from live head.
