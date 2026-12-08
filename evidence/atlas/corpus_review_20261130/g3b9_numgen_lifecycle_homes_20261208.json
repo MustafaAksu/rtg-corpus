@@ -1,0 +1,2176 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.6b",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN04",
+  "claim": "00122",
+  "parent": "f9d2d5f0d71b2f3fbc60a073bdb5a1a495cfd10c",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "NUMGEN": {
+      "tag": "numgen-v1.22",
+      "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+      "commit": "c5acda99de18598108e9b5e368ad15fa74f5488d",
+      "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+      "bytes": 282105,
+      "lines_LF": 2990,
+      "manifest_sha256": "36b31755c1bd73f1d5f69117c63b1556afacc18c2505e1b865b7a3adf512d40b",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "D2": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md",
+    "git_blob": "d37ccd3a01a387894818e16c70caeb107f9f550f"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_numgen_local_routing_20261207.json",
+    "git_blob": "88488e24e20be9c8605beb60b481b4049c517ff7"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_numgen_definition_result_homes_20261208.json",
+    "git_blob": "e7b9391a65c1b879443b793c92fe94704835107f"
+  },
+  "scope": {
+    "selected_prior_identities": 24,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 131,
+    "cumulative_B9_dispositions": 155,
+    "remaining_prior_identity_rows": 570,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_closed_records": 11,
+    "proposed_shared_subrecords": 13,
+    "proposed_exclusions": 0,
+    "NUMGEN_prior_rows_with_B9_dispositions": 43,
+    "NUMGEN_remaining_lifecycle_rows": 0,
+    "status_counts": {
+      "ACTIVE": 2,
+      "ACTIVE_ABSTRACT": 1,
+      "ACTIVE_ARCHITECTURE": 1,
+      "BLOCKED": 1,
+      "CLOSED_ABSTRACT": 1,
+      "CLOSED_LOCAL": 9,
+      "CLOSED_SCOPE": 1,
+      "DOC_AND_OPEN": 1,
+      "OPEN": 1,
+      "OPEN_DIAGNOSTIC": 1,
+      "OPEN_HYPOTHESES": 1,
+      "OPEN_SOURCE": 1,
+      "PARTIAL": 2,
+      "SPLIT": 1
+    }
+  },
+  "records": [
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-NG0R-COV",
+      "ranges": [
+        [
+          363,
+          393
+        ]
+      ],
+      "home": 559,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "DOC_AND_OPEN",
+      "action": "RETYPE_ACTIVE_OR_PARTIAL_LIFECYCLE_AT_FRONTIER",
+      "scope": "**Status:** documentation layer `[DEF]/[INTERP]` + one pre-registered `[OPEN][target: ALG/NUM]` covariance audit",
+      "repair": "Retain documentation DEF/INTERP separately from one preregistered covariance audit. Scaling Q→λQ, expected failure of naive form invariance, and ln Q flow-translation candidate are distinct. Historical φ* law remains CAND without owner RID; RECOG comparisons require chart/lift/readout/clock/start/overlap and do not establish φ*=C_D^ext. No blocking of N2-ORD, NG7A or N5A. Move only open audit lifecycle to L3; retain typed technical documentation at L482.",
+      "findings": [
+        "A-NUMGEN-15",
+        "A-NUMGEN-23",
+        "A-NUMGEN-24"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 363,
+        "decl_text": "**RID:** `NUMGEN-OPEN-NG0R-COV`  ",
+        "statement_ranges": [
+          [
+            363,
+            393
+          ]
+        ],
+        "status_locator": {
+          "line": 364,
+          "text": "**Status:** documentation layer `[DEF]/[INTERP]` + one pre-registered `[OPEN][target: ALG/NUM]` covariance audit  "
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "DOC_AND_OPEN"
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 559,
+        "id": "NUMGEN-OPEN-NG0R-COV",
+        "old_text": "**NUMGEN dependency order** 1 C7C-M full-interface typed WD-DOM (NUMGEN-OPEN-N5 sub-item; ACTIVE next target; missing: certified composable three-stream witness; M-4 realization search HOLD on Discrete-owner P2 antipodal-endpoint policy (NG_TO_TDRG_REPRODUCIBILITY_GAP v3); open: admissibility transfer, carrier identity/inverse, commutativity; design rule: owner-native typed Φ with WD-DOM obligation stated before outcome-sensitive computation) → blocks C7C-A (closure, associativity, distributivity, identities, inverses, ρ_Q compatibility) → ℚ arithmetic → N-6 · 2 C7B global breadth (D5) · 3 NUMGEN-OPEN-N4 (parallel): larger exact-map invariant domains with genuine η-winding, critical curve C₀, nonlocal recurrence; primitive map only; winding derived, not imported from G_T≅ℤ · 4 NUMGEN-OPEN-N6 (BLOCKED on N-5): R-like labels via Cauchy/Dedekind/rotation-order completion; rotation/Sturmian route only if coding proved mechanical; log:ℝ₊→ℝ only after completion; in-branch closure is recovery level (SG-NG-19) · 5 NUMGEN-OPEN-TWO-FIVES full NG-8: physically implemented maps among Tracks A/B/C; test images E^mE^n=E^{m+n}, χ_mχ_n=χ_{m+n}, (E^m)^n=E^{mn}, (χ_m)^n=χ_{mn}; 5∈ℕ≠ℤ₅ · 6 NUMGEN-OPEN-GENESIS-TRUNCATION (NG-10): does bounded amplitude in the GEN reduced birth-race sector bound distinguishable repetition? cap needs uniform positive per-event increment, collapsing finite quotient, or terminal condition; N_max≈Q_d*/δQ_d only with proved δQ_d>0 · 7 NUMGEN-OPEN-EXTERNAL (NG-9) hypothesis registry (relational time, recurrence geometry, finite distinguishability, dimensionless observables, continuum discipline); no external problem solved.",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D2.L3 L559 distinct keyed lifecycle subrecord"
+      },
+      "prior_candidates": [
+        [
+          482,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          576,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 482,
+          "domain": "D2.L2",
+          "text": "NUMGEN-OPEN-NG0R-COV OPEN→ALG/NUM | HYP-NG-0R-COV: audit certified primitive-dyad laws under declared sector transformations; first candidate Q→λQ; predicted: naive form-invariance of ΔQ_true=−Q²+O(Q^{5/2}) FAILs (intrinsic scale); tested covariance = flow translation in ln Q (Q₀→λQ₀ acts on gauge-reduced entry data only via entry-phase shift τ ln λ of the φ* law); falsifier: certified gauge-reduced law with independent additive-Q symmetry or breaking flow-translation form; phase quotient/difference identity excluded; secondary transformations only by prior ledger entry | if: φ* entry-phase law CAND — no owner anywhere (DYAD-CAND-PHISTAR-ENTRY-PHASE does not exist; pin removed v1.20.8) ⇒ conclusions via φ* capped at CAND | ¬ blocks NG-7A/N-2-ORD/N-5A | ~ replacement candidate RECOG-THM-A1A-CD-IDENTIFICATION; v1.21 pins the comparison conventions (chart, lift, readout, clock, start state, overlap U_R,base ∩ U_NG) and keeps φ* ≟ C_D^ext OPEN (L5 NUMGEN.N-L4) | @NUMGEN§6.1a",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "NODE_HEAD_CANDIDATE"
+        },
+        {
+          "line": 576,
+          "domain": "D2.L5",
+          "text": "NUMGEN.N-D D-LINK | NUMGEN's φ* comparison stays open by owner decision: v1.21 enters RECOG-THM-A1A-CD-IDENTIFICATION / -PHASE-EXISTENCE-U as available comparisons under NUMGEN-OPEN-NG0R-COV with the conventions pinned (chart, lift, readout, clock, start state, overlap U_R,base ∩ U_NG) and asserts no identity φ* ≡ C_D^ext; A1c recovers neither a nor an R_ind downgrade. DYAD-CAND-PHISTAR-ENTRY-PHASE is not an owner RID.",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 482,
+          "text": "NUMGEN-OPEN-NG0R-COV OPEN→ALG/NUM | HYP-NG-0R-COV: audit certified primitive-dyad laws under declared sector transformations; first candidate Q→λQ; predicted: naive form-invariance of ΔQ_true=−Q²+O(Q^{5/2}) FAILs (intrinsic scale); tested covariance = flow translation in ln Q (Q₀→λQ₀ acts on gauge-reduced entry data only via entry-phase shift τ ln λ of the φ* law); falsifier: certified gauge-reduced law with independent additive-Q symmetry or breaking flow-translation form; phase quotient/difference identity excluded; secondary transformations only by prior ledger entry | if: φ* entry-phase law CAND — no owner anywhere (DYAD-CAND-PHISTAR-ENTRY-PHASE does not exist; pin removed v1.20.8) ⇒ conclusions via φ* capped at CAND | ¬ blocks NG-7A/N-2-ORD/N-5A | ~ replacement candidate RECOG-THM-A1A-CD-IDENTIFICATION; v1.21 pins the comparison conventions (chart, lift, readout, clock, start state, overlap U_R,base ∩ U_NG) and keeps φ* ≟ C_D^ext OPEN (L5 NUMGEN.N-L4) | @NUMGEN§6.1a",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 576,
+          "text": "NUMGEN.N-D D-LINK | NUMGEN's φ* comparison stays open by owner decision: v1.21 enters RECOG-THM-A1A-CD-IDENTIFICATION / -PHASE-EXISTENCE-U as available comparisons under NUMGEN-OPEN-NG0R-COV with the conventions pinned (chart, lift, readout, clock, start state, overlap U_R,base ∩ U_NG) and asserts no identity φ* ≡ C_D^ext; A1c recovers neither a nor an R_ind downgrade. DYAD-CAND-PHISTAR-ENTRY-PHASE is not an owner RID.",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-N1",
+      "ranges": [
+        [
+          423,
+          442
+        ]
+      ],
+      "home": 497,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CLOSED_RECORD",
+      "grade": "CLOSED_LOCAL",
+      "action": "RETAIN_DISTINCT_CLOSED_RECORD",
+      "scope": "**Status:** CLOSED `[RESULT][from: ALG]` `[scope: sufficiently small punctured primitive dyad tube]` — N-1A event identity, N-1B successor, and N-1C non-collapse are aligned on the same exact primitive generator `T`",
+      "repair": "Retain closed module only on common sufficiently small punctured primitive T tube: N1A event identity, N1B successor and N1C noncollapse; distinguish full-state orbit noncollision via block contraction from scalar-Q shorthand. Puncture avoidance and proof-exposition referral retained. No maximal radius, universal generator, growth robustness or arithmetic bridge. Link B9.6a L1/radial results, not duplicate proof. Keep existential NUMGEN tube distinct from explicit DYAD and RECOG domains.",
+      "findings": [
+        "A-NUMGEN-06",
+        "A-NUMGEN-07",
+        "A-NUMGEN-08",
+        "A-NUMGEN-22"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 423,
+        "decl_text": "**RID:** `NUMGEN-OPEN-N1`  ",
+        "statement_ranges": [
+          [
+            423,
+            442
+          ]
+        ],
+        "status_locator": {
+          "line": 424,
+          "text": "**Status:** CLOSED `[RESULT][from: ALG]` `[scope: sufficiently small punctured primitive dyad tube]` — N-1A event identity, N-1B successor, and N-1C non-collapse are aligned on the same exact primitive generator `T`"
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "CLOSED_LOCAL"
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 497,
+        "id": "NUMGEN-OPEN-N1",
+        "old_text": "NUMGEN-OPEN-N1 RES[ALG] | sc: local tube U_T (also explicit DYAD U_T, L5 NUMGEN.N-SC1) | N-1A on tube (strict from G_adm after gauge reduction, counting = equality under P_T); N-1B (T(U_T)⊆U_T ⇒ no terminal vertex); orbit non-collapse T^rx≠T^sx ∀x, r≠s (T^dy=y ⇒ F^dy=y contradicts L1); T^r≠T^s; free-monogenic universal property ⇒ M_T≅(ℕ,+,0), T^k↔k (metalanguage); all e_x counting-equivalent, strictly equivalent only via G_adm iso | Track-A only; ¬ maximal tube, globality, growth robustness, NG-8, uniqueness of T as event decomposition, p=6 ontological | cert NG_N1_UNIFIED_T_ALIGNMENT_CERT_v1 | @NUMGEN§6.2",
+        "type": "PROPOSED_CLOSED_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          497,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 339,
+          "text": "NUMGEN-RESULT-L1-PRIMITIVE-CONTRACTION RES[ALG] | sc: small punctured p=6 primitive sector, |η|<π | quartic exact composition: no quadratic F term; Δρ₄=−(25η⁴−48η³ρ+48η²ρ²−32ηρ³+15ρ⁴)/24, Δη₄=−(10η⁴−20η³ρ+36η²ρ²−20ηρ³+25ρ⁴)/24; ΔQ₄=−Q², ΔQ₅=Q(5η³−43η²ρ+4ηρ²−5ρ³)/24 (≡ DYAD P₅); Q(Fx)−Q=−Q²+ΔQ₅+O(‖·‖⁶); in (U,V): ΔQ₅=Q^{5/2}A(φ), A(φ)=−sinφ/3−13sin3φ/24−11√3cosφ/18+√3cos3φ/8, |A|≤C5=7/8+53√3/72≈2.149981844460424; ∃C,ε: |Q(Fx)−Q+Q²|≤CQ^{5/2} on 0<Q<ε; with C√ε<½, ε+Cε^{3/2}<1: 0<Q(Fx)<Q(x), sector forward invariant | existential C, ε (explicit version = DYAD-THM-PRIM-CTR, L5 NUMGEN.N-L1) | cert ng_l1_primitive_contraction_cert_v1.py | >RECOG *RECOG:no-period6, NUMGEN N-1, N-2-ORD, L-BACKBONE | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 492,
+          "text": "NUMGEN-OPEN-N1C RES[ALG] (≡ head NUMGEN-N1C-DYAD-RADIAL, L5 NUMGEN.N-R2) | sc: local primitive-dyad tube; deterministic transformation monoid | obligations 1–6 (quotient, congruence, associativity/identity, no collapse E^m vs E^n, universal property, ≅(ℕ,+,0)) discharged on M_T; extensional ≅op on powers is a two-sided congruence when U and continuations are composition-closed; one state/observable witness separates powers; radial memory closes N-1C locally (L1 + six-phase tube) | general branching/nondeterministic/topology-changing quotient OPEN | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-N1A0",
+      "ranges": [
+        [
+          446,
+          494
+        ]
+      ],
+      "home": 559,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "ACTIVE_ABSTRACT",
+      "action": "RETYPE_ACTIVE_OR_PARTIAL_LIFECYCLE_AT_FRONTIER",
+      "scope": "**Status:** ACTIVE (abstract question; the local primitive-dyad instance is closed on `U_NG,tube` by N-1 / L1)",
+      "repair": "Keep abstract admissible morphism/groupoid and strict relational equivalence question ACTIVE; local N1/L1 and isolated N1A-MIN instances closed only in their declared scopes. Retain gauge, full transition neighborhood and orientation; equivalence conditional on specified morphism class. L485 technical scope retained as reference from distinct L3 lifecycle.",
+      "findings": [
+        "A-NUMGEN-09"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 446,
+        "decl_text": "**RID:** `NUMGEN-OPEN-N1A0`  ",
+        "statement_ranges": [
+          [
+            446,
+            494
+          ]
+        ],
+        "status_locator": {
+          "line": 447,
+          "text": "**Status:** ACTIVE (abstract question; the local primitive-dyad instance is closed on `U_NG,tube` by N-1 / L1)  "
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "ACTIVE_ABSTRACT"
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 559,
+        "id": "NUMGEN-OPEN-N1A0",
+        "old_text": "**NUMGEN dependency order** 1 C7C-M full-interface typed WD-DOM (NUMGEN-OPEN-N5 sub-item; ACTIVE next target; missing: certified composable three-stream witness; M-4 realization search HOLD on Discrete-owner P2 antipodal-endpoint policy (NG_TO_TDRG_REPRODUCIBILITY_GAP v3); open: admissibility transfer, carrier identity/inverse, commutativity; design rule: owner-native typed Φ with WD-DOM obligation stated before outcome-sensitive computation) → blocks C7C-A (closure, associativity, distributivity, identities, inverses, ρ_Q compatibility) → ℚ arithmetic → N-6 · 2 C7B global breadth (D5) · 3 NUMGEN-OPEN-N4 (parallel): larger exact-map invariant domains with genuine η-winding, critical curve C₀, nonlocal recurrence; primitive map only; winding derived, not imported from G_T≅ℤ · 4 NUMGEN-OPEN-N6 (BLOCKED on N-5): R-like labels via Cauchy/Dedekind/rotation-order completion; rotation/Sturmian route only if coding proved mechanical; log:ℝ₊→ℝ only after completion; in-branch closure is recovery level (SG-NG-19) · 5 NUMGEN-OPEN-TWO-FIVES full NG-8: physically implemented maps among Tracks A/B/C; test images E^mE^n=E^{m+n}, χ_mχ_n=χ_{m+n}, (E^m)^n=E^{mn}, (χ_m)^n=χ_{mn}; 5∈ℕ≠ℤ₅ · 6 NUMGEN-OPEN-GENESIS-TRUNCATION (NG-10): does bounded amplitude in the GEN reduced birth-race sector bound distinguishable repetition? cap needs uniform positive per-event increment, collapsing finite quotient, or terminal condition; N_max≈Q_d*/δQ_d only with proved δQ_d>0 · 7 NUMGEN-OPEN-EXTERNAL (NG-9) hypothesis registry (relational time, recurrence geometry, finite distinguishability, dimensionless observables, continuum discipline); no external problem solved.",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D2.L3 L559 distinct keyed lifecycle subrecord"
+      },
+      "prior_candidates": [
+        [
+          485,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 485,
+          "domain": "D2.L2",
+          "text": "NUMGEN-OPEN-N1A0 OPEN→ALG (ACTIVE) | once G_adm is a groupoid, ~_str is an equivalence relation; ~_str intentionally fine | @NUMGEN§6.2",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "NODE_HEAD_CANDIDATE"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 485,
+          "text": "NUMGEN-OPEN-N1A0 OPEN→ALG (ACTIVE) | once G_adm is a groupoid, ~_str is an equivalence relation; ~_str intentionally fine | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 487,
+          "text": "NUMGEN-ALG-N1A-MIN ALG | sc: isolated abstract oriented dyadic phase-step | strict test; counting-not-strict: e1:0.3→0.8, e3:1.1→1.6 ⇒ e1~_Pe3, e1≁_str e3; ~_str⊊~_P; inert spectator P_NG(N_e⊔C)=P_NG(N_e) (ALG·c on adopted spectator axiom); δ>0, δ′<0 ⇒ P_NG(e+)≠P_NG(e−) | ¬ connected-context robustness | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 497,
+          "text": "NUMGEN-OPEN-N1 RES[ALG] | sc: local tube U_T (also explicit DYAD U_T, L5 NUMGEN.N-SC1) | N-1A on tube (strict from G_adm after gauge reduction, counting = equality under P_T); N-1B (T(U_T)⊆U_T ⇒ no terminal vertex); orbit non-collapse T^rx≠T^sx ∀x, r≠s (T^dy=y ⇒ F^dy=y contradicts L1); T^r≠T^s; free-monogenic universal property ⇒ M_T≅(ℕ,+,0), T^k↔k (metalanguage); all e_x counting-equivalent, strictly equivalent only via G_adm iso | Track-A only; ¬ maximal tube, globality, growth robustness, NG-8, uniqueness of T as event decomposition, p=6 ontological | cert NG_N1_UNIFIED_T_ALIGNMENT_CERT_v1 | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-N1A1",
+      "ranges": [
+        [
+          498,
+          553
+        ]
+      ],
+      "home": 559,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "PARTIAL",
+      "action": "RETYPE_ACTIVE_OR_PARTIAL_LIFECYCLE_AT_FRONTIER",
+      "scope": "**Status:** PARTIAL — closed for N-1A-MIN and, locally, on `U_NG,tube` by N-1 / L1; the general boundary-aware form continues in N-1A2",
+      "repair": "Preserve strict refinement vs counting equivalence, spectator admissibility condition and explicit orientation policy. MIN and local U_NG,tube closed; general boundary-aware form not globally closed by scoped N1A2. Keep exact source closure criterion at L553. Separate counting labels from physical equivalence and model selection.",
+      "findings": [
+        "A-NUMGEN-09"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 498,
+        "decl_text": "**RID:** `NUMGEN-OPEN-N1A1`  ",
+        "statement_ranges": [
+          [
+            498,
+            553
+          ]
+        ],
+        "status_locator": {
+          "line": 499,
+          "text": "**Status:** PARTIAL — closed for N-1A-MIN and, locally, on `U_NG,tube` by N-1 / L1; the general boundary-aware form continues in N-1A2  "
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "PARTIAL"
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 559,
+        "id": "NUMGEN-OPEN-N1A1",
+        "old_text": "**NUMGEN dependency order** 1 C7C-M full-interface typed WD-DOM (NUMGEN-OPEN-N5 sub-item; ACTIVE next target; missing: certified composable three-stream witness; M-4 realization search HOLD on Discrete-owner P2 antipodal-endpoint policy (NG_TO_TDRG_REPRODUCIBILITY_GAP v3); open: admissibility transfer, carrier identity/inverse, commutativity; design rule: owner-native typed Φ with WD-DOM obligation stated before outcome-sensitive computation) → blocks C7C-A (closure, associativity, distributivity, identities, inverses, ρ_Q compatibility) → ℚ arithmetic → N-6 · 2 C7B global breadth (D5) · 3 NUMGEN-OPEN-N4 (parallel): larger exact-map invariant domains with genuine η-winding, critical curve C₀, nonlocal recurrence; primitive map only; winding derived, not imported from G_T≅ℤ · 4 NUMGEN-OPEN-N6 (BLOCKED on N-5): R-like labels via Cauchy/Dedekind/rotation-order completion; rotation/Sturmian route only if coding proved mechanical; log:ℝ₊→ℝ only after completion; in-branch closure is recovery level (SG-NG-19) · 5 NUMGEN-OPEN-TWO-FIVES full NG-8: physically implemented maps among Tracks A/B/C; test images E^mE^n=E^{m+n}, χ_mχ_n=χ_{m+n}, (E^m)^n=E^{mn}, (χ_m)^n=χ_{mn}; 5∈ℕ≠ℤ₅ · 6 NUMGEN-OPEN-GENESIS-TRUNCATION (NG-10): does bounded amplitude in the GEN reduced birth-race sector bound distinguishable repetition? cap needs uniform positive per-event increment, collapsing finite quotient, or terminal condition; N_max≈Q_d*/δQ_d only with proved δQ_d>0 · 7 NUMGEN-OPEN-EXTERNAL (NG-9) hypothesis registry (relational time, recurrence geometry, finite distinguishability, dimensionless observables, continuum discipline); no external problem solved.",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D2.L3 L559 distinct keyed lifecycle subrecord"
+      },
+      "prior_candidates": [
+        [
+          486,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 486,
+          "domain": "D2.L2",
+          "text": "NUMGEN-OPEN-N1A1 OPEN (PARTIAL: closed for N-1A-MIN; general boundary-aware form → N-1A2) | ~_P equivalence; admissible P requires ~_str⇒~_P (converse not required); spectator policy P(N_e⊔C)=P(N_e) for inert C (admissibility condition, not theorem); orientation policy P_orient(E+)≠P_orient(E−); coarser orientation quotients must be declared | closure: G_adm + one P_NG, both equivalences, gauge/spectator/orientation on explicit RTG-compatible model | @NUMGEN§6.2",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "NODE_HEAD_CANDIDATE"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 486,
+          "text": "NUMGEN-OPEN-N1A1 OPEN (PARTIAL: closed for N-1A-MIN; general boundary-aware form → N-1A2) | ~_P equivalence; admissible P requires ~_str⇒~_P (converse not required); spectator policy P(N_e⊔C)=P(N_e) for inert C (admissibility condition, not theorem); orientation policy P_orient(E+)≠P_orient(E−); coarser orientation quotients must be declared | closure: G_adm + one P_NG, both equivalences, gauge/spectator/orientation on explicit RTG-compatible model | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 487,
+          "text": "NUMGEN-ALG-N1A-MIN ALG | sc: isolated abstract oriented dyadic phase-step | strict test; counting-not-strict: e1:0.3→0.8, e3:1.1→1.6 ⇒ e1~_Pe3, e1≁_str e3; ~_str⊊~_P; inert spectator P_NG(N_e⊔C)=P_NG(N_e) (ALG·c on adopted spectator axiom); δ>0, δ′<0 ⇒ P_NG(e+)≠P_NG(e−) | ¬ connected-context robustness | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 488,
+          "text": "NUMGEN-OPEN-N1A2 ALG | sc: abstract three-node boundary-aware phase-step, F_S=x+1+β, x=0.4 | A2-1 β₁=β₂=0.5 (Δ_jk=0.1, F_S=1.9, P=+1) strictly boundary-compatible; A2-2 β₃=0.2 (Δ_jk=−0.2, F_S=1.6, P=+1; amplitude 1.5 vs 1.2) boundary context, same type; A2-3 β₄=−2.0 (Δ_jk=−2.4, F_S=−0.6, P=−1) causal/type-changing; β↦(Δ_ik,Δ_jk)=(β,β−x) fiber coordinate iso; minimality: non-injective q would force F_S(x,β_a)=F_S(x,β_b) | ¬ arbitrary RTG dynamics | FAIL: \"proper quotient by common shift\" minimality argument | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 497,
+          "text": "NUMGEN-OPEN-N1 RES[ALG] | sc: local tube U_T (also explicit DYAD U_T, L5 NUMGEN.N-SC1) | N-1A on tube (strict from G_adm after gauge reduction, counting = equality under P_T); N-1B (T(U_T)⊆U_T ⇒ no terminal vertex); orbit non-collapse T^rx≠T^sx ∀x, r≠s (T^dy=y ⇒ F^dy=y contradicts L1); T^r≠T^s; free-monogenic universal property ⇒ M_T≅(ℕ,+,0), T^k↔k (metalanguage); all e_x counting-equivalent, strictly equivalent only via G_adm iso | Track-A only; ¬ maximal tube, globality, growth robustness, NG-8, uniqueness of T as event decomposition, p=6 ontological | cert NG_N1_UNIFIED_T_ALIGNMENT_CERT_v1 | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-N1A2",
+      "ranges": [
+        [
+          616,
+          760
+        ]
+      ],
+      "home": 488,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CLOSED_RECORD",
+      "grade": "CLOSED_ABSTRACT",
+      "action": "RETAIN_DISTINCT_CLOSED_RECORD",
+      "scope": "**Status:** CLOSED `[ALG]` `[scope: abstract three-node boundary-aware oriented phase-step; specified local law]`",
+      "repair": "Closed only for specified abstract three-node boundary-aware oriented phase-step law F_S=x+1+β; three compatibility/context/type-change tests and sufficient interface. Minimality from injectivity in β for this law/domain, not closure or a noninjective common-shift quotient. No arbitrary connected RTG boundary theorem.",
+      "findings": [
+        "A-NUMGEN-09"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 616,
+        "decl_text": "**RID:** `NUMGEN-OPEN-N1A2`  ",
+        "statement_ranges": [
+          [
+            616,
+            760
+          ]
+        ],
+        "status_locator": {
+          "line": 617,
+          "text": "**Status:** CLOSED `[ALG]` `[scope: abstract three-node boundary-aware oriented phase-step; specified local law]`"
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "CLOSED_ABSTRACT"
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 488,
+        "id": "NUMGEN-OPEN-N1A2",
+        "old_text": "NUMGEN-OPEN-N1A2 ALG | sc: abstract three-node boundary-aware phase-step, F_S=x+1+β, x=0.4 | A2-1 β₁=β₂=0.5 (Δ_jk=0.1, F_S=1.9, P=+1) strictly boundary-compatible; A2-2 β₃=0.2 (Δ_jk=−0.2, F_S=1.6, P=+1; amplitude 1.5 vs 1.2) boundary context, same type; A2-3 β₄=−2.0 (Δ_jk=−2.4, F_S=−0.6, P=−1) causal/type-changing; β↦(Δ_ik,Δ_jk)=(β,β−x) fiber coordinate iso; minimality: non-injective q would force F_S(x,β_a)=F_S(x,β_b) | ¬ arbitrary RTG dynamics | FAIL: \"proper quotient by common shift\" minimality argument | @NUMGEN§6.2",
+        "type": "PROPOSED_CLOSED_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          488,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 486,
+          "text": "NUMGEN-OPEN-N1A1 OPEN (PARTIAL: closed for N-1A-MIN; general boundary-aware form → N-1A2) | ~_P equivalence; admissible P requires ~_str⇒~_P (converse not required); spectator policy P(N_e⊔C)=P(N_e) for inert C (admissibility condition, not theorem); orientation policy P_orient(E+)≠P_orient(E−); coarser orientation quotients must be declared | closure: G_adm + one P_NG, both equivalences, gauge/spectator/orientation on explicit RTG-compatible model | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 487,
+          "text": "NUMGEN-ALG-N1A-MIN ALG | sc: isolated abstract oriented dyadic phase-step | strict test; counting-not-strict: e1:0.3→0.8, e3:1.1→1.6 ⇒ e1~_Pe3, e1≁_str e3; ~_str⊊~_P; inert spectator P_NG(N_e⊔C)=P_NG(N_e) (ALG·c on adopted spectator axiom); δ>0, δ′<0 ⇒ P_NG(e+)≠P_NG(e−) | ¬ connected-context robustness | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-N1B",
+      "ranges": [
+        [
+          766,
+          812
+        ]
+      ],
+      "home": 559,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "PARTIAL",
+      "action": "RETYPE_ACTIVE_OR_PARTIAL_LIFECYCLE_AT_FRONTIER",
+      "scope": "**Status:** PARTIAL — N-1B-MIN CLOSED `[ALG]`; N-1B-GROWTH ACTIVE",
+      "repair": "MIN closed on abstract fixed-support recurrence, growth ACTIVE. Local primitive tube supplies same-type successor, not arbitrary history noncollapse. Need history-preserving mapping through support/topology changes and extension of every finite growth history. Growth robustness not prerequisite to scoped N1 closure.",
+      "findings": [
+        "A-NUMGEN-07",
+        "A-NUMGEN-22"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 766,
+        "decl_text": "**RID:** `NUMGEN-OPEN-N1B`  ",
+        "statement_ranges": [
+          [
+            766,
+            812
+          ]
+        ],
+        "status_locator": {
+          "line": 767,
+          "text": "**Status:** PARTIAL — N-1B-MIN CLOSED `[ALG]`; N-1B-GROWTH ACTIVE  "
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "PARTIAL"
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 559,
+        "id": "NUMGEN-OPEN-N1B",
+        "old_text": "**NUMGEN dependency order** 1 C7C-M full-interface typed WD-DOM (NUMGEN-OPEN-N5 sub-item; ACTIVE next target; missing: certified composable three-stream witness; M-4 realization search HOLD on Discrete-owner P2 antipodal-endpoint policy (NG_TO_TDRG_REPRODUCIBILITY_GAP v3); open: admissibility transfer, carrier identity/inverse, commutativity; design rule: owner-native typed Φ with WD-DOM obligation stated before outcome-sensitive computation) → blocks C7C-A (closure, associativity, distributivity, identities, inverses, ρ_Q compatibility) → ℚ arithmetic → N-6 · 2 C7B global breadth (D5) · 3 NUMGEN-OPEN-N4 (parallel): larger exact-map invariant domains with genuine η-winding, critical curve C₀, nonlocal recurrence; primitive map only; winding derived, not imported from G_T≅ℤ · 4 NUMGEN-OPEN-N6 (BLOCKED on N-5): R-like labels via Cauchy/Dedekind/rotation-order completion; rotation/Sturmian route only if coding proved mechanical; log:ℝ₊→ℝ only after completion; in-branch closure is recovery level (SG-NG-19) · 5 NUMGEN-OPEN-TWO-FIVES full NG-8: physically implemented maps among Tracks A/B/C; test images E^mE^n=E^{m+n}, χ_mχ_n=χ_{m+n}, (E^m)^n=E^{mn}, (χ_m)^n=χ_{mn}; 5∈ℕ≠ℤ₅ · 6 NUMGEN-OPEN-GENESIS-TRUNCATION (NG-10): does bounded amplitude in the GEN reduced birth-race sector bound distinguishable repetition? cap needs uniform positive per-event increment, collapsing finite quotient, or terminal condition; N_max≈Q_d*/δQ_d only with proved δQ_d>0 · 7 NUMGEN-OPEN-EXTERNAL (NG-9) hypothesis registry (relational time, recurrence geometry, finite distinguishability, dimensionless observables, continuum discipline); no external problem solved.",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D2.L3 L559 distinct keyed lifecycle subrecord"
+      },
+      "prior_candidates": [
+        [
+          489,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 489,
+          "domain": "D2.L2",
+          "text": "NUMGEN-OPEN-N1B PARTIAL (N-1B-MIN CLOSED; N-1B-GROWTH ACTIVE)",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "NODE_HEAD_CANDIDATE"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 489,
+          "text": "NUMGEN-OPEN-N1B PARTIAL (N-1B-MIN CLOSED; N-1B-GROWTH ACTIVE)",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 497,
+          "text": "NUMGEN-OPEN-N1 RES[ALG] | sc: local tube U_T (also explicit DYAD U_T, L5 NUMGEN.N-SC1) | N-1A on tube (strict from G_adm after gauge reduction, counting = equality under P_T); N-1B (T(U_T)⊆U_T ⇒ no terminal vertex); orbit non-collapse T^rx≠T^sx ∀x, r≠s (T^dy=y ⇒ F^dy=y contradicts L1); T^r≠T^s; free-monogenic universal property ⇒ M_T≅(ℕ,+,0), T^k↔k (metalanguage); all e_x counting-equivalent, strictly equivalent only via G_adm iso | Track-A only; ¬ maximal tube, globality, growth robustness, NG-8, uniqueness of T as event decomposition, p=6 ontological | cert NG_N1_UNIFIED_T_ALIGNMENT_CERT_v1 | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-N1C",
+      "ranges": [
+        [
+          827,
+          881
+        ],
+        [
+          1148,
+          1165
+        ]
+      ],
+      "home": 492,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CLOSED_RECORD",
+      "grade": "CLOSED_LOCAL",
+      "action": "RETAIN_DISTINCT_CLOSED_RECORD",
+      "scope": "**Status:** CLOSED locally `[RESULT][from: ALG]` `[scope: sufficiently small punctured primitive-dyad tube]`; general branching/nondeterministic/topology-changing history-quotient semantics remain OPEN",
+      "repair": "Closed deterministic local transformation-monoid module, general branching/nondeterministic/topology-changing quotient open. Separate exact N1C-DYAD-RADIAL result proposed in B9.6a at same anchor, not identical RID or extra closure count. Preserve operational congruence, universal property, wrapped-circle negative control and additive invariant guard; no numerical witness as proof premise.",
+      "findings": [
+        "A-NUMGEN-07",
+        "A-NUMGEN-08",
+        "A-NUMGEN-24"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 827,
+        "decl_text": "**RID:** `NUMGEN-OPEN-N1C`  ",
+        "statement_ranges": [
+          [
+            827,
+            881
+          ],
+          [
+            1148,
+            1165
+          ]
+        ],
+        "status_locator": {
+          "line": 828,
+          "text": "**Status:** CLOSED locally `[RESULT][from: ALG]` `[scope: sufficiently small punctured primitive-dyad tube]`; general branching/nondeterministic/topology-changing history-quotient semantics remain OPEN"
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "CLOSED_LOCAL"
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 492,
+        "id": "NUMGEN-OPEN-N1C",
+        "old_text": "NUMGEN-OPEN-N1C RES[ALG] (≡ head NUMGEN-N1C-DYAD-RADIAL, L5 NUMGEN.N-R2) | sc: local primitive-dyad tube; deterministic transformation monoid | obligations 1–6 (quotient, congruence, associativity/identity, no collapse E^m vs E^n, universal property, ≅(ℕ,+,0)) discharged on M_T; extensional ≅op on powers is a two-sided congruence when U and continuations are composition-closed; one state/observable witness separates powers; radial memory closes N-1C locally (L1 + six-phase tube) | general branching/nondeterministic/topology-changing quotient OPEN | @NUMGEN§6.2",
+        "type": "PROPOSED_CLOSED_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          492,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          494,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          639,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 494,
+          "domain": "D2.L2",
+          "text": "FAIL (NUMGEN) | memoryless wrapped-S¹ recurrence (complete state x∈S¹, Markov x→R_d(x), observables factor through wrapped state): rational return loop L≅op 1_x ⇒ successor extensibility alone gives no free physical monoid (≡ RECOG pairwise-symmetry dependency <NUMGEN-OPEN-N1C) · local N-1 tube: dyadic η-winding is not the local counting memory (deck map trivial) | @NUMGEN§6.2",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 639,
+          "domain": "D3.L2",
+          "text": "*RECOG:pairwise-symmetry ALG(cons) | Ĉ=−1 is a pair property; pole pair always co-present; state-level self-comparison needs retained relational memory/interface data or current co-realization; closed carrier U(1) ≠ dynamical closure | <NUMGEN-OPEN-N1C (wrapped-S¹ negative control, memoryless wrapped state; local primitive-dyad history non-collapse) | FAIL universal co-presence reading (RECOG-DEF-COPRESENCE-V01) | @§6.5",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 494,
+          "text": "FAIL (NUMGEN) | memoryless wrapped-S¹ recurrence (complete state x∈S¹, Markov x→R_d(x), observables factor through wrapped state): rational return loop L≅op 1_x ⇒ successor extensibility alone gives no free physical monoid (≡ RECOG pairwise-symmetry dependency <NUMGEN-OPEN-N1C) · local N-1 tube: dyadic η-winding is not the local counting memory (deck map trivial) | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 495,
+          "text": "*NUMGEN:additive-invariant-guard GUARD | separating loop powers by additive I needs non-collapsing (e.g. torsion-free) codomain; I(E)≠0 ⇏ I(L^r)≠I(L^s); integer event counter as I is circular | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 496,
+          "text": "*NUMGEN:block-freeness RES[ALG] | F^r≇op F^s (r≠s; Q_true separates); T-vs-F lemma: on composition-closed T-invariant sector T^r=T^s ⇒ F^r=F^s | ¬ identifies sign-based N-1A predicate with one T | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 497,
+          "text": "NUMGEN-OPEN-N1 RES[ALG] | sc: local tube U_T (also explicit DYAD U_T, L5 NUMGEN.N-SC1) | N-1A on tube (strict from G_adm after gauge reduction, counting = equality under P_T); N-1B (T(U_T)⊆U_T ⇒ no terminal vertex); orbit non-collapse T^rx≠T^sx ∀x, r≠s (T^dy=y ⇒ F^dy=y contradicts L1); T^r≠T^s; free-monogenic universal property ⇒ M_T≅(ℕ,+,0), T^k↔k (metalanguage); all e_x counting-equivalent, strictly equivalent only via G_adm iso | Track-A only; ¬ maximal tube, globality, growth robustness, NG-8, uniqueness of T as event decomposition, p=6 ontological | cert NG_N1_UNIFIED_T_ALIGNMENT_CERT_v1 | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 639,
+          "text": "*RECOG:pairwise-symmetry ALG(cons) | Ĉ=−1 is a pair property; pole pair always co-present; state-level self-comparison needs retained relational memory/interface data or current co-realization; closed carrier U(1) ≠ dynamical closure | <NUMGEN-OPEN-N1C (wrapped-S¹ negative control, memoryless wrapped state; local primitive-dyad history non-collapse) | FAIL universal co-presence reading (RECOG-DEF-COPRESENCE-V01) | @§6.5",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-N2",
+      "ranges": [
+        [
+          1183,
+          1250
+        ]
+      ],
+      "home": 501,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CLOSED_RECORD",
+      "grade": "CLOSED_LOCAL",
+      "action": "RETAIN_DISTINCT_CLOSED_RECORD",
+      "scope": "**Status:** CLOSED `[RESULT][from: ALG]` `[scope: local primitive-dyad Track-A monoid]`",
+      "repair": "Signed-history completion of free commutative cancellative M_T: forward-history pairs, common extension, injective embedding, infinite cyclic group and universal property. Group inverse is exchange of histories, not T inverse or physical time reversal; no winding/character or global integer observable identity.",
+      "findings": [
+        "A-NUMGEN-10",
+        "A-NUMGEN-12",
+        "A-NUMGEN-22"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 1183,
+        "decl_text": "**RID:** `NUMGEN-OPEN-N2`  ",
+        "statement_ranges": [
+          [
+            1183,
+            1250
+          ]
+        ],
+        "status_locator": {
+          "line": 1184,
+          "text": "**Status:** CLOSED `[RESULT][from: ALG]` `[scope: local primitive-dyad Track-A monoid]`"
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "CLOSED_LOCAL"
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 501,
+        "id": "NUMGEN-OPEN-N2",
+        "old_text": "NUMGEN-OPEN-N2 RES[ALG] | sc: local Track-A monoid M_T | ~ equivalence (reflexive by commutativity, transitive by cancellativity); common-forward-extension invariance (A,B)~(A∘K,B∘K); G_T abelian, identity [id,id], inverse [B,A]; ι injective homomorphism; g=[T,id] infinite order ⇒ G_T infinite cyclic, Ψ bijective ⇒ G_T≅(ℤ,+,0); Grothendieck universal property f̃([A,B])=f(A)−f(B) | ¬ T⁻¹, ¬ time reversal (SG-NG-2), ¬ identification with winding/characters/TDR-G cardinals/global integer observable | cert NG_N2_SIGNED_HISTORY_COMPLETION_CERT_v1 | @NUMGEN§6.3",
+        "type": "PROPOSED_CLOSED_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          501,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 497,
+          "text": "NUMGEN-OPEN-N1 RES[ALG] | sc: local tube U_T (also explicit DYAD U_T, L5 NUMGEN.N-SC1) | N-1A on tube (strict from G_adm after gauge reduction, counting = equality under P_T); N-1B (T(U_T)⊆U_T ⇒ no terminal vertex); orbit non-collapse T^rx≠T^sx ∀x, r≠s (T^dy=y ⇒ F^dy=y contradicts L1); T^r≠T^s; free-monogenic universal property ⇒ M_T≅(ℕ,+,0), T^k↔k (metalanguage); all e_x counting-equivalent, strictly equivalent only via G_adm iso | Track-A only; ¬ maximal tube, globality, growth robustness, NG-8, uniqueness of T as event decomposition, p=6 ontological | cert NG_N1_UNIFIED_T_ALIGNMENT_CERT_v1 | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 503,
+          "text": "NUMGEN-OPEN-N2-ORDER RES[ALG] | sc: local tube | ORD-1 ≤_T reflexive, transitive, antisymmetric (=non-collision), total on each orbit, globally partial; ORD-2 y<_Tz ⇒ T^ry<_TT^rz, reflection needs P3 (RES[ALG] on shrunken tube and explicit DYAD tube); ORD-3 P+P⊆P, P∩(−P)={0}, G_T=P∪(−P) ⇒ translation-invariant total order; T4 sign realization: exactly one of A(x)=B(x), B(x)<_TA(x), A(x)<_TB(x) ↔ [A,B]=0,>0,<0, class/base-point independent; ORD-4 r<s ⇒ Q(T^{6s+j}x)<Q(T^{6r+j}x) (j=0..5): Q_true strictly antitone on fixed-residue F-chains | ¬ per-primitive-step Q monotonicity (NUM: 192 decreases vs 168 non-decreases; Q(T³x)<Q(T²x) fails on ≥1 seed); ¬ total order between non-merging orbits; Q_true witness only | cert NG_N2ORD_PHYSICAL_ORDER_CERT_v1, ng_n2ord_order_cert_v1.py (dps 60) | @NUMGEN§6.3a",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-N2-ORDER",
+      "ranges": [
+        [
+          1298,
+          1305
+        ],
+        [
+          1254,
+          1294
+        ]
+      ],
+      "home": 503,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CLOSED_RECORD",
+      "grade": "CLOSED_LOCAL",
+      "action": "RETAIN_DISTINCT_CLOSED_RECORD",
+      "scope": "**Status:** CLOSED at v1.6 `[RESULT][from: ALG]` `[scope: local primitive-dyad Track-A tube/orbits]`",
+      "repair": "Reachability partial order, total on each orbit, positive cone and physical sign of forward endpoint orientation. ORD2 reflection requires P3 injectivity on shrunken/explicit stated tubes, not mere orbit noncollision. Q antitone only fixed-residue block chains; primitive/cross-residue negative controls preserved. No total order on nonmerging orbits or second recurrence. Source ORD1–4/P3 block L1254–1294 linked separately.",
+      "findings": [
+        "A-NUMGEN-06",
+        "A-NUMGEN-07",
+        "A-NUMGEN-08",
+        "A-NUMGEN-12"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 1298,
+        "decl_text": "**RID:** `NUMGEN-OPEN-N2-ORDER`  ",
+        "statement_ranges": [
+          [
+            1298,
+            1305
+          ],
+          [
+            1254,
+            1294
+          ]
+        ],
+        "status_locator": {
+          "line": 1299,
+          "text": "**Status:** CLOSED at v1.6 `[RESULT][from: ALG]` `[scope: local primitive-dyad Track-A tube/orbits]`"
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "CLOSED_LOCAL"
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 503,
+        "id": "NUMGEN-OPEN-N2-ORDER",
+        "old_text": "NUMGEN-OPEN-N2-ORDER RES[ALG] | sc: local tube | ORD-1 ≤_T reflexive, transitive, antisymmetric (=non-collision), total on each orbit, globally partial; ORD-2 y<_Tz ⇒ T^ry<_TT^rz, reflection needs P3 (RES[ALG] on shrunken tube and explicit DYAD tube); ORD-3 P+P⊆P, P∩(−P)={0}, G_T=P∪(−P) ⇒ translation-invariant total order; T4 sign realization: exactly one of A(x)=B(x), B(x)<_TA(x), A(x)<_TB(x) ↔ [A,B]=0,>0,<0, class/base-point independent; ORD-4 r<s ⇒ Q(T^{6s+j}x)<Q(T^{6r+j}x) (j=0..5): Q_true strictly antitone on fixed-residue F-chains | ¬ per-primitive-step Q monotonicity (NUM: 192 decreases vs 168 non-decreases; Q(T³x)<Q(T²x) fails on ≥1 seed); ¬ total order between non-merging orbits; Q_true witness only | cert NG_N2ORD_PHYSICAL_ORDER_CERT_v1, ng_n2ord_order_cert_v1.py (dps 60) | @NUMGEN§6.3a",
+        "type": "PROPOSED_CLOSED_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          503,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 497,
+          "text": "NUMGEN-OPEN-N1 RES[ALG] | sc: local tube U_T (also explicit DYAD U_T, L5 NUMGEN.N-SC1) | N-1A on tube (strict from G_adm after gauge reduction, counting = equality under P_T); N-1B (T(U_T)⊆U_T ⇒ no terminal vertex); orbit non-collapse T^rx≠T^sx ∀x, r≠s (T^dy=y ⇒ F^dy=y contradicts L1); T^r≠T^s; free-monogenic universal property ⇒ M_T≅(ℕ,+,0), T^k↔k (metalanguage); all e_x counting-equivalent, strictly equivalent only via G_adm iso | Track-A only; ¬ maximal tube, globality, growth robustness, NG-8, uniqueness of T as event decomposition, p=6 ontological | cert NG_N1_UNIFIED_T_ALIGNMENT_CERT_v1 | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 501,
+          "text": "NUMGEN-OPEN-N2 RES[ALG] | sc: local Track-A monoid M_T | ~ equivalence (reflexive by commutativity, transitive by cancellativity); common-forward-extension invariance (A,B)~(A∘K,B∘K); G_T abelian, identity [id,id], inverse [B,A]; ι injective homomorphism; g=[T,id] infinite order ⇒ G_T infinite cyclic, Ψ bijective ⇒ G_T≅(ℤ,+,0); Grothendieck universal property f̃([A,B])=f(A)−f(B) | ¬ T⁻¹, ¬ time reversal (SG-NG-2), ¬ identification with winding/characters/TDR-G cardinals/global integer observable | cert NG_N2_SIGNED_HISTORY_COMPLETION_CERT_v1 | @NUMGEN§6.3",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-N4",
+      "ranges": [
+        [
+          1545,
+          1564
+        ]
+      ],
+      "home": 559,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "OPEN",
+      "action": "RETAIN_DISTINCT_KEYED_FRONTIER_RECORD",
+      "scope": "**Status:** OPEN — local primitive realization is already supplied by N-1/N-2/N-3",
+      "repair": "Parallel global/nonlocal extension on exact primitive map beyond local tube: larger-amplitude invariant domains, genuine eta winding, critical curves, nonlocal recurrence and new kernels. Local deck triviality does not settle it; winding not imported from abstract group. Not prerequisite to already-closed local B stream.",
+      "findings": [
+        "A-NUMGEN-10",
+        "A-NUMGEN-15"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 1545,
+        "decl_text": "**RID:** `NUMGEN-OPEN-N4`  ",
+        "statement_ranges": [
+          [
+            1545,
+            1564
+          ]
+        ],
+        "status_locator": {
+          "line": 1546,
+          "text": "**Status:** OPEN — local primitive realization is already supplied by N-1/N-2/N-3"
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "OPEN"
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 559,
+        "id": "NUMGEN-OPEN-N4",
+        "old_text": "**NUMGEN dependency order** 1 C7C-M full-interface typed WD-DOM (NUMGEN-OPEN-N5 sub-item; ACTIVE next target; missing: certified composable three-stream witness; M-4 realization search HOLD on Discrete-owner P2 antipodal-endpoint policy (NG_TO_TDRG_REPRODUCIBILITY_GAP v3); open: admissibility transfer, carrier identity/inverse, commutativity; design rule: owner-native typed Φ with WD-DOM obligation stated before outcome-sensitive computation) → blocks C7C-A (closure, associativity, distributivity, identities, inverses, ρ_Q compatibility) → ℚ arithmetic → N-6 · 2 C7B global breadth (D5) · 3 NUMGEN-OPEN-N4 (parallel): larger exact-map invariant domains with genuine η-winding, critical curve C₀, nonlocal recurrence; primitive map only; winding derived, not imported from G_T≅ℤ · 4 NUMGEN-OPEN-N6 (BLOCKED on N-5): R-like labels via Cauchy/Dedekind/rotation-order completion; rotation/Sturmian route only if coding proved mechanical; log:ℝ₊→ℝ only after completion; in-branch closure is recovery level (SG-NG-19) · 5 NUMGEN-OPEN-TWO-FIVES full NG-8: physically implemented maps among Tracks A/B/C; test images E^mE^n=E^{m+n}, χ_mχ_n=χ_{m+n}, (E^m)^n=E^{mn}, (χ_m)^n=χ_{mn}; 5∈ℕ≠ℤ₅ · 6 NUMGEN-OPEN-GENESIS-TRUNCATION (NG-10): does bounded amplitude in the GEN reduced birth-race sector bound distinguishable repetition? cap needs uniform positive per-event increment, collapsing finite quotient, or terminal condition; N_max≈Q_d*/δQ_d only with proved δQ_d>0 · 7 NUMGEN-OPEN-EXTERNAL (NG-9) hypothesis registry (relational time, recurrence geometry, finite distinguishability, dimensionless observables, continuum discipline); no external problem solved.",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D2.L3 L559 distinct keyed lifecycle subrecord"
+      },
+      "prior_candidates": [
+        [
+          559,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 507,
+          "text": "NUMGEN-N3A-DECK-TRIVIAL RES[ALG] | sc: small one-chart tube | T̃ commutes with τ_k; lifted six-phase tube in |η̃|<π/2 with injective projection; finite orbits stay in one sheet ⇒ deck cocycle 0, ker ρ_wind=G_T | ¬ every bounded orbit; abstract G_T≅Deck≅ℤ not dynamically induced | @NUMGEN§6.4",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-N5A",
+      "ranges": [
+        [
+          1616,
+          1637
+        ]
+      ],
+      "home": 409,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CLOSED_RECORD",
+      "grade": "CLOSED_LOCAL",
+      "action": "RETAIN_DISTINCT_CLOSED_RECORD",
+      "scope": "**Status:** CLOSED locally at v1.11 `[RESULT][from: ALG]` `[scope: sufficiently small certified primitive-dyad tube]` — prerequisite discharged for N-5",
+      "repair": "Closed local co-realized second independent canonical B event stream and common N2-ORD order, gates 1–5. Distinct from SECTION and INF submodules and registered results. T^m/T^n grouping of a single type not independent; no nontrivial rational class or physical time from local gap law.",
+      "findings": [
+        "A-NUMGEN-14",
+        "A-NUMGEN-15",
+        "A-NUMGEN-22"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 1616,
+        "decl_text": "**RID:** `NUMGEN-OPEN-N5A`  ",
+        "statement_ranges": [
+          [
+            1616,
+            1637
+          ]
+        ],
+        "status_locator": {
+          "line": 1617,
+          "text": "**Status:** CLOSED locally at v1.11 `[RESULT][from: ALG]` `[scope: sufficiently small certified primitive-dyad tube]` — prerequisite discharged for N-5"
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "CLOSED_LOCAL"
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 409,
+        "id": "NUMGEN-OPEN-N5A",
+        "old_text": "NUMGEN-OPEN-N5A RES[ALG] (CLOSED) | Track A + canonical B: independently typed, indefinitely repeatable, co-realized, N-2-ORD-ordered, not any fixed T^m ⇒ N-5 unblocked | ¬ nontrivial Q-like class (SG-NG-23): mean steps per B-event →6 (6+O(log M/M)) while 7-gap count diverges logarithmically; density-only classifier erases slips | @NUMGEN§6.6",
+        "type": "PROPOSED_CLOSED_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          409,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 396,
+          "text": "NUMGEN-OPEN-N5AS1-SECTION RES[ALG] (CLOSED) | gates 1–5 closed on the local tube | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 410,
+          "text": "NUMGEN-OPEN-N5AS1-INF lifecycle RID (CLOSED module) | not the identity of INF-1 | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 402,
+          "text": "NUMGEN-RESULT-N5AS1-GAPLOCK-ALPHABET RES[ALG] | sc: sufficiently small basepoints | Λ_6(x)=2π−τQ(x)+O(Q^{3/2}) ⇒ Λ_6<2π after shrinking; δ_T=π/3+O(Q^{1/2})>0; gap ≤5 needs six-step sum >2π, gap ≥8 a seven-step sum <2π while Λ_7>2π ⇒ every complete local B-return gap ∈{6,7}; infinitely many non-6 gaps ⇒ infinitely many 7-gaps | NUM: Λ_6<2π at 3582 basepoints, min(Λ_7−2π)=1.0436; large-amplitude control yields an 11-gap (smallness load-bearing) | ~ explicit on U via row A: τQ−(403/250)Q^{3/2}>0 since √Q≤1/25<τ/1.612=0.716 (L5 NUMGEN.N-E) | cert ng_n5as1_gaplock12_cert_v1.py (7 families) | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 403,
+          "text": "NUMGEN-RESULT-N5AS1-GAPLOCK-COUNT RES[ALG] | 6M=6N_B(M)+s(M)+O(1), E_B(M)=s(M)+O(1); with E_B(M)=(3τ/π)log M+O(1): s(M)=(3τ/π)log M+O(1) (3τ/π=1.10266=6τ/(2π)); (1/k)log M_k^(phys)→π/(3τ) (mean exponential sense) | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 404,
+          "text": "NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO RES[ALG] | alphabet {6,7} ⇒ n_j=n₀+6j+s_j ⇒ G_{n_j}=C+(π/3)s_j−o_j; Δ_j→0 and g_{j+1}=7⇔0≤o_j<Δ_j ⇒ overshoot at k-th 7-gap →0 (no per-slip error summation); D_{M_k}=C+(k−1)π/3+o(1); with INF-1: M_{k+1}^(phys)/M_k^(phys)→e^{π/(3τ)}; n_k=6M_k+O(1), same limit for primitive slip steps | defect-threshold and physical sequences agree only in the limit; Fatou/C_D normalization optional | <GAPLOCK-1, INF-1, L-MONO | >RECOG-RESULT-BTOKEN-LOG-EQUIVALENCE (ALG), RECOG F2b1 | cert NG_GAPLOCK_LEMMA3_CLOSURE_v3, ng_gaplock_lemma3_cert_v2.py | RET: v1 bootstrap circular | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-N5",
+      "ranges": [
+        [
+          1643,
+          1647
+        ],
+        [
+          2057,
+          2068
+        ]
+      ],
+      "home": 559,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "ACTIVE",
+      "action": "RETAIN_DISTINCT_KEYED_FRONTIER_RECORD",
+      "scope": "**Status:** ACTIVE `[OPEN]` — C1–C4, C5-SYN-13, C6, N5-PHYS-1 and C7A CLOSED; C7B-DISC-1 and C7B-DISC-2 CLOSED with ten established dynamic labels; C7B global breadth and full C7C arithmetic remain OPEN; C7C-WD adopted; C7C-0 CLOSED (`Q_RTG^bd` reciprocal-closed); C7C-M next; N-4 parallel",
+      "repair": "Retain parent bounded synchronization research question and COMM-BD architecture as separate keys. C1–C4, C5-SYN-13, C6, PHYS-1, C7A, DISC1/2 scoped closure; ten labels lower bound not exhaustive, no label-level physical identity. C7C-WD adopted, C7C-0 reciprocal bd only, breadth and operations remain open. No global nonmembership from synthetic 13/2; no rational field, no N6 discharge.",
+      "findings": [
+        "A-NUMGEN-01",
+        "A-NUMGEN-12",
+        "A-NUMGEN-13",
+        "A-NUMGEN-14",
+        "A-NUMGEN-16",
+        "A-NUMGEN-17",
+        "A-NUMGEN-18",
+        "A-NUMGEN-19",
+        "A-NUMGEN-20"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 1643,
+        "decl_text": "**RID:** `NUMGEN-OPEN-N5`  ",
+        "statement_ranges": [
+          [
+            1643,
+            1647
+          ],
+          [
+            2057,
+            2068
+          ]
+        ],
+        "status_locator": {
+          "line": 1645,
+          "text": "**Status:** ACTIVE `[OPEN]` — C1–C4, C5-SYN-13, C6, N5-PHYS-1 and C7A CLOSED; C7B-DISC-1 and C7B-DISC-2 CLOSED with ten established dynamic labels; C7B global breadth and full C7C arithmetic remain OPEN; C7C-WD adopted; C7C-0 CLOSED (`Q_RTG^bd` reciprocal-closed); C7C-M next; N-4 parallel"
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "ACTIVE"
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 559,
+        "id": "NUMGEN-OPEN-N5",
+        "old_text": "**NUMGEN dependency order** 1 C7C-M full-interface typed WD-DOM (NUMGEN-OPEN-N5 sub-item; ACTIVE next target; missing: certified composable three-stream witness; M-4 realization search HOLD on Discrete-owner P2 antipodal-endpoint policy (NG_TO_TDRG_REPRODUCIBILITY_GAP v3); open: admissibility transfer, carrier identity/inverse, commutativity; design rule: owner-native typed Φ with WD-DOM obligation stated before outcome-sensitive computation) → blocks C7C-A (closure, associativity, distributivity, identities, inverses, ρ_Q compatibility) → ℚ arithmetic → N-6 · 2 C7B global breadth (D5) · 3 NUMGEN-OPEN-N4 (parallel): larger exact-map invariant domains with genuine η-winding, critical curve C₀, nonlocal recurrence; primitive map only; winding derived, not imported from G_T≅ℤ · 4 NUMGEN-OPEN-N6 (BLOCKED on N-5): R-like labels via Cauchy/Dedekind/rotation-order completion; rotation/Sturmian route only if coding proved mechanical; log:ℝ₊→ℝ only after completion; in-branch closure is recovery level (SG-NG-19) · 5 NUMGEN-OPEN-TWO-FIVES full NG-8: physically implemented maps among Tracks A/B/C; test images E^mE^n=E^{m+n}, χ_mχ_n=χ_{m+n}, (E^m)^n=E^{mn}, (χ_m)^n=χ_{mn}; 5∈ℕ≠ℤ₅ · 6 NUMGEN-OPEN-GENESIS-TRUNCATION (NG-10): does bounded amplitude in the GEN reduced birth-race sector bound distinguishable repetition? cap needs uniform positive per-event increment, collapsing finite quotient, or terminal condition; N_max≈Q_d*/δQ_d only with proved δQ_d>0 · 7 NUMGEN-OPEN-EXTERNAL (NG-9) hypothesis registry (relational time, recurrence geometry, finite distinguishability, dimensionless observables, continuum discipline); no external problem solved.",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D2.L3 L559 distinct keyed lifecycle subrecord"
+      },
+      "prior_candidates": [
+        [
+          512,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          559,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          1395,
+          "D5.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 512,
+          "domain": "D2.L2",
+          "text": "#### N-5 bounded commensurability and rational labels (module RIDs NUMGEN-OPEN-N5 / -N5-COMM-BD; realizations DISC-1/2 → D5)",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1395,
+          "domain": "D5.L5",
+          "text": "NUMGEN.N-R1 (DISC part) D-RID: DISC-1/DISC-2 results, ten-label bound, C7B-ALG-T1..T4, Census-1 sit under module RIDs NUMGEN-OPEN-N5 / -N5-COMM-BD only (owner tier 2 after v1.21).",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 512,
+          "text": "#### N-5 bounded commensurability and rational labels (module RIDs NUMGEN-OPEN-N5 / -N5-COMM-BD; realizations DISC-1/2 → D5)",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1395,
+          "text": "NUMGEN.N-R1 (DISC part) D-RID: DISC-1/DISC-2 results, ten-label bound, C7B-ALG-T1..T4, Census-1 sit under module RIDs NUMGEN-OPEN-N5 / -N5-COMM-BD only (owner tier 2 after v1.21).",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-N5-COMM-BD",
+      "ranges": [
+        [
+          1644,
+          1647
+        ],
+        [
+          1953,
+          1973
+        ],
+        [
+          1992,
+          2068
+        ]
+      ],
+      "home": 559,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "ACTIVE_ARCHITECTURE",
+      "action": "ADD_EXACT_KEYED_FRONTIER_RECORD",
+      "scope": "**Status:** ACTIVE `[OPEN]` — C1–C4, C5-SYN-13, C6, N5-PHYS-1 and C7A CLOSED; C7B-DISC-1 and C7B-DISC-2 CLOSED with ten established dynamic labels; C7B global breadth and full C7C arithmetic remain OPEN; C7C-WD adopted; C7C-0 CLOSED (`Q_RTG^bd` reciprocal-closed); C7C-M next; N-4 parallel",
+      "repair": "Add full registered architecture key under N5 at L559, retain L512 abbreviated technical heading and distinct parent. M1A algebra and M1B closure only D_chain; M2-1 transported identity not outer admissibility/co-realization, WD-DOM remains OPEN. Retain owner label-only WD-DOM FAIL with A-NUMGEN-18 witness referral; Census-1 no admitted nondegenerate chain is INCONCLUSIVE/INCONCLUSIVE. P2 answered, v1.22 S1 re-annotation 158 stored records not new campaign or admission. M4 HOLD awaits approved design/preregistration for missing composable three-stream evidence; C7C-A not opened. No new search authority, enriched carrier or physical arithmetic.",
+      "findings": [
+        "A-NUMGEN-01",
+        "A-NUMGEN-02",
+        "A-NUMGEN-04",
+        "A-NUMGEN-05",
+        "A-NUMGEN-16",
+        "A-NUMGEN-17",
+        "A-NUMGEN-18",
+        "A-NUMGEN-19",
+        "A-NUMGEN-20"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 1644,
+        "decl_text": "**Active architecture RID:** `NUMGEN-OPEN-N5-COMM-BD`  ",
+        "statement_ranges": [
+          [
+            1644,
+            1647
+          ],
+          [
+            1953,
+            1973
+          ],
+          [
+            1992,
+            2068
+          ]
+        ],
+        "status_locator": {
+          "line": 1645,
+          "text": "**Status:** ACTIVE `[OPEN]` — C1–C4, C5-SYN-13, C6, N5-PHYS-1 and C7A CLOSED; C7B-DISC-1 and C7B-DISC-2 CLOSED with ten established dynamic labels; C7B global breadth and full C7C arithmetic remain OPEN; C7C-WD adopted; C7C-0 CLOSED (`Q_RTG^bd` reciprocal-closed); C7C-M next; N-4 parallel"
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "ACTIVE_ARCHITECTURE"
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 559,
+        "id": "NUMGEN-OPEN-N5-COMM-BD",
+        "old_text": "**NUMGEN dependency order** 1 C7C-M full-interface typed WD-DOM (NUMGEN-OPEN-N5 sub-item; ACTIVE next target; missing: certified composable three-stream witness; M-4 realization search HOLD on Discrete-owner P2 antipodal-endpoint policy (NG_TO_TDRG_REPRODUCIBILITY_GAP v3); open: admissibility transfer, carrier identity/inverse, commutativity; design rule: owner-native typed Φ with WD-DOM obligation stated before outcome-sensitive computation) → blocks C7C-A (closure, associativity, distributivity, identities, inverses, ρ_Q compatibility) → ℚ arithmetic → N-6 · 2 C7B global breadth (D5) · 3 NUMGEN-OPEN-N4 (parallel): larger exact-map invariant domains with genuine η-winding, critical curve C₀, nonlocal recurrence; primitive map only; winding derived, not imported from G_T≅ℤ · 4 NUMGEN-OPEN-N6 (BLOCKED on N-5): R-like labels via Cauchy/Dedekind/rotation-order completion; rotation/Sturmian route only if coding proved mechanical; log:ℝ₊→ℝ only after completion; in-branch closure is recovery level (SG-NG-19) · 5 NUMGEN-OPEN-TWO-FIVES full NG-8: physically implemented maps among Tracks A/B/C; test images E^mE^n=E^{m+n}, χ_mχ_n=χ_{m+n}, (E^m)^n=E^{mn}, (χ_m)^n=χ_{mn}; 5∈ℕ≠ℤ₅ · 6 NUMGEN-OPEN-GENESIS-TRUNCATION (NG-10): does bounded amplitude in the GEN reduced birth-race sector bound distinguishable repetition? cap needs uniform positive per-event increment, collapsing finite quotient, or terminal condition; N_max≈Q_d*/δQ_d only with proved δQ_d>0 · 7 NUMGEN-OPEN-EXTERNAL (NG-9) hypothesis registry (relational time, recurrence geometry, finite distinguishability, dimensionless observables, continuum discipline); no external problem solved.",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D2.L3 L559 distinct keyed lifecycle subrecord"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 512,
+          "text": "#### N-5 bounded commensurability and rational labels (module RIDs NUMGEN-OPEN-N5 / -N5-COMM-BD; realizations DISC-1/2 → D5)",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1395,
+          "text": "NUMGEN.N-R1 (DISC part) D-RID: DISC-1/DISC-2 results, ten-label bound, C7B-ALG-T1..T4, Census-1 sit under module RIDs NUMGEN-OPEN-N5 / -N5-COMM-BD only (owner tier 2 after v1.21).",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-N5AS1-SECTION",
+      "ranges": [
+        [
+          2074,
+          2141
+        ]
+      ],
+      "home": 396,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CLOSED_RECORD",
+      "grade": "CLOSED_LOCAL",
+      "action": "RETAIN_DISTINCT_CLOSED_RECORD",
+      "scope": "#### N-5A-S1 — Second-stream section-crossing search `[COR: v1.7 verdict]` / CLOSED v1.11",
+      "repair": "Retain v1.11 local gate closure separately from N5A parent and INF module. v1.7 finite {6} observation retained, universal fixed T^6 inference withdrawn; long-horizon 7-gap NUM at step33229, pre/post amplitudes separate. Later exact local proof distinct from historical negative; no global or ratio conclusion.",
+      "findings": [
+        "A-NUMGEN-15",
+        "A-NUMGEN-22",
+        "A-NUMGEN-24"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2074,
+        "decl_text": "**RID:** `NUMGEN-OPEN-N5AS1-SECTION`  ",
+        "statement_ranges": [
+          [
+            2074,
+            2141
+          ]
+        ],
+        "status_locator": {
+          "line": 2072,
+          "text": "#### N-5A-S1 — Second-stream section-crossing search `[COR: v1.7 verdict]` / CLOSED v1.11"
+        },
+        "status_kind": "CLOSED_SECTION_HEADING",
+        "status_normalization": "CLOSED_LOCAL"
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 396,
+        "id": "NUMGEN-OPEN-N5AS1-SECTION",
+        "old_text": "NUMGEN-OPEN-N5AS1-SECTION RES[ALG] (CLOSED) | gates 1–5 closed on the local tube | @NUMGEN§6.6",
+        "type": "PROPOSED_CLOSED_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          396,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 409,
+          "text": "NUMGEN-OPEN-N5A RES[ALG] (CLOSED) | Track A + canonical B: independently typed, indefinitely repeatable, co-realized, N-2-ORD-ordered, not any fixed T^m ⇒ N-5 unblocked | ¬ nontrivial Q-like class (SG-NG-23): mean steps per B-event →6 (6+O(log M/M)) while 7-gap count diverges logarithmically; density-only classifier erases slips | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 410,
+          "text": "NUMGEN-OPEN-N5AS1-INF lifecycle RID (CLOSED module) | not the identity of INF-1 | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 402,
+          "text": "NUMGEN-RESULT-N5AS1-GAPLOCK-ALPHABET RES[ALG] | sc: sufficiently small basepoints | Λ_6(x)=2π−τQ(x)+O(Q^{3/2}) ⇒ Λ_6<2π after shrinking; δ_T=π/3+O(Q^{1/2})>0; gap ≤5 needs six-step sum >2π, gap ≥8 a seven-step sum <2π while Λ_7>2π ⇒ every complete local B-return gap ∈{6,7}; infinitely many non-6 gaps ⇒ infinitely many 7-gaps | NUM: Λ_6<2π at 3582 basepoints, min(Λ_7−2π)=1.0436; large-amplitude control yields an 11-gap (smallness load-bearing) | ~ explicit on U via row A: τQ−(403/250)Q^{3/2}>0 since √Q≤1/25<τ/1.612=0.716 (L5 NUMGEN.N-E) | cert ng_n5as1_gaplock12_cert_v1.py (7 families) | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-N5AS1-INF",
+      "ranges": [
+        [
+          2145,
+          2346
+        ]
+      ],
+      "home": 410,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CLOSED_RECORD",
+      "grade": "CLOSED_LOCAL",
+      "action": "RETAIN_DISTINCT_CLOSED_RECORD",
+      "scope": "#### N-5A-S1-INF — CLOSED at v1.11",
+      "repair": "Retain INF module CLOSED on sufficiently small tube, not identity of INF1, INF2, GAPLOCK results or threshold theorem. Correct v1.10 raw angular remainder O(Q^(3/2)), not O(Q²); source guard L2230 governs RID spelling. Distinct primitive lift/defect DEFs, L1/L-PHASE, explicit DYAD import and RECOG comparisons. Physical and defect sequences not termwise identical; no new explicit-domain certificate.",
+      "findings": [
+        "A-NUMGEN-06",
+        "A-NUMGEN-15",
+        "A-NUMGEN-22",
+        "A-NUMGEN-24"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2145,
+        "decl_text": "**RID:** `NUMGEN-OPEN-N5AS1-INF`  ",
+        "statement_ranges": [
+          [
+            2145,
+            2346
+          ]
+        ],
+        "status_locator": {
+          "line": 2143,
+          "text": "#### N-5A-S1-INF — CLOSED at v1.11"
+        },
+        "status_kind": "CLOSED_SECTION_HEADING",
+        "status_normalization": "CLOSED_LOCAL"
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 410,
+        "id": "NUMGEN-OPEN-N5AS1-INF",
+        "old_text": "NUMGEN-OPEN-N5AS1-INF lifecycle RID (CLOSED module) | not the identity of INF-1 | @NUMGEN§6.6",
+        "type": "PROPOSED_CLOSED_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          410,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 283,
+          "text": "NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT DEF | φ̂_{n+1}=φ̂_n+δ_T(T^nx), δ_T(y)=Arg(W(Ty)/W(y)) principal; increments representative-free | ≡ DYAD interface lift ≡ RECOG A1a lift",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 285,
+          "text": "NUMGEN-DEF-N5AS1-DEFECT DEF | D_M=2πM−(φ̂_{6M}−φ̂₀), block counter from start, no B anchor | ≡ RECOG D_M^U on U∩U_NUMGEN",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 351,
+          "text": "NUMGEN-RESULT-N5AS1-L-BACKBONE RES[ALG] | sc: existential tube | from q_{m+1}=q_m−q_m²+O(q_m^{5/2}): ½≤1/q_{m+1}−1/q_m≤3 ⇒ q_m=Θ(1/m); 1/q_{m+1}−1/q_m=1+O(√q_m), 1/q_M=M+O(√M), q_M=1/M+O(M^{−3/2}); Σq_m=∞, Σq_m²<∞, Σq_m^{3/2}<∞, Σ_{m<M}q_m=log M+C_Q+o(1) | <L1 | ~≡ RECOG-THM-A1A-RECIPROCAL-AMPLITUDE on explicit U (reciprocal-increment bound 15/2 (an ingredient, not the complete backbone error constant); L5 NUMGEN.N-B) | >INF-1, LOGSLIP | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 384,
+          "text": "NUMGEN-RESULT-N5AS1-L-PHASE RES[ALG] | sc: existential tube; exact primitive six-step iterate (not the cubic-vector truncation) | φ̂_{6(m+1)}−φ̂_{6m}=2π−τq_m+r_m, |r_m|≤Cq_m^{3/2}, C existential; lift increasing, defect is a lag (explains 7-gaps, never 5) | explicit row-A C = DYAD-THM-LPHASE-ROWA-REMAINDER, imported by NUMGEN v1.21 at §6.6 as a distinct [THM] block (pin dyad-v6.4.22 §6.14, producer v6.4.19; base points in U_D,base, branch on U_D,tube; the explicit-constant OPEN sub-item closed by the import; L5 NUMGEN.N-A) | ≡ *DYAD:six-step-cubic-jet | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 391,
+          "text": "NUMGEN-RESULT-N5AS1-INF1 RES[ALG] | sc: existential tube | D_M=τΣq_m−Σr_m=τ log M+C_D+o(1)→∞ | <L-BACKBONE, L-PHASE | >RECOG-RESULT-A1A-PHASE-EXISTENCE-NG, RECOG-RESULT-A1A-CD-AGREEMENT; separate explicit-U existence of C_D^ext by RECOG-THM-A1A-PHASE-EXISTENCE-U (not an extension of NUMGEN INF-1; recorded by NUMGEN v1.21 §9.1 as independent agreement, not imported; NUMGEN.N-B) | ¬ explicit radius | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 401,
+          "text": "NUMGEN-RESULT-N5AS1-INF2 RES[ALG] | L-MONO ⇒ B count = lap count: N_B(M)=M−D_M/(2π)+O(1)=M−(τ/(2π))log M+O(1) ⇒ N_B→∞ (gate 2); finitely many non-6 gaps ⇒ M−N_B=O(1), contradiction; eventual fixed T^{m₀} ⇒ N_B=6M/m₀+O(1) forces m₀=6, contradicts log deficit ⇒ gate 5 | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 402,
+          "text": "NUMGEN-RESULT-N5AS1-GAPLOCK-ALPHABET RES[ALG] | sc: sufficiently small basepoints | Λ_6(x)=2π−τQ(x)+O(Q^{3/2}) ⇒ Λ_6<2π after shrinking; δ_T=π/3+O(Q^{1/2})>0; gap ≤5 needs six-step sum >2π, gap ≥8 a seven-step sum <2π while Λ_7>2π ⇒ every complete local B-return gap ∈{6,7}; infinitely many non-6 gaps ⇒ infinitely many 7-gaps | NUM: Λ_6<2π at 3582 basepoints, min(Λ_7−2π)=1.0436; large-amplitude control yields an 11-gap (smallness load-bearing) | ~ explicit on U via row A: τQ−(403/250)Q^{3/2}>0 since √Q≤1/25<τ/1.612=0.716 (L5 NUMGEN.N-E) | cert ng_n5as1_gaplock12_cert_v1.py (7 families) | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 403,
+          "text": "NUMGEN-RESULT-N5AS1-GAPLOCK-COUNT RES[ALG] | 6M=6N_B(M)+s(M)+O(1), E_B(M)=s(M)+O(1); with E_B(M)=(3τ/π)log M+O(1): s(M)=(3τ/π)log M+O(1) (3τ/π=1.10266=6τ/(2π)); (1/k)log M_k^(phys)→π/(3τ) (mean exponential sense) | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 404,
+          "text": "NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO RES[ALG] | alphabet {6,7} ⇒ n_j=n₀+6j+s_j ⇒ G_{n_j}=C+(π/3)s_j−o_j; Δ_j→0 and g_{j+1}=7⇔0≤o_j<Δ_j ⇒ overshoot at k-th 7-gap →0 (no per-slip error summation); D_{M_k}=C+(k−1)π/3+o(1); with INF-1: M_{k+1}^(phys)/M_k^(phys)→e^{π/(3τ)}; n_k=6M_k+O(1), same limit for primitive slip steps | defect-threshold and physical sequences agree only in the limit; Fatou/C_D normalization optional | <GAPLOCK-1, INF-1, L-MONO | >RECOG-RESULT-BTOKEN-LOG-EQUIVALENCE (ALG), RECOG F2b1 | cert NG_GAPLOCK_LEMMA3_CLOSURE_v3, ng_gaplock_lemma3_cert_v2.py | RET: v1 bootstrap circular | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 405,
+          "text": "NUMGEN-THM-N5AS1-DEFECT-THRESHOLD-RATIO RES[ALG] | first crossings of fixed π/3 increments of the eventually monotone accumulated defect: M_{k+1}^(def)/M_k^(def)→e^{π/(3τ)}=e^{√3π/6} | <INF-1 | >RECOG-ALG-LATTICE-CLOCK | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-N6",
+      "ranges": [
+        [
+          2363,
+          2378
+        ]
+      ],
+      "home": 559,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "BLOCKED",
+      "action": "RETAIN_DISTINCT_KEYED_FRONTIER_RECORD",
+      "scope": "**Status:** BLOCKED on N-5; continuous-branch closure is representation/recovery level under SG-NG-19 unless the stronger substrate condition is discharged",
+      "repair": "BLOCKED on N5; rational classes then native order/convergence and completion. Continuous branch already uses real chart: representation/recovery not genesis of continuum. Rotation/Sturmian route conditional on proved coding theorem, not incommensurability alone. Strong substrate-independence/noncontinuum bridge/postulate required; log representation only after completion.",
+      "findings": [
+        "A-NUMGEN-10",
+        "A-NUMGEN-12",
+        "A-NUMGEN-14",
+        "A-NUMGEN-17"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2363,
+        "decl_text": "**RID:** `NUMGEN-OPEN-N6`  ",
+        "statement_ranges": [
+          [
+            2363,
+            2378
+          ]
+        ],
+        "status_locator": {
+          "line": 2364,
+          "text": "**Status:** BLOCKED on N-5; continuous-branch closure is representation/recovery level under SG-NG-19 unless the stronger substrate condition is discharged"
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "BLOCKED"
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 559,
+        "id": "NUMGEN-OPEN-N6",
+        "old_text": "**NUMGEN dependency order** 1 C7C-M full-interface typed WD-DOM (NUMGEN-OPEN-N5 sub-item; ACTIVE next target; missing: certified composable three-stream witness; M-4 realization search HOLD on Discrete-owner P2 antipodal-endpoint policy (NG_TO_TDRG_REPRODUCIBILITY_GAP v3); open: admissibility transfer, carrier identity/inverse, commutativity; design rule: owner-native typed Φ with WD-DOM obligation stated before outcome-sensitive computation) → blocks C7C-A (closure, associativity, distributivity, identities, inverses, ρ_Q compatibility) → ℚ arithmetic → N-6 · 2 C7B global breadth (D5) · 3 NUMGEN-OPEN-N4 (parallel): larger exact-map invariant domains with genuine η-winding, critical curve C₀, nonlocal recurrence; primitive map only; winding derived, not imported from G_T≅ℤ · 4 NUMGEN-OPEN-N6 (BLOCKED on N-5): R-like labels via Cauchy/Dedekind/rotation-order completion; rotation/Sturmian route only if coding proved mechanical; log:ℝ₊→ℝ only after completion; in-branch closure is recovery level (SG-NG-19) · 5 NUMGEN-OPEN-TWO-FIVES full NG-8: physically implemented maps among Tracks A/B/C; test images E^mE^n=E^{m+n}, χ_mχ_n=χ_{m+n}, (E^m)^n=E^{mn}, (χ_m)^n=χ_{mn}; 5∈ℕ≠ℤ₅ · 6 NUMGEN-OPEN-GENESIS-TRUNCATION (NG-10): does bounded amplitude in the GEN reduced birth-race sector bound distinguishable repetition? cap needs uniform positive per-event increment, collapsing finite quotient, or terminal condition; N_max≈Q_d*/δQ_d only with proved δQ_d>0 · 7 NUMGEN-OPEN-EXTERNAL (NG-9) hypothesis registry (relational time, recurrence geometry, finite distinguishability, dimensionless observables, continuum discipline); no external problem solved.",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D2.L3 L559 distinct keyed lifecycle subrecord"
+      },
+      "prior_candidates": [
+        [
+          559,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 512,
+          "text": "#### N-5 bounded commensurability and rational labels (module RIDs NUMGEN-OPEN-N5 / -N5-COMM-BD; realizations DISC-1/2 → D5)",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-REC-HOL",
+      "ranges": [
+        [
+          2394,
+          2450
+        ]
+      ],
+      "home": 559,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "SPLIT",
+      "action": "ADD_EXACT_KEYED_FRONTIER_RECORD",
+      "scope": "**Status:** SPLIT — **NG-7A CLOSED at v1.5**; NG-7B OPEN (physical source / non-Abelian)",
+      "repair": "Add distinct split parent lifecycle, NG7A CLOSED operator/null half and NG7B OPEN physical source/non-Abelian extension. Relative recurrence/multiplicative and additive data typed; no assumed RRF network realization. OFN foundational diagnostic related, not same owner module or closed. Keep source v0.8 historical pointer and actual OFN v0.10 import distinct.",
+      "findings": [
+        "A-NUMGEN-01",
+        "A-NUMGEN-21",
+        "A-NUMGEN-23"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2394,
+        "decl_text": "**RID:** `NUMGEN-OPEN-REC-HOL`  ",
+        "statement_ranges": [
+          [
+            2394,
+            2450
+          ]
+        ],
+        "status_locator": {
+          "line": 2395,
+          "text": "**Status:** SPLIT — **NG-7A CLOSED at v1.5**; NG-7B OPEN (physical source / non-Abelian)"
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "SPLIT"
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 559,
+        "id": "NUMGEN-OPEN-REC-HOL",
+        "old_text": "**NUMGEN dependency order** 1 C7C-M full-interface typed WD-DOM (NUMGEN-OPEN-N5 sub-item; ACTIVE next target; missing: certified composable three-stream witness; M-4 realization search HOLD on Discrete-owner P2 antipodal-endpoint policy (NG_TO_TDRG_REPRODUCIBILITY_GAP v3); open: admissibility transfer, carrier identity/inverse, commutativity; design rule: owner-native typed Φ with WD-DOM obligation stated before outcome-sensitive computation) → blocks C7C-A (closure, associativity, distributivity, identities, inverses, ρ_Q compatibility) → ℚ arithmetic → N-6 · 2 C7B global breadth (D5) · 3 NUMGEN-OPEN-N4 (parallel): larger exact-map invariant domains with genuine η-winding, critical curve C₀, nonlocal recurrence; primitive map only; winding derived, not imported from G_T≅ℤ · 4 NUMGEN-OPEN-N6 (BLOCKED on N-5): R-like labels via Cauchy/Dedekind/rotation-order completion; rotation/Sturmian route only if coding proved mechanical; log:ℝ₊→ℝ only after completion; in-branch closure is recovery level (SG-NG-19) · 5 NUMGEN-OPEN-TWO-FIVES full NG-8: physically implemented maps among Tracks A/B/C; test images E^mE^n=E^{m+n}, χ_mχ_n=χ_{m+n}, (E^m)^n=E^{mn}, (χ_m)^n=χ_{mn}; 5∈ℕ≠ℤ₅ · 6 NUMGEN-OPEN-GENESIS-TRUNCATION (NG-10): does bounded amplitude in the GEN reduced birth-race sector bound distinguishable repetition? cap needs uniform positive per-event increment, collapsing finite quotient, or terminal condition; N_max≈Q_d*/δQ_d only with proved δQ_d>0 · 7 NUMGEN-OPEN-EXTERNAL (NG-9) hypothesis registry (relational time, recurrence geometry, finite distinguishability, dimensionless observables, continuum discipline); no external problem solved.",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D2.L3 L559 distinct keyed lifecycle subrecord"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 117,
+          "text": "RRF-CYCLE-INV DEF | H_×(γ)=∏R_e∈ℂ* (needs unregistered multiplicative network; vertex gauge R_ij↦g_i⁻¹R_ijg_j; node-mediated ⇒ H_×=1) · H₂(γ)=∏σ_e∈ℤ₂ (pole-identification connection; not representable in node-mediated attachment) · k∈ℤ (lift history; k=0 in certified one-chart tube <NUMGEN-N3A-DECK-TRIVIAL); one-way obstructions H_×≠1 ⇒ no node presentation, H₂=−1 ⇒ node-mediated insufficient, additive Ca≠0 ⇒ no node potential (<NUMGEN-OPEN-REC-HOL-OPERATOR); no coupling among them claimed @RRF",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 534,
+          "text": "NUMGEN-OPEN-REC-HOL-OPERATOR RES[ALG] | sc: finite directed multigraph, field coefficients | CDᵀ=0 ⇒ CA=0 for A=DᵀX; im Dᵀ=ker(C·) (m−β=n−c) ⇒ h(a)=0⇔a=Dᵀx; H¹(G;F)≅F^β; invariances (reorientation, cycle reversal negates one component, h(a+Dᵀg)=h(a), C→MC); rank(Ca)∈{0,1}; d≥2 r_hol=rank(CA) GL(d)-invariant, ≤min(β,d), =0⇔A=DᵀX; flat (β>0, r_hol=0) vs full content via right inverse CR=I_β, ℚ witness A=Cᵀ ⇒ capacity ≠ content; TDR-G ℤ_N zero-control: integer cycle vectors annihilate node-difference ℤ_N data (rings N=6,8,12 + random), unit defect detected only with nonzero cycle projection (bridge/pendant defect invisible) | cert NG_NG7A_HOLONOMY_NULL_CERT_v1, ng7a_holonomy_null_cert_v1.py (12 families) | >RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC (operator half T1–T7) | @NUMGEN§6.8",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 535,
+          "text": "*NUMGEN:NG7A-abelian RES[ALG] | fixed spanning forest + fundamental cycle basis: vanishing fundamental-cycle sums in any abelian group (incl. ℤ_N) ⇒ exact node-potential data | ¬ nonprimitive/rescaled cycle rows; ℤ_N residue ≠ Track-C label without map | @NUMGEN§6.8",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 537,
+          "text": "NUMGEN-OPEN-REC-HOL-SOURCE OPEN | NG-7B: RTG-native non-node-difference source (frame/connection, birth/history, spin/quaternionic, OPEN-M); SU(2) loop holonomies mod conjugation only after invariant defined | ¬ curvature (SG-NG-7) | @NUMGEN§6.8",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1352,
+          "text": "NUMGEN-OPEN-REC-HOL-OPERATOR (TDR-G clause; full node in D2) RES[from: ALG] | TDR-G ℤ_N zero-control: integer cycle vectors annihilate node-difference ℤ_N data (rings N=6,8,12 + random graphs); unit defect detected only with nonzero cycle/cohomology projection (bridge/pendant defect invisible) ⇒ TDR-G phase sector node-difference-flat by construction = zero-control, not positive-source target | ≡ *TDRG:holonomy | >RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC @NUMGEN§6.8",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-REC-HOL-OPERATOR",
+      "ranges": [
+        [
+          2454,
+          2476
+        ]
+      ],
+      "home": 534,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CLOSED_RECORD",
+      "grade": "CLOSED_SCOPE",
+      "action": "RETAIN_DISTINCT_CLOSED_RECORD",
+      "scope": "**Status:** CLOSED `[RESULT][from: ALG]` `[scope: finite directed multigraph operator layer, field coefficients; Z_N zero-control certified]`",
+      "repair": "Single closed module/result-bearing record at L534 (no invented new result RID); field coefficients, finite directed multigraph including loops and parallel edges. Null, completeness, rank, invariances, right inverse and total-support domain. Integral fundamental-cycle completeness over abelian groups distinct from field rank; do not extend arbitrary/rescaled cycle rows or Smith-form referral. Z_N node-difference zero control and bridge/pendant defect invisibility. Retype L1352 as scoped D5 reference preserving unique text; actual OFN v0.10 pin and operator-only receipt, not physical-source closure.",
+      "findings": [
+        "A-NUMGEN-01",
+        "A-NUMGEN-21",
+        "A-NUMGEN-23",
+        "A-NUMGEN-24"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2454,
+        "decl_text": "**Sub-RID:** `NUMGEN-OPEN-REC-HOL-OPERATOR`  ",
+        "statement_ranges": [
+          [
+            2454,
+            2476
+          ]
+        ],
+        "status_locator": {
+          "line": 2455,
+          "text": "**Status:** CLOSED `[RESULT][from: ALG]` `[scope: finite directed multigraph operator layer, field coefficients; Z_N zero-control certified]`  "
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "CLOSED_SCOPE"
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 534,
+        "id": "NUMGEN-OPEN-REC-HOL-OPERATOR",
+        "old_text": "NUMGEN-OPEN-REC-HOL-OPERATOR RES[ALG] | sc: finite directed multigraph, field coefficients | CDᵀ=0 ⇒ CA=0 for A=DᵀX; im Dᵀ=ker(C·) (m−β=n−c) ⇒ h(a)=0⇔a=Dᵀx; H¹(G;F)≅F^β; invariances (reorientation, cycle reversal negates one component, h(a+Dᵀg)=h(a), C→MC); rank(Ca)∈{0,1}; d≥2 r_hol=rank(CA) GL(d)-invariant, ≤min(β,d), =0⇔A=DᵀX; flat (β>0, r_hol=0) vs full content via right inverse CR=I_β, ℚ witness A=Cᵀ ⇒ capacity ≠ content; TDR-G ℤ_N zero-control: integer cycle vectors annihilate node-difference ℤ_N data (rings N=6,8,12 + random), unit defect detected only with nonzero cycle projection (bridge/pendant defect invisible) | cert NG_NG7A_HOLONOMY_NULL_CERT_v1, ng7a_holonomy_null_cert_v1.py (12 families) | >RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC (operator half T1–T7) | @NUMGEN§6.8",
+        "type": "PROPOSED_CLOSED_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          117,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          534,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1352,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 117,
+          "domain": "D1.L1",
+          "text": "RRF-CYCLE-INV DEF | H_×(γ)=∏R_e∈ℂ* (needs unregistered multiplicative network; vertex gauge R_ij↦g_i⁻¹R_ijg_j; node-mediated ⇒ H_×=1) · H₂(γ)=∏σ_e∈ℤ₂ (pole-identification connection; not representable in node-mediated attachment) · k∈ℤ (lift history; k=0 in certified one-chart tube <NUMGEN-N3A-DECK-TRIVIAL); one-way obstructions H_×≠1 ⇒ no node presentation, H₂=−1 ⇒ node-mediated insufficient, additive Ca≠0 ⇒ no node potential (<NUMGEN-OPEN-REC-HOL-OPERATOR); no coupling among them claimed @RRF",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1352,
+          "domain": "D5.L2",
+          "text": "NUMGEN-OPEN-REC-HOL-OPERATOR (TDR-G clause; full node in D2) RES[from: ALG] | TDR-G ℤ_N zero-control: integer cycle vectors annihilate node-difference ℤ_N data (rings N=6,8,12 + random graphs); unit defect detected only with nonzero cycle/cohomology projection (bridge/pendant defect invisible) ⇒ TDR-G phase sector node-difference-flat by construction = zero-control, not positive-source target | ≡ *TDRG:holonomy | >RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC @NUMGEN§6.8",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "NODE_HEAD_CANDIDATE"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 117,
+          "text": "RRF-CYCLE-INV DEF | H_×(γ)=∏R_e∈ℂ* (needs unregistered multiplicative network; vertex gauge R_ij↦g_i⁻¹R_ijg_j; node-mediated ⇒ H_×=1) · H₂(γ)=∏σ_e∈ℤ₂ (pole-identification connection; not representable in node-mediated attachment) · k∈ℤ (lift history; k=0 in certified one-chart tube <NUMGEN-N3A-DECK-TRIVIAL); one-way obstructions H_×≠1 ⇒ no node presentation, H₂=−1 ⇒ node-mediated insufficient, additive Ca≠0 ⇒ no node potential (<NUMGEN-OPEN-REC-HOL-OPERATOR); no coupling among them claimed @RRF",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 535,
+          "text": "*NUMGEN:NG7A-abelian RES[ALG] | fixed spanning forest + fundamental cycle basis: vanishing fundamental-cycle sums in any abelian group (incl. ℤ_N) ⇒ exact node-potential data | ¬ nonprimitive/rescaled cycle rows; ℤ_N residue ≠ Track-C label without map | @NUMGEN§6.8",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1352,
+          "text": "NUMGEN-OPEN-REC-HOL-OPERATOR (TDR-G clause; full node in D2) RES[from: ALG] | TDR-G ℤ_N zero-control: integer cycle vectors annihilate node-difference ℤ_N data (rings N=6,8,12 + random graphs); unit defect detected only with nonzero cycle/cohomology projection (bridge/pendant defect invisible) ⇒ TDR-G phase sector node-difference-flat by construction = zero-control, not positive-source target | ≡ *TDRG:holonomy | >RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC @NUMGEN§6.8",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-REC-HOL-SOURCE",
+      "ranges": [
+        [
+          2480,
+          2485
+        ]
+      ],
+      "home": 559,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "OPEN_SOURCE",
+      "action": "RETYPE_ACTIVE_OR_PARTIAL_LIFECYCLE_AT_FRONTIER",
+      "scope": "**Status:** OPEN / physical-source layer",
+      "repair": "Physical non-node-difference content source and non-Abelian extension remain OPEN. Frame/connection, birth/history, spin/quaternionic, OPEN-M are candidates not admitted mechanisms. SU(2) holonomies need precise invariant and gauge/conjugation treatment. No curvature/metric identification from operator/null result; retain D2 technical question as pointer to distinct L3 lifecycle.",
+      "findings": [
+        "A-NUMGEN-21"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2480,
+        "decl_text": "**Sub-RID:** `NUMGEN-OPEN-REC-HOL-SOURCE`  ",
+        "statement_ranges": [
+          [
+            2480,
+            2485
+          ]
+        ],
+        "status_locator": {
+          "line": 2481,
+          "text": "**Status:** OPEN / physical-source layer"
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "OPEN_SOURCE"
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 559,
+        "id": "NUMGEN-OPEN-REC-HOL-SOURCE",
+        "old_text": "**NUMGEN dependency order** 1 C7C-M full-interface typed WD-DOM (NUMGEN-OPEN-N5 sub-item; ACTIVE next target; missing: certified composable three-stream witness; M-4 realization search HOLD on Discrete-owner P2 antipodal-endpoint policy (NG_TO_TDRG_REPRODUCIBILITY_GAP v3); open: admissibility transfer, carrier identity/inverse, commutativity; design rule: owner-native typed Φ with WD-DOM obligation stated before outcome-sensitive computation) → blocks C7C-A (closure, associativity, distributivity, identities, inverses, ρ_Q compatibility) → ℚ arithmetic → N-6 · 2 C7B global breadth (D5) · 3 NUMGEN-OPEN-N4 (parallel): larger exact-map invariant domains with genuine η-winding, critical curve C₀, nonlocal recurrence; primitive map only; winding derived, not imported from G_T≅ℤ · 4 NUMGEN-OPEN-N6 (BLOCKED on N-5): R-like labels via Cauchy/Dedekind/rotation-order completion; rotation/Sturmian route only if coding proved mechanical; log:ℝ₊→ℝ only after completion; in-branch closure is recovery level (SG-NG-19) · 5 NUMGEN-OPEN-TWO-FIVES full NG-8: physically implemented maps among Tracks A/B/C; test images E^mE^n=E^{m+n}, χ_mχ_n=χ_{m+n}, (E^m)^n=E^{mn}, (χ_m)^n=χ_{mn}; 5∈ℕ≠ℤ₅ · 6 NUMGEN-OPEN-GENESIS-TRUNCATION (NG-10): does bounded amplitude in the GEN reduced birth-race sector bound distinguishable repetition? cap needs uniform positive per-event increment, collapsing finite quotient, or terminal condition; N_max≈Q_d*/δQ_d only with proved δQ_d>0 · 7 NUMGEN-OPEN-EXTERNAL (NG-9) hypothesis registry (relational time, recurrence geometry, finite distinguishability, dimensionless observables, continuum discipline); no external problem solved.",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D2.L3 L559 distinct keyed lifecycle subrecord"
+      },
+      "prior_candidates": [
+        [
+          537,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 537,
+          "domain": "D2.L2",
+          "text": "NUMGEN-OPEN-REC-HOL-SOURCE OPEN | NG-7B: RTG-native non-node-difference source (frame/connection, birth/history, spin/quaternionic, OPEN-M); SU(2) loop holonomies mod conjugation only after invariant defined | ¬ curvature (SG-NG-7) | @NUMGEN§6.8",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "NODE_HEAD_CANDIDATE"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 537,
+          "text": "NUMGEN-OPEN-REC-HOL-SOURCE OPEN | NG-7B: RTG-native non-node-difference source (frame/connection, birth/history, spin/quaternionic, OPEN-M); SU(2) loop holonomies mod conjugation only after invariant defined | ¬ curvature (SG-NG-7) | @NUMGEN§6.8",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 534,
+          "text": "NUMGEN-OPEN-REC-HOL-OPERATOR RES[ALG] | sc: finite directed multigraph, field coefficients | CDᵀ=0 ⇒ CA=0 for A=DᵀX; im Dᵀ=ker(C·) (m−β=n−c) ⇒ h(a)=0⇔a=Dᵀx; H¹(G;F)≅F^β; invariances (reorientation, cycle reversal negates one component, h(a+Dᵀg)=h(a), C→MC); rank(Ca)∈{0,1}; d≥2 r_hol=rank(CA) GL(d)-invariant, ≤min(β,d), =0⇔A=DᵀX; flat (β>0, r_hol=0) vs full content via right inverse CR=I_β, ℚ witness A=Cᵀ ⇒ capacity ≠ content; TDR-G ℤ_N zero-control: integer cycle vectors annihilate node-difference ℤ_N data (rings N=6,8,12 + random), unit defect detected only with nonzero cycle projection (bridge/pendant defect invisible) | cert NG_NG7A_HOLONOMY_NULL_CERT_v1, ng7a_holonomy_null_cert_v1.py (12 families) | >RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC (operator half T1–T7) | @NUMGEN§6.8",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 535,
+          "text": "*NUMGEN:NG7A-abelian RES[ALG] | fixed spanning forest + fundamental cycle basis: vanishing fundamental-cycle sums in any abelian group (incl. ℤ_N) ⇒ exact node-potential data | ¬ nonprimitive/rescaled cycle rows; ℤ_N residue ≠ Track-C label without map | @NUMGEN§6.8",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1352,
+          "text": "NUMGEN-OPEN-REC-HOL-OPERATOR (TDR-G clause; full node in D2) RES[from: ALG] | TDR-G ℤ_N zero-control: integer cycle vectors annihilate node-difference ℤ_N data (rings N=6,8,12 + random graphs); unit defect detected only with nonzero cycle/cohomology projection (bridge/pendant defect invisible) ⇒ TDR-G phase sector node-difference-flat by construction = zero-control, not positive-source target | ≡ *TDRG:holonomy | >RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC @NUMGEN§6.8",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-TWO-FIVES",
+      "ranges": [
+        [
+          2521,
+          2537
+        ]
+      ],
+      "home": 559,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "ACTIVE",
+      "action": "RETAIN_DISTINCT_KEYED_FRONTIER_RECORD",
+      "scope": "**Status:** ACTIVE conceptually; NG-8A and NG-8B CLOSED, full cross-track theorem OPEN",
+      "repair": "Full cross-track compatibility remains ACTIVE conceptually; NG8A/B scoped closure. Distinguish event repetitions, nodes/states, winding and harmonic labels; require physically implemented maps/functors and composition compatibility, not numeral identity. Natural five distinct from cyclic residue zero; no carrier/category closure inferred.",
+      "findings": [
+        "A-NUMGEN-10",
+        "A-NUMGEN-12",
+        "A-NUMGEN-22"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2521,
+        "decl_text": "**RID:** `NUMGEN-OPEN-TWO-FIVES`  ",
+        "statement_ranges": [
+          [
+            2521,
+            2537
+          ]
+        ],
+        "status_locator": {
+          "line": 2522,
+          "text": "**Status:** ACTIVE conceptually; NG-8A and NG-8B CLOSED, full cross-track theorem OPEN"
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "ACTIVE"
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 559,
+        "id": "NUMGEN-OPEN-TWO-FIVES",
+        "old_text": "**NUMGEN dependency order** 1 C7C-M full-interface typed WD-DOM (NUMGEN-OPEN-N5 sub-item; ACTIVE next target; missing: certified composable three-stream witness; M-4 realization search HOLD on Discrete-owner P2 antipodal-endpoint policy (NG_TO_TDRG_REPRODUCIBILITY_GAP v3); open: admissibility transfer, carrier identity/inverse, commutativity; design rule: owner-native typed Φ with WD-DOM obligation stated before outcome-sensitive computation) → blocks C7C-A (closure, associativity, distributivity, identities, inverses, ρ_Q compatibility) → ℚ arithmetic → N-6 · 2 C7B global breadth (D5) · 3 NUMGEN-OPEN-N4 (parallel): larger exact-map invariant domains with genuine η-winding, critical curve C₀, nonlocal recurrence; primitive map only; winding derived, not imported from G_T≅ℤ · 4 NUMGEN-OPEN-N6 (BLOCKED on N-5): R-like labels via Cauchy/Dedekind/rotation-order completion; rotation/Sturmian route only if coding proved mechanical; log:ℝ₊→ℝ only after completion; in-branch closure is recovery level (SG-NG-19) · 5 NUMGEN-OPEN-TWO-FIVES full NG-8: physically implemented maps among Tracks A/B/C; test images E^mE^n=E^{m+n}, χ_mχ_n=χ_{m+n}, (E^m)^n=E^{mn}, (χ_m)^n=χ_{mn}; 5∈ℕ≠ℤ₅ · 6 NUMGEN-OPEN-GENESIS-TRUNCATION (NG-10): does bounded amplitude in the GEN reduced birth-race sector bound distinguishable repetition? cap needs uniform positive per-event increment, collapsing finite quotient, or terminal condition; N_max≈Q_d*/δQ_d only with proved δQ_d>0 · 7 NUMGEN-OPEN-EXTERNAL (NG-9) hypothesis registry (relational time, recurrence geometry, finite distinguishability, dimensionless observables, continuum discipline); no external problem solved.",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D2.L3 L559 distinct keyed lifecycle subrecord"
+      },
+      "prior_candidates": [
+        [
+          559,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 538,
+          "text": "NUMGEN-OPEN-TWO-FIVES-ORBIT-CARDINAL RES[ALG] | sc: U_T | k↦T^kx injective onto S_m^+(x) ⇒ m events equinumerous with m post-event states; Track-B predicate = identity of full gauge-reduced state (ρ,η) | position set {x,…,T^{m−1}x}: m positions, m−1 transitions; COR: \"Q_true and/or phase\" not separating ((a,0),(−a,0)) | cert NG_NG8A_ORBIT_CARDINAL_CERT_v1, NG_NG8AB_INDEPENDENT_RECERT_v1 (15 families) | @NUMGEN§6.9",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 539,
+          "text": "NUMGEN-OPEN-TWO-FIVES-REBLOCK RES[ALG] | ⟨T^m⟩ free; (T^m)^k=T^{mk} one history under two groupings | ¬ second event type; ¬ cross-track commutativity | @NUMGEN§6.9",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-TWO-FIVES-ORBIT-CARDINAL",
+      "ranges": [
+        [
+          2541,
+          2554
+        ]
+      ],
+      "home": 538,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CLOSED_RECORD",
+      "grade": "CLOSED_LOCAL",
+      "action": "RETAIN_DISTINCT_CLOSED_RECORD",
+      "scope": "**Status:** CLOSED `[RESULT][from: ALG]` `[scope: local primitive-dyad tube U_T]`",
+      "repair": "Local equinumerosity k↦T^k x onto m post-event states; full gauge-reduced state noncollision, not Q and/or phase separator. Starting-position convention m positions/m−1 transitions separate. Not arbitrary finite network/cardinal theorem.",
+      "findings": [
+        "A-NUMGEN-07",
+        "A-NUMGEN-22"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2541,
+        "decl_text": "**Sub-RID:** `NUMGEN-OPEN-TWO-FIVES-ORBIT-CARDINAL`  ",
+        "statement_ranges": [
+          [
+            2541,
+            2554
+          ]
+        ],
+        "status_locator": {
+          "line": 2542,
+          "text": "**Status:** CLOSED `[RESULT][from: ALG]` `[scope: local primitive-dyad tube U_T]`  "
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "CLOSED_LOCAL"
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 538,
+        "id": "NUMGEN-OPEN-TWO-FIVES-ORBIT-CARDINAL",
+        "old_text": "NUMGEN-OPEN-TWO-FIVES-ORBIT-CARDINAL RES[ALG] | sc: U_T | k↦T^kx injective onto S_m^+(x) ⇒ m events equinumerous with m post-event states; Track-B predicate = identity of full gauge-reduced state (ρ,η) | position set {x,…,T^{m−1}x}: m positions, m−1 transitions; COR: \"Q_true and/or phase\" not separating ((a,0),(−a,0)) | cert NG_NG8A_ORBIT_CARDINAL_CERT_v1, NG_NG8AB_INDEPENDENT_RECERT_v1 (15 families) | @NUMGEN§6.9",
+        "type": "PROPOSED_CLOSED_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          538,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 497,
+          "text": "NUMGEN-OPEN-N1 RES[ALG] | sc: local tube U_T (also explicit DYAD U_T, L5 NUMGEN.N-SC1) | N-1A on tube (strict from G_adm after gauge reduction, counting = equality under P_T); N-1B (T(U_T)⊆U_T ⇒ no terminal vertex); orbit non-collapse T^rx≠T^sx ∀x, r≠s (T^dy=y ⇒ F^dy=y contradicts L1); T^r≠T^s; free-monogenic universal property ⇒ M_T≅(ℕ,+,0), T^k↔k (metalanguage); all e_x counting-equivalent, strictly equivalent only via G_adm iso | Track-A only; ¬ maximal tube, globality, growth robustness, NG-8, uniqueness of T as event decomposition, p=6 ontological | cert NG_N1_UNIFIED_T_ALIGNMENT_CERT_v1 | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-TWO-FIVES-REBLOCK",
+      "ranges": [
+        [
+          2560,
+          2576
+        ]
+      ],
+      "home": 539,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CLOSED_RECORD",
+      "grade": "CLOSED_LOCAL",
+      "action": "RETAIN_DISTINCT_CLOSED_RECORD",
+      "scope": "**Status:** CLOSED `[RESULT][from: ALG]` `[scope: local primitive-dyad tube U_T]`",
+      "repair": "Local free submonoid <T^m>, (T^m)^k=T^(mk), same primitive history under groupings. No independent second type, physical commutativity law, cross-track theorem or rational arithmetic.",
+      "findings": [
+        "A-NUMGEN-14",
+        "A-NUMGEN-22"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2560,
+        "decl_text": "**Sub-RID:** `NUMGEN-OPEN-TWO-FIVES-REBLOCK`  ",
+        "statement_ranges": [
+          [
+            2560,
+            2576
+          ]
+        ],
+        "status_locator": {
+          "line": 2561,
+          "text": "**Status:** CLOSED `[RESULT][from: ALG]` `[scope: local primitive-dyad tube U_T]`  "
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "CLOSED_LOCAL"
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 539,
+        "id": "NUMGEN-OPEN-TWO-FIVES-REBLOCK",
+        "old_text": "NUMGEN-OPEN-TWO-FIVES-REBLOCK RES[ALG] | ⟨T^m⟩ free; (T^m)^k=T^{mk} one history under two groupings | ¬ second event type; ¬ cross-track commutativity | @NUMGEN§6.9",
+        "type": "PROPOSED_CLOSED_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          539,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 497,
+          "text": "NUMGEN-OPEN-N1 RES[ALG] | sc: local tube U_T (also explicit DYAD U_T, L5 NUMGEN.N-SC1) | N-1A on tube (strict from G_adm after gauge reduction, counting = equality under P_T); N-1B (T(U_T)⊆U_T ⇒ no terminal vertex); orbit non-collapse T^rx≠T^sx ∀x, r≠s (T^dy=y ⇒ F^dy=y contradicts L1); T^r≠T^s; free-monogenic universal property ⇒ M_T≅(ℕ,+,0), T^k↔k (metalanguage); all e_x counting-equivalent, strictly equivalent only via G_adm iso | Track-A only; ¬ maximal tube, globality, growth robustness, NG-8, uniqueness of T as event decomposition, p=6 ontological | cert NG_N1_UNIFIED_T_ALIGNMENT_CERT_v1 | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 409,
+          "text": "NUMGEN-OPEN-N5A RES[ALG] (CLOSED) | Track A + canonical B: independently typed, indefinitely repeatable, co-realized, N-2-ORD-ordered, not any fixed T^m ⇒ N-5 unblocked | ¬ nontrivial Q-like class (SG-NG-23): mean steps per B-event →6 (6+O(log M/M)) while 7-gap count diverges logarithmically; density-only classifier erases slips | @NUMGEN§6.6",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-GENESIS-TRUNCATION",
+      "ranges": [
+        [
+          2584,
+          2593
+        ]
+      ],
+      "home": 559,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "OPEN_DIAGNOSTIC",
+      "action": "RETAIN_DISTINCT_KEYED_FRONTIER_RECORD",
+      "scope": "**Status:** OPEN / cross-ledger diagnostic",
+      "repair": "GEN v2.9 reduced birth-race NUM saturation source at actual pin, not full vector zero or counting cap. Need uniform positive monotone per-event increment, collapsing finite-state quotient, or terminal condition for repetition bound. Bounded amplitude alone insufficient; no new GEN certification.",
+      "findings": [
+        "A-NUMGEN-22",
+        "A-NUMGEN-23"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2584,
+        "decl_text": "**RID:** `NUMGEN-OPEN-GENESIS-TRUNCATION`  ",
+        "statement_ranges": [
+          [
+            2584,
+            2593
+          ]
+        ],
+        "status_locator": {
+          "line": 2585,
+          "text": "**Status:** OPEN / cross-ledger diagnostic"
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "OPEN_DIAGNOSTIC"
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 559,
+        "id": "NUMGEN-OPEN-GENESIS-TRUNCATION",
+        "old_text": "**NUMGEN dependency order** 1 C7C-M full-interface typed WD-DOM (NUMGEN-OPEN-N5 sub-item; ACTIVE next target; missing: certified composable three-stream witness; M-4 realization search HOLD on Discrete-owner P2 antipodal-endpoint policy (NG_TO_TDRG_REPRODUCIBILITY_GAP v3); open: admissibility transfer, carrier identity/inverse, commutativity; design rule: owner-native typed Φ with WD-DOM obligation stated before outcome-sensitive computation) → blocks C7C-A (closure, associativity, distributivity, identities, inverses, ρ_Q compatibility) → ℚ arithmetic → N-6 · 2 C7B global breadth (D5) · 3 NUMGEN-OPEN-N4 (parallel): larger exact-map invariant domains with genuine η-winding, critical curve C₀, nonlocal recurrence; primitive map only; winding derived, not imported from G_T≅ℤ · 4 NUMGEN-OPEN-N6 (BLOCKED on N-5): R-like labels via Cauchy/Dedekind/rotation-order completion; rotation/Sturmian route only if coding proved mechanical; log:ℝ₊→ℝ only after completion; in-branch closure is recovery level (SG-NG-19) · 5 NUMGEN-OPEN-TWO-FIVES full NG-8: physically implemented maps among Tracks A/B/C; test images E^mE^n=E^{m+n}, χ_mχ_n=χ_{m+n}, (E^m)^n=E^{mn}, (χ_m)^n=χ_{mn}; 5∈ℕ≠ℤ₅ · 6 NUMGEN-OPEN-GENESIS-TRUNCATION (NG-10): does bounded amplitude in the GEN reduced birth-race sector bound distinguishable repetition? cap needs uniform positive per-event increment, collapsing finite quotient, or terminal condition; N_max≈Q_d*/δQ_d only with proved δQ_d>0 · 7 NUMGEN-OPEN-EXTERNAL (NG-9) hypothesis registry (relational time, recurrence geometry, finite distinguishability, dimensionless observables, continuum discipline); no external problem solved.",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D2.L3 L559 distinct keyed lifecycle subrecord"
+      },
+      "prior_candidates": [
+        [
+          559,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 497,
+          "text": "NUMGEN-OPEN-N1 RES[ALG] | sc: local tube U_T (also explicit DYAD U_T, L5 NUMGEN.N-SC1) | N-1A on tube (strict from G_adm after gauge reduction, counting = equality under P_T); N-1B (T(U_T)⊆U_T ⇒ no terminal vertex); orbit non-collapse T^rx≠T^sx ∀x, r≠s (T^dy=y ⇒ F^dy=y contradicts L1); T^r≠T^s; free-monogenic universal property ⇒ M_T≅(ℕ,+,0), T^k↔k (metalanguage); all e_x counting-equivalent, strictly equivalent only via G_adm iso | Track-A only; ¬ maximal tube, globality, growth robustness, NG-8, uniqueness of T as event decomposition, p=6 ontological | cert NG_N1_UNIFIED_T_ALIGNMENT_CERT_v1 | @NUMGEN§6.2",
+          "role": "PRESERVE_TECHNICAL_SCOPE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-OPEN-EXTERNAL",
+      "ranges": [
+        [
+          2605,
+          2616
+        ]
+      ],
+      "home": 559,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "OPEN_HYPOTHESES",
+      "action": "RETAIN_DISTINCT_KEYED_FRONTIER_RECORD",
+      "scope": "**Status:** OPEN / hypothesis registry only",
+      "repair": "Hypothesis registry only: relational time, recurrence geometry, finite distinguishability, dimensionless observables, continuum-limit discipline. Require nontrivial RTG-specific theorem/obstruction/invariant/empirical result; no external problem solved or quantitative physical constants/UV claim.",
+      "findings": [
+        "A-NUMGEN-22",
+        "A-NUMGEN-24"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or original artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2605,
+        "decl_text": "**RID:** `NUMGEN-OPEN-EXTERNAL`  ",
+        "statement_ranges": [
+          [
+            2605,
+            2616
+          ]
+        ],
+        "status_locator": {
+          "line": 2606,
+          "text": "**Status:** OPEN / hypothesis registry only"
+        },
+        "status_kind": "EXPLICIT_STATUS_FIELD",
+        "status_normalization": "OPEN_HYPOTHESES"
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 559,
+        "id": "NUMGEN-OPEN-EXTERNAL",
+        "old_text": "**NUMGEN dependency order** 1 C7C-M full-interface typed WD-DOM (NUMGEN-OPEN-N5 sub-item; ACTIVE next target; missing: certified composable three-stream witness; M-4 realization search HOLD on Discrete-owner P2 antipodal-endpoint policy (NG_TO_TDRG_REPRODUCIBILITY_GAP v3); open: admissibility transfer, carrier identity/inverse, commutativity; design rule: owner-native typed Φ with WD-DOM obligation stated before outcome-sensitive computation) → blocks C7C-A (closure, associativity, distributivity, identities, inverses, ρ_Q compatibility) → ℚ arithmetic → N-6 · 2 C7B global breadth (D5) · 3 NUMGEN-OPEN-N4 (parallel): larger exact-map invariant domains with genuine η-winding, critical curve C₀, nonlocal recurrence; primitive map only; winding derived, not imported from G_T≅ℤ · 4 NUMGEN-OPEN-N6 (BLOCKED on N-5): R-like labels via Cauchy/Dedekind/rotation-order completion; rotation/Sturmian route only if coding proved mechanical; log:ℝ₊→ℝ only after completion; in-branch closure is recovery level (SG-NG-19) · 5 NUMGEN-OPEN-TWO-FIVES full NG-8: physically implemented maps among Tracks A/B/C; test images E^mE^n=E^{m+n}, χ_mχ_n=χ_{m+n}, (E^m)^n=E^{mn}, (χ_m)^n=χ_{mn}; 5∈ℕ≠ℤ₅ · 6 NUMGEN-OPEN-GENESIS-TRUNCATION (NG-10): does bounded amplitude in the GEN reduced birth-race sector bound distinguishable repetition? cap needs uniform positive per-event increment, collapsing finite quotient, or terminal condition; N_max≈Q_d*/δQ_d only with proved δQ_d>0 · 7 NUMGEN-OPEN-EXTERNAL (NG-9) hypothesis registry (relational time, recurrence geometry, finite distinguishability, dimensionless observables, continuum discipline); no external problem solved.",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D2.L3 L559 distinct keyed lifecycle subrecord"
+      },
+      "prior_candidates": [
+        [
+          559,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 559,
+      "old_text": "**NUMGEN dependency order** 1 C7C-M full-interface typed WD-DOM (NUMGEN-OPEN-N5 sub-item; ACTIVE next target; missing: certified composable three-stream witness; M-4 realization search HOLD on Discrete-owner P2 antipodal-endpoint policy (NG_TO_TDRG_REPRODUCIBILITY_GAP v3); open: admissibility transfer, carrier identity/inverse, commutativity; design rule: owner-native typed Φ with WD-DOM obligation stated before outcome-sensitive computation) → blocks C7C-A (closure, associativity, distributivity, identities, inverses, ρ_Q compatibility) → ℚ arithmetic → N-6 · 2 C7B global breadth (D5) · 3 NUMGEN-OPEN-N4 (parallel): larger exact-map invariant domains with genuine η-winding, critical curve C₀, nonlocal recurrence; primitive map only; winding derived, not imported from G_T≅ℤ · 4 NUMGEN-OPEN-N6 (BLOCKED on N-5): R-like labels via Cauchy/Dedekind/rotation-order completion; rotation/Sturmian route only if coding proved mechanical; log:ℝ₊→ℝ only after completion; in-branch closure is recovery level (SG-NG-19) · 5 NUMGEN-OPEN-TWO-FIVES full NG-8: physically implemented maps among Tracks A/B/C; test images E^mE^n=E^{m+n}, χ_mχ_n=χ_{m+n}, (E^m)^n=E^{mn}, (χ_m)^n=χ_{mn}; 5∈ℕ≠ℤ₅ · 6 NUMGEN-OPEN-GENESIS-TRUNCATION (NG-10): does bounded amplitude in the GEN reduced birth-race sector bound distinguishable repetition? cap needs uniform positive per-event increment, collapsing finite quotient, or terminal condition; N_max≈Q_d*/δQ_d only with proved δQ_d>0 · 7 NUMGEN-OPEN-EXTERNAL (NG-9) hypothesis registry (relational time, recurrence geometry, finite distinguishability, dimensionless observables, continuum discipline); no external problem solved.",
+      "action": "DISTINCT_KEYED_FRONTIER_RECORDS_AND_CURRENT_HOLD",
+      "reason": "13 separate nonclosed lifecycle records, not one merged obligation; move/retype active and partial L2 lifecycle headers as references preserving technical scope. Add exact COMM-BD and REC-HOL keys. M4 HOLD on approved design/preregistration, P2 answered; actual source dependencies and criteria not replaced by a single uniform conjunction."
+    },
+    {
+      "line": 492,
+      "old_text": "NUMGEN-OPEN-N1C RES[ALG] (≡ head NUMGEN-N1C-DYAD-RADIAL, L5 NUMGEN.N-R2) | sc: local primitive-dyad tube; deterministic transformation monoid | obligations 1–6 (quotient, congruence, associativity/identity, no collapse E^m vs E^n, universal property, ≅(ℕ,+,0)) discharged on M_T; extensional ≅op on powers is a two-sided congruence when U and continuations are composition-closed; one state/observable witness separates powers; radial memory closes N-1C locally (L1 + six-phase tube) | general branching/nondeterministic/topology-changing quotient OPEN | @NUMGEN§6.2",
+      "action": "SPLIT_CLOSED_MODULE_FROM_REGISTERED_RESULT",
+      "reason": "Preserve closed scoped N1C lifecycle and B9.6a distinct N1C-DYAD-RADIAL result. General quotient semantics remain open, no duplicate proof/closure count."
+    },
+    {
+      "line": 512,
+      "old_text": "#### N-5 bounded commensurability and rational labels (module RIDs NUMGEN-OPEN-N5 / -N5-COMM-BD; realizations DISC-1/2 → D5)",
+      "action": "TYPE_PARENT_AND_ARCHITECTURE_REFERENCE",
+      "reason": "N5 and COMM-BD exact distinct keys in L3; technical result ledger stays D2, no claim identity assigned to every unnumbered statement."
+    },
+    {
+      "line": 1352,
+      "old_text": "NUMGEN-OPEN-REC-HOL-OPERATOR (TDR-G clause; full node in D2) RES[from: ALG] | TDR-G ℤ_N zero-control: integer cycle vectors annihilate node-difference ℤ_N data (rings N=6,8,12 + random graphs); unit defect detected only with nonzero cycle/cohomology projection (bridge/pendant defect invisible) ⇒ TDR-G phase sector node-difference-flat by construction = zero-control, not positive-source target | ≡ *TDRG:holonomy | >RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC @NUMGEN§6.8",
+      "action": "RETYPE_DUPLICATE_AS_SCOPED_REFERENCE",
+      "reason": "NG7A single result-bearing closed record at L534, D5 zero-control details preserved in reference, no physical positive-source closure."
+    },
+    {
+      "line": 410,
+      "old_text": "NUMGEN-OPEN-N5AS1-INF lifecycle RID (CLOSED module) | not the identity of INF-1 | @NUMGEN§6.6",
+      "action": "KEEP_INF_LIFECYCLE_DISTINCT_FROM_RESULT_KEYS",
+      "reason": "INF closed module, B9.6a separate registered result and threshold/physical slip keys; preserve local scope."
+    }
+  ],
+  "assertions": [
+    "exact frozen NUMGEN/Atlas",
+    "exact prior G3-A/D2/B8b/B9.6a/entry",
+    "43 prior rows, exact remaining 24 disjoint from 19",
+    "all 24 selected keys unique",
+    "all exact source declarations/ranges/status locators",
+    "B8b 24 normalized statuses agree",
+    "11 closed 13 distinct nonclosed lifecycle keys",
+    "all anchors resolve",
+    "two absent literals explicitly proposed",
+    "module result separation and operator duplicate loci",
+    "current M4 HOLD and Census-1 limits",
+    "typed scope and actual source statuses",
+    "D2 finding links retained",
+    "entry insertion anchors"
+  ],
+  "limitations": [
+    "Draft coverage-map precursor, not reviewed/applied semantic coverage or a native checker receipt. 43/43 prior NUMGEN identities now have disjoint B9 dispositions; local/unnumbered/historical and evidence populations remain separate.",
+    "Choice of common L559 frontier anchor for nonclosed keys is a proposed placement, not an applied move. Preserve technical statements at their existing loci and module/result keys; no deletion by mere lexical duplication.",
+    "Source status normalization copied from B8b and joined to exact frozen source status fields or closure headings; not inferred from OPEN prefix. M4 HOLD, source and artifact limitations, actual dated pins and D2 A-NUMGEN-01–24 retained.",
+    "No evidence replay, source repin, new science/RID, owner adoption, independent review or applied change; original 354 findings/725 identities and RER 18+2 unchanged. G3-B OPEN_PARTIAL; G8 NOT READY."
+  ]
+}
