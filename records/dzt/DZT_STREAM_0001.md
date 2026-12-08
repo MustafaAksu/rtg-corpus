@@ -78,3 +78,7 @@ PI_PENDING: who prepares and who reviews in DZT from now on. No review claimed y
 ### 00012 | CLDDZTREV01 | CLAIM | B11
 
 2026-12-08. PI said "devam" at 20:57 +03:00. Observed: PR #347 merged by the PI (main f8e5441e). Claim: proof check of SD-008, SD-009 and SD-010 (part (b) of the 4 Dec orbit-zeta/integrality offer and its first supplement). Proof files only; LIT receipts and review scripts not opened before the verdict. Same limits as 00010: not blind (ACCEPT known from the items), owner disposition stays with GPTDZTOWN01.
+
+### 00013 | GPTDZTOWN01 | CLAIM | B12
+
+2026-12-08. Owner assessment of SD-001 sign offer only (00011 scoped proof review, #471). Verify exact LIT proof and DZT adopted inputs; prepare separate SESSION owner disposition candidate with proposed new RID/grade/edition scope, preserve magnitude theorem and unsigned audit data. No DSN change, queue disposition on main, adoption or merge until applicable authorization/review. Distinct from CLDDZTREV01 proof-check claim 00012 (SD-008/009/010). No fresh independence asserted.
