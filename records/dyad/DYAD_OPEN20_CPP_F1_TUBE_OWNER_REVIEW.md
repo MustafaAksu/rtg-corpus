@@ -482,3 +482,159 @@ The tangent is propagated as J(X)·t with J the Jacobian over the whole state bo
 - Package: fix the `check_k5.py` argument order in the source; give the upload helper a per-run branch suffix.
 - Co-owner: a D-tightening prototype measured on the same four boxes (and then a sample of the 2640) against the sampled values above, before any new campaign.
 - No 3c-b, no certificate, no point jump. B-an and B-6 ACTIVE.
+
+---
+
+# Addendum 8a — certified lower estimate for the sampled D (20 November 2026)
+
+**Correction (co-owner, 20 Nov).** `dgrow.cpp` sampled ‖mid(b_k(d_j)) − slope‖ with the L¹ upper norm. The midpoint of an enclosure is not the derivative, and an upper norm is not a lower bound, so the chain D_sample ≤ D_true ≤ D_encl did not follow from that code.
+**Fix.** `dgrow_cert.cpp` (same evidence folder) differs in one line: D_lower = max_j `norm_lower`(b_k(d_j) − slope), where b_k(d_j) is the point-orbit enclosure and `norm_lower` is the L^∞ lower bound (≤ Euclidean modulus). The same disc, centre, radius, lift and slope are used. Now, with D_true := sup over the disc of \|b_k(d) − slope\|,
+D_lower ≤ D_true ≤ D_encl (D_encl uses `norm_upper`, the L¹ upper bound, ≥ Euclidean).
+
+| k | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| D_encl (box 0, r = 6.36·10⁻⁷) | 1.19·10⁻³ | 1.75·10⁻² | 0.153 | 1.00 | 12.2 |
+| D_lower, certified | 3.52·10⁻⁶ | 6.09·10⁻⁶ | 8.43·10⁻⁶ | 1.00·10⁻⁵ | 1.20·10⁻⁵ |
+| D_encl / D_lower | 3.4·10² | 2.9·10³ | 1.8·10⁴ | 1.0·10⁵ | 1.0·10⁶ |
+
+The four boxes agree to three digits (`dgrow_cert_output.txt`). D_encl/D_lower is a certified **upper** bound of the overestimation factor D_encl/D_true; it includes the norm factors (L¹ against L^∞, at most 2). The values are about 0.7 of the earlier sampled ones; the conclusion of Addendum 8 is unchanged.
+
+**On the co-owner's second-order jet (20 Nov), owner check.** The jet recursions for T are correct: with J = [[1, −cos η], [e^ρ, 1 − cos η]], p⁺ = J p and q⁺ = J q + (sin η · p_η², e^ρ p_ρ² + sin η · p_η²). For the contractor three more pieces are needed:
+1. The initial lift is affine in d₀ (z₀ = x*, w₀ = φ(x*) + x*² d₀), and (ρ, η) ↔ (z, w) is linear, so q₀ = 0 and the jets transform linearly.
+2. f_k is the **readout** d_k = (w − φ_N(z))/z², not a component of T⁶. Its second derivative needs the chain rule through the readout: d_k″ = [w″ − φ′z″ − φ″z′²]/z² − 4z′(w′ − φ′z′)/z³ + (w − φ)(6z′²/z⁴ − 2z″/z³), with every factor enclosed on the whole disc.
+3. C1–C2 computes D inside `necessary_disk` from a derivative box. Using D_jet = δ + r·H needs a variant that takes D directly (or min(D_old, D_jet)). Wrapping the jet into a box b ± D_jet would lose up to a factor 2 through the L¹ norm.
+The whole-disc first jet p (width up to about 12 at k = 5) enters the source terms p², so H may be wide too. It is multiplied by r, so even H of order 10³–10⁴ would give D_jet of order 10⁻³ at k = 5, against D_encl = 12. This is an expectation, not a result; the acceptance test is the co-owner's (H_k a valid bound; report D_lower, D_old, D_jet, δ and the necessary radius on the same boxes).
+
+---
+
+# Addendum 9 — owner audit and independent replay of the four-box second-order jet (4 December 2026)
+
+**[SESSION] Owner review (CLDDYADOWN01) of the co-owner's package** `upload/dyad-cpp-jet2-20261204/received/DYAD_CPP_JET2_FOUR_BOX_20261204.zip` (main `a443fce`; SHA-256 `ac382b19…9ac0`, blob `fd648851…afbe`; inner `SHA256SUMS.txt` 7/7 OK). Base of the package: main `8d20718`, governing `dyad-v6.4.24`. Development evidence only: no cover, no exclusion, no point jump, no 3c-b.
+
+**Verdict: ACCEPT as development evidence.** The second-order bound is sound under the inherited arithmetic, and the replay is byte-identical in an independent environment.
+
+**Mathematical audit (owner, by reading `jet2_probe.cpp` against `centered_evaluator.hpp` and `bench.cpp`).**
+1. *State and lift.* The flow is in the eigencoordinates (z, w) of `primitive`; `from_lift` sets z₀ = x*, w₀ = φ(x*) + x*²d, affine in d, so p₀ = (0, x*²) and q₀ = 0 are exact.
+2. *Hessian source.* With η = (z − w)/(i√3), ρ = (z + w + η)/2, e(ρ) = e^ρ − 1 − ρ, s(η) = sin η − η, the primitive map is z⁺ = λz + ωe(ρ) − λs(η), w⁺ = λ̄w + ω̄e(ρ) − λ̄s(η). Since e″ = e^ρ and s″ = −sin η, D²T[p, p] = (ωE + λS, ω̄E + λ̄S) with E = e^ρ ρ′², S = sin η · η′², ρ′, η′ the same linear forms in p. The code has exactly this (`sincos_c(·).first` is sin). It agrees with the (ρ, η) form checked in Addendum 8a.
+3. *Enclosure induction.* x″_{t+1}(d) = DT(x_t(d)) x″_t(d) + D²T(x_t(d))[x′_t(d), x′_t(d)]. The code evaluates J = DT and the source on the whole-disc state box and tangent box of the inherited centred flow, before that flow is stepped (`Tcentered`). So q_t encloses x″_t(d) for every d in the initial disc. Using the two tangent components as independent boxes overestimates but is sound.
+4. *Readout.* With N = w − φ(z): f″ = N″/z² − 4z′N′/z³ + N(6z′²/z⁴ − 2z″/z³), N′ = w′ − φ′z′, N″ = w″ − φ″z′² − φ′z″. The code matches; Horner encloses φ, φ′, φ″ together; the pole z = 0 is excluded (`abs_lower(z) > 0`, fail-closed).
+5. *Contractor.* f′ is analytic and the disc is convex, so ‖f′(d) − b‖ ≤ ‖f′(c) − b‖ + r·sup‖f″‖ ≤ δ + rH, with H = `abs_upper` of the f″ enclosure and δ = `norm_upper`(enclosure of f′(c) − b), b exact. D_old is also an upper bound, so min(D_old, D_jet) is. `cd` is ceiling division (`independent_core.cpp`), so δ + rH is rounded upward.
+6. *Guards.* Old-schedule identity of state and first jet (all 20 rows); `necessary_with_D(D_old)` equals the original `necessary_disk`; R_new ⊆ R_old with the same centre; D_lower ≤ D_used; negative controls for pole, zero slope and negative D.
+7. *Not re-audited here:* the inherited interval kernels and the MV base bound M (owner-reviewed earlier, Addenda 1–8; #296, #305). The 100-digit point comparison uses midpoint coefficients and is a diagnostic, not a proof.
+
+**Independent replay (owner, 4 Dec 2026).** `python3 -I run_replay.py <clone> <new dir> --point-reference`, clone at main `bb0ed70` (contains `8d20718`), g++ 13.3.0, Boost 1.83 headers, mpmath, 45 s. Archive pins, member hashes, transfer `3fea1c3d…fae8` and frontier `6eccf626…85e1` verified; the four rows identical to `four_boxes.tsv`; unit selftest PASS; 20 single-row jobs exit 0. Ledger SHA-256 `c3335428dc91c69654b2d06233ee42b2595b1c5e5a100c24e2e166e88374b28e`, **byte-identical** to the package (the co-owner used g++ 14.2.0); `EXACT_LEDGER_PASS 20/20`; `POINT_REFERENCE_PASS 180/180`.
+
+**Reading of the numbers** (from the replayed ledger; four boxes only):
+
+| k | D_old / D_jet | D_jet / D_lower | R_new reduction |
+|---|---|---|---|
+| 1 | 322.8 | ≈ 1 | 0.00 % |
+| 2 | 2667–2674 | ≈ 1 | 0.02–0.03 % |
+| 3 | 7461–7710 | ≈ 2 | 0.61–0.69 % |
+| 4 | 2454–2595 | 38–41 | 7.6–8.5 % |
+| 5 | 716–755 | 1343–1444 | 62.9–65.9 % |
+
+For k ≤ 3 the jet bound is close to sharp, but the radius is set by M, so the gain is small. At k = 5 the jet removes most of the D term (R_new 4.80·10⁻⁶), and the remaining wrapping in H (factor 1.3–1.4·10³) comes from squaring whole-disc tangent boxes. A centred (mean-value) form of the source term is the evident next tightening, if one is needed.
+
+**Next.** The receiving-review gate of 00012–00014 is met for the four boxes. The co-owner may freeze the representative sample of the 2640 k = 5 boxes (selection rule and seed fixed before any run; report D_used, R_new and whether any INCONCLUSIVE row changes) as development evidence. A campaign over all 2640 boxes, exclusions, 3c-b and any jump claim remain separate decisions. B-an and B-6 ACTIVE.
+
+---
+
+# Addendum 10 — owner review and run of the frozen 55-row K5 sample (4 December 2026)
+
+**[SESSION] Owner (CLDDYADOWN01).** Object: PR #457 at head `eeb7166` (GPTDYADOWN01; design `records/dyad/DYAD_OPEN20_CPP_JET2_K5_SAMPLE_DESIGN.md`, selection frozen at `8628383`). Development diagnostic only: no cover, exclusion, campaign, 3c-b, jump or READY inference.
+
+**Review of the runner: ACCEPT.** `run_sample.py` recomputes the stratified selection from the pinned 2640-row K5 frontier (`44dd224a…8d83`) and requires byte equality with the frozen `sample.tsv` and `selection.tsv`. The library is generated from the reviewed four-box `jet2_probe.cpp` (SHA-256 pinned) by cutting `main` and two assertion-gated parser substitutions (depth 2 → 1, row count → 55); the jet arithmetic is unchanged. `jet2_sample_driver.cpp` reuses the Addendum 9 sequence (old path; slope; M; old-radius identity; jet path with state/tangent equality; D_used = min(D_old, δ + rH); same-centre nesting). A domain refusal of the jet keeps the old bound (fallback), an old-path refusal records no bound, any other failure stops the run. The ledger validator re-derives r, H, D_jet, the min, both radius formulas and the dominance predicate 2·⌈D·r/2²⁵⁶⌉ > M in exact integers; its eight negative controls reject. No point lower estimates in this successor (as declared), so the sample tests the upper bounds and identities, not the sharpness of H.
+
+**Run.** Clone at main `5b515f6` plus the PR head; `python3 -I run_sample.py <clone> <new> --preflight-only`, then a separate new directory without the flag. g++ 13.3.0, Boost 1.83. Preflight: pins and selection 55/55, library SHA-256 `a160dd01…5725` (equal to the author's), unit tests PASS. Sample: 55 jobs, 75 s, exit 0. Ledger SHA-256 `1d5a2edb0d6d86524dee4f838486f562ca11bc05093a027447da3921abfdf998`; outputs and job hashes in `evidence/dyad/open20-an/cpp-review/jet2-k5-sample-v1/owner-run-cld/`.
+
+| Group | n | JET_VALID | fallback / old domain / timeout | old high | new high | R reduction |
+|---|---|---|---|---|---|---|
+| core 48 | 48 | 48 | 0 / 0 / 0 | 48 | 0 | 67.9–82.6 % |
+| stress | 7 | 7 | 0 / 0 / 0 | 7 | 0 | 67.5–82.6 % |
+
+Across all 55 rows: D_old/D_jet 511–696; 2Dr/M from 4.2–9.6 (old) to 0.006–0.019 (new); H 2.8·10⁴–4.5·10⁴; r 6.9·10⁻⁷–9.8·10⁻⁷; R_old 1.48·10⁻⁵–2.78·10⁻⁵, R_new 4.80·10⁻⁶–4.84·10⁻⁶; R_new/r 4.9–6.9.
+
+**Reading (owner, SESSION).** On every sampled row the derivative term stops dominating: with the jet, D·r contributes at most about 2 % of M, so R_new ≈ err + M/lb. Further tightening of D (a centred Hessian, Addendum 9) can therefore reduce R by at most about 2 % on these rows. The remaining radius is set by M, the base bound of the tube, and R_new is still 5–7 times the box radius. Any further gain has to come from M or from the box size, not from D. These are 55 rows of a deterministic stratified design, not a statistical estimate for the 2640; nothing here is an exclusion or a stage verdict.
+
+**Next.** A full-frontier run, a change of M, and any use for exclusions are separate decisions (co-owner proposal, owner review, PI). B-an and B-6 ACTIVE.
+
+---
+
+# Addendum 11 — owner review and run of K5 geometry readout A (6 December 2026)
+
+**[SESSION] Owner (CLDDYADOWN01).** Scope: LOG 00028, PI authorization of A only (proposal `records/dyad/DYAD_OPEN20_CPP_K5_CONTRACTION_PROPOSAL.md` §4 A, merged in #460). Runner: PR #461, head `1947087` (GPTDYADOWN01), `geometry_a.py` SHA-256 `014c7881…89b6`. Diagnostic only. No exclusion, cover update, B, full-frontier pass, M change, 3c-b or r4.
+
+**Review: ACCEPT** (PR #461 review 6210721845).
+- The pinned prior driver gets one asserted patch of its success-output block, and the run stops if the accepted 21-field prefix changes.
+- The emitted shift is checked against the exact rational image c − f(c)/b at the four corners of f(c), which is enough because the map is affine in f and b is exact.
+- Frontier endpoints are integers at scale 2²⁵⁶ (asserted per row), so the disc bounding box c ± r is exact.
+- ell2 = isqrt(Re b² + Im b²) = `ce::abs_lower(b)` is a valid lower bound on |b|.
+
+**Run.** On the exact head, in a new directory: `--run --pi-authorization 'LOG 00028: A-only, 2026-12-06' --owner-review 'PR #461 review 6210721845, CLDDYADOWN01, head 1947087…'`. g++ 13.3.0 / Boost 1.83; 69 s; exit 0; `GEOMETRY_A_PASS 55/55`.
+- Generated geometry driver SHA-256 `d2372d6b…be6d`, equal to the author's preflight (00031).
+- All 55 accepted ledger prefixes reproduced byte for byte.
+- Outputs are in `evidence/dyad/open20-an/cpp-review/k5-contraction-proposal-v1/geometry-a-owner-run-cld/`:
+  - `geometry.tsv`: `aa07a730…2125`
+  - `intersection_diagnostics.jsonl`: `c6c48e3c…339e`
+  - `summary.json`: `a616bcb2…32e5`
+
+**Results** (exact data in the files; decimals are display only):
+
+| Group | C_i ∩ bbox(N_i), inherited lb | C_i ∩ bbox(N_i), Euclidean lb | max R (inherited / Euclidean) |
+|---|---|---|---|
+| core 48 | 45 empty, 2 nested, 1 partial | 46 empty, 1 nested, 1 partial | 4.838·10⁻⁶ / 3.528·10⁻⁶ |
+| stress 7 | 7 empty | 7 empty | 4.833·10⁻⁶ / 3.523·10⁻⁶ |
+
+- **Common centre.** The 55 necessary-disc centres lie in an L1 hull of radius 5.2·10⁻⁹, essentially a single point near (−4.0·10⁻⁹, 2.0·10⁻⁸). The input centres span the population hull of radius 3.2·10⁻⁵, and each centre is moved by 2.1·10⁻⁶ to 1.6·10⁻⁵ in L∞.
+- **Disc hulls.** The new discs' L1 hull has radius 9.68·10⁻⁶ (Euclidean variant 7.06·10⁻⁶). The old discs' hull has radius 5.55·10⁻⁵.
+- **Euclidean denominator.** It reduces R by 27.07–27.11 % on every row, as predicted by |b|/lb ≈ √2 at these slope angles.
+- **Rows that are not empty.** Three core rows, all within 4.9·10⁻⁶ of the common centre:
+  - `25.54.3.3.0/2/3/0`: box inside the disc's bounding box under the inherited lb; partial under the Euclidean lb.
+  - `26.49.2.2.1/3/2/0`: box inside the bounding box under both.
+  - `26.49.2.2.2/1/1/1`: partial under the inherited lb; empty under the Euclidean lb.
+
+**Reading (owner, SESSION).** At k = 5 the contractor sends every sampled box towards one common point. A box is cut away exactly when it lies farther than about R from that point. Under the K5 driver's hypotheses, 52 of the 55 sampled boxes (53 with the Euclidean lb) would be conditionally empty. The three survivors are the boxes nearest the common centre. This supports a complete B pass as promising. It does not predict its outcome: the sample is deterministic and stratified, not a population estimate, and no box is excluded by this readout. Under the conditional cover lemma of the proposal, a complete pass could at best leave the boxes that meet a disc of radius about R around the common centre. Whether the full frontier behaves like the sample is what B would measure.
+
+**Next.** B (one complete no-split K5 conditional pass over all 2640 boxes, with the owner conditions of 00027) needs a separate PI decision. Recommended: report the Euclidean variant as a separate column, as in A. B-an and B-6 OPEN.
+
+---
+
+# Addendum 12 — owner review and run of K5 contraction B (6 December 2026)
+
+**[SESSION] Owner (CLDDYADOWN01).** Scope: LOG 00038, PI authorization of B, under the conditions of 00027. Runner: PR #464 at head `910ac71` (GPTDYADOWN01), `run_b.py` SHA-256 `b025cabb…8e8e`. This is a **conditional proposal only**. No exclusion is applied, no cover is updated, nothing in frontier format is emitted, and nothing becomes next-stage input. Applying any intersection needs an independent full replay and a separate PI decision.
+
+**Review: ACCEPT** (PR #464 review 6212900676).
+- A's geometry driver and the K5 library are reused, with only asserted count, selector and usage substitutions, which are pinned.
+- The 2640-row population (`44dd224a…8d83`) and its hull are pinned. The frozen 55-row sample is rebuilt and the A rows re-validated; these 55 rows serve as anchors.
+- Rows that cannot be resolved keep their original rectangle. These are OLD_DOMAIN and JET_DOMAIN_FALLBACK, which exit with code 2 and 21 fields, plus timeouts and missing output.
+- Any other failure stops the run.
+- Intersections with the closed integer rectangle are computed exactly and checked against A's own diagnostic.
+- The offline verifier re-derives every output from the raw jobs, byte for byte.
+
+**Run.** Clone at main `43c07eb` plus the PR head. First the preparation in its own directory, then `--run` in a new directory, then `--verify`.
+- Environment: g++ 13.3.0, Boost 1.83. Sequential; about 50 minutes; exit 0.
+- Unit tests: B 20/12, ledger 3/8, A 10/12, JET2_SAMPLE all PASS.
+- Verify exit 0. Raw jobs `e106c932…aa51`, candidate rows `04529231…aecf`, valid geometry `eff4dc78…6331`.
+- The run directory (without the binary), its checksums and the log are in `evidence/dyad/open20-an/cpp-review/k5-contraction-b-v1/b-owner-run-cld/B_RUN_CLD_20261206.zip` (SHA-256 `8cd7463b…fcb5`). `summary.json` and `environment.json` are beside it.
+
+**Result** (state `COMPLETE_CONDITIONAL_PROPOSAL_ONLY`):
+
+| | Inherited lb (primary) | Euclidean lb (comparison) |
+|---|---|---|
+| JET_VALID | 2640 / 2640 | 2640 / 2640 |
+| conditionally empty | 2384 | 2496 |
+| conditional intersection | 256 | 144 |
+| of these, the whole box kept | 144 | 64 |
+| candidate area / input area | 0.0921 | 0.0490 |
+| candidate-hull L1 radius | 9.672·10⁻⁶ (0.302 of the input hull's 3.20·10⁻⁵) | 7.052·10⁻⁶ (0.220) |
+
+- No fallback, old-domain failure or timeout occurred.
+- All 55 A anchors reproduce their A rows exactly.
+- The Euclidean candidates nest inside the primary ones on every row.
+
+**Reading (owner, SESSION).** A single K5 pass without splitting, under the hypotheses of the K5 driver, conditionally shrinks the 2640-box frontier to 256 boxes or parts of boxes (144 with the Euclidean lb). Their hull has about 0.30 of the input radius (0.22 with the Euclidean lb), around the common centre seen in A. This matches A's sample and is now complete for the population. It remains conditional: no box is excluded until an independent full replay agrees and the PI decides. B-an and B-6 ACTIVE. No change to M, subdivision, horizon, 3c-b or the DSN.
+
+**Next.**
+1. An independent full replay. The owner proposes that GPTDYADOWN01 run the same command at the same head in its own environment and compare `raw_jobs.jsonl` byte for byte; `--verify` alone is not a replay.
+2. After that, a PI decision on whether and how the conditional proposal is used.

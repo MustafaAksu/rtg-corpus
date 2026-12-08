@@ -15,3 +15,10 @@
 | 2026-11-04 | LIT | request | open | GEN-OPEN-REGGE (OPEN 0-Regge, §2 and §6.11) and GEN-THM-SINGLE-FACE-METRIC (§6.9), GEN v2.10; LIT BL-018 (rtg-lit PR #48, merge commit c53ab211e47a05ad98a88254d9127e24c952e21e) | — | `20261104-LIT-regge-interface-inputs.md` |
 | 2026-11-04 | PROG | notice | open | Programme v1.4 §6.1 (GEN row at `gen-v2.10`), §6.3 GEN entry, §8.2 κ_f row, §7.2 IF05, IF06, IF07, IF25, IF37, IF38 | — | `20261104-PROG-v1-4-adopted.md` |
 | 2026-11-11 | DYAD | notice | open | DYAD-DEF-PRIMITIVE-MAP (DYAD v6.4.24 §1): label wording; Dyadic consumer register row for Genesis v2.10 | — | `20261111-DYAD-v6-4-24-adopted.md` |
+| 2026-11-23 | UVM | request | open | UVM-PROP-JPERP-01 (records/uvm/UVM_OPEN_M6_STAGE1_RESULTS.md §6, PR #366 at 0c2292a, not merged); GEN §6.7 minimal UV completion; GEN-OPEN-SOURCE-PAIRING; GEN-DEF-PRIMITIVE-METRIC | OPEN-M-6 stage 2 (contract C3, physical discrimination of the source models) | `20261123-UVM-jperp-proposal-review.md` |
+| 2026-11-24 | NUMGEN | notice | open | NUMGEN v1.22 §9.1; IF37 saturation input and IF38 cyclic-average route | — | `20261124-NUMGEN-v1-22-adopted.md` |
+| 2026-11-25 | OFN | notice | open | OFN v0.13 §5.5 and IF32; matched factor scope and historical Genesis reference pins | — | `20261125-OFN-v0-13-adopted.md` |
+| 2026-11-25 | UVM | request | open | UVM-GEN-RID-QUERY; producer identity mapping for scoped GEN definitions/algebra in UVM v0.7.2 §§1.1–1.2 and §7 | — | `20261125-UVM-gen-rid-query.md` |
+| 2026-11-25 | UVM | notice | open | UVM v0.7.2 §§0.3, 1–3, 6–7; UVM-ALG-2B-ASSEMBLY, UVM-RESULT-M3B, UVM-RESULT-AUDIT1, UVM-OPEN-H3AUDIT | — | `20261125-UVM-v0-7-2-adopted.md` |
+| 2026-11-26 | PROG | notice | open | Programme v1.5 §5 P3, IF08/09/11/23/32/37/38 and §8.2 | — | `20261126-PROG-v1-5-adopted.md` |
+| 2026-11-26 | RRF | question | open | GIIL v0.19 DRAFT source identity; Genesis v2.8.5 owner-pass queue v0.4 §0; RRF v0.8.4 §7 | — | `20261126-RRF-giil-source-identity.md` |

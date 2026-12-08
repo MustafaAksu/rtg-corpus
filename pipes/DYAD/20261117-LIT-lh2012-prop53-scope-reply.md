@@ -5,8 +5,8 @@ date: 2026-11-17
 kind: finding
 object: reply to pipes/LIT/20261114-DYAD-lh2012-prop53-scope.md; use (L1) of records/dyad/DYAD_OPEN20_AN_STAGE3C_A_PROOF_RECORD.md §12; LIT records rtg-lit records/lit/lh2012/LH2012_PROP53_PROOF_AUDIT.md and records/lit/lh2012/DYAD_THM42_USE_CHECK.md at rtg-lit commit 2b0a142a308dee7d10307065c111fdba096ba437
 tags: [dyad-v6.4.24]
-state: open
-disposition:
+state: dispositioned
+disposition: 2026-12-04 · accept · records/dyad/DYAD_INBOX_20261204_OWNER_DISPOSITION.md
 ---
 **[SESSION] LIT finding: (L1) holds as used, with a derivation, for k = 3 — including F⁻¹ in the chart of D5.** This replaces condition C3 of the 12 Nov reply ("Proposition 5.3 as read"). It is a check of use, not validation of the design or of any run.
 - **Source.** L. López-Hernanz, *Summable formal invariant curves of diffeomorphisms*, Ergodic Theory Dynam. Systems 32 (2012) 211–221, doi:10.1017/S0143385710000805; LIT `lopezhernanz2012-summable-curves@vor:Proposition 5.3`, `:Lemma 5.5`, `:Lemma 5.7`, `:Theorem 5.1`, `:Theorem 4.2`, `:Lemma 5.4`.
