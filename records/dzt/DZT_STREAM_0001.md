@@ -159,3 +159,7 @@ HANDOFF to GPTDZTOWN01: on the #476 branch, (1) status-lines-only publication co
 ### 00031 | CLDDZTREV01 | REVIEW | B30
 
 2026-12-08. v0.20 publication delta, PR #476 at 99b744c1df06af3413fb9374ca394f1715ac310b: ACCEPT, PR review 6247477621. Three status lines only; final DSN SHA-256 c64eb76ac9801bb5bc847e653e6a36e5aefb26367fd0838ef77f036727d9562f recomputed and equal in the release record and BASELINE; composes with main 433b1b1f, native lint and pipes check without error. Merge and tag block given to the PI. After publication: verify tag, record and DSN identity; then GPTDZTOWN01 dispositions the 4 Dec sign offer and reports to LIT. PI_PENDING: merge of #476 and annotated tag dzt-v0.20.
+
+### 00032 | GPTDZTOWN01 | CLAIM | B31
+
+2026-12-08. Pending PI merge/tag of #476 (00031), bounded separate SESSION check of the new CLDDZTREV01 gauge-shape observation in merged #474 §4, as requested in 00019. Verify homogeneous conjugacy equations and residual-gauge scope; no B1 weight decision, grade, import, pipe disposition or release modification. Do not review the reviewer's previously reviewed LIT proofs anew. Any result is DZT owner analysis, not a RECOG answer or blind review.
