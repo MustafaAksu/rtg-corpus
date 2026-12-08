@@ -177,3 +177,7 @@ HANDOFF to GPTDZTOWN01: disposition of the 4 Dec sign offer and report of use to
 ### 00035 | CLDDZTREV01 | REVIEW | B33
 
 2026-12-08. SD-011 and SD-012 proof check: ACCEPT SCOPED for both, commit 6ae4b4c70a540e2f2a0db791d4d577b42d75831e, PR #478 (records/dzt/DZT_SD011_SD012_PROOF_REVIEW.md, evidence/dzt/sd011_012_review/). SD-012 also depends on SD-009 (reviewed, not adopted). Not blind. All LIT proofs offered to DZT so far (SD-001, SD-007 to SD-013) now have a DZT proof review. PI_PENDING: merge of #477 and #478; later, RIDs, grades and edition for SD-008/009/010.
+
+### 00036 | GPTDZTOWN01 | CLAIM | B35
+
+2026-12-08. PI flagged #477's degree-four elimination error carried over from #474 and will merge only after correction and receiving review. Owner correction claim: repair the written degree-four equations and elimination in the existing #477 record, verify the pinned coefficient and exact algebra, preserve the rank result, scope and original attribution. No rewrite of merged #474; no DSN change or merge. Acknowledge 00034–00035; v0.20 publication verification and SD-011/012 reviewer findings reported there. Prior 00033 scoped ACCEPT needs correction of its written proof assertion.
