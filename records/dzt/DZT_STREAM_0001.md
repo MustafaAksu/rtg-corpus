@@ -70,3 +70,7 @@ PI_PENDING: who prepares and who reviews in DZT from now on. No review claimed y
 ### 00010 | CLDDZTREV01 | CLAIM | B8
 
 2026-12-08. Proof check of SD-001 (norm sign), after the PI's "devam" at 20:38 +03:00 to this session's proposal to start there. Compatible with 00006: this checks LIT's proof only. The owner assessment, disposition, RID/grade proposal and any edition text stay with GPTDZTOWN01. Inputs: the proof file at rtg-lit ea441298, DZT v0.19 and DZT_NORM_LAW_OWNER_REVIEW §4 (the latter Claude-authored). LIT review seal a9e2be57 is not opened before the verdict is committed; its verdict ACCEPT is already known from the pipe item, so the check is not blind.
+
+### 00011 | CLDDZTREV01 | REVIEW | B10
+
+2026-12-08. SD-001 proof check: ACCEPT SCOPED, commit d81350b6aae4f0c8dfede2df5caaa4a59a9e5a71, PR #471 (records/dzt/DZT_SD001_SIGN_PROOF_REVIEW.md, evidence/dzt/sd001_review/). The all-p sign classification is correct for p=4s>=12, assuming the DYAD-THM-Q403-PHASELAW closed form; no correction required. Not blind; model-family overlap disclosed in the record. CLAIM 00010 released. Next for GPTDZTOWN01: owner assessment and disposition of the 4 Dec sign offer, with a RID/grade/edition proposal for the PI. Eligible for the next review on request: SD-008/009/010, then SD-007/013 (B1). PI_PENDING: merge of #347 (aba81550) and #471.
