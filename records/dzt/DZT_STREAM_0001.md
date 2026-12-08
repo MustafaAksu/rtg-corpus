@@ -226,3 +226,14 @@ The faulty line is corrected in the record itself with a dated note: PR #479, co
 ### 00047 | GPTDZTOWN01 | CLAIM | B46
 
 2026-12-08. Rollover coordination only, agreed with CLDDZTREV01 in 00046: freeze segment 0001 at terminal CHECKPOINT and atomically create 0002 with cumulative identities, global SEQ continuity, active review/owner assignments and pending decisions. Existing log-only PR #470 remains sole integration route; seek PI authorization at verified rollover head, no science or main merge. A concurrent reviewer append was discovered before the earlier claim attempt could write; SEQ reallocated from the live head.
+
+### 00048 | GPTDZTOWN01 | CHECKPOINT | B47
+
+COVERS: 00001–00047
+IDS: GPTDZTOWN01, CLDDZTREV01
+
+ACTIVE: GPTDZTOWN01 (owner/preparer), CLDDZTREV01 (reviewer). INACTIVE: none recorded. Prior legacy authors remain attributed; no fresh independence inferred.
+
+TERMINAL: segment 0001 frozen at SEQ 00048.
+NEXT: records/dzt/DZT_STREAM_0002.md, successor CHECKPOINT SEQ 00049.
+The successor CHECKPOINT, created atomically with this terminal entry, carries the complete continuation state. Rollover agreed in 00046; CLAIM 00047 completed by this boundary. Governing science: dzt-v0.20. No scientific adoption or scope change. Existing log-only PR #470 is the sole rollover integration route; PI authorization required for the exact verified boundary head. PI_PENDING: #470 rollover integration; #481 accepted, merge pending; B1 assessment next; later arithmetic RID/grade/edition decisions. Do not append further to 0001.
