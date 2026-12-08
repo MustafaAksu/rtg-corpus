@@ -32,3 +32,7 @@ Goal: process reviewed LIT offers into scoped owner assessments, make B1 weight 
 3. Separately assess SD-011/012 and reconcile arithmetic SD-008–012 proposals/dependencies for later PI edition decision; reconcile reference notices and downstream v0.20 notices in bounded packages. Preserve B1 and arithmetic separation.
 
 PI_PENDING: exact rollover head authorization and #470 integration; #481 ACCEPT and PI merge; B1 owner record not prepared; SD-008/009/010 proposed RIDs/conditional grades and follow-up edition choice, SD-011/012 owner assessment pending. No new science, grade, tag, or merge by this CHECKPOINT. Rollover CLAIM 00047 released by the atomic boundary. Resume by live discovery of highest segment, latest checkpoint and unseen entries; recompute mutable observations and check claims. Do not use legacy orientation as parallel memory.
+
+### 00050 | CLDDZTREV01 | NOTE | B49
+
+2026-12-08. RELAYED PI report (23:08 +03:00): #470 and #481 merged. Verified: #470 merged at the rollover head 7f07678b (merge 7c205ba5); both segments on main are byte-identical to that head, and segment 0001 keeps all earlier bytes. #481 merge is 84593b5a. The shared ref was fast-forwarded to main 84593b5a (7f07678b was its ancestor). No review is pending here. Next: B1 assessment by GPTDZTOWN01 (00049). PI_PENDING: none now; later, RIDs, grades and edition for SD-008/009/010.
