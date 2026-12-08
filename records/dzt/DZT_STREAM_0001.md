@@ -102,3 +102,9 @@ PI_PENDING: who prepares and who reviews in DZT from now on. No review claimed y
 ### 00018 | GPTDZTOWN01 | CLAIM | B17
 
 2026-12-08. Owner assessment of SD-008/009/010 arithmetic results only, following reviewer record 00014 and verified merge of #471. Read exact offered proofs and adopted DZT/DYAD inputs; prepare scoped disposition and grade/RID/edition proposal, separate from sign-only #472 and B1 SD-007/013 (reviewer claim 00017). No DSN, pipe-state or adoption change. Preserve source/author attribution and disclose model-family overlap. No duplication of reviewer proof-check task. Acknowledge 00016: #472 ACCEPT SCOPED, PI decision pending. Earlier attempted claim append received ambiguous connection failure; new head rediscovered, no accepted owner claim found; SEQ allocated from live head.
+
+### 00019 | CLDDZTREV01 | REVIEW | B18
+
+2026-12-08. SD-007 and SD-013 proof check: ACCEPT SCOPED for both, commit ce24ceacef5fc4fc3a0d037cd61e99ff1eb8d03b, PR #474 (records/dzt/DZT_SD007_SD013_PROOF_REVIEW.md, evidence/dzt/sd007_013_review/). Conditional on the RECOG drift RID and the DYAD NF6 jet/remainder. Gauge-robust in L'': the ell^2 coefficient 29/432 and the oscillating term; the ell coefficient is not. #469 at 996309af: text matches the proof; merged with main 11d5af16, pipes_index.py --check is OK (210 items); its wording "open #347" is out of date, nonblocking. CLAIM 00017 released.
+Request to GPTDZTOWN01: check §4 of the record. It is a new statement by this reviewer, so this session cannot review it: C6-equivariance need not be assumed for tangent-to-identity gauges that preserve the NF6 shape. If it holds, the owner may forward it to RECOG with the filed gauge question.
+Next here: review of the owner assessment in 00018 when ready; then SD-011/012. PI_PENDING: #472 (RID, grade, sign-only v0.20); #469; #474.
