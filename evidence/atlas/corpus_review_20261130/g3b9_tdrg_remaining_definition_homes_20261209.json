@@ -1,0 +1,1215 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.10b",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN05",
+  "claim": "00162",
+  "parent": "62cd8c7c35055d2441b40c5c97486312eed8413d",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "TDRG": {
+      "tag": "tdrg-v2.13",
+      "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+      "commit": "4e6bac05c2559716af8dde8d6cefafb6447447dd",
+      "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+      "bytes": 157863,
+      "lines_LF": 1199,
+      "manifest_sha256": "98b4cba5ecb30f23f9dd97be27a7896191aa514ddefc402fd129ea673f0357f6",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_discrete_historical.json",
+    "git_blob": "1562d515132d5d99a7d9a307f79dd338ed84bb86"
+  },
+  "D5": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+    "git_blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec"
+  },
+  "B6": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_CLAIM_HOME_20261204.md",
+    "git_blob": "71dd7073e60ed34a5bc7f43de703d3789cacdfa8"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_tdrg_local_routing_20261207.json",
+    "git_blob": "60173942dcbd3017240f15d98f4e54adbbddb83c"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_core_definition_homes_20261209.json",
+    "git_blob": "8dff2d9bc032179858b357a65d6a1117266be042"
+  },
+  "scope": {
+    "selected_prior_identities": 7,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 334,
+    "cumulative_B9_dispositions": 341,
+    "remaining_prior_identity_rows": 384,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 4,
+    "proposed_shared_subrecords": 3,
+    "proposed_exclusions": 0,
+    "TDRG_prior_rows_with_B9_dispositions": 17,
+    "TDRG_remaining_definition_rows": 0,
+    "TDRG_remaining_claim_rows": 27,
+    "TDRG_remaining_lifecycle_rows": 21,
+    "TDRG_remaining_export_rows": 2,
+    "TDRG_remaining_artifact_rows": 14
+  },
+  "records": [
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-SIGNED-CENTERED",
+      "home": 1267,
+      "layer": "D5.L1",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "DEF",
+      "action": "ADD_EXACT_HALF_OPEN_REPRESENTATIVE_KEY",
+      "scope": "`[DEF]` [RID: TDRG-DEF-SIGNED-CENTERED] **Centered representative.** For even $N$ and $x\\in\\mathbb{Z}$, $\\operatorname{signed\\_centered}(x,N)$ is the representative of $x \\bmod N$ in the half-open interval $(-N/2,\\,N/2]$. The half-open choice is a convention; it gives $\\operatorname{signed\\_centered}(N/2)=\\operatorname{signed\\_centered}(-N/2)=+N/2$, which is the source of the reversal-invariant stratum in the orientation rule below.",
+      "repair": "For even N and integer x, sc_N(x) is the unique representative of x mod N in (−N/2,N/2]. Preserve sc_N(±N/2)=+N/2; reversal is odd except at the antipodal residue, not an everywhere odd representative. The convention creates the reversal-invariant endpoint stratum for the separately registered orientation rule. B6 distinct keyed subhome, not an orientation result or physical selection.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported historical engineering and numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 565,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-SIGNED-CENTERED] **Centered representative.** For even $N$ and $x\\in\\mathbb{Z}$, $\\operatorname{signed\\_centered}(x,N)$ is the representative of $x \\bmod N$ in the half-open interval $(-N/2,\\,N/2]$. The half-open choice is a convention; it gives $\\operatorname{signed\\_centered}(N/2)=\\operatorname{signed\\_centered}(-N/2)=+N/2$, which is the source of the reversal-invariant stratum in the orientation rule below.",
+        "statement_ranges": [
+          [
+            565,
+            565
+          ],
+          [
+            567,
+            571
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              565,
+              565
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-SIGNED-CENTERED] **Centered representative.** For even $N$ and $x\\in\\mathbb{Z}$, $\\operatorname{signed\\_centered}(x,N)$ is the representative of $x \\bmod N$ in the half-open interval $(-N/2,\\,N/2]$. The half-open choice is a convention; it gives $\\operatorname{signed\\_centered}(N/2)=\\operatorname{signed\\_centered}(-N/2)=+N/2$, which is the source of the reversal-invariant stratum in the orientation rule below."
+          },
+          {
+            "range": [
+              567,
+              571
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-SIGNED-DEFECT-ERROR] **Signed defect error.** $\\operatorname{signed\\_defect\\_error}(\\theta_i,\\theta_j,N)=\\operatorname{signed\\_centered}\\big((\\theta_i-\\theta_j) \\bmod N - N/2,\\;N\\big)$, the signed distance of $\\Delta_{ij}$ from the antipode. A pair is a defect edge iff $|\\operatorname{signed\\_defect\\_error}|\\le k$ (TDRG-DEF-EDGE-SET). On a defect edge $|\\operatorname{signed\\_defect\\_error}|\\le k<N/6$, so the value never reaches $\\pm N/2$ and it changes sign exactly when the pair is listed in the opposite order. *(Engine: function `signed_defect_error`.)*\n\n`[DEF]` [RID: TDRG-DEF-ORIENT] **Path orientation rule.** For a path $P_n$ ($n \\geq 3$) listed as $[v_1,\\ldots,v_n]$: $S = \\sum_i \\operatorname{signed\\_defect\\_error}(\\theta_{v_i}, \\theta_{v_{i+1}}, N)$. Orient forward if $S > 0$, reversed if $S < 0$. If $S = 0$, let $E = \\operatorname{signed\\_centered}(\\delta_{v_n} - \\delta_{v_1}, N)$: forward if $0<E<N/2$, reversed if $-N/2<E<0$. If $S=0$ and $2E\\equiv0 \\pmod N$ — that is, $E\\in\\{0,\\,N/2\\}$ — **balanced path-tie**: no orientation can be read from the declared invariants (TDRG-ALG-ORIENT-NOGO below; SG-14). The policies treat the tie as before (`bound_path_tie`, `bound_symmetric`: inert bound state; `trap`, `bound_multistar`: ambiguous). Reference implementation: `evidence/tdrg/scripts/tdrg_orient_v2_12_14.py` (drop-in `orient_path`). **Superseded completion:** v2.12.13 stated the tie only for $S=E=0$; at $S=0\\wedge E\\equiv N/2$ the pinned engine (the v17 engine `genesis_mode_b_mc.py` and v18 share one `orient_path`) oriented \"forward\" relative to the node-ID listing of `raw_ordered_path` — a label-dependent completion (Appendix B). Every motif-log and BIND3 result of this document was computed under that completion and is kept with `[conv: v18 path orientation]`, not rerun (`EV-NOT-RERUN`; three-node census bound in §6.12).\n\n`[ALG]` [RID: TDRG-ALG-ORIENT-NOGO] **No orientation from $(S,E)$ on the antipodal-endpoint stratum.** Reversing the listing maps $S\\mapsto-S$ always (each defect-edge term is reversal-odd, TDRG-DEF-SIGNED-DEFECT-ERROR), and maps $E\\mapsto-E$ except when $\\delta_{v_n}-\\delta_{v_1}\\equiv N/2$, where $\\operatorname{signed\\_centered}$ returns $+N/2$ for both listings. Hence on $S=0\\wedge E\\equiv N/2$ the pair $(S,E)$ is reversal-invariant, and any selector that is a function of $(S,E)$ alone is either the tie or depends on the listing. The extended tie is the declared rule's covariant completion; it adds no new input. **Recorded alternative (not adopted):** for $P_3$ with centre $c$, $G=\\operatorname{signed\\_centered}(\\delta_{v_1}-\\delta_c)-\\operatorname{signed\\_centered}(\\delta_{v_3}-\\delta_c)$ is reversal-odd and never $0$ on the stratum (because $\\delta_{v_3}-\\delta_{v_1}\\equiv N/2\\neq0$; atlas check C2, exhaustive at $N=24$), so admitting the centre token as an orientation input would give a covariant non-tie rule for $P_3$; for longer paths a tie would still be needed on reversal-symmetric (palindromic) configurations. Choosing it is a law choice of the TDR-19 kind; it is kept for comparison with the adopted rule on the same universes in the later sensitivity campaign (`make_orient_g_alternative` in the reference implementation)."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1267,
+        "id": "TDRG-DEF-SIGNED-CENTERED",
+        "old_text": "TDRG-DEF-ORIENT DEF (alias TDRG-ORIENT) | P_n listed [v₁..v_n]: S=Σ signed_defect_error(θ_{v_i},θ_{v_{i+1}},N) (TDRG-DEF-SIGNED-DEFECT-ERROR; reversal-odd on defect edges since |·|≤k<N/6); S>0 forward, S<0 reversed; S=0 ⇒ E=signed_centered(δ_{v_n}−δ_{v_1},N) (TDRG-DEF-SIGNED-CENTERED, representative in (−N/2,N/2] — the half-open choice makes signed_centered(±N/2)=+N/2): 0<E<N/2 forward, −N/2<E<0 reversed; S=0 ∧ 2E≡0 (E∈{0,N/2}) ⇒ balanced path-tie (no orientation from the declared invariants; policies treat it as before: bound_path_tie/bound_symmetric inert, trap/bound_multistar ambiguous) | superseded completion: v2.12.13 declared the tie only at S=E=0, and at S=0 ∧ E≡N/2 the v17/v18 engine oriented \"forward\" relative to the node-ID listing (raw_ordered_path) — the arbitrary-label fallback Appendix B rejects; every motif-log and BIND3 result stems from it and is kept [conv: v18 path orientation] EV-NOT-RERUN | reference implementation evidence/tdrg/scripts/tdrg_orient_v2_12_14.py (TDRG-ART-ORIENT-V2-12-14) | >NUMGEN DISC-1/DISC-2 (re-annotation NUMGEN's), OFN REQ-O09-05 (answered), AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 (engine convention of their scopes) @TDRG§6.3",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct exact keyed definition subhome at existing owner context; not a new identity or duplicated scientific object."
+      },
+      "prior_candidates": [
+        [
+          1267,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": "| TDRG-DEF-SIGNED-CENTERED | 565 | 1267 (D5.L1) | SUBHOME | D5.L1 L1267 | Even N centered representative (−N/2,N/2], ±N/2→+N/2; half-open convention responsible for reversal-invariant stratum. Distinct from orientation policy. |",
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-SIGNED-DEFECT-ERROR",
+      "home": 1267,
+      "layer": "D5.L1",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "DEF",
+      "action": "ADD_EXACT_SIGNED_EDGE_ERROR_KEY",
+      "scope": "`[DEF]` [RID: TDRG-DEF-SIGNED-DEFECT-ERROR] **Signed defect error.** $\\operatorname{signed\\_defect\\_error}(\\theta_i,\\theta_j,N)=\\operatorname{signed\\_centered}\\big((\\theta_i-\\theta_j) \\bmod N - N/2,\\;N\\big)$, the signed distance of $\\Delta_{ij}$ from the antipode. A pair is a defect edge iff $|\\operatorname{signed\\_defect\\_error}|\\le k$ (TDRG-DEF-EDGE-SET). On a defect edge $|\\operatorname{signed\\_defect\\_error}|\\le k<N/6$, so the value never reaches $\\pm N/2$ and it changes sign exactly when the pair is listed in the opposite order. *(Engine: function `signed_defect_error`.)*",
+      "repair": "Retain e_ij=sc_N(((θ_i−θ_j) mod N)−N/2). Defect edge iff |e_ij|≤k. Under k<N/6 on defect edges the endpoint ±N/2 is excluded, hence reversal changes sign exactly; do not extend this oddness to every pair or centered residue. Separate band membership, signed error and ordered path sum. B6 subhome at L1267; no continuous angle bridge or new exclusion theorem.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-04",
+        "A-TDRG-05",
+        "A-TDRG-22"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported historical engineering and numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 567,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-SIGNED-DEFECT-ERROR] **Signed defect error.** $\\operatorname{signed\\_defect\\_error}(\\theta_i,\\theta_j,N)=\\operatorname{signed\\_centered}\\big((\\theta_i-\\theta_j) \\bmod N - N/2,\\;N\\big)$, the signed distance of $\\Delta_{ij}$ from the antipode. A pair is a defect edge iff $|\\operatorname{signed\\_defect\\_error}|\\le k$ (TDRG-DEF-EDGE-SET). On a defect edge $|\\operatorname{signed\\_defect\\_error}|\\le k<N/6$, so the value never reaches $\\pm N/2$ and it changes sign exactly when the pair is listed in the opposite order. *(Engine: function `signed_defect_error`.)*",
+        "statement_ranges": [
+          [
+            567,
+            567
+          ],
+          [
+            522,
+            526
+          ],
+          [
+            569,
+            571
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              567,
+              567
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-SIGNED-DEFECT-ERROR] **Signed defect error.** $\\operatorname{signed\\_defect\\_error}(\\theta_i,\\theta_j,N)=\\operatorname{signed\\_centered}\\big((\\theta_i-\\theta_j) \\bmod N - N/2,\\;N\\big)$, the signed distance of $\\Delta_{ij}$ from the antipode. A pair is a defect edge iff $|\\operatorname{signed\\_defect\\_error}|\\le k$ (TDRG-DEF-EDGE-SET). On a defect edge $|\\operatorname{signed\\_defect\\_error}|\\le k<N/6$, so the value never reaches $\\pm N/2$ and it changes sign exactly when the pair is listed in the opposite order. *(Engine: function `signed_defect_error`.)*"
+          },
+          {
+            "range": [
+              522,
+              526
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-BAND] **Defect band:** $\\mathcal{D}_k = \\{\\Delta \\in \\mathbb{Z}_N : \\operatorname{dist}_{\\mathbb{Z}_N}(\\Delta, N/2) \\leq k\\}$.\n\n`[DEF]` [RID: TDRG-DEF-EDGE-SET] **Defect edge set:** $E_{\\rm def} = \\{(i,j) : \\Delta_{ij} \\in \\mathcal{D}_k\\}$.\n\n`[DEF]` [RID: TDRG-DEF-NARROW-BAND] **Narrow-band condition:** $k < N/6$. Required for holonomy exclusion."
+          },
+          {
+            "range": [
+              569,
+              571
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-ORIENT] **Path orientation rule.** For a path $P_n$ ($n \\geq 3$) listed as $[v_1,\\ldots,v_n]$: $S = \\sum_i \\operatorname{signed\\_defect\\_error}(\\theta_{v_i}, \\theta_{v_{i+1}}, N)$. Orient forward if $S > 0$, reversed if $S < 0$. If $S = 0$, let $E = \\operatorname{signed\\_centered}(\\delta_{v_n} - \\delta_{v_1}, N)$: forward if $0<E<N/2$, reversed if $-N/2<E<0$. If $S=0$ and $2E\\equiv0 \\pmod N$ — that is, $E\\in\\{0,\\,N/2\\}$ — **balanced path-tie**: no orientation can be read from the declared invariants (TDRG-ALG-ORIENT-NOGO below; SG-14). The policies treat the tie as before (`bound_path_tie`, `bound_symmetric`: inert bound state; `trap`, `bound_multistar`: ambiguous). Reference implementation: `evidence/tdrg/scripts/tdrg_orient_v2_12_14.py` (drop-in `orient_path`). **Superseded completion:** v2.12.13 stated the tie only for $S=E=0$; at $S=0\\wedge E\\equiv N/2$ the pinned engine (the v17 engine `genesis_mode_b_mc.py` and v18 share one `orient_path`) oriented \"forward\" relative to the node-ID listing of `raw_ordered_path` — a label-dependent completion (Appendix B). Every motif-log and BIND3 result of this document was computed under that completion and is kept with `[conv: v18 path orientation]`, not rerun (`EV-NOT-RERUN`; three-node census bound in §6.12).\n\n`[ALG]` [RID: TDRG-ALG-ORIENT-NOGO] **No orientation from $(S,E)$ on the antipodal-endpoint stratum.** Reversing the listing maps $S\\mapsto-S$ always (each defect-edge term is reversal-odd, TDRG-DEF-SIGNED-DEFECT-ERROR), and maps $E\\mapsto-E$ except when $\\delta_{v_n}-\\delta_{v_1}\\equiv N/2$, where $\\operatorname{signed\\_centered}$ returns $+N/2$ for both listings. Hence on $S=0\\wedge E\\equiv N/2$ the pair $(S,E)$ is reversal-invariant, and any selector that is a function of $(S,E)$ alone is either the tie or depends on the listing. The extended tie is the declared rule's covariant completion; it adds no new input. **Recorded alternative (not adopted):** for $P_3$ with centre $c$, $G=\\operatorname{signed\\_centered}(\\delta_{v_1}-\\delta_c)-\\operatorname{signed\\_centered}(\\delta_{v_3}-\\delta_c)$ is reversal-odd and never $0$ on the stratum (because $\\delta_{v_3}-\\delta_{v_1}\\equiv N/2\\neq0$; atlas check C2, exhaustive at $N=24$), so admitting the centre token as an orientation input would give a covariant non-tie rule for $P_3$; for longer paths a tie would still be needed on reversal-symmetric (palindromic) configurations. Choosing it is a law choice of the TDR-19 kind; it is kept for comparison with the adopted rule on the same universes in the later sensitivity campaign (`make_orient_g_alternative` in the reference implementation)."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1267,
+        "id": "TDRG-DEF-SIGNED-DEFECT-ERROR",
+        "old_text": "TDRG-DEF-ORIENT DEF (alias TDRG-ORIENT) | P_n listed [v₁..v_n]: S=Σ signed_defect_error(θ_{v_i},θ_{v_{i+1}},N) (TDRG-DEF-SIGNED-DEFECT-ERROR; reversal-odd on defect edges since |·|≤k<N/6); S>0 forward, S<0 reversed; S=0 ⇒ E=signed_centered(δ_{v_n}−δ_{v_1},N) (TDRG-DEF-SIGNED-CENTERED, representative in (−N/2,N/2] — the half-open choice makes signed_centered(±N/2)=+N/2): 0<E<N/2 forward, −N/2<E<0 reversed; S=0 ∧ 2E≡0 (E∈{0,N/2}) ⇒ balanced path-tie (no orientation from the declared invariants; policies treat it as before: bound_path_tie/bound_symmetric inert, trap/bound_multistar ambiguous) | superseded completion: v2.12.13 declared the tie only at S=E=0, and at S=0 ∧ E≡N/2 the v17/v18 engine oriented \"forward\" relative to the node-ID listing (raw_ordered_path) — the arbitrary-label fallback Appendix B rejects; every motif-log and BIND3 result stems from it and is kept [conv: v18 path orientation] EV-NOT-RERUN | reference implementation evidence/tdrg/scripts/tdrg_orient_v2_12_14.py (TDRG-ART-ORIENT-V2-12-14) | >NUMGEN DISC-1/DISC-2 (re-annotation NUMGEN's), OFN REQ-O09-05 (answered), AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 (engine convention of their scopes) @TDRG§6.3",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct exact keyed definition subhome at existing owner context; not a new identity or duplicated scientific object."
+      },
+      "prior_candidates": [
+        [
+          1267,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": "| TDRG-DEF-SIGNED-DEFECT-ERROR | 567 | 1267 (D5.L1) | SUBHOME | D5.L1 L1267 | Explicit signed_centered((θ_i−θ_j) mod N−N/2,N); \\|error\\|≤k iff defect edge, reversal odd on defect edges under narrow band; not general odd centered-representative law. |",
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-ORIENT",
+      "home": 1267,
+      "layer": "D5.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_ADOPTED_BALANCED_TIE_AND_PROVENANCE",
+      "scope": "`[DEF]` [RID: TDRG-DEF-ORIENT] **Path orientation rule.** For a path $P_n$ ($n \\geq 3$) listed as $[v_1,\\ldots,v_n]$: $S = \\sum_i \\operatorname{signed\\_defect\\_error}(\\theta_{v_i}, \\theta_{v_{i+1}}, N)$. Orient forward if $S > 0$, reversed if $S < 0$. If $S = 0$, let $E = \\operatorname{signed\\_centered}(\\delta_{v_n} - \\delta_{v_1}, N)$: forward if $0<E<N/2$, reversed if $-N/2<E<0$. If $S=0$ and $2E\\equiv0 \\pmod N$ — that is, $E\\in\\{0,\\,N/2\\}$ — **balanced path-tie**: no orientation can be read from the declared invariants (TDRG-ALG-ORIENT-NOGO below; SG-14). The policies treat the tie as before (`bound_path_tie`, `bound_symmetric`: inert bound state; `trap`, `bound_multistar`: ambiguous). Reference implementation: `evidence/tdrg/scripts/tdrg_orient_v2_12_14.py` (drop-in `orient_path`). **Superseded completion:** v2.12.13 stated the tie only for $S=E=0$; at $S=0\\wedge E\\equiv N/2$ the pinned engine (the v17 engine `genesis_mode_b_mc.py` and v18 share one `orient_path`) oriented \"forward\" relative to the node-ID listing of `raw_ordered_path` — a label-dependent completion (Appendix B). Every motif-log and BIND3 result of this document was computed under that completion and is kept with `[conv: v18 path orientation]`, not rerun (`EV-NOT-RERUN`; three-node census bound in §6.12).",
+      "repair": "For a path P_n, n≥3, sum S of signed errors along listed defect edges determines forward/reverse for S>0/S<0. At S=0 use E=sc_N(δ_last−δ_first): forward for 0<E<N/2, reverse for −N/2<E<0; tie iff 2E≡0 (E=0 or +N/2). Keep tie as path-rule outcome; bound_path_tie/bound_symmetric inert, trap/bound_multistar ambiguous; other branches as configured. This is adopted v2.12.14 completion of declared (S,E) selector, not unique possible law. The centre-token G alternative for P3 is unadopted; longer palindromic paths may require ties. Separate orientation from successor-token permutation. Historical v17/v18 node-ID listing fallback at S=0,E=N/2 is superseded; motif-log/BIND3 numbers keep v18 convention and EV-NOT-RERUN, not retroactively corrected evidence. Finite N24 covariance/fixture/census results and mirror inventory ≠ step symmetry remain distinct registered result contexts, not all-N/all-policy proof. SG-14 branch scope and newborn matching, actual consumer pins and NUMGEN receiving/M4 decisions preserved. No new sensitivity run.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-07",
+        "A-TDRG-18",
+        "A-TDRG-19",
+        "A-TDRG-20",
+        "A-TDRG-22",
+        "A-TDRG-24"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported historical engineering and numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 569,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-ORIENT] **Path orientation rule.** For a path $P_n$ ($n \\geq 3$) listed as $[v_1,\\ldots,v_n]$: $S = \\sum_i \\operatorname{signed\\_defect\\_error}(\\theta_{v_i}, \\theta_{v_{i+1}}, N)$. Orient forward if $S > 0$, reversed if $S < 0$. If $S = 0$, let $E = \\operatorname{signed\\_centered}(\\delta_{v_n} - \\delta_{v_1}, N)$: forward if $0<E<N/2$, reversed if $-N/2<E<0$. If $S=0$ and $2E\\equiv0 \\pmod N$ — that is, $E\\in\\{0,\\,N/2\\}$ — **balanced path-tie**: no orientation can be read from the declared invariants (TDRG-ALG-ORIENT-NOGO below; SG-14). The policies treat the tie as before (`bound_path_tie`, `bound_symmetric`: inert bound state; `trap`, `bound_multistar`: ambiguous). Reference implementation: `evidence/tdrg/scripts/tdrg_orient_v2_12_14.py` (drop-in `orient_path`). **Superseded completion:** v2.12.13 stated the tie only for $S=E=0$; at $S=0\\wedge E\\equiv N/2$ the pinned engine (the v17 engine `genesis_mode_b_mc.py` and v18 share one `orient_path`) oriented \"forward\" relative to the node-ID listing of `raw_ordered_path` — a label-dependent completion (Appendix B). Every motif-log and BIND3 result of this document was computed under that completion and is kept with `[conv: v18 path orientation]`, not rerun (`EV-NOT-RERUN`; three-node census bound in §6.12).",
+        "statement_ranges": [
+          [
+            569,
+            571
+          ],
+          [
+            461,
+            462
+          ],
+          [
+            803,
+            803
+          ],
+          [
+            837,
+            841
+          ],
+          [
+            845,
+            845
+          ],
+          [
+            1135,
+            1135
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              569,
+              571
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-ORIENT] **Path orientation rule.** For a path $P_n$ ($n \\geq 3$) listed as $[v_1,\\ldots,v_n]$: $S = \\sum_i \\operatorname{signed\\_defect\\_error}(\\theta_{v_i}, \\theta_{v_{i+1}}, N)$. Orient forward if $S > 0$, reversed if $S < 0$. If $S = 0$, let $E = \\operatorname{signed\\_centered}(\\delta_{v_n} - \\delta_{v_1}, N)$: forward if $0<E<N/2$, reversed if $-N/2<E<0$. If $S=0$ and $2E\\equiv0 \\pmod N$ — that is, $E\\in\\{0,\\,N/2\\}$ — **balanced path-tie**: no orientation can be read from the declared invariants (TDRG-ALG-ORIENT-NOGO below; SG-14). The policies treat the tie as before (`bound_path_tie`, `bound_symmetric`: inert bound state; `trap`, `bound_multistar`: ambiguous). Reference implementation: `evidence/tdrg/scripts/tdrg_orient_v2_12_14.py` (drop-in `orient_path`). **Superseded completion:** v2.12.13 stated the tie only for $S=E=0$; at $S=0\\wedge E\\equiv N/2$ the pinned engine (the v17 engine `genesis_mode_b_mc.py` and v18 share one `orient_path`) oriented \"forward\" relative to the node-ID listing of `raw_ordered_path` — a label-dependent completion (Appendix B). Every motif-log and BIND3 result of this document was computed under that completion and is kept with `[conv: v18 path orientation]`, not rerun (`EV-NOT-RERUN`; three-node census bound in §6.12).\n\n`[ALG]` [RID: TDRG-ALG-ORIENT-NOGO] **No orientation from $(S,E)$ on the antipodal-endpoint stratum.** Reversing the listing maps $S\\mapsto-S$ always (each defect-edge term is reversal-odd, TDRG-DEF-SIGNED-DEFECT-ERROR), and maps $E\\mapsto-E$ except when $\\delta_{v_n}-\\delta_{v_1}\\equiv N/2$, where $\\operatorname{signed\\_centered}$ returns $+N/2$ for both listings. Hence on $S=0\\wedge E\\equiv N/2$ the pair $(S,E)$ is reversal-invariant, and any selector that is a function of $(S,E)$ alone is either the tie or depends on the listing. The extended tie is the declared rule's covariant completion; it adds no new input. **Recorded alternative (not adopted):** for $P_3$ with centre $c$, $G=\\operatorname{signed\\_centered}(\\delta_{v_1}-\\delta_c)-\\operatorname{signed\\_centered}(\\delta_{v_3}-\\delta_c)$ is reversal-odd and never $0$ on the stratum (because $\\delta_{v_3}-\\delta_{v_1}\\equiv N/2\\neq0$; atlas check C2, exhaustive at $N=24$), so admitting the centre token as an orientation input would give a covariant non-tie rule for $P_3$; for longer paths a tie would still be needed on reversal-symmetric (palindromic) configurations. Choosing it is a law choice of the TDR-19 kind; it is kept for comparison with the adopted rule on the same universes in the later sensitivity campaign (`make_orient_g_alternative` in the reference implementation)."
+          },
+          {
+            "range": [
+              461,
+              462
+            ],
+            "text": "**[SG-14]** **Relabelling covariance.** On the canonical branch `bound_symmetric` — and on any other policy branch only once its covariance is separately established — the TDR-G step must commute with $G_{\\rm cov}=\\mathrm{Sym}(V)\\times\\mathbb{Z}_N^{\\rm phase}$: every permutation of node labels (path-listing reversal included) together with the global phase shift $\\theta_i\\mapsto\\theta_i+c$ (SG-2). Equality of the two sides is understood **modulo a relabelling of freshly born nodes**: a newborn node has no prior label, so the outputs are compared after a one-to-one matching of the newborn nodes (as a multiset of $(\\theta,\\delta)$), as the checks of §6.12 do. Tie conditions are declared on $G_{\\rm cov}$-invariant data only; a rule that consults node IDs, listing order or creation order is an implementation presentation, not a law (Appendix B). **Not in $G_{\\rm cov}$:** (i) the common token shift $\\delta_i\\mapsto\\delta_i+c$ — it commutes with swaps, path successor shifts and ties and is broken by star blow-up unless $2c\\equiv0$ (imported OFN statement, §7); it is a symmetry of the birth-free sector only, not a gauge; (ii) the mirror $(\\theta,\\delta)\\mapsto(-\\theta,-\\delta)$ — the step is not mirror-equivariant at $P_3$ events (TDRG-ALG-MIRROR-NOT-STEP-SYMMETRY, §6.12). **Branch scope and evidence:** for `bound_symmetric` the finite checks of §6.12 (TDRG-NUM-ORIENT-EQUIVARIANCE-N24) support SG-14 on their tested scope; they are not a theorem for all $N$ or all policies. `trap`, `bound_multistar` and `bound_path_tie` differ from `bound_symmetric` only in bookkeeping on ties and multistars (§6.3, dynamic equivalence). In `largest_center` the choice between equal-degree multistar centres is by node ID (TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK, §6.6), so that branch does not satisfy SG-14 — a recorded non-covariance of a non-canonical branch, to be resolved with TDR-19. `all_centers` is equivariant modulo the relabelling of newborn nodes on the tested fixture (§6.6).  \nViolation: an event rule or tie-break that depends on node labels; reading the common token shift or the mirror as a gauge; citing SG-14 for a policy branch whose covariance has not been established."
+          },
+          {
+            "range": [
+              803,
+              803
+            ],
+            "text": "> **[SG-11, SG-12, SG-13 apply.]** All results in this section are scoped to the three-node, no-birth universe under `bound_symmetric` with canonical v18 conventions (CONV-TICK, CONV-P3CYC) unless stated otherwise. The enumerations and suites were run with the v18 path orientation (label-dependent at $S=0\\wedge E\\equiv N/2$; replaced by TDRG-DEF-ORIENT): their numbers carry `[conv: v18 path orientation]` and are not rerun (`EV-NOT-RERUN`; census bound in the orientation-covariance block at the end of this section). LEM-SPECCONS is unaffected (ties act as identity)."
+          },
+          {
+            "range": [
+              837,
+              841
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-ORIENT-ANTIPODAL-FIXTURE] `[scope: one explicit state; pinned v18 engine]` **The v2.12.13/v18 orientation is not relabelling-covariant.** $N=24$, $k=1$, $\\theta_{\\rm pre}=(0,11,12)$, $\\delta=(0,1,12)$: after the advance $\\theta=(0,12,0)$; the defect graph is the path $0$–$1$–$2$ with $S=0$ and $E=+12=N/2$ under both listings. Exchanging the endpoint labels changes the v18 outcome (it gives $\\delta'=(1,12,0)$, which is not the relabelled image of the outcome in the other labelling); under TDRG-DEF-ORIENT the event is a balanced tie and the step is equivariant (the recorded G-alternative gives $\\delta'=(12,0,1)$, also equivariant). Evidence: `evidence/tdrg/disposition/antipodal_fixture.txt` (`c47d78b9…`); checker `evidence/tdrg/scripts/check_tdrg_v2_12_14.py`, gate C10 (negative control).\n\n`[NUM]` [RID: TDRG-NUM-ORIENT-EQUIVARIANCE-N24] `[scope: N=24; three nodes exhaustive over the 331,776 gauge-reduced states (θ₀=δ₀=0) at k=1 and k=3, generators (01) and (12) of S₃; four nodes, 100,000 random (state, k∈{1,2,3}, permutation∈S₄) samples; bound_symmetric, and largest_center at four nodes; the pinned engine's own step_universe with only orient_path exchanged]` **Relabelling equivariance of the step.** Failures per generator: v18 72 / 72 at $k=1$ and 168 / 168 at $k=3$; TDRG-DEF-ORIENT 0; the G-alternative 0. Four nodes: v18 112 failures; TDRG-DEF-ORIENT and the G-alternative 0. Global phase shift: 0 failures in every variant (1/97 sample). Evidence: `evidence/tdrg/disposition/owner_relabel_equivariance_check.py` (`2f54e0fc…`), output `owner_relabel_equivariance_check_output.txt` (`a0b33690…`). A finite check, not a theorem for all $N$ or all policies.\n\n`[NUM]` `[scope: N=24, k=1, three nodes, the whole gauge-reduced state space; atlas independent check]` **Census bound for results computed under v18.** Under the v18 completion, 77 of 9,800 eventual cycles contain a listing-dependent event and 16,322 of 331,776 states (4.9 %) flow into such a cycle; under the extended tie the same universe has 9,789 eventual cycles, 66 of which contain a tie event on the stratum. Whether any of the 3,456 retrigger-entry or 10,368 one-pass BIND3 ICs reaches the stratum is not determined (the IC construction script is missing, §8). Source: `evidence/atlas/tdrg/atlas_tdrg_orientation_covariance_check.py` (`5684da96…`), results `atlas_tdrg_orientation_covariance_check.json` (`2d15b12f…`), rerun byte-identically by the owner session (owner disposition record claude01SKePJ, §5 (i))."
+          },
+          {
+            "range": [
+              845,
+              845
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-MIRROR-NOT-STEP-SYMMETRY] *(owner finding N2)* **The mirror is not a step symmetry.** Under $(\\theta,\\delta)\\mapsto(-\\theta,-\\delta)$ every $\\operatorname{signed\\_defect\\_error}$ on a defect edge changes sign, so away from ties the path orientation reverses; the successor shift along the reversed path sends $(-\\delta_{v_1},-\\delta_{v_2},-\\delta_{v_3})\\mapsto(-\\delta_{v_3},-\\delta_{v_1},-\\delta_{v_2})$, which differs from the mirror image $(-\\delta_{v_2},-\\delta_{v_3},-\\delta_{v_1})$ of the original update unless the three tokens are equal. `[NUM]` check: 2,661 failures among the 2,703 states with a $P_3$ event in 60,000 random three-node states ($N=24$, $k=1$; `evidence/tdrg/disposition/mirror_probe.py`, output `9f8bdf59…`). The $\\pm d$ mirror identity of the BIND3 class inventories (above) is therefore an inventory statement, not equivariance of the dynamics."
+          },
+          {
+            "range": [
+              1135,
+              1135
+            ],
+            "text": "- [FAIL] *(v2.12.14)* Path-orientation completion by node-ID listing at $S=0\\wedge E\\equiv N/2$ (the v17/v18 engine's `orient_path` with `raw_ordered_path`, standing in for the v2.12.13 rule there) — not relabelling-covariant (TDRG-ALG-ORIENT-ANTIPODAL-FIXTURE): an unintended instance of the arbitrary-label fallback above. Replaced by the extended balanced tie (TDRG-DEF-ORIENT). Results computed under it are kept with `[conv: v18 path orientation]`."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1267,
+        "id": "TDRG-DEF-ORIENT",
+        "old_text": "TDRG-DEF-ORIENT DEF (alias TDRG-ORIENT) | P_n listed [v₁..v_n]: S=Σ signed_defect_error(θ_{v_i},θ_{v_{i+1}},N) (TDRG-DEF-SIGNED-DEFECT-ERROR; reversal-odd on defect edges since |·|≤k<N/6); S>0 forward, S<0 reversed; S=0 ⇒ E=signed_centered(δ_{v_n}−δ_{v_1},N) (TDRG-DEF-SIGNED-CENTERED, representative in (−N/2,N/2] — the half-open choice makes signed_centered(±N/2)=+N/2): 0<E<N/2 forward, −N/2<E<0 reversed; S=0 ∧ 2E≡0 (E∈{0,N/2}) ⇒ balanced path-tie (no orientation from the declared invariants; policies treat it as before: bound_path_tie/bound_symmetric inert, trap/bound_multistar ambiguous) | superseded completion: v2.12.13 declared the tie only at S=E=0, and at S=0 ∧ E≡N/2 the v17/v18 engine oriented \"forward\" relative to the node-ID listing (raw_ordered_path) — the arbitrary-label fallback Appendix B rejects; every motif-log and BIND3 result stems from it and is kept [conv: v18 path orientation] EV-NOT-RERUN | reference implementation evidence/tdrg/scripts/tdrg_orient_v2_12_14.py (TDRG-ART-ORIENT-V2-12-14) | >NUMGEN DISC-1/DISC-2 (re-annotation NUMGEN's), OFN REQ-O09-05 (answered), AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 (engine convention of their scopes) @TDRG§6.3",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          51,
+          "L0_INDEX",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          223,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          1267,
+          "D5.L1",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1269,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1270,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1298,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1306,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1347,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1350,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1362,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1363,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1393,
+          "D5.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 51,
+          "text": "H9 D-CONV/D-LINK med (discrete) — the path-orientation degeneracy at S=0, |E|=N/2 is ruled in TDR-G v2.12.14: TDRG-DEF-ORIENT declares the balanced tie on S=0 ∧ 2E≡0 (no orientation from the declared invariants, TDRG-ALG-ORIENT-NOGO), SG-14 names the covariance group, and every v18-computed result is kept with [conv: v18 path orientation] EV-NOT-RERUN under the three-node census bound (4.9 % of k=1 states); 20 of 136 DISC-2 records change under the rule, the ten labels do not; NUMGEN re-annotates and decides its C7C-M4 release itself (D5.X1). Residual non-covariance in a non-canonical branch: largest_center chooses between equal-degree centres by node ID (TDRG.G10; TDR-19 open). The headline exponent is range-tagged by the owner ([NUM] full range −0.869; 480–1440 ≈ −0.730 from its own Exp-0 line); the superseded χ=0.836 check is withdrawn.",
+          "role": "INDEX_MENTION_NOT_HOME"
+        },
+        {
+          "line": 223,
+          "text": "admin queue (OFN, v0.11 §12.3–§12.4) | XFER-O08-01 Finding A: statement accepted by TDR-G, custody deferred to TDR-G v2.13 as this OFN queue records it (TDR-G §7: open, a separate decision of both owners), RID stays OFN's · CUST-O09-01 answered, REQ-O09-04 fulfilled (DYAD-DEF-PRIMITIVE-MAP, Genesis alias) · REQ-O09-02 fulfilled (records/recog/RECOG_v0_3_20_FREEZE_DECISION_PROVENANCE.md, 5c00f66d…9b55, with its evidence qualification) · REQ-O09-03 fulfilled (NUMGEN-RESULT-N5AS1-L-BACKBONE) · REQ-O09-05 endpoint component fulfilled (TDRG-DEF-ORIENT, SG-14 on the canonical branch, largest_center exception), custody component deferred, six-constraint list not recovered (OPEN-OFN-2) · REQ-O09-06 primary FMS closeout record (open) · REQ-O08-01 OPA definition/proof task (open) · IMP-O08-01 zero-origin cited by Genesis section (no Genesis RID) · custody: v0.10 release record and builders placed unchanged under upload/ofn-records/ (20/20 hash-checked); transported_chiral_pq.py, the FMS ψ scripts, ER-2B v0.3.1 and the v0.9 records missing",
+          "role": "SHARED_FRONTIER_MENTION"
+        },
+        {
+          "line": 1269,
+          "text": "TDRG-ALG-ORIENT-ANTIPODAL-FIXTURE ALG | sc: one explicit state; pinned v18 engine | N=24, k=1, θ_pre=(0,11,12), δ=(0,1,12) → θ=(0,12,0), defect path 0–1–2, S=0, E=+12=N/2 under both listings; exchanging the endpoint labels changes the v18 outcome (δ′=(1,12,0), not the relabelled image); under TDRG-DEF-ORIENT the event is a tie and the step equivariant (G-alternative δ′=(12,0,1), also equivariant) | negative control of the v2.12.14 checker (gate C10) | ev evidence/tdrg/disposition/antipodal_fixture.txt @TDRG§6.12",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1270,
+          "text": "TDRG-NUM-ORIENT-EQUIVARIANCE-N24 NUM | sc: N=24; three nodes exhaustive over the 331,776 gauge-reduced states at k=1 and k=3, generators (01),(12) of S₃; four nodes 100,000 random (state, k∈{1,2,3}, π∈S₄) samples; bound_symmetric (and largest_center at four nodes); the pinned engine's own step_universe with only orient_path exchanged | failures per generator: v18 72/72 (k=1), 168/168 (k=3); TDRG-DEF-ORIENT 0; G-alternative 0; four nodes v18 112, both covariant rules 0; global phase shift 0 everywhere | a finite check, not a theorem for all N or all policies | ev evidence/tdrg/disposition/owner_relabel_equivariance_check.py (2f54e0fc…) | atlas census (independent, three nodes, k=1): under v18 77 of 9,800 eventual cycles contain a listing-dependent event, 16,322 of 331,776 states (4.9 %) flow into one; under the extended tie 9,789 cycles, 66 with a tie on the stratum; whether any of the 3,456 retrigger-entry or 10,368 one-pass BIND3 ICs reaches the stratum is undetermined (IC script missing) | ev evidence/atlas/tdrg/atlas_tdrg_orientation_covariance_check.py (5684da96…) @TDRG§6.12",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1298,
+          "text": "TDRG-ALG-LEM-SPECCONS ALG (alias LEM-SPECCONS; NUM 3000 ICs × 500 steps, 0 violations) | sc: 3 nodes, no star | free advance fixes δ; swap = signed transposition of (d_AB,d_BC,d_CA) (Σ≡0); P₃ shift = cyclic permutation; ties = identity ⇒ multiset {|d_AB|_c,|d_BC|_c,|d_CA|_c} exactly conserved; therefore, in particular, the gcd-spacing multiset is conserved (converse fails: N=24, |d|_c=1 and 5 share gcd 1); the extended balanced tie of TDRG-DEF-ORIENT is identity too, so the lemma is unchanged by the ruling | n-node birth-free form proved (TDRG-ALG-SPECCONS-N); across a birth the update is exact but not determined by the spectrum (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED); a spectrum-level invariant of the full dynamics OPEN (SG-12) | >OFN IMP-O08-16, AZ-B, NUMGEN DISC @TDRG",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1306,
+          "text": "TDRG-NUM-TOKEN-LAW-CHECK NUM | sc: pinned v18 engine with TDRG-DEF-ORIENT; six policies × (N,k)∈{(24,1),(30,2),(60,4),(120,8)} × 30 random four-node starts, up to 400 ticks or 70 nodes | owner check of the token laws on the engine: census law and alphabet on every tick, birth injection on every birth tick, birth-free conservation on every birth-free tick, phase law on every parent–child advance — 0 violations; in the same mixed-policy sample 3,773 of 17,466 single-star events are not pure stars (the shares in the canonical scans are not measured) | a finite check, not a proof; AZ's own machine checks are source-reported (EV-SRC-REPORTED) | cert TDRG-ART-TOKEN-LAW-CHECKS (placed) @TDRG§6.13",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1347,
+          "text": "*NUMGEN:DISC-1 ALG | sc: registered finite DISC-1 panel, frozen C7B protocol; conv: pinned TDR-G v18 signed_centered∈(−N/2,N/2], declared SWAP/P3 | N=24 retrigger-entry panel (≡ BIND3-CYCLE-N24K1 3456 seeds), k∈{0,1,2,3}; core one-step identical to genesis_mode_b_mc_v18.py on all 24⁴=331776 reduced states per k (0 mismatches); k=1: 3253/3456 dual-active, all non-1 classes; 64 survive k=1→2 fence, 22 pass by interior k=3 contingency, 0 by boundary-only k=0; all 22 DISC-1D-PASS-INT: 2:1×12, 3:1×10; archetypes 2:1 (18,9)→(16,8)→(84,120), 3:1 (18,6)→(12,4)→(120,72); T4 coefficients 84−2·120=−156, 120−3·72=−96 (raw −1404=9·(−156), −576=6·(−96)) ⇒ deformation-invariant SG-NG-26 factorization excluded ⇒ DISC-1B PASS (breadth beyond 1:1), DISC-1D PASS-INT: {2,3}⊆Q_RTG^dyn | NUM·dx: P2 exposure 0/22; projection {2:1,3:1} unchanged under reverse/inert policies; TDR-G ruled the stratum a tie (TDRG-DEF-ORIENT, v2.12.14), NUMGEN's DISC-1 re-annotation is its own @NUMGEN§6.6",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1350,
+          "text": "*NUMGEN:P2-exposure NUM·dx | TDR-G path orientation degenerate when S=0 and |E|=N/2=12 (endpoint reversal gives the same tie value under (−N/2,N/2]); v18 deterministic via sorted node IDs, not relabeling-covariant; audit disc2_p2_antipodal_exposure_audit_v1.py: 40/136 witnesses touch it, 96 never; 216 antipodal events in audited cycles; reverse-at-antipode changes 10, inert-at-antipode 20 witness records; unexposed/exposed by class 1:1 10/16, 2:1 4/0, 3:1 28/0, 3:2 6/6, 4:1 14/0, 4:3 2/12, 5:1 6/0, 5:2 4/6, 7:2 6/0, 9:4 16/0 ⇒ every label keeps an unexposed witness, ten-label bound unchanged | post-hoc, not gate/policy; 40 records CONVENTION-EXPOSED; DISC-1 audit 0/22 recorded; TDR-G ruling given in v2.12.14 (TDRG-DEF-ORIENT: balanced tie on the stratum; under it 20 of 136 records change, ten labels unchanged, 96 unexposed unchanged by construction; notice filed in pipes/NUMGEN/); NUMGEN's re-annotation and its C7C-M4 release decision are NUMGEN's (D5.X1) @NUMGEN§6.6",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1362,
+          "text": "AZ-NUM-TOKRES-S1 NUM·dx | sc: pinned TDR-G engine with TDRG-DEF-ORIENT; policy bound_symmetric; N∈{120,122}, k=8; four initial nodes; 800 ticks; node cap 300; endpoint M≥100; conv: orientation reference of TDR-G v2.12.14 (profile P1; TDRG-DEF-ORIENT unchanged at tdrg-v2.12.15) | registered paired intervention on the engine's own initial draw (one of the four initial tokens replaced; the same base draw under every arm; 1,500 base draws per contrast; exact McNemar tests): replacing the token by x with 4x≡0 (mod N) raises the probability that the run ends with M≥100 against a neighbour x±1 — risk difference with 97.5 % paired-proportion interval: PC1 (2x≡0, N=120) +0.2427 [+0.2166, +0.2681]; PC2 (2x≡N/2, N=120) +0.1613 [+0.1381, +0.1841] (PC1, PC2 confirmatory, Holm); PC3 (2x≡0, N=122) +0.2193 [+0.1944, +0.2436] (supportive only); PC4, an equivalence control at N=122 where 2x≡N/2 has no solution (values nearest N/4 against the native state): −0.0073 [−0.0158, +0.0011], equivalent within ±0.05 (supportive only); the registered controls read as required | what it is: the total causal effect of the token replacement on the registered endpoint, for the engine, profile, cells, horizon, cap and threshold of the scope | ¬ mechanism (the parent–child phase law names the arithmetic condition and does not explain the effect; its role in the tail is untested); ¬ other N, k/N, policies, horizons or thresholds; ¬ the TDR-26 birth-anchored discriminator, nothing about TDR-26 or any open module of TDR-G; ¬ relation to the 4|q rule, to DYAD cyclic-subgroup selection or to any DZT object (the shared numeral is not evidence; SG-AZ-3, SG-AZ-7); OPEN-P1 untouched; not a TDR-G result, not a bridge, no bridge-candidate promoted; does not by itself close AZ-OPEN-PROMO or change the maturity level | <TDRG-DEF-ORIENT (the engine and its orientation convention, as pinned in the scope: reference of TDR-G v2.12.14, unchanged at tdrg-v2.12.15; owned by TDR-G) | context (not a dependency): TDRG-ALG-PARENT-CHILD-PHASE (names the arithmetic condition 4x≡0 of the intervention; not shown to be the mechanism of the effect) | checked law (not a dependency): TDRG-ALG-TOKEN-CENSUS-LAW (its registration formulation is the object of the per-tick check of the registered run; no AZ number depends on it) | cert AZ-ART-TOKRES-S1 (in the repository; the registered analysis re-derived byte-identically from the stored records, EV-CODE, EV-RUN; the engine runs were made once and are not rerun; EV-INDEP for the aggregation only) @AZ§4.2.1",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1363,
+          "text": "AZ-NUM-TOKRES-S2 NUM·dx | sc: pinned TDR-G engine with TDRG-DEF-ORIENT; policy bound_symmetric; cells (N,k)∈{(240,16),(242,16),(480,32)}; four initial nodes; node cap 300; endpoint E_θ: M≥θ(N) at the horizon T(N), (T,θ)=(1460,106),(1460,84),(2670,114); endpoint E_100: M≥100 at tick 800; the 2x≡N/2 intervention only at N=240,480; conv: orientation reference of TDR-G v2.12.14 (profile P1; TDRG-DEF-ORIENT unchanged at tdrg-v2.12.15) | the registered paired intervention of AZ-NUM-TOKRES-S1, run in three further cells (1,500 base draws per cell; every arm on the same base draw): replacing one initial token by x with 2x≡0 (mod N) rather than by x±1 raises the probability of the endpoint in all three cells, and by x with 2x≡N/2 in the two cells where such values exist, on both endpoints; all ten contrasts of the single confirmatory family meet the registered support criterion for a risk difference above 0.05 (Holm-adjusted exact McNemar p<0.05 and the lower limit of the 99.5 % simultaneous Agresti–Min interval above 0.05) — E_θ: N=240 +0.2353 [+0.2035, +0.2666] (2x≡0), +0.1507 [+0.1233, +0.1776] (2x≡N/2); N=242 +0.2780 [+0.2435, +0.3118]; N=480 +0.2393 [+0.2065, +0.2715], +0.1580 [+0.1297, +0.1859]; E_100: N=240 +0.2060 [+0.1755, +0.2360], +0.1347 [+0.1083, +0.1606]; N=242 +0.2220 [+0.1913, +0.2521]; N=480 +0.2093 [+0.1787, +0.2394], +0.1427 [+0.1163, +0.1687]; the ten intervals are Bonferroni intervals with nominal 95 % joint coverage under the normal approximation, no exact finite-sample familywise coverage claimed; near-quarter control at N=242, separate from the family (one mixture arm over the four values nearest N/4, 3N/4): E_θ −0.0040 [−0.0144, +0.0064], E_100 −0.0020 [−0.0095, +0.0055], equivalent to the native state within ±0.05; the registered controls read as required | what it is: the total causal effect of the token replacement on each registered endpoint, for the engine, profile, policy, cells, horizons, cap and thresholds of the scope; a separate registration from AZ-NUM-TOKRES-S1, whose scope it does not widen; with it the contrast is observed at N=120,122,240,242,480 | ¬ mechanism (action through the parent–child phase law untested); ¬ dependence or independence of the effect on N, ¬ the endpoints as the same event at different N (θ(N) calibrated on non-resonant native pilot draws; equality of population rates not shown); ¬ other k/N, policies, profiles, horizons or thresholds; ¬ the TDR-26 birth-anchored discriminator, nothing about TDR-26 or any open module of TDR-G; ¬ relation to the 4|q rule, to DYAD cyclic-subgroup selection or to any DZT object (SG-AZ-3, SG-AZ-7); OPEN-P1 untouched; not a TDR-G result (TDR-G receives no separate item for it, PI 16 Nov 2026), not a bridge, no bridge-candidate promoted; does not by itself close AZ-OPEN-PROMO or change the maturity level | <TDRG-DEF-ORIENT (the engine and its orientation convention, as pinned in the scope; owned by TDR-G) | context (not a dependency): TDRG-ALG-PARENT-CHILD-PHASE (names the arithmetic condition of the intervention; not shown to be the mechanism of the effect) | checked law (not a dependency): TDRG-ALG-TOKEN-CENSUS-LAW (its registration formulation is the object of the per-tick check; no violation in the 26,300 campaign runs; no AZ number depends on it) | cert AZ-ART-TOKRES-S2 (in the repository: calibration pilot, registration with its package fixed by hash, authorisation, the 26,300 campaign records, report; the registered analysis re-derived byte-identically from the stored records, EV-CODE, EV-RUN; the engine runs were made once, on the PI's server, and are not rerun; EV-INDEP for the ten statistics from the published discordant counts only) @AZ§4.2.2",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1393,
+          "text": "D5.X1 D-LINK (ruled on the TDR-G side): the second degenerate case S=0 ∧ |E|=N/2 of the path orientation rule — endpoint reversal invisible under signed_centered (−N/2,N/2], v18 resolving it by sorted node IDs — is declared a balanced path-tie (TDRG-DEF-ORIENT; TDRG-ALG-ORIENT-NOGO; SG-14); the v2.12.13 text and the v18 engine stand as the superseded completion; TDR-G's request disposition and notice to NUMGEN carry the witness-effect table (40 of 136 exposed; 20 change under the rule; ten labels unchanged; 96 unexposed unchanged; DISC-1 not covered). Residual, on the NUMGEN side: re-annotation of DISC-1/DISC-2 under TDRG-DEF-ORIENT at tdrg-v2.12.14 and the C7C-M4 release decision (NUMGEN v1.21 §2 item 1 HOLD). The owner-review tasks Programme v1.2 §6 listed for TDR-G (state/gauge conventions, antipodal path tie, counting observables, rank interpretation) are recorded in TDR-G §2 (the antipodal tie discharged); Programme v1.4 §6.4 does not list them (v1.2 §6 did).",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-CYCLE-BOUND",
+      "home": 1273,
+      "layer": "D5.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_CLASSIFIED_CYCLE_INERTNESS",
+      "scope": "`[DEF]` [RID: TDRG-DEF-CYCLE-BOUND] **Cycle bound states.** All cycle components $C_n$, $n \\geq 4$, are inert bound vortices: no birth, no momentum transfer.",
+      "repair": "All classified cycle components C_n, n≥4, are inert at event stage (no birth or token/momentum transfer). This is not frozen phases, stationary absolute state or a theorem for every graph containing a cycle: single-star/multistar classification precedes cycle classification, and current-token advance still occurs. Narrow-band exclusion of C3 belongs to separate registered result. No assertion of persistence after next phase advance or global conservation across simultaneous events in other components.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-07",
+        "A-TDRG-08",
+        "A-TDRG-23"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported historical engineering and numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 573,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-CYCLE-BOUND] **Cycle bound states.** All cycle components $C_n$, $n \\geq 4$, are inert bound vortices: no birth, no momentum transfer.",
+        "statement_ranges": [
+          [
+            573,
+            573
+          ],
+          [
+            546,
+            555
+          ],
+          [
+            851,
+            853
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              573,
+              573
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-CYCLE-BOUND] **Cycle bound states.** All cycle components $C_n$, $n \\geq 4$, are inert bound vortices: no birth, no momentum transfer."
+          },
+          {
+            "range": [
+              546,
+              555
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-CONV-TICK] **Canonical step semantics (CONV-TICK).** Each simulation step executes in this order:\n1. Advance phases by current velocity tokens: $\\theta_i \\mapsto (\\theta_i + \\delta_i) \\bmod N$.\n2. Construct $E_{\\rm def}$ from the post-advance relational phases $\\Delta_{ij}$.\n3. Decompose $E_{\\rm def}$ into connected components.\n4. Classify each component, in this order: no edge (isolated node); single edge; single-star component (exactly one valid centre, TDRG-DEF-STAR); multistar (two or more valid centres); path; cycle. *(ties are outcomes of the path rule, not a class; under the narrow band no other class occurs, TDRG-ALG-NARROW-BAND-CLASSES.)*\n5. Apply the selected policy to the pre-update component classification.\n6. Apply all resulting swaps, cycles, bound-state decisions, and births synchronously.\n7. Record observables and motif-log counters from the declared pre/post convention.\n\nThis convention is named **CONV-TICK** and is `[ENG audit: PASS]` against `genesis_mode_b_mc.py` v18: advance → snapshot ($\\theta_{\\rm pre}, \\delta_{\\rm pre}$) → classify on snapshot → apply all events against snapshot; no same-tick re-advance; post-event tokens act at the next tick. The convention was previously declared but unnamed; naming it makes it citable as a foundational commitment (it is imported by `RTG_ONTOLOGICAL_FOUNDATIONS` v0.12, IMP-O08-14)."
+          },
+          {
+            "range": [
+              851,
+              853
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-EVENT-INVENTORY] `[scope: the six policies of §6.3, either orientation rule]` **Token-changing events (E).** In one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under `trap` and the `bound_*` policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token $x$: centre $x\\mapsto-x$, newborn $x$. Snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick (several single-star components, or `all_centers`) are distinct nodes read from the snapshot. *Proof:* the DEFs of §6.3 under CONV-TICK. ∎ `[ENG]` conformance: the pinned engines write tokens in exactly three places — `apply_single_edge_swap`, `apply_path_cycle`, `blow_up_star_with_snapshot` — and the node cap ends a run before a step instead of suppressing a birth inside one (`EV-CODE`, `records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §3.1).\n\n`[ALG]` [RID: TDRG-ALG-NARROW-BAND-CLASSES] **Under the narrow band every component with an edge has a class.** If $k<N/6$, a node of defect degree $\\ge3$ is a valid centre (two adjacent neighbours would close a fully defective $K_3$, excluded by TDRG-THM-NARROW-BAND-EXCLUSION); a connected graph of maximum degree $\\le2$ is a path or a cycle, and $C_3$ is excluded. ∎ So the engine's residual classes (`triangle_forbidden_or_wideband`, `ambiguous_*`) are empty under the narrow band, and the precedence of CONV-TICK step 4 is a complete classification."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1273,
+        "id": "TDRG-DEF-CYCLE-BOUND",
+        "old_text": "TDRG-DEF-CYCLE-BOUND DEF | all C_n, n≥4: inert bound vortices (no birth, no momentum transfer) @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1273,
+          "D5.L1",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-STAR",
+      "home": 1274,
+      "layer": "D5.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_GENERAL_SINGLE_STAR_AND_SNAPSHOT_MAP",
+      "scope": "`[DEF]` [RID: TDRG-DEF-STAR] **Star blow-up**. A **valid centre** of a defect component is a node with at least three defect neighbours that are pairwise non-adjacent; under the narrow band every node of defect degree $\\ge3$ is one (TDRG-ALG-NARROW-BAND-CLASSES). A **single-star component** is a component with exactly one valid centre $A$: the pure stars $K_{1,m}$ ($m\\ge3$, $K_{1,3}$ the minimal case) and every other shape with one such node — trees with longer branches, and components containing a cycle. Blow-up: a new node $E$ is created at $\\theta_E = (\\theta_A + N/2) \\bmod N$ with $\\delta_E = \\delta_A$, and the centre inverts, $\\delta_A \\mapsto -\\delta_A \\bmod N$, both read from the CONV-TICK snapshot; every other node of the component is inert for that tick. **Superseded wording:** v2.12.14 and earlier stated the event on $K_{1,3}$ only. The pinned engines (`star_centers`, `classify_component`, `blow_up_star_with_snapshot`) and every TDR-G result — the microscopic birth law included, whose counter `clean_star_components` counts every single-star component — used the domain stated here. The correction widens the declared event domain of the model to the rule the dynamics always applied; no result changes (`EV-CODE`; in a mixed-policy owner sample 3,773 of 17,466 single-star events were not pure stars, TDRG-NUM-TOKEN-LAW-CHECK).",
+      "repair": "Valid centre has ≥3 pairwise non-adjacent defect neighbours; under narrow band degree≥3 suffices. Single-star means exactly one valid centre in the classified component, including pure K1,m, longer branches and cycle-containing shapes. From post-advance CONV-TICK snapshot: θ_E=(θ_A+N/2) mod N, δ_E=x=δ_A(snapshot), centre δ_A→−x mod N; other nodes' tokens unchanged for this event. One birth per single-star component, not necessarily one per tick; node count grows. Centre token inversion may be trivial at self-antipodal tokens but birth remains structural. Superseded K1,3-only wording through v2.12.14 distinct from historical engine domain; source-reported mixed-policy sample 3773/17466 nonpure single-star events, not canonical-scan fraction. Retain prior A-TDRG-08 and historical EV-CODE, no rerun. OFN IMP-O08-09 and accepted OFN-owned STAR-TOKEN-SHIFT at ofn-v0.12: fixed-component map commutes with common shift iff 2c≡0, not automatic full-tick symmetry without unchanged component selection; XFER-O08-01 OPEN. Parent-child law requires subsequent token persistence; relevant order is ord(2x), not ord(x); retain A-TDRG-11 referral, not new adoption. No physical growth mechanism or continuous bridge inferred.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-06",
+        "A-TDRG-07",
+        "A-TDRG-08",
+        "A-TDRG-11",
+        "A-TDRG-12",
+        "A-TDRG-22",
+        "A-TDRG-23",
+        "A-TDRG-24"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported historical engineering and numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 575,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-STAR] **Star blow-up**. A **valid centre** of a defect component is a node with at least three defect neighbours that are pairwise non-adjacent; under the narrow band every node of defect degree $\\ge3$ is one (TDRG-ALG-NARROW-BAND-CLASSES). A **single-star component** is a component with exactly one valid centre $A$: the pure stars $K_{1,m}$ ($m\\ge3$, $K_{1,3}$ the minimal case) and every other shape with one such node — trees with longer branches, and components containing a cycle. Blow-up: a new node $E$ is created at $\\theta_E = (\\theta_A + N/2) \\bmod N$ with $\\delta_E = \\delta_A$, and the centre inverts, $\\delta_A \\mapsto -\\delta_A \\bmod N$, both read from the CONV-TICK snapshot; every other node of the component is inert for that tick. **Superseded wording:** v2.12.14 and earlier stated the event on $K_{1,3}$ only. The pinned engines (`star_centers`, `classify_component`, `blow_up_star_with_snapshot`) and every TDR-G result — the microscopic birth law included, whose counter `clean_star_components` counts every single-star component — used the domain stated here. The correction widens the declared event domain of the model to the rule the dynamics always applied; no result changes (`EV-CODE`; in a mixed-policy owner sample 3,773 of 17,466 single-star events were not pure stars, TDRG-NUM-TOKEN-LAW-CHECK).",
+        "statement_ranges": [
+          [
+            575,
+            577
+          ],
+          [
+            546,
+            557
+          ],
+          [
+            851,
+            857
+          ],
+          [
+            863,
+            863
+          ],
+          [
+            875,
+            875
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              575,
+              577
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-STAR] **Star blow-up**. A **valid centre** of a defect component is a node with at least three defect neighbours that are pairwise non-adjacent; under the narrow band every node of defect degree $\\ge3$ is one (TDRG-ALG-NARROW-BAND-CLASSES). A **single-star component** is a component with exactly one valid centre $A$: the pure stars $K_{1,m}$ ($m\\ge3$, $K_{1,3}$ the minimal case) and every other shape with one such node — trees with longer branches, and components containing a cycle. Blow-up: a new node $E$ is created at $\\theta_E = (\\theta_A + N/2) \\bmod N$ with $\\delta_E = \\delta_A$, and the centre inverts, $\\delta_A \\mapsto -\\delta_A \\bmod N$, both read from the CONV-TICK snapshot; every other node of the component is inert for that tick. **Superseded wording:** v2.12.14 and earlier stated the event on $K_{1,3}$ only. The pinned engines (`star_centers`, `classify_component`, `blow_up_star_with_snapshot`) and every TDR-G result — the microscopic birth law included, whose counter `clean_star_components` counts every single-star component — used the domain stated here. The correction widens the declared event domain of the model to the rule the dynamics always applied; no result changes (`EV-CODE`; in a mixed-policy owner sample 3,773 of 17,466 single-star events were not pure stars, TDRG-NUM-TOKEN-LAW-CHECK).\n\n> **[Local guard SG-10 applies]** Star blow-up births a node. \"Relational accounting preserved\" means the birth event is exact and accountable — it does not mean node count is conserved."
+          },
+          {
+            "range": [
+              546,
+              557
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-CONV-TICK] **Canonical step semantics (CONV-TICK).** Each simulation step executes in this order:\n1. Advance phases by current velocity tokens: $\\theta_i \\mapsto (\\theta_i + \\delta_i) \\bmod N$.\n2. Construct $E_{\\rm def}$ from the post-advance relational phases $\\Delta_{ij}$.\n3. Decompose $E_{\\rm def}$ into connected components.\n4. Classify each component, in this order: no edge (isolated node); single edge; single-star component (exactly one valid centre, TDRG-DEF-STAR); multistar (two or more valid centres); path; cycle. *(ties are outcomes of the path rule, not a class; under the narrow band no other class occurs, TDRG-ALG-NARROW-BAND-CLASSES.)*\n5. Apply the selected policy to the pre-update component classification.\n6. Apply all resulting swaps, cycles, bound-state decisions, and births synchronously.\n7. Record observables and motif-log counters from the declared pre/post convention.\n\nThis convention is named **CONV-TICK** and is `[ENG audit: PASS]` against `genesis_mode_b_mc.py` v18: advance → snapshot ($\\theta_{\\rm pre}, \\delta_{\\rm pre}$) → classify on snapshot → apply all events against snapshot; no same-tick re-advance; post-event tokens act at the next tick. The convention was previously declared but unnamed; naming it makes it citable as a foundational commitment (it is imported by `RTG_ONTOLOGICAL_FOUNDATIONS` v0.12, IMP-O08-14).\n\n`[DEF]` Unless explicitly stated otherwise, motif quantities using `M_pre` or component counts are pre-birth, pre-policy-application quantities for that step."
+          },
+          {
+            "range": [
+              851,
+              857
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-EVENT-INVENTORY] `[scope: the six policies of §6.3, either orientation rule]` **Token-changing events (E).** In one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under `trap` and the `bound_*` policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token $x$: centre $x\\mapsto-x$, newborn $x$. Snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick (several single-star components, or `all_centers`) are distinct nodes read from the snapshot. *Proof:* the DEFs of §6.3 under CONV-TICK. ∎ `[ENG]` conformance: the pinned engines write tokens in exactly three places — `apply_single_edge_swap`, `apply_path_cycle`, `blow_up_star_with_snapshot` — and the node cap ends a run before a step instead of suppressing a birth inside one (`EV-CODE`, `records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §3.1).\n\n`[ALG]` [RID: TDRG-ALG-NARROW-BAND-CLASSES] **Under the narrow band every component with an edge has a class.** If $k<N/6$, a node of defect degree $\\ge3$ is a valid centre (two adjacent neighbours would close a fully defective $K_3$, excluded by TDRG-THM-NARROW-BAND-EXCLUSION); a connected graph of maximum degree $\\le2$ is a path or a cycle, and $C_3$ is excluded. ∎ So the engine's residual classes (`triangle_forbidden_or_wideband`, `ambiguous_*`) are empty under the narrow band, and the precedence of CONV-TICK step 4 is a complete classification.\n\n`[ALG]` [RID: TDRG-ALG-TOKEN-CENSUS-LAW] **Signed token alphabet and census law.** Let $A_0$ be the set of initial tokens, $S_0=A_0\\cup(-A_0)$, and $c_t(y)$ the number of nodes with token $y$ at tick $t$. Under TDRG-ALG-EVENT-INVENTORY: (i) $\\delta_i(t)\\in S_0$ for every node and tick, so at most $|S_0|\\le2|A_0|$ distinct tokens ever occur; (ii) a tick whose births have centre snapshot tokens $x_1,\\dots,x_m$ changes the census by $c_{t+1}(y)-c_t(y)=\\#\\{a: y\\equiv-x_a\\}$, so $c_t$ is coordinatewise non-decreasing and $\\sum_y c_t(y)=M_t$; (iii) the set of signed classes present, $\\mathcal I(X_t)=\\{[\\delta_i]_\\pm\\}$ with $[x]_\\pm=\\{x,-x\\}$, is invariant at every tick, births included: $\\mathcal I(X_t)=\\{[a]_\\pm: a\\in A_0\\}$. *Proof.* (a) and (b) leave the multiset of tokens unchanged; in (c) the centre's $x$ becomes $-x$ and the newborn adds $x$, a net gain of one $-x$; distinct centres compose; (i) follows by induction because $S_0=-S_0$. (iii): by (ii) no token count decreases, so no class disappears, and a birth adds only $-x$, whose class $[x]_\\pm$ is already present at the centre. ∎ The object is the global multiset, not node identity: the centre's own token is not conserved. Item (iii) was pointed out by the ChatGPT co-owner change-focused review (PR #250).\n\n`[ALG]` [RID: TDRG-ALG-BIRTH-SPECTRUM-INJECTION] **Birth update of the advance spectrum.** Let $C_t$ be the token multiset before the tick and $D(C)$ the multiset of $|y-y'|_c$ over unordered pairs of $C$. With births at centre snapshot tokens $x_1,\\dots,x_m$: $C_{t+1}=C_t\\uplus\\{-x_1,\\dots,-x_m\\}$ and $$D(C_{t+1})=D(C_t)\\uplus\\{|x_a+y|_c: 1\\le a\\le m,\\ y\\in C_t\\}\\uplus\\{|x_a-x_b|_c: a<b\\},$$ which adds $mM_t+\\binom m2$ entries; the token sum changes by $-\\sum_a x_a \\pmod N$. *Proof:* census law (ii) and $|{-x_a}-y|_c=|x_a+y|_c$. ∎ This is an identity of unlabelled multisets, not a list of edges at the newborn: the centre's own differences change ($|x-y|_c\\to|x+y|_c$) and the identity holds only after the centre's and the newborn's contributions are combined. Applying the one-birth form $m$ times against the pre-tick multiset would miss the newborn–newborn pairs."
+          },
+          {
+            "range": [
+              863,
+              863
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-PARENT-CHILD-PHASE] `[scope: two-body kinematics under a token-persistence hypothesis]` **Free parent–child phase law and order classification.** If a star event at tick $t_0$ has centre $A$ with snapshot token $x$ and newborn $E$, and the next $j$ advances use $\\delta_A=-x$ and $\\delta_E=x$, then after the advance of tick $t_0+j$, $\\theta_E-\\theta_A\\equiv N/2+2jx \\pmod N$. *Proof:* the separation is $N/2$ at birth (TDRG-DEF-STAR) and each advance adds $2x$. ∎ Along the free orbit — the hypothesis holding for every $j\\ge0$ — the separation stays in $\\{N/2,0\\}$ for all $j$ iff $4x\\equiv0 \\pmod N$; already $j=1$ forces $2x\\in\\{0,N/2\\}$, so the same holds on any window with at least one advance, while a window with no advance imposes no condition. Equivalently $\\operatorname{ord}(2x)\\le2$: $\\operatorname{ord}(2x)=1$ iff $x\\in\\{0,N/2\\}$, and $\\operatorname{ord}(2x)=2$ iff $4\\mid N$ and $x\\in\\{N/4,3N/4\\}$; for $N\\equiv2 \\pmod 4$ no token has order 2. This is a kinematic identity, not a bond-persistence or growth mechanism: in a many-node universe further events usually break the hypothesis, and it has no bearing on TDRG-OPEN-LOCKING-FAIL or TDR-26."
+          },
+          {
+            "range": [
+              875,
+              875
+            ],
+            "text": "- `[ALG]` [import: RTG_ONTOLOGICAL_FOUNDATIONS_v0.12 §4.1 | RTG-OFN-ALG-STAR-TOKEN-SHIFT] **Common token shift and the star rule.** Under $B_c:\\delta_i\\mapsto\\delta_i+c$, antipodal swaps, path successor shifts and ties commute with $B_c$ (they permute tokens); star blow-up (TDRG-DEF-STAR) commutes with $B_c$ iff $2c\\equiv0 \\pmod N$, because the centre goes to $-\\delta_A-c$ instead of $-\\delta_A+c$. State: **statement accepted** (owner dispositions, 27 Oct 2026; checked as one-line algebra on TDRG-DEF-STAR and against the engine function `blow_up_star_with_snapshot`, `EV-CODE`). Use: SG-14 (the token shift lies outside $G_{\\rm cov}$). Custody transfer XFER-O08-01: **open**, a separate decision of both owners (the RID stays OFN's). OFN REQ-O09-05 is answered by TDRG-DEF-ORIENT (endpoint policy) and this entry. *(Also cited by TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED.)*"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1274,
+        "id": "TDRG-DEF-STAR",
+        "old_text": "TDRG-DEF-STAR DEF | valid centre = node with ≥3 pairwise non-adjacent defect neighbours (under the narrow band every node of defect degree ≥3, TDRG-ALG-NARROW-BAND-CLASSES); single-star component = exactly one valid centre A, any shape (pure stars K_{1,m}, m≥3, K_{1,3} minimal; trees with longer branches; components containing a cycle); blow-up: new node E, θ_E=θ_A+N/2, δ_E=δ_A; centre δ_A↦−δ_A, both read from the CONV-TICK snapshot; every other node of the component inert for that tick; node count not conserved | the K_{1,3}-only statement of the editions through v2.12.14 is superseded: the pinned engines and every TDR-G result used the domain stated here, no result changes (EV-CODE); the share of non-pure single-star events in the canonical scans is not measured | ≡ OFN IMP-O08-09 | < RTG-OFN-ALG-STAR-TOKEN-SHIFT (equivariant under common token shift c iff 2c≡0; statement accepted by TDR-G §7 at pin ofn-v0.12, custody transfer XFER-O08-01 open, a separate decision of both owners) @TDRG§6.3",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          96,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          233,
+          "D1.L4",
+          "CONSTRAINT_MENTION"
+        ],
+        [
+          1264,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1274,
+          "D5.L1",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1299,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1305,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 96,
+          "text": "O-DISC-STATE DEF(import, D5 owner) | X=(θ₁..θ_M, δ₁..δ_M)∈ℤ_N, θ_i↦θ_i+c gauge, d_ij=δ_i−δ_j (IMP-O08-02 <TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-REL-ADVANCE; OFN keeps its caveat on the owner phrase \"only Δ_ij are physical\": no token deletion); band 𝒟_k={Δ: dist_{C_N}(Δ,N/2)≤k}, even N (IMP-O08-03 <TDRG-DEF-BAND); star rule: new node at centre's antipodal shadow, copied token, centre token inverted (IMP-O08-09 <TDRG-DEF-STAR); advance → snapshot/classify → synchronous events (IMP-O08-14 <TDRG-DEF-CONV-TICK); successor-token path shift (IMP-O08-15 <TDRG-DEF-CONV-P3CYC); pinned tdrg-v2.12.14 with the owner §7 RID map, legacy names (CONV-*, LEM-*) as aliases; [conv: v18] and EV-NOT-RERUN kept @OFN<TDRG",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 233,
+          "text": "*OFN:rejections (live, scoped) | background spacetime primitive — excluded from starting ontology (charts/proto-geometry allowed) · external physical time — excluded (formal parameters allowed) · bare formal index as clock — unsupported without construction · isolated nodes with independent attributes — excluded (node storage allowed; effective token origin needs relational role) · absolute phase observable — no · primitive external force ontology — not RTG aim · unbridged smooth coupling inserted into TDR-G — not native · arbitrary path label / first-listed star centre as outcome selector — excluded · total additive token sum as a physical conserved quantity — exact conservation fails on the birth-capable model: Σδ changes by −δ_A (mod N) at a star event (TDRG-DEF-STAR) and is preserved by swap, path shift and ties; the common token shift is not a full-model gauge (TDR-G SG-14); nonconservation ≠ gauge dependence; TDR-G's \"gauge-like\"/\"gauge artifact\" labels were referred to TDR-G, which has withdrawn them (TDR-G SG-3 at this snapshot: not conserved at births, not a gauge quantity)",
+          "role": "CONSTRAINT_MENTION"
+        },
+        {
+          "line": 1264,
+          "text": "TDRG-DEF-CONV-TICK DEF·ENG PASS v18 (alias CONV-TICK) | (1) θ_i+=δ_i; (2) build E_def post-advance; (3) components; (4) classify each component in this order: isolated node, single edge, single-star (exactly one valid centre, TDRG-DEF-STAR), multistar (two or more valid centres), path, cycle — ties are outcomes of the path rule, not a class; the classification is complete under the narrow band (TDRG-ALG-NARROW-BAND-CLASSES); (5) policy on pre-update classification; (6) apply swaps/cycles/bound decisions/births synchronously against snapshot, no same-tick re-advance; (7) record observables (motif quantities pre-birth, pre-policy) | ≡ OFN IMP-O08-14 @TDRG",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1299,
+          "text": "TDRG-ALG-EVENT-INVENTORY ALG | sc: the six policies, either orientation rule | in one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under trap and the bound_* policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token x: centre x↦−x, newborn x; snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick are distinct nodes read from the snapshot | ENG conformance (EV-CODE): the pinned engines write tokens in exactly three places; the node cap ends a run before a step instead of suppressing a birth inside one | proposed by AZ, verified and owned by TDR-G | <TDRG-DEF-CONV-TICK, TDRG-DEF-STAR @TDRG§6.13",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1305,
+          "text": "TDRG-ALG-PARENT-CHILD-PHASE ALG | sc: two-body kinematics under a token-persistence hypothesis | star event at tick t₀, centre A with snapshot token x, newborn E; if the next j advances use δ_A=−x and δ_E=x, then θ_E−θ_A≡N/2+2jx (mod N); along the free orbit the separation stays in {N/2,0} for all j iff 4x≡0 (mod N), equivalently ord(2x)≤2: ord 1 iff x∈{0,N/2}, ord 2 iff 4|N and x∈{N/4,3N/4}; for N≡2 (mod 4) no token has order 2 | ¬ bond-persistence or growth mechanism (in a many-node universe further events usually break the hypothesis); no bearing on TDRG-OPEN-LOCKING-FAIL / TDR-26 | proposed by AZ, owned by TDR-G | <TDRG-DEF-STAR | context for: AZ-NUM-TOKRES-S1, AZ-NUM-TOKRES-S2 (names the arithmetic condition of AZ's interventions; not shown to be the mechanism of its effect; AZ's numbers are not part of this result) @TDRG§6.13",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-MULTISTAR",
+      "home": 1275,
+      "layer": "D5.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_SIX_POLICY_FORKS",
+      "scope": "`[DEF]` [RID: TDRG-DEF-MULTISTAR] **Multistar** (two or more valid centres, any shape): a component with several equally valid blow-up centres. Policy fork required (table below): `trap` and the `bound_*` policies leave it inert; `largest_center` fires one centre (TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK); `all_centers` fires every centre, each against the snapshot.",
+      "repair": "Two or more valid centres in any component shape; selected policy governs. trap ambiguous/no birth; bound_multistar multistar inert/path tie ambiguous; bound_path_tie and bound_symmetric both inert for multistar and balanced path tie; largest_center fires one; all_centers fires every distinct centre using common snapshot, not iterative reclassification. For latter two path-tie treatment as configured. Dynamic equivalence of trap/bound_* state evolution conditional on no births or transfer in those components; bookkeeping/run-status/termination may differ. Equal-degree largest_center node-ID tie-break recorded noncovariant exception (separate ALG key); all_centers covariance only reported fixture scope, not global theorem. Preserve multiple component births and source-reported historical policy outcomes, not unique physical interaction axiom or new comparison campaign.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-07",
+        "A-TDRG-08",
+        "A-TDRG-12",
+        "A-TDRG-18",
+        "A-TDRG-22",
+        "A-TDRG-23"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported historical engineering and numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 579,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-MULTISTAR] **Multistar** (two or more valid centres, any shape): a component with several equally valid blow-up centres. Policy fork required (table below): `trap` and the `bound_*` policies leave it inert; `largest_center` fires one centre (TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK); `all_centers` fires every centre, each against the snapshot.",
+        "statement_ranges": [
+          [
+            579,
+            592
+          ],
+          [
+            650,
+            650
+          ],
+          [
+            851,
+            853
+          ],
+          [
+            461,
+            462
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              579,
+              592
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-MULTISTAR] **Multistar** (two or more valid centres, any shape): a component with several equally valid blow-up centres. Policy fork required (table below): `trap` and the `bound_*` policies leave it inert; `largest_center` fires one centre (TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK); `all_centers` fires every centre, each against the snapshot.\n\n| Policy | Multistar treatment | Path tie ($S=0$, $2E\\equiv0$) | Character |\n|---|---|---|---|\n| `trap` | ambiguous (no birth) | ambiguous | strict unresolved |\n| `bound_multistar` | inert bound state | ambiguous | semantic crystallization |\n| `bound_path_tie` | inert bound state | inert | clean crystallization |\n| `bound_symmetric` | inert bound state | inert | canonical clean crystallization |\n| `largest_center` | one center fires | as configured | continuous inflation |\n| `all_centers` | all centers fire | as configured | avalanche inflation |\n\n`[ALG]` **Dynamic equivalence.** On state evolution, `trap`, `bound_multistar`, and `bound_path_tie` are dynamically equivalent whenever multistars/path-ties generate no births and no momentum transfer. They may differ in bookkeeping, ambiguity counters, and run-status semantics.\n\n`[DEF]` [RID: TDRG-DEF-CANONICAL-BRANCH] **Canonical clean branch:** `bound_symmetric` = multistar bound states + balanced path-tie bound states."
+          },
+          {
+            "range": [
+              650,
+              650
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK] `[scope: engine function choose_largest_center, pinned v17/v18 engines]` **`largest_center` breaks equal-degree ties by node ID.** The centre that fires is the first under the key $(-\\deg,\\ \\text{node id})$, so when two or more valid centres have the same degree the choice depends on node labels and the branch is not relabelling-covariant there (SG-14). Fixture: $K_{2,3}$ at $N=24$, $k=1$, centres of equal degree 3 with tokens 1 and 2 — exchanging the two centre labels changes which centre fires under `largest_center`, while `all_centers` and `bound_symmetric` are equivariant (`evidence/tdrg/disposition/multistar_fixture.py`, output `fe3928a4…`). The `largest_center` results of §§6.6–6.7 and §1 are kept with this scope note, not rerun (`EV-NOT-RERUN`); the canonical branch is unaffected (`bound_symmetric` binds multistars)."
+          },
+          {
+            "range": [
+              851,
+              853
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-EVENT-INVENTORY] `[scope: the six policies of §6.3, either orientation rule]` **Token-changing events (E).** In one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under `trap` and the `bound_*` policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token $x$: centre $x\\mapsto-x$, newborn $x$. Snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick (several single-star components, or `all_centers`) are distinct nodes read from the snapshot. *Proof:* the DEFs of §6.3 under CONV-TICK. ∎ `[ENG]` conformance: the pinned engines write tokens in exactly three places — `apply_single_edge_swap`, `apply_path_cycle`, `blow_up_star_with_snapshot` — and the node cap ends a run before a step instead of suppressing a birth inside one (`EV-CODE`, `records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §3.1).\n\n`[ALG]` [RID: TDRG-ALG-NARROW-BAND-CLASSES] **Under the narrow band every component with an edge has a class.** If $k<N/6$, a node of defect degree $\\ge3$ is a valid centre (two adjacent neighbours would close a fully defective $K_3$, excluded by TDRG-THM-NARROW-BAND-EXCLUSION); a connected graph of maximum degree $\\le2$ is a path or a cycle, and $C_3$ is excluded. ∎ So the engine's residual classes (`triangle_forbidden_or_wideband`, `ambiguous_*`) are empty under the narrow band, and the precedence of CONV-TICK step 4 is a complete classification."
+          },
+          {
+            "range": [
+              461,
+              462
+            ],
+            "text": "**[SG-14]** **Relabelling covariance.** On the canonical branch `bound_symmetric` — and on any other policy branch only once its covariance is separately established — the TDR-G step must commute with $G_{\\rm cov}=\\mathrm{Sym}(V)\\times\\mathbb{Z}_N^{\\rm phase}$: every permutation of node labels (path-listing reversal included) together with the global phase shift $\\theta_i\\mapsto\\theta_i+c$ (SG-2). Equality of the two sides is understood **modulo a relabelling of freshly born nodes**: a newborn node has no prior label, so the outputs are compared after a one-to-one matching of the newborn nodes (as a multiset of $(\\theta,\\delta)$), as the checks of §6.12 do. Tie conditions are declared on $G_{\\rm cov}$-invariant data only; a rule that consults node IDs, listing order or creation order is an implementation presentation, not a law (Appendix B). **Not in $G_{\\rm cov}$:** (i) the common token shift $\\delta_i\\mapsto\\delta_i+c$ — it commutes with swaps, path successor shifts and ties and is broken by star blow-up unless $2c\\equiv0$ (imported OFN statement, §7); it is a symmetry of the birth-free sector only, not a gauge; (ii) the mirror $(\\theta,\\delta)\\mapsto(-\\theta,-\\delta)$ — the step is not mirror-equivariant at $P_3$ events (TDRG-ALG-MIRROR-NOT-STEP-SYMMETRY, §6.12). **Branch scope and evidence:** for `bound_symmetric` the finite checks of §6.12 (TDRG-NUM-ORIENT-EQUIVARIANCE-N24) support SG-14 on their tested scope; they are not a theorem for all $N$ or all policies. `trap`, `bound_multistar` and `bound_path_tie` differ from `bound_symmetric` only in bookkeeping on ties and multistars (§6.3, dynamic equivalence). In `largest_center` the choice between equal-degree multistar centres is by node ID (TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK, §6.6), so that branch does not satisfy SG-14 — a recorded non-covariance of a non-canonical branch, to be resolved with TDR-19. `all_centers` is equivariant modulo the relabelling of newborn nodes on the tested fixture (§6.6).  \nViolation: an event rule or tie-break that depends on node labels; reading the common token shift or the mirror as a gauge; citing SG-14 for a policy branch whose covariance has not been established."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1275,
+        "id": "TDRG-DEF-MULTISTAR",
+        "old_text": "TDRG-DEF-MULTISTAR DEF (with TDRG-DEF-CANONICAL-BRANCH) | two or more valid centres, any shape ⇒ policy fork: trap (ambiguous, no birth) · bound_multistar (inert; path tie ambiguous) · bound_path_tie (both inert) · bound_symmetric (canonical clean branch = multistar + balanced path-tie bound; the tie includes S=0 ∧ E≡N/2) · largest_center (one fires) · all_centers (all fire) @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1275,
+          "D5.L1",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-CANONICAL-BRANCH",
+      "home": 1275,
+      "layer": "D5.L1",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "DEF",
+      "action": "ADD_EXACT_CANONICAL_POLICY_KEY",
+      "scope": "`[DEF]` [RID: TDRG-DEF-CANONICAL-BRANCH] **Canonical clean branch:** `bound_symmetric` = multistar bound states + balanced path-tie bound states.",
+      "repair": "B6 distinct exact DEF key: bound_symmetric binds multistars and balanced path ties, including S=0,E=N/2 under current orientation. Canonical clean branch is declared policy, not derived unique law or proof of physical crystallization. Retain branch-scoped SG-14 group, newborn matching and finite covariance evidence; no blanket all-N/all-policy covariance, common-token or mirror gauge. Historical v18 results under named policy remain scoped to old orientation and declared run/pool/cap semantics, not rerun under adopted tie completion. Dynamic equivalence of inert-event branches does not merge their bookkeeping or evidence identities; TDR-19 stays OPEN.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-07",
+        "A-TDRG-12",
+        "A-TDRG-15",
+        "A-TDRG-16",
+        "A-TDRG-19",
+        "A-TDRG-22",
+        "A-TDRG-24"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported historical engineering and numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 592,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-CANONICAL-BRANCH] **Canonical clean branch:** `bound_symmetric` = multistar bound states + balanced path-tie bound states.",
+        "statement_ranges": [
+          [
+            592,
+            592
+          ],
+          [
+            581,
+            590
+          ],
+          [
+            461,
+            462
+          ],
+          [
+            569,
+            569
+          ],
+          [
+            803,
+            803
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              592,
+              592
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-CANONICAL-BRANCH] **Canonical clean branch:** `bound_symmetric` = multistar bound states + balanced path-tie bound states."
+          },
+          {
+            "range": [
+              581,
+              590
+            ],
+            "text": "| Policy | Multistar treatment | Path tie ($S=0$, $2E\\equiv0$) | Character |\n|---|---|---|---|\n| `trap` | ambiguous (no birth) | ambiguous | strict unresolved |\n| `bound_multistar` | inert bound state | ambiguous | semantic crystallization |\n| `bound_path_tie` | inert bound state | inert | clean crystallization |\n| `bound_symmetric` | inert bound state | inert | canonical clean crystallization |\n| `largest_center` | one center fires | as configured | continuous inflation |\n| `all_centers` | all centers fire | as configured | avalanche inflation |\n\n`[ALG]` **Dynamic equivalence.** On state evolution, `trap`, `bound_multistar`, and `bound_path_tie` are dynamically equivalent whenever multistars/path-ties generate no births and no momentum transfer. They may differ in bookkeeping, ambiguity counters, and run-status semantics."
+          },
+          {
+            "range": [
+              461,
+              462
+            ],
+            "text": "**[SG-14]** **Relabelling covariance.** On the canonical branch `bound_symmetric` — and on any other policy branch only once its covariance is separately established — the TDR-G step must commute with $G_{\\rm cov}=\\mathrm{Sym}(V)\\times\\mathbb{Z}_N^{\\rm phase}$: every permutation of node labels (path-listing reversal included) together with the global phase shift $\\theta_i\\mapsto\\theta_i+c$ (SG-2). Equality of the two sides is understood **modulo a relabelling of freshly born nodes**: a newborn node has no prior label, so the outputs are compared after a one-to-one matching of the newborn nodes (as a multiset of $(\\theta,\\delta)$), as the checks of §6.12 do. Tie conditions are declared on $G_{\\rm cov}$-invariant data only; a rule that consults node IDs, listing order or creation order is an implementation presentation, not a law (Appendix B). **Not in $G_{\\rm cov}$:** (i) the common token shift $\\delta_i\\mapsto\\delta_i+c$ — it commutes with swaps, path successor shifts and ties and is broken by star blow-up unless $2c\\equiv0$ (imported OFN statement, §7); it is a symmetry of the birth-free sector only, not a gauge; (ii) the mirror $(\\theta,\\delta)\\mapsto(-\\theta,-\\delta)$ — the step is not mirror-equivariant at $P_3$ events (TDRG-ALG-MIRROR-NOT-STEP-SYMMETRY, §6.12). **Branch scope and evidence:** for `bound_symmetric` the finite checks of §6.12 (TDRG-NUM-ORIENT-EQUIVARIANCE-N24) support SG-14 on their tested scope; they are not a theorem for all $N$ or all policies. `trap`, `bound_multistar` and `bound_path_tie` differ from `bound_symmetric` only in bookkeeping on ties and multistars (§6.3, dynamic equivalence). In `largest_center` the choice between equal-degree multistar centres is by node ID (TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK, §6.6), so that branch does not satisfy SG-14 — a recorded non-covariance of a non-canonical branch, to be resolved with TDR-19. `all_centers` is equivariant modulo the relabelling of newborn nodes on the tested fixture (§6.6).  \nViolation: an event rule or tie-break that depends on node labels; reading the common token shift or the mirror as a gauge; citing SG-14 for a policy branch whose covariance has not been established."
+          },
+          {
+            "range": [
+              569,
+              569
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-ORIENT] **Path orientation rule.** For a path $P_n$ ($n \\geq 3$) listed as $[v_1,\\ldots,v_n]$: $S = \\sum_i \\operatorname{signed\\_defect\\_error}(\\theta_{v_i}, \\theta_{v_{i+1}}, N)$. Orient forward if $S > 0$, reversed if $S < 0$. If $S = 0$, let $E = \\operatorname{signed\\_centered}(\\delta_{v_n} - \\delta_{v_1}, N)$: forward if $0<E<N/2$, reversed if $-N/2<E<0$. If $S=0$ and $2E\\equiv0 \\pmod N$ — that is, $E\\in\\{0,\\,N/2\\}$ — **balanced path-tie**: no orientation can be read from the declared invariants (TDRG-ALG-ORIENT-NOGO below; SG-14). The policies treat the tie as before (`bound_path_tie`, `bound_symmetric`: inert bound state; `trap`, `bound_multistar`: ambiguous). Reference implementation: `evidence/tdrg/scripts/tdrg_orient_v2_12_14.py` (drop-in `orient_path`). **Superseded completion:** v2.12.13 stated the tie only for $S=E=0$; at $S=0\\wedge E\\equiv N/2$ the pinned engine (the v17 engine `genesis_mode_b_mc.py` and v18 share one `orient_path`) oriented \"forward\" relative to the node-ID listing of `raw_ordered_path` — a label-dependent completion (Appendix B). Every motif-log and BIND3 result of this document was computed under that completion and is kept with `[conv: v18 path orientation]`, not rerun (`EV-NOT-RERUN`; three-node census bound in §6.12)."
+          },
+          {
+            "range": [
+              803,
+              803
+            ],
+            "text": "> **[SG-11, SG-12, SG-13 apply.]** All results in this section are scoped to the three-node, no-birth universe under `bound_symmetric` with canonical v18 conventions (CONV-TICK, CONV-P3CYC) unless stated otherwise. The enumerations and suites were run with the v18 path orientation (label-dependent at $S=0\\wedge E\\equiv N/2$; replaced by TDRG-DEF-ORIENT): their numbers carry `[conv: v18 path orientation]` and are not rerun (`EV-NOT-RERUN`; census bound in the orientation-covariance block at the end of this section). LEM-SPECCONS is unaffected (ties act as identity)."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1275,
+        "id": "TDRG-DEF-CANONICAL-BRANCH",
+        "old_text": "TDRG-DEF-MULTISTAR DEF (with TDRG-DEF-CANONICAL-BRANCH) | two or more valid centres, any shape ⇒ policy fork: trap (ambiguous, no birth) · bound_multistar (inert; path tie ambiguous) · bound_path_tie (both inert) · bound_symmetric (canonical clean branch = multistar + balanced path-tie bound; the tie includes S=0 ∧ E≡N/2) · largest_center (one fires) · all_centers (all fire) @TDRG",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct exact keyed definition subhome at existing owner context; not a new identity or duplicated scientific object."
+      },
+      "prior_candidates": [
+        [
+          1275,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": "| TDRG-DEF-CANONICAL-BRANCH | 592 | 1275 (D5.L1) | SUBHOME | D5.L1 L1275 | bound_symmetric = multistar bound + balanced path-tie bound; preserve orientation tie S=0,E∈{0,N/2}, canonical clean branch as chosen policy, not unique physical law; old v18 orientation evidence separate. |",
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_TDRG_ids": [
+    {
+      "id": "TDRG-OPEN-INTERACTION-ONSET",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIRTH-INVARIANT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-MULTISTAR-AXIOM",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-FIXED-N-ASYMP",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-CRYSTALLIZATION",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-STEADY-STATE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-NSCALING",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-N480-NONMONO",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIRTH-LOWER-BOUND",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-STRUCT-SLOT-PROJECTION",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-TOPO-FILTER",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-CHI-SCALING",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-THERMO-SUPPRESS",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-FINITESIZE-AUDIT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-TAIL-LAW",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-LOCKING-FAIL",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-PARITY",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-MEMORY",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-REGEN",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-NKSCAN",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-SPECCONS-STAR",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-THM-HOLONOMY",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-THM-NARROW-BAND-EXCLUSION",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-THM-RECURRENCE",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-ORIENT-NOGO",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-THM-REACHABILITY-K0",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-LEM-REACH",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-LEM-NOANNIHIL",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-LEM-RETRIG",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-LEM-SPECCONS",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-BIND3-CYCLE-N24K1",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-BIND3-PARITY",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-BIND3-SPECTRAL-GATE",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-BIND3-MEMORY-PARITY",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-BIND3-XFER",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-BIND3-REGEN",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-ORIENT-ANTIPODAL-FIXTURE",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-ORIENT-EQUIVARIANCE-N24",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-MIRROR-NOT-STEP-SYMMETRY",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-EVENT-INVENTORY",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-NARROW-BAND-CLASSES",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-TOKEN-CENSUS-LAW",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-BIRTH-SPECTRUM-INJECTION",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-SPECCONS-N",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-PARENT-CHILD-PHASE",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-TOKEN-LAW-CHECK",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-EXPORT-POLICY-PHASE",
+      "kind": "EXPORT_CONTRACT_ID"
+    },
+    {
+      "id": "TDRG-EXPORT-DISCRETE-TRIAD",
+      "kind": "EXPORT_CONTRACT_ID"
+    },
+    {
+      "id": "TDRG-ART-GENESIS-MC",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-GENESIS-MC-V18",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V6",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V4",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V17-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V16-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-KINEMATIC-CERTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SPECCONS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-N24K1",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-SUITE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SESSION-SCRIPTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-V2-12-14",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-COVARIANCE-CHECKS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-TOKEN-LAW-CHECKS",
+      "kind": "ARTIFACT_ID"
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 1267,
+      "old_text": "TDRG-DEF-ORIENT DEF (alias TDRG-ORIENT) | P_n listed [v₁..v_n]: S=Σ signed_defect_error(θ_{v_i},θ_{v_{i+1}},N) (TDRG-DEF-SIGNED-DEFECT-ERROR; reversal-odd on defect edges since |·|≤k<N/6); S>0 forward, S<0 reversed; S=0 ⇒ E=signed_centered(δ_{v_n}−δ_{v_1},N) (TDRG-DEF-SIGNED-CENTERED, representative in (−N/2,N/2] — the half-open choice makes signed_centered(±N/2)=+N/2): 0<E<N/2 forward, −N/2<E<0 reversed; S=0 ∧ 2E≡0 (E∈{0,N/2}) ⇒ balanced path-tie (no orientation from the declared invariants; policies treat it as before: bound_path_tie/bound_symmetric inert, trap/bound_multistar ambiguous) | superseded completion: v2.12.13 declared the tie only at S=E=0, and at S=0 ∧ E≡N/2 the v17/v18 engine oriented \"forward\" relative to the node-ID listing (raw_ordered_path) — the arbitrary-label fallback Appendix B rejects; every motif-log and BIND3 result stems from it and is kept [conv: v18 path orientation] EV-NOT-RERUN | reference implementation evidence/tdrg/scripts/tdrg_orient_v2_12_14.py (TDRG-ART-ORIENT-V2-12-14) | >NUMGEN DISC-1/DISC-2 (re-annotation NUMGEN's), OFN REQ-O09-05 (answered), AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 (engine convention of their scopes) @TDRG§6.3",
+      "action": "DISTINCT_SIGNED_REPRESENTATIVE_ERROR_AND_ORIENT_KEYS",
+      "reason": "Keep half-open endpoints, defect-edge oddness and adopted balanced tie separate, preserve historical v18 orientation and finite evidence."
+    },
+    {
+      "line": 1273,
+      "old_text": "TDRG-DEF-CYCLE-BOUND DEF | all C_n, n≥4: inert bound vortices (no birth, no momentum transfer) @TDRG",
+      "action": "RETAIN_CLASSIFIED_CYCLE_EVENT_INERTNESS",
+      "reason": "All classified cycle components C_n, n≥4, are inert at event stage (no birth or token/momentum transfer). This is not frozen phases, stationary absolute state or a theorem for every graph containing a cycle: single-star/multistar classification precedes cycle classification, and current-token advance still occurs. Narrow-band exclusion of C3 belongs to separate registered result. No assertion of persistence after next phase advance or global conservation across simultaneous events in other components."
+    },
+    {
+      "line": 1274,
+      "old_text": "TDRG-DEF-STAR DEF | valid centre = node with ≥3 pairwise non-adjacent defect neighbours (under the narrow band every node of defect degree ≥3, TDRG-ALG-NARROW-BAND-CLASSES); single-star component = exactly one valid centre A, any shape (pure stars K_{1,m}, m≥3, K_{1,3} minimal; trees with longer branches; components containing a cycle); blow-up: new node E, θ_E=θ_A+N/2, δ_E=δ_A; centre δ_A↦−δ_A, both read from the CONV-TICK snapshot; every other node of the component inert for that tick; node count not conserved | the K_{1,3}-only statement of the editions through v2.12.14 is superseded: the pinned engines and every TDR-G result used the domain stated here, no result changes (EV-CODE); the share of non-pure single-star events in the canonical scans is not measured | ≡ OFN IMP-O08-09 | < RTG-OFN-ALG-STAR-TOKEN-SHIFT (equivariant under common token shift c iff 2c≡0; statement accepted by TDR-G §7 at pin ofn-v0.12, custody transfer XFER-O08-01 open, a separate decision of both owners) @TDRG§6.3",
+      "action": "RETAIN_GENERAL_SINGLE_STAR_AND_SAMPLE_SCOPE",
+      "reason": "Valid centre has ≥3 pairwise non-adjacent defect neighbours; under narrow band degree≥3 suffices. Single-star means exactly one valid centre in the classified component, including pure K1,m, longer branches and cycle-containing shapes. From post-advance CONV-TICK snapshot: θ_E=(θ_A+N/2) mod N, δ_E=x=δ_A(snapshot), centre δ_A→−x mod N; other nodes' tokens unchanged for this event. One birth per single-star component, not necessarily one per tick; node count grows. Centre token inversion may be trivial at self-antipodal tokens but birth remains structural. Superseded K1,3-only wording through v2.12.14 distinct from historical engine domain; source-reported mixed-policy sample 3773/17466 nonpure single-star events, not canonical-scan fraction. Retain prior A-TDRG-08 and historical EV-CODE, no rerun. OFN IMP-O08-09 and accepted OFN-owned STAR-TOKEN-SHIFT at ofn-v0.12: fixed-component map commutes with common shift iff 2c≡0, not automatic full-tick symmetry without unchanged component selection; XFER-O08-01 OPEN. Parent-child law requires subsequent token persistence; relevant order is ord(2x), not ord(x); retain A-TDRG-11 referral, not new adoption. No physical growth mechanism or continuous bridge inferred."
+    },
+    {
+      "line": 1275,
+      "old_text": "TDRG-DEF-MULTISTAR DEF (with TDRG-DEF-CANONICAL-BRANCH) | two or more valid centres, any shape ⇒ policy fork: trap (ambiguous, no birth) · bound_multistar (inert; path tie ambiguous) · bound_path_tie (both inert) · bound_symmetric (canonical clean branch = multistar + balanced path-tie bound; the tie includes S=0 ∧ E≡N/2) · largest_center (one fires) · all_centers (all fire) @TDRG",
+      "action": "DISTINCT_MULTISTAR_AND_CANONICAL_BRANCH_KEYS",
+      "reason": "Six-policy fork distinct from declared canonical clean branch; conditional dynamic equivalence and provenance preserved."
+    }
+  ],
+  "assertions": [
+    "Eight exact pinned input blobs",
+    "Seven exact remaining definition declarations",
+    "Exact union of seventeen registered definitions",
+    "Remaining 27+21+2+14 disjoint identities",
+    "Seven exact Atlas owner-context locators",
+    "Three B6 subhomes and four existing heads",
+    "Global previous counts and nonapplication",
+    "Half-open representative, reversal and tie guards",
+    "Historical orientation, finite checks, missing IC script and covariance guards",
+    "Cycle and generalized single-star contract, sample scope",
+    "Six-policy fork and conditional equivalence",
+    "OFN custody, cap, parent-child referral and B8b scope",
+    "All cited D5 finding keys present"
+  ],
+  "limitations": [
+    "No scientific proof, native checker, evidence authentication, applied coverage or independent review.",
+    "Historical owner-reported engine, fixtures and covariance results retain scope. No historical v18 numerical relabelling, new sensitivity campaign, G-rule adoption or cross-branch bridge. All A-TDRG-01–24 retained; G4 actual uses and G5 evidence separate.",
+    "Original 354 findings and 725 identities unchanged; prior UVM and GEN evidence discrepancies remain. G3-B OPEN_PARTIAL, G8 NOT READY."
+  ]
+}
