@@ -1,0 +1,1744 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.5a",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN04",
+  "claim": "00116",
+  "parent": "4c6da8334d58b8c18512b702c2ddccb132e3228b",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "OFN": {
+      "tag": "ofn-v0.13",
+      "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+      "commit": "3f266eb4337c10d6e88a0ea90527dbe732922319",
+      "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+      "bytes": 212367,
+      "lines_LF": 1613,
+      "manifest_sha256": "4a2d266bf89cd2130e901b7543bacbaf7fa3e844c60e355a2e3c23ef4f075a49",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_governance.json",
+    "git_blob": "737684f4552d6cce1abd34ad9f0bbda6dac88b4d"
+  },
+  "D1": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D1_20261203.md",
+    "git_blob": "3f089280811944d601b8b415da54d3cc3ca82798"
+  },
+  "B6": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_CLAIM_HOME_20261204.md",
+    "git_blob": "71dd7073e60ed34a5bc7f43de703d3789cacdfa8"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_ofn_local_routing_20261207.json",
+    "git_blob": "2cc7c5ac372ef7faa6e93216b84db368554f3778"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_rrf_homes_20261208.json",
+    "git_blob": "57e6dfb9d09cac5a607a2864dd156a1a669d1fee"
+  },
+  "scope": {
+    "selected_prior_identities": 23,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 68,
+    "cumulative_B9_dispositions": 91,
+    "remaining_prior_identity_rows": 634,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 23,
+    "existing_head_candidates": 21,
+    "insertion_contexts": 2,
+    "proposed_exclusions": 0,
+    "OFN_remaining_lifecycle_rows": 21
+  },
+  "records": [
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-FEEDBACK",
+      "ranges": [
+        [
+          42,
+          42
+        ]
+      ],
+      "home": 125,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "O0–O3 commitments constrain candidate models; scoped O4/O5 outcomes may require revision. A route failure constrains the conjunction of commitment, assumptions and target identification.",
+      "repair": "Retain justified attribution requirement for revising a commitment; no proof of falsity merely from a failed derivation.",
+      "findings": [
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 42,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-FEEDBACK] **Feedback rule.** O0–O3 commitments constrain candidate models; correctly scoped O4/O5 results can in turn require their revision. A failure under a named derivation route first constrains the conjunction of the commitment, route assumptions and target-model identification. Rejecting the commitment itself requires a justified attribution of failure, not merely failure of one route to recover the already-selected model.",
+        "statement_ranges": [
+          [
+            42,
+            42
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 125,
+        "id": "RTG-OFN-DEF-FEEDBACK",
+        "old_text": "RTG-OFN-DEF-FEEDBACK DEF | O0–O3 constrain models; scoped O4/O5 results can force revision; a named-route failure first constrains (commitment ∧ route assumptions ∧ target identification); rejecting a commitment needs justified attribution; no silent ontology drift; a guard against an inference ≠ proof its conclusion false @OFN§0.2",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          125,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-RELATIONAL-CONTENT",
+      "ranges": [
+        [
+          110,
+          110
+        ]
+      ],
+      "home": 126,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Physical content relational; isolated node has no independently specified physical state. No unique graph, generator or numerical coordinate selected.",
+      "repair": "Preserve one OFN foundational commitment; NUMGEN and Legacy references are not additional homes or independently certified consequences. Actual dated use at G4.",
+      "findings": [
+        "A-OFN-11",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 110,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-RELATIONAL-CONTENT] **Physical content is relational.** An isolated node has no independently specified physical state in RTG. The programme begins with distinctions and relations; node-like carriers are meaningful through that relational structure. This commitment does not select a unique graph, generator or numerical coordinate.",
+        "statement_ranges": [
+          [
+            110,
+            110
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 126,
+        "id": "RTG-OFN-DEF-RELATIONAL-CONTENT",
+        "old_text": "RTG-OFN-DEF-RELATIONAL-CONTENT DEF | isolated node has no independent physical state; content relational | ¬ unique graph/generator/coordinate | >D6 IMP-L07-01 @OFN§1.1",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          126,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          480,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1402,
+          "DOMAIN_HEADER",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          1407,
+          "D6.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 480,
+          "domain": "D2.L2",
+          "text": "*NUMGEN:imp-OFN DEF(import) | relational primacy; global phase is gauge (absolute phase only; phase differences not a complete state, SG-OFN-STATE); no pre-given physical time (indices bookkeeping; event rule OPEN-OFN-7) | <RTG-OFN-DEF-RELATIONAL-CONTENT, RTG-OFN-DEF-PHASE-GAUGE, RTG-OFN-DEF-BACKGROUND-TIME | ¬ \"only relational phase differences physical\", ¬ \"event sequence constitutes time\" | @NUMGEN§1.1",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1402,
+          "domain": "DOMAIN_HEADER",
+          "text": "global qualifiers: Legacy = NOT current physical RTG; every PREL physical-unit result lives in the canonical pre-Legacy effective model (OPEN-P0 / SG-PROG-2 ceiling); nodes are bookkeeping for relational differences (<RTG-OFN-DEF-RELATIONAL-CONTENT); Legacy aliases: [LEGACY]≡HEUR[legacy provenance] · [NUM legacy] · [ENG legacy] · [BRIDGE-candidate]≡HYP[revalidation required] · [INVALID legacy]≡FAIL · [ONTO legacy]≡HYP[design hypothesis] · [MATH]≡THM[standard maths] · [NUM (strong) legacy-report] = historical report, no rerun; PREL uses ONTO for design/philosophy",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "INDEX_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1407,
+          "domain": "D6.L1",
+          "text": "HIST-CARRIER ONTO | node N_i: Legacy (ω_i,φ_i,A_i), PREL (ω_i,φ_i,s_i) (s spin) — bookkeeping carriers for Δω_ij, Δφ_ij; PREL old narrative: sub-quark constituents | <RTG-OFN-DEF-RELATIONAL-CONTENT (IMP-L07-01) | SG-PL-1 node not ontological primitive @LEGACY§12,PREL",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-PHASE-GAUGE",
+      "ranges": [
+        [
+          112,
+          112
+        ]
+      ],
+      "home": 127,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Common node-phase shift is gauge in declared phase models; advances/tokens required by state remain.",
+      "repair": "Separate phase gauge from token shift and fixed-star residual covariance, and avoid asserting the latter is a physical gauge. Preserve continuous/discrete typing.",
+      "findings": [
+        "A-OFN-07",
+        "A-OFN-08",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 112,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-PHASE-GAUGE] **Global phase is gauge.** A common shift of all node phases leaves physical content unchanged in the declared phase models. The statement concerns absolute phase, not every state variable: advances/tokens and other variables needed by the model cannot be discarded merely because phase differences are gauge-invariant. The discrete and continuous state contracts are separated in §4.1.",
+        "statement_ranges": [
+          [
+            112,
+            112
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 127,
+        "id": "RTG-OFN-DEF-PHASE-GAUGE",
+        "old_text": "RTG-OFN-DEF-PHASE-GAUGE DEF | common shift of all node phases is gauge in declared phase models | ¬ deletes tokens/advances; ¬ common-token-shift gauge @OFN§1.1",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          127,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          480,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 480,
+          "domain": "D2.L2",
+          "text": "*NUMGEN:imp-OFN DEF(import) | relational primacy; global phase is gauge (absolute phase only; phase differences not a complete state, SG-OFN-STATE); no pre-given physical time (indices bookkeeping; event rule OPEN-OFN-7) | <RTG-OFN-DEF-RELATIONAL-CONTENT, RTG-OFN-DEF-PHASE-GAUGE, RTG-OFN-DEF-BACKGROUND-TIME | ¬ \"only relational phase differences physical\", ¬ \"event sequence constitutes time\" | @NUMGEN§1.1",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-BACKGROUND-TIME",
+      "ranges": [
+        [
+          116,
+          116
+        ]
+      ],
+      "home": 128,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "No primitive physical spacetime background; mathematical charts, order, graph distance and indices permitted. Physical interpretation needs construction.",
+      "repair": "Retain event/duration calibration OPEN; distinguish mathematical metric and update index from physical spacetime; NUMGEN reference not an additional claim home.",
+      "findings": [
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 116,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-BACKGROUND-TIME] **No pre-given physical spacetime.** Physical time, spatial distance and a spacetime metric are not independent primitive backgrounds. Mathematical charts, cyclic order, graph distance and update indices used to specify a model are permitted, but their interpretation as physical time or geometry requires a separate construction. Relational events are candidate time-bearing structure; the event rule and duration calibration remain open.",
+        "statement_ranges": [
+          [
+            116,
+            116
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 128,
+        "id": "RTG-OFN-DEF-BACKGROUND-TIME",
+        "old_text": "RTG-OFN-DEF-BACKGROUND-TIME DEF | no pre-given physical time, distance, metric; charts/cyclic order/graph distance/update indices allowed as mathematics; physical-time reading needs construction @OFN§1.2",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          128,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          480,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 480,
+          "domain": "D2.L2",
+          "text": "*NUMGEN:imp-OFN DEF(import) | relational primacy; global phase is gauge (absolute phase only; phase differences not a complete state, SG-OFN-STATE); no pre-given physical time (indices bookkeeping; event rule OPEN-OFN-7) | <RTG-OFN-DEF-RELATIONAL-CONTENT, RTG-OFN-DEF-PHASE-GAUGE, RTG-OFN-DEF-BACKGROUND-TIME | ¬ \"only relational phase differences physical\", ¬ \"event sequence constitutes time\" | @NUMGEN§1.1",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-PRESENTATION-COVARIANCE",
+      "ranges": [
+        [
+          118,
+          118
+        ]
+      ],
+      "home": 129,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Passive relabeling/admissible presentation preserves predictions; deterministic update covariant, stochastic law covariant.",
+      "repair": "Admissibility criterion, not proof all implementations comply. Q5 transformed model data distinct from active reversal on fixed model.",
+      "findings": [
+        "A-OFN-20",
+        "A-OFN-26"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 118,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-PRESENTATION-COVARIANCE] **No hidden referee.** A passive relabeling or admissible change of presentation must not alter a physical prediction. A deterministic update must transform covariantly; a stochastic rule would require covariance of its probability law. This is an admissibility requirement, not a claim that every current implementation has been certified against it.",
+        "statement_ranges": [
+          [
+            118,
+            118
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 129,
+        "id": "RTG-OFN-DEF-PRESENTATION-COVARIANCE",
+        "old_text": "RTG-OFN-DEF-PRESENTATION-COVARIANCE DEF | passive relabel must not change predictions; deterministic update covariant, stochastic rule law-covariant; admissibility requirement, current implementations not certified @OFN§1.2",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          129,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-ZERO-ORIGIN",
+      "ranges": [
+        [
+          122,
+          122
+        ],
+        [
+          1012,
+          1015
+        ]
+      ],
+      "home": 94,
+      "layer": "D1.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_CORRECT_REFERENCE_PIN",
+      "scope": "Null-origin O0=0 convention; first dyad 0→(A,B), A+B=0 is a Genesis definition reference.",
+      "repair": "Correct actual OFN IMP-O08-01 reference from gen-v2.9 to gen-v2.10 §6.1 for the frozen v0.13 source; both GEN blocks RID unavailable, no fabricated owner RID. Keep historical Atlas pin separate, no creation/inevitability/universal conservation proof.",
+      "findings": [
+        "A-OFN-01",
+        "A-OFN-05",
+        "A-OFN-11"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 122,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-ZERO-ORIGIN] **Zero-origin.** $\\mathcal O_0=0$ records the programme's null-origin convention. The first-dyad expression $0\\to(A,B)$, $A+B=0$, is retained through the explicit Genesis definition reference in §11, IMP-O08-01. It is not a proof of a physical creation mechanism, binary-event inevitability, or exact conservation for every later interaction. IQP-E and the null-ledger conservation reading remain open in §9.",
+        "statement_ranges": [
+          [
+            122,
+            122
+          ],
+          [
+            1012,
+            1015
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L1",
+        "line": 94,
+        "id": "RTG-OFN-DEF-ZERO-ORIGIN",
+        "old_text": "RTG-OFN-DEF-ZERO-ORIGIN DEF (atlas label O-ZERO; RID registered v0.11) | 𝒪₀=0; first dyad 0→(A,B), A+B=0 | <GEN zero-origin condition (IMP-O08-01, gen-v2.9 §6.1 cited by section; the Genesis [DEF] carries no RID, METH.M2) | ¬ creation mechanism, binary-event inevitability, exact conservation @OFN§1.3",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          94,
+          "D1.L1",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          238,
+          "D1.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 238,
+          "domain": "D1.L5",
+          "text": "OFN.O6 D-RID (OFN-internal, residual after v0.11): v0.11 registered six DEF RIDs for unchanged bodies (RTG-OFN-DEF-ZERO-ORIGIN, -DIST-ZN, -DISCRETE-REDUCTION-BOUNDARY, -CONTINUOUS-REPRESENTATION, -FINITE-DESCRIPTION, -REDUCTION-TARGET) and gave the continuous-closure block (§4.1) the registry home OPEN-OFN-FRUSTRATION / -HOLONOMY-RANK and the null-ledger block (§4.5) OPEN-OFN-IQP; still without identity: the orientation vocabulary (O-ORIENT-VOCAB), the §7.3 joint-selection item (≈ OPEN-OFN-5A); OPEN-C19-L stays a session label by owner decision.",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-ALG-REF-CLOSURE-COMPARISON",
+      "ranges": [
+        [
+          179,
+          180
+        ]
+      ],
+      "home": 160,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Abelian H; connected graph for Q_node≅C0, coherently oriented cycle C_n for lossless edge omission on C0 and reference quotient map κ_n. ker≅H[n], coker≅H/nH; iso iff multiplication by n bijective. Diagonal node/edge actions differ.",
+      "repair": "Preserve every scoped example (K3 over R^d, U(1), Z_N with 3|N, Z), edge-dependent alternative, holonomy loss on all H^E, and distinct physical-reference OPEN. Prior R1–R5 shared-CAS runs source-reported; no fresh replay or independence claim. TRIAD criterion reference stays separate.",
+      "findings": [
+        "A-OFN-21",
+        "A-OFN-24"
+      ],
+      "evidence": "Owner reports R1–R5 runs by both co-owners with same CAS; no fresh execution/independence claim.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 179,
+        "decl_text": "`[RESULT]` `[from: ALG]` [RID: RTG-OFN-ALG-REF-CLOSURE-COMPARISON] [scope: abelian carrier group $H$; connected graph $G$ for (i); cycle graph $C_n$ with coherent orientation for (ii)–(iv); the maps as stated; OFN custody] **Closure versus reference removal.** Let $d:H^V\\to H^E$, $(ds)_{ij}=s_i-s_j$; $Q_{\\rm node}=H^V/H_{\\rm diag}$; $C_0\\subseteq H^E$ the closure sector (zero oriented sum around every cycle); $Q_{\\rm edge}=H^E/H^E_{\\rm diag}$ (edges measured relative to one another). (i) $d$ induces a canonical isomorphism $Q_{\\rm node}\\cong C_0$: the closure sector is canonically identified with node assignments modulo the common origin (the two constructions are isomorphic, not literally the same operation). (ii) Forgetting one edge is a bijection $C_0\\to H^{E\\setminus\\{e_0\\}}$, a lossless parametrization rather than a reduction; on all of $H^E$ it loses exactly the holonomy. (iii) The composite $\\kappa_n:C_0\\hookrightarrow H^E\\twoheadrightarrow Q_{\\rm edge}$ has $\\ker\\kappa_n\\cong H[n]$ and $\\operatorname{coker}\\kappa_n\\cong H/nH$, so it is an isomorphism iff multiplication by $n$ is bijective on $H$. For $K_3$: yes over $\\mathbb R^d$; no over $U(1)$ (globally 3-to-1, locally a diffeomorphism), over $\\mathbb Z_N$ with $3\\mid N$, or over $\\mathbb Z$. Edge-dependent isomorphisms $C_0\\cong Q_{\\rm edge}$ exist for every abelian $H$ and are a different comparison. (iv) The diagonal node action fixes every edge; the diagonal edge action by $c$ preserves $C_0$ iff $nc=0$. Equal cardinalities of $Q_{\\rm node}$, $C_0$ and $Q_{\\rm edge}$ do not decide (iii).",
+        "statement_ranges": [
+          [
+            179,
+            180
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 160,
+        "id": "RTG-OFN-ALG-REF-CLOSURE-COMPARISON",
+        "old_text": "RTG-OFN-ALG-REF-CLOSURE-COMPARISON RES(from ALG) (v0.12) | sc: abelian carrier group H; connected graph G for (i); cycle graph C_n with coherent orientation for (ii)–(iv); OFN custody | d:H^V→H^E, (ds)_ij=s_i−s_j; Q_node=H^V/H_diag; C₀⊆H^E closure sector (zero oriented sum around every cycle); Q_edge=H^E/H^E_diag · (i) d induces a canonical iso Q_node≅C₀ (isomorphic constructions, not the same operation) · (ii) forgetting one edge is a bijection C₀→H^{E∖{e₀}}, a lossless parametrization; on all of H^E it loses exactly the holonomy · (iii) κ_n:C₀↪H^E↠Q_edge has ker≅H[n], coker≅H/nH ⇒ iso iff multiplication by n is bijective on H; K₃: yes over ℝ^d, no over U(1) (globally 3-to-1, locally a diffeomorphism), ℤ_N with 3|N, ℤ; edge-dependent isomorphisms C₀≅Q_edge exist for every abelian H and are a different comparison · (iv) diagonal node action fixes every edge; diagonal edge action by c preserves C₀ iff nc=0; equal cardinalities do not decide (iii) | ¬ non-abelian carriers, cycles of different lengths/orientations for (iii)–(iv), geometric SO(d) reference, any physical reading of reference consumption (stays with the §2.4 [HYP] and RTG-OFN-OPEN-REF-CLOSURE) | >TRIAD-OPEN-T6R C1 (a carrier using \"three node-difference edges minus one closure relation\" declares its coefficient group; the Triadic planar carrier is real; D4a.L3) | cert ofn_ref_closure_check.py (R1–R5) | @OFN§2.4",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          160,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          215,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          1067,
+          "D4a.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 215,
+          "domain": "D1.L3",
+          "text": "RTG-OFN-OPEN-REF-CLOSURE (narrowed v0.12) | which reference operation, if any, is the physical (rotational) reference consumption of the §2.4 [HYP]; the mathematical comparison is settled at the scope of RTG-OFN-ALG-REF-CLOSURE-COMPARISON | closure: a stated physical reading with its action (on nodes, on edges, or geometric) in a declared carrier and encoding, shown to coincide with one of the compared constructions, or with none; matching counts alone insufficient | next: a physical reading of the reference operation and the carrier declaration of each branch that uses the counting argument",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "SHARED_FRONTIER_MENTION"
+        },
+        {
+          "line": 1067,
+          "domain": "D4a.L3",
+          "text": "TRIAD: T6R corrected orientation model/domain — acceptance contract (TRIAD v1.7 §2; all six required): C1 carrier, metric and coefficient group (RTG-OFN-ALG-REF-CLOSURE-COMPARISON enters as an interface constraint: the K₃ reference comparison is an iso over ℝ^d, not over U(1), ℤ_N with 3|N, or ℤ; the Triadic planar carrier is real) · C2 encoding and reduction maps to (Q_s,Q_c,I_sc,Ω,r) and back · C3 full evolution including how each coefficient extends off the root (fixes f_s, f_c and the fate of D) · C4 primitive or six-step clock and phase convention · C5 event and contact predicates, event guards, regularity · C6 covariance under the declared complete-state action (T6Q); RRF and OFN model classes are interface constraints, not an identification with the physical birth carrier; only then decide whether a basin/escape calculation is meaningful; no rescaling of historical trajectories; no corrected-field trajectory campaign is decisive before the contract · T6Q coordinate sign table recorded (TRIAD v1.7 §2, ALG, coordinate bookkeeping on an identified planar pair): (s,c)↦(c,s) Q_s↔Q_c, I_sc kept, Ω negated, (μ,−ν), σ flips · (s,c)↦(−s,c) I_sc and Ω negated, (−μ,−ν), σ flips · (s,c)↦(−s,−c) all kept; K invariant under each; not a node-exchange gauge action, dynamical symmetry, carrier isomorphism or branch continuation; open: a typed action on the complete state of the chosen corrected model, intertwining with its dynamics · T6M2 Race-A apex correction to producer-frame turn r₀=√(7/1024)Q_s^{3/2}, ϱ₀=√(7/1024)Q_s (local robustness) · T6N branch switching from root contact (Ω→−Ω) and independent-orientation continuation (gates annihilation claims) · T6O full stability of r² equilibrium (reopened) · 96:1 same-object correspondence",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-STATE-COMPLETENESS",
+      "ranges": [
+        [
+          233,
+          237
+        ]
+      ],
+      "home": 131,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Full state, gauge/presentation, observables and transition law named; reduced state requires specified relation to full model.",
+      "repair": "Keep full discrete phase/token state and actual v2.13 imports separate from OFN's general state contract; no completeness from representation alone or state-field selection.",
+      "findings": [
+        "A-OFN-07",
+        "A-OFN-08",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 233,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-STATE-COMPLETENESS] **State contract.** Each model must name its full state, admissible gauge/presentation transformations, observables and transition law. A reduced state is admissible only with a specified relation to the full model. The representation of a state by differences, ratios or invariants does not itself select ontology or establish completeness.",
+        "statement_ranges": [
+          [
+            233,
+            237
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 131,
+        "id": "RTG-OFN-DEF-STATE-COMPLETENESS",
+        "old_text": "RTG-OFN-DEF-STATE-COMPLETENESS DEF | every model names full state, gauge/presentation group, observables, transition law; reduced state needs specified relation to full model | >NUMGEN RF-06 @OFN§4.1",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          131,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-DISCRETE-REDUCTION-BOUNDARY",
+      "ranges": [
+        [
+          239,
+          239
+        ]
+      ],
+      "home": 97,
+      "layer": "D1.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "(Δ,d) free-dyad state is not automatically full birth-capable quotient. Gauge must preserve observables and update; node-attached storage allowed.",
+      "repair": "No deletion of tokens; retain relational/extra model structure requirement for physically effective origin, branch-specific reduction and fixed-star scope.",
+      "findings": [
+        "A-OFN-07",
+        "A-OFN-08"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 239,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-DISCRETE-REDUCTION-BOUNDARY] **Discrete reduction boundary.** $(\\Delta,d)$ is the free-dyad state, not automatically the full birth-capable quotient. A candidate gauge must preserve both observables and the transition law. Node-attached storage is permitted; any physically effective origin must be represented relationally or acknowledged as an extra model structure.",
+        "statement_ranges": [
+          [
+            239,
+            239
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L1",
+        "line": 97,
+        "id": "RTG-OFN-DEF-DISCRETE-REDUCTION-BOUNDARY",
+        "old_text": "RTG-OFN-DEF-DISCRETE-REDUCTION-BOUNDARY DEF (atlas label O-DISC-REDUCTION; RID registered v0.11) | (Δ,d) = free-dyad state, not birth-capable quotient; a candidate gauge must preserve observables AND transition law @OFN",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          97,
+          "D1.L1",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-ALG-STAR-TOKEN-SHIFT",
+      "ranges": [
+        [
+          242,
+          248
+        ],
+        [
+          1145,
+          1148
+        ]
+      ],
+      "home": 149,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_CORRECT_RECEIVING_USE",
+      "scope": "Fixed local maps: swaps/path permutation commute with B_c, star gives d'_AE=−2δ_A and shifted difference −2c mod N, iff 2c=0; even N c=0,N/2. Free-history boost with same covariantly selected component.",
+      "repair": "Update receiving scope: TDRG v2.13 imports ofn-v0.12 for SG-14 and birth-spectrum nonclosure; original acceptance v2.12.14 separate. XFER-O08-01 open; OFN retains RID. No full birth-model common-token gauge, no unique rest frame, residual covariance not physical gauge. NUMGEN acknowledgment and P2 finite execution separate; no automatic repin or transfer.",
+      "findings": [
+        "A-OFN-06",
+        "A-OFN-07",
+        "A-OFN-08",
+        "A-OFN-09",
+        "A-OFN-10",
+        "A-OFN-23"
+      ],
+      "evidence": "Frozen source reports original acceptance and receiving use, not a new covariance or engine run.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 242,
+        "decl_text": "`[RESULT]` `[from: ALG]` [RID: RTG-OFN-ALG-STAR-TOKEN-SHIFT] [scope: fixed local component maps; OFN custody; statement accepted by TDR-G, custody transfer open (separate joint decision)] **Finding A — common-token shifts.** For $B_c:\\delta_i\\mapsto\\delta_i+c$, a fixed swap/path permutation commutes with $B_c$. The imported star rule has $(\\delta_A',\\delta_E')=(-\\delta_A,\\delta_A)$, hence",
+        "statement_ranges": [
+          [
+            242,
+            248
+          ],
+          [
+            1145,
+            1148
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 149,
+        "id": "RTG-OFN-ALG-STAR-TOKEN-SHIFT",
+        "old_text": "RTG-OFN-ALG-STAR-TOKEN-SHIFT RES(from ALG) | B_c:δ_i↦δ_i+c; swap/path commute with B_c; star gives d′_AE=−2δ_A ⇒ d′_AE(B_cX)−d′_AE(X)=−2c ⇒ equivariance iff 2c=0 (c∈{0,N/2}, even N); free-history boost (θ_i(n)+nc, δ_i+c) survives permutation stages, star only for residual subgroup | if: fixed covariantly selected component | ¬ unique rest frame, ¬ removes phase gauge | statement accepted by TDR-G and used in SG-14 (tdrg-v2.12.14 §7); custody transfer XFER-O08-01 open, a separate decision of both owners (TDR-G §7), the RID stays OFN's; >NUMGEN RF-06 @OFN§4.1",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          149,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          184,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          567,
+          "D2.L4",
+          "CONSTRAINT_MENTION"
+        ],
+        [
+          1274,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1304,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1345,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 184,
+          "domain": "D1.L2",
+          "text": "*PROG:IF-register | IF01 METH→PROG normative · IF02 OFN→DYAD constraint (commitments, not derivation of T; DYAD pin v0.12, programme context) · IF03 OFN→TDRG constraint and declared import (RTG-OFN-ALG-STAR-TOKEN-SHIFT for SG-14; claim pin v0.10, v0.6/v0.7 historical) · IF04 DYAD→TRIAD (fracture state, local return, frame; v6.4.23 claim by claim) · IF05 DYAD→GEN (v6.4.13 historical proof pins; v6.4.22 §6.3c (C2); v6.4.23 DYAD-ALG-NU5-P5) · IF06 GEN→TRIAD (tetrahedral seed, metric conventions; v2.9 claim by claim, radial polynomial held at v2.8.7) · IF07 TRIAD→GEN (T-6 scoped exports; v1.7 claim by claim) · IF08 GEN→UVM (secular frame, norms, cascade test; GEN keeps verdict custody; v2.8.5) · IF09 UVM→GEN requested UV blocks (open; no cascade implied) · IF10 DYAD→UVM · IF11 TRIAD→UVM (chirality, seed comparison; OPEN M's own pin v1.6) · IF12 DYAD→NUMGEN continuous (v6.4.18; v6.4.22 for the L-PHASE row-A remainder) · IF13 TDRG→NUMGEN DISC · IF14 NUMGEN→RECOG by RID at v1.21 (N5AS1 DEFECT/INF1, L1, N1C, GAP-LOCK Lemma 3 by NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO; v1.15 producer pins retained where load-bearing) · IF15 GEN→RECOG (B, J_Q, pairings, phase memory) · IF16 DYAD→RECOG (map, return coefficients, normal form, chart laws, row-A bridge and C₇ rows; v6.4.23 by RID and section) · IF17 RECOG↔DYAD mutual citation (bridge-lemma statement RID Dyadic's, general-p proof RECOG's; retired as transfer-proposal; settled) · IF18 DYAD→DZT · IF19 DZT→DYAD feedback-proposal (open) · IF20 DYAD→AZ-A reference-only · IF21 TDRG→AZ-B/C · IF22 LEGACY→PREL historical · IF23 PREL→UVM historical-hypothesis (harmonic/log-frustration, ladder priors) · IF24 NUMGEN→OFN reference-only feedback (OFN §11.3: RF-O08-09, -10, RF-O09-04) · IF25 TDRG→GEN blocked-cross-branch (consumer pin v2.12.14; blocked until a named P1 bridge) · IF26 RECOG→DYAD (R9 memory as `[assuming:]` of OPEN 3/21; reciprocal amplitude; v0.3.22 claim-level) · IF27 NUMGEN records RECOG as consumer and RECOG's explicit-domain A1a/A1b theorems as independent agreement, not inputs (v0.3.24) · IF28 RECOG→OFN claim-level IMP-O08-17–19, IMP-O09-01–03 (further RECOG feedback reference-only) · IF29 RRF→DYAD/TRIAD/RECOG/OFN standard reference (all v0.8.4) · IF30 owners→RRF verbatim import with RID · IF31 OFN↔RRF class-C contract (OFN N-O10-3 / RRF §6.2a; RRF pins OFN v0.10, OFN pins RRF v0.8.4) · IF32 DYAD/GEN/TDRG→OFN claim-level imports (IMP-O08-01–16, -20; IMP-O10-01–07), TRIAD/UVM→OFN reference-only · IF33 RER, IF34 FMS, IF35 ER2B noncanonical records (RER RECOG pin v0.3.20 frozen) · IF36 owners→ATLAS derived map · IF37 GEN→NUMGEN (GEN-ART-SATURATION, NG-10 only; v2.9) · IF38 NUMGEN→GEN (NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE route row; v1.21); consumer pins per row @PROG§7.2",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 567,
+          "domain": "D2.L4",
+          "text": "**NUMGEN programme/routing rules** generator-selection ceiling; cross-branch firewall; RF-06: global-phase quotient is the only unrestricted gauge; TDR-G state carries tokens/relative advances (SG-OFN-STATE); common token-origin shift not a gauge of the star rule (RTG-OFN-ALG-STAR-TOKEN-SHIFT, covariance iff 2c=0) but an equivariance on frozen no-birth SWAP/P3 route · NG0/NG1 never certified from a downstream normal form; NG3B never bypasses cross-branch guards; N-3C+ nonlinear coefficients stay DYAD (NG exports reachability only); N-4 is domain extension (Tracks A, C); NG5/NG6 never retroactive premises of N-1/N-2; positive holonomy needs NG-7B + geometry bridge; Q_true owner DYAD, witness only; six-step block, internal elliptic rotation, lifted η-winding and signed history distinct objects without a map · imports: pointer refresh never upgrades status; owner RIDs govern; audit memos and reproduction scripts never replace an owner DSN (DZT v0.17 unused: owner file absent); NUMGEN takes no R9-conditional input (N13); no chart coefficient read as L1 or ISP-angle coefficient.",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "CONSTRAINT_MENTION"
+        },
+        {
+          "line": 1274,
+          "domain": "D5.L1",
+          "text": "TDRG-DEF-STAR DEF | valid centre = node with ≥3 pairwise non-adjacent defect neighbours (under the narrow band every node of defect degree ≥3, TDRG-ALG-NARROW-BAND-CLASSES); single-star component = exactly one valid centre A, any shape (pure stars K_{1,m}, m≥3, K_{1,3} minimal; trees with longer branches; components containing a cycle); blow-up: new node E, θ_E=θ_A+N/2, δ_E=δ_A; centre δ_A↦−δ_A, both read from the CONV-TICK snapshot; every other node of the component inert for that tick; node count not conserved | the K_{1,3}-only statement of the editions through v2.12.14 is superseded: the pinned engines and every TDR-G result used the domain stated here, no result changes (EV-CODE); the share of non-pure single-star events in the canonical scans is not measured | ≡ OFN IMP-O08-09 | < RTG-OFN-ALG-STAR-TOKEN-SHIFT (equivariant under common token shift c iff 2c≡0; statement accepted by TDR-G §7 at pin ofn-v0.12, custody transfer XFER-O08-01 open, a separate decision of both owners) @TDRG§6.3",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1304,
+          "domain": "D5.L2",
+          "text": "TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED ALG | N=24: C=(1,3,4,5) and C′=(2,4,5,6) have D(C)=D(C′)={1,1,2,2,3,4}; a birth at the centre with token 1, respectively 2, adds {2,4,5,6}, respectively {4,6,7,8}; both realised on the pinned engine with one geometry (k=1, post-advance θ=(0,11,12,13), a K_{1,3} at centre 0) ⇒ D_{t+1} is not a function of D_t: the update needs the centre token(s) and the census | C′=C+1 is a common token shift: D is shift-invariant, the star map is not (<RTG-OFN-ALG-STAR-TOKEN-SHIFT) @TDRG§6.13",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1345,
+          "domain": "D5.L2",
+          "text": "*NUMGEN:imp-DISC DEF/THM import | TDR-G state mod global phase, relational differences primary; capped deterministic dynamics eventually periodic | < *TDRG:state, *TDRG:recurrence (RID unavailable) | RF-06: global-phase quotient is the only unrestricted gauge; common token-origin shift not a gauge of star rule (RTG-OFN-ALG-STAR-TOKEN-SHIFT, iff 2c=0) but an equivariance on frozen no-birth SWAP/P3 route (DISC cycle key legitimate there) @NUMGEN§1.1",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-CONTINUOUS-REPRESENTATION",
+      "ranges": [
+        [
+          252,
+          252
+        ]
+      ],
+      "home": 98,
+      "layer": "D1.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Selected dyad (ρ,η), lifted, wrapped, eigenframe and nonlinear NF charts distinct; scalar Q observable not full state.",
+      "repair": "Keep representation typing and pole-swap question; metric definition and invariance imported separately at their actual GEN pin, no physical metric or nonlinear Q conservation inferred.",
+      "findings": [
+        "A-OFN-11",
+        "A-OFN-20",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 252,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-CONTINUOUS-REPRESENTATION] **Continuous representation.** The selected dyad uses $(\\rho,\\eta)$; a lifted phase chart, a wrapped phase representative, the linear eigenframe and a nonlinear normal-form chart must be distinguished. A scalar $Q$ is an observable, not by itself a complete replacement for $(\\rho,\\eta)$. Pole-swap physical meaning is §6.4, not implied by writing a log-ratio coordinate.",
+        "statement_ranges": [
+          [
+            252,
+            252
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L1",
+        "line": 98,
+        "id": "RTG-OFN-DEF-CONTINUOUS-REPRESENTATION",
+        "old_text": "RTG-OFN-DEF-CONTINUOUS-REPRESENTATION DEF (atlas label O-CONT-REP; RID registered v0.11) | dyad state (ρ,η); lifted chart ≠ wrapped representative ≠ linear eigenframe ≠ NF chart; scalar Q is an observable, not a state replacement @OFN",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          98,
+          "D1.L1",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-FINITE-DESCRIPTION",
+      "ranges": [
+        [
+          263,
+          263
+        ]
+      ],
+      "home": 99,
+      "layer": "D1.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Finite current node list, finite alphabet per node, uniform cap and finite global state set are distinct; exact finite arithmetic for discrete model.",
+      "repair": "No continuum substitution into primitive update; fixed-cap recurrence is owner theorem on specified state set, not unbounded-growth result. FSP-U conditional capacity and OPEN-FSP separate.",
+      "findings": [
+        "A-OFN-07",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 263,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-FINITE-DESCRIPTION] **Finite description and finite domain.** A finite current node list, a finite alphabet per node, a uniform node-count cap, and a finite global state set are different specifications. Exact finite arithmetic is the adopted discrete-model practice; continuous approximation is not substituted into its primitive update without changing that model and satisfying the programme firewall.",
+        "statement_ranges": [
+          [
+            263,
+            263
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L1",
+        "line": 99,
+        "id": "RTG-OFN-DEF-FINITE-DESCRIPTION",
+        "old_text": "RTG-OFN-DEF-FINITE-DESCRIPTION DEF (RID registered v0.11) | finite current node list ≠ finite alphabet per node ≠ uniform node-count cap ≠ finite global state set; exact finite arithmetic is the adopted discrete-model practice; a continuous approximation is not substituted into its primitive update without changing that model and passing the programme firewall | >*OFN:finite-recurrence, SG-OFN-INFORMATION @OFN§4.1",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          99,
+          "D1.L1",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-RANK-TYPING",
+      "ranges": [
+        [
+          290,
+          299
+        ]
+      ],
+      "home": 132,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_CORRECT_REFERENCE_ID",
+      "scope": "Affine rank, metric/Gram rank, relative-mode count, graph cycle capacity, additive scalar holonomy and multi-channel holonomy rank typed separately.",
+      "repair": "Preserve field/action/degeneracy and representation requirements. RRF v0.9 I-12 resolves prior missing-RID wording at current source scope; preserve older actual consumer use, Legacy v0.8 pin and separate geometry/curvature bridge. No rank coincidence→physical dimension.",
+      "findings": [
+        "A-OFN-05",
+        "A-OFN-11",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 290,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-RANK-TYPING] The following vocabulary is the adopted foundational typing contract; its technical implementations remain in their owners.",
+        "statement_ranges": [
+          [
+            290,
+            299
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 132,
+        "id": "RTG-OFN-DEF-RANK-TYPING",
+        "old_text": "RTG-OFN-DEF-RANK-TYPING DEF | affine rank ≠ metric/Gram rank ≠ relative-mode count ≠ graph cycle capacity (E−V+c) ≠ additive scalar holonomy ≠ multi-channel holonomy rank (field-typed) ≠ curvature | >D6 IMP-L07-02, >RRF §2.3 guard (cites \"RID unavailable\"; should link here), >RRF-DYAD-W @OFN§4.4",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          111,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          132,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1503,
+          "D6.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 111,
+          "domain": "D1.L1",
+          "text": "RRF-DYAD-W DEF | W=𝓛(ρ,η)=ρ+ωη, ω=(−1+i√3)/2, lifted (no seam); ≠ W_DSN=𝓛(ρ,η_wrap) (equal iff lift=η_wrap); f=𝓛T𝓛⁻¹, F_W=f^{∘6}; native Q_prim=|W|², C_W(a,b)=W̄_aW_b, Ĉ=e^{i(Θ_b−Θ_a)}; S_h=h₆∘(−I)∘h₆⁻¹ on h₆(D) (D sign-symmetric disk in inverse domain): S_h²=I exact, 𝒥_{≤6}(f∘S_h−S_h∘f)=0 only, S₆=𝒥_{≤6}S_h, S_h(W)=−W+s₂+O(3), s₂=2h₂=−(1+i√3)/6W²−⅔WW̄+(1−i√3)/12W̄²; C_W(S_hW_a,S_hW_b)−C_W=O(3), C_W(S_hW_a,W_b)=−C_W+O(3); real-ray witness C_W(S_ht,S_ht)−C_W(t,t)=3/2t³+O(t⁴); exactly covariant C^W_cov(a,b)=\\overline{h₆⁻¹(W_a)}h₆⁻¹(W_b) (= transported C_z, a re-definition vs C_W); six-step parity ½(F_W(w)+F_W(−w))=F₄+O(6), E_odd=μ|w|²w+O(5) (no physical meaning); Re W, Im W structure-adapted, not spatial axes (<RTG-OFN-DEF-RANK-TYPING) @RRF",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1503,
+          "domain": "D6.L2",
+          "text": "*LEG:O-triad-K4 ONTO/MATH | parent-child triad (A,B,C), C=A⊗B schematic; K₃ shortest cycle in simple undirected graph but A↔B already a directed 2-cycle; K₄ cycle rank (see *PL:k-top) | <RTG-OFN-DEF-RANK-TYPING (IMP-L07-02) @LEGACY",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-INERTIA-A8",
+      "ranges": [
+        [
+          318,
+          318
+        ]
+      ],
+      "home": 133,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Discrete free sector working postulate F(Δ,d)=(Δ+d,d): phase changes freely, stored relative advance reused until applicable event.",
+      "repair": "Not theorem of O0, universal conservation or bit/event count. Keep independent interaction law and event information requirement.",
+      "findings": [
+        "A-OFN-07",
+        "A-OFN-08",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 318,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-INERTIA-A8] **A8 — free inertia in the discrete dyad sector.** Between interaction events, the stored relative advance is reused unchanged: $F(\\Delta,d)=(\\Delta+d,d)$. The phase state generally changes on every free step; the stored advance changes only when an applicable event rule changes it. This is a branch-local working postulate, not a theorem of O0 or a commitment that deeper derivation will never be sought.",
+        "statement_ranges": [
+          [
+            318,
+            318
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 133,
+        "id": "RTG-OFN-DEF-INERTIA-A8",
+        "old_text": "RTG-OFN-DEF-INERTIA-A8 DEF | discrete free dyad F(Δ,d)=(Δ+d,d); phase moves every step, stored advance changes only at events; branch-local working postulate @OFN§4.5",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          133,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-HYP-FSP-U",
+      "ranges": [
+        [
+          328,
+          336
+        ]
+      ],
+      "home": 134,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "HYP; conditional MATH",
+      "action": "RETAIN_HEAD_SPLIT_HYPOTHESIS_AND_CONSEQUENCE",
+      "scope": "Fixed alphabet b≥2, uniform L_max and faithful encoding of complete physically distinguishable states in specified sector imply cardinality ≤(b^(L_max+1)−1)/(b−1). Physical uniform capacity is HYP.",
+      "repair": "Retain registered hypothesis and exact conditional counting implication separately tagged; no state-dependent codebook or finite precision substitute. No finite N, token size, evenness or global cap without faithful representation within domain. OPEN-FSP remains active.",
+      "findings": [
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 328,
+        "decl_text": "`[HYP]` [RID: RTG-OFN-HYP-FSP-U] **FSP-U — uniform capacity, registered hypothesis under OPEN-OFN-FSP.** For a specified primitive relational system/sector, there is a fixed finite alphabet $\\mathcal A$, $b=|\\mathcal A|\\ge2$, a finite bound $L_{\\max}$ independent of the state, and a faithful encoding",
+        "statement_ranges": [
+          [
+            328,
+            336
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 134,
+        "id": "RTG-OFN-HYP-FSP-U",
+        "old_text": "RTG-OFN-HYP-FSP-U HYP | fixed alphabet 𝒜 (b≥2), state-independent L_max, faithful enc:𝒮_phys↪⋃_{ℓ≤L_max}𝒜^ℓ on a specified sector ⇒ |𝒮_phys|≤(b^{L_max+1}−1)/(b−1) | ¬ finite N/token alphabet without faithful representation; ¬ imposed on exact real charts; scope OPEN | <OPEN-OFN-FSP @OFN§4.5",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          134,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-ALG-FREE-ANTIPODAL-CONTINUATION",
+      "ranges": [
+        [
+          343,
+          346
+        ]
+      ],
+      "home": 150,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Even N≥4, free map on Z_N² and inverse defined at opposition; explicit crossing through N/2 without event. Countermodel to kinematic entailment of interaction.",
+      "repair": "Keep absence of interaction/OPA constraints explicit; not refutation of unspecified physical OPA or proof of all commitments. Related antipodal/OPA questions remain OPEN.",
+      "findings": [
+        "A-OFN-20",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 343,
+        "decl_text": "`[RESULT]` `[from: ALG]` [RID: RTG-OFN-ALG-FREE-ANTIPODAL-CONTINUATION] [scope: kinematic non-entailment; OFN custody] **Finding B — free continuation.** In the finite free-dyad example with even $N\\ge4$ and no interaction law,",
+        "statement_ranges": [
+          [
+            343,
+            346
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 150,
+        "id": "RTG-OFN-ALG-FREE-ANTIPODAL-CONTINUATION",
+        "old_text": "RTG-OFN-ALG-FREE-ANTIPODAL-CONTINUATION RES(from ALG) | even N≥4: free F and F⁻¹ defined at Δ=N/2: (N/2−1,1)→(N/2,1)→(N/2+1,1); bijection, gauge-respecting ⇒ kinematic premises alone do not force antipodal interaction | ¬ refutes an undefined OPA | >OPEN-OFN-5, OPA @OFN§4.5",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          150,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-DIST-ZN",
+      "ranges": [
+        [
+          358,
+          361
+        ]
+      ],
+      "home": 95,
+      "layer": "D1.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Arithmetic Z_N, chosen cycle C_N mathematical metric/proto-geometry, and derived physical length/metric/curvature distinct.",
+      "repair": "Graph metric genuine mathematical metric but no canonical physical generator/embedding. Reachability lemma stays TDRG-owned, branch-local. No bridge or physical metric inferred.",
+      "findings": [
+        "A-OFN-07",
+        "A-OFN-11",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 358,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-DIST-ZN] **OFN-DIST-ZN.** Separate (i) arithmetic on $\\mathbb Z_N$, (ii) the specified cycle graph $C_N$ with cyclic order, arcs and graph distance, and (iii) derived physical lengths, metric structure and curvature. Graph distance is a mathematical metric; calling it proto-geometry means that it has not been identified with physical spacetime distance. The arithmetic alone does not make every possible generator/cyclic embedding canonical.",
+        "statement_ranges": [
+          [
+            358,
+            361
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L1",
+        "line": 95,
+        "id": "RTG-OFN-DEF-DIST-ZN",
+        "old_text": "RTG-OFN-DEF-DIST-ZN DEF (atlas label O-DIST-ZN; RID registered v0.11) | (i) arithmetic ℤ_N · (ii) cycle graph C_N (order, arcs, graph distance = mathematical metric, \"proto-geometry\") · (iii) physical length/metric/curvature; SG-ZN-GEOM @OFN",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          95,
+          "D1.L1",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-TRIAD-MODEL-CONTRACT",
+      "ranges": [
+        [
+          437,
+          447
+        ]
+      ],
+      "home": 155,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE_REPAIR",
+      "scope": "Q1–Q6 scoped genuine interacting triad class; optional exact/asymptotic closure, corrected Standard C minimum or B alternative, asymmetry only with declared role data/full covariance, nonintegrable cycle capacity, Q5 transformed-data covariance, narrow Q6 local C³ planar-product/factor test.",
+      "repair": "Retain all qualifications, C∞ realized updates versus C³ test/manifold, κ range and distinct carriers. Q3b's RRF-CND-01 Identity/Action gate at actual v0.8.4 pin necessary not sufficient. Q5 F_(π·m)(πX)=πF_m(X), primitive clock, not fixed-law active reversal. CLASS-C object L106 typed part/reference, not identical claim or separate owner result. No physical selection.",
+      "findings": [
+        "A-OFN-18",
+        "A-OFN-19",
+        "A-OFN-23",
+        "A-OFN-25",
+        "A-OFN-26",
+        "A-OFN-27"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 437,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-TRIAD-MODEL-CONTRACT] [scope: genuine interacting relational-triad model class; FMS receiving interface] Within that class:",
+        "statement_ranges": [
+          [
+            437,
+            447
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 155,
+        "id": "RTG-OFN-DEF-TRIAD-MODEL-CONTRACT",
+        "old_text": "RTG-OFN-DEF-TRIAD-MODEL-CONTRACT DEF | sc: genuine interacting relational-triad class | Q1 exact closure not universal (admissible flat node-mediated sector) · Q2 asymptotic closure admissible if dynamically derived · Q3a full primitive edge autonomy not required; minimum = Standard C in its corrected local form, with an explicitly defined, physically admissible, dynamically consistent isolation regime; Standard B alternative; linear-order recovery insufficient · Q3b asymmetric partial autonomy (designated slaved edge) unacceptable unless designation is declared state data (route C-a; necessary, not sufficient for full-state covariance; representation gate RRF-CND-01 Identity/Action, rrf-v0.8.4 §6.2, slot symmetry not identified with node exchange); two-factor + slaved edge = math witness only · Q4 class must permit nonintegrable cycle content; flat sectors admissible; raw defect = candidate observable (not curvature) · Q5 complete-state relabel covariance F_{π·m}(πX)=πF_m(X); clock primitive T; ¬ active reversal on fixed raw-edge model; pole-role exchange vs relabel stays OPEN-OPA · Q6 genuine coupling not removable by passive transformation; Q6-REG passive = local C³ diffeos fixing base point; governing narrow reading: no local C³ conjugacy to a product of three planar edge maps and no neutral planar C³ factor | FMS model part: state = oriented edge relations + incidence + chirality (nodes = endpoint classes, model choice); encoding raw W edge values (identity on fixed incidence/chirality sector); closure not imposed, h=Σ_e r_e tracked as raw additive cycle defect; clock primitive update, T⁶ derived sampling; regularity: real C^∞ update germs admitted, real-analytic laws a distinguished subclass, each candidate states its realized regularity, formal series stay formal candidates; C³ remains Q6-REG and the Standard C manifold minimum (contract amendment OFN11-C02, v0.11; RID retained as the same versioned contract — consumers assess the amendment, METH v1.4 §4.4) | carried distinctions r_BC=0 ≠ node identity B=C ≠ reduction 𝒳₃→𝒳₂; holonomy capacity ≠ nonzero value ≠ dynamical independence ≠ curvature | ¬ universal axiom, primacy, physical selection; sub-C³ decouplings OPEN; d≥4 non-planar decompositions need separate proof @OFN§5.5.1–2,4",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          106,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          155,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 106,
+          "domain": "D1.L1",
+          "text": "CLASS-C DEF (RTG-OFN-DEF-TRIAD-MODEL-CONTRACT part) ≡ GEN G^N_γ (§6.3c; same declared operation, γ≡κ parameter convention) ≡ FMS \"model C\" ≡ *RRF:class-C-contract; ≠ GEN raw F_γ (§6.3b; GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO covers the raw family only, OFN IMP-O10-01 \"does not cover class C\") | F^N_κ(z)_e=N(z_e)−(κ/3)Σ_jN(z_j), N = λ-equivariant normal form (or 𝓕_{κ,Φ} in Bochner chart) | = different conditional model (reimposed additive mean feedback in transported carrier; RRF §0.3), not passive transport of the raw κ-family, not a native RRF profile, not RRF-NET-W-RAW | contract fields — regularity, one table used at every §5.5 site: all-order formal family (formal algebra and lock geometry; a formal series is not a real germ or a basin theorem) · real polynomial instance C1 (exists independently of smooth J; \"C1\" is the Genesis instance label, not differentiability) · exactly transported C^∞ instance C2, 𝓕_{κ,Φ}=(Φ⁻¹)^{×3}∘P_κ∘N_Φ^{×3}∘Φ^{×3}, exists and is used (IMP-O10-06/07 <DYAD-THM-SMOOTH-EMBEDDING, DYAD-THM-SMOOTH-EQUIVARIANT-CHART; local C^∞ hence C³; qualitative radius; no finite-chart bounds, SG-19; chart-family freedom remains) · exactly transported analytic realization OPEN (DYAD OPEN 20 B-an/B-6) · physical realization or selection OPEN (TRIAD-CLASS); clock primitive T (T⁶ derived sampling); domain local nbhd of 0; readout transported (z or Φ), raw-W readouts carry static offsets; κ values, one OFN table (§5.5.4): κ=0 decoupled reference (raw B), excluded by Q6 · κ=1 flat (raw A1 fails Q4; class C flat; narrow-Q6 (i) via GEN-THM-K3-SIXSTEP-FACTOR-NOGO) · κ=2 closure multiplier −λ on the unit circle, hyperbolic centre reduction does not apply, not a proved Q6 failure (Genesis γ∈{0,2} OPEN) · 0<κ<2, κ≠1 linear closure-mode attraction |1−κ|, the range of the stability statements, not a basin theorem · κ∉{0,1,2} the formal contract; Q6 factor exclusion only via GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO under (H_spec), μ≠0, γ∉{0,2} and RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT; registered by RRF as a reference-only model-contract row with a representation-level ψ-readout entry (rrf-v0.8.4 §6.2a, recorded by OFN v0.11; OPEN-B/E1 stays locked) | >D4a families node @OFN§5.5.4,RRF§6.2a",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-STANDARD-C",
+      "ranges": [
+        [
+          449,
+          451
+        ]
+      ],
+      "home": 156,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Positive-dimensional embedded invariant C³ germ through 0 with nonzero edge states arbitrarily near 0; one common punctured local domain and uniform all-edge ||I_e||≤C||r||⁴, complete-state norm, carrier/readout/primitive clock declared.",
+      "repair": "Keep coincidence embedding allowed (not every edge nonzero); singleton/isolated trajectory excluded, linear recovery insufficient. Algebraic cancellation on lock surface alone does not establish regime or physical isolation; retain OPEN-TRIAD-CLASS and distinguish raw, transported and projected systems.",
+      "findings": [
+        "A-OFN-13",
+        "A-OFN-19",
+        "A-OFN-25"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 449,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-STANDARD-C] [scope: as above] **Standard C at cubic order.** Write the update as $F_e(r)=T(r_e)+I_e(r)$. Standard C at cubic order requires a positive-dimensional embedded $C^3$ manifold germ $M$ through the null state, invariant under the declared update as a germ, and supporting nonzero dyadic edge states arbitrarily close to the null state. On one common punctured local domain in $M$, every edge obeys $F_e(r)=T(r_e)+I_e(r)$, with constants $C$ and $\\varepsilon$ such that $\\lVert I_e(r)\\rVert\\le C\\lVert r\\rVert^4$ for all edges and all $r\\in M$ with $0<\\lVert r\\rVert<\\varepsilon$. The carrier, edge readout, norm (the complete local network-state norm) and primitive clock are declared. A singleton, a finite null-state record, or an isolated trajectory is not this local smooth isolation regime. Not all edges need be nonzero, so the coincidence embedding is admitted. The isolated dyad is thereby recovered through the order carrying $\\mu$ and the six-step return; recovery at linear order alone does not count. (Corrected in v0.11; old wording and reason in Appendix B, OFN11-C01.) *Provenance:* the order was fixed by PI decision on 18 October 2026 at session level; its OFN registration is made by the v0.10 adoption.",
+        "statement_ranges": [
+          [
+            449,
+            451
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 156,
+        "id": "RTG-OFN-DEF-STANDARD-C",
+        "old_text": "RTG-OFN-DEF-STANDARD-C DEF [COR v0.11, OFN11-C01] | F_e(r)=T(r_e)+I_e(r); Standard C at cubic order ⟺ a positive-dimensional embedded C³ manifold germ M through the null state, invariant under the declared update as a germ, carrying nonzero edge states arbitrarily near 0, with one common punctured domain on which ‖I_e(r)‖≤C‖r‖⁴ for all edges and 0<‖r‖<ε; carrier, edge readout, norm (complete local network-state norm) and primitive clock declared; a singleton, a finite null-state record or an isolated trajectory does not qualify; not all edges need be nonzero (coincidence embedding admitted); recovers the isolated dyad through the μ-carrying order and the six-step return, linear order alone insufficient; quantifiers match RTG-OFN-ALG-RAW-STANDARD-C-NOGO; order fixed by PI 2026-10-18 | physical-isolation scope: I_e≡0 meets the order-four bound only on a regime satisfying the manifold, nontriviality, domain and clock requirements; algebraic cancellation establishes neither those requirements nor physical isolation; physical-isolation reading OPEN (TRIAD-CLASS) | RID retained: correction of the same proposition (old text at ofn-v0.10, Appendix B OFN11-C01) @OFN§5.5.2",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          156,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1088,
+          "D4a.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1088,
+          "domain": "D4a.L5",
+          "text": "F7 D-STALE/D-GRADE (FMS.M2): R6/R7 tagged [OWNER] but §7 heading \"[THM — SESSION]\", v0.5 log \"A1's six-step extension kept SESSION\"; §10C cites \"OFN SESSION Standard-C\" though OFN v0.10 registered RTG-OFN-DEF-STANDARD-C and disposition (O10-P5); §9 \"OFN decision requested\" answered.",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-ALG-RAW-STANDARD-C-NOGO",
+      "ranges": [
+        [
+          455,
+          457
+        ]
+      ],
+      "home": 159,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Raw additive mean-feedback κ≠0; local invariant positive-dimensional C³ submanifold through 0 with I=O(|r|³) impossible, hence O(|r|⁴) impossible.",
+      "repair": "Preserve exact scope and proof premises (DYAD quadratic chart c11=−1/3, local invariance, dimension cases); exact degree-two checks source-reported, not whole proof replay. No non-manifold, remote or other carrier exclusion; OPEN-C19-L not candidate admitted model. Keep distinct from physical selection and actual isolation.",
+      "findings": [
+        "A-OFN-16",
+        "A-OFN-18",
+        "A-OFN-19",
+        "A-OFN-25"
+      ],
+      "evidence": "Owner written argument and scoped degree-two checks; no proof or script replay.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 455,
+        "decl_text": "`[RESULT]` `[from: ALG]` [RID: RTG-OFN-ALG-RAW-STANDARD-C-NOGO] [scope: raw additive mean-feedback κ-family, local at 0, smooth invariant regimes; OFN custody] **Raw-carrier Standard C no-go.** Let $\\kappa\\ne0$. In the raw carrier there is no $F_\\kappa$-invariant $C^3$ submanifold $M\\ni0$ of positive dimension on which $I=O(|r|^3)$, a fortiori none with $I=O(|r|^4)$.",
+        "statement_ranges": [
+          [
+            455,
+            457
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 159,
+        "id": "RTG-OFN-ALG-RAW-STANDARD-C-NOGO",
+        "old_text": "RTG-OFN-ALG-RAW-STANDARD-C-NOGO RES(from ALG) | raw additive mean-feedback F_κ, κ≠0: no F_κ-invariant C³ submanifold M∋0 of positive dimension with I=O(|r|³) (a fortiori O(|r|⁴)) | sc: local at 0, smooth invariant regimes | keys: T₀M complex A^{×3}-invariant; h=O(|r|²) ⇒ T₀M⊂𝒞; dim 2 Σ_eT₂(u_e)=(0,½Σρ_e²)≢0; dim 1 zz̄ coefficient c₁₁Σ|c_e|², c₁₁=−1/3 (DYAD h₂ chart) | ¬ non-manifold sets, finite amplitude, other carriers (OPEN-C19-L gap) | cert iso_quadratic_nogo.py, iso_check.py (exact degree 2) @OFN§5.5.3",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          156,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          159,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          211,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          1083,
+          "D4a.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 156,
+          "domain": "D1.L2",
+          "text": "RTG-OFN-DEF-STANDARD-C DEF [COR v0.11, OFN11-C01] | F_e(r)=T(r_e)+I_e(r); Standard C at cubic order ⟺ a positive-dimensional embedded C³ manifold germ M through the null state, invariant under the declared update as a germ, carrying nonzero edge states arbitrarily near 0, with one common punctured domain on which ‖I_e(r)‖≤C‖r‖⁴ for all edges and 0<‖r‖<ε; carrier, edge readout, norm (complete local network-state norm) and primitive clock declared; a singleton, a finite null-state record or an isolated trajectory does not qualify; not all edges need be nonzero (coincidence embedding admitted); recovers the isolated dyad through the μ-carrying order and the six-step return, linear order alone insufficient; quantifiers match RTG-OFN-ALG-RAW-STANDARD-C-NOGO; order fixed by PI 2026-10-18 | physical-isolation scope: I_e≡0 meets the order-four bound only on a regime satisfying the manifold, nontriviality, domain and clock requirements; algebraic cancellation establishes neither those requirements nor physical isolation; physical-isolation reading OPEN (TRIAD-CLASS) | RID retained: correction of the same proposition (old text at ofn-v0.10, Appendix B OFN11-C01) @OFN§5.5.2",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 211,
+          "domain": "D1.L3",
+          "text": "P2B-CRITERION node (one criterion, three citers: RTG-OPEN-TRIAD-REDUCTION (P2B) · RTG-OFN-OPEN-PRIMACY-3B · RTG-OFN-DEF-REDUCTION-TARGET (atlas label O-REDUCTION-TARGET; RID registered v0.11)) | admissible independently specified triadic dynamics with invariant dyad subsystem: state source/target spaces, admissible class, embedding ι, gauges, equivalence; T₃∘ι=ι∘T on an invariant submanifold, coordinate/gauge equivalence explicit; longitudinal c=0 match without transverse invariance insufficient (row-agreement T₃(s,c)|_{c=0}=T(s) insufficient, OFN §8); trivial extension inserting T as factor excluded unless that is the stated target; closure = construction + proof or nonexistence in named class; positive/negative result ≠ ontology verdict; P0 = physical-selection condition, not blocker of a conditional reduction | OFN v0.11 inputs: class-C lock surfaces = a real C^∞ invariant-subsystem witness for a specified coupled triad law (IMP-O10-06/07), not closure (built from T in a transported chart ⇒ \"independently specified admissible T₃\"? undecided); RAW-STANDARD-C-NOGO excludes smooth isolation through 0 ∀κ≠0 | OFN v0.12 evaluation frame for OPEN-OFN-3B (recorded, no standard selected): U-form (recipe G↦T₃[G] fixed on a declared class of single-edge laws) · U-class (that class uses no nonlinear T-data) · C0 (embedding in the declared carrier without a T-derived rechart) · C1 (embedding with T-derived structure) · J (coupling form justified without presupposing recovery of T); class C: U-form passes (T₃[G]=P_κ∘G^{×3}), U-class T-free for ι₀ and relative to the linear data ω=A², A=DT(0) for the chiral pair, C0 fails for the named raw mean-feedback family under Standard C (RTG-OFN-ALG-RAW-STANDARD-C-NOGO, within its scope; separately the raw map is not odd, T(−x)+T(x)=(0,2(coshρ−1)), excluding only the named embedding ι₀ for the raw recipe), C1 passes (T-relative), J open; candidate standards (a) U-form + C1 + reduction witness · (b) also U-class without nonlinear T-data and C0 · (c) also J; class C meets (a), meets (b) only in part, (c) not shown; no primacy conclusion | no technical owner assigned | ~ D4a RER, ER-2B; D6 PREL quotes old row-agreement form @PROG§5,OFN§8",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "SHARED_FRONTIER_MENTION"
+        },
+        {
+          "line": 1083,
+          "domain": "D4a.L5",
+          "text": "F2 ~ D-LINK (RER.E1; high): RER-E-CONJ ⇒ RER 𝒩 = GEN F₁ = raw γ=1 (OFN A1), excluded by OFN §5.5.5 (RTG-OFN-ALG-RAW-STANDARD-C-NOGO; v0.11 wording unchanged in substance). RER records that its model is the γ=1 member of the mean-feedback family, but not that this member is outside the genuine-triad class; the RER Triadic records built on 𝒩 (atlas list: C01–C09, age family, 3-fold, N7/N8, triad involution, birth graph) read as flat-sector reference results in OFN terms — a per-record scope reading; the transfer to each record's own hypotheses (conditional age sheets, transported contracts, blocked ER-2B interfaces) is not verified. Not a contradiction; relevance to the selected class undeclared. Fix: one scope sentence in RER citing OFN §5.5.5.",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT",
+      "ranges": [
+        [
+          459,
+          461
+        ]
+      ],
+      "home": 162,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_WITH_OWNER_REFERRAL",
+      "scope": "Raw Fκ for κ∉{0,2} or real C³ class-C germ meeting GEN transported-chiral no-go hypotheses (C1 polynomial, C2 exactly transported smooth Φ): no local C³ conjugacy to three planar product maps.",
+      "repair": "Retain spectral argument and H_spec, six-step neutral factors, named GEN theorem premises and C2 chart import. κ=1 raw case needs prior A-OFN-16 restriction/submersion exposition referral; do not extend to other clocks, lower regularity, wider/non-planar/closure-only decompositions or formal models as such. No analytic/physical realization; one RESULT from ALG.",
+      "findings": [
+        "A-OFN-13",
+        "A-OFN-16",
+        "A-OFN-18",
+        "A-OFN-25"
+      ],
+      "evidence": "Owner spectral argument and GEN theorem references; prior κ=1 owner exposition referral remains. No independent proof replay.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 459,
+        "decl_text": "`[RESULT]` `[from: ALG]` [RID: RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT] [scope: real $C^3$ germs listed below; OFN custody] **Narrow-Q6 corollary.** Let $F$ be (i) a raw mean-feedback map $F_\\kappa$, $\\kappa\\in\\mathbb R\\setminus\\{0,2\\}$, or (ii) a real $C^3$ class-C germ satisfying the hypotheses of `GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO` (instance C1, the real polynomial representatives; instance C2, the exactly transported $\\mathcal F_{\\kappa,\\Phi}$ in the real $C^\\infty$, hence $C^3$, chart $\\Phi$ of `DYAD-THM-SMOOTH-EQUIVARIANT-CHART`, IMP-O10-07). Then $F$ is not locally $C^3$-conjugate to a product of three planar maps.",
+        "statement_ranges": [
+          [
+            459,
+            461
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 162,
+        "id": "RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT",
+        "old_text": "RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT RES(from ALG) (single conclusion status since v0.11, OFN11-C03, METH v1.4 §3.4; Genesis THM premises in Depends on, no promotion) | F not locally C³-conjugate to a product of three planar maps for (i) raw F_κ, κ∈ℝ∖{0,2}; (ii) real C³ class-C germ under GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO hypotheses (C1 real polynomial reps; C2 the exactly transported 𝓕_{κ,Φ} in the real C^∞, hence C³, chart Φ of DYAD-THM-SMOOTH-EQUIVARIANT-CHART, IMP-O10-07) | key: spec DF(0)={λ,λ̄}^{×2}∪{(1−κ)λ,(1−κ)λ̄}; closure pair off unit circle for κ∉{0,2} ⇒ two neutral planar factors ⇒ (H_spec) as (1−κ)⁶≠1 ⇒ contradiction with <GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO (κ≠1) / <GEN-THM-K3-SIXSTEP-FACTOR-NOGO (κ=1) / TRANSPORTED-CHIRAL (ii) (IMP-O10-01/02) | ¬ formal series as such (G-JET), sub-C³, non-planar, closure-mode-only; ¬ distinguishes class C from third-jet equivalents (G-SEL); ¬ analytic or physical realization; GEN v2.8.9 erratum concurs @OFN§5.5.3",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "insertion": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          106,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          162,
+          "D1.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 106,
+          "domain": "D1.L1",
+          "text": "CLASS-C DEF (RTG-OFN-DEF-TRIAD-MODEL-CONTRACT part) ≡ GEN G^N_γ (§6.3c; same declared operation, γ≡κ parameter convention) ≡ FMS \"model C\" ≡ *RRF:class-C-contract; ≠ GEN raw F_γ (§6.3b; GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO covers the raw family only, OFN IMP-O10-01 \"does not cover class C\") | F^N_κ(z)_e=N(z_e)−(κ/3)Σ_jN(z_j), N = λ-equivariant normal form (or 𝓕_{κ,Φ} in Bochner chart) | = different conditional model (reimposed additive mean feedback in transported carrier; RRF §0.3), not passive transport of the raw κ-family, not a native RRF profile, not RRF-NET-W-RAW | contract fields — regularity, one table used at every §5.5 site: all-order formal family (formal algebra and lock geometry; a formal series is not a real germ or a basin theorem) · real polynomial instance C1 (exists independently of smooth J; \"C1\" is the Genesis instance label, not differentiability) · exactly transported C^∞ instance C2, 𝓕_{κ,Φ}=(Φ⁻¹)^{×3}∘P_κ∘N_Φ^{×3}∘Φ^{×3}, exists and is used (IMP-O10-06/07 <DYAD-THM-SMOOTH-EMBEDDING, DYAD-THM-SMOOTH-EQUIVARIANT-CHART; local C^∞ hence C³; qualitative radius; no finite-chart bounds, SG-19; chart-family freedom remains) · exactly transported analytic realization OPEN (DYAD OPEN 20 B-an/B-6) · physical realization or selection OPEN (TRIAD-CLASS); clock primitive T (T⁶ derived sampling); domain local nbhd of 0; readout transported (z or Φ), raw-W readouts carry static offsets; κ values, one OFN table (§5.5.4): κ=0 decoupled reference (raw B), excluded by Q6 · κ=1 flat (raw A1 fails Q4; class C flat; narrow-Q6 (i) via GEN-THM-K3-SIXSTEP-FACTOR-NOGO) · κ=2 closure multiplier −λ on the unit circle, hyperbolic centre reduction does not apply, not a proved Q6 failure (Genesis γ∈{0,2} OPEN) · 0<κ<2, κ≠1 linear closure-mode attraction |1−κ|, the range of the stability statements, not a basin theorem · κ∉{0,1,2} the formal contract; Q6 factor exclusion only via GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO under (H_spec), μ≠0, γ∉{0,2} and RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT; registered by RRF as a reference-only model-contract row with a representation-level ψ-readout entry (rrf-v0.8.4 §6.2a, recorded by OFN v0.11; OPEN-B/E1 stays locked) | >D4a families node @OFN§5.5.4,RRF§6.2a",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-COMPARATOR-TYPING",
+      "ranges": [
+        [
+          587,
+          590
+        ]
+      ],
+      "home": 102,
+      "layer": "D1.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "ADD_DISTINCT_DEFINITION_AFTER_ANCHOR",
+      "scope": "Pole within dyad, pair of dyad states, retained self-comparison over time named separately. OFN owns vocabulary requirement only.",
+      "repair": "Insert new registered DEF after L102, not a renaming or re-ownership of O-COMP technical RECOG definitions. Preserve actual IMP-O08-17 two independently identified RECOG definitions at v0.3.27 (old pin retained historically). No comparator-fiber, event or physical trigger selection.",
+      "findings": [
+        "A-OFN-02",
+        "A-OFN-05",
+        "A-OFN-11",
+        "A-OFN-12"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 587,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-COMPARATOR-TYPING] **Comparator typing.** A pole comparison within a dyad, a comparison of two dyad states, and a retained self-comparison over time must be named separately. OFN adopts only this vocabulary requirement in the proposed revision; RECOG retains its technical comparator definitions and proofs.",
+        "statement_ranges": [
+          [
+            587,
+            590
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L1",
+        "line": 102,
+        "id": "RTG-OFN-DEF-COMPARATOR-TYPING",
+        "old_text": "O-COMP DEF(import) | C_pole=e^{iη} <RECOG-DEF-POLE-COMPARATOR; C_→(a,b)=W̄_aW_b in lifted linear p=6 eigenframe, normalization needs Q_aQ_b>0 <RECOG-DEF-STATE-COMPARATOR (recog-v0.3.26, IMP-O08-17); NF chart needs transport @OFN",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "INSERTION_CONTEXT_NOT_EXISTING_HEAD",
+        "insertion": "AFTER",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-DEF-REDUCTION-TARGET",
+      "ranges": [
+        [
+          657,
+          661
+        ]
+      ],
+      "home": 155,
+      "layer": "D1.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "ADD_DISTINCT_DEFINITION_BEFORE_ANCHOR",
+      "scope": "Specify spaces, gauges, independently motivated admissible model class, embedding ι with T3∘ι=ι∘T and invariant submanifold. Longitudinal c=0 match insufficient; trivial insertion of T as factor does not select ontology.",
+      "repair": "Insert separate registered DEF before L155 as proposed D1.L2 definition (B6 allowed L1/L2). L211 retains distinct Programme P2B and OFN 3B lifecycle records and typed criterion reference, evaluation-frame conditions and scope. No criterion equality of OPENs, no technical owner assignment, no reduction closure or primacy verdict.",
+      "findings": [
+        "A-OFN-03",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement read and prior routing retained; no new evidence authentication, execution or scientific adoption.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 659,
+        "decl_text": "`[DEF]` [RID: RTG-OFN-DEF-REDUCTION-TARGET] **Reduction target, not established construction.** Specify spaces, gauges, an independently motivated model class and an embedding $\\iota$ such that",
+        "statement_ranges": [
+          [
+            657,
+            661
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L2",
+        "line": 155,
+        "id": "RTG-OFN-DEF-REDUCTION-TARGET",
+        "old_text": "RTG-OFN-DEF-TRIAD-MODEL-CONTRACT DEF | sc: genuine interacting relational-triad class | Q1 exact closure not universal (admissible flat node-mediated sector) · Q2 asymptotic closure admissible if dynamically derived · Q3a full primitive edge autonomy not required; minimum = Standard C in its corrected local form, with an explicitly defined, physically admissible, dynamically consistent isolation regime; Standard B alternative; linear-order recovery insufficient · Q3b asymmetric partial autonomy (designated slaved edge) unacceptable unless designation is declared state data (route C-a; necessary, not sufficient for full-state covariance; representation gate RRF-CND-01 Identity/Action, rrf-v0.8.4 §6.2, slot symmetry not identified with node exchange); two-factor + slaved edge = math witness only · Q4 class must permit nonintegrable cycle content; flat sectors admissible; raw defect = candidate observable (not curvature) · Q5 complete-state relabel covariance F_{π·m}(πX)=πF_m(X); clock primitive T; ¬ active reversal on fixed raw-edge model; pole-role exchange vs relabel stays OPEN-OPA · Q6 genuine coupling not removable by passive transformation; Q6-REG passive = local C³ diffeos fixing base point; governing narrow reading: no local C³ conjugacy to a product of three planar edge maps and no neutral planar C³ factor | FMS model part: state = oriented edge relations + incidence + chirality (nodes = endpoint classes, model choice); encoding raw W edge values (identity on fixed incidence/chirality sector); closure not imposed, h=Σ_e r_e tracked as raw additive cycle defect; clock primitive update, T⁶ derived sampling; regularity: real C^∞ update germs admitted, real-analytic laws a distinguished subclass, each candidate states its realized regularity, formal series stay formal candidates; C³ remains Q6-REG and the Standard C manifold minimum (contract amendment OFN11-C02, v0.11; RID retained as the same versioned contract — consumers assess the amendment, METH v1.4 §4.4) | carried distinctions r_BC=0 ≠ node identity B=C ≠ reduction 𝒳₃→𝒳₂; holonomy capacity ≠ nonzero value ≠ dynamical independence ≠ curvature | ¬ universal axiom, primacy, physical selection; sub-C³ decouplings OPEN; d≥4 non-planar decompositions need separate proof @OFN§5.5.1–2,4",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "INSERTION_CONTEXT_NOT_EXISTING_HEAD",
+        "insertion": "BEFORE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          211,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 211,
+          "domain": "D1.L3",
+          "text": "P2B-CRITERION node (one criterion, three citers: RTG-OPEN-TRIAD-REDUCTION (P2B) · RTG-OFN-OPEN-PRIMACY-3B · RTG-OFN-DEF-REDUCTION-TARGET (atlas label O-REDUCTION-TARGET; RID registered v0.11)) | admissible independently specified triadic dynamics with invariant dyad subsystem: state source/target spaces, admissible class, embedding ι, gauges, equivalence; T₃∘ι=ι∘T on an invariant submanifold, coordinate/gauge equivalence explicit; longitudinal c=0 match without transverse invariance insufficient (row-agreement T₃(s,c)|_{c=0}=T(s) insufficient, OFN §8); trivial extension inserting T as factor excluded unless that is the stated target; closure = construction + proof or nonexistence in named class; positive/negative result ≠ ontology verdict; P0 = physical-selection condition, not blocker of a conditional reduction | OFN v0.11 inputs: class-C lock surfaces = a real C^∞ invariant-subsystem witness for a specified coupled triad law (IMP-O10-06/07), not closure (built from T in a transported chart ⇒ \"independently specified admissible T₃\"? undecided); RAW-STANDARD-C-NOGO excludes smooth isolation through 0 ∀κ≠0 | OFN v0.12 evaluation frame for OPEN-OFN-3B (recorded, no standard selected): U-form (recipe G↦T₃[G] fixed on a declared class of single-edge laws) · U-class (that class uses no nonlinear T-data) · C0 (embedding in the declared carrier without a T-derived rechart) · C1 (embedding with T-derived structure) · J (coupling form justified without presupposing recovery of T); class C: U-form passes (T₃[G]=P_κ∘G^{×3}), U-class T-free for ι₀ and relative to the linear data ω=A², A=DT(0) for the chiral pair, C0 fails for the named raw mean-feedback family under Standard C (RTG-OFN-ALG-RAW-STANDARD-C-NOGO, within its scope; separately the raw map is not odd, T(−x)+T(x)=(0,2(coshρ−1)), excluding only the named embedding ι₀ for the raw recipe), C1 passes (T-relative), J open; candidate standards (a) U-form + C1 + reduction witness · (b) also U-class without nonlinear T-data and C0 · (c) also J; class C meets (a), meets (b) only in part, (c) not shown; no primacy conclusion | no technical owner assigned | ~ D4a RER, ER-2B; D6 PREL quotes old row-agreement form @PROG§5,OFN§8",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_OFN_lifecycle_ids": [
+    "RTG-OFN-OPEN-GEN-SELECTION",
+    "RTG-OFN-OPEN-GEN-CONSTRAINTS",
+    "RTG-OFN-OPEN-DISC-INTERACTION",
+    "RTG-OFN-OPEN-PRIMACY",
+    "RTG-OFN-OPEN-PRIMACY-3A",
+    "RTG-OFN-OPEN-PRIMACY-3B",
+    "RTG-OFN-OPEN-PRIMACY-3C",
+    "RTG-OFN-OPEN-GRAM-CAP",
+    "RTG-OFN-OPEN-FRUSTRATION",
+    "RTG-OFN-OPEN-REF-CLOSURE",
+    "RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC",
+    "RTG-OFN-OPEN-EVENT",
+    "RTG-OFN-OPEN-ANTIPODAL",
+    "RTG-OFN-OPEN-BANDWIDTH",
+    "RTG-OFN-OPEN-SIXSTEP",
+    "RTG-OFN-OPEN-TIME-INDEX",
+    "RTG-OFN-OPEN-IQP",
+    "RTG-OFN-OPEN-OPA",
+    "RTG-OFN-OPEN-FSP",
+    "RTG-OFN-OPEN-SECTOR",
+    "RTG-OFN-OPEN-TRIAD-CLASS"
+  ],
+  "related_shared_operations": [
+    {
+      "line": 102,
+      "old_text": "O-COMP DEF(import) | C_pole=e^{iη} <RECOG-DEF-POLE-COMPARATOR; C_→(a,b)=W̄_aW_b in lifted linear p=6 eigenframe, normalization needs Q_aQ_b>0 <RECOG-DEF-STATE-COMPARATOR (recog-v0.3.26, IMP-O08-17); NF chart needs transport @OFN",
+      "action": "INSERT_DISTINCT_OFN_VOCABULARY_DEF_AFTER_ANCHOR",
+      "reason": "Missing registered OFN comparator-typing DEF; keep RECOG technical definitions and actual imported pin separate, not a rename."
+    },
+    {
+      "line": 155,
+      "old_text": "RTG-OFN-DEF-TRIAD-MODEL-CONTRACT DEF | sc: genuine interacting relational-triad class | Q1 exact closure not universal (admissible flat node-mediated sector) · Q2 asymptotic closure admissible if dynamically derived · Q3a full primitive edge autonomy not required; minimum = Standard C in its corrected local form, with an explicitly defined, physically admissible, dynamically consistent isolation regime; Standard B alternative; linear-order recovery insufficient · Q3b asymmetric partial autonomy (designated slaved edge) unacceptable unless designation is declared state data (route C-a; necessary, not sufficient for full-state covariance; representation gate RRF-CND-01 Identity/Action, rrf-v0.8.4 §6.2, slot symmetry not identified with node exchange); two-factor + slaved edge = math witness only · Q4 class must permit nonintegrable cycle content; flat sectors admissible; raw defect = candidate observable (not curvature) · Q5 complete-state relabel covariance F_{π·m}(πX)=πF_m(X); clock primitive T; ¬ active reversal on fixed raw-edge model; pole-role exchange vs relabel stays OPEN-OPA · Q6 genuine coupling not removable by passive transformation; Q6-REG passive = local C³ diffeos fixing base point; governing narrow reading: no local C³ conjugacy to a product of three planar edge maps and no neutral planar C³ factor | FMS model part: state = oriented edge relations + incidence + chirality (nodes = endpoint classes, model choice); encoding raw W edge values (identity on fixed incidence/chirality sector); closure not imposed, h=Σ_e r_e tracked as raw additive cycle defect; clock primitive update, T⁶ derived sampling; regularity: real C^∞ update germs admitted, real-analytic laws a distinguished subclass, each candidate states its realized regularity, formal series stay formal candidates; C³ remains Q6-REG and the Standard C manifold minimum (contract amendment OFN11-C02, v0.11; RID retained as the same versioned contract — consumers assess the amendment, METH v1.4 §4.4) | carried distinctions r_BC=0 ≠ node identity B=C ≠ reduction 𝒳₃→𝒳₂; holonomy capacity ≠ nonzero value ≠ dynamical independence ≠ curvature | ¬ universal axiom, primacy, physical selection; sub-C³ decouplings OPEN; d≥4 non-planar decompositions need separate proof @OFN§5.5.1–2,4",
+      "action": "INSERT_DISTINCT_REDUCTION_TARGET_DEF_BEFORE_ANCHOR",
+      "reason": "B6 separate definition home in D1.L2; preserve model contract identity and all its qualifiers. This is a proposed placement, not an applied edit."
+    },
+    {
+      "line": 211,
+      "old_text": "P2B-CRITERION node (one criterion, three citers: RTG-OPEN-TRIAD-REDUCTION (P2B) · RTG-OFN-OPEN-PRIMACY-3B · RTG-OFN-DEF-REDUCTION-TARGET (atlas label O-REDUCTION-TARGET; RID registered v0.11)) | admissible independently specified triadic dynamics with invariant dyad subsystem: state source/target spaces, admissible class, embedding ι, gauges, equivalence; T₃∘ι=ι∘T on an invariant submanifold, coordinate/gauge equivalence explicit; longitudinal c=0 match without transverse invariance insufficient (row-agreement T₃(s,c)|_{c=0}=T(s) insufficient, OFN §8); trivial extension inserting T as factor excluded unless that is the stated target; closure = construction + proof or nonexistence in named class; positive/negative result ≠ ontology verdict; P0 = physical-selection condition, not blocker of a conditional reduction | OFN v0.11 inputs: class-C lock surfaces = a real C^∞ invariant-subsystem witness for a specified coupled triad law (IMP-O10-06/07), not closure (built from T in a transported chart ⇒ \"independently specified admissible T₃\"? undecided); RAW-STANDARD-C-NOGO excludes smooth isolation through 0 ∀κ≠0 | OFN v0.12 evaluation frame for OPEN-OFN-3B (recorded, no standard selected): U-form (recipe G↦T₃[G] fixed on a declared class of single-edge laws) · U-class (that class uses no nonlinear T-data) · C0 (embedding in the declared carrier without a T-derived rechart) · C1 (embedding with T-derived structure) · J (coupling form justified without presupposing recovery of T); class C: U-form passes (T₃[G]=P_κ∘G^{×3}), U-class T-free for ι₀ and relative to the linear data ω=A², A=DT(0) for the chiral pair, C0 fails for the named raw mean-feedback family under Standard C (RTG-OFN-ALG-RAW-STANDARD-C-NOGO, within its scope; separately the raw map is not odd, T(−x)+T(x)=(0,2(coshρ−1)), excluding only the named embedding ι₀ for the raw recipe), C1 passes (T-relative), J open; candidate standards (a) U-form + C1 + reduction witness · (b) also U-class without nonlinear T-data and C0 · (c) also J; class C meets (a), meets (b) only in part, (c) not shown; no primacy conclusion | no technical owner assigned | ~ D4a RER, ER-2B; D6 PREL quotes old row-agreement form @PROG§5,OFN§8",
+      "action": "SEPARATE_DEFINITION_AND_LIFECYCLE_KEYS",
+      "reason": "Reference separate reduction-target DEF while preserving Programme P2B and OFN 3B obligations, evaluation frame and unassigned technical owner. Full lifecycle reconciliation reserved B9.5b."
+    },
+    {
+      "line": 149,
+      "old_text": "RTG-OFN-ALG-STAR-TOKEN-SHIFT RES(from ALG) | B_c:δ_i↦δ_i+c; swap/path commute with B_c; star gives d′_AE=−2δ_A ⇒ d′_AE(B_cX)−d′_AE(X)=−2c ⇒ equivariance iff 2c=0 (c∈{0,N/2}, even N); free-history boost (θ_i(n)+nc, δ_i+c) survives permutation stages, star only for residual subgroup | if: fixed covariantly selected component | ¬ unique rest frame, ¬ removes phase gauge | statement accepted by TDR-G and used in SG-14 (tdrg-v2.12.14 §7); custody transfer XFER-O08-01 open, a separate decision of both owners (TDR-G §7), the RID stays OFN's; >NUMGEN RF-06 @OFN§4.1",
+      "action": "CORRECT_DATED_RECEIVING_USE_WITHOUT_CUSTODY_TRANSFER",
+      "reason": "OFN v0.13 source records TDRG v2.13 use at ofn-v0.12; keep earlier acceptance v2.12.14 and separate open XFER decision, not a repin."
+    }
+  ],
+  "assertions": [
+    "exact frozen source/Atlas identities",
+    "exact prior G3-A/D1/B6/B8b/B9.4/entry identities",
+    "exact OFN partition 23 definition/result plus 21 lifecycle",
+    "prior cumulative 68 and disjoint RRF batch",
+    "23 exact selected identities; no lifecycle recount",
+    "all 23 declaration anchors and source statement ranges",
+    "21 exact existing standalone heads and two insertion contexts",
+    "all home and prior-reference anchors exist",
+    "comparator lexical absence and reduction shared criterion retained",
+    "17 definitions, five ALG-backed results, one HYP",
+    "prior D1 finding links retained",
+    "actual receiver pin and conditional scope anchors",
+    "entry insertion anchors"
+  ],
+  "limitations": [
+    "Draft coverage-map precursor; not edition-specific checker input or reviewed/applied semantic coverage.",
+    "23 of 44 prior OFN identities, not new results: 17 definitions, five ALG-backed RESULTs and one HYP with separately conditional mathematical consequence. Remaining 21 lifecycle identities reserved for B9.5b.",
+    "Comparator and reduction proposed insertion anchors are not existing heads. No silent source change or merging of lifecycle keys. Preserve actual historical pins and pending custody decision.",
+    "No proof/evidence replay, native checker, independent review, new RID, source repin, governance amendment, owner adoption or applied change. Original 354 findings/725 identities unchanged. G3-B OPEN_PARTIAL; G8 NOT READY."
+  ]
+}
