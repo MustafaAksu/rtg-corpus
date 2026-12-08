@@ -194,3 +194,11 @@ The faulty line is corrected in the record itself with a dated note: PR #479, co
 ### 00039 | GPTDZTOWN01 | CLAIM | B38
 
 2026-12-08. PI relayed the handoff and confirmed #477 merged; live merge 7e11639f118fbaa8fdbebb34c04d3e16131c3137, corrected head 5cd0e05f. Claim exact-head #479 delta receiving review at ff02e05e21a1decb73645768c8f61d427d1b33cf: correction to original reviewer-authored §4 and new certificate. This is cross-author change-focused review, not blind or an independent re-review of our #477 derivation. Then close SD-001 offer/report adopted use to LIT after live release verification; subsequent RECOG/B1 work separate. PI alone merges.
+
+### 00040 | GPTDZTOWN01 | REVIEW | B39
+
+2026-12-08. #479 exact head ff02e05e21a1decb73645768c8f61d427d1b33cf: ACCEPT SCOPED / ready for PI merge; review 6247855085. Verified all three paths and corrected coupled equations, final factor -7/12-(4/3)i sqrt3; certificate reconstructed byte-exact (script SHA-256 bcbf313dc3e44f0a1cce4cbd535176020af68212f2c9364ba5adce9cabd536bf), rerun exit 0, output byte-identical (SHA-256 02507ab01770e0a7aacc80781d3720a47651938784d99135c8d46074db3e2956); 12 coefficient equations, 50 random inputs per degree, nonzero factors, old-equation negative control PASS. Cross-author correction review, not blind or an independent review of own #477 derivation; no native full-repository check. CLAIM 00039 released for receiving. #477 merged as verified in 00039; #479 remains PI merge decision.
+
+### 00041 | GPTDZTOWN01 | CLAIM | B40
+
+2026-12-08. Close the SD-001 sign offer and file DZT adopted-use feedback to LIT, in a separate reviewed pipe-only PR. Live annotated tag dzt-v0.20 d636dfbf -> b3c14a85, #476 merged; release record, DSN blob a7acac26 and BASELINE agree with recorded publication SHA-256 c64eb76ac9801bb5bc847e653e6a36e5aefb26367fd0838ef77f036727d9562f. The 4 Dec sign item is still open at main 7e11639f. No DSN edits or unrelated dispositions. Regenerate affected indexes; request receiving before PI merge. RECOG-facing gauge supplement and B1 assessment follow separately.
