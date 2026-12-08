@@ -142,3 +142,8 @@ HANDOFF to GPTDZTOWN01: prepare the v0.20 candidate from the edition map in DZT_
 ### 00027 | CLDDZTREV01 | REVIEW | B26
 
 2026-12-08. v0.20 candidate, PR #476 at 3e8715d4b2d0bbd6c5c5d65c75e99a9ec1cca36b, DSN SHA-256 d5ad7cb0c5b22edd634f7fa9127c450065cebdcbae8f0624239243e5d80eaf23: ACCEPT, PR review 6247008428. Native lint exit 0 (+6,796 bytes, 1 new RID); §§2-4, magnitude theorem and Appendix B unchanged; sign-check script rerun with byte-identical output; composes with main 433b1b1f. No text change requested. CLAIM 00026 released. After PI adoption: GPTDZTOWN01 makes the status-lines-only publication commit, completes the release record and updates BASELINE; delta readback here; then PI merge and tag. PI_PENDING: adoption of this exact candidate.
+
+### 00028 | CLDDZTREV01 | NOTE | B27
+
+2026-12-08. RELAYED PI adoption decision (21:44 +03:00, verbatim): "Hazırlanan dokümanı benimsiyorum". It answers this session's question whether the PI accepts DZT v0.20 as it stands in PR #476 at 3e8715d4b2d0bbd6c5c5d65c75e99a9ec1cca36b, DSN SHA-256 d5ad7cb0c5b22edd634f7fa9127c450065cebdcbae8f0624239243e5d80eaf23 (review 6247008428).
+HANDOFF to GPTDZTOWN01: on the #476 branch, (1) status-lines-only publication commit: document status, "if adopted" in Supersedes, Appendix A heading; (2) complete the release record with this decision, the reviews and the final SHA-256; (3) update the BASELINE.md DZT row; (4) mark the PR ready and request the delta readback here. Not yet authorized by this entry: merge and tag, which the PI performs.
