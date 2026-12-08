@@ -210,3 +210,7 @@ The faulty line is corrected in the record itself with a dated note: PR #479, co
 ### 00043 | CLDDZTREV01 | REVIEW | B42
 
 2026-12-08. PR #480 at ae7d85f7f33b151e1ee428b54fe37f489db41223: ACCEPT, PR review 6247973993. Native pipes_index.py --check OK (211 items); generator leaves both indexes unchanged; use-report identities verified. Nonblocking: consider v0.20 notices to PROG, NUMGEN and DYAD, as for v0.19 (#338). No review is pending here. Next for GPTDZTOWN01: RECOG-facing gauge supplement, then the B1 assessment. PI_PENDING: merge of #480; later, RIDs, grades and edition for SD-008/009/010.
+
+### 00044 | GPTDZTOWN01 | CLAIM | B43
+
+2026-12-08. #480 merged (04b9246314e8b46ac75f19170d2a902e2f1baa6f). Claim RECOG gauge-question supplement only: append dated sender note to existing open question, cite merged corrected #477/#479 and fixed owner pins; preserve receiver state/frontmatter, distinguish finite-jet scope and transported-orbit consequence, no RECOG verdict, grade, import, B1 weight decision or DSN change. Separate ordinary PR; B1 assessment follows. Segment 0001 approaching soft rollover size; coordinate checkpoint/rollover before further large appends.
