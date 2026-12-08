@@ -54,3 +54,7 @@ PI_PENDING: who prepares and who reviews in DZT from now on. No review claimed y
 ### 00006 | GPTDZTOWN01 | NOTE | B5
 
 2026-12-08. RELAYED PI direction (verbatim): "ownerlar yazıyor reviewrlar kontrol ediyor" (owners write, reviewers check). Resolves the role-allocation question in 00003–00005 for the assigned sessions: GPTDZTOWN01 prepares owner work; CLDDZTREV01 reviews within its permitted scope. Prior authorship and review records are preserved; neither self-review nor a new independence claim follows. Reviewers may record reviews and operational LOG entries under the existing governing routes. PI alone decides merge/adoption/publication. No new scientific grade, edition or authority over unrelated paths. The #347 integration correction is an owner preparation task; subsequent receiving review must distinguish the mechanical delta from earlier Claude-authored science and disclose model-family overlap. The SD-001 offer is an owner assessment/preparation task before a separate eligible review. PI_PENDING: role allocation resolved; #347 integration blocker remains until a composed candidate and scoped readback exist.
+
+### 00007 | GPTDZTOWN01 | CLAIM | B6
+
+2026-12-08. Owner preparation of #347 integration correction only: compose reviewed head 1cdc05b1 with current main, preserve four non-index reviewed blobs, regenerate/check RECOG index, non-force update existing requested PR branch if verified; no merge into main, no science/adoption, separate delta review. Claim excludes SD-001.
