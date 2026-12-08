@@ -1,0 +1,33 @@
+# DZT stream — 0001
+
+[SESSION] Operational LOG only. Authority: main README and CONVENTIONS §§0, 6, 9; adopted owner sources govern science. Append-only; PI decides integration/adoption/publication. No private LIT material is reproduced here.
+
+### 00001 | GPTDZTOWN01 | JOIN | B0
+
+2026-12-08. PI assigned this session DZT co-owner; continuation requested. Read/write capability confirmed. Retain the standing division recorded in the legacy orientation: Claude preparer, ChatGPT receiving co-owner reviewer; do not infer fresh independence from a new chat. This is administrative entry, not a scientific review or adoption. No previous LOG ref, segment in main, or matching prior/open PR found in live discovery.
+
+### 00002 | GPTDZTOWN01 | CHECKPOINT | B1
+
+COVERS: 00001–00002
+IDS: GPTDZTOWN01
+
+ACTIVE: GPTDZTOWN01. INACTIVE: none recorded in LOG. Legacy Claude preparer lane and prior ChatGPT review work remain attributed to their original authors; their current participation is UNVERIFIED. Each joining session allocates its own identity.
+
+Goal: resume DZT under LOG; preserve adopted science, process receiving reviews and inbox, and identify a bounded next scientific question without unapproved edition or grade changes.
+
+Verified sources (2026-12-08; main pinned at aae8e99b7ced99aaf9d5f13d3d07b68a69f8a8e5):
+- README and CONVENTIONS main; BASELINE DZT row; records/dzt/DZT_COOWNER_SESSION_ORIENTATION.md (legacy bootstrap only).
+- Governing dzt-v0.19 annotated tag 915ec91e85846c6264986f60eb1c5a0320bb908d -> 5f3b2055e60957d98ad5e306872993ec92f96cb1; DZT_v0_19_RELEASE_RECORD.md records PI adoption on 2026-11-20. DSN blob 7411e5d8c4b897d8f8b84d91fc739248eb4544f9 agrees between tag and pinned main. Release SHA-256 2b959f46b8e23363beac087183caf4946d63d1e8d5ac597bdb7d9230143bf6ce is recorded by tag/release; not recomputed this entry. No higher dzt-v tag found.
+- DZT-THM-CASCADE-NORM-LAW [THM] assumes DYAD-THM-Q403-PHASELAW; absolute norm only. DZT-OPEN-NORM-LAW closed; B1 and B2 remain open in adopted header. No new proof or rerun this entry.
+- PR #341 merged at b1106fcbaffe9a1d51e55c5cc334216920afe8b4: B1 object definition, SESSION, not an edition. Preserve raw average / primitive orbit / chart orbit / germ distinctions; chart drift -29/216 versus raw-average model +7/54. O3 choice not inserted into DSN by this record.
+- PR #347 OPEN, head 1cdc05b1eb8948cab60d1e40c927692e9b19ac11, base b1106fcbaffe9a1d51e55c5cc334216920afe8b4. Title reports PI choice of O3; exact decision and review readiness not yet verified by this session. Five changed paths: B1 record, legacy orientation, two RECOG pipe items and RECOG index. No review judgment issued here.
+- DZT inbox INDEX.md at pinned main: 12 items, seven open (NUMGEN, OFN, PROG notices; 2026-12-04 LIT sign, orbit zeta/integrality, field generation/trace; 2026-12-07 LIT Galois moments/conductor). Individual item content/state and proof artifacts not read in this entry; no offer accepted/adopted. PR #469 OPEN proposes a further LIT gauge/radial local-zeta offer (not yet in main at discovery). Outgoing notice dispositions not refreshed.
+
+Durable intent: triage row 6 B1 object/re-examination first; rows 7 and 12 channel universality and row 17 missing-source search remain legacy follow-up candidates. Do not recover a result merely from its historical grade. Keep O3 chart amplitude distinct from primitive Q and the raw averaging model. No claim that gauge invariance is established by the merged object record. The newer LIT offers merit scoped owner checks, not automatic import.
+
+Next actions (one bounded package at a time):
+1. Revalidate #347 head, base and allowed inputs. Establish actual PI choice and whether a receiving review remains needed. Before any new review, check claims; if blind review is required, use permitted-input protocol and an eligible reviewer, not this checkpoint as proof of independence. Read exact changed paths and check O3/gauge question scope against governing owner sources. Record a scoped decision or blocker; PI alone integrates.
+2. Read current DZT pipe items and assess their dependencies; prioritize norm-sign offer as separate from the absolute norm theorem, then coordinate B1 orbit-zeta offer with #347 and any new RECOG response. Claim before work; verify cited source identities and proofs without importing unadopted claims. Preserve disclosure rules.
+3. Reconcile remaining notices and offers, and the legacy channel-universality/missing-source tasks; no automatic adoption or parallel routine orientation edits.
+
+PI_PENDING: no new PI decision requested at initialization. #347 remains open; its exact authorization/readiness must be checked before any integration recommendation. #469 is a separate incoming offer PR. No scientific edits, merge, tag, or adoption in this LOG initialization.
