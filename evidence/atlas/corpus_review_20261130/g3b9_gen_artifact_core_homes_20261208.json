@@ -1,0 +1,895 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.9e.1",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN05",
+  "claim": "00153",
+  "parent": "6b8504d46177f3d87d7003792feb5a24dc292079",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "GEN": {
+      "tag": "gen-v2.10",
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "commit": "12bb2b399a742fd08a97b7de8e121d9f817d9b72",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+      "bytes": 169200,
+      "lines_LF": 1420,
+      "manifest_sha256": "63c3b020d9c63a43a2e5e9a43c411fad2d07dfcab33995bd928683435bb13d62",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+    "git_blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+  },
+  "D4A": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+    "git_blob": "824bf4fcb182d5900513cbbec4378db662f8f64f"
+  },
+  "D4B": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+    "git_blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed"
+  },
+  "B7b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+    "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_gen_local_routing_20261207.json",
+    "git_blob": "57beb92b012291ed1c33e02c4abf5f8f95f57751"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_gen_import_negative_homes_20261208.json",
+    "git_blob": "0ed945faf47e251ccd0fca78eb29bea37529893f"
+  },
+  "prior_audit": {
+    "path": "records/atlas/ATLAS_CORPUS_REVIEW_20261130.md",
+    "git_blob": "76d88a7ff987bd94018acecc03cef7434e7d1866"
+  },
+  "source_custody": {
+    "freeze_tree": "485bba647ee80f66ae0494f212ef726fadff34d7",
+    "tree_entries": 4291,
+    "tree_truncated": false,
+    "verification": "Frozen tree previously inspected this turn; basename locators are not historical byte authentication. Prior §7.2A and §7.3 results attributed.",
+    "discrepancy": "OPEN custody/completeness discrepancy: exact frozen candidate independent_rederivation.py (3b25362c…, 3084 bytes) describes C1–C6 in its docstring but its executable body ends after C1/J_Q and omega checks. The accompanying named report (2d6e8f17…) claims C1–C6 confirmations. The located script alone cannot reproduce the full report as written. Historical original identity, missing continuation/other execution and report binding remain UNVERIFIED; owner/G5 reconciliation required. No claim that the historical independent work did not occur, no scientific refutation, no fresh run.",
+    "script": {
+      "path": "upload/corpus-originals-20261123/independent_rederivation.py",
+      "git_blob": "3b25362c6b45541a50510e40f17646845ac0bd1d"
+    },
+    "report": {
+      "path": "upload/corpus-originals-20261123/INDEPENDENT_REDERIVATION_REPORT.md",
+      "git_blob": "2d6e8f17660c116afb154c80a0f6363842a60007"
+    }
+  },
+  "scope": {
+    "selected_prior_identities": 5,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 308,
+    "cumulative_B9_dispositions": 313,
+    "remaining_prior_identity_rows": 412,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_cert_references": 3,
+    "proposed_provenance_references": 2,
+    "proposed_exclusions": 0,
+    "GEN_prior_rows_with_B9_dispositions": 55,
+    "GEN_remaining_artifact_rows": 11,
+    "prior_B7b_literal_gap_rows": 1
+  },
+  "records": [
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-SATURATION",
+      "home": 1054,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "RESULT",
+      "route": "REDUCED_WRAPPER_NUM_SUPPORT",
+      "action": "ATTACH_EXACT_PROVENANCE_ONLY",
+      "scope": "`[RESULT]` `[scope: reduced birth-race model]` **Hard-saturation (resolved v2.2).** The saturation ceiling $Q_d^*\\approx1.13\\times10^{-2}$ and control value $Q_d(n_{\\rm ctrl})\\approx5.6\\times10^{-3}$ are now artifact-certified (`genesis_birth_race_model.py`) and recorded in §6.6. These are reduced-model (full-$\\mathcal{P}_4$ scalar race) results, not scalar-M or constrained-resolvent claims; full-UV confirmation remains open. `[RID: GEN-ART-SATURATION]`",
+      "repair": "Retain exact artifact key separately from unnumbered reduced-race result; source-reported certificate and checksum scope, fixed-point/scan/control-loss values only for named scalar wrapper and windows. Race and checksum files located by name in frozen upload; prior audit inspected scalar closure, not authenticated old executed artifacts. No proof of universal no-cascade or arbitrary realizable phase distribution; no scalar-zero→vector-zero inference. NUMGEN NG-10 uses historical gen-v2.9 pin (IF37); actual use to G4. L1200 duplicate context, L540 NUM support, not additional homes.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-04",
+        "A-GEN-05",
+        "A-GEN-07",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1112,
+        "decl_text": "`[RESULT]` `[scope: reduced birth-race model]` **Hard-saturation (resolved v2.2).** The saturation ceiling $Q_d^*\\approx1.13\\times10^{-2}$ and control value $Q_d(n_{\\rm ctrl})\\approx5.6\\times10^{-3}$ are now artifact-certified (`genesis_birth_race_model.py`) and recorded in §6.6. These are reduced-model (full-$\\mathcal{P}_4$ scalar race) results, not scalar-M or constrained-resolvent claims; full-UV confirmation remains open. `[RID: GEN-ART-SATURATION]`",
+        "statement_ranges": [
+          [
+            1112,
+            1112
+          ],
+          [
+            1263,
+            1263
+          ],
+          [
+            1003,
+            1003
+          ],
+          [
+            133,
+            133
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1112,
+              1112
+            ],
+            "text": "`[RESULT]` `[scope: reduced birth-race model]` **Hard-saturation (resolved v2.2).** The saturation ceiling $Q_d^*\\approx1.13\\times10^{-2}$ and control value $Q_d(n_{\\rm ctrl})\\approx5.6\\times10^{-3}$ are now artifact-certified (`genesis_birth_race_model.py`) and recorded in §6.6. These are reduced-model (full-$\\mathcal{P}_4$ scalar race) results, not scalar-M or constrained-resolvent claims; full-UV confirmation remains open. `[RID: GEN-ART-SATURATION]`"
+          },
+          {
+            "range": [
+              1263,
+              1263
+            ],
+            "text": "- [RID: GEN-ART-SATURATION] :: isolated-$K_4$ fixed-point ceiling $Q_d^*\\approx1.13\\times10^{-2}$ :: `[RESULT]` `[scope: reduced birth-race model]` — `genesis_birth_race_model.py`, checksum `checksum_v272.py`; recorded control-loss values are window-dependent (≈5.6×10⁻³ over the lower window, 2.3×10⁻³ at $Q_{s,0}=5×10^{-2}$). Source location resolved; campaign validation is not re-performed by v2.8.5."
+          },
+          {
+            "range": [
+              1003,
+              1003
+            ],
+            "text": ""
+          },
+          {
+            "range": [
+              133,
+              133
+            ],
+            "text": "- $\\mathcal{P}_4$-only cascade within the reduced birth-race model: `[RESULT]` `[scope: reduced birth-race model]` ✓ — **impossible**. Checksum-certified (`checksum_v272.py`): the full-$\\mathcal{P}_4$ scalar race saturates at $Q_d^* \\approx 1.13\\times10^{-2}$ (shear $1.133\\times10^{-2}$, recoil $1.166\\times10^{-2}$), with control-loss value $Q_d(n_{\\rm ctrl}) \\approx 5.6\\times10^{-3}$ across the lower window $Q_{s,0}\\in[10^{-3},10^{-2}]$ (declining to $2.3\\times10^{-3}$ at $Q_{s,0}=5\\times10^{-2}$), and $\\max_{\\rm scanned}Q_d = 5.67\\times10^{-3} < Q_{d,\\rm thresh}=0.05$ over both $\\kappa$ policies. This is scoped to the reduced model, **not** a theorem over arbitrary $\\mathcal{M}_{\\rm phase}$: the question of the physically selected distribution remains open (sub-items above). Cascade requires a non-$\\mathcal{P}_4$ source (OPEN-GEN-II-7B)."
+          }
+        ],
+        "file_locators": [
+          {
+            "path": "upload/corpus-originals-20261123/genesis_birth_race_model.py",
+            "git_blob": "f636e4446043c1dde7b82142594a08f709ad85c1",
+            "size": 11849,
+            "locator_state": "FROZEN_TREE_NAME_CANDIDATE_ONLY",
+            "historical_identity": "UNVERIFIED",
+            "prior_audit_sha256": "5ba0eeea61bc4778488deaaf753f4c62abb22c6879d3900a89cbeb5c28f45078",
+            "verification": "Prior audit §7.3 hash/read of scalar wrapper; not run."
+          },
+          {
+            "path": "upload/corpus-originals-20261123/checksum_v272.py",
+            "git_blob": "c8061681d955ca20105656e16221ef1b023ff9ae",
+            "size": 3002,
+            "locator_state": "FROZEN_TREE_NAME_CANDIDATE_ONLY",
+            "historical_identity": "UNVERIFIED",
+            "verification": "Frozen tree locator and source-read this turn; no execution or historical hash authentication."
+          }
+        ],
+        "prior_independent_support": [],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1054,
+        "id": "GEN-ART-SATURATION",
+        "old_text": "GEN-ART-SATURATION RES | sc: reduced birth-race model (genesis_birth_race_model.py, checksum_v272.py) | full-𝒫₄ race fixed point Q_d*≈1.13e−2 (shear 1.133e−2, recoil 1.166e−2) ≈23% of Q_d,thresh=0.05; control-loss Q_d(n_ctrl)≈5.6e−3 for Q_s,0∈[1e−3,1e−2], 2.3e−3 at Q_s,0=5e−2; max scanned 5.67e−3; identical-cell aggregation m𝒫₄ cannot move the 𝒫₄=0 zero ⇒ 𝒫₄-only cascade impossible in this model | ¬ theorem over arbitrary ℳ_phase; ¬ full UV | @§6.6",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          184,
+          "D1.L2",
+          "EVIDENCE_ID_MENTION"
+        ],
+        [
+          540,
+          "D2.L2",
+          "EVIDENCE_ID_MENTION"
+        ],
+        [
+          549,
+          "D2.L2",
+          "EVIDENCE_ID_MENTION"
+        ],
+        [
+          1054,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ],
+        [
+          1200,
+          "D4b.L2",
+          "EVIDENCE_ID_MENTION"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [
+        {
+          "line": 184,
+          "text": "*PROG:IF-register | IF01 METH→PROG normative · IF02 OFN→DYAD constraint (commitments, not derivation of T; DYAD pin v0.12, programme context) · IF03 OFN→TDRG constraint and declared import (RTG-OFN-ALG-STAR-TOKEN-SHIFT for SG-14; claim pin v0.10, v0.6/v0.7 historical) · IF04 DYAD→TRIAD (fracture state, local return, frame; v6.4.23 claim by claim) · IF05 DYAD→GEN (v6.4.13 historical proof pins; v6.4.22 §6.3c (C2); v6.4.23 DYAD-ALG-NU5-P5) · IF06 GEN→TRIAD (tetrahedral seed, metric conventions; v2.9 claim by claim, radial polynomial held at v2.8.7) · IF07 TRIAD→GEN (T-6 scoped exports; v1.7 claim by claim) · IF08 GEN→UVM (secular frame, norms, cascade test; GEN keeps verdict custody; v2.8.5) · IF09 UVM→GEN requested UV blocks (open; no cascade implied) · IF10 DYAD→UVM · IF11 TRIAD→UVM (chirality, seed comparison; OPEN M's own pin v1.6) · IF12 DYAD→NUMGEN continuous (v6.4.18; v6.4.22 for the L-PHASE row-A remainder) · IF13 TDRG→NUMGEN DISC · IF14 NUMGEN→RECOG by RID at v1.21 (N5AS1 DEFECT/INF1, L1, N1C, GAP-LOCK Lemma 3 by NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO; v1.15 producer pins retained where load-bearing) · IF15 GEN→RECOG (B, J_Q, pairings, phase memory) · IF16 DYAD→RECOG (map, return coefficients, normal form, chart laws, row-A bridge and C₇ rows; v6.4.23 by RID and section) · IF17 RECOG↔DYAD mutual citation (bridge-lemma statement RID Dyadic's, general-p proof RECOG's; retired as transfer-proposal; settled) · IF18 DYAD→DZT · IF19 DZT→DYAD feedback-proposal (open) · IF20 DYAD→AZ-A reference-only · IF21 TDRG→AZ-B/C · IF22 LEGACY→PREL historical · IF23 PREL→UVM historical-hypothesis (harmonic/log-frustration, ladder priors) · IF24 NUMGEN→OFN reference-only feedback (OFN §11.3: RF-O08-09, -10, RF-O09-04) · IF25 TDRG→GEN blocked-cross-branch (consumer pin v2.12.14; blocked until a named P1 bridge) · IF26 RECOG→DYAD (R9 memory as `[assuming:]` of OPEN 3/21; reciprocal amplitude; v0.3.22 claim-level) · IF27 NUMGEN records RECOG as consumer and RECOG's explicit-domain A1a/A1b theorems as independent agreement, not inputs (v0.3.24) · IF28 RECOG→OFN claim-level IMP-O08-17–19, IMP-O09-01–03 (further RECOG feedback reference-only) · IF29 RRF→DYAD/TRIAD/RECOG/OFN standard reference (all v0.8.4) · IF30 owners→RRF verbatim import with RID · IF31 OFN↔RRF class-C contract (OFN N-O10-3 / RRF §6.2a; RRF pins OFN v0.10, OFN pins RRF v0.8.4) · IF32 DYAD/GEN/TDRG→OFN claim-level imports (IMP-O08-01–16, -20; IMP-O10-01–07), TRIAD/UVM→OFN reference-only · IF33 RER, IF34 FMS, IF35 ER2B noncanonical records (RER RECOG pin v0.3.20 frozen) · IF36 owners→ATLAS derived map · IF37 GEN→NUMGEN (GEN-ART-SATURATION, NG-10 only; v2.9) · IF38 NUMGEN→GEN (NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE route row; v1.21); consumer pins per row @PROG§7.2",
+          "role": "EVIDENCE_ID_MENTION"
+        },
+        {
+          "line": 540,
+          "text": "GEN-ART-SATURATION NUM (GEN-owned) | Q_d*≈1.13×10⁻² reduced P₄ birth-race ceiling | >NG-10 | @GEN§6.6",
+          "role": "EVIDENCE_ID_MENTION"
+        },
+        {
+          "line": 549,
+          "text": "*ATLAS:checked-D2 | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: DYAD Λ₃=L_Θ+τD₃ coefficientwise (−49√3/72, 1/24, 23√3/144, −19/48); 517·(256/225)²=33882112/50625; 4√3/3=(2√3/3)/(1/2); μ=6λ̄n₂₁ consistent with GEN n_T; NUMGEN six-step jet through degree 4 (Δρ₃, Δη₃, Δρ₄, Δη₄, ΔQ₄=−Q², ΔQ₅≡P₅); C5=1/3+13/24+11√3/18+√3/8; Θ=0 coefficient −25√3/48; σ(A)={φ,φ⁻¹}; 19/250000<1/625≤1/400; 3τ/π=6τ/(2π); C7B-T4 −1404=9·(−156), −576=6·(−96); Q₈=0, arg Q_p=π/2+6π/p (p=12..24), Q₁₂=−13+15√3/2; p=12 reduced norm 169−675/4=¼; AZ Thread A c₀₅^(1,6) = DYAD n₀₅=43/17280−227i√3/155520 | numerical: DZT N_+(M_p)=√|∏_{k∈(ℤ/p)*}σ_k(Q_p)| from the closed form (80-digit evaluation matched to rationals): p=12 ¼, 16 ⅛, 20 ¼, 24 ⅛, 28 ⅛, 36 ⅛, 40 25/16, 44 1/32, 56 1/64, 72 9/64, 88 1/1024 (q=11≡3 clean), 104 169/4096 (13²), 120 1/256 (q=15 clean), 136 289/65536 (17²), 200 25/2²⁰;  1.51632·1.06252=1.6111203264≈1.61112≤403/250; K_A=3.95020+669.276·(3/64)≈35.3225≤8831/250; K_B=3.88362+211.010·(3/128)≈8.8292≤883/100; 33882112/50625≈669.276; C5≈2.149981844460424; A(φ) harmonic form (max deviation 1.4×10⁻¹⁵); sup|A|≈1.63878≤1.6931; q* identities to ~10⁻⁴⁸; Δη_future≈0.0312006513266494699; P3 (e^{0.1}−1)²+2(1−cos0.1)²≈0.0111108≤0.0123957<¼; √(2·2209·10⁻⁶)≈0.066468; e^{√3π/6}≈2.4766322710964233, square root ≈1.5737319566; 3τ/π≈1.10266 (C6, GAP-LOCK 2, INF-2 consistent); arcsin 0.04654≈0.046557<π/6; J_{±6}(∓1)≈2.0938338002×10⁻⁵ | source: C5-SYN-13 sequence |Δ|≤13; M2-1 expansion; C7C-0 sign; GEN-ART-SATURATION value matches GEN",
+          "role": "EVIDENCE_ID_MENTION"
+        },
+        {
+          "line": 1200,
+          "text": "GEN-ART-SATURATION RES | sc: reduced birth-race model (genesis_birth_race_model.py, checksum_v272.py) | full-𝒫₄ race fixed point Q_d*≈1.13e−2 (shear 1.133e−2, recoil 1.166e−2) ≈23% of Q_d,thresh=0.05; control-loss Q_d(n_ctrl)≈5.6e−3 for Q_s,0∈[1e−3,1e−2], 2.3e−3 at Q_s,0=5e−2; max scanned 5.67e−3; identical-cell aggregation m𝒫₄ cannot move the 𝒫₄=0 zero ⇒ a 𝒫₄-only cascade is impossible in this model | ¬ theorem over arbitrary ℳ_phase; ¬ full UV | @GEN§6.6",
+          "role": "EVIDENCE_ID_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-G3D-SEED",
+      "home": 1043,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ALG",
+      "route": "CUSTODY_LIMITED_EXACT_SUPPORT",
+      "action": "ATTACH_EXACT_EVIDENCE_ID_WITH_CUSTODY_LIMITS",
+      "scope": "- [RID: GEN-ART-G3D-SEED] :: vector apex seeding $G_{3,d}(s,c,0)$ four-channel closed form; $Q_{d,1}^{[s^3]}=\\tfrac{7}{1024}Q_s^3$ :: `[ALG verified]` — `genesis_k4_route_census.py`",
+      "repair": "Keep exact artifact reference and local four-channel seed result distinct. Census candidate is name-only historical identity; original P4/census custody-A remains. Prior SESSION exact six-composition reconstruction on candidate E,T and owner indep-INB G7a/G7b consistency from printed P4 are different evidence routes; neither recovers original. Preserve 7/1024 Q_s³ and 61/34992 Q_c³, suppression under canonical birth gauge, not physical apex embedding, UV source norm or full next-block increment. Existing B9.9b P4/seed result RIDs not recounted.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-03",
+        "A-GEN-11",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1260,
+        "decl_text": "- [RID: GEN-ART-G3D-SEED] :: vector apex seeding $G_{3,d}(s,c,0)$ four-channel closed form; $Q_{d,1}^{[s^3]}=\\tfrac{7}{1024}Q_s^3$ :: `[ALG verified]` — `genesis_k4_route_census.py`",
+        "statement_ranges": [
+          [
+            1260,
+            1260
+          ],
+          [
+            967,
+            967
+          ],
+          [
+            949,
+            951
+          ],
+          [
+            1298,
+            1299
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1260,
+              1260
+            ],
+            "text": "- [RID: GEN-ART-G3D-SEED] :: vector apex seeding $G_{3,d}(s,c,0)$ four-channel closed form; $Q_{d,1}^{[s^3]}=\\tfrac{7}{1024}Q_s^3$ :: `[ALG verified]` — `genesis_k4_route_census.py`"
+          },
+          {
+            "range": [
+              967,
+              967
+            ],
+            "text": "`[ALG]` **Vector apex seeding $G_{3,d}(s,c,0)$ (K4 shadow).** All four channels ($s^3$, $s^2c$, $sc^2$, $c^3$) closed-form; certified by `genesis_k4_route_census.py`. Leading apex seed: $Q_{d,1}^{[s^3]} = \\tfrac{7}{1024}Q_s^3$. Subdominant: $Q_{d,1}^{[c^3]} = \\tfrac{61}{34992}Q_c^3$, suppressed by $\\sim Q_s^6$ at canonical birth gauge $Q_c=\\kappa^2 Q_s^3$."
+          },
+          {
+            "range": [
+              949,
+              951
+            ],
+            "text": "`[ALG]` [RID: GEN-ALG-P4-DRIFT-IDENTITY] **Quartic drift identity (d-mode).** For the six-step block map $Z\\mapsto L^6Z+G_2(Z)+G_3(Z)+O(\\|Z\\|^4)$ of §6.4 and $Q_d=d^\\top Bd$, with $d'$ the $d$-component of the image, $Q_d(d')-Q_d(d)=2d^\\top B\\,G_{2,d}(Z)+\\bigl[2d^\\top B\\,G_{3,d}(Z)+Q_d(G_{2,d}(Z))\\bigr]+O(\\|Z\\|^5)$, the cubic term first and the quartic bracket second. With $L^6=I$ (`GEN-THM-LIN-ORDER6`) and $G_2=0$ (§6.4) the cubic term and $Q_d(G_{2,d})$ vanish, so\n$$\\mathcal P_4(s,c,d)=\\Delta Q_d^{(4)}=2d^\\top B\\,G_{3,d}(s,c,d),\\qquad G_{3,d}(s,c,0)=\\tfrac12B^{-1}\\nabla_d\\mathcal P_4\\big|_{d=0}.$$\nThrough this identity the printed $\\Delta Q_d^{(4)}$ above reproduces the printed seed values $Q_{d,1}^{[s^3]}=\\tfrac{7}{1024}Q_s^3$ and $Q_{d,1}^{[c^3]}=\\tfrac{61}{34992}Q_c^3$ below (exact: `[indep-INB]` gates G7a, G7b). Depends on: `GEN-THM-LIN-ORDER6`; §6.4 $G_2=0$ (original source `GEN-ART-G2-CHRONO`, `[custody-A]`; independent route in §6.4); $Q_u=u^\\top Bu$. It is the $d$-mode analogue of `GEN-THM-DELTA-QC` and distinct from it. Not supplied: an independent certificate of the $\\Delta Q_d^{(4)}$ coefficients (`GEN-ART-P4-PRIMITIVE`, `[custody-A]`)."
+          },
+          {
+            "range": [
+              1298,
+              1299
+            ],
+            "text": "- [RID: GEN-ALG-P4-DRIFT-IDENTITY] :: d-mode quartic drift identity $\\mathcal P_4=2d^\\top BG_{3,d}$ :: `[ALG]` `[scope: §6.5; §6.4 premises]` — proof: §6.5 (expansion), `[indep-INB]` gates G7a, G7b\n- [RID: GEN-ALG-BIRTH-SYMMETRY-SEED] :: birth-symmetry values at the certified $s^3$ seed :: `[ALG]` `[scope: §6.6]` — exact evaluation; seed `GEN-ART-G3D-SEED`; also from the printed $\\mathcal P_4$ through `GEN-ALG-P4-DRIFT-IDENTITY`, `[indep-INB]` gate G8"
+          }
+        ],
+        "file_locators": [
+          {
+            "path": "upload/corpus-originals-20261123/genesis_k4_route_census.py",
+            "git_blob": "20ea96629e7daed31633dc6a120c03b1b9eda7ff",
+            "size": 14650,
+            "locator_state": "FROZEN_TREE_NAME_CANDIDATE_ONLY",
+            "historical_identity": "UNVERIFIED",
+            "prior_audit_sha256": "580bf807595769655f4579c40a46fdfad577d06be75b13fef4d714d333a77b2a",
+            "verification": "Prior audit §7.3 hash/read; not authenticated historical original or rerun."
+          }
+        ],
+        "prior_independent_support": [
+          {
+            "path": "records/atlas/ATLAS_CORPUS_REVIEW_20261130.md",
+            "git_blob": "76d88a7ff987bd94018acecc03cef7434e7d1866",
+            "section": "7.2A/7.3",
+            "verification": "Prior SESSION independent symbolic reconstruction on explicitly named incidence E,T; not original script execution, not authenticated original, not owner adoption."
+          },
+          {
+            "path": "evidence/gen/scripts/gen_inbox_checks.py",
+            "git_blob": "5c25c44290f7ed5ee87c2dc9902be9db0d1d6b41",
+            "source_reported_sha256": "4b9f0a3cd9b9e525910f2b1b72cba622a252a1d0f74d74452e9cdabb800a5415",
+            "verification": "Frozen tree locator; owner release record and §8 [indep-INB] cite independently contributed gates; no fresh hash/replay."
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1043,
+        "id": "GEN-ART-G3D-SEED",
+        "old_text": "GEN-ART-G3D-SEED ALG | G_{3,d}(s,c,0) four channels closed form; Q_d,1^[s³]=7/1024Q_s³ (leading); Q_d,1^[c³]=61/34992Q_c³ (suppressed ~Q_s⁶ at Q_c=κ²Q_s³) | ≡ TRIAD T6U values | @§6.5",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1043,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ],
+        [
+          1045,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ],
+        [
+          1179,
+          "D4b.L2",
+          "EVIDENCE_ID_MENTION"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [
+        {
+          "line": 1045,
+          "text": "GEN-ALG-BIRTH-SYMMETRY-SEED ALG | s³-seeded apex, d₀=0: I_ds^(1)=ω_ds^(1)=−Q_s²/16 ⇒ φ_ds^(1)=π+arctan(√3/2)≈3.8553 (3rd quadrant); D_birth^[s³]=7/512Q_s³=2Q(V_s), the selected seeded-vector radial channel — distinct from the seeded-state amplitude Q(V_s)=Q_{d,1}^[s³]=7/1024Q_s³ and not by itself a demonstrated complete next-block increment | old ω=−I and second-quadrant branch FAIL (GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT) | the former §6.6 [THM] grade is a corrected claim (GEN App. B), values unchanged | ≡ TRIAD T6U I_{V_s,s} (TRIAD v1.7 imports it as [THM]; F30) | exact evaluation at seed GEN-ART-G3D-SEED; also from the printed 𝒫₄ through GEN-ALG-P4-DRIFT-IDENTITY ([indep-INB] gate G8) | >D4b phase-bridge harness (cross-reference there) | @§6.6",
+          "role": "EVIDENCE_ID_MENTION"
+        },
+        {
+          "line": 1179,
+          "text": "GEN-CAND-APEX-T6U CAND | V_s=G_{3,d}^[s³](s,0,0), Q(V_s)=7/1024Q_s³; versus Q_c^seed=4/3Q_s³: R_apex=√21/64≈0.0716 (a primitive seed diagnostic; Genesis's own [CAND] reading, beneath the [ALG] import of TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC at triad-v1.7 §6.17, GEN v2.10) | ¬ HINDEX/UV source ratio; [d³], [s³] and the UV apex source are distinct | <TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC, GEN-ART-G3D-SEED (D4a) | @GEN§2",
+          "role": "EVIDENCE_ID_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-DELTA-QS-SHADOW",
+      "home": 1044,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ALG",
+      "route": "CUSTODY_LIMITED_EXACT_SUPPORT",
+      "action": "ATTACH_EXACT_EVIDENCE_ID_WITH_CUSTODY_LIMITS",
+      "scope": "- [RID: GEN-ART-DELTA-QS-SHADOW] :: shadow longitudinal drift $\\Delta Q_s^{(4)}$ :: `[ALG verified]` — `genesis_k4_route_census.py`",
+      "repair": "Retain artifact plus local exact shadow longitudinal polynomial and birth-gauge specialization; prior §7.2A independently reproduced all shadow coefficients on candidate E,T, not an original census rerun. Original identity UNVERIFIED. Q_s-freeze only local leading approximation, not theorem. Coincidence of leading 1/4 with TRIAD T1 does not identify extraction, metric, observable or dynamics; F12 referral survives. No 96:1 dynamical ratio or physical generator bridge.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-03",
+        "A-GEN-12",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1261,
+        "decl_text": "- [RID: GEN-ART-DELTA-QS-SHADOW] :: shadow longitudinal drift $\\Delta Q_s^{(4)}$ :: `[ALG verified]` — `genesis_k4_route_census.py`",
+        "statement_ranges": [
+          [
+            1261,
+            1261
+          ],
+          [
+            969,
+            969
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1261,
+              1261
+            ],
+            "text": "- [RID: GEN-ART-DELTA-QS-SHADOW] :: shadow longitudinal drift $\\Delta Q_s^{(4)}$ :: `[ALG verified]` — `genesis_k4_route_census.py`"
+          },
+          {
+            "range": [
+              969,
+              969
+            ],
+            "text": "`[ALG]` **Shadow longitudinal drift.** $\\Delta Q_s^{(4)}\\big|_{\\rm shadow} = \\tfrac{1}{4}Q_s^2 + \\tfrac{5}{9}Q_sQ_c - \\tfrac{2}{9}I_{sc}^2 - \\tfrac{19}{36}I_{sc}\\omega_{sc}$; at birth gauge $I_{sc}=0$ this reduces to $\\tfrac{1}{4}Q_s^2 + \\tfrac{5}{9}Q_sQ_c$. The $Q_s$-freeze heuristic is `[FAIL]` as a theorem; it holds only as a local leading approximation."
+          }
+        ],
+        "file_locators": [
+          {
+            "path": "upload/corpus-originals-20261123/genesis_k4_route_census.py",
+            "git_blob": "20ea96629e7daed31633dc6a120c03b1b9eda7ff",
+            "size": 14650,
+            "locator_state": "FROZEN_TREE_NAME_CANDIDATE_ONLY",
+            "historical_identity": "UNVERIFIED",
+            "prior_audit_sha256": "580bf807595769655f4579c40a46fdfad577d06be75b13fef4d714d333a77b2a",
+            "verification": "Prior audit §7.3 hash/read; not authenticated historical original or rerun."
+          }
+        ],
+        "prior_independent_support": [
+          {
+            "path": "records/atlas/ATLAS_CORPUS_REVIEW_20261130.md",
+            "git_blob": "76d88a7ff987bd94018acecc03cef7434e7d1866",
+            "section": "7.2A/7.3",
+            "verification": "Prior SESSION independent symbolic reconstruction on explicitly named incidence E,T; not original script execution, not authenticated original, not owner adoption."
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1044,
+        "id": "GEN-ART-DELTA-QS-SHADOW",
+        "old_text": "GEN-ART-DELTA-QS-SHADOW ALG | ΔQ_s^(4)|shadow=¼Q_s²+5/9Q_sQ_c−2/9I_sc²−19/36I_scω_sc; I_sc=0: ¼Q_s²+5/9Q_sQ_c; Q_s-freeze as theorem FAIL | @§6.5",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1003,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ],
+        [
+          1044,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ],
+        [
+          1091,
+          "D4a.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [
+        {
+          "line": 1003,
+          "text": "*TRIAD:T1-pump ALG | sc: limited extraction | isolated quartic pump coefficient +¼Q_s²; global K₃ explosiveness withdrawn/not established | art TRIAD-ART-T1-K3-PUMP | ~ GEN-ART-DELTA-QS-SHADOW leading ¼Q_s² (L5 F12) | @TRIAD§6.1",
+          "role": "EVIDENCE_ID_MENTION"
+        },
+        {
+          "line": 1091,
+          "text": "F12 ~ D-LINK (TRIAD.T4): T-1 pump +¼Q_s² coincides with GEN-ART-DELTA-QS-SHADOW leading ¼Q_s² (primitive T, K₄ shadow, B_G). If same object, T-1 is primitive-T while −24Q_s² is graph-force generator ⇒ locates the 96:1 non-correspondence (different generators). Verify T-1 extraction contract.",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-JQ-PHASEDRIFT",
+      "home": 1052,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ALG",
+      "route": "SYMBOLIC_SCOPE_SEPARATION",
+      "action": "ATTACH_EXACT_EVIDENCE_ID_WITH_CUSTODY_LIMITS",
+      "scope": "- [RID: GEN-ART-JQ-PHASEDRIFT] :: corrected $J_Q$, birth-symmetry, and phase-drift law $\\Delta\\phi_{ds}$ :: `[ALG]` (artifact typing; supports `GEN-ALG-BIRTH-SYMMETRY-SEED`, §6.6) — symbolic; sign flip at $Q_s^*\\approx0.603$",
+      "repair": "Owner artifact typing ALG symbolic: distinguish J_Q metric/isometry and sign convention, seed evaluation and leading phase-drift law. Existing negative IDs and B9.9b birth symmetry ALG not recounted. Prior REDERIV candidate C1 concerns J_Q only; owner indep-INB G8 printed-P4 evaluation covers seed values, not full drift campaign or gauge-class invariance. Census historical support not authenticated; no named complete original J_Q/phase-drift certificate established here. Preserve Q_s^*≈0.603 leading-model scope, fixed sign conventions, L1197 duplicate context. No global phase/physical UV conclusion.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-11",
+        "A-GEN-23",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1262,
+        "decl_text": "- [RID: GEN-ART-JQ-PHASEDRIFT] :: corrected $J_Q$, birth-symmetry, and phase-drift law $\\Delta\\phi_{ds}$ :: `[ALG]` (artifact typing; supports `GEN-ALG-BIRTH-SYMMETRY-SEED`, §6.6) — symbolic; sign flip at $Q_s^*\\approx0.603$",
+        "statement_ranges": [
+          [
+            1262,
+            1262
+          ],
+          [
+            989,
+            1001
+          ],
+          [
+            1299,
+            1299
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1262,
+              1262
+            ],
+            "text": "- [RID: GEN-ART-JQ-PHASEDRIFT] :: corrected $J_Q$, birth-symmetry, and phase-drift law $\\Delta\\phi_{ds}$ :: `[ALG]` (artifact typing; supports `GEN-ALG-BIRTH-SYMMETRY-SEED`, §6.6) — symbolic; sign flip at $Q_s^*\\approx0.603$"
+          },
+          {
+            "range": [
+              989,
+              1001
+            ],
+            "text": "`[ALG]` **Symplectic phase-drift operator (corrected v2.2).** The B-metric quarter-turn is\n$$J_Q = \\tfrac{1}{\\sqrt{3}}\\begin{pmatrix}1 & -2 \\\\ 2 & -1\\end{pmatrix}, \\qquad a^\\top B J_Q b = \\tfrac{\\sqrt{3}}{2}\\omega_{ab}, \\qquad J_Q^2 = -I.$$\nThis $J_Q$ is the birth-direction/phase-drift rotation operator. The Euclidean form $\\tfrac{\\sqrt{3}}{2}\\begin{psmallmatrix}0&1\\\\-1&0\\end{psmallmatrix}$ is `[FAIL]` for the B-metric (see Appendix B). Phase drift: $\\Delta\\theta_u = (J_Q u)^\\top B G_{3,u}/Q_u$ (note: $u^\\top B J_Q G_{3,u}$ has the wrong sign).\n\n`[CONVENTION]` (v2.7.3) The identity \\(a^\\top B J_Q b=\\tfrac{\\sqrt3}{2}\\omega_{ab}\\) uses the index order \\(\\omega_{ab}=a_2b_1-a_1b_2\\) for the stated \\(J_Q\\). The independent re-derivation confirmed that \\(\\{J_Q^\\top BJ_Q=B,\\ J_Q^2=-I\\}\\) has exactly two solutions \\(\\pm J_Q\\); the documented \\(+\\tfrac{\\sqrt3}{2}\\) sign fixes the branch/index-order pairing. **For calculations in which the orientation convention is transported consistently**, the metric identities are branch-independent and the 9-series amplitude \\(Q_c=c_f^\\top Bc_f\\) is unchanged. This does **not** erase sign-sensitive fixed-policy statements such as GCL-01's leading child/face phase, which must retain their declared orientation and \\(\\kappa\\)-sign conventions. The separate GEN-ART-REDERIV certificate scope is recorded in §8.\n\n`[ALG]` [RID: GEN-ALG-BIRTH-SYMMETRY-SEED] **Birth-symmetry (corrected v2.2).** Exact evaluation, for the certified $s^3$-seeded apex at $d_0=0$: $I_{ds}^{(1)} = \\omega_{ds}^{(1)} = -Q_s^2/16$, hence $\\omega_{ds}^{(1)} = +I_{ds}^{(1)} < 0$ and $\\phi_{ds}^{(1)} = \\pi + \\arctan(\\sqrt{3}/2) \\approx 3.8553$ rad (3rd quadrant). The selected seeded-vector radial channel evaluates to $D_{\\rm birth}^{[s^3]}=\\tfrac{7}{512}Q_s^3=2Q(V_s)$. This is distinct from the seeded-state squared amplitude $Q(V_s)=Q_{d,1}^{[s^3]}=\\tfrac{7}{1024}Q_s^3$ and is not by itself a demonstrated complete next-block increment. The prior $\\omega_{ds}^{(1)}=-I_{ds}^{(1)}$ and second-quadrant branch are `[FAIL]` (Appendix B).\n\n`[ALG]` **Phase-drift law (corrected v2.2).** At birth gauge, to leading order in $Q_s$:\n$$\\Delta\\theta_s = -\\tfrac{19\\sqrt{3}}{2592}Q_s(16Q_s^2+27), \\quad \\Delta\\theta_d = -\\tfrac{\\sqrt{3}}{4536}Q_s(848Q_s^2+783),$$\n$$\\Delta\\phi_{ds} = -\\tfrac{\\sqrt{3}}{18144}Q_s(1264Q_s^2-459).$$\nSign flip at $Q_s^* = \\sqrt{459/1264}\\approx0.603$. The entire primitive window $Q_s \\in (0, 0.1]$ is cascade-favorable ($\\Delta\\phi_{ds}>0$); total drift over a race window is $\\approx 23°$. **Phase coherence is not the cascade bottleneck.** The prior $\\Delta\\phi_{ds}$ law (evaluated at $Q_s=1$; 175× scale error, wrong sign) is `[FAIL]` (Appendix B).\n"
+          },
+          {
+            "range": [
+              1299,
+              1299
+            ],
+            "text": "- [RID: GEN-ALG-BIRTH-SYMMETRY-SEED] :: birth-symmetry values at the certified $s^3$ seed :: `[ALG]` `[scope: §6.6]` — exact evaluation; seed `GEN-ART-G3D-SEED`; also from the printed $\\mathcal P_4$ through `GEN-ALG-P4-DRIFT-IDENTITY`, `[indep-INB]` gate G8"
+          }
+        ],
+        "file_locators": [],
+        "prior_independent_support": [
+          {
+            "path": "evidence/gen/scripts/gen_inbox_checks.py",
+            "git_blob": "5c25c44290f7ed5ee87c2dc9902be9db0d1d6b41",
+            "source_reported_sha256": "4b9f0a3cd9b9e525910f2b1b72cba622a252a1d0f74d74452e9cdabb800a5415",
+            "verification": "Frozen tree locator; owner release record and §8 [indep-INB] cite independently contributed gates; no fresh hash/replay."
+          }
+        ],
+        "extra_custody_gap": "Full original symbolic artifact bundle/phase-drift certificate identity UNVERIFIED."
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1052,
+        "id": "GEN-ART-JQ-PHASEDRIFT",
+        "old_text": "GEN-ART-JQ-PHASEDRIFT ALG | Δθ_u=(J_Qu)ᵀBG_{3,u}/Q_u (uᵀBJ_QG has wrong sign); Euclidean (√3/2)[[0,1],[−1,0]] FAIL for B | GEN-FAIL-OLD-JQ | @§6.6",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1052,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ],
+        [
+          1197,
+          "D4b.L2",
+          "EVIDENCE_ID_MENTION"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [
+        {
+          "line": 1197,
+          "text": "GEN-ART-JQ-PHASEDRIFT ALG | Δθ_u=(J_Qu)ᵀBG_{3,u}/Q_u (uᵀBJ_QG has the wrong sign); Euclidean (√3/2)[[0,1],[−1,0]] FAIL for B | GEN-FAIL-OLD-JQ | @GEN§6.6",
+          "role": "EVIDENCE_ID_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-REDERIV",
+      "home": 1138,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "CERT",
+      "route": "REPRODUCIBILITY_REPORT_PARTIAL_CANDIDATE",
+      "action": "ATTACH_EXACT_PROVENANCE_ONLY",
+      "scope": "- [RID: GEN-ART-REDERIV] :: independent clean-room **reproducibility certificate for the 9-series claims as stated** — rebuilt objects reproduce the declared formulas; this was **not** a typing audit or an audit of the §6.8 sign display and did not detect GCL-02–04 :: `[CERT]` `[scope: reproducibility of claims as stated; not typing/§6.8 sign audit]` — `independent_rederivation.py`, `INDEPENDENT_REDERIVATION_REPORT.md`",
+      "repair": "Propose separate evidence attachment to constrained-lift context L1138–1146, not a scientific head. Historical clean-room reproducibility of as-stated v2.7.2 formulas, not typing or §6.8 sign audit; GCL02–04 not detected. Reported C1–C6 cannot be taken as executed by located candidate script: code ends after C1, while report lists C2–C6 as confirmed. G5 resolve exact historical package/completeness and execution binding; no reconstructed original or fresh run. Do not retain obsolete report wording ‘forced’ B-lowering, physical soft-branch selection, unconditional no downstream sign effect or unconditional noncommutation; adopted GCL/9B/9C and both-sign/zero-chart/pole constraints govern. Prior indep-AC/INB separate, not substitute for this reported artifact.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-13",
+        "A-GEN-14",
+        "A-GEN-15",
+        "A-GEN-16",
+        "A-GEN-17",
+        "A-GEN-23",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1273,
+        "decl_text": "- [RID: GEN-ART-REDERIV] :: independent clean-room **reproducibility certificate for the 9-series claims as stated** — rebuilt objects reproduce the declared formulas; this was **not** a typing audit or an audit of the §6.8 sign display and did not detect GCL-02–04 :: `[CERT]` `[scope: reproducibility of claims as stated; not typing/§6.8 sign audit]` — `independent_rederivation.py`, `INDEPENDENT_REDERIVATION_REPORT.md`",
+        "statement_ranges": [
+          [
+            1273,
+            1273
+          ],
+          [
+            993,
+            993
+          ],
+          [
+            1255,
+            1256
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1273,
+              1273
+            ],
+            "text": "- [RID: GEN-ART-REDERIV] :: independent clean-room **reproducibility certificate for the 9-series claims as stated** — rebuilt objects reproduce the declared formulas; this was **not** a typing audit or an audit of the §6.8 sign display and did not detect GCL-02–04 :: `[CERT]` `[scope: reproducibility of claims as stated; not typing/§6.8 sign audit]` — `independent_rederivation.py`, `INDEPENDENT_REDERIVATION_REPORT.md`"
+          },
+          {
+            "range": [
+              993,
+              993
+            ],
+            "text": "`[CONVENTION]` (v2.7.3) The identity \\(a^\\top B J_Q b=\\tfrac{\\sqrt3}{2}\\omega_{ab}\\) uses the index order \\(\\omega_{ab}=a_2b_1-a_1b_2\\) for the stated \\(J_Q\\). The independent re-derivation confirmed that \\(\\{J_Q^\\top BJ_Q=B,\\ J_Q^2=-I\\}\\) has exactly two solutions \\(\\pm J_Q\\); the documented \\(+\\tfrac{\\sqrt3}{2}\\) sign fixes the branch/index-order pairing. **For calculations in which the orientation convention is transported consistently**, the metric identities are branch-independent and the 9-series amplitude \\(Q_c=c_f^\\top Bc_f\\) is unchanged. This does **not** erase sign-sensitive fixed-policy statements such as GCL-01's leading child/face phase, which must retain their declared orientation and \\(\\kappa\\)-sign conventions. The separate GEN-ART-REDERIV certificate scope is recorded in §8."
+          },
+          {
+            "range": [
+              1255,
+              1256
+            ],
+            "text": "- `[indep-AC]` :: independent contribution, not a rerun of missing original code and not a recovery of the original source (Methodology §12.3): `evidence/gen/scripts/gen_owner_advisory_checks.py` (`0ba256be…bf99`), exact sympy gates K1–K4 and S1–S3 (S4 is numerical and supports no live text) — `EV-CODE`, `EV-RUN`, `EV-INDEP`.\n- `[indep-INB]` :: independent contribution, not a rerun of missing original code and not a recovery of the original source (Methodology §12.3): `evidence/gen/scripts/gen_inbox_checks.py` (`4b9f0a3c…5415`), exact sympy gates T0, CONV, G1, G7a, G7b, G8 on the printed Genesis data — `EV-CODE`, `EV-RUN`, `EV-INDEP`."
+          }
+        ],
+        "file_locators": [
+          {
+            "path": "upload/corpus-originals-20261123/independent_rederivation.py",
+            "git_blob": "3b25362c6b45541a50510e40f17646845ac0bd1d",
+            "size": 3084,
+            "locator_state": "FROZEN_TREE_NAME_CANDIDATE_ONLY",
+            "historical_identity": "UNVERIFIED",
+            "verification": "Frozen exact blob read; code ends with C1 output; C2–C6 described in docstring, not implemented in the inspected code after the docstring."
+          },
+          {
+            "path": "upload/corpus-originals-20261123/INDEPENDENT_REDERIVATION_REPORT.md",
+            "git_blob": "2d6e8f17660c116afb154c80a0f6363842a60007",
+            "size": 3641,
+            "locator_state": "FROZEN_TREE_NAME_CANDIDATE_ONLY",
+            "historical_identity": "UNVERIFIED",
+            "verification": "Frozen exact blob read; report describes C1–C6; not replayed or authenticated as historical approved original."
+          }
+        ],
+        "prior_independent_support": [],
+        "extra_custody_gap": "OPEN custody/completeness discrepancy: exact frozen candidate independent_rederivation.py (3b25362c…, 3084 bytes) describes C1–C6 in its docstring but its executable body ends after C1/J_Q and omega checks. The accompanying named report (2d6e8f17…) claims C1–C6 confirmations. The located script alone cannot reproduce the full report as written. Historical original identity, missing continuation/other execution and report binding remain UNVERIFIED; owner/G5 reconciliation required. No claim that the historical independent work did not occur, no scientific refutation, no fresh run."
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1138,
+        "id": "GEN-ART-REDERIV",
+        "old_text": "#### Constrained lift and 9-series (secular equation, resolvent, source pairing, 9C)",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": "Separate provenance subrecord for §6.8/6.9 context, not a scientific result or proof substitution."
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "owner": "GEN",
+        "artifact_id": "GEN-ART-REDERIV",
+        "prior_source_line": 1273,
+        "prior_plan": "— | ADD evidence link at L1138–1146; prior reproducibility not typing audit",
+        "source_registration": [
+          {
+            "line": 1273,
+            "text": "- [RID: GEN-ART-REDERIV] :: independent clean-room **reproducibility certificate for the 9-series claims as stated** — rebuilt objects reproduce the declared formulas; this was **not** a typing audit or an audit of the §6.8 sign display and did not detect GCL-02–04 :: `[CERT]` `[scope: reproducibility of claims as stated; not typing/§6.8 sign audit]` — `independent_rederivation.py`, `INDEPENDENT_REDERIVATION_REPORT.md`"
+          }
+        ],
+        "source_other_id_occurrences": [
+          {
+            "line": 993,
+            "text": "`[CONVENTION]` (v2.7.3) The identity \\(a^\\top B J_Q b=\\tfrac{\\sqrt3}{2}\\omega_{ab}\\) uses the index order \\(\\omega_{ab}=a_2b_1-a_1b_2\\) for the stated \\(J_Q\\). The independent re-derivation confirmed that \\(\\{J_Q^\\top BJ_Q=B,\\ J_Q^2=-I\\}\\) has exactly two solutions \\(\\pm J_Q\\); the documented \\(+\\tfrac{\\sqrt3}{2}\\) sign fixes the branch/index-order pairing. **For calculations in which the orientation convention is transported consistently**, the metric identities are branch-independent and the 9-series amplitude \\(Q_c=c_f^\\top Bc_f\\) is unchanged. This does **not** erase sign-sensitive fixed-policy statements such as GCL-01's leading child/face phase, which must retain their declared orientation and \\(\\kappa\\)-sign conventions. The separate GEN-ART-REDERIV certificate scope is recorded in §8.",
+            "role": "LITERAL_REFERENCE_CONTEXT_NOT_VERIFIED_BINDING"
+          }
+        ],
+        "source_printed_filenames": [
+          {
+            "printed_filename": "independent_rederivation.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/independent_rederivation.py",
+                "git_blob": "3b25362c6b45541a50510e40f17646845ac0bd1d",
+                "size": 3084
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          },
+          {
+            "printed_filename": "INDEPENDENT_REDERIVATION_REPORT.md",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/INDEPENDENT_REDERIVATION_REPORT.md",
+                "git_blob": "2d6e8f17660c116afb154c80a0f6363842a60007",
+                "size": 3641
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          }
+        ],
+        "tree_locator_state": "ALL_EXTRACTED_NAMES_HAVE_CANDIDATES",
+        "atlas_filename_mentions": [],
+        "proposed_atlas_loci": [
+          {
+            "line": 1138,
+            "excerpt": "#### Constrained lift and 9-series (secular equation, resolvent, source pairing, 9C)"
+          },
+          {
+            "line": 1139,
+            "excerpt": "*GEN:secular-K− ALG·c | Euclidean face gauge d⊥ᵀd⊥=Δ₃, S_f=σ_f r_φ, |r_φ|=1: K₋d⊥+S_f=0 ⇒ Δ₃(τ²−κ_f²)²=σ_f²(τ²+2a(φ)τ+κ_f²) exactly (κ_f=|m||w|, GEN v2.10 §6.8); K₊ flips the sign of 2aτ; det(τI±Δ) are equal, so a determinant cannot select the sign | physical ±ΔM_f sign, energy branch and minimizer OPEN (GCL-02, 9B-tau); the v2.8.4 stable-branch formulas are historical only | ≡ UVM-9B-TAU | @GEN§6.8,§6.9"
+          },
+          {
+            "line": 1140,
+            "excerpt": "GEN-ALG-SCALARM-RESOLVENT ALG | sc: M=gI | ((τ−g)I−ΔM_f)⁻¹=((τ−g)I+ΔM_f)/((τ−g)²−κ_f²); poles at τ−g=±κ_f; physical branch is OPEN-GEN-II-9 | @GEN§1,§6.9"
+          },
+          {
+            "line": 1141,
+            "excerpt": "GEN-THM-SCALARM-EIGEN THM | sc: M=gI; m≠0, w≠0 | λ±=(τ−g)∓sgn(m)κ_f, κ_f=|m||w|; L_sc⁻¹=Π₊/(τ−g−sgn(m)κ_f)+Π₋/(τ−g+sgn(m)κ_f), Π±=½(I±N̂) independent of m; v₊=(μ1,μ2−|w|) spans range Π₊ for either sign of m; the pole at τ−g=+κ_f carries Π₊ if m>0 and Π₋ if m<0 (v2.9 sign-explicit form); limiting-path definition of the physical soft branch OPEN (OPEN-GEN-II-9); v₊·v₋=0 but v₊ᵀBv₋=−μ1μ2≠0; R^(E)₊=(v₊·H₀)²/|v₊|²≥0 and R"
+          },
+          {
+            "line": 1143,
+            "excerpt": "GEN-OPEN-SOURCE-PAIRING ALG/OPEN | the covector type of S_f is closed; S_f=Bc_f is a declared lowering, not forced by tensor type; if S_f=Bc_f the residue c_fᵀBΠ₊Bc_f=|Π₊Bc_f|²≥0 and generically ≠0 | physical lowering OPEN (9B PARTIAL, GCL-03); RET v2.4 saddle-node FAIL (the one-B form is a diagnostic) | ≡ UVM-SOURCE-TYPE ALG (under S_f=Bc_f the soft residue is PSD) | @GEN§2,§6.9"
+          },
+          {
+            "line": 1144,
+            "excerpt": "GEN-OPEN-MSPIN2-ANISO ALG CERT×2 ·c | if the extra raw-array premise KᵀB=BK holds: it holds ⇔ (M_spin2)₁₁−(M_spin2)₂₂=−2m Im w; gI fails when Im w≠0; full family M_spin2(g,D)=gI−m Im(w)σ₃+Dσ₁; K=gI+(D−m Re w)P ∈ span{I,P} (B-commutant), eigenvectors (1,1),(1,−1), soft mode at g=|D−m Re w|; INTERP: cancels the σ₃ (Im w) part of ΔM_f | ¬ premise implied by 9B; ¬ physical block admissible; one-B quadratic ≠ two-B residu"
+          },
+          {
+            "line": 1145,
+            "excerpt": "GEN-OPEN-HINDEX THM/CERT | sc: scalar-M / face gauge | H is covector-valued under the §6.8/9B calculus; H=σB ⇒ double root σ² ⇒ ‖H‖_B=|σ|; the vector norm B⁻¹HᵀBH FAIL ({9/4,1/4}σ² fork); on the 9C family spec(B⁻¹MᵀB⁻¹M)={λ²}, so ‖H‖_B and ‖M‖_B use one convention | physical vector→covector bridge must be declared separately | cert independent_hindex_trace.py, hindex_verification.py | @GEN§2"
+          }
+        ],
+        "evidence_route": "PROVENANCE_SUPPORT",
+        "scope_note": "Reproducibility of stated 9-series formulas, not typing or §6.8 sign audit; GCL02–04 not detected.",
+        "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_GEN_ids": [
+    {
+      "id": "GEN-ART-PURE-CHIRAL",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHI-2TO3",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-G2-CHRONO",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-P4-PRIMITIVE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHASE-AVG",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHASE-CLOSURE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-QH-NOGO",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-FACE-LIFT",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-SOURCED-JUNCTION",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-WPHASE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-REGGE-BRIDGE",
+      "kind": "ARTIFACT_ID"
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 1054,
+      "old_text": "GEN-ART-SATURATION RES | sc: reduced birth-race model (genesis_birth_race_model.py, checksum_v272.py) | full-𝒫₄ race fixed point Q_d*≈1.13e−2 (shear 1.133e−2, recoil 1.166e−2) ≈23% of Q_d,thresh=0.05; control-loss Q_d(n_ctrl)≈5.6e−3 for Q_s,0∈[1e−3,1e−2], 2.3e−3 at Q_s,0=5e−2; max scanned 5.67e−3; identical-cell aggregation m𝒫₄ cannot move the 𝒫₄=0 zero ⇒ 𝒫₄-only cascade impossible in this model | ¬ theorem over arbitrary ℳ_phase; ¬ full UV | @§6.6",
+      "action": "DISTINCT_REDUCED_WRAPPER_ARTIFACT_REFERENCE"
+    },
+    {
+      "line": 1043,
+      "old_text": "GEN-ART-G3D-SEED ALG | G_{3,d}(s,c,0) four channels closed form; Q_d,1^[s³]=7/1024Q_s³ (leading); Q_d,1^[c³]=61/34992Q_c³ (suppressed ~Q_s⁶ at Q_c=κ²Q_s³) | ≡ TRIAD T6U values | @§6.5",
+      "action": "QUALIFY_CENSUS_CANDIDATE_AND_INDEPENDENT_SUPPORT"
+    },
+    {
+      "line": 1044,
+      "old_text": "GEN-ART-DELTA-QS-SHADOW ALG | ΔQ_s^(4)|shadow=¼Q_s²+5/9Q_sQ_c−2/9I_sc²−19/36I_scω_sc; I_sc=0: ¼Q_s²+5/9Q_sQ_c; Q_s-freeze as theorem FAIL | @§6.5",
+      "action": "QUALIFY_CENSUS_CANDIDATE_AND_SHADOW_RECONSTRUCTION"
+    },
+    {
+      "line": 1052,
+      "old_text": "GEN-ART-JQ-PHASEDRIFT ALG | Δθ_u=(J_Qu)ᵀBG_{3,u}/Q_u (uᵀBJ_QG has wrong sign); Euclidean (√3/2)[[0,1],[−1,0]] FAIL for B | GEN-FAIL-OLD-JQ | @§6.6",
+      "action": "SEPARATE_SYMBOLIC_SCOPE_AND_OLD_JQ_FAIL"
+    },
+    {
+      "line": 1138,
+      "old_text": "#### Constrained lift and 9-series (secular equation, resolvent, source pairing, 9C)",
+      "action": "ADD_DISTINCT_REDERIV_PROVENANCE_WITH_OPEN_COMPLETENESS_GAP",
+      "reason": "OPEN custody/completeness discrepancy: exact frozen candidate independent_rederivation.py (3b25362c…, 3084 bytes) describes C1–C6 in its docstring but its executable body ends after C1/J_Q and omega checks. The accompanying named report (2d6e8f17…) claims C1–C6 confirmations. The located script alone cannot reproduce the full report as written. Historical original identity, missing continuation/other execution and report binding remain UNVERIFIED; owner/G5 reconciliation required. No claim that the historical independent work did not occur, no scientific refutation, no fresh run."
+    }
+  ],
+  "assertions": [
+    "Ten exact pinned input blobs",
+    "Five exact source declarations in inventory order",
+    "Exact disjoint five artifact rows; eleven reserved",
+    "Exact Atlas anchors and missing-literal REDERIV exception",
+    "B7b exact REDERIV routing and candidate locators",
+    "Global previous counts and nonapplication",
+    "Source scope, nonreplay and custody clauses",
+    "Prior candidate hash and independent reconstruction receipts retained",
+    "Exact candidate/report completeness discrepancy reproduced by source inspection",
+    "Three qualified evidence references and two provenance references",
+    "All cited D4A finding keys present"
+  ],
+  "limitations": [
+    "No fresh hash recomputation, proof, native checker, evidence authentication, applied coverage or independent review.",
+    "OPEN custody/completeness discrepancy: exact frozen candidate independent_rederivation.py (3b25362c…, 3084 bytes) describes C1–C6 in its docstring but its executable body ends after C1/J_Q and omega checks. The accompanying named report (2d6e8f17…) claims C1–C6 confirmations. The located script alone cannot reproduce the full report as written. Historical original identity, missing continuation/other execution and report binding remain UNVERIFIED; owner/G5 reconciliation required. No claim that the historical independent work did not occur, no scientific refutation, no fresh run.",
+    "Artifact references not scientific nodes, grades or new owner decisions. G5 evidence binding and G6 anchored operations remain open. Prior UVM unresolved cases and count discrepancy retained. Original 354 findings and 725 identities unchanged; G3-B OPEN_PARTIAL, G8 NOT READY."
+  ]
+}
