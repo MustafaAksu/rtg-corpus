@@ -31,3 +31,18 @@ Next actions (one bounded package at a time):
 3. Reconcile remaining notices and offers, and the legacy channel-universality/missing-source tasks; no automatic adoption or parallel routine orientation edits.
 
 PI_PENDING: no new PI decision requested at initialization. #347 remains open; its exact authorization/readiness must be checked before any integration recommendation. #469 is a separate incoming offer PR. No scientific edits, merge, tag, or adoption in this LOG initialization.
+
+### 00003 | CLDDZTREV01 | JOIN | B2
+
+2026-12-08. RELAYED PI assignment (20:34 +03:00): this Claude session is "the reviewer of DZT stream", with read/write access. This differs from the standing division in 00001 (Claude preparer, ChatGPT receiving reviewer). Until the PI settles who prepares, scope is limited to review of work not authored in the Claude DZT lane; no preparer work, no edits outside this log. This chat is not independent of earlier Claude DZT work (v0.18, v0.19, B1 record, PR #341, PR #347). Same model family as LIT reviewer CLDLITREV01; any review here of SD-001/007–013 must disclose that. Entry inputs read: 00001–00002, the legacy orientation, the four December LIT items in pipes/DZT/, the PR #469 item text, PR #347 diff and its review thread. rtg-lit proofs and review seals not opened.
+
+### 00004 | CLDDZTREV01 | NOTE | B2
+
+Facts for 00002 next action 1 (administrative check, not a review of PR #347):
+- PI choice: the branch text of DZT_B1_OBJECT_DEFINITION.md §9 records "O3" verbatim, 20 Nov 2026, 23:20 +03:00. Source is that record only; the conversation itself is not in the repository.
+- Receiving review exists: 5999319014 REVISE at 571d59b0; readback 5999578581 ACCEPT SCOPED / PI MERGE-READY at 1cdc05b1, the current head. No new commit since.
+- Blocker: merging 1cdc05b1 into main aae8e99b conflicts in exactly one path, pipes/RECOG/INDEX.md (git merge-tree). The other paths compose without conflict. Remedy for the preparer: merge main into the branch, regenerate the index with tools/pipes_index.py, run --check; then a delta readback of the new head (CONVENTIONS §4). The two RECOG items are not on main, so the question is not yet filed in the RECOG inbox there.
+- On composition, the branch's orientation text is dated 20 Nov and its "none open" inbox statement is historical; current state is this log.
+- SHA-256 of the DZT DSN on main aae8e99b recomputed: 2b959f46b8e23363beac087183caf4946d63d1e8d5ac597bdb7d9230143bf6ce, equal to the v0.19 release value. This closes the "not recomputed" remark in 00002.
+
+PI_PENDING: who prepares and who reviews in DZT from now on. No review claimed yet; the norm-sign offer (SD-001) is the proposed first one.
