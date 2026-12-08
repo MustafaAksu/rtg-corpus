@@ -1,0 +1,1377 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.7a",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN04",
+  "claim": "00124",
+  "parent": "5ee24999ed0abfd2077b2dc8b655ffe94a7bd0d4",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "TRIAD": {
+      "tag": "triad-v1.7",
+      "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+      "commit": "7568941d3d30a9091af2b63a28be9abf5d916d8a",
+      "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+      "bytes": 148551,
+      "lines_LF": 1117,
+      "manifest_sha256": "506f3403628ca01d5a904f885df055d9bfbdf1ef5e474e24e83d4797c122e64a",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+    "git_blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+  },
+  "D4A": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+    "git_blob": "824bf4fcb182d5900513cbbec4378db662f8f64f"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_triad_local_routing_20261206.json",
+    "git_blob": "d39278e6d9a934089e89965f27c9a6bc795b9767"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_numgen_lifecycle_homes_20261208.json",
+    "git_blob": "6ca0066d7fbace9de7531164e76be823cd6a74ec"
+  },
+  "scope": {
+    "selected_prior_identities": 17,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 155,
+    "cumulative_B9_dispositions": 172,
+    "remaining_prior_identity_rows": 553,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 7,
+    "proposed_export_contracts": 1,
+    "proposed_exclusions": 9,
+    "successor_links": 6,
+    "TRIAD_remaining_lifecycle_rows": 7,
+    "TRIAD_remaining_artifact_rows": 22
+  },
+  "records": [
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ALG-T6S-COHERENT-CONJUGATE-FAMILY",
+      "home": 1029,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG; adopted conditional family",
+      "action": "RETAIN_HEAD_SCOPE_AND_RECEIVER_GRADE",
+      "scope": "Exact chosen coherent covector operator H_total=(1−g₂)BJ_Q and norm |1−g₂|; for real g₂, ≤1 iff 0≤g₂≤2. Unit quarter-turn ratio i distinct from policy-scaled child iκQ_s (fixed nonzero κ).",
+      "repair": "Preserve actual HINDEX norm-definition use at gen-v2.9 §2, not a module RID as theorem dependency; lowering conditional, no selected weight interval or source/energy identification. Fixed negative κ leading phase −π/2 for both policies; full phase error O(Q_s^((p−3)/2)) only for specified child remainder p>3. Correct obsolete GEN CAND receiving-grade wording to actual gen-v2.10 ALG import at triad-v1.7 §6.15; proposed physical interface stays CAND; old receipt distinct. No universal coherent or incoherent no-gain.",
+      "findings": [
+        "A-TRIAD-08",
+        "A-TRIAD-15",
+        "A-TRIAD-16",
+        "A-TRIAD-23"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 66,
+        "decl_text": "**T-6s — In-plane conjugate-pair result** [RID: TRIAD-ALG-T6S-COHERENT-CONJUGATE-FAMILY]",
+        "statement_ranges": [
+          [
+            66,
+            69
+          ],
+          [
+            571,
+            604
+          ],
+          [
+            826,
+            826
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1029,
+        "id": "TRIAD-ALG-T6S-COHERENT-CONJUGATE-FAMILY",
+        "old_text": "TRIAD-ALG-T6S-COHERENT-CONJUGATE-FAMILY ALG | J_Q facts (L1); W(J_Qs)/W(s)=i, W(c₀^[3])/W(s*)=iκQ_s; both policies leading child phase −π/2; ‖H_total‖_B=|1−g₂|; g₂∈ℝ: ‖H_total‖_B≤1 ⇔ 0≤g₂≤2 (max 1 at endpoints, 0 at g₂=1) | ¬ selection of interval; ¬ lowering; RET \"any coherent source cannot raise the norm\" | <GEN-OPEN-HINDEX (definition, D4b) | >GEN (imported as CAND), OPEN-M | @TRIAD§6.15",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1029,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ALG-T6T-JACOBI-MODE-SIGNS",
+      "home": 1030,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG; adopted conditional family",
+      "action": "RETAIN_HEAD_SCOPE_AND_RECEIVER_GRADE",
+      "scope": "Node-mediated additive incidence, three relative Jacobi label rows, G_seq=diag(2,3/2,4/3), rescaled diag(2,8/3,3); three independent sign choices under edge reconstruction. K4 cycle/face constraints typed to stated graph and tetrahedral face complex. s,J_Qs span one real 2D B-carrier for s≠0.",
+      "repair": "Keep three mode blocks V³ distinct from a two-dimensional state carrier; sign choices not physical gauge symmetries or independent UV source directions. Add explicit label Gram weights if needed at the same home, not new claim. GEN v2.10 actual ALG import at triad-v1.7 §6.16 replaces obsolete CAND readout; GEN APEX-SLOT retraction does not delete d block, UVM actual use separate. Thread-4 old suite has 13 assertions, not 14. No physical embedding/source normalization.",
+      "findings": [
+        "A-TRIAD-08",
+        "A-TRIAD-17",
+        "A-TRIAD-18",
+        "A-TRIAD-23"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 73,
+        "decl_text": "**T-6t — Mode-chirality count / Thread-4** [RID: TRIAD-ALG-T6T-JACOBI-MODE-SIGNS]",
+        "statement_ranges": [
+          [
+            73,
+            76
+          ],
+          [
+            608,
+            631
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1030,
+        "id": "TRIAD-ALG-T6T-JACOBI-MODE-SIGNS",
+        "old_text": "TRIAD-ALG-T6T-JACOBI-MODE-SIGNS ALG | node-mediated edge realization Δ_AB+Δ_BC+Δ_CA=0 (telescopes, independent of 4th node); K₄: E−V+1=3 cycles, F−1=3 face constraints ⇒ three relative mode labels with independent signs (coordinate choices, not physical gauge symmetries); det[s,J_Qs]=(2√3/3)Q_s≠0 ⇒ s, J_Qs span the 2-dim B-carrier | ¬ physical transverse/third direction; ¬ source normalization | >GEN (imported as CAND; apex-slot retraction CN-01) | @§6.16",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1030,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1075,
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC",
+      "home": 1031,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG; adopted four-case leading diagnostic",
+      "action": "RETAIN_HEAD_SCOPE_AND_SOURCE_PINS",
+      "scope": "Fixed nonzero real κ, two policies and two leading numerator objects. Q(V_s)=7Q_s³/1024, Q(V_c)=61Q_c³/34992, D_birth=7Q_s³/512; R_vec=√7/(32|κ|), R_Δ=√2 R_vec. Four ratios √21/64, √42/64, √7/16, √14/16; maximum √14/16 and minimum conditional benchmark shortfall 16/√7>6.",
+      "repair": "Preserve exact trial homogeneous-cubic subleading term −5√3 κ Q_s⁴/1728 and distinction c³ squared channel O(Q_s⁹) vs relative O(Q_s⁶); mixed channels/interference and unknown full-return remainder. Vector seed vs increment diagnostic not same seeded state or HINDEX operator norm. Keep TRIAD's actual gen-v2.8.7 polynomial pin, source-specific old v2.9 inputs and current GEN-ALG-P4-DRIFT-IDENTITY as separate receiving referral (F30); no automatic repin. Current GEN-ALG-BIRTH-SYMMETRY-SEED vs historical THM wording separate. GEN candidate use remains CAND although imported diagnostic ALG. Preserve 47-check primary suite and separate point-use checks as source-reported; no fresh replay or physical OPEN-M/no-cascade conclusion.",
+      "findings": [
+        "A-TRIAD-06",
+        "A-TRIAD-07",
+        "A-TRIAD-08",
+        "A-TRIAD-11",
+        "A-TRIAD-15",
+        "A-TRIAD-18",
+        "A-TRIAD-23"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 80,
+        "decl_text": "**T-6u — Policy-parametric primitive apex diagnostic** [RID: TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC]",
+        "statement_ranges": [
+          [
+            80,
+            86
+          ],
+          [
+            633,
+            740
+          ],
+          [
+            823,
+            825
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1031,
+        "id": "TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC",
+        "old_text": "TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC ALG | sc: leading coefficients, fixed real κ≠0 | Q(V_s)=7/1024Q_s³, Q(V_c)=61/34992Q_c³ (from V_d=½B⁻¹∇_d𝒫₄, premises G₂=0, 𝒫₄=2dᵀBG_{3,d}; GEN v2.10 prints the identity as GEN-ALG-P4-DRIFT-IDENTITY; TRIAD v1.7 §7.2 still holds its gen-v2.8.7 claim-level pin — the consumer's decision, F30); I_{V_s,s}=ω_{V_s,s}=−Q_s²/16; D_birth^[s³]=−⅛Q_sI−3/32Q_sω=7/512Q_s³=2Q(V_s) (increment diagnostic ≠ seed amplitude; 𝒫₄(s,c,0)=0 while V_d≠0); Q_{d,1}^[c³]=61/34992κ⁶Q_s⁹ (O(Q_s⁶) relative); exact trial c=κQ_sJ_Qs: Q(G_{3,d}(s,c,0))=7/1024Q_s³−(5√3κ/1728)Q_s⁴+O(Q_s⁵); R_vec=√7/(32|κ|), R_Δ=√2R_vec; four cases: shear/vec √21/64≈0.0716027452 (shortfall √2/R≈19.751), shear/Δ √42/64≈0.1012615734 (13.966), recoil/vec √7/16≈0.1653594569 (8.552), recoil/Δ √14/16≈0.2338535867 (6.047); max R=√14/16, min shortfall 16/√7>6 ((16/√7)²−36=4/7) | ¬ HINDEX ratio (R_seed≢‖H_apex‖_B/‖H_in‖_B), ¬ finite amplitude, ¬ OPEN-M closure or no-cascade verdict; B₃-isometric 1.488=√((4+√7)/3) not an established source estimate; source self-sink −Q_d² does not fix every weak seed | cert triad_t6u_apex_source_v1_6.py (47 assertions) + point-use checks | >GEN-CAND-APEX-T6U (V_s=G_{3,d}^[s³](s,0,0); R_apex=√21/64 vs Q_c^seed=4/3Q_s³ — shear policy, vector-seed reading; GEN v2.10 §8 labels the case and cites the four-case maximum √14/16; GEN imports the diagnostic at [ALG], triad-v1.7 §6.17) | @§6.17",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1031,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1041,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1179,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1041,
+          "domain": "D4a.L2",
+          "text": "GEN-ALG-P4-DRIFT-IDENTITY ALG (v2.10) | sc: six-step block map Z↦L⁶Z+G₂(Z)+G₃(Z)+O(‖Z‖⁴) of §6.4, Q_d=dᵀBd, d′ the d-component of the image | Q_d(d′)−Q_d(d)=2dᵀBG_{2,d}(Z)+[2dᵀBG_{3,d}(Z)+Q_d(G_{2,d}(Z))]+O(‖Z‖⁵) (cubic term first, quartic bracket second); with L⁶=I (GEN-THM-LIN-ORDER6) and G₂=0 (§6.4) ⇒ 𝒫₄=ΔQ_d^(4)=2dᵀBG_{3,d}, and G_{3,d}(s,c,0)=½B⁻¹∇_d𝒫₄|_{d=0}; the printed ΔQ_d^(4) reproduces the printed seeds Q_{d,1}^[s³]=7/1024Q_s³, Q_{d,1}^[c³]=61/34992Q_c³ ([indep-INB] gates G7a, G7b) | d-mode analogue of GEN-THM-DELTA-QC, distinct from it | ¬ an independent certificate of the ΔQ_d^(4) coefficients (GEN-ART-P4-PRIMITIVE [custody-A]); G₂=0 rests on §6.4 (original source [custody-A], independent route there) | >TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC premise (TRIAD v1.7 still holds the import at gen-v2.8.7; F30) | atlas-checked (3 Nov 2026, by hand; records/gen/ATLAS_ADVISORY_GEN_INBOX_20261103.md §6) | @§6.5",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1179,
+          "domain": "D4b.L2",
+          "text": "GEN-CAND-APEX-T6U CAND | V_s=G_{3,d}^[s³](s,0,0), Q(V_s)=7/1024Q_s³; versus Q_c^seed=4/3Q_s³: R_apex=√21/64≈0.0716 (a primitive seed diagnostic; Genesis's own [CAND] reading, beneath the [ALG] import of TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC at triad-v1.7 §6.17, GEN v2.10) | ¬ HINDEX/UV source ratio; [d³], [s³] and the UV apex source are distinct | <TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC, GEN-ART-G3D-SEED (D4a) | @GEN§2",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1041,
+          "text": "GEN-ALG-P4-DRIFT-IDENTITY ALG (v2.10) | sc: six-step block map Z↦L⁶Z+G₂(Z)+G₃(Z)+O(‖Z‖⁴) of §6.4, Q_d=dᵀBd, d′ the d-component of the image | Q_d(d′)−Q_d(d)=2dᵀBG_{2,d}(Z)+[2dᵀBG_{3,d}(Z)+Q_d(G_{2,d}(Z))]+O(‖Z‖⁵) (cubic term first, quartic bracket second); with L⁶=I (GEN-THM-LIN-ORDER6) and G₂=0 (§6.4) ⇒ 𝒫₄=ΔQ_d^(4)=2dᵀBG_{3,d}, and G_{3,d}(s,c,0)=½B⁻¹∇_d𝒫₄|_{d=0}; the printed ΔQ_d^(4) reproduces the printed seeds Q_{d,1}^[s³]=7/1024Q_s³, Q_{d,1}^[c³]=61/34992Q_c³ ([indep-INB] gates G7a, G7b) | d-mode analogue of GEN-THM-DELTA-QC, distinct from it | ¬ an independent certificate of the ΔQ_d^(4) coefficients (GEN-ART-P4-PRIMITIVE [custody-A]); G₂=0 rests on §6.4 (original source [custody-A], independent route there) | >TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC premise (TRIAD v1.7 still holds the import at gen-v2.8.7; F30) | atlas-checked (3 Nov 2026, by hand; records/gen/ATLAS_ADVISORY_GEN_INBOX_20261103.md §6) | @§6.5",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1179,
+          "text": "GEN-CAND-APEX-T6U CAND | V_s=G_{3,d}^[s³](s,0,0), Q(V_s)=7/1024Q_s³; versus Q_c^seed=4/3Q_s³: R_apex=√21/64≈0.0716 (a primitive seed diagnostic; Genesis's own [CAND] reading, beneath the [ALG] import of TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC at triad-v1.7 §6.17, GEN v2.10) | ¬ HINDEX/UV source ratio; [d³], [s³] and the UV apex source are distinct | <TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC, GEN-ART-G3D-SEED (D4a) | @GEN§2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN",
+      "home": 1025,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG diagnostic; PARTIAL",
+      "action": "RETAIN_HEAD_RETYPE_LEADING_COMPARISON",
+      "scope": "Fixed-direction reference initialization Φ_sc(0)=−π/2, (μ₀,ν₀,K₀)=(0,−1,1); stipulated producer-frame r=0 forcing polynomial Q_s³(24Q_s²+8Q_s−18), turn root (2√7−1)/6.",
+      "repair": "Keep reference angle, polynomial/root and original session-provenance limits. Replace ≡ to GEN full-child phase by scoped leading agreement at fixed negative κ; child remainder conditional, complete birth law unselected. Retain 0.6194 raw-reading alternative withdrawn; no current wedge, ~15× obstruction or physical route closure. T6m2 apex correction, physical residual/retention/event and model correspondence open; previous SESSION calculation not current owner closure.",
+      "findings": [
+        "A-TRIAD-13",
+        "A-TRIAD-14",
+        "A-TRIAD-15",
+        "A-TRIAD-19",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 90,
+        "decl_text": "**PARTIAL T-6m — Fixed-direction reference birth audit** [RID: TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN]",
+        "statement_ranges": [
+          [
+            90,
+            97
+          ],
+          [
+            528,
+            540
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1025,
+        "id": "TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN",
+        "old_text": "TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN ALG·dx PARTIAL | sc: reference initialization Φ_sc(0)=−π/2 ((μ₀,ν₀,K₀)=(0,−1,1) in T-6d convention); producer-frame ansatz ΔI_sc^(0)|birth=Q_s³(24Q_s²+8Q_s−18), turn root Q_s^turn=(2√7−1)/6≈0.71525; 0.6194 raw-reading alternative withdrawn | ¬ wedge/∼15× obstruction, ¬ physical-route closure; complete birth law need not preserve the angle | ≡ GEN-OPEN-WPHASE leading child phase −π/2 (κ<0) | art TRIAD-ART-T6M-BIRTH (session-only, no script) | @§6.12",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          911,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1025,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 911,
+          "domain": "D4a.L2",
+          "text": "GEN-OPEN-WPHASE ALG | W(J_Qs)/W(s)=i (unit identity, not physical ratio); child W(c₀^[3])/W(s*)=iκQ_s; κ<0 (both policies) ⇒ leading child phase −π/2 (only unit direction has +π/2); F_face^(0)=−π/2+arg μ6; remainder guard c(s)=κQ_sJ_Qs+r, r=O(‖s‖^p), p>3 ⇒ δθ=O(Q_s^{(p−3)/2}) (p=5: O(Q_s); p=4: O(Q_s^{1/2})) | magnitude |κ|Q_s policy-dependent; physical residual OPEN (GCL-06, SG-12b) | ≡ TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN | @GEN§2",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 911,
+          "text": "GEN-OPEN-WPHASE ALG | W(J_Qs)/W(s)=i (unit identity, not physical ratio); child W(c₀^[3])/W(s*)=iκQ_s; κ<0 (both policies) ⇒ leading child phase −π/2 (only unit direction has +π/2); F_face^(0)=−π/2+arg μ6; remainder guard c(s)=κQ_sJ_Qs+r, r=O(‖s‖^p), p>3 ⇒ δθ=O(Q_s^{(p−3)/2}) (p=5: O(Q_s); p=4: O(Q_s^{1/2})) | magnitude |κ|Q_s policy-dependent; physical residual OPEN (GCL-06, SG-12b) | ≡ TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN | @GEN§2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1075,
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION",
+      "home": 1026,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "NUM historical observation; PARTIAL",
+      "action": "RETAIN_HEAD_EVIDENCE_AND_NONUSE_SCOPE",
+      "scope": "Author-reported original root-reclosed K≡1 session, tested initial wedge, torsional excursions θ_max≈99°–101°; normalization-conditional and terminal event unresolved.",
+      "repair": "Do not restore 0/120 safe, 120/120 fatal, no-basin or 59°–60° certified Plücker impact inference. Script/event log never archived per source. Retain historical observation, not current corrected-model evidence or interior K<1 proxy, no export permission or new NUM grade. Original-producer reconstruction, event identity and full stability open.",
+      "findings": [
+        "A-TRIAD-19",
+        "A-TRIAD-20",
+        "A-TRIAD-22"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 101,
+        "decl_text": "**PARTIAL T-6j2 — Historical root-closed torsional excursion** [RID: TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION]",
+        "statement_ranges": [
+          [
+            101,
+            108
+          ],
+          [
+            544,
+            550
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1026,
+        "id": "TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION",
+        "old_text": "TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION NUM PARTIAL | sc: author-reported historical root-closed K≡1 session | torsional excursion from tested initial wedge to θ_max≈99°–101° | RET: 0/120 safe, 120/120 fatal, K̇ impact labels, 59°–60° terminal angle as Plücker impact; terminal event unresolved; ¬ proxy for interior K<1; ¬ basin theorem | @§6.13",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1026,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1075,
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ALG-T6L-NORMALIZED-TORSION-SIGN",
+      "home": 1023,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG corrected leading coefficient",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "r=0, Q_s>0,u>0,K=μ²+ν²>0; B_θ=K A_θ. A_θ=3√3μ²+6μν+9√3ν², eigenvalues 6√3±6, lower/upper bounds 6(√3±1)K; positive for nonzero pair, no real zero of ratio polynomial (discriminant −288).",
+      "repair": "Keep B_θ numerator distinct from normalized A_θ, K=0 singular, leading coefficient only. Uniform neglected terms smaller than lower margin required before finite-u/r sign conclusion. Historic x* exact in mis-scaled model, not safety threshold. Earlier C4 SymPy check source-reported, not new run. No physical K<1 carrier or basin/stability conclusion.",
+      "findings": [
+        "A-TRIAD-12",
+        "A-TRIAD-19",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 206,
+        "decl_text": "- **T-6l** :: historical algebra retained; old $x_*$ threshold withdrawn from current use. Current corrected leading result: [RID: TRIAD-ALG-T6L-NORMALIZED-TORSION-SIGN].",
+        "statement_ranges": [
+          [
+            206,
+            206
+          ],
+          [
+            485,
+            499
+          ],
+          [
+            764,
+            764
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1023,
+        "id": "TRIAD-ALG-T6L-NORMALIZED-TORSION-SIGN",
+        "old_text": "TRIAD-ALG-T6L-NORMALIZED-TORSION-SIGN ALG | r=0, I=μ√uQ_s, Ω=ν√uQ_s: B_θ^corr=[u¹](μΔΩ−νΔI)/(Q_s²√u)=3K(√3μ²+2μν+3√3ν²); θ̇/Q_s=(μΔΩ−νΔI)/(KQ_s²√u); A_θ^corr=3√3μ²+6μν+9√3ν²=3√3(μ+ν/√3)²+8√3ν²>0 for (μ,ν)≠0 (any K>0); coercive (v1.7, leading coefficient only): A_θ^corr=(μ,ν)M_θ(μ,ν)ᵀ, M_θ=[[3√3,3],[3,9√3]], eigenvalues 6√3±6 ⇒ 6(√3−1)K≤A_θ^corr≤6(√3+1)K; no sign persistence at finite u or r≠0, and no trajectory, basin or global statement, without a proved uniform remainder below 6(√3−1)K; zero polynomial 9√3x²+6x+3√3, disc −288 ⇒ no real replacement of x* at leading order | ¬ finite-u, r-dependent, global flow or basin | historical mis-scaled −3μ²+(21+5√3)μν+9√3ν² ⇒ 9√3x²+(21+5√3)x−3, x*≈0.0962741296 (not a current threshold) | @§6.9",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1023,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1021,
+          "text": "TRIAD-ALG-T6E-ORIENTATION-NORMALIZATION ALG·dx | producer conventions (s_η=0, s_ρ=√(Q_s/2), c_η=Ω/(√3s_ρ), c_ρ=½(c_η+I/s_ρ)): Q_sQ_c−I²=Ω², ω_raw=−Ω/√3 ⇒ ΔΩ=−√3Σ_{j≤2}r^jH_j (T-6e polynomials), not factor 1; Gram identity 2ΩΔΩ=Q_cΔQ_s+Q_sΔQ_c−2IΔI forces −√3 at r⁰,r¹,r² and rejects factor 1 at every order | typed (v1.7): the Gram relation is the first-variation (degree-3) coefficient of the exact identity Δ𝒢≡0 for actual planar pairs (weights Q_s,Q_c,I,Ω 1 and r ½; every retained r^j increment homogeneous of degree 2); the exact finite increment adds the degree-4 terms ΔQ_sΔQ_c−(ΔI)²−(ΔΩ)² and Q×(next-order increments), discarded by the retained six-step expansion; a coefficient-level identity, not an exact discrete conservation law of the six-step map; RID kept | uses archived T-6a2/T-6c radial ledgers (not regenerated) | cert triad_orientation_normalization_audit.py 15/15 | @TRIAD§6.18",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1075,
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ALG-T6E-ORIENTATION-NORMALIZATION",
+      "home": 1021,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG diagnostic; correction",
+      "action": "RETAIN_HEAD_COEFFICIENT_AND_MODEL_SCOPE",
+      "scope": "Recovered producer conventions Q_sQ_c−I²=Ω², ω_raw=−Ω/√3, ΔΩ=−√3∑r^jH_j, j=0..2. Gram first variation is degree-three coefficient identity, not exact finite-map conservation. Actual planar pairs satisfy exact Gram identity.",
+      "repair": "Preserve discarded degree-four terms/next-order increments, radial ledgers not regenerated in named runs; source-reported fresh PI T6c2/T6e runs and distinct independent axis reconstruction, not original complete replay. Root T6d intact; corrected coefficient ODE extensions (a)/(b) distinct off-root, tangency and sign scope conditional on regular positive-Q solution. D integral only (b), (a) sign generally. No corrected trajectory, global stability or carrier bridge; same-vector B_T=2B_G conversion does not transport apex/modes/events or prove 96:1. Prior T6R fibre/action/continuation obligations separate.",
+      "findings": [
+        "A-TRIAD-03",
+        "A-TRIAD-09",
+        "A-TRIAD-10",
+        "A-TRIAD-11",
+        "A-TRIAD-12",
+        "A-TRIAD-14",
+        "A-TRIAD-19",
+        "A-TRIAD-21",
+        "A-TRIAD-22"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 744,
+        "decl_text": "[RID: TRIAD-ALG-T6E-ORIENTATION-NORMALIZATION]  ",
+        "statement_ranges": [
+          [
+            744,
+            760
+          ],
+          [
+            762,
+            774
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1021,
+        "id": "TRIAD-ALG-T6E-ORIENTATION-NORMALIZATION",
+        "old_text": "TRIAD-ALG-T6E-ORIENTATION-NORMALIZATION ALG·dx | producer conventions (s_η=0, s_ρ=√(Q_s/2), c_η=Ω/(√3s_ρ), c_ρ=½(c_η+I/s_ρ)): Q_sQ_c−I²=Ω², ω_raw=−Ω/√3 ⇒ ΔΩ=−√3Σ_{j≤2}r^jH_j (T-6e polynomials), not factor 1; Gram identity 2ΩΔΩ=Q_cΔQ_s+Q_sΔQ_c−2IΔI forces −√3 at r⁰,r¹,r² and rejects factor 1 at every order | typed (v1.7): the Gram relation is the first-variation (degree-3) coefficient of the exact identity Δ𝒢≡0 for actual planar pairs (weights Q_s,Q_c,I,Ω 1 and r ½; every retained r^j increment homogeneous of degree 2); the exact finite increment adds the degree-4 terms ΔQ_sΔQ_c−(ΔI)²−(ΔΩ)² and Q×(next-order increments), discarded by the retained six-step expansion; a coefficient-level identity, not an exact discrete conservation law of the six-step map; RID kept | uses archived T-6a2/T-6c radial ledgers (not regenerated) | cert triad_orientation_normalization_audit.py 15/15 | @TRIAD§6.18",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1021,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1023,
+          "text": "TRIAD-ALG-T6L-NORMALIZED-TORSION-SIGN ALG | r=0, I=μ√uQ_s, Ω=ν√uQ_s: B_θ^corr=[u¹](μΔΩ−νΔI)/(Q_s²√u)=3K(√3μ²+2μν+3√3ν²); θ̇/Q_s=(μΔΩ−νΔI)/(KQ_s²√u); A_θ^corr=3√3μ²+6μν+9√3ν²=3√3(μ+ν/√3)²+8√3ν²>0 for (μ,ν)≠0 (any K>0); coercive (v1.7, leading coefficient only): A_θ^corr=(μ,ν)M_θ(μ,ν)ᵀ, M_θ=[[3√3,3],[3,9√3]], eigenvalues 6√3±6 ⇒ 6(√3−1)K≤A_θ^corr≤6(√3+1)K; no sign persistence at finite u or r≠0, and no trajectory, basin or global statement, without a proved uniform remainder below 6(√3−1)K; zero polynomial 9√3x²+6x+3√3, disc −288 ⇒ no real replacement of x* at leading order | ¬ finite-u, r-dependent, global flow or basin | historical mis-scaled −3μ²+(21+5√3)μν+9√3ν² ⇒ 9√3x²+(21+5√3)x−3, x*≈0.0962741296 (not a current threshold) | @§6.9",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1075,
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-EXPORT-PROTOCOL-2",
+      "home": 1034,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_EXPORT_CONTRACT",
+      "grade": "CLOSED DEF; export contract",
+      "action": "RETAIN_EXPORT_CONTRACT_SCOPE",
+      "scope": "Current adopted export guard; only currently scoped Triadic items may be imported. T6M reference, T6E diagnostic convention, T6L leading algebra and adopted T6S/T/U with exact scopes; CN-05 required re-review; old protocol superseded.",
+      "repair": "Keep separate contract identity, not scientific result. Withdraw historical wedge/x*/sectors/steering/no-basin/route-obstruction exports; T6J2 historical observation not export permission. Receipt, statement acceptance, adopted use and later-version deltas distinct. TRIAD source matrix historical receiver pins; current GEN v2.10 ALG imports, OFN reference-only, RRF convention-only, UVM actual scoped use and Programme accepted/no action from D4A, no blanket acceptance of later deltas. No TDR-G policy or physics bridge.",
+      "findings": [
+        "A-TRIAD-05",
+        "A-TRIAD-06",
+        "A-TRIAD-07",
+        "A-TRIAD-08",
+        "A-TRIAD-20",
+        "A-TRIAD-23",
+        "A-TRIAD-24"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "EXPORT_CONTRACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 139,
+        "decl_text": "**CLOSED T-6p — Consumer export protocol, historical form superseded** [RID: TRIAD-EXPORT-PROTOCOL-2]",
+        "statement_ranges": [
+          [
+            139,
+            144
+          ],
+          [
+            554,
+            567
+          ],
+          [
+            833,
+            861
+          ],
+          [
+            908,
+            910
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1034,
+        "id": "TRIAD-EXPORT-PROTOCOL-2",
+        "old_text": "TRIAD-EXPORT-PROTOCOL-2 DEF | consumers import only adopted current claims T6M-REFERENCE-QUARTER-TURN, T6E-ORIENTATION-NORMALIZATION, T6L-NORMALIZED-TORSION-SIGN, T6S, T6T, T6U, CN-05 | not exported: 5.5° wedge, x*, T-6i sectors, T-6j/T-6j2 no-basin/fatal, T-6k steering percentages, continuous-route closure | no TDR-G policy without named discrete–continuous bridge | consumer notices CN-01 (apex slot), CN-02 (WPHASE child ratio/sign/symbol F_face; F_unit vs F_face^(0)), CN-03 (GSPLIT), CN-04 (OPEN-M HYP-M-PREFRACTURE loses T-6t support), CN-05 (orientation normalization: re-review sector/wedge/basin/obstruction imports; RRF convention record) | consumer state per recipient: TRIAD v1.7 §7.4 matrix (10 rows: CN × recipient, Triadic claim-level pin, cited edition, queue, statement accepted, adopted use, remaining gate); the recorded receipts are of the v1.6 notices — a v1.6 receipt is not acceptance of the v1.6.1 or v1.7 delta; Programme v1.4 §7.3 records CN-05 received and accepted, no action; RRF convention-only; OFN reference-only; GEN v2.10 imports T-6s/t/u at [ALG] (triad-v1.7 §§6.15–6.17; T-6u with the separate Genesis [CAND] reading GEN-CAND-APEX-T6U; the proposed OPEN-M interface use of T-6s stays [CAND]) | @TRIAD§6.14,§7.3,§7.4",
+        "type": "PROPOSED_EXPORT_CONTRACT",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1034,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1075,
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ALG-T6S-INPLANE-CHIRALITY",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "SUPERSEDED",
+      "action": "EXCLUDE_CURRENT_USE_RETAIN_HISTORY_AND_OPERATIVE_NONUSE",
+      "scope": "`[SUPERSEDED]` [RID: TRIAD-ALG-T6S-INPLANE-CHIRALITY] Original: CLOSED, `[ALG]` with historical exact/conjugate-family wording; unit $+i$ described as the child and unrestricted no-gain inferred.  \nReason: Physical child scaling/sign and coherent-weight domain materially narrow the assertion; conjugate-pair algebra survives. Replacement: `TRIAD-ALG-T6S-COHERENT-CONJUGATE-FAMILY`, `[ALG]`, adopted. Recorded in: v1.6.",
+      "repair": "Former child=unit +i and unrestricted coherent no-gain inference materially narrowed. Preserve predecessor text/status and historical exact algebra, successor fixed child scaling/sign and interval; no reactivation from passing old script.",
+      "findings": [
+        "A-TRIAD-16",
+        "A-TRIAD-20",
+        "A-TRIAD-23"
+      ],
+      "evidence": "Owner history and prior D4A/B8b treatment inspected. v1.5 bytes previously recovered; no fresh original proposition/evidence authentication or historical run here.",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 1027,
+        "decl_text": "`[SUPERSEDED]` [RID: TRIAD-ALG-T6S-INPLANE-CHIRALITY] Original: CLOSED, `[ALG]` with historical exact/conjugate-family wording; unit $+i$ described as the child and unrestricted no-gain inferred.  ",
+        "statement_ranges": [
+          [
+            1027,
+            1028
+          ]
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1029,
+          "text": "TRIAD-ALG-T6S-COHERENT-CONJUGATE-FAMILY ALG | J_Q facts (L1); W(J_Qs)/W(s)=i, W(c₀^[3])/W(s*)=iκQ_s; both policies leading child phase −π/2; ‖H_total‖_B=|1−g₂|; g₂∈ℝ: ‖H_total‖_B≤1 ⇔ 0≤g₂≤2 (max 1 at endpoints, 0 at g₂=1) | ¬ selection of interval; ¬ lowering; RET \"any coherent source cannot raise the norm\" | <GEN-OPEN-HINDEX (definition, D4b) | >GEN (imported as CAND), OPEN-M | @TRIAD§6.15",
+          "role": "DISTINCT_SUCCESSOR_NOT_SAME_IDENTITY"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Former child=unit +i and unrestricted coherent no-gain inference materially narrowed. Preserve predecessor text/status and historical exact algebra, successor fixed child scaling/sign and interval; no reactivation from passing old script.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "successor": "TRIAD-ALG-T6S-COHERENT-CONJUGATE-FAMILY",
+        "successor_line": 1029,
+        "prior_history_kind": "SUPERSEDED",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ALG-T6T-CHIRALITY-COUNT",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "SUPERSEDED",
+      "action": "EXCLUDE_CURRENT_USE_RETAIN_HISTORY_AND_OPERATIVE_NONUSE",
+      "scope": "`[SUPERSEDED]` [RID: TRIAD-ALG-T6T-CHIRALITY-COUNT] Original: CLOSED, `[ALG]` with historical 3D chirality/apex-independence wording.  \nReason: Three label-sign choices do not establish an independent physical transverse source direction. Replacement: `TRIAD-ALG-T6T-JACOBI-MODE-SIGNS`, `[ALG]`, adopted. Recorded in: v1.6.",
+      "repair": "Three independent sign labels do not establish physical transverse carrier/source. Preserve old verdict and corrected 13-check count; retain valid Jacobi algebra through distinct successor. No identity/physical direction restored.",
+      "findings": [
+        "A-TRIAD-17",
+        "A-TRIAD-20",
+        "A-TRIAD-23"
+      ],
+      "evidence": "Owner history and prior D4A/B8b treatment inspected. v1.5 bytes previously recovered; no fresh original proposition/evidence authentication or historical run here.",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 1030,
+        "decl_text": "`[SUPERSEDED]` [RID: TRIAD-ALG-T6T-CHIRALITY-COUNT] Original: CLOSED, `[ALG]` with historical 3D chirality/apex-independence wording.  ",
+        "statement_ranges": [
+          [
+            1030,
+            1031
+          ]
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1030,
+          "text": "TRIAD-ALG-T6T-JACOBI-MODE-SIGNS ALG | node-mediated edge realization Δ_AB+Δ_BC+Δ_CA=0 (telescopes, independent of 4th node); K₄: E−V+1=3 cycles, F−1=3 face constraints ⇒ three relative mode labels with independent signs (coordinate choices, not physical gauge symmetries); det[s,J_Qs]=(2√3/3)Q_s≠0 ⇒ s, J_Qs span the 2-dim B-carrier | ¬ physical transverse/third direction; ¬ source normalization | >GEN (imported as CAND; apex-slot retraction CN-01) | @§6.16",
+          "role": "DISTINCT_SUCCESSOR_NOT_SAME_IDENTITY"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Three independent sign labels do not establish physical transverse carrier/source. Preserve old verdict and corrected 13-check count; retain valid Jacobi algebra through distinct successor. No identity/physical direction restored.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "successor": "TRIAD-ALG-T6T-JACOBI-MODE-SIGNS",
+        "successor_line": 1030,
+        "prior_history_kind": "SUPERSEDED",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ALG-T6U-APEX-SOURCE",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "SUPERSEDED",
+      "action": "EXCLUDE_CURRENT_USE_RETAIN_HISTORY_AND_OPERATIVE_NONUSE",
+      "scope": "`[SUPERSEDED]` [RID: TRIAD-ALG-T6U-APEX-SOURCE] Original: CLOSED, `[ALG]` diagnostic; shear/vector $\\sqrt{21}/64$ used as certified apex source ratio.  \nReason: Four typed leading diagnostics replace the single-source/deficit interpretation; no HINDEX identity. Replacement: `TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC`, `[ALG]`, adopted. Recorded in: v1.6.",
+      "repair": "Old shear/vector ratio retained as one specialization only. Four typed leading cases supersede singular physical-deficit/HINDEX reading; retain source and old scope, no reactivation or universal negative inference.",
+      "findings": [
+        "A-TRIAD-18",
+        "A-TRIAD-20",
+        "A-TRIAD-23"
+      ],
+      "evidence": "Owner history and prior D4A/B8b treatment inspected. v1.5 bytes previously recovered; no fresh original proposition/evidence authentication or historical run here.",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 1033,
+        "decl_text": "`[SUPERSEDED]` [RID: TRIAD-ALG-T6U-APEX-SOURCE] Original: CLOSED, `[ALG]` diagnostic; shear/vector $\\sqrt{21}/64$ used as certified apex source ratio.  ",
+        "statement_ranges": [
+          [
+            1033,
+            1034
+          ]
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1031,
+          "text": "TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC ALG | sc: leading coefficients, fixed real κ≠0 | Q(V_s)=7/1024Q_s³, Q(V_c)=61/34992Q_c³ (from V_d=½B⁻¹∇_d𝒫₄, premises G₂=0, 𝒫₄=2dᵀBG_{3,d}; GEN v2.10 prints the identity as GEN-ALG-P4-DRIFT-IDENTITY; TRIAD v1.7 §7.2 still holds its gen-v2.8.7 claim-level pin — the consumer's decision, F30); I_{V_s,s}=ω_{V_s,s}=−Q_s²/16; D_birth^[s³]=−⅛Q_sI−3/32Q_sω=7/512Q_s³=2Q(V_s) (increment diagnostic ≠ seed amplitude; 𝒫₄(s,c,0)=0 while V_d≠0); Q_{d,1}^[c³]=61/34992κ⁶Q_s⁹ (O(Q_s⁶) relative); exact trial c=κQ_sJ_Qs: Q(G_{3,d}(s,c,0))=7/1024Q_s³−(5√3κ/1728)Q_s⁴+O(Q_s⁵); R_vec=√7/(32|κ|), R_Δ=√2R_vec; four cases: shear/vec √21/64≈0.0716027452 (shortfall √2/R≈19.751), shear/Δ √42/64≈0.1012615734 (13.966), recoil/vec √7/16≈0.1653594569 (8.552), recoil/Δ √14/16≈0.2338535867 (6.047); max R=√14/16, min shortfall 16/√7>6 ((16/√7)²−36=4/7) | ¬ HINDEX ratio (R_seed≢‖H_apex‖_B/‖H_in‖_B), ¬ finite amplitude, ¬ OPEN-M closure or no-cascade verdict; B₃-isometric 1.488=√((4+√7)/3) not an established source estimate; source self-sink −Q_d² does not fix every weak seed | cert triad_t6u_apex_source_v1_6.py (47 assertions) + point-use checks | >GEN-CAND-APEX-T6U (V_s=G_{3,d}^[s³](s,0,0); R_apex=√21/64 vs Q_c^seed=4/3Q_s³ — shear policy, vector-seed reading; GEN v2.10 §8 labels the case and cites the four-case maximum √14/16; GEN imports the diagnostic at [ALG], triad-v1.7 §6.17) | @§6.17",
+          "role": "DISTINCT_SUCCESSOR_NOT_SAME_IDENTITY"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Old shear/vector ratio retained as one specialization only. Four typed leading cases supersede singular physical-deficit/HINDEX reading; retain source and old scope, no reactivation or universal negative inference.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "successor": "TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC",
+        "successor_line": 1031,
+        "prior_history_kind": "SUPERSEDED",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ALG-T6M-BIRTH-OBSTRUCTION",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "SUPERSEDED",
+      "action": "EXCLUDE_CURRENT_USE_RETAIN_HISTORY_AND_OPERATIVE_NONUSE",
+      "scope": "`[SUPERSEDED]` [RID: TRIAD-ALG-T6M-BIRTH-OBSTRUCTION] Original: current use of the historical proposition under this RID (proposition text in the v1.5 file, not in the repository).  \nReason: Wedge/route obstruction depended on corrected orientation chain; exact reference angle and producer-frame polynomial survive. Replacement: `TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN` `[ALG diagnostic]`. Recorded in: v1.6.",
+      "repair": "Withdraw wedge/route obstruction from current use due to orientation chain correction. Exact reference angle and producer-frame polynomial survive at distinct narrower successor; no proof of opposite physical outcome.",
+      "findings": [
+        "A-TRIAD-13",
+        "A-TRIAD-15",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Owner history and prior D4A/B8b treatment inspected. v1.5 bytes previously recovered; no fresh original proposition/evidence authentication or historical run here.",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 1054,
+        "decl_text": "`[SUPERSEDED]` [RID: TRIAD-ALG-T6M-BIRTH-OBSTRUCTION] Original: current use of the historical proposition under this RID (proposition text in the v1.5 file, not in the repository).  ",
+        "statement_ranges": [
+          [
+            1054,
+            1055
+          ]
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [
+        [
+          1075,
+          "D4a.L4",
+          "CONSTRAINT_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1075,
+          "domain": "D4a.L4",
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "HISTORICAL_NONUSE_CONTEXT_NOT_ACTIVE_HOME",
+          "prior_role": "CONSTRAINT_MENTION"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1025,
+          "text": "TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN ALG·dx PARTIAL | sc: reference initialization Φ_sc(0)=−π/2 ((μ₀,ν₀,K₀)=(0,−1,1) in T-6d convention); producer-frame ansatz ΔI_sc^(0)|birth=Q_s³(24Q_s²+8Q_s−18), turn root Q_s^turn=(2√7−1)/6≈0.71525; 0.6194 raw-reading alternative withdrawn | ¬ wedge/∼15× obstruction, ¬ physical-route closure; complete birth law need not preserve the angle | ≡ GEN-OPEN-WPHASE leading child phase −π/2 (κ<0) | art TRIAD-ART-T6M-BIRTH (session-only, no script) | @§6.12",
+          "role": "DISTINCT_SUCCESSOR_NOT_SAME_IDENTITY"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Withdraw wedge/route obstruction from current use due to orientation chain correction. Exact reference angle and producer-frame polynomial survive at distinct narrower successor; no proof of opposite physical outcome.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "successor": "TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN",
+        "successor_line": 1025,
+        "prior_history_kind": "SUPERSEDED",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-NUM-T6J2-NO-BASIN",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "SUPERSEDED",
+      "action": "EXCLUDE_CURRENT_USE_RETAIN_HISTORY_AND_OPERATIVE_NONUSE",
+      "scope": "`[SUPERSEDED]` [RID: TRIAD-NUM-T6J2-NO-BASIN] Original: current use of the historical proposition under this RID (proposition text in the v1.5 file, not in the repository).  \nReason: Safe/fatal/no-basin proposition withdrawn; only normalization-conditional excursion remains, terminal event unresolved. Replacement: `TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION` `[NUM]` `[scope: historical root-closed session]`. Recorded in: v1.6.",
+      "repair": "Withdraw safe/fatal/no-basin and terminal-impact interpretations. Preserve original observation and event-log absence; distinct successor is historical NUM excursion only, no current corrected-model basin theorem.",
+      "findings": [
+        "A-TRIAD-19",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Owner history and prior D4A/B8b treatment inspected. v1.5 bytes previously recovered; no fresh original proposition/evidence authentication or historical run here.",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 1057,
+        "decl_text": "`[SUPERSEDED]` [RID: TRIAD-NUM-T6J2-NO-BASIN] Original: current use of the historical proposition under this RID (proposition text in the v1.5 file, not in the repository).  ",
+        "statement_ranges": [
+          [
+            1057,
+            1058
+          ]
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [
+        [
+          1075,
+          "D4a.L4",
+          "CONSTRAINT_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1075,
+          "domain": "D4a.L4",
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "HISTORICAL_NONUSE_CONTEXT_NOT_ACTIVE_HOME",
+          "prior_role": "CONSTRAINT_MENTION"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1026,
+          "text": "TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION NUM PARTIAL | sc: author-reported historical root-closed K≡1 session | torsional excursion from tested initial wedge to θ_max≈99°–101° | RET: 0/120 safe, 120/120 fatal, K̇ impact labels, 59°–60° terminal angle as Plücker impact; terminal event unresolved; ¬ proxy for interior K<1; ¬ basin theorem | @§6.13",
+          "role": "DISTINCT_SUCCESSOR_NOT_SAME_IDENTITY"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Withdraw safe/fatal/no-basin and terminal-impact interpretations. Preserve original observation and event-log absence; distinct successor is historical NUM excursion only, no current corrected-model basin theorem.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "successor": "TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION",
+        "successor_line": 1026,
+        "prior_history_kind": "SUPERSEDED",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ALG-VERDICT",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "WITHDRAWN_HISTORICAL_SYNTHESIS",
+      "action": "EXCLUDE_CURRENT_USE_RETAIN_HISTORY_AND_OPERATIVE_NONUSE",
+      "scope": "- [RID: TRIAD-ALG-VERDICT] — historical synthesis “dominant phase steering into fatal Plücker sectors”; withdrawn from current corrected-model use.",
+      "repair": "Dominant phase steering into fatal sectors withdrawn from corrected-model use; preserve historical executed-model synthesis and correction reason, not a FAIL theorem or evidence of global stability.",
+      "findings": [
+        "A-TRIAD-19",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Owner history and prior D4A/B8b treatment inspected. v1.5 bytes previously recovered; no fresh original proposition/evidence authentication or historical run here.",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 1075,
+        "decl_text": "- [RID: TRIAD-ALG-VERDICT] — historical synthesis “dominant phase steering into fatal Plücker sectors”; withdrawn from current corrected-model use.",
+        "statement_ranges": [
+          [
+            1075,
+            1075
+          ]
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [
+        [
+          1075,
+          "D4a.L4",
+          "CONSTRAINT_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1075,
+          "domain": "D4a.L4",
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "HISTORICAL_NONUSE_CONTEXT_NOT_ACTIVE_HOME",
+          "prior_role": "CONSTRAINT_MENTION"
+        }
+      ],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Dominant phase steering into fatal sectors withdrawn from corrected-model use; preserve historical executed-model synthesis and correction reason, not a FAIL theorem or evidence of global stability.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "successor": null,
+        "successor_line": null,
+        "prior_history_kind": "HISTORICAL_ONLY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ALG-SAFETY-WEDGE",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "HISTORICAL_ONLY",
+      "action": "EXCLUDE_CURRENT_USE_RETAIN_HISTORY_AND_OPERATIVE_NONUSE",
+      "scope": "- [RID: TRIAD-ALG-SAFETY-WEDGE] — historical necessary-window synthesis for the executed mis-scaled orientation model; not a current corrected-model safety threshold.",
+      "repair": "Historical necessary-window synthesis of executed mis-scaled orientation model, no current corrected-model safety threshold. Preserve old algebra/outputs as provenance and operative non-use; not an established opposite safety result.",
+      "findings": [
+        "A-TRIAD-19",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Owner history and prior D4A/B8b treatment inspected. v1.5 bytes previously recovered; no fresh original proposition/evidence authentication or historical run here.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 1073,
+        "decl_text": "- [RID: TRIAD-ALG-SAFETY-WEDGE] — historical necessary-window synthesis for the executed mis-scaled orientation model; not a current corrected-model safety threshold.",
+        "statement_ranges": [
+          [
+            1073,
+            1073
+          ]
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [
+        [
+          1075,
+          "D4a.L4",
+          "CONSTRAINT_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1075,
+          "domain": "D4a.L4",
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "HISTORICAL_NONUSE_CONTEXT_NOT_ACTIVE_HOME",
+          "prior_role": "CONSTRAINT_MENTION"
+        }
+      ],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Historical necessary-window synthesis of executed mis-scaled orientation model, no current corrected-model safety threshold. Preserve old algebra/outputs as provenance and operative non-use; not an established opposite safety result.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "successor": null,
+        "successor_line": null,
+        "prior_history_kind": "HISTORICAL_ONLY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ALG-ISC-ATTRACTOR",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "HISTORICAL_ONLY_STABILITY_OPEN",
+      "action": "EXCLUDE_CURRENT_USE_RETAIN_HISTORY_AND_OPERATIVE_NONUSE",
+      "scope": "- [RID: TRIAD-ALG-ISC-ATTRACTOR] — historical cross-phase-attractor proposition; retained as historical/scoped evidence only pending corrected-model reconciliation.",
+      "repair": "Historical cross-phase-attractor proposition retained as scoped evidence pending corrected-model reconciliation. Not an established current attractor or FAIL claim; isolated-channel equilibrium not full stability, T6O remains open.",
+      "findings": [
+        "A-TRIAD-19",
+        "A-TRIAD-20",
+        "A-TRIAD-24"
+      ],
+      "evidence": "Owner history and prior D4A/B8b treatment inspected. v1.5 bytes previously recovered; no fresh original proposition/evidence authentication or historical run here.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 1074,
+        "decl_text": "- [RID: TRIAD-ALG-ISC-ATTRACTOR] — historical cross-phase-attractor proposition; retained as historical/scoped evidence only pending corrected-model reconciliation.",
+        "statement_ranges": [
+          [
+            1074,
+            1074
+          ]
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [
+        [
+          1075,
+          "D4a.L4",
+          "CONSTRAINT_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1075,
+          "domain": "D4a.L4",
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "HISTORICAL_NONUSE_CONTEXT_NOT_ACTIVE_HOME",
+          "prior_role": "CONSTRAINT_MENTION"
+        }
+      ],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Historical cross-phase-attractor proposition retained as scoped evidence pending corrected-model reconciliation. Not an established current attractor or FAIL claim; isolated-channel equilibrium not full stability, T6O remains open.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "successor": null,
+        "successor_line": null,
+        "prior_history_kind": "HISTORICAL_ONLY_STABILITY_OPEN",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-EXPORT-PROTOCOL-1",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "SUPERSEDED",
+      "action": "EXCLUDE_CURRENT_USE_RETAIN_HISTORY_AND_OPERATIVE_NONUSE",
+      "scope": "`[SUPERSEDED]` [RID: TRIAD-EXPORT-PROTOCOL-1] Original: current use of the historical proposition under this RID (proposition text in the v1.5 file, not in the repository).  \nReason: Historical obstruction/no-basin exports removed; current correction/reference items replace them. Replacement: `TRIAD-EXPORT-PROTOCOL-2` `[DEF]`. Recorded in: v1.6.",
+      "repair": "Old obstruction/no-basin export permission superseded. Preserve historical registry and consumer provenance; exclude only current permission, keep operative CN-05 non-use/review requirement. No consumer acceptance inferred.",
+      "findings": [
+        "A-TRIAD-20",
+        "A-TRIAD-23",
+        "A-TRIAD-24"
+      ],
+      "evidence": "Owner history and prior D4A/B8b treatment inspected. v1.5 bytes previously recovered; no fresh original proposition/evidence authentication or historical run here.",
+      "kind": "EXPORT_CONTRACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 1063,
+        "decl_text": "`[SUPERSEDED]` [RID: TRIAD-EXPORT-PROTOCOL-1] Original: current use of the historical proposition under this RID (proposition text in the v1.5 file, not in the repository).  ",
+        "statement_ranges": [
+          [
+            1063,
+            1064
+          ]
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [
+        [
+          1075,
+          "D4a.L4",
+          "CONSTRAINT_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1075,
+          "domain": "D4a.L4",
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "HISTORICAL_NONUSE_CONTEXT_NOT_ACTIVE_HOME",
+          "prior_role": "CONSTRAINT_MENTION"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1034,
+          "text": "TRIAD-EXPORT-PROTOCOL-2 DEF | consumers import only adopted current claims T6M-REFERENCE-QUARTER-TURN, T6E-ORIENTATION-NORMALIZATION, T6L-NORMALIZED-TORSION-SIGN, T6S, T6T, T6U, CN-05 | not exported: 5.5° wedge, x*, T-6i sectors, T-6j/T-6j2 no-basin/fatal, T-6k steering percentages, continuous-route closure | no TDR-G policy without named discrete–continuous bridge | consumer notices CN-01 (apex slot), CN-02 (WPHASE child ratio/sign/symbol F_face; F_unit vs F_face^(0)), CN-03 (GSPLIT), CN-04 (OPEN-M HYP-M-PREFRACTURE loses T-6t support), CN-05 (orientation normalization: re-review sector/wedge/basin/obstruction imports; RRF convention record) | consumer state per recipient: TRIAD v1.7 §7.4 matrix (10 rows: CN × recipient, Triadic claim-level pin, cited edition, queue, statement accepted, adopted use, remaining gate); the recorded receipts are of the v1.6 notices — a v1.6 receipt is not acceptance of the v1.6.1 or v1.7 delta; Programme v1.4 §7.3 records CN-05 received and accepted, no action; RRF convention-only; OFN reference-only; GEN v2.10 imports T-6s/t/u at [ALG] (triad-v1.7 §§6.15–6.17; T-6u with the separate Genesis [CAND] reading GEN-CAND-APEX-T6U; the proposed OPEN-M interface use of T-6s stays [CAND]) | @TRIAD§6.14,§7.3,§7.4",
+          "role": "DISTINCT_SUCCESSOR_NOT_SAME_IDENTITY"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Old obstruction/no-basin export permission superseded. Preserve historical registry and consumer provenance; exclude only current permission, keep operative CN-05 non-use/review requirement. No consumer acceptance inferred.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "successor": "TRIAD-EXPORT-PROTOCOL-2",
+        "successor_line": 1034,
+        "prior_history_kind": "SUPERSEDED",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    }
+  ],
+  "remaining_TRIAD_ids": [
+    {
+      "id": "TRIAD-OPEN-T6M2",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TRIAD-OPEN-T6N",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TRIAD-OPEN-T6O",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TRIAD-OPEN-T6R",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TRIAD-OPEN-T6Q",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6U-APEX-SEED-DIAGNOSTIC-V16",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6-ORIENTATION-NORMALIZATION-V16",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T1-K3-PUMP",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T2B-DIAG-BIRTH",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T4H-ESCAPE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6A-RETURN",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6C-CROSSPHASE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6E-OMEGA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6G-SQUARES",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6B-ODE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6D-ODE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6F-ODE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6H-ODE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6I-MAP",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6J-BASIN",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6K-STEER",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6L-TORSION",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6M-BIRTH",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6J2-PROXY",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6S-CHIRALITY",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6T-CHIRALITY",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-ART-T6U-APEX-SOURCE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TRIAD-OPEN-T6M",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TRIAD-OPEN-T6J2",
+      "kind": "LIFECYCLE_ID"
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 911,
+      "old_text": "GEN-OPEN-WPHASE ALG | W(J_Qs)/W(s)=i (unit identity, not physical ratio); child W(c₀^[3])/W(s*)=iκQ_s; κ<0 (both policies) ⇒ leading child phase −π/2 (only unit direction has +π/2); F_face^(0)=−π/2+arg μ6; remainder guard c(s)=κQ_sJ_Qs+r, r=O(‖s‖^p), p>3 ⇒ δθ=O(Q_s^{(p−3)/2}) (p=5: O(Q_s); p=4: O(Q_s^{1/2})) | magnitude |κ|Q_s policy-dependent; physical residual OPEN (GCL-06, SG-12b) | ≡ TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN | @GEN§2",
+      "action": "RETYPE_LEADING_AGREEMENT",
+      "reason": "GEN child phase conditional on fixed sign/selected child remainder versus TRIAD fixed reference initialization. Not full-child/event identity."
+    },
+    {
+      "line": 1029,
+      "old_text": "TRIAD-ALG-T6S-COHERENT-CONJUGATE-FAMILY ALG | J_Q facts (L1); W(J_Qs)/W(s)=i, W(c₀^[3])/W(s*)=iκQ_s; both policies leading child phase −π/2; ‖H_total‖_B=|1−g₂|; g₂∈ℝ: ‖H_total‖_B≤1 ⇔ 0≤g₂≤2 (max 1 at endpoints, 0 at g₂=1) | ¬ selection of interval; ¬ lowering; RET \"any coherent source cannot raise the norm\" | <GEN-OPEN-HINDEX (definition, D4b) | >GEN (imported as CAND), OPEN-M | @TRIAD§6.15",
+      "action": "CORRECT_DATED_RECEIVING_GRADE",
+      "reason": "Frozen GEN v2.10 uses adopted T6S ALG; physical application CAND. Preserve historical v2.9 receiving grade separately."
+    },
+    {
+      "line": 1030,
+      "old_text": "TRIAD-ALG-T6T-JACOBI-MODE-SIGNS ALG | node-mediated edge realization Δ_AB+Δ_BC+Δ_CA=0 (telescopes, independent of 4th node); K₄: E−V+1=3 cycles, F−1=3 face constraints ⇒ three relative mode labels with independent signs (coordinate choices, not physical gauge symmetries); det[s,J_Qs]=(2√3/3)Q_s≠0 ⇒ s, J_Qs span the 2-dim B-carrier | ¬ physical transverse/third direction; ¬ source normalization | >GEN (imported as CAND; apex-slot retraction CN-01) | @§6.16",
+      "action": "CORRECT_DATED_RECEIVING_GRADE",
+      "reason": "T6T ALG use distinct from physical transverse-carrier candidate; old receipt not current adoption."
+    },
+    {
+      "line": 1075,
+      "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+      "action": "SPLIT_HISTORICAL_NONUSE_AND_OPERATIVE_NEGATIVE_GUARDS",
+      "reason": "Nine exact historical keys and six successor links preserved, not active coverage. Do not retain withdrawn attractor, 30-degree ray or 22-degree escape arc as current FAIL; preserve valid chart-scoped negatives and non-use guard. Historical T6M/T6J2 module keys reserved for next batch; no old record deleted."
+    },
+    {
+      "line": 1034,
+      "old_text": "TRIAD-EXPORT-PROTOCOL-2 DEF | consumers import only adopted current claims T6M-REFERENCE-QUARTER-TURN, T6E-ORIENTATION-NORMALIZATION, T6L-NORMALIZED-TORSION-SIGN, T6S, T6T, T6U, CN-05 | not exported: 5.5° wedge, x*, T-6i sectors, T-6j/T-6j2 no-basin/fatal, T-6k steering percentages, continuous-route closure | no TDR-G policy without named discrete–continuous bridge | consumer notices CN-01 (apex slot), CN-02 (WPHASE child ratio/sign/symbol F_face; F_unit vs F_face^(0)), CN-03 (GSPLIT), CN-04 (OPEN-M HYP-M-PREFRACTURE loses T-6t support), CN-05 (orientation normalization: re-review sector/wedge/basin/obstruction imports; RRF convention record) | consumer state per recipient: TRIAD v1.7 §7.4 matrix (10 rows: CN × recipient, Triadic claim-level pin, cited edition, queue, statement accepted, adopted use, remaining gate); the recorded receipts are of the v1.6 notices — a v1.6 receipt is not acceptance of the v1.6.1 or v1.7 delta; Programme v1.4 §7.3 records CN-05 received and accepted, no action; RRF convention-only; OFN reference-only; GEN v2.10 imports T-6s/t/u at [ALG] (triad-v1.7 §§6.15–6.17; T-6u with the separate Genesis [CAND] reading GEN-CAND-APEX-T6U; the proposed OPEN-M interface use of T-6s stays [CAND]) | @TRIAD§6.14,§7.3,§7.4",
+      "action": "KEEP_EXPORT_CONTRACT_AND_TYPED_RECEIPTS",
+      "reason": "Adopted protocol distinct from scientific grade; CN-05 scope, dated receiver acceptance/use and remaining obligations independent."
+    }
+  ],
+  "assertions": [
+    "exact frozen source/Atlas identities",
+    "exact prior G3-A/D4A/B8b/B9.6b/entry",
+    "46 prior identities partition 17 and 29",
+    "prior cumulative 155 and disjoint NUMGEN batch",
+    "exact selected key set",
+    "all 17 declaration anchors and statement ranges",
+    "eight existing exact unique live result/contract heads",
+    "all anchor and reference texts resolve",
+    "nine historical records join exact B8b keys and distinct successors",
+    "exact kind partition and two PARTIAL live diagnostics",
+    "source-specific orientation and seed scope",
+    "historical nonuse and actual consumer scope retained",
+    "D4A finding links retained",
+    "entry insertion anchors"
+  ],
+  "limitations": [
+    "Draft coverage-map precursor; not edition-specific checker input or reviewed/applied semantic coverage. Proposed exclusions apply only to active claims/permissions, never deletion of historical keys, scientific non-use or evidence.",
+    "17 of 46 prior TRIAD identities; seven current result records including two PARTIAL, one current export contract, nine historical non-use proposals. Remaining seven lifecycle and 22 artifact identities reserved.",
+    "Historical v1.5 bytes recovered according to D4A; exact old 49 count, candidate and historical outputs not authenticated here. B8b and D4A A-TRIAD-01–24 retained, original 354 findings/725 identities unchanged.",
+    "No proof/evidence replay, new owner verdict, source repin, new RID, governance amendment, independent review or applied change; G3-B OPEN_PARTIAL, G8 NOT READY."
+  ]
+}
