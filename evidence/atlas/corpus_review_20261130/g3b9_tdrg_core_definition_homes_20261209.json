@@ -1,0 +1,1336 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.10a",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN05",
+  "claim": "00160",
+  "parent": "3d9e5108098dea4aeb82c2243f8b33f8b559dcaf",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "TDRG": {
+      "tag": "tdrg-v2.13",
+      "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+      "commit": "4e6bac05c2559716af8dde8d6cefafb6447447dd",
+      "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+      "bytes": 157863,
+      "lines_LF": 1199,
+      "manifest_sha256": "98b4cba5ecb30f23f9dd97be27a7896191aa514ddefc402fd129ea673f0357f6",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_discrete_historical.json",
+    "git_blob": "1562d515132d5d99a7d9a307f79dd338ed84bb86"
+  },
+  "D5": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+    "git_blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec"
+  },
+  "B6": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_CLAIM_HOME_20261204.md",
+    "git_blob": "71dd7073e60ed34a5bc7f43de703d3789cacdfa8"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_tdrg_local_routing_20261207.json",
+    "git_blob": "60173942dcbd3017240f15d98f4e54adbbddb83c"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_gen_artifact_custody_homes_20261208.json",
+    "git_blob": "45ad46983ac930c971b8e776ed5c068378ee1eea"
+  },
+  "scope": {
+    "selected_prior_identities": 10,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 324,
+    "cumulative_B9_dispositions": 334,
+    "remaining_prior_identity_rows": 391,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 5,
+    "proposed_shared_subrecords": 5,
+    "proposed_exclusions": 0,
+    "TDRG_prior_rows_with_B9_dispositions": 10,
+    "TDRG_remaining_definition_rows": 7,
+    "TDRG_remaining_claim_rows": 27,
+    "TDRG_remaining_lifecycle_rows": 21,
+    "TDRG_remaining_export_rows": 2,
+    "TDRG_remaining_artifact_rows": 14
+  },
+  "records": [
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-ZN-STATE",
+      "home": 1262,
+      "layer": "D5.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_FULL_VARIABLE_SIZE_STATE",
+      "scope": "`[DEF]` [RID: TDRG-DEF-ZN-STATE] **Phase universe.** $\\mathbb{Z}_N$ with $N$ even. State is variable-size: $X_n \\in \\bigsqcup_{M\\ge2}\\mathbb{Z}_N^{2M}$, with nodes carrying phases $\\theta_i \\in \\mathbb{Z}_N$ and velocity tokens $\\delta_i \\in \\mathbb{Z}_N$. $M_n$ increases at each star blow-up.",
+      "repair": "Retain labelled representative X_n in disjoint union over M≥2 of Z_N^(2M), even N, phases and velocity tokens; M increases with star births. Physical quotient is the distinct PHYSICAL-STATE DEF. Finite N is not finiteness of the uncapped union. A finite node-count cap only yields recurrence for a deterministic total self-map of a finite invariant set; terminating engine cap is separate (A-TDRG-03). SG-14 covariance is a branch-scoped commitment, not universal theorem or gauge deletion. Preserve historical OFN/AZ contexts at L96/L1364, not new accepted use edges.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-03",
+        "A-TDRG-22"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported engineering and historical numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 514,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-ZN-STATE] **Phase universe.** $\\mathbb{Z}_N$ with $N$ even. State is variable-size: $X_n \\in \\bigsqcup_{M\\ge2}\\mathbb{Z}_N^{2M}$, with nodes carrying phases $\\theta_i \\in \\mathbb{Z}_N$ and velocity tokens $\\delta_i \\in \\mathbb{Z}_N$. $M_n$ increases at each star blow-up.",
+        "statement_ranges": [
+          [
+            514,
+            514
+          ],
+          [
+            431,
+            432
+          ],
+          [
+            461,
+            462
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              514,
+              514
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-ZN-STATE] **Phase universe.** $\\mathbb{Z}_N$ with $N$ even. State is variable-size: $X_n \\in \\bigsqcup_{M\\ge2}\\mathbb{Z}_N^{2M}$, with nodes carrying phases $\\theta_i \\in \\mathbb{Z}_N$ and velocity tokens $\\delta_i \\in \\mathbb{Z}_N$. $M_n$ increases at each star blow-up."
+          },
+          {
+            "range": [
+              431,
+              432
+            ],
+            "text": "**[SG-4]** $N$ must be even. Required for a unique antipode at $N/2$.  \nViolation: Running with odd $N$."
+          },
+          {
+            "range": [
+              461,
+              462
+            ],
+            "text": "**[SG-14]** **Relabelling covariance.** On the canonical branch `bound_symmetric` — and on any other policy branch only once its covariance is separately established — the TDR-G step must commute with $G_{\\rm cov}=\\mathrm{Sym}(V)\\times\\mathbb{Z}_N^{\\rm phase}$: every permutation of node labels (path-listing reversal included) together with the global phase shift $\\theta_i\\mapsto\\theta_i+c$ (SG-2). Equality of the two sides is understood **modulo a relabelling of freshly born nodes**: a newborn node has no prior label, so the outputs are compared after a one-to-one matching of the newborn nodes (as a multiset of $(\\theta,\\delta)$), as the checks of §6.12 do. Tie conditions are declared on $G_{\\rm cov}$-invariant data only; a rule that consults node IDs, listing order or creation order is an implementation presentation, not a law (Appendix B). **Not in $G_{\\rm cov}$:** (i) the common token shift $\\delta_i\\mapsto\\delta_i+c$ — it commutes with swaps, path successor shifts and ties and is broken by star blow-up unless $2c\\equiv0$ (imported OFN statement, §7); it is a symmetry of the birth-free sector only, not a gauge; (ii) the mirror $(\\theta,\\delta)\\mapsto(-\\theta,-\\delta)$ — the step is not mirror-equivariant at $P_3$ events (TDRG-ALG-MIRROR-NOT-STEP-SYMMETRY, §6.12). **Branch scope and evidence:** for `bound_symmetric` the finite checks of §6.12 (TDRG-NUM-ORIENT-EQUIVARIANCE-N24) support SG-14 on their tested scope; they are not a theorem for all $N$ or all policies. `trap`, `bound_multistar` and `bound_path_tie` differ from `bound_symmetric` only in bookkeeping on ties and multistars (§6.3, dynamic equivalence). In `largest_center` the choice between equal-degree multistar centres is by node ID (TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK, §6.6), so that branch does not satisfy SG-14 — a recorded non-covariance of a non-canonical branch, to be resolved with TDR-19. `all_centers` is equivariant modulo the relabelling of newborn nodes on the tested fixture (§6.6).  \nViolation: an event rule or tie-break that depends on node labels; reading the common token shift or the mirror as a gauge; citing SG-14 for a policy branch whose covariance has not been established."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1262,
+        "id": "TDRG-DEF-ZN-STATE",
+        "old_text": "TDRG-DEF-ZN-STATE DEF (alias TDRG-ZN-STATE) | ℤ_N, N even (SG-4, unique antipode); X_n=(θ₁..θ_M, δ₁..δ_M)∈⊔_{M≥2}ℤ_N^{2M}; M grows at star blow-up; physical state = quotient by global phase θ_i↦θ_i+c; relabelling covariance declared (SG-14); Δ_ij=(θ_i−θ_j) mod N; relative advance d_ij=δ_i−δ_j; kinematics Δ_{ij,n+1}=Δ_{ij,n}+d_{ij,n} (TDRG-DEF-PHYSICAL-STATE, -REL-ADVANCE, -KINEMATICS) | ≡ OFN IMP-O08-02 | ! OFN Finding A: common token shift NOT a full-model gauge — statement accepted by TDR-G §7, outside SG-14's group | AZ cites TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE and TDRG-DEF-BAND (the consumer name \"TDRG-ZN-STATE\" resolves through the owner §7 map) | >NUMGEN imp-DISC (RID available; NUMGEN repin is NUMGEN's) @TDRG§6.1",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          96,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1262,
+          "D5.L1",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 96,
+          "text": "O-DISC-STATE DEF(import, D5 owner) | X=(θ₁..θ_M, δ₁..δ_M)∈ℤ_N, θ_i↦θ_i+c gauge, d_ij=δ_i−δ_j (IMP-O08-02 <TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-REL-ADVANCE; OFN keeps its caveat on the owner phrase \"only Δ_ij are physical\": no token deletion); band 𝒟_k={Δ: dist_{C_N}(Δ,N/2)≤k}, even N (IMP-O08-03 <TDRG-DEF-BAND); star rule: new node at centre's antipodal shadow, copied token, centre token inverted (IMP-O08-09 <TDRG-DEF-STAR); advance → snapshot/classify → synchronous events (IMP-O08-14 <TDRG-DEF-CONV-TICK); successor-token path shift (IMP-O08-15 <TDRG-DEF-CONV-P3CYC); pinned tdrg-v2.12.14 with the owner §7 RID map, legacy names (CONV-*, LEM-*) as aliases; [conv: v18] and EV-NOT-RERUN kept @OFN<TDRG",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-PHYSICAL-STATE",
+      "home": 1262,
+      "layer": "D5.L1",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "DEF",
+      "action": "ADD_EXACT_PHASE_QUOTIENT_KEY",
+      "scope": "`[DEF]` [RID: TDRG-DEF-PHYSICAL-STATE] **Physical state** is the quotient by global phase shift: $\\theta_i \\mapsto \\theta_i + c$. Only $\\Delta_{ij} = (\\theta_i - \\theta_j) \\bmod N$ are physical.",
+      "repair": "B6 separate keyed definition of full phase/token state modulo common phase shift θ_i↦θ_i+c. Owner wording 'only Δ_ij are physical' retained with A-TDRG-02 clarification: phase quotient does not delete velocity tokens or identify common-token shifts. SG-14 group is label permutations × phase shifts, branch-scoped and newborn-matched; mirror is excluded. Common token shift outside declared gauge; fixed-component star-map commutation iff 2c≡0, not automatic full-tick symmetry or custody transfer. OFN-owned accepted Finding A at ofn-v0.12; XFER-O08-01 remains separate OPEN. L96/L1364 references only.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-05",
+        "A-TDRG-06",
+        "A-TDRG-22"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported engineering and historical numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 516,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-PHYSICAL-STATE] **Physical state** is the quotient by global phase shift: $\\theta_i \\mapsto \\theta_i + c$. Only $\\Delta_{ij} = (\\theta_i - \\theta_j) \\bmod N$ are physical.",
+        "statement_ranges": [
+          [
+            516,
+            516
+          ],
+          [
+            77,
+            77
+          ],
+          [
+            461,
+            462
+          ],
+          [
+            875,
+            875
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              516,
+              516
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-PHYSICAL-STATE] **Physical state** is the quotient by global phase shift: $\\theta_i \\mapsto \\theta_i + c$. Only $\\Delta_{ij} = (\\theta_i - \\theta_j) \\bmod N$ are physical."
+          },
+          {
+            "range": [
+              77,
+              77
+            ],
+            "text": "**Owner-review tasks** (TDR-G's own; not carried by Programme v1.4): (1) state and gauge conventions — registered (TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE; covariance group SG-14; the common token shift is not a gauge, §7); otherwise open; (2) the antipodal path tie — discharged by TDRG-DEF-ORIENT; (3) counting observables (§6.11) — open; (4) statistical/rank interpretation of the growth fits (§2 TDR-24B rank analysis, §6.8) — open."
+          },
+          {
+            "range": [
+              461,
+              462
+            ],
+            "text": "**[SG-14]** **Relabelling covariance.** On the canonical branch `bound_symmetric` — and on any other policy branch only once its covariance is separately established — the TDR-G step must commute with $G_{\\rm cov}=\\mathrm{Sym}(V)\\times\\mathbb{Z}_N^{\\rm phase}$: every permutation of node labels (path-listing reversal included) together with the global phase shift $\\theta_i\\mapsto\\theta_i+c$ (SG-2). Equality of the two sides is understood **modulo a relabelling of freshly born nodes**: a newborn node has no prior label, so the outputs are compared after a one-to-one matching of the newborn nodes (as a multiset of $(\\theta,\\delta)$), as the checks of §6.12 do. Tie conditions are declared on $G_{\\rm cov}$-invariant data only; a rule that consults node IDs, listing order or creation order is an implementation presentation, not a law (Appendix B). **Not in $G_{\\rm cov}$:** (i) the common token shift $\\delta_i\\mapsto\\delta_i+c$ — it commutes with swaps, path successor shifts and ties and is broken by star blow-up unless $2c\\equiv0$ (imported OFN statement, §7); it is a symmetry of the birth-free sector only, not a gauge; (ii) the mirror $(\\theta,\\delta)\\mapsto(-\\theta,-\\delta)$ — the step is not mirror-equivariant at $P_3$ events (TDRG-ALG-MIRROR-NOT-STEP-SYMMETRY, §6.12). **Branch scope and evidence:** for `bound_symmetric` the finite checks of §6.12 (TDRG-NUM-ORIENT-EQUIVARIANCE-N24) support SG-14 on their tested scope; they are not a theorem for all $N$ or all policies. `trap`, `bound_multistar` and `bound_path_tie` differ from `bound_symmetric` only in bookkeeping on ties and multistars (§6.3, dynamic equivalence). In `largest_center` the choice between equal-degree multistar centres is by node ID (TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK, §6.6), so that branch does not satisfy SG-14 — a recorded non-covariance of a non-canonical branch, to be resolved with TDR-19. `all_centers` is equivariant modulo the relabelling of newborn nodes on the tested fixture (§6.6).  \nViolation: an event rule or tie-break that depends on node labels; reading the common token shift or the mirror as a gauge; citing SG-14 for a policy branch whose covariance has not been established."
+          },
+          {
+            "range": [
+              875,
+              875
+            ],
+            "text": "- `[ALG]` [import: RTG_ONTOLOGICAL_FOUNDATIONS_v0.12 §4.1 | RTG-OFN-ALG-STAR-TOKEN-SHIFT] **Common token shift and the star rule.** Under $B_c:\\delta_i\\mapsto\\delta_i+c$, antipodal swaps, path successor shifts and ties commute with $B_c$ (they permute tokens); star blow-up (TDRG-DEF-STAR) commutes with $B_c$ iff $2c\\equiv0 \\pmod N$, because the centre goes to $-\\delta_A-c$ instead of $-\\delta_A+c$. State: **statement accepted** (owner dispositions, 27 Oct 2026; checked as one-line algebra on TDRG-DEF-STAR and against the engine function `blow_up_star_with_snapshot`, `EV-CODE`). Use: SG-14 (the token shift lies outside $G_{\\rm cov}$). Custody transfer XFER-O08-01: **open**, a separate decision of both owners (the RID stays OFN's). OFN REQ-O09-05 is answered by TDRG-DEF-ORIENT (endpoint policy) and this entry. *(Also cited by TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED.)*"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1262,
+        "id": "TDRG-DEF-PHYSICAL-STATE",
+        "old_text": "TDRG-DEF-ZN-STATE DEF (alias TDRG-ZN-STATE) | ℤ_N, N even (SG-4, unique antipode); X_n=(θ₁..θ_M, δ₁..δ_M)∈⊔_{M≥2}ℤ_N^{2M}; M grows at star blow-up; physical state = quotient by global phase θ_i↦θ_i+c; relabelling covariance declared (SG-14); Δ_ij=(θ_i−θ_j) mod N; relative advance d_ij=δ_i−δ_j; kinematics Δ_{ij,n+1}=Δ_{ij,n}+d_{ij,n} (TDRG-DEF-PHYSICAL-STATE, -REL-ADVANCE, -KINEMATICS) | ≡ OFN IMP-O08-02 | ! OFN Finding A: common token shift NOT a full-model gauge — statement accepted by TDR-G §7, outside SG-14's group | AZ cites TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE and TDRG-DEF-BAND (the consumer name \"TDRG-ZN-STATE\" resolves through the owner §7 map) | >NUMGEN imp-DISC (RID available; NUMGEN repin is NUMGEN's) @TDRG§6.1",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct exact keyed definition subhome at existing owner context; not a new identity or duplicated scientific object."
+      },
+      "prior_candidates": [
+        [
+          96,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1262,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": "| TDRG-DEF-PHYSICAL-STATE | 516 | 96 (D1.L1), 1262 (D5.L1), 1364 (D5.L2) | SUBHOME | D5.L1 L1262; D1 L96 and D5 L1364 references | Explicit quotient by global phase shift of full declared state; owner phrase 'only Δ_ij are physical' retain scoped reading/caveat: not token deletion, no common token-shift gauge. No physical state inferred for continuous branch. |",
+      "reference_only_loci": [
+        {
+          "line": 96,
+          "text": "O-DISC-STATE DEF(import, D5 owner) | X=(θ₁..θ_M, δ₁..δ_M)∈ℤ_N, θ_i↦θ_i+c gauge, d_ij=δ_i−δ_j (IMP-O08-02 <TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-REL-ADVANCE; OFN keeps its caveat on the owner phrase \"only Δ_ij are physical\": no token deletion); band 𝒟_k={Δ: dist_{C_N}(Δ,N/2)≤k}, even N (IMP-O08-03 <TDRG-DEF-BAND); star rule: new node at centre's antipodal shadow, copied token, centre token inverted (IMP-O08-09 <TDRG-DEF-STAR); advance → snapshot/classify → synchronous events (IMP-O08-14 <TDRG-DEF-CONV-TICK); successor-token path shift (IMP-O08-15 <TDRG-DEF-CONV-P3CYC); pinned tdrg-v2.12.14 with the owner §7 RID map, legacy names (CONV-*, LEM-*) as aliases; [conv: v18] and EV-NOT-RERUN kept @OFN<TDRG",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-REL-ADVANCE",
+      "home": 1262,
+      "layer": "D5.L1",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "DEF",
+      "action": "ADD_EXACT_RELATIVE_TOKEN_ADVANCE_KEY",
+      "scope": "`[DEF]` [RID: TDRG-DEF-REL-ADVANCE] **Relative advance:** $d_{ij} = (\\delta_i - \\delta_j) \\bmod N$.",
+      "repair": "Retain d_ij=(δ_i−δ_j) mod N as distinct owner DEF; B6 attaches it to L1262, L96 is consumer context only. Relative advance is invariant under common-token shift as a difference, but that does not make the shift a full-model gauge or determine birth updates. Distinguish tokens from differences and from phase quotient; no implicit reduction of full token state or token-origin ontology.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-06",
+        "A-TDRG-22"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported engineering and historical numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 518,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-REL-ADVANCE] **Relative advance:** $d_{ij} = (\\delta_i - \\delta_j) \\bmod N$.",
+        "statement_ranges": [
+          [
+            518,
+            518
+          ],
+          [
+            516,
+            520
+          ],
+          [
+            875,
+            875
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              518,
+              518
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-REL-ADVANCE] **Relative advance:** $d_{ij} = (\\delta_i - \\delta_j) \\bmod N$."
+          },
+          {
+            "range": [
+              516,
+              520
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-PHYSICAL-STATE] **Physical state** is the quotient by global phase shift: $\\theta_i \\mapsto \\theta_i + c$. Only $\\Delta_{ij} = (\\theta_i - \\theta_j) \\bmod N$ are physical.\n\n`[DEF]` [RID: TDRG-DEF-REL-ADVANCE] **Relative advance:** $d_{ij} = (\\delta_i - \\delta_j) \\bmod N$.\n\n`[DEF]` [RID: TDRG-DEF-KINEMATICS] **Kinematic evolution:** $\\Delta_{ij,n+1} = (\\Delta_{ij,n} + d_{ij,n}) \\bmod N$."
+          },
+          {
+            "range": [
+              875,
+              875
+            ],
+            "text": "- `[ALG]` [import: RTG_ONTOLOGICAL_FOUNDATIONS_v0.12 §4.1 | RTG-OFN-ALG-STAR-TOKEN-SHIFT] **Common token shift and the star rule.** Under $B_c:\\delta_i\\mapsto\\delta_i+c$, antipodal swaps, path successor shifts and ties commute with $B_c$ (they permute tokens); star blow-up (TDRG-DEF-STAR) commutes with $B_c$ iff $2c\\equiv0 \\pmod N$, because the centre goes to $-\\delta_A-c$ instead of $-\\delta_A+c$. State: **statement accepted** (owner dispositions, 27 Oct 2026; checked as one-line algebra on TDRG-DEF-STAR and against the engine function `blow_up_star_with_snapshot`, `EV-CODE`). Use: SG-14 (the token shift lies outside $G_{\\rm cov}$). Custody transfer XFER-O08-01: **open**, a separate decision of both owners (the RID stays OFN's). OFN REQ-O09-05 is answered by TDRG-DEF-ORIENT (endpoint policy) and this entry. *(Also cited by TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED.)*"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1262,
+        "id": "TDRG-DEF-REL-ADVANCE",
+        "old_text": "TDRG-DEF-ZN-STATE DEF (alias TDRG-ZN-STATE) | ℤ_N, N even (SG-4, unique antipode); X_n=(θ₁..θ_M, δ₁..δ_M)∈⊔_{M≥2}ℤ_N^{2M}; M grows at star blow-up; physical state = quotient by global phase θ_i↦θ_i+c; relabelling covariance declared (SG-14); Δ_ij=(θ_i−θ_j) mod N; relative advance d_ij=δ_i−δ_j; kinematics Δ_{ij,n+1}=Δ_{ij,n}+d_{ij,n} (TDRG-DEF-PHYSICAL-STATE, -REL-ADVANCE, -KINEMATICS) | ≡ OFN IMP-O08-02 | ! OFN Finding A: common token shift NOT a full-model gauge — statement accepted by TDR-G §7, outside SG-14's group | AZ cites TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE and TDRG-DEF-BAND (the consumer name \"TDRG-ZN-STATE\" resolves through the owner §7 map) | >NUMGEN imp-DISC (RID available; NUMGEN repin is NUMGEN's) @TDRG§6.1",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct exact keyed definition subhome at existing owner context; not a new identity or duplicated scientific object."
+      },
+      "prior_candidates": [
+        [
+          96,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": "| TDRG-DEF-REL-ADVANCE | 518 | 96 (D1.L1) | SUBHOME | D5.L1 L1262; D1 L96 reference | Exact d_ij=(δ_i−δ_j) mod N. Expand abbreviated label; distinguish token values and global phase gauge. |",
+      "reference_only_loci": [
+        {
+          "line": 96,
+          "text": "O-DISC-STATE DEF(import, D5 owner) | X=(θ₁..θ_M, δ₁..δ_M)∈ℤ_N, θ_i↦θ_i+c gauge, d_ij=δ_i−δ_j (IMP-O08-02 <TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-REL-ADVANCE; OFN keeps its caveat on the owner phrase \"only Δ_ij are physical\": no token deletion); band 𝒟_k={Δ: dist_{C_N}(Δ,N/2)≤k}, even N (IMP-O08-03 <TDRG-DEF-BAND); star rule: new node at centre's antipodal shadow, copied token, centre token inverted (IMP-O08-09 <TDRG-DEF-STAR); advance → snapshot/classify → synchronous events (IMP-O08-14 <TDRG-DEF-CONV-TICK); successor-token path shift (IMP-O08-15 <TDRG-DEF-CONV-P3CYC); pinned tdrg-v2.12.14 with the owner §7 RID map, legacy names (CONV-*, LEM-*) as aliases; [conv: v18] and EV-NOT-RERUN kept @OFN<TDRG",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-KINEMATICS",
+      "home": 1262,
+      "layer": "D5.L1",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "DEF",
+      "action": "EXPAND_EXACT_KINEMATICS_KEY",
+      "scope": "`[DEF]` [RID: TDRG-DEF-KINEMATICS] **Kinematic evolution:** $\\Delta_{ij,n+1} = (\\Delta_{ij,n} + d_{ij,n}) \\bmod N$.",
+      "repair": "B6 exact missing literal key, retain Δ_ij,next=(Δ_ij+d_ij) mod N for existing nodes at phase-advance stage using current tokens, before classification and event writes. Not a complete transition law for variable node count, newborn placement, or subsequent token state. Post-event tokens act only at next tick. Expand -KINEMATICS abbreviation at L1262, no duplicate definition or continuous bridge.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-07",
+        "A-TDRG-23"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported engineering and historical numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 520,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-KINEMATICS] **Kinematic evolution:** $\\Delta_{ij,n+1} = (\\Delta_{ij,n} + d_{ij,n}) \\bmod N$.",
+        "statement_ranges": [
+          [
+            520,
+            520
+          ],
+          [
+            546,
+            555
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              520,
+              520
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-KINEMATICS] **Kinematic evolution:** $\\Delta_{ij,n+1} = (\\Delta_{ij,n} + d_{ij,n}) \\bmod N$."
+          },
+          {
+            "range": [
+              546,
+              555
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-CONV-TICK] **Canonical step semantics (CONV-TICK).** Each simulation step executes in this order:\n1. Advance phases by current velocity tokens: $\\theta_i \\mapsto (\\theta_i + \\delta_i) \\bmod N$.\n2. Construct $E_{\\rm def}$ from the post-advance relational phases $\\Delta_{ij}$.\n3. Decompose $E_{\\rm def}$ into connected components.\n4. Classify each component, in this order: no edge (isolated node); single edge; single-star component (exactly one valid centre, TDRG-DEF-STAR); multistar (two or more valid centres); path; cycle. *(ties are outcomes of the path rule, not a class; under the narrow band no other class occurs, TDRG-ALG-NARROW-BAND-CLASSES.)*\n5. Apply the selected policy to the pre-update component classification.\n6. Apply all resulting swaps, cycles, bound-state decisions, and births synchronously.\n7. Record observables and motif-log counters from the declared pre/post convention.\n\nThis convention is named **CONV-TICK** and is `[ENG audit: PASS]` against `genesis_mode_b_mc.py` v18: advance → snapshot ($\\theta_{\\rm pre}, \\delta_{\\rm pre}$) → classify on snapshot → apply all events against snapshot; no same-tick re-advance; post-event tokens act at the next tick. The convention was previously declared but unnamed; naming it makes it citable as a foundational commitment (it is imported by `RTG_ONTOLOGICAL_FOUNDATIONS` v0.12, IMP-O08-14)."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1262,
+        "id": "TDRG-DEF-KINEMATICS",
+        "old_text": "TDRG-DEF-ZN-STATE DEF (alias TDRG-ZN-STATE) | ℤ_N, N even (SG-4, unique antipode); X_n=(θ₁..θ_M, δ₁..δ_M)∈⊔_{M≥2}ℤ_N^{2M}; M grows at star blow-up; physical state = quotient by global phase θ_i↦θ_i+c; relabelling covariance declared (SG-14); Δ_ij=(θ_i−θ_j) mod N; relative advance d_ij=δ_i−δ_j; kinematics Δ_{ij,n+1}=Δ_{ij,n}+d_{ij,n} (TDRG-DEF-PHYSICAL-STATE, -REL-ADVANCE, -KINEMATICS) | ≡ OFN IMP-O08-02 | ! OFN Finding A: common token shift NOT a full-model gauge — statement accepted by TDR-G §7, outside SG-14's group | AZ cites TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE and TDRG-DEF-BAND (the consumer name \"TDRG-ZN-STATE\" resolves through the owner §7 map) | >NUMGEN imp-DISC (RID available; NUMGEN repin is NUMGEN's) @TDRG§6.1",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct exact keyed definition subhome at existing owner context; not a new identity or duplicated scientific object."
+      },
+      "prior_candidates": [],
+      "prior_B6": "| TDRG-DEF-KINEMATICS | 520 | none | SUBHOME | D5.L1 L1262 | Exact Δ_{ij,n+1}=(Δ_{ij,n}+d_{ij,n}) mod N in kinematic advance, pre-event token/snapshot stage. Expand abbreviated owner key; not whole birth transition. |",
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-BAND",
+      "home": 1263,
+      "layer": "D5.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_DEFECT_BAND_DEFINITION",
+      "scope": "`[DEF]` [RID: TDRG-DEF-BAND] **Defect band:** $\\mathcal{D}_k = \\{\\Delta \\in \\mathbb{Z}_N : \\operatorname{dist}_{\\mathbb{Z}_N}(\\Delta, N/2) \\leq k\\}$.",
+      "repair": "Even N antipodal cyclic distance band D_k={Δ:dist_ZN(Δ,N/2)≤k}. Keep band definition separate from edge-set and strict narrow-band condition; state dependent through relational phases. Do not equate finite band entry with exact antipode reachability or realized retrigger overlap. No imported continuous distance/interaction law; historical OFN and AZ references retain pins.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-04",
+        "A-TDRG-22"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported engineering and historical numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 522,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-BAND] **Defect band:** $\\mathcal{D}_k = \\{\\Delta \\in \\mathbb{Z}_N : \\operatorname{dist}_{\\mathbb{Z}_N}(\\Delta, N/2) \\leq k\\}$.",
+        "statement_ranges": [
+          [
+            522,
+            526
+          ],
+          [
+            431,
+            435
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              522,
+              526
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-BAND] **Defect band:** $\\mathcal{D}_k = \\{\\Delta \\in \\mathbb{Z}_N : \\operatorname{dist}_{\\mathbb{Z}_N}(\\Delta, N/2) \\leq k\\}$.\n\n`[DEF]` [RID: TDRG-DEF-EDGE-SET] **Defect edge set:** $E_{\\rm def} = \\{(i,j) : \\Delta_{ij} \\in \\mathcal{D}_k\\}$.\n\n`[DEF]` [RID: TDRG-DEF-NARROW-BAND] **Narrow-band condition:** $k < N/6$. Required for holonomy exclusion."
+          },
+          {
+            "range": [
+              431,
+              435
+            ],
+            "text": "**[SG-4]** $N$ must be even. Required for a unique antipode at $N/2$.  \nViolation: Running with odd $N$.\n\n**[SG-5]** Narrow-band condition: $k < N/6$ is required for the holonomy exclusion theorem to forbid fully defective $K_3$. All canonical simulation branches use this condition.  \nViolation: Importing results from $k \\geq N/6$ runs without explicit qualification."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1263,
+        "id": "TDRG-DEF-BAND",
+        "old_text": "TDRG-DEF-BAND DEF (with TDRG-DEF-EDGE-SET, -NARROW-BAND) | 𝒟_k={Δ: dist(Δ,N/2)≤k}; E_def={(i,j): Δ_ij∈𝒟_k}; canonical narrow band k<N/6 (SG-5) | ≡ OFN IMP-O08-03 @TDRG§6.1",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          96,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1262,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1263,
+          "D5.L1",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 96,
+          "text": "O-DISC-STATE DEF(import, D5 owner) | X=(θ₁..θ_M, δ₁..δ_M)∈ℤ_N, θ_i↦θ_i+c gauge, d_ij=δ_i−δ_j (IMP-O08-02 <TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-REL-ADVANCE; OFN keeps its caveat on the owner phrase \"only Δ_ij are physical\": no token deletion); band 𝒟_k={Δ: dist_{C_N}(Δ,N/2)≤k}, even N (IMP-O08-03 <TDRG-DEF-BAND); star rule: new node at centre's antipodal shadow, copied token, centre token inverted (IMP-O08-09 <TDRG-DEF-STAR); advance → snapshot/classify → synchronous events (IMP-O08-14 <TDRG-DEF-CONV-TICK); successor-token path shift (IMP-O08-15 <TDRG-DEF-CONV-P3CYC); pinned tdrg-v2.12.14 with the owner §7 RID map, legacy names (CONV-*, LEM-*) as aliases; [conv: v18] and EV-NOT-RERUN kept @OFN<TDRG",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1262,
+          "text": "TDRG-DEF-ZN-STATE DEF (alias TDRG-ZN-STATE) | ℤ_N, N even (SG-4, unique antipode); X_n=(θ₁..θ_M, δ₁..δ_M)∈⊔_{M≥2}ℤ_N^{2M}; M grows at star blow-up; physical state = quotient by global phase θ_i↦θ_i+c; relabelling covariance declared (SG-14); Δ_ij=(θ_i−θ_j) mod N; relative advance d_ij=δ_i−δ_j; kinematics Δ_{ij,n+1}=Δ_{ij,n}+d_{ij,n} (TDRG-DEF-PHYSICAL-STATE, -REL-ADVANCE, -KINEMATICS) | ≡ OFN IMP-O08-02 | ! OFN Finding A: common token shift NOT a full-model gauge — statement accepted by TDR-G §7, outside SG-14's group | AZ cites TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE and TDRG-DEF-BAND (the consumer name \"TDRG-ZN-STATE\" resolves through the owner §7 map) | >NUMGEN imp-DISC (RID available; NUMGEN repin is NUMGEN's) @TDRG§6.1",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-EDGE-SET",
+      "home": 1263,
+      "layer": "D5.L1",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "DEF",
+      "action": "ADD_DISTINCT_EDGE_SET_KEY",
+      "scope": "`[DEF]` [RID: TDRG-DEF-EDGE-SET] **Defect edge set:** $E_{\\rm def} = \\{(i,j) : \\Delta_{ij} \\in \\mathcal{D}_k\\}$.",
+      "repair": "B6 exact E_def={(i,j):Δ_ij∈D_k}, separate state-dependent relational graph from D_k itself. Under CONV-TICK graph is built from post-advance snapshot; classification and policy are subsequent. An edge/component class is not necessarily a nonidentity token action. No implication of full K3/K4 continuous motif bridge or event count. Expand exact key without creating another graph owner.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-07",
+        "A-TDRG-08",
+        "A-TDRG-23"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported engineering and historical numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 524,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-EDGE-SET] **Defect edge set:** $E_{\\rm def} = \\{(i,j) : \\Delta_{ij} \\in \\mathcal{D}_k\\}$.",
+        "statement_ranges": [
+          [
+            524,
+            524
+          ],
+          [
+            546,
+            553
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              524,
+              524
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-EDGE-SET] **Defect edge set:** $E_{\\rm def} = \\{(i,j) : \\Delta_{ij} \\in \\mathcal{D}_k\\}$."
+          },
+          {
+            "range": [
+              546,
+              553
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-CONV-TICK] **Canonical step semantics (CONV-TICK).** Each simulation step executes in this order:\n1. Advance phases by current velocity tokens: $\\theta_i \\mapsto (\\theta_i + \\delta_i) \\bmod N$.\n2. Construct $E_{\\rm def}$ from the post-advance relational phases $\\Delta_{ij}$.\n3. Decompose $E_{\\rm def}$ into connected components.\n4. Classify each component, in this order: no edge (isolated node); single edge; single-star component (exactly one valid centre, TDRG-DEF-STAR); multistar (two or more valid centres); path; cycle. *(ties are outcomes of the path rule, not a class; under the narrow band no other class occurs, TDRG-ALG-NARROW-BAND-CLASSES.)*\n5. Apply the selected policy to the pre-update component classification.\n6. Apply all resulting swaps, cycles, bound-state decisions, and births synchronously.\n7. Record observables and motif-log counters from the declared pre/post convention."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1263,
+        "id": "TDRG-DEF-EDGE-SET",
+        "old_text": "TDRG-DEF-BAND DEF (with TDRG-DEF-EDGE-SET, -NARROW-BAND) | 𝒟_k={Δ: dist(Δ,N/2)≤k}; E_def={(i,j): Δ_ij∈𝒟_k}; canonical narrow band k<N/6 (SG-5) | ≡ OFN IMP-O08-03 @TDRG§6.1",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct exact keyed definition subhome at existing owner context; not a new identity or duplicated scientific object."
+      },
+      "prior_candidates": [
+        [
+          1263,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": "| TDRG-DEF-EDGE-SET | 524 | 1263 (D5.L1) | SUBHOME | D5.L1 L1263 | Exact E_def={(i,j):Δ_ij∈D_k}; separate from band definition; retain even-N cyclic setting and state dependence. |",
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-NARROW-BAND",
+      "home": 1263,
+      "layer": "D5.L1",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "DEF",
+      "action": "EXPAND_EXACT_STRICT_BAND_GUARD",
+      "scope": "`[DEF]` [RID: TDRG-DEF-NARROW-BAND] **Narrow-band condition:** $k < N/6$. Required for holonomy exclusion.",
+      "repair": "B6 missing literal key: strict k<N/6 under even-N setting, scope of holonomy exclusion and canonical narrow-band classification, not a universal onset threshold or all-policy theorem. Do not weaken to ≤ or infer dynamical behavior from static graph arithmetic. AZ-ALG-ANTIPODAL-LOWORDER cross-citation at az-v0.10 is AZ-owned static extension, not TDR-G dynamics/bridge. TDR-19 stays OPEN; registered exclusion theorem reserved.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-04",
+        "A-TDRG-22",
+        "A-TDRG-23"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported engineering and historical numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 526,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-NARROW-BAND] **Narrow-band condition:** $k < N/6$. Required for holonomy exclusion.",
+        "statement_ranges": [
+          [
+            526,
+            526
+          ],
+          [
+            431,
+            435
+          ],
+          [
+            534,
+            538
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              526,
+              526
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-NARROW-BAND] **Narrow-band condition:** $k < N/6$. Required for holonomy exclusion."
+          },
+          {
+            "range": [
+              431,
+              435
+            ],
+            "text": "**[SG-4]** $N$ must be even. Required for a unique antipode at $N/2$.  \nViolation: Running with odd $N$.\n\n**[SG-5]** Narrow-band condition: $k < N/6$ is required for the holonomy exclusion theorem to forbid fully defective $K_3$. All canonical simulation branches use this condition.  \nViolation: Importing results from $k \\geq N/6$ runs without explicit qualification."
+          },
+          {
+            "range": [
+              534,
+              538
+            ],
+            "text": "`[THM]` [RID: TDRG-THM-NARROW-BAND-EXCLUSION] **Narrow-band exclusion.** Under $k < N/6$, no three nodes can all be mutually defect-related:\n$$k < N/6 \\;\\Rightarrow\\; |E_{\\rm def} \\cap K_3| \\leq 2.$$\nProof: three antipodal defects require the holonomy sum to lie within $3k$ of $3N/2$, but holonomy forces the sum to $0, N,$ or $2N$; nearest distance $N/2 > 3k$. Contradiction.\n\nPhysical consequence: fully defective $K_3$ triangles are forbidden. Physical discrete triadic objects are partial-defect (path) or star-supported structures. *(cross-citation; AZ-owned)* `AZ-ALG-ANTIPODAL-LOWORDER` (`az-v0.10`) is the same antipodal-band arithmetic extended to closed non-backtracking walks: none of length 2 or 3 under $k<N/6$, and none of odd length $L$ while $Lk<N/2$. It is a static $\\mathbb{Z}_N$ graph statement — not TDR-G dynamics and not a bridge (SG-10); TDR-19 stays OPEN, and AZ's angular-spectrum results do not confirm TDR-G's N-scaling."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1263,
+        "id": "TDRG-DEF-NARROW-BAND",
+        "old_text": "TDRG-DEF-BAND DEF (with TDRG-DEF-EDGE-SET, -NARROW-BAND) | 𝒟_k={Δ: dist(Δ,N/2)≤k}; E_def={(i,j): Δ_ij∈𝒟_k}; canonical narrow band k<N/6 (SG-5) | ≡ OFN IMP-O08-03 @TDRG§6.1",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct exact keyed definition subhome at existing owner context; not a new identity or duplicated scientific object."
+      },
+      "prior_candidates": [],
+      "prior_B6": "| TDRG-DEF-NARROW-BAND | 526 | none | SUBHOME | D5.L1 L1263 | Exact k<N/6, strict condition for holonomy exclusion; not universal interaction threshold or general policy theorem. Expand abbreviated owner key. |",
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-CONV-TICK",
+      "home": 1264,
+      "layer": "D5.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_ORDERED_SNAPSHOT_CONTRACT",
+      "scope": "`[DEF]` [RID: TDRG-DEF-CONV-TICK] **Canonical step semantics (CONV-TICK).** Each simulation step executes in this order:",
+      "repair": "Exact seven-stage tick: advance current tokens, build defect graph on post-advance phases, connected components, ordered classification (isolated, edge, single-star exactly one valid centre, multistar, path, cycle), selected policy, synchronous events against common snapshot, observables with declared pre/post convention. Ties are path-rule outcomes, not a separate class; single-star need not be exactly K1,3. M_pre/component counts pre-birth/pre-policy unless declared otherwise; no same-tick re-advance. Preserve owner-reported v18 ENG audit, not a fresh run or full current orientation conformance; terminating cap before next step, not suppressing a birth mid-tick. Structural event vs realized nonidentity token action and multiple component events distinct. OFN IMP-O08-14 historical pin context only.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-07",
+        "A-TDRG-08",
+        "A-TDRG-12",
+        "A-TDRG-22",
+        "A-TDRG-23",
+        "A-TDRG-24"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported engineering and historical numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 546,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-CONV-TICK] **Canonical step semantics (CONV-TICK).** Each simulation step executes in this order:",
+        "statement_ranges": [
+          [
+            546,
+            557
+          ],
+          [
+            851,
+            851
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              546,
+              557
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-CONV-TICK] **Canonical step semantics (CONV-TICK).** Each simulation step executes in this order:\n1. Advance phases by current velocity tokens: $\\theta_i \\mapsto (\\theta_i + \\delta_i) \\bmod N$.\n2. Construct $E_{\\rm def}$ from the post-advance relational phases $\\Delta_{ij}$.\n3. Decompose $E_{\\rm def}$ into connected components.\n4. Classify each component, in this order: no edge (isolated node); single edge; single-star component (exactly one valid centre, TDRG-DEF-STAR); multistar (two or more valid centres); path; cycle. *(ties are outcomes of the path rule, not a class; under the narrow band no other class occurs, TDRG-ALG-NARROW-BAND-CLASSES.)*\n5. Apply the selected policy to the pre-update component classification.\n6. Apply all resulting swaps, cycles, bound-state decisions, and births synchronously.\n7. Record observables and motif-log counters from the declared pre/post convention.\n\nThis convention is named **CONV-TICK** and is `[ENG audit: PASS]` against `genesis_mode_b_mc.py` v18: advance → snapshot ($\\theta_{\\rm pre}, \\delta_{\\rm pre}$) → classify on snapshot → apply all events against snapshot; no same-tick re-advance; post-event tokens act at the next tick. The convention was previously declared but unnamed; naming it makes it citable as a foundational commitment (it is imported by `RTG_ONTOLOGICAL_FOUNDATIONS` v0.12, IMP-O08-14).\n\n`[DEF]` Unless explicitly stated otherwise, motif quantities using `M_pre` or component counts are pre-birth, pre-policy-application quantities for that step."
+          },
+          {
+            "range": [
+              851,
+              851
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-EVENT-INVENTORY] `[scope: the six policies of §6.3, either orientation rule]` **Token-changing events (E).** In one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under `trap` and the `bound_*` policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token $x$: centre $x\\mapsto-x$, newborn $x$. Snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick (several single-star components, or `all_centers`) are distinct nodes read from the snapshot. *Proof:* the DEFs of §6.3 under CONV-TICK. ∎ `[ENG]` conformance: the pinned engines write tokens in exactly three places — `apply_single_edge_swap`, `apply_path_cycle`, `blow_up_star_with_snapshot` — and the node cap ends a run before a step instead of suppressing a birth inside one (`EV-CODE`, `records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §3.1)."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1264,
+        "id": "TDRG-DEF-CONV-TICK",
+        "old_text": "TDRG-DEF-CONV-TICK DEF·ENG PASS v18 (alias CONV-TICK) | (1) θ_i+=δ_i; (2) build E_def post-advance; (3) components; (4) classify each component in this order: isolated node, single edge, single-star (exactly one valid centre, TDRG-DEF-STAR), multistar (two or more valid centres), path, cycle — ties are outcomes of the path rule, not a class; the classification is complete under the narrow band (TDRG-ALG-NARROW-BAND-CLASSES); (5) policy on pre-update classification; (6) apply swaps/cycles/bound decisions/births synchronously against snapshot, no same-tick re-advance; (7) record observables (motif quantities pre-birth, pre-policy) | ≡ OFN IMP-O08-14 @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          96,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1264,
+          "D5.L1",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1299,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 96,
+          "text": "O-DISC-STATE DEF(import, D5 owner) | X=(θ₁..θ_M, δ₁..δ_M)∈ℤ_N, θ_i↦θ_i+c gauge, d_ij=δ_i−δ_j (IMP-O08-02 <TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-REL-ADVANCE; OFN keeps its caveat on the owner phrase \"only Δ_ij are physical\": no token deletion); band 𝒟_k={Δ: dist_{C_N}(Δ,N/2)≤k}, even N (IMP-O08-03 <TDRG-DEF-BAND); star rule: new node at centre's antipodal shadow, copied token, centre token inverted (IMP-O08-09 <TDRG-DEF-STAR); advance → snapshot/classify → synchronous events (IMP-O08-14 <TDRG-DEF-CONV-TICK); successor-token path shift (IMP-O08-15 <TDRG-DEF-CONV-P3CYC); pinned tdrg-v2.12.14 with the owner §7 RID map, legacy names (CONV-*, LEM-*) as aliases; [conv: v18] and EV-NOT-RERUN kept @OFN<TDRG",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1299,
+          "text": "TDRG-ALG-EVENT-INVENTORY ALG | sc: the six policies, either orientation rule | in one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under trap and the bound_* policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token x: centre x↦−x, newborn x; snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick are distinct nodes read from the snapshot | ENG conformance (EV-CODE): the pinned engines write tokens in exactly three places; the node cap ends a run before a step instead of suppressing a birth inside one | proposed by AZ, verified and owned by TDR-G | <TDRG-DEF-CONV-TICK, TDRG-DEF-STAR @TDRG§6.13",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-SWAP",
+      "home": 1265,
+      "layer": "D5.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_EXACT_TOKEN_PERMUTATION",
+      "scope": "`[DEF]` [RID: TDRG-DEF-SWAP] **Antipodal swap** (single defect edge $\\{A,B\\}$): $(\\delta_A, \\delta_B) \\mapsto (\\delta_B, \\delta_A)$.",
+      "repair": "Single defect edge swap of snapshot tokens (δ_A,δ_B)↦(δ_B,δ_A). Permutation acts as identity when tokens equal; do not identify structural event count with nonidentity token changes. No phase re-advance after token update, no whole-model conservation through births or common-token gauge. Preserve exact owner definition, no independent engine validation.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-06",
+        "A-TDRG-07",
+        "A-TDRG-12"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported engineering and historical numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 559,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-SWAP] **Antipodal swap** (single defect edge $\\{A,B\\}$): $(\\delta_A, \\delta_B) \\mapsto (\\delta_B, \\delta_A)$.",
+        "statement_ranges": [
+          [
+            559,
+            559
+          ],
+          [
+            546,
+            553
+          ],
+          [
+            851,
+            851
+          ],
+          [
+            875,
+            875
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              559,
+              559
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-SWAP] **Antipodal swap** (single defect edge $\\{A,B\\}$): $(\\delta_A, \\delta_B) \\mapsto (\\delta_B, \\delta_A)$."
+          },
+          {
+            "range": [
+              546,
+              553
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-CONV-TICK] **Canonical step semantics (CONV-TICK).** Each simulation step executes in this order:\n1. Advance phases by current velocity tokens: $\\theta_i \\mapsto (\\theta_i + \\delta_i) \\bmod N$.\n2. Construct $E_{\\rm def}$ from the post-advance relational phases $\\Delta_{ij}$.\n3. Decompose $E_{\\rm def}$ into connected components.\n4. Classify each component, in this order: no edge (isolated node); single edge; single-star component (exactly one valid centre, TDRG-DEF-STAR); multistar (two or more valid centres); path; cycle. *(ties are outcomes of the path rule, not a class; under the narrow band no other class occurs, TDRG-ALG-NARROW-BAND-CLASSES.)*\n5. Apply the selected policy to the pre-update component classification.\n6. Apply all resulting swaps, cycles, bound-state decisions, and births synchronously.\n7. Record observables and motif-log counters from the declared pre/post convention."
+          },
+          {
+            "range": [
+              851,
+              851
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-EVENT-INVENTORY] `[scope: the six policies of §6.3, either orientation rule]` **Token-changing events (E).** In one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under `trap` and the `bound_*` policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token $x$: centre $x\\mapsto-x$, newborn $x$. Snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick (several single-star components, or `all_centers`) are distinct nodes read from the snapshot. *Proof:* the DEFs of §6.3 under CONV-TICK. ∎ `[ENG]` conformance: the pinned engines write tokens in exactly three places — `apply_single_edge_swap`, `apply_path_cycle`, `blow_up_star_with_snapshot` — and the node cap ends a run before a step instead of suppressing a birth inside one (`EV-CODE`, `records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §3.1)."
+          },
+          {
+            "range": [
+              875,
+              875
+            ],
+            "text": "- `[ALG]` [import: RTG_ONTOLOGICAL_FOUNDATIONS_v0.12 §4.1 | RTG-OFN-ALG-STAR-TOKEN-SHIFT] **Common token shift and the star rule.** Under $B_c:\\delta_i\\mapsto\\delta_i+c$, antipodal swaps, path successor shifts and ties commute with $B_c$ (they permute tokens); star blow-up (TDRG-DEF-STAR) commutes with $B_c$ iff $2c\\equiv0 \\pmod N$, because the centre goes to $-\\delta_A-c$ instead of $-\\delta_A+c$. State: **statement accepted** (owner dispositions, 27 Oct 2026; checked as one-line algebra on TDRG-DEF-STAR and against the engine function `blow_up_star_with_snapshot`, `EV-CODE`). Use: SG-14 (the token shift lies outside $G_{\\rm cov}$). Custody transfer XFER-O08-01: **open**, a separate decision of both owners (the RID stays OFN's). OFN REQ-O09-05 is answered by TDRG-DEF-ORIENT (endpoint policy) and this entry. *(Also cited by TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED.)*"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1265,
+        "id": "TDRG-DEF-SWAP",
+        "old_text": "TDRG-DEF-SWAP DEF | single defect edge {A,B}: (δ_A,δ_B)↦(δ_B,δ_A) @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1265,
+          "D5.L1",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-DEF-CONV-P3CYC",
+      "home": 1266,
+      "layer": "D5.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_SUCCESSOR_SHIFT_AND_HISTORICAL_SCOPE",
+      "scope": "`[DEF]` [RID: TDRG-DEF-CONV-P3CYC] **Path-cycle interaction (CONV-P3CYC)** (two-edge path $P_3$, nodes $[v_1, v_2, v_3]$): oriented 3-cycle along the path direction. **(`[script-certified v18]`)** The permutation is the **successor shift**: each node receives its forward neighbor's token along the oriented path,",
+      "repair": "Path P3 (general P_n as stated) receives successor tokens along chosen orientation: (δ_v1,δ_v2,δ_v3)↦(δ_v2,δ_v3,δ_v1), snapshot update. Separate permutation direction from orientation rule; no successor cycle for inert balanced ties under bound_symmetric. v18 reported script certification and ~20% finite-horizon sensitivity retained; coarse taxonomy robustness only N=24,k=1 enumeration scope. Historical v18 orientation label-dependent on S=0,E=N/2; current tie definition and evidence not retroactively substituted. Equal tokens can give identity action. Preserve OFN IMP-O08-15 historical consumer context, no current engine rerun or unqualified policy equivalence.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-06",
+        "A-TDRG-07",
+        "A-TDRG-19",
+        "A-TDRG-22",
+        "A-TDRG-24"
+      ],
+      "evidence": "Frozen source/Atlas and prior preparation inspected; owner-reported engineering and historical numerical evidence attributed, not rerun or newly authenticated.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 561,
+        "decl_text": "`[DEF]` [RID: TDRG-DEF-CONV-P3CYC] **Path-cycle interaction (CONV-P3CYC)** (two-edge path $P_3$, nodes $[v_1, v_2, v_3]$): oriented 3-cycle along the path direction. **(`[script-certified v18]`)** The permutation is the **successor shift**: each node receives its forward neighbor's token along the oriented path,",
+        "statement_ranges": [
+          [
+            561,
+            563
+          ],
+          [
+            569,
+            569
+          ],
+          [
+            803,
+            803
+          ],
+          [
+            875,
+            875
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              561,
+              563
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-CONV-P3CYC] **Path-cycle interaction (CONV-P3CYC)** (two-edge path $P_3$, nodes $[v_1, v_2, v_3]$): oriented 3-cycle along the path direction. **(`[script-certified v18]`)** The permutation is the **successor shift**: each node receives its forward neighbor's token along the oriented path,\n$$(\\delta_{v_1},\\delta_{v_2},\\delta_{v_3}) \\mapsto (\\delta_{v_2},\\delta_{v_3},\\delta_{v_1}),$$\nimplemented in v18 as `delta[v] = old[path[(i+1) % len]]` (general $P_n$: same successor shift along the oriented path). The prior wording \"oriented 3-cycle along the path direction\" under-determined the rotation direction; the choice flips $\\sim20\\%$ of three-body trajectory fates at finite horizon, so trajectory-level reproducibility requires this convention. The coarse BIND3 class taxonomy is convention-robust `[NUM]` `[scope: N=24, k=1 exact enumeration]` (§6.12)."
+          },
+          {
+            "range": [
+              569,
+              569
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-ORIENT] **Path orientation rule.** For a path $P_n$ ($n \\geq 3$) listed as $[v_1,\\ldots,v_n]$: $S = \\sum_i \\operatorname{signed\\_defect\\_error}(\\theta_{v_i}, \\theta_{v_{i+1}}, N)$. Orient forward if $S > 0$, reversed if $S < 0$. If $S = 0$, let $E = \\operatorname{signed\\_centered}(\\delta_{v_n} - \\delta_{v_1}, N)$: forward if $0<E<N/2$, reversed if $-N/2<E<0$. If $S=0$ and $2E\\equiv0 \\pmod N$ — that is, $E\\in\\{0,\\,N/2\\}$ — **balanced path-tie**: no orientation can be read from the declared invariants (TDRG-ALG-ORIENT-NOGO below; SG-14). The policies treat the tie as before (`bound_path_tie`, `bound_symmetric`: inert bound state; `trap`, `bound_multistar`: ambiguous). Reference implementation: `evidence/tdrg/scripts/tdrg_orient_v2_12_14.py` (drop-in `orient_path`). **Superseded completion:** v2.12.13 stated the tie only for $S=E=0$; at $S=0\\wedge E\\equiv N/2$ the pinned engine (the v17 engine `genesis_mode_b_mc.py` and v18 share one `orient_path`) oriented \"forward\" relative to the node-ID listing of `raw_ordered_path` — a label-dependent completion (Appendix B). Every motif-log and BIND3 result of this document was computed under that completion and is kept with `[conv: v18 path orientation]`, not rerun (`EV-NOT-RERUN`; three-node census bound in §6.12)."
+          },
+          {
+            "range": [
+              803,
+              803
+            ],
+            "text": "> **[SG-11, SG-12, SG-13 apply.]** All results in this section are scoped to the three-node, no-birth universe under `bound_symmetric` with canonical v18 conventions (CONV-TICK, CONV-P3CYC) unless stated otherwise. The enumerations and suites were run with the v18 path orientation (label-dependent at $S=0\\wedge E\\equiv N/2$; replaced by TDRG-DEF-ORIENT): their numbers carry `[conv: v18 path orientation]` and are not rerun (`EV-NOT-RERUN`; census bound in the orientation-covariance block at the end of this section). LEM-SPECCONS is unaffected (ties act as identity)."
+          },
+          {
+            "range": [
+              875,
+              875
+            ],
+            "text": "- `[ALG]` [import: RTG_ONTOLOGICAL_FOUNDATIONS_v0.12 §4.1 | RTG-OFN-ALG-STAR-TOKEN-SHIFT] **Common token shift and the star rule.** Under $B_c:\\delta_i\\mapsto\\delta_i+c$, antipodal swaps, path successor shifts and ties commute with $B_c$ (they permute tokens); star blow-up (TDRG-DEF-STAR) commutes with $B_c$ iff $2c\\equiv0 \\pmod N$, because the centre goes to $-\\delta_A-c$ instead of $-\\delta_A+c$. State: **statement accepted** (owner dispositions, 27 Oct 2026; checked as one-line algebra on TDRG-DEF-STAR and against the engine function `blow_up_star_with_snapshot`, `EV-CODE`). Use: SG-14 (the token shift lies outside $G_{\\rm cov}$). Custody transfer XFER-O08-01: **open**, a separate decision of both owners (the RID stays OFN's). OFN REQ-O09-05 is answered by TDRG-DEF-ORIENT (endpoint policy) and this entry. *(Also cited by TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED.)*"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1266,
+        "id": "TDRG-DEF-CONV-P3CYC",
+        "old_text": "TDRG-DEF-CONV-P3CYC DEF·script-certified v18 (alias CONV-P3CYC) | path [v₁,v₂,v₃] (and general P_n): successor shift (δ_{v1},δ_{v2},δ_{v3})↦(δ_{v2},δ_{v3},δ_{v1}), delta[v]=old[path[(i+1)%len]]; convention flips ~20% of three-body finite-horizon fates; coarse BIND3 taxonomy convention-robust | ≡ OFN IMP-O08-15 @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          96,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1266,
+          "D5.L1",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 96,
+          "text": "O-DISC-STATE DEF(import, D5 owner) | X=(θ₁..θ_M, δ₁..δ_M)∈ℤ_N, θ_i↦θ_i+c gauge, d_ij=δ_i−δ_j (IMP-O08-02 <TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-REL-ADVANCE; OFN keeps its caveat on the owner phrase \"only Δ_ij are physical\": no token deletion); band 𝒟_k={Δ: dist_{C_N}(Δ,N/2)≤k}, even N (IMP-O08-03 <TDRG-DEF-BAND); star rule: new node at centre's antipodal shadow, copied token, centre token inverted (IMP-O08-09 <TDRG-DEF-STAR); advance → snapshot/classify → synchronous events (IMP-O08-14 <TDRG-DEF-CONV-TICK); successor-token path shift (IMP-O08-15 <TDRG-DEF-CONV-P3CYC); pinned tdrg-v2.12.14 with the owner §7 RID map, legacy names (CONV-*, LEM-*) as aliases; [conv: v18] and EV-NOT-RERUN kept @OFN<TDRG",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_TDRG_ids": [
+    {
+      "id": "TDRG-OPEN-INTERACTION-ONSET",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIRTH-INVARIANT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-MULTISTAR-AXIOM",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-FIXED-N-ASYMP",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-CRYSTALLIZATION",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-STEADY-STATE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-NSCALING",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-N480-NONMONO",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIRTH-LOWER-BOUND",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-STRUCT-SLOT-PROJECTION",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-TOPO-FILTER",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-CHI-SCALING",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-THERMO-SUPPRESS",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-FINITESIZE-AUDIT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-TAIL-LAW",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-LOCKING-FAIL",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-PARITY",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-MEMORY",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-REGEN",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-NKSCAN",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-SPECCONS-STAR",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-THM-HOLONOMY",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-THM-NARROW-BAND-EXCLUSION",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-THM-RECURRENCE",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-DEF-SIGNED-CENTERED",
+      "kind": "DEFINITION_ID"
+    },
+    {
+      "id": "TDRG-DEF-SIGNED-DEFECT-ERROR",
+      "kind": "DEFINITION_ID"
+    },
+    {
+      "id": "TDRG-DEF-ORIENT",
+      "kind": "DEFINITION_ID"
+    },
+    {
+      "id": "TDRG-ALG-ORIENT-NOGO",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-DEF-CYCLE-BOUND",
+      "kind": "DEFINITION_ID"
+    },
+    {
+      "id": "TDRG-DEF-STAR",
+      "kind": "DEFINITION_ID"
+    },
+    {
+      "id": "TDRG-DEF-MULTISTAR",
+      "kind": "DEFINITION_ID"
+    },
+    {
+      "id": "TDRG-DEF-CANONICAL-BRANCH",
+      "kind": "DEFINITION_ID"
+    },
+    {
+      "id": "TDRG-THM-REACHABILITY-K0",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-LEM-REACH",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-LEM-NOANNIHIL",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-LEM-RETRIG",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-LEM-SPECCONS",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-BIND3-CYCLE-N24K1",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-BIND3-PARITY",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-BIND3-SPECTRAL-GATE",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-BIND3-MEMORY-PARITY",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-BIND3-XFER",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-BIND3-REGEN",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-ORIENT-ANTIPODAL-FIXTURE",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-ORIENT-EQUIVARIANCE-N24",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-MIRROR-NOT-STEP-SYMMETRY",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-EVENT-INVENTORY",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-NARROW-BAND-CLASSES",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-TOKEN-CENSUS-LAW",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-BIRTH-SPECTRUM-INJECTION",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-SPECCONS-N",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-PARENT-CHILD-PHASE",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-TOKEN-LAW-CHECK",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-EXPORT-POLICY-PHASE",
+      "kind": "EXPORT_CONTRACT_ID"
+    },
+    {
+      "id": "TDRG-EXPORT-DISCRETE-TRIAD",
+      "kind": "EXPORT_CONTRACT_ID"
+    },
+    {
+      "id": "TDRG-ART-GENESIS-MC",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-GENESIS-MC-V18",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V6",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V4",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V17-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V16-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-KINEMATIC-CERTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SPECCONS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-N24K1",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-SUITE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SESSION-SCRIPTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-V2-12-14",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-COVARIANCE-CHECKS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-TOKEN-LAW-CHECKS",
+      "kind": "ARTIFACT_ID"
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 1262,
+      "old_text": "TDRG-DEF-ZN-STATE DEF (alias TDRG-ZN-STATE) | ℤ_N, N even (SG-4, unique antipode); X_n=(θ₁..θ_M, δ₁..δ_M)∈⊔_{M≥2}ℤ_N^{2M}; M grows at star blow-up; physical state = quotient by global phase θ_i↦θ_i+c; relabelling covariance declared (SG-14); Δ_ij=(θ_i−θ_j) mod N; relative advance d_ij=δ_i−δ_j; kinematics Δ_{ij,n+1}=Δ_{ij,n}+d_{ij,n} (TDRG-DEF-PHYSICAL-STATE, -REL-ADVANCE, -KINEMATICS) | ≡ OFN IMP-O08-02 | ! OFN Finding A: common token shift NOT a full-model gauge — statement accepted by TDR-G §7, outside SG-14's group | AZ cites TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE and TDRG-DEF-BAND (the consumer name \"TDRG-ZN-STATE\" resolves through the owner §7 map) | >NUMGEN imp-DISC (RID available; NUMGEN repin is NUMGEN's) @TDRG§6.1",
+      "action": "DISTINCT_STATE_QUOTIENT_ADVANCE_KINEMATICS_KEYS",
+      "reason": "Four exact keys; retain full token state and phase-advance stage, B6 routes and A-TDRG-02 clarification."
+    },
+    {
+      "line": 1263,
+      "old_text": "TDRG-DEF-BAND DEF (with TDRG-DEF-EDGE-SET, -NARROW-BAND) | 𝒟_k={Δ: dist(Δ,N/2)≤k}; E_def={(i,j): Δ_ij∈𝒟_k}; canonical narrow band k<N/6 (SG-5) | ≡ OFN IMP-O08-03 @TDRG§6.1",
+      "action": "DISTINCT_BAND_EDGE_SET_NARROW_BAND_KEYS",
+      "reason": "Band, graph and strict exclusion prerequisite separate."
+    },
+    {
+      "line": 1264,
+      "old_text": "TDRG-DEF-CONV-TICK DEF·ENG PASS v18 (alias CONV-TICK) | (1) θ_i+=δ_i; (2) build E_def post-advance; (3) components; (4) classify each component in this order: isolated node, single edge, single-star (exactly one valid centre, TDRG-DEF-STAR), multistar (two or more valid centres), path, cycle — ties are outcomes of the path rule, not a class; the classification is complete under the narrow band (TDRG-ALG-NARROW-BAND-CLASSES); (5) policy on pre-update classification; (6) apply swaps/cycles/bound decisions/births synchronously against snapshot, no same-tick re-advance; (7) record observables (motif quantities pre-birth, pre-policy) | ≡ OFN IMP-O08-14 @TDRG",
+      "action": "PRESERVE_SNAPSHOT_AND_EVENT_SCOPE",
+      "reason": "Exact seven-stage tick: advance current tokens, build defect graph on post-advance phases, connected components, ordered classification (isolated, edge, single-star exactly one valid centre, multistar, path, cycle), selected policy, synchronous events against common snapshot, observables with declared pre/post convention. Ties are path-rule outcomes, not a separate class; single-star need not be exactly K1,3. M_pre/component counts pre-birth/pre-policy unless declared otherwise; no same-tick re-advance. Preserve owner-reported v18 ENG audit, not a fresh run or full current orientation conformance; terminating cap before next step, not suppressing a birth mid-tick. Structural event vs realized nonidentity token action and multiple component events distinct. OFN IMP-O08-14 historical pin context only."
+    },
+    {
+      "line": 1266,
+      "old_text": "TDRG-DEF-CONV-P3CYC DEF·script-certified v18 (alias CONV-P3CYC) | path [v₁,v₂,v₃] (and general P_n): successor shift (δ_{v1},δ_{v2},δ_{v3})↦(δ_{v2},δ_{v3},δ_{v1}), delta[v]=old[path[(i+1)%len]]; convention flips ~20% of three-body finite-horizon fates; coarse BIND3 taxonomy convention-robust | ≡ OFN IMP-O08-15 @TDRG",
+      "action": "PRESERVE_SUCCESSOR_VERSUS_ORIENTATION",
+      "reason": "Path P3 (general P_n as stated) receives successor tokens along chosen orientation: (δ_v1,δ_v2,δ_v3)↦(δ_v2,δ_v3,δ_v1), snapshot update. Separate permutation direction from orientation rule; no successor cycle for inert balanced ties under bound_symmetric. v18 reported script certification and ~20% finite-horizon sensitivity retained; coarse taxonomy robustness only N=24,k=1 enumeration scope. Historical v18 orientation label-dependent on S=0,E=N/2; current tie definition and evidence not retroactively substituted. Equal tokens can give identity action. Preserve OFN IMP-O08-15 historical consumer context, no current engine rerun or unqualified policy equivalence."
+    }
+  ],
+  "assertions": [
+    "Eight exact pinned input blobs",
+    "Ten exact first definition declarations",
+    "Disjoint 10+71 registered inventory partition",
+    "All five B6 keyed subhome routes match",
+    "Five exact existing owner head candidates",
+    "Two missing literal aliases retained for expansion",
+    "Global previous counts and nonapplication",
+    "Phase quotient, token-shift and custody guards",
+    "Strict band scope and static AZ reference",
+    "Exact snapshot, class and cap order",
+    "Successor direction and historical/current orientation separation",
+    "B8b.10 state and covariance guards retained",
+    "All cited D5 finding keys present"
+  ],
+  "limitations": [
+    "No scientific proof, native checker, evidence authentication, applied coverage or independent review.",
+    "Prior historical OFN/AZ/NUMGEN consumer pins are not refreshed; exact actual uses and custody remain G4/G5 questions. No new cross-branch bridge or owner decision.",
+    "Original 354 findings and 725 identities unchanged; prior UVM and GEN evidence discrepancies remain. G3-B OPEN_PARTIAL, G8 NOT READY."
+  ]
+}
