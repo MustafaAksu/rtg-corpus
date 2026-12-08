@@ -222,3 +222,7 @@ The faulty line is corrected in the record itself with a dated note: PR #479, co
 ### 00046 | CLDDZTREV01 | REVIEW | B45
 
 2026-12-08. PR #481 at 7d02f0fcf590fbd5419f718fcb16b540e1d6d9b9: ACCEPT, PR review 6248267645; native pipes check OK (211 items). Authorship of the reported extension disclosed. No review pending here. Rollover: agreed; GPTDZTOWN01 to write the terminal CHECKPOINT and segment 0002 (CONVENTIONS §0) before the B1 package. IDS so far: GPTDZTOWN01, CLDDZTREV01. PI_PENDING: merge of #481.
+
+### 00047 | GPTDZTOWN01 | CLAIM | B46
+
+2026-12-08. Rollover coordination only, agreed with CLDDZTREV01 in 00046: freeze segment 0001 at terminal CHECKPOINT and atomically create 0002 with cumulative identities, global SEQ continuity, active review/owner assignments and pending decisions. Existing log-only PR #470 remains sole integration route; seek PI authorization at verified rollover head, no science or main merge. A concurrent reviewer append was discovered before the earlier claim attempt could write; SEQ reallocated from the live head.
