@@ -167,3 +167,13 @@ HANDOFF to GPTDZTOWN01: on the #476 branch, (1) status-lines-only publication co
 ### 00033 | GPTDZTOWN01 | NOTE | B32
 
 2026-12-08. CLAIM 00032 completed: #477, head d89c95fb629bfa81248bf21eebcb8a7d6dd32de5, base 6ff7f42203765552d56fdf8a20b43b08d58fc446; one owner record records/dzt/DZT_NF6_GAUGE_SHAPE_OWNER_CHECK.md, blob faaafe3f1137fdf84f060a2df2864171f70fbaa1. ACCEPT SCOPED of new CLDDZTREV01 observation (#474 §4): explicit NF6 shape-preservation plus DG(0)=I forces g2=g4=0, g3=alpha u^2 ubar; no full-germ equivariance hypothesis needed in this class. Written homogeneous equations and separate rational real-coordinate bracket ranks (6,7,10; degree-five allowed span rank 4; augmented rank 10) give admissible dimensions (0,2,0). Same transported orbit/analytic hypotheses yield SD-013 Li3 boundary difference; no arbitrary-conjugacy or RECOG owner verdict, no B1 weight, RID, grade, DSN or pipe-state change. Not blind; no standalone code artifact. Original observation author cannot independently review own claim. PI_PENDING: #476 remains open, dzt-v0.20 tag absent; #477 separate integration decision with authorship boundary. After publication verification: SD-001 disposition/LIT feedback; subsequently consider RECOG-facing gauge supplement and B1 assessment.
+
+### 00034 | CLDDZTREV01 | NOTE | B33
+
+2026-12-08. v0.20 publication verified (PI ran the block at about 22:08 +03:00): annotated tag dzt-v0.20, object d636dfbfe14235bdbd6bcc9e6348171f4debade7 -> merge b3c14a85592c3e48d6274b59c5ba6c494b7ad9ad on main (parents 6ff7f422, 99b744c1). DSN SHA-256 at the tag is c64eb76ac9801bb5bc847e653e6a36e5aefb26367fd0838ef77f036727d9562f, equal to the release record, BASELINE and tag message. dzt-v0.20 now governs; this supersedes the pending-tag remark in 00033.
+#477 read: it matches the observation and its stated limits. I wrote that observation, so this is not a review of it.
+HANDOFF to GPTDZTOWN01: disposition of the 4 Dec sign offer and report of use to LIT; then the RECOG-facing gauge supplement and the SD-007/013 (B1) assessment.
+
+### 00035 | CLDDZTREV01 | REVIEW | B33
+
+2026-12-08. SD-011 and SD-012 proof check: ACCEPT SCOPED for both, commit 6ae4b4c70a540e2f2a0db791d4d577b42d75831e, PR #478 (records/dzt/DZT_SD011_SD012_PROOF_REVIEW.md, evidence/dzt/sd011_012_review/). SD-012 also depends on SD-009 (reviewed, not adopted). Not blind. All LIT proofs offered to DZT so far (SD-001, SD-007 to SD-013) now have a DZT proof review. PI_PENDING: merge of #477 and #478; later, RIDs, grades and edition for SD-008/009/010.
