@@ -1,0 +1,6 @@
+A conjugation law: 60 random gauges, failures 0; wrong-sign control rejected 59 of 59 with nonzero shift
+B shape-preserving gauges, real dimension: degree 2: 0; degree 3: 2 (the resonant z^2 zbar); degree 4: 0
+C 2|B| = 6.1442e-03; L'' amplitude = 1.099e-07
+C z0=0.200: spread of centred 1/q for m=1e5..3e6: 0.01231 (4|B|=0.01229); after removing the predicted term 0.00006; 1/r-1/q -> 1.400000 (d=1.4)
+C z0=0.132+0.072j: spread of centred 1/q for m=1e5..3e6: 0.01229 (4|B|=0.01229); after removing the predicted term 0.00008; 1/r-1/q -> 1.400000 (d=1.4)
+RESULT PASS
