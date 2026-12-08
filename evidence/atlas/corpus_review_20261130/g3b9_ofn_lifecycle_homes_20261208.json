@@ -1,0 +1,2406 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.5b",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN04",
+  "claim": "00118",
+  "parent": "2e194cc7a71234d7bed9c4e37d001e79ba0358a2",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "OFN": {
+      "tag": "ofn-v0.13",
+      "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+      "commit": "3f266eb4337c10d6e88a0ea90527dbe732922319",
+      "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+      "bytes": 212367,
+      "lines_LF": 1613,
+      "manifest_sha256": "4a2d266bf89cd2130e901b7543bacbaf7fa3e844c60e355a2e3c23ef4f075a49",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_governance.json",
+    "git_blob": "737684f4552d6cce1abd34ad9f0bbda6dac88b4d"
+  },
+  "D1": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D1_20261203.md",
+    "git_blob": "3f089280811944d601b8b415da54d3cc3ca82798"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_ofn_local_routing_20261207.json",
+    "git_blob": "2cc7c5ac372ef7faa6e93216b84db368554f3778"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_ofn_definition_result_homes_20261208.json",
+    "git_blob": "fb3bfd5bcdd5b02de155b76bd6d78463bf36b91b"
+  },
+  "scope": {
+    "selected_prior_identities": 21,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 91,
+    "cumulative_B9_dispositions": 112,
+    "remaining_prior_identity_rows": 613,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_frontier_entries": 19,
+    "proposed_shared_subrecords": 2,
+    "active": 20,
+    "partial": 1,
+    "proposed_exclusions": 0,
+    "OFN_prior_rows_with_B9_dispositions": 44,
+    "OFN_remaining_lifecycle_rows": 0
+  },
+  "records": [
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-GEN-SELECTION",
+      "ranges": [
+        [
+          677,
+          684
+        ]
+      ],
+      "home": 198,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_ACTIVE_SCOPE",
+      "scope": "What physically justifies the selected T or a specified equivalent class?",
+      "repair": "Selection of T or declared equivalence class, not effective-model adoption. Preserve scope, uniqueness/equivalence, owner and physical-use conditions. 1A input; P1 applies to discrete-limit route only, not a universal prerequisite. Route charter and technical-owner statement remain needed.",
+      "findings": [
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 677,
+        "decl_text": "**OPEN-OFN-1 — Continuous generator selection** [RID: RTG-OFN-OPEN-GEN-SELECTION]",
+        "statement_ranges": [
+          [
+            677,
+            684
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 679,
+            "text": "ACTIVE | Layer: O3→O4"
+          },
+          "Question": {
+            "line": 680,
+            "text": "What physically justifies the selected T or a specified equivalent class?"
+          },
+          "Closure criterion": {
+            "line": 681,
+            "text": "A proved selection/limit/universality result with explicit assumptions, domain, uniqueness or equivalence, owner and permitted physical use. Merely adopting an effective model does not close this question."
+          },
+          "Dependencies": {
+            "line": 682,
+            "text": "OPEN-OFN-1A and the prerequisites of the chosen route; Programme RTG-OPEN-GENERATOR-SELECTION. P1 only for a discrete-limit route."
+          },
+          "Notify": {
+            "line": 683,
+            "text": "DYAD, continuous studies, continuous NUMGEN; Programme P0."
+          },
+          "Next required artifact or decision": {
+            "line": 684,
+            "text": "A route charter and technical-owner statement; scientific selection remains open."
+          }
+        },
+        "additional_source_loci": []
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 198,
+        "id": "RTG-OFN-OPEN-GEN-SELECTION",
+        "old_text": "  ← RTG-OFN-OPEN-GEN-SELECTION (1) physical justification of T or equivalence class <1A, P0",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          198,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 196,
+          "text": "RTG-OPEN-GENERATOR-SELECTION (P0) | what selects T rather than adopting it as effective model; routes: relational variational/selection principle · effective limit of specified discrete dynamics (needs P1) · universality for defined generator class + geometric observables; effective-model retention = separate bookkeeping disposition | consumers continuous studies, NUMGEN continuous | next: route criteria at OFN/DYAD updates @PROG§5",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 197,
+          "text": "  ← RTG-OFN-OPEN-GEN-CONSTRAINTS (1A) constraint list for T (§6.2a) <RECOG SIN, SWAP-SPLIT, IMP-O09-01–03; next: review with DYAD/RECOG, resolve exchange action",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-GEN-CONSTRAINTS",
+      "ranges": [
+        [
+          689,
+          698
+        ]
+      ],
+      "home": 197,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_ACTIVE_SCOPE",
+      "scope": "Which requirements select the radial row, phase shear, resonance, measure and event interpretation?",
+      "repair": "Explicit radial row, phase shear, resonance, measure and event constraints, alternatives and exclusions, not circular derivation. Preserve scoped RECOG SIN/SWAP-SPLIT and three distinct imports; family sign conjugacy not orientation selection. Review exchange action with DYAD/RECOG.",
+      "findings": [
+        "A-OFN-11",
+        "A-OFN-20",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 689,
+        "decl_text": "**OPEN-OFN-1A — Constraint list for the continuous generator** [RID: RTG-OFN-OPEN-GEN-CONSTRAINTS]",
+        "statement_ranges": [
+          [
+            689,
+            698
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 691,
+            "text": "ACTIVE | Layer: O3→O4"
+          },
+          "Question": {
+            "line": 692,
+            "text": "Which requirements select the radial row, phase shear, resonance, measure and event interpretation?"
+          },
+          "Closure criterion": {
+            "line": 693,
+            "text": "A declared list distinguishing axioms, consequences, admissible alternatives and tests; show what each condition rules out without presupposing the desired formula."
+          },
+          "Dependencies": {
+            "line": 694,
+            "text": "§6.2a; RECOG-ALG-SELECTION-SIN and RECOG-ALG-SWAP-SPLIT are scoped input, not a complete derivation."
+          },
+          "Notify": {
+            "line": 695,
+            "text": "DYAD, RECOG; Programme P0."
+          },
+          "Next required artifact or decision": {
+            "line": 696,
+            "text": "Review the §6.2a list with DYAD/RECOG and resolve the intended exchange action."
+          }
+        },
+        "additional_source_loci": [
+          {
+            "line": 698,
+            "text": "Reconciliation input: §6.2a now separates the assumed composition law, weight magnitude and orientation interpretation, with three scoped RECOG imports (IMP-O09-01–03). The exact family conjugacy supplies no preference for a sign absent additional oriented-role semantics. These are inputs to the existing selection question, not newly adopted physical premises."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 197,
+        "id": "RTG-OFN-OPEN-GEN-CONSTRAINTS",
+        "old_text": "  ← RTG-OFN-OPEN-GEN-CONSTRAINTS (1A) constraint list for T (§6.2a) <RECOG SIN, SWAP-SPLIT, IMP-O09-01–03; next: review with DYAD/RECOG, resolve exchange action",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          197,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 196,
+          "text": "RTG-OPEN-GENERATOR-SELECTION (P0) | what selects T rather than adopting it as effective model; routes: relational variational/selection principle · effective limit of specified discrete dynamics (needs P1) · universality for defined generator class + geometric observables; effective-model retention = separate bookkeeping disposition | consumers continuous studies, NUMGEN continuous | next: route criteria at OFN/DYAD updates @PROG§5",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 198,
+          "text": "  ← RTG-OFN-OPEN-GEN-SELECTION (1) physical justification of T or equivalence class <1A, P0",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-DISC-INTERACTION",
+      "ranges": [
+        [
+          704,
+          711
+        ]
+      ],
+      "home": 201,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "UPDATE_RECEIPT_KEEP_ACTIVE",
+      "scope": "Which relational principle, if any, selects the complete TDR-G rule/policy rather than merely an admissible implementation?",
+      "repair": "Owner state/rule/covariance record delivered at tdrg-v2.13, not still pending. Six-constraint list missing. Preserve full state, descent and rule/policy criterion, route-specific A8/IQP-E/OPA/FSP; fixed-star 2c=0 not all-policy proof, census plus selected-centre interface not autonomous event selection. Keep Finding A custody/old pin and separate NUMGEN P2.",
+      "findings": [
+        "A-OFN-06",
+        "A-OFN-07",
+        "A-OFN-08",
+        "A-OFN-09",
+        "A-OFN-10",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 704,
+        "decl_text": "**OPEN-OFN-2 — Discrete interaction and policy selection** [RID: RTG-OFN-OPEN-DISC-INTERACTION]",
+        "statement_ranges": [
+          [
+            704,
+            711
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 706,
+            "text": "ACTIVE | Layer: O3→O4"
+          },
+          "Question": {
+            "line": 707,
+            "text": "Which relational principle, if any, selects the complete TDR-G rule/policy rather than merely an admissible implementation?"
+          },
+          "Closure criterion": {
+            "line": 708,
+            "text": "Specify full state and gauge actions; establish update descent/presentation covariance; derive or explicitly delimit the event/policy law. Separate named model adoption from physical selection."
+          },
+          "Dependencies": {
+            "line": 709,
+            "text": "TDRG-OPEN-INTERACTION-ONSET; TDRG-OPEN-MULTISTAR-AXIOM; A8, IQP-E/OPA/FSP only where actually invoked."
+          },
+          "Notify": {
+            "line": 710,
+            "text": "TDRG, NUMGEN/DISC; Programme P1 routes."
+          },
+          "Next required artifact or decision": {
+            "line": 711,
+            "text": "the owner state/rule/covariance record is delivered (`tdrg-v2.13`: `TDRG-DEF-ZN-STATE`, SG-14, `TDRG-DEF-ORIENT`; Finding A statement accepted); recover the six-constraint list and retain the distinction between the census with its supplied birth interface and a closed event-selection law (RF-O08-04). A fixed-star $2c=0$ is not a covariance theorem for all policies, and TDR-G's ruling is not an ontological derivation of the rule."
+          }
+        },
+        "additional_source_loci": []
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 201,
+        "id": "RTG-OFN-OPEN-DISC-INTERACTION",
+        "old_text": "  ← RTG-OFN-OPEN-DISC-INTERACTION (2) select full TDR-G rule/policy (bound_symmetric = owner's clean branch, not unique) <TDRG-OPEN-INTERACTION-ONSET, TDRG-OPEN-MULTISTAR-AXIOM; next: owner covariance record incl. star token shifts, path ties, \"six constraints\"",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          201,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 149,
+          "text": "RTG-OFN-ALG-STAR-TOKEN-SHIFT RES(from ALG) | B_c:δ_i↦δ_i+c; swap/path commute with B_c; star gives d′_AE=−2δ_A ⇒ d′_AE(B_cX)−d′_AE(X)=−2c ⇒ equivariance iff 2c=0 (c∈{0,N/2}, even N); free-history boost (θ_i(n)+nc, δ_i+c) survives permutation stages, star only for residual subgroup | if: fixed covariantly selected component | ¬ unique rest frame, ¬ removes phase gauge | statement accepted by TDR-G and used in SG-14 (tdrg-v2.12.14 §7); custody transfer XFER-O08-01 open, a separate decision of both owners (TDR-G §7), the RID stays OFN's; >NUMGEN RF-06 @OFN§4.1",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 200,
+          "text": "RTG-OPEN-DISCRETE-BRIDGE (P1) | controlled continuous description of specified discrete family; closure needs policy, state/gauge data, limiting parameters, joint time/node-count scaling, observables, maps, convergence notion, error/domain control; numerical agreement = evidence only; TDR-22/TDR-24 and DYAD transport/backbone = possible inputs; next artifact: bridge charter; no study opened @PROG§5",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-PRIMACY",
+      "ranges": [
+        [
+          716,
+          723
+        ]
+      ],
+      "home": 212,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_DISTINCT_PARENT",
+      "scope": "How should dyad-, triad- and network-first hypotheses be compared under explicit physical completeness criteria?",
+      "repair": "Parent cluster compares dyad/triad/network under explicit physical completeness criterion; 3A/B/C may yield scoped independent outcomes. Preserve all three child identities and coordination references, no collapse to one graph count or technical reduction.",
+      "findings": [
+        "A-OFN-03",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 716,
+        "decl_text": "**OPEN-OFN-3 — Primitive-object selection cluster** [RID: RTG-OFN-OPEN-PRIMACY]",
+        "statement_ranges": [
+          [
+            716,
+            723
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 718,
+            "text": "ACTIVE | Layer: O1"
+          },
+          "Question": {
+            "line": 719,
+            "text": "How should dyad-, triad- and network-first hypotheses be compared under explicit physical completeness criteria?"
+          },
+          "Closure criterion": {
+            "line": 720,
+            "text": "Resolve the stated subquestions or record scoped independent outcomes; a graph count or reduction alone does not close the entire cluster."
+          },
+          "Dependencies": {
+            "line": 721,
+            "text": "OPEN-OFN-3A/3B/3C; Programme P2A/P2B."
+          },
+          "Notify": {
+            "line": 722,
+            "text": "Programme P2; DYAD, TRIAD, GEN; foundational users."
+          },
+          "Next required artifact or decision": {
+            "line": 723,
+            "text": "Define the selection criterion and admissible object/model classes before announcing primacy."
+          }
+        },
+        "additional_source_loci": []
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 212,
+        "id": "RTG-OFN-OPEN-PRIMACY",
+        "old_text": "RTG-OFN-OPEN-PRIMACY (3) cluster 3A/3B/3C ↔ P2A/P2B",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          212,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 210,
+          "text": "RTG-OPEN-TRIAD-PRIMACY-ONTO (P2A) ≡ RTG-OFN-OPEN-PRIMACY-3A (completeness criterion beyond K₂) | criterion under which triad is more primitive/complete than dyad or minimal network; \"closure\" must specify graph, directedness, dynamical, holonomy meaning; OFN owns; technical results constrain only; next artifact (OFN v0.12): an explicit completeness/observability criterion, with one operational ingredient available — a sufficient causal interface (*OFN:causal-interface), which for class C separates recovery under a compensating interface from recovery in a quiet or removed environment; completeness is not thereby defined, and full edge autonomy everywhere is a stronger demand than Q3a",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 211,
+          "text": "P2B-CRITERION node (one criterion, three citers: RTG-OPEN-TRIAD-REDUCTION (P2B) · RTG-OFN-OPEN-PRIMACY-3B · RTG-OFN-DEF-REDUCTION-TARGET (atlas label O-REDUCTION-TARGET; RID registered v0.11)) | admissible independently specified triadic dynamics with invariant dyad subsystem: state source/target spaces, admissible class, embedding ι, gauges, equivalence; T₃∘ι=ι∘T on an invariant submanifold, coordinate/gauge equivalence explicit; longitudinal c=0 match without transverse invariance insufficient (row-agreement T₃(s,c)|_{c=0}=T(s) insufficient, OFN §8); trivial extension inserting T as factor excluded unless that is the stated target; closure = construction + proof or nonexistence in named class; positive/negative result ≠ ontology verdict; P0 = physical-selection condition, not blocker of a conditional reduction | OFN v0.11 inputs: class-C lock surfaces = a real C^∞ invariant-subsystem witness for a specified coupled triad law (IMP-O10-06/07), not closure (built from T in a transported chart ⇒ \"independently specified admissible T₃\"? undecided); RAW-STANDARD-C-NOGO excludes smooth isolation through 0 ∀κ≠0 | OFN v0.12 evaluation frame for OPEN-OFN-3B (recorded, no standard selected): U-form (recipe G↦T₃[G] fixed on a declared class of single-edge laws) · U-class (that class uses no nonlinear T-data) · C0 (embedding in the declared carrier without a T-derived rechart) · C1 (embedding with T-derived structure) · J (coupling form justified without presupposing recovery of T); class C: U-form passes (T₃[G]=P_κ∘G^{×3}), U-class T-free for ι₀ and relative to the linear data ω=A², A=DT(0) for the chiral pair, C0 fails for the named raw mean-feedback family under Standard C (RTG-OFN-ALG-RAW-STANDARD-C-NOGO, within its scope; separately the raw map is not odd, T(−x)+T(x)=(0,2(coshρ−1)), excluding only the named embedding ι₀ for the raw recipe), C1 passes (T-relative), J open; candidate standards (a) U-form + C1 + reduction witness · (b) also U-class without nonlinear T-data and C0 · (c) also J; class C meets (a), meets (b) only in part, (c) not shown; no primacy conclusion | no technical owner assigned | ~ D4a RER, ER-2B; D6 PREL quotes old row-agreement form @PROG§5,OFN§8",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 219,
+          "text": "RTG-OFN-OPEN-PRIMACY-3C | network size/connectivity/connection for physical geometry <RANK-TYPING, GRAM-CAP, REF-CLOSURE, HOLONOMY-RANK, FRUSTRATION; A1 link RF-O08-10/NUMGEN §6.8/RRF §§2.5,6; curvature-necessity → P3 | >D6 OPEN-PL-3, OPEN-L0L1-O6/O7",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-PRIMACY-3A",
+      "ranges": [
+        [
+          728,
+          735
+        ]
+      ],
+      "home": 210,
+      "layer": "D1.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "ACTIVE",
+      "action": "SPLIT_SHARED_CRITERION",
+      "scope": "Does physical completeness require more than the minimal distinct-pole relation, and in what sense?",
+      "repair": "Retain separate OFN foundational ACTIVE completeness question and Programme P2A coordination key; remove unsupported ≡. Specify operational/ontological criterion with directedness and closure fixed. Causal interface ingredient, I-comp vs I-quiet/I-remove, not completeness; full autonomy stronger than Q3a.",
+      "findings": [
+        "A-OFN-03",
+        "A-OFN-19",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 728,
+        "decl_text": "**OPEN-OFN-3A — Dyadic openness versus physical completeness** [RID: RTG-OFN-OPEN-PRIMACY-3A]",
+        "statement_ranges": [
+          [
+            728,
+            735
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 730,
+            "text": "ACTIVE | Layer: O1"
+          },
+          "Question": {
+            "line": 731,
+            "text": "Does physical completeness require more than the minimal distinct-pole relation, and in what sense?"
+          },
+          "Closure criterion": {
+            "line": 732,
+            "text": "Give an operational or justified ontological criterion and compare dyad/triad/network alternatives without changing directedness or closure convention mid-argument."
+          },
+          "Dependencies": {
+            "line": 733,
+            "text": "§2; Programme RTG-OPEN-TRIAD-PRIMACY-ONTO; no technical reduction is a sole sufficient premise."
+          },
+          "Notify": {
+            "line": 734,
+            "text": "Programme P2A; foundational users."
+          },
+          "Next required artifact or decision": {
+            "line": 735,
+            "text": "An explicit completeness/observability criterion. One operational ingredient is available: a sufficient causal interface (vocabulary of `numgen-v1.21` §6.2), which for class C separates recovery under a compensating interface from recovery under a quiet or removed environment (§5.5.4; OPEN-OFN-TRIAD-CLASS). Completeness is not thereby defined, and full edge autonomy everywhere would be a stronger demand than Q3a."
+          }
+        },
+        "additional_source_loci": []
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 210,
+        "id": "RTG-OFN-OPEN-PRIMACY-3A",
+        "old_text": "RTG-OPEN-TRIAD-PRIMACY-ONTO (P2A) ≡ RTG-OFN-OPEN-PRIMACY-3A (completeness criterion beyond K₂) | criterion under which triad is more primitive/complete than dyad or minimal network; \"closure\" must specify graph, directedness, dynamical, holonomy meaning; OFN owns; technical results constrain only; next artifact (OFN v0.12): an explicit completeness/observability criterion, with one operational ingredient available — a sufficient causal interface (*OFN:causal-interface), which for class C separates recovery under a compensating interface from recovery in a quiet or removed environment; completeness is not thereby defined, and full edge autonomy everywhere is a stronger demand than Q3a",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "Separate OFN keyed lifecycle entry at shared criterion anchor; Programme ID retained"
+      },
+      "prior_candidates": [
+        [
+          210,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 212,
+          "text": "RTG-OFN-OPEN-PRIMACY (3) cluster 3A/3B/3C ↔ P2A/P2B",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 213,
+          "text": "RTG-OFN-OPEN-TRIAD-CLASS (registered at the v0.10 adoption) | physical criterion selecting class-C member (ψ-modulus) + physical-isolation reading of Standard C + chirality dictionary <DYAD OPEN 20 B-an/B-6 (only if an analytic model is wanted), RF-O10-02, RRF §6.2a model-contract row and representation-level readout entry, FMS basin work, sub-C³ (Q6-REG), OPEN-C19-L, OPA | ¬ closed by formal invariant, \"Im c=0\", basin preference | isolation frame (OFN v0.12; recorded, none selected): I-comp — dyad law on a balanced invariant regime with a compensating interface (class C meets it exactly; the exact I-comp witness satisfies Standard C, which is not equivalent to I_e≡0) · I-quiet — dyad law under zero total interface (class C fails for κ≠0) · I-remove — dyad law after the environment is removed from the model (needs a declared size-indexed family of laws; class C does not supply one, its normalization κ/3 presupposes three edges) | next: the physical selection, isolation and chirality obligations; the isolation artifact is a contract declaring the intervention class, preserved observables, retained boundary data and, for I-remove, the size-indexed law; rrf-v0.8.4 §6.2a supplies the representation-level readout contract (primitive clock and transported chart declared; |c| reads m only up to reflection; \"Im c=0\" no selection principle); no sign-reading scalar for m−m* mandatory",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-PRIMACY-3B",
+      "ranges": [
+        [
+          740,
+          751
+        ]
+      ],
+      "home": 211,
+      "layer": "D1.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "ACTIVE",
+      "action": "SPLIT_SHARED_CRITERION",
+      "scope": "Does an independently specified admissible T3 contain the chosen dyad as an invariant subsystem?",
+      "repair": "Separate OFN 3B and Programme P2B lifecycle from B9.5a reduction-target DEF before L155. Preserve invariant embedding criterion, technical owner unassigned, admissible construction or scoped nonexistence; no ontology verdict. Keep full five-axis U-form/U-class/C0/C1/J evaluation, no selected standard; class C meets (a), (b) in part, (c) not shown. Class-C locks are witness not closure, raw no-go limited; P0 not blocker of a conditional reduction.",
+      "findings": [
+        "A-OFN-03",
+        "A-OFN-16",
+        "A-OFN-18",
+        "A-OFN-21",
+        "A-OFN-25"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 740,
+        "decl_text": "**OPEN-OFN-3B — Admissible triad-to-dyad invariant reduction** [RID: RTG-OFN-OPEN-PRIMACY-3B]",
+        "statement_ranges": [
+          [
+            740,
+            751
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 742,
+            "text": "ACTIVE | Layer: O1/O4 interface"
+          },
+          "Question": {
+            "line": 743,
+            "text": "Does an independently specified admissible T3 contain the chosen dyad as an invariant subsystem?"
+          },
+          "Closure criterion": {
+            "line": 744,
+            "text": "Name spaces, embeddings, gauges, model class and technical owner; prove T3 o iota = iota o T, or a class-scoped nonexistence theorem. Neither outcome automatically selects ontology."
+          },
+          "Dependencies": {
+            "line": 745,
+            "text": "§8; Programme RTG-OPEN-TRIAD-REDUCTION; local source definitions."
+          },
+          "Notify": {
+            "line": 746,
+            "text": "DYAD, TRIAD, GEN; Programme P2B."
+          },
+          "Next required artifact or decision": {
+            "line": 747,
+            "text": "Technical-owner assignment and an admissible construction, not a trivial inserted factor."
+          }
+        },
+        "additional_source_loci": [
+          {
+            "line": 749,
+            "text": "Reconciliation input: class C (§5.5.4) has exact invariant lock surfaces on which every edge evolves by the transported isolated-dyad map. This is a real $C^\\infty$ invariant-subsystem witness for a specified coupled triad law (§5.5.4; DYAD IMP-O10-06/07), not closure. Whether that law counts as an *independently specified admissible* $T_3$ in the sense of §8 is not decided here, since it is built from the chosen dyad map in a transported chart. In the raw carrier, RTG-OFN-ALG-RAW-STANDARD-C-NOGO excludes smooth invariant isolation regimes through 0 for every κ ≠ 0. Status remains ACTIVE; neither outcome selects ontology."
+          },
+          {
+            "line": 751,
+            "text": "Evaluation frame (recorded; no standard selected). An independently specified $T_3$ is assessed on five axes: **U-form** (the recipe $G\\mapsto T_3[G]$ is fixed on a declared class of single-edge laws), **U-class** (that class uses no nonlinear $T$-data), **C0** (an embedding exists in the declared carrier without a $T$-derived rechart), **C1** (an embedding exists with $T$-derived structure) and **J** (the coupling form is justified without presupposing recovery of $T$). Class C: U-form passes — $T_3[G]=P_\\kappa\\circ G^{\\times3}$ intertwines $\\iota_0$ for every odd $G$ and $\\iota_\\pm$ for every $G$ with $G(0)=0$, $G(A^2x)=A^2G(x)$; U-class is $T$-free for $\\iota_0$ and relative to the linear data $\\omega=A^2$, $A=DT(0)$, for the chiral pair; C0 fails for the named raw mean-feedback family under Standard C by the owner no-go `RTG-OFN-ALG-RAW-STANDARD-C-NOGO` (smooth $C^3$ invariant manifold germs through 0, every $\\kappa\\ne0$; within its scope only, so other carriers and laws are not excluded); separately, the raw map is not odd, $T(-x)+T(x)=\\bigl(0,2(\\cosh\\rho-1)\\bigr)$, which by itself excludes only the named embedding $\\iota_0$ for the raw recipe; C1 passes, $T$-relative ($\\Phi$ is built from $J=T\\circ K_6^{-1}$); J is open. Which combination of axes the phrase \"independently motivated model class\" of §8 requires is not selected; candidate standards are (a) U-form, C1 and the reduction witness; (b) in addition U-class without nonlinear $T$-data and C0; (c) in addition J. Class C meets (a), meets (b) only in part, and (c) is not shown. Working note `records/ofn/OFN_3B_INDEPENDENCE_WORKING_NOTE.md`; evidence `ofn_3b_independence_check.py` (`139f7934…cc70`). No primacy conclusion follows."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 211,
+        "id": "RTG-OFN-OPEN-PRIMACY-3B",
+        "old_text": "P2B-CRITERION node (one criterion, three citers: RTG-OPEN-TRIAD-REDUCTION (P2B) · RTG-OFN-OPEN-PRIMACY-3B · RTG-OFN-DEF-REDUCTION-TARGET (atlas label O-REDUCTION-TARGET; RID registered v0.11)) | admissible independently specified triadic dynamics with invariant dyad subsystem: state source/target spaces, admissible class, embedding ι, gauges, equivalence; T₃∘ι=ι∘T on an invariant submanifold, coordinate/gauge equivalence explicit; longitudinal c=0 match without transverse invariance insufficient (row-agreement T₃(s,c)|_{c=0}=T(s) insufficient, OFN §8); trivial extension inserting T as factor excluded unless that is the stated target; closure = construction + proof or nonexistence in named class; positive/negative result ≠ ontology verdict; P0 = physical-selection condition, not blocker of a conditional reduction | OFN v0.11 inputs: class-C lock surfaces = a real C^∞ invariant-subsystem witness for a specified coupled triad law (IMP-O10-06/07), not closure (built from T in a transported chart ⇒ \"independently specified admissible T₃\"? undecided); RAW-STANDARD-C-NOGO excludes smooth isolation through 0 ∀κ≠0 | OFN v0.12 evaluation frame for OPEN-OFN-3B (recorded, no standard selected): U-form (recipe G↦T₃[G] fixed on a declared class of single-edge laws) · U-class (that class uses no nonlinear T-data) · C0 (embedding in the declared carrier without a T-derived rechart) · C1 (embedding with T-derived structure) · J (coupling form justified without presupposing recovery of T); class C: U-form passes (T₃[G]=P_κ∘G^{×3}), U-class T-free for ι₀ and relative to the linear data ω=A², A=DT(0) for the chiral pair, C0 fails for the named raw mean-feedback family under Standard C (RTG-OFN-ALG-RAW-STANDARD-C-NOGO, within its scope; separately the raw map is not odd, T(−x)+T(x)=(0,2(coshρ−1)), excluding only the named embedding ι₀ for the raw recipe), C1 passes (T-relative), J open; candidate standards (a) U-form + C1 + reduction witness · (b) also U-class without nonlinear T-data and C0 · (c) also J; class C meets (a), meets (b) only in part, (c) not shown; no primacy conclusion | no technical owner assigned | ~ D4a RER, ER-2B; D6 PREL quotes old row-agreement form @PROG§5,OFN§8",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "Separate OFN keyed lifecycle entry at shared criterion anchor; Programme ID retained"
+      },
+      "prior_candidates": [
+        [
+          211,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 155,
+          "text": "RTG-OFN-DEF-TRIAD-MODEL-CONTRACT DEF | sc: genuine interacting relational-triad class | Q1 exact closure not universal (admissible flat node-mediated sector) · Q2 asymptotic closure admissible if dynamically derived · Q3a full primitive edge autonomy not required; minimum = Standard C in its corrected local form, with an explicitly defined, physically admissible, dynamically consistent isolation regime; Standard B alternative; linear-order recovery insufficient · Q3b asymmetric partial autonomy (designated slaved edge) unacceptable unless designation is declared state data (route C-a; necessary, not sufficient for full-state covariance; representation gate RRF-CND-01 Identity/Action, rrf-v0.8.4 §6.2, slot symmetry not identified with node exchange); two-factor + slaved edge = math witness only · Q4 class must permit nonintegrable cycle content; flat sectors admissible; raw defect = candidate observable (not curvature) · Q5 complete-state relabel covariance F_{π·m}(πX)=πF_m(X); clock primitive T; ¬ active reversal on fixed raw-edge model; pole-role exchange vs relabel stays OPEN-OPA · Q6 genuine coupling not removable by passive transformation; Q6-REG passive = local C³ diffeos fixing base point; governing narrow reading: no local C³ conjugacy to a product of three planar edge maps and no neutral planar C³ factor | FMS model part: state = oriented edge relations + incidence + chirality (nodes = endpoint classes, model choice); encoding raw W edge values (identity on fixed incidence/chirality sector); closure not imposed, h=Σ_e r_e tracked as raw additive cycle defect; clock primitive update, T⁶ derived sampling; regularity: real C^∞ update germs admitted, real-analytic laws a distinguished subclass, each candidate states its realized regularity, formal series stay formal candidates; C³ remains Q6-REG and the Standard C manifold minimum (contract amendment OFN11-C02, v0.11; RID retained as the same versioned contract — consumers assess the amendment, METH v1.4 §4.4) | carried distinctions r_BC=0 ≠ node identity B=C ≠ reduction 𝒳₃→𝒳₂; holonomy capacity ≠ nonzero value ≠ dynamical independence ≠ curvature | ¬ universal axiom, primacy, physical selection; sub-C³ decouplings OPEN; d≥4 non-planar decompositions need separate proof @OFN§5.5.1–2,4",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 159,
+          "text": "RTG-OFN-ALG-RAW-STANDARD-C-NOGO RES(from ALG) | raw additive mean-feedback F_κ, κ≠0: no F_κ-invariant C³ submanifold M∋0 of positive dimension with I=O(|r|³) (a fortiori O(|r|⁴)) | sc: local at 0, smooth invariant regimes | keys: T₀M complex A^{×3}-invariant; h=O(|r|²) ⇒ T₀M⊂𝒞; dim 2 Σ_eT₂(u_e)=(0,½Σρ_e²)≢0; dim 1 zz̄ coefficient c₁₁Σ|c_e|², c₁₁=−1/3 (DYAD h₂ chart) | ¬ non-manifold sets, finite amplitude, other carriers (OPEN-C19-L gap) | cert iso_quadratic_nogo.py, iso_check.py (exact degree 2) @OFN§5.5.3",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 212,
+          "text": "RTG-OFN-OPEN-PRIMACY (3) cluster 3A/3B/3C ↔ P2A/P2B",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-PRIMACY-3C",
+      "ranges": [
+        [
+          756,
+          767
+        ]
+      ],
+      "home": 219,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_ACTIVE_SCOPE",
+      "scope": "Which size, connectivity and state/connection content actually support the claimed physical geometry?",
+      "repair": "Attained rank, size/connectivity, actual growth/embedding/connection and physical metric/curvature dictionary. Keep listed dependencies with GEN/UVM/Regge only as actually used; pure differences, node-mediated and independent raw-edge carriers distinct. P3 curvature necessity route, no universal additive-holonomy premise. Legacy/PREL related questions not equal.",
+      "findings": [
+        "A-OFN-21",
+        "A-OFN-23",
+        "A-OFN-25"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 756,
+        "decl_text": "**OPEN-OFN-3C — Minimal network and geometric realization** [RID: RTG-OFN-OPEN-PRIMACY-3C]",
+        "statement_ranges": [
+          [
+            756,
+            767
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 758,
+            "text": "ACTIVE | Layer: O1→geometry"
+          },
+          "Question": {
+            "line": 759,
+            "text": "Which size, connectivity and state/connection content actually support the claimed physical geometry?"
+          },
+          "Closure criterion": {
+            "line": 760,
+            "text": "A typed reconstruction showing attained rather than maximum rank, the role of closure, and the physical metric/curvature interpretation at stated scope."
+          },
+          "Dependencies": {
+            "line": 761,
+            "text": "Rank-typing contract; GRAM-CAP, REF-CLOSURE, HOLONOMY-RANK-DIAGNOSTIC, FRUSTRATION; GEN/UVM/Regge as actually used."
+          },
+          "Notify": {
+            "line": 762,
+            "text": "GEN, TRIAD, UVM, NUMGEN; Programme P3."
+          },
+          "Next required artifact or decision": {
+            "line": 763,
+            "text": "An explicit growth/embedding/connection model and technical evidence."
+          }
+        },
+        "additional_source_loci": [
+          {
+            "line": 765,
+            "text": "Dependency reference: the carrier-relative distinction between pure node differences, node-mediated connection models and independent raw-edge candidates is recorded in RF-O08-10, NUMGEN v1.21 §6.8 and RRF v0.8.4 §§2.5/6; it constrains comparison of the candidate model classes without selecting their physical primacy. This is the scoped A1 link requested by the FMS handoff; no change to the question or status."
+          },
+          {
+            "line": 767,
+            "text": "The handoff's curvature-necessity question is routed to Programme `RTG-OPEN-REGGE-BRIDGE`. No admitted requirement that all physical curvature arise from nonzero vector-valued additive holonomy is selected here; a conditional exclusion of pure-difference data would first need that separate owner premise. See RF-O09-03 and §12.4."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 219,
+        "id": "RTG-OFN-OPEN-PRIMACY-3C",
+        "old_text": "RTG-OFN-OPEN-PRIMACY-3C | network size/connectivity/connection for physical geometry <RANK-TYPING, GRAM-CAP, REF-CLOSURE, HOLONOMY-RANK, FRUSTRATION; A1 link RF-O08-10/NUMGEN §6.8/RRF §§2.5,6; curvature-necessity → P3 | >D6 OPEN-PL-3, OPEN-L0L1-O6/O7",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          219,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ],
+        [
+          1511,
+          "D6.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1511,
+          "domain": "D6.L3",
+          "text": " ontology OPEN-L0L1-O1 carrier · O2 recognition (→ RTG-OFN-OPEN-EVENT) · O3 emergent child · O4 feedback · O5 K, dt, γ status · O6 triad closure (→ RTG-OFN-OPEN-PRIMACY-3C, P2A/P2B) · O7 tetrahedral selection (≡ OPEN-PL-3; → PRIMACY-3C)",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 216,
+          "text": "RTG-OFN-OPEN-GRAM-CAP | does a growth rule supply common-origin Euclidean 120° vectors?",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 217,
+          "text": "RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC | typed operator per branch <NUMGEN NG-7A/7B (h=Ca, CDᵀ=0, fundamental integral cycle basis over abelian groups; multi-channel rank field-typed); REQ-O08-07 fulfilled | ~ RRF-CYCLE-INV",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 218,
+          "text": "RTG-OFN-OPEN-FRUSTRATION PARTIAL | nonintegrable loop data with curvature reading; settled: pure node-difference data integrable, node-only attributes add no edge connection; Q4 permits capacity; class-C capacity κ≠1 <NG-7B, GEN-OPEN-REGGE, GEN-OPEN-UV-LIFT",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 221,
+          "text": "RTG-OPEN-REGGE-BRIDGE (P3) | stages: physical UV inputs with source/norm conventions → nondegenerate metric branch + network compatibility → typed RTG-to-Regge curvature dictionary → coupling with units/normalization/domain; κ_RTG=𝒢_e/J_e formal matching target only (HYP); OPEN M completion ≠ Regge closure; preparatory Regge work need not wait; GEN custody, UVM UV derivation, future Regge study needs charter | >D4b",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1511,
+          "text": " ontology OPEN-L0L1-O1 carrier · O2 recognition (→ RTG-OFN-OPEN-EVENT) · O3 emergent child · O4 feedback · O5 K, dt, γ status · O6 triad closure (→ RTG-OFN-OPEN-PRIMACY-3C, P2A/P2B) · O7 tetrahedral selection (≡ OPEN-PL-3; → PRIMACY-3C)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-GRAM-CAP",
+      "ranges": [
+        [
+          773,
+          780
+        ]
+      ],
+      "home": 216,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_ADD_CRITERION",
+      "scope": "Does an actual growth rule supply the complete common-origin Euclidean vector configuration needed by the proposed 120-degree test?",
+      "repair": "Identify actual growth-to-embedding map satisfying common-origin Euclidean nonzero-vector assumptions or show which premise fails. Unequal lengths do not evade Gram algebra; no reproof or owner change; model-to-vector/metric identification and physical interpretation needed. Reciprocal 3C reference not proof cycle.",
+      "findings": [
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 773,
+        "decl_text": "**OPEN-OFN-GRAM-CAP — Physical relevance of the conditional 120-degree obstruction** [RID: RTG-OFN-OPEN-GRAM-CAP]",
+        "statement_ranges": [
+          [
+            773,
+            780
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 775,
+            "text": "ACTIVE | Layer: O1→geometry"
+          },
+          "Question": {
+            "line": 776,
+            "text": "Does an actual growth rule supply the complete common-origin Euclidean vector configuration needed by the proposed 120-degree test?"
+          },
+          "Closure criterion": {
+            "line": 777,
+            "text": "Identify an actual growth-to-embedding map satisfying the standard assumptions in §4.4, or show which assumption fails. The Gram algebra is already stated; unequal lengths alone do not evade it."
+          },
+          "Dependencies": {
+            "line": 778,
+            "text": "§4.4; OPEN-OFN-3C; Genesis local-versus-embedding guard."
+          },
+          "Notify": {
+            "line": 779,
+            "text": "GEN, TRIAD, UVM; OPEN-OFN-3C."
+          },
+          "Next required artifact or decision": {
+            "line": 780,
+            "text": "A model-to-vector/metric identification and physical interpretation, not a new owner for Sylvester’s law."
+          }
+        },
+        "additional_source_loci": []
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 216,
+        "id": "RTG-OFN-OPEN-GRAM-CAP",
+        "old_text": "RTG-OFN-OPEN-GRAM-CAP | does a growth rule supply common-origin Euclidean 120° vectors?",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          216,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 138,
+          "text": "*OFN:gram MATH | N≥2 nonzero real vectors pairwise 120°: G₀=3/2·I−½·11ᵀ, spec {3/2 (N−1×), (3−N)/2}; PSD iff N≤3; rank 2 at N=3; G=DG₀D keeps signature (Sylvester) — unequal lengths do not escape | physical application HYP (OPEN-OFN-GRAM-CAP) @OFN§4.4",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 219,
+          "text": "RTG-OFN-OPEN-PRIMACY-3C | network size/connectivity/connection for physical geometry <RANK-TYPING, GRAM-CAP, REF-CLOSURE, HOLONOMY-RANK, FRUSTRATION; A1 link RF-O08-10/NUMGEN §6.8/RRF §§2.5,6; curvature-necessity → P3 | >D6 OPEN-PL-3, OPEN-L0L1-O6/O7",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-FRUSTRATION",
+      "ranges": [
+        [
+          785,
+          796
+        ]
+      ],
+      "home": 218,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "PARTIAL",
+      "action": "RETAIN_PARTIAL_DISTINCT_REMAINDER",
+      "scope": "Can specified birth/history/connection dynamics create nonintegrable loop data with a justified curvature interpretation?",
+      "repair": "Only PARTIAL module. Settled integrable pure node-difference null, node-only birth does not create independent connection data. Physical non-node-difference source and typed metric/curvature dictionary plus null controls remain; Q4 capacity, actual defect and curvature distinct. NG-7A/7B and GEN/UVM use conditional as stated; no flatness theorem for every extension.",
+      "findings": [
+        "A-OFN-21",
+        "A-OFN-25"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 785,
+        "decl_text": "**OPEN-OFN-FRUSTRATION — Source of nonintegrable relational content** [RID: RTG-OFN-OPEN-FRUSTRATION]",
+        "statement_ranges": [
+          [
+            785,
+            796
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 787,
+            "text": "PARTIAL | Layer: O1/O4→geometry"
+          },
+          "Question": {
+            "line": 788,
+            "text": "Can specified birth/history/connection dynamics create nonintegrable loop data with a justified curvature interpretation?"
+          },
+          "Closure criterion": {
+            "line": 789,
+            "text": "Retain the settled null result for pure node-difference data; supply a physical non-node-difference source and a typed geometry dictionary for the remaining target."
+          },
+          "Dependencies": {
+            "line": 790,
+            "text": "IMP-O08-04/16; NUMGEN NG-7A/NG-7B; GEN-OPEN-REGGE; GEN-OPEN-UV-LIFT and UVM construction only where identified."
+          },
+          "Notify": {
+            "line": 791,
+            "text": "GEN, UVM, NUMGEN; OPEN-OFN-3C."
+          },
+          "Next required artifact or decision": {
+            "line": 792,
+            "text": "A nonintegrable source model and null controls; general closure remains open."
+          }
+        },
+        "additional_source_loci": [
+          {
+            "line": 794,
+            "text": "Existing scoped result: source node-potential phase/advance differences are integrable; adding nodes with only node attributes does not itself add independent edge connection data. This is the source-model null case, not a claim that every possible discrete extension is flat. Its physical/general extension remains open."
+          },
+          {
+            "line": 796,
+            "text": "Reconciliation input: §5.5.2 Q4 requires the genuine-triad class to *permit* nonintegrable cycle content and treats the raw additive defect as a candidate observable only. Class C has defect capacity for κ ≠ 1 (§5.5.4). Capacity, a nonzero value and a curvature reading remain distinct; status remains PARTIAL."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 218,
+        "id": "RTG-OFN-OPEN-FRUSTRATION",
+        "old_text": "RTG-OFN-OPEN-FRUSTRATION PARTIAL | nonintegrable loop data with curvature reading; settled: pure node-difference data integrable, node-only attributes add no edge connection; Q4 permits capacity; class-C capacity κ≠1 <NG-7B, GEN-OPEN-REGGE, GEN-OPEN-UV-LIFT",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          218,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 217,
+          "text": "RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC | typed operator per branch <NUMGEN NG-7A/7B (h=Ca, CDᵀ=0, fundamental integral cycle basis over abelian groups; multi-channel rank field-typed); REQ-O08-07 fulfilled | ~ RRF-CYCLE-INV",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 219,
+          "text": "RTG-OFN-OPEN-PRIMACY-3C | network size/connectivity/connection for physical geometry <RANK-TYPING, GRAM-CAP, REF-CLOSURE, HOLONOMY-RANK, FRUSTRATION; A1 link RF-O08-10/NUMGEN §6.8/RRF §§2.5,6; curvature-necessity → P3 | >D6 OPEN-PL-3, OPEN-L0L1-O6/O7",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 220,
+          "text": "*OFN:continuous-closure OPEN (no own RID; registry home OPEN-OFN-FRUSTRATION and OPEN-OFN-HOLONOMY-RANK since v0.11) | broader physical closure / nonintegrable connection; continuous node-difference closure already used by TRIAD (RF-O08-02)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 221,
+          "text": "RTG-OPEN-REGGE-BRIDGE (P3) | stages: physical UV inputs with source/norm conventions → nondegenerate metric branch + network compatibility → typed RTG-to-Regge curvature dictionary → coupling with units/normalization/domain; κ_RTG=𝒢_e/J_e formal matching target only (HYP); OPEN M completion ≠ Regge closure; preparatory Regge work need not wait; GEN custody, UVM UV derivation, future Regge study needs charter | >D4b",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-REF-CLOSURE",
+      "ranges": [
+        [
+          801,
+          808
+        ]
+      ],
+      "home": 215,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_ACTIVE_MATH_RESULT_REFERENCE",
+      "scope": "Which reference operation, if any, is the physical (rotational) reference consumption of the §2.4 `[HYP]`?",
+      "repair": "Physical rotational reference reading/action in declared carrier and encoding, compared with one or none of exact abelian constructions. Keep mathematical result at L160, no physical closure by matching counts. Need carrier declaration for actual users; not an additional ALG node.",
+      "findings": [
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 801,
+        "decl_text": "**OPEN-OFN-REF-CLOSURE — Closure constraint versus reference consumption** [RID: RTG-OFN-OPEN-REF-CLOSURE]",
+        "statement_ranges": [
+          [
+            801,
+            808
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 803,
+            "text": "ACTIVE | Layer: O1"
+          },
+          "Question": {
+            "line": 804,
+            "text": "Which reference operation, if any, is the physical (rotational) reference consumption of the §2.4 `[HYP]`?"
+          },
+          "Closure criterion": {
+            "line": 805,
+            "text": "A stated physical reading of the reference, with its action (on nodes, on edges, or geometric) in a declared carrier and encoding, shown to coincide with one of the constructions compared in `RTG-OFN-ALG-REF-CLOSURE-COMPARISON`, or with none. The mathematical comparison is settled at the scope of that result; matching counts alone remain insufficient."
+          },
+          "Dependencies": {
+            "line": 806,
+            "text": "§2.4; `RTG-OFN-ALG-REF-CLOSURE-COMPARISON`; branch-local carrier and edge/mode conventions."
+          },
+          "Notify": {
+            "line": 807,
+            "text": "TRIAD, GEN; OPEN-OFN-3C."
+          },
+          "Next required artifact or decision": {
+            "line": 808,
+            "text": "A physical reading of the reference operation, and the carrier declaration of each branch that uses the counting argument."
+          }
+        },
+        "additional_source_loci": []
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 215,
+        "id": "RTG-OFN-OPEN-REF-CLOSURE",
+        "old_text": "RTG-OFN-OPEN-REF-CLOSURE (narrowed v0.12) | which reference operation, if any, is the physical (rotational) reference consumption of the §2.4 [HYP]; the mathematical comparison is settled at the scope of RTG-OFN-ALG-REF-CLOSURE-COMPARISON | closure: a stated physical reading with its action (on nodes, on edges, or geometric) in a declared carrier and encoding, shown to coincide with one of the compared constructions, or with none; matching counts alone insufficient | next: a physical reading of the reference operation and the carrier declaration of each branch that uses the counting argument",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          160,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          215,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 160,
+          "domain": "D1.L2",
+          "text": "RTG-OFN-ALG-REF-CLOSURE-COMPARISON RES(from ALG) (v0.12) | sc: abelian carrier group H; connected graph G for (i); cycle graph C_n with coherent orientation for (ii)–(iv); OFN custody | d:H^V→H^E, (ds)_ij=s_i−s_j; Q_node=H^V/H_diag; C₀⊆H^E closure sector (zero oriented sum around every cycle); Q_edge=H^E/H^E_diag · (i) d induces a canonical iso Q_node≅C₀ (isomorphic constructions, not the same operation) · (ii) forgetting one edge is a bijection C₀→H^{E∖{e₀}}, a lossless parametrization; on all of H^E it loses exactly the holonomy · (iii) κ_n:C₀↪H^E↠Q_edge has ker≅H[n], coker≅H/nH ⇒ iso iff multiplication by n is bijective on H; K₃: yes over ℝ^d, no over U(1) (globally 3-to-1, locally a diffeomorphism), ℤ_N with 3|N, ℤ; edge-dependent isomorphisms C₀≅Q_edge exist for every abelian H and are a different comparison · (iv) diagonal node action fixes every edge; diagonal edge action by c preserves C₀ iff nc=0; equal cardinalities do not decide (iii) | ¬ non-abelian carriers, cycles of different lengths/orientations for (iii)–(iv), geometric SO(d) reference, any physical reading of reference consumption (stays with the §2.4 [HYP] and RTG-OFN-OPEN-REF-CLOSURE) | >TRIAD-OPEN-T6R C1 (a carrier using \"three node-difference edges minus one closure relation\" declares its coefficient group; the Triadic planar carrier is real; D4a.L3) | cert ofn_ref_closure_check.py (R1–R5) | @OFN§2.4",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 160,
+          "text": "RTG-OFN-ALG-REF-CLOSURE-COMPARISON RES(from ALG) (v0.12) | sc: abelian carrier group H; connected graph G for (i); cycle graph C_n with coherent orientation for (ii)–(iv); OFN custody | d:H^V→H^E, (ds)_ij=s_i−s_j; Q_node=H^V/H_diag; C₀⊆H^E closure sector (zero oriented sum around every cycle); Q_edge=H^E/H^E_diag · (i) d induces a canonical iso Q_node≅C₀ (isomorphic constructions, not the same operation) · (ii) forgetting one edge is a bijection C₀→H^{E∖{e₀}}, a lossless parametrization; on all of H^E it loses exactly the holonomy · (iii) κ_n:C₀↪H^E↠Q_edge has ker≅H[n], coker≅H/nH ⇒ iso iff multiplication by n is bijective on H; K₃: yes over ℝ^d, no over U(1) (globally 3-to-1, locally a diffeomorphism), ℤ_N with 3|N, ℤ; edge-dependent isomorphisms C₀≅Q_edge exist for every abelian H and are a different comparison · (iv) diagonal node action fixes every edge; diagonal edge action by c preserves C₀ iff nc=0; equal cardinalities do not decide (iii) | ¬ non-abelian carriers, cycles of different lengths/orientations for (iii)–(iv), geometric SO(d) reference, any physical reading of reference consumption (stays with the §2.4 [HYP] and RTG-OFN-OPEN-REF-CLOSURE) | >TRIAD-OPEN-T6R C1 (a carrier using \"three node-difference edges minus one closure relation\" declares its coefficient group; the Triadic planar carrier is real; D4a.L3) | cert ofn_ref_closure_check.py (R1–R5) | @OFN§2.4",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 219,
+          "text": "RTG-OFN-OPEN-PRIMACY-3C | network size/connectivity/connection for physical geometry <RANK-TYPING, GRAM-CAP, REF-CLOSURE, HOLONOMY-RANK, FRUSTRATION; A1 link RF-O08-10/NUMGEN §6.8/RRF §§2.5,6; curvature-necessity → P3 | >D6 OPEN-PL-3, OPEN-L0L1-O6/O7",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC",
+      "ranges": [
+        [
+          813,
+          820
+        ]
+      ],
+      "home": 217,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_FRONTIER_RETYPE_DUPLICATE",
+      "scope": "Which typed operator separates integrable node data from actual cycle content in each intended branch?",
+      "repair": "One ACTIVE OFN home L217. Retype L536 as cross-reference preserving its unique zero-control text, not second node. Keep NUMGEN operator and finite zero-control L534/L1352 as distinct owner result/use; integral cycle extension distinct from field rank. Field/group, incidence/cycle operators, admissible transformations, scalar h or multi-channel rank, null tests, metric and physical-curvature criteria remain. REQ-O08-07 fulfilled only operator-source refresh, physical-source/non-Abelian/curvature questions OPEN.",
+      "findings": [
+        "A-OFN-03",
+        "A-OFN-21",
+        "A-OFN-24"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 813,
+        "decl_text": "**OPEN-OFN-HOLONOMY-RANK — Branch-valid holonomy-content diagnostic** [RID: RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC]",
+        "statement_ranges": [
+          [
+            813,
+            820
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 815,
+            "text": "ACTIVE | Layer: O1/O4/O5"
+          },
+          "Question": {
+            "line": 816,
+            "text": "Which typed operator separates integrable node data from actual cycle content in each intended branch?"
+          },
+          "Closure criterion": {
+            "line": 817,
+            "text": "Identify field/group, incidence/cycle operators, scalar h or multi-channel rank as appropriate, admissible transformations and null tests; separately specify metric and physical-curvature interpretation. Whole-target closure is not inferred from a supplied additive submodule."
+          },
+          "Dependencies": {
+            "line": 818,
+            "text": "inspected NUMGEN v1.21 §6.8 NG-7A / NG-7B; RF-O08-10 records the additive result and fundamental-integral-cycle extension. Ordinary multi-channel rank remains field-typed; the group extension supplies no physical-curvature dictionary."
+          },
+          "Notify": {
+            "line": 819,
+            "text": "NUMGEN, GEN, UVM; OPEN-OFN-3C."
+          },
+          "Next required artifact or decision": {
+            "line": 820,
+            "text": "The operator-source refresh is complete (REQ-O08-07 fulfilled); address the remaining physical-source, non-Abelian and curvature-identification questions. The whole foundational target remains ACTIVE."
+          }
+        },
+        "additional_source_loci": []
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 217,
+        "id": "RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC",
+        "old_text": "RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC | typed operator per branch <NUMGEN NG-7A/7B (h=Ca, CDᵀ=0, fundamental integral cycle basis over abelian groups; multi-channel rank field-typed); REQ-O08-07 fulfilled | ~ RRF-CYCLE-INV",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          217,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ],
+        [
+          534,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          536,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1352,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 534,
+          "domain": "D2.L2",
+          "text": "NUMGEN-OPEN-REC-HOL-OPERATOR RES[ALG] | sc: finite directed multigraph, field coefficients | CDᵀ=0 ⇒ CA=0 for A=DᵀX; im Dᵀ=ker(C·) (m−β=n−c) ⇒ h(a)=0⇔a=Dᵀx; H¹(G;F)≅F^β; invariances (reorientation, cycle reversal negates one component, h(a+Dᵀg)=h(a), C→MC); rank(Ca)∈{0,1}; d≥2 r_hol=rank(CA) GL(d)-invariant, ≤min(β,d), =0⇔A=DᵀX; flat (β>0, r_hol=0) vs full content via right inverse CR=I_β, ℚ witness A=Cᵀ ⇒ capacity ≠ content; TDR-G ℤ_N zero-control: integer cycle vectors annihilate node-difference ℤ_N data (rings N=6,8,12 + random), unit defect detected only with nonzero cycle projection (bridge/pendant defect invisible) | cert NG_NG7A_HOLONOMY_NULL_CERT_v1, ng7a_holonomy_null_cert_v1.py (12 families) | >RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC (operator half T1–T7) | @NUMGEN§6.8",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 536,
+          "domain": "D2.L2",
+          "text": "RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC (OFN-owned) | TDR-G phase sector node-difference-flat by construction ⇒ zero-control, not positive-source target | @OFN§4.4",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "NODE_HEAD_CANDIDATE"
+        },
+        {
+          "line": 1352,
+          "domain": "D5.L2",
+          "text": "NUMGEN-OPEN-REC-HOL-OPERATOR (TDR-G clause; full node in D2) RES[from: ALG] | TDR-G ℤ_N zero-control: integer cycle vectors annihilate node-difference ℤ_N data (rings N=6,8,12 + random graphs); unit defect detected only with nonzero cycle/cohomology projection (bridge/pendant defect invisible) ⇒ TDR-G phase sector node-difference-flat by construction = zero-control, not positive-source target | ≡ *TDRG:holonomy | >RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC @NUMGEN§6.8",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 534,
+          "text": "NUMGEN-OPEN-REC-HOL-OPERATOR RES[ALG] | sc: finite directed multigraph, field coefficients | CDᵀ=0 ⇒ CA=0 for A=DᵀX; im Dᵀ=ker(C·) (m−β=n−c) ⇒ h(a)=0⇔a=Dᵀx; H¹(G;F)≅F^β; invariances (reorientation, cycle reversal negates one component, h(a+Dᵀg)=h(a), C→MC); rank(Ca)∈{0,1}; d≥2 r_hol=rank(CA) GL(d)-invariant, ≤min(β,d), =0⇔A=DᵀX; flat (β>0, r_hol=0) vs full content via right inverse CR=I_β, ℚ witness A=Cᵀ ⇒ capacity ≠ content; TDR-G ℤ_N zero-control: integer cycle vectors annihilate node-difference ℤ_N data (rings N=6,8,12 + random), unit defect detected only with nonzero cycle projection (bridge/pendant defect invisible) | cert NG_NG7A_HOLONOMY_NULL_CERT_v1, ng7a_holonomy_null_cert_v1.py (12 families) | >RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC (operator half T1–T7) | @NUMGEN§6.8",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 536,
+          "text": "RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC (OFN-owned) | TDR-G phase sector node-difference-flat by construction ⇒ zero-control, not positive-source target | @OFN§4.4",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1352,
+          "text": "NUMGEN-OPEN-REC-HOL-OPERATOR (TDR-G clause; full node in D2) RES[from: ALG] | TDR-G ℤ_N zero-control: integer cycle vectors annihilate node-difference ℤ_N data (rings N=6,8,12 + random graphs); unit defect detected only with nonzero cycle/cohomology projection (bridge/pendant defect invisible) ⇒ TDR-G phase sector node-difference-flat by construction = zero-control, not positive-source target | ≡ *TDRG:holonomy | >RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC @NUMGEN§6.8",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 220,
+          "text": "*OFN:continuous-closure OPEN (no own RID; registry home OPEN-OFN-FRUSTRATION and OPEN-OFN-HOLONOMY-RANK since v0.11) | broader physical closure / nonintegrable connection; continuous node-difference closure already used by TRIAD (RF-O08-02)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-EVENT",
+      "ranges": [
+        [
+          825,
+          834
+        ]
+      ],
+      "home": 208,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_ACTIVE_SCOPE",
+      "scope": "Which internally defined change is a physical interaction, beyond an arbitrary update or changing comparator?",
+      "repair": "Event predicate/response, accessible state, observables/accounting and stated equivalence for class change. RECOG event-rule related, not same module. Independent retention vs other consequence question unresolved; B/7-gap, fold and R9 distinct; no-token-write-through scoped to single dyad, no enlarged carrier/birth exclusion. Required for event-based route only, not all P0. Network attachment and comparable cohomology source tasks.",
+      "findings": [
+        "A-OFN-12",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 825,
+        "decl_text": "**OPEN-OFN-4 — Formalization of interaction-as-event** [RID: RTG-OFN-OPEN-EVENT]",
+        "statement_ranges": [
+          [
+            825,
+            834
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 827,
+            "text": "ACTIVE | Layer: O2"
+          },
+          "Question": {
+            "line": 828,
+            "text": "Which internally defined change is a physical interaction, beyond an arbitrary update or changing comparator?"
+          },
+          "Closure criterion": {
+            "line": 829,
+            "text": "Specify event predicate/response, accessible state, information/accounting and observables; distinguish comparison, return defect and retained memory. A class-change proposal must name the equivalence relation."
+          },
+          "Dependencies": {
+            "line": 830,
+            "text": "§3; RECOG-OPEN-EVENT-RULE as related but distinct work. Required for an event-based generator route, not automatically all P0 routes."
+          },
+          "Notify": {
+            "line": 831,
+            "text": "DYAD, TDRG, RECOG, NUMGEN; Programme P0."
+          },
+          "Next required artifact or decision": {
+            "line": 832,
+            "text": "A formal event/accounting criterion and admissibility tests."
+          }
+        },
+        "additional_source_loci": [
+          {
+            "line": 834,
+            "text": "Current evidence/question: RECOG's B/7-gap token, primitive-map fold, and exact-map R9 retained memory have different registered scopes (RF-O09-02). Does independent retention have to accompany a physical interaction, or can another explicitly justified transition consequence suffice? This is a question, not a new event criterion or a decision to adopt RECOG's candidate schema. Its registered single-dyad no-token-write-through result does not exclude enlarged carriers or specify a birth law. Network attachment and comparable pre/post-event cohomology remain source tasks/questions, not an added OFN state-contract field (RF-O09-03/04)."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 208,
+        "id": "RTG-OFN-OPEN-EVENT",
+        "old_text": "RTG-OFN-OPEN-EVENT (4) | event predicate/response/accounting <RECOG-OPEN-EVENT-RULE (distinct); RF-O09-02 inventory (R9 memory, B/7-gap token R_log, fold, threshold); must independent retention accompany a physical interaction? | >D6 Legacy O2 recognition",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          208,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ],
+        [
+          1499,
+          "D6.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1511,
+          "D6.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1499,
+          "domain": "D6.L2",
+          "text": "*LEG:O-recognition ONTO | ℛ_AB \"A detects B as different\" (event hypothesis); candidate score ℛ_ij=Δω_ij or Ω_ij=φ̇_i−φ̇_j (score ≠ event) | ⊥ PL-KERNEL ℛ | → RTG-OFN-OPEN-EVENT @LEGACY",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1511,
+          "domain": "D6.L3",
+          "text": " ontology OPEN-L0L1-O1 carrier · O2 recognition (→ RTG-OFN-OPEN-EVENT) · O3 emergent child · O4 feedback · O5 K, dt, γ status · O6 triad closure (→ RTG-OFN-OPEN-PRIMACY-3C, P2A/P2B) · O7 tetrahedral selection (≡ OPEN-PL-3; → PRIMACY-3C)",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1499,
+          "text": "*LEG:O-recognition ONTO | ℛ_AB \"A detects B as different\" (event hypothesis); candidate score ℛ_ij=Δω_ij or Ω_ij=φ̇_i−φ̇_j (score ≠ event) | ⊥ PL-KERNEL ℛ | → RTG-OFN-OPEN-EVENT @LEGACY",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1511,
+          "text": " ontology OPEN-L0L1-O1 carrier · O2 recognition (→ RTG-OFN-OPEN-EVENT) · O3 emergent child · O4 feedback · O5 K, dt, γ status · O6 triad closure (→ RTG-OFN-OPEN-PRIMACY-3C, P2A/P2B) · O7 tetrahedral selection (≡ OPEN-PL-3; → PRIMACY-3C)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-ANTIPODAL",
+      "ranges": [
+        [
+          840,
+          847
+        ]
+      ],
+      "home": 203,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_ADD_CRITERION",
+      "scope": "Why should opposition in a specified comparator trigger interaction?",
+      "repair": "Physical bit/comparator, gauge, observables and continuation class. For antipodal-only trigger prove obstruction at N/2 and regular passage at 0, distinguish relabel from information loss. OPA/IQP-E/null-ledger where used; free continuation refutes bare-kinematic entailment only, not undefined physical OPA.",
+      "findings": [
+        "A-OFN-20",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 840,
+        "decl_text": "**OPEN-OFN-5 — Antipodal/opposition principle** [RID: RTG-OFN-OPEN-ANTIPODAL]",
+        "statement_ranges": [
+          [
+            840,
+            847
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 842,
+            "text": "ACTIVE | Layer: O2"
+          },
+          "Question": {
+            "line": 843,
+            "text": "Why should opposition in a specified comparator trigger interaction?"
+          },
+          "Closure criterion": {
+            "line": 844,
+            "text": "Define the physical bit/comparator, gauge, observables and continuation class. For an antipodal-only trigger, prove an obstruction at N/2 and explain regular coincidence passage at 0; distinguish bit relabeling from loss of physical information."
+          },
+          "Dependencies": {
+            "line": 845,
+            "text": "OPA, IQP-E and null-ledger reading where used; TDRG-OPEN-INTERACTION-ONSET."
+          },
+          "Notify": {
+            "line": 846,
+            "text": "TDRG, RECOG; OPEN-OFN-5A."
+          },
+          "Next required artifact or decision": {
+            "line": 847,
+            "text": "New same-premise selection/obstruction argument; free continuation in §4.5 disproves derivation from bare kinematics alone."
+          }
+        },
+        "additional_source_loci": []
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 203,
+        "id": "RTG-OFN-OPEN-ANTIPODAL",
+        "old_text": "  ← RTG-OFN-OPEN-ANTIPODAL (5) why opposition triggers interaction <OPA, IQP-E; FREE-ANTIPODAL-CONTINUATION excludes bare-kinematics derivation",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          203,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 150,
+          "text": "RTG-OFN-ALG-FREE-ANTIPODAL-CONTINUATION RES(from ALG) | even N≥4: free F and F⁻¹ defined at Δ=N/2: (N/2−1,1)→(N/2,1)→(N/2+1,1); bijection, gauge-respecting ⇒ kinematic premises alone do not force antipodal interaction | ¬ refutes an undefined OPA | >OPEN-OFN-5, OPA @OFN§4.5",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 202,
+          "text": "  ← RTG-OFN-OPEN-OPA which oriented variable is physical/conserved/observable/gauge; inputs IMP-O09-03 family conjugacy, Q5, DYAD Lemma F/F3 (removes flat ambiguity among smooth commuting realizations; a real C^∞ realization exists, IMP-O10-06/07, analytic open; identifying any realization with pole exchange needs a separate ontological and representation contract), RRF OPEN-A S_h; passive/distinct-role dichotomy exhaustive only for isolated dyad; REQ-O08-01 (no completed June-19 construction found) ≡~ RRF OPEN-A",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 206,
+          "text": "  ← RTG-OFN-OPEN-IQP one-decision rule ⇒ binary fracture / discreteness / minimal swap?; null-ledger exact vs statistical <A8, 4, 5, OPA, FSP",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-BANDWIDTH",
+      "ranges": [
+        [
+          852,
+          859
+        ]
+      ],
+      "home": 204,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_ACTIVE_SCOPE",
+      "scope": "Why the chosen N, k, token alphabet and narrow-band regime?",
+      "repair": "Joint N,k,token alphabet and narrow-band selection or explicit model postulates; distinguish exact antipode, graph half-width, retrigger, growth cap and physical interpretation. Retain TDRG policy/orientation/SG-14 input and route-specific FSP/SECTOR. No second OPEN from §7.3.",
+      "findings": [
+        "A-OFN-07",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 852,
+        "decl_text": "**OPEN-OFN-5A — Joint cyclic size, band and token alphabet** [RID: RTG-OFN-OPEN-BANDWIDTH]",
+        "statement_ranges": [
+          [
+            852,
+            859
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 854,
+            "text": "ACTIVE | Layer: O2→O3"
+          },
+          "Question": {
+            "line": 855,
+            "text": "Why the chosen N, k, token alphabet and narrow-band regime?"
+          },
+          "Closure criterion": {
+            "line": 856,
+            "text": "Derive a joint selection rule or record each as an explicit model postulate; distinguish exact antipode, graph half-width, retrigger condition, growth cap and physical interpretation."
+          },
+          "Dependencies": {
+            "line": 857,
+            "text": "TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG; OPEN-OFN-5/FSP/SECTOR; TDRG rule/policy owner (`TDRG-DEF-ORIENT`, SG-14)."
+          },
+          "Notify": {
+            "line": 858,
+            "text": "TDRG; any future physical cross-branch comparison."
+          },
+          "Next required artifact or decision": {
+            "line": 859,
+            "text": "A branch-specific parameter-selection proposal and domain."
+          }
+        },
+        "additional_source_loci": []
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 204,
+        "id": "RTG-OFN-OPEN-BANDWIDTH",
+        "old_text": "  ← RTG-OFN-OPEN-BANDWIDTH (5A) joint (N,k,Σ_δ) + narrow-band regime <TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG, FSP, SECTOR",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          204,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 203,
+          "text": "  ← RTG-OFN-OPEN-ANTIPODAL (5) why opposition triggers interaction <OPA, IQP-E; FREE-ANTIPODAL-CONTINUATION excludes bare-kinematics derivation",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 205,
+          "text": "  ← RTG-OFN-OPEN-SECTOR free cosets missing the band; many-node reassignment <TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-SPECCONS, TDRG OPEN-SPECCONS-STAR",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 207,
+          "text": "  ← RTG-OFN-OPEN-FSP pointwise FSP from physics? FSP-U scope? (same-sector incompatibility with contraction orbits recorded)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-SIXSTEP",
+      "ranges": [
+        [
+          864,
+          871
+        ]
+      ],
+      "home": 199,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_ACTIVE_SCOPE",
+      "scope": "What selects order six rather than another explicitly defined model family member?",
+      "repair": "Order-six selection with explicit alternative family, scope and uniqueness/equivalence; half-angle coincidence and existing six-step behavior insufficient. Retain actual IMP-O08-13 and DYAD/RECOG references; no T^6=id or all-model resonance theorem.",
+      "findings": [
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 864,
+        "decl_text": "**OPEN-OFN-6 — Six-step resonance selection** [RID: RTG-OFN-OPEN-SIXSTEP]",
+        "statement_ranges": [
+          [
+            864,
+            871
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 866,
+            "text": "ACTIVE | Layer: O3"
+          },
+          "Question": {
+            "line": 867,
+            "text": "What selects order six rather than another explicitly defined model family member?"
+          },
+          "Closure criterion": {
+            "line": 868,
+            "text": "A principle producing the claimed resonance/class with scope and uniqueness; a half-angle coincidence or existing six-step behavior is not enough."
+          },
+          "Dependencies": {
+            "line": 869,
+            "text": "IMP-O08-13; DYAD p-family / RECOG all-p reference RF-O08-05; Programme P0."
+          },
+          "Notify": {
+            "line": 870,
+            "text": "DYAD, RECOG, GEN; Programme P0."
+          },
+          "Next required artifact or decision": {
+            "line": 871,
+            "text": "A selection argument with alternatives and admissible equivalences."
+          }
+        },
+        "additional_source_loci": []
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 199,
+        "id": "RTG-OFN-OPEN-SIXSTEP",
+        "old_text": "  ← RTG-OFN-OPEN-SIXSTEP (6) why order six <IMP-O08-13, DYAD p-family / RECOG all-p (RF-O08-05)",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          199,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 196,
+          "text": "RTG-OPEN-GENERATOR-SELECTION (P0) | what selects T rather than adopting it as effective model; routes: relational variational/selection principle · effective limit of specified discrete dynamics (needs P1) · universality for defined generator class + geometric observables; effective-model retention = separate bookkeeping disposition | consumers continuous studies, NUMGEN continuous | next: route criteria at OFN/DYAD updates @PROG§5",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-TIME-INDEX",
+      "ranges": [
+        [
+          876,
+          893
+        ]
+      ],
+      "home": 209,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_ADD_CRITERION",
+      "scope": "How can relational events/history/observables support order and physical duration without an external clock?",
+      "repair": "Specify observable/event type, order, comparison, calibration and history; exact representation vs asymptotic index vs unique clock distinct. Preserve local lifted primitive contraction bound and sufficient six-phase tube; exclude fixed point. NUMGEN v1.21 L-BACKBONE asymptotic at its own tube; no tube inclusion, proof transfer, normalized q equivalence or duration from inverse Q. Need physical clock/duration construction.",
+      "findings": [
+        "A-OFN-11",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 876,
+        "decl_text": "**OPEN-OFN-7 — Formal update order versus physical time** [RID: RTG-OFN-OPEN-TIME-INDEX]",
+        "statement_ranges": [
+          [
+            876,
+            893
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 878,
+            "text": "ACTIVE | Layer: O0→O4"
+          },
+          "Question": {
+            "line": 879,
+            "text": "How can relational events/history/observables support order and physical duration without an external clock?"
+          },
+          "Closure criterion": {
+            "line": 880,
+            "text": "Specify observables, event type, order, comparison protocol, calibration and history dependence; distinguish exact representation from asymptotic index recovery and uniqueness claims."
+          },
+          "Dependencies": {
+            "line": 881,
+            "text": "§1.2; IMP-O08-20 primitive contraction; NUMGEN local history/order/slip modules and `NUMGEN-RESULT-N5AS1-L-BACKBONE` (`numgen-v1.21` §6.6); RECOG event rule."
+          },
+          "Notify": {
+            "line": 882,
+            "text": "NUMGEN, RECOG, DYAD, TDRG; foundational users."
+          },
+          "Next required artifact or decision": {
+            "line": 883,
+            "text": "A physical clock/duration construction; no unique clock selected by inverse Q alone."
+          }
+        },
+        "additional_source_loci": [
+          {
+            "line": 885,
+            "text": "`[THM]` [import: RTG_DYADIC_OSCILLATOR_DSN_v6.4.24 §6.14 | DYAD-THM-PRIM-CTR] [scope: selected primitive $T$; local real/lifted chart] For the owner's primitive $Q$,"
+          },
+          {
+            "line": 886,
+            "text": "$$0<Q-\\frac32Q^2\\le Q(T^6x)\\le Q-\\frac12Q^2<Q,\\qquad0<Q\\le\\frac1{400}.$$"
+          },
+          {
+            "line": 887,
+            "text": "The owner supplies the forward-invariant six-phase tube from $U=\\{0<Q\\le1/625\\}$, $U_T=\\bigcup_{j=0}^{5}T^j(U)$. For its six-step primitive-orbit sequence $Q_m=Q(T^{6m}x)$,"
+          },
+          {
+            "line": 888,
+            "text": "$$Q_m\\le\\frac{Q_0}{1+\\frac12Q_0m}.$$"
+          },
+          {
+            "line": 889,
+            "text": "Depends on: the owner's primitive observable, sufficient domain and explicit contraction/tube theorem; strictness excludes the fixed point. The radius is sufficient, not optimal. This is not the normalized sequence $q=|z|^2$, an exact clock or a duration calibration. See IMP-O08-20."
+          },
+          {
+            "line": 891,
+            "text": "`[COR]` The v0.8 ambiguous Dyadic backbone import is replaced here by an identified contraction bound, not silently re-pinned or relabelled. NUMGEN v1.21 §6.6 supplies the separate L-BACKBONE asymptotic as `NUMGEN-RESULT-N5AS1-L-BACKBONE` (`[RESULT]` `[from: ALG]`), with $q_m:=Q_{\\rm true}(T^{6m}x)$ typed by the owner as the block-sampled primitive observable on NUMGEN's declared tube (RF-O08-09; REQ-O09-03 fulfilled). No inclusion of NUMGEN's tube in an explicit DYAD or RECOG domain is inferred. No asymptotic proof is transferred to Dyadic. See OFN09-C01."
+          },
+          {
+            "line": 893,
+            "text": "`[INTERP]` Local decay, scoped reachability order, signed-history comparison and the distinct threshold/physical-slip limits provide possible relational timing inputs. Their applicability and calibration remain separate from those mathematical constructions. The FSP-U same-sector compatibility question is recorded under OPEN-FSP, without selecting a physical interpretation."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 209,
+        "id": "RTG-OFN-OPEN-TIME-INDEX",
+        "old_text": "RTG-OFN-OPEN-TIME-INDEX (7) | relational order + duration without external clock <DYAD-THM-PRIM-CTR (IMP-O08-20), NUMGEN history/order/slip, NUMGEN-RESULT-N5AS1-L-BACKBONE, RECOG event rule",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          209,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 128,
+          "text": "RTG-OFN-DEF-BACKGROUND-TIME DEF | no pre-given physical time, distance, metric; charts/cyclic order/graph distance/update indices allowed as mathematics; physical-time reading needs construction @OFN§1.2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 208,
+          "text": "RTG-OFN-OPEN-EVENT (4) | event predicate/response/accounting <RECOG-OPEN-EVENT-RULE (distinct); RF-O09-02 inventory (R9 memory, B/7-gap token R_log, fold, threshold); must independent retention accompany a physical interaction? | >D6 Legacy O2 recognition",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-IQP",
+      "ranges": [
+        [
+          898,
+          905
+        ]
+      ],
+      "home": 206,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_ACTIVE_SCOPE",
+      "scope": "Can a precisely defined one-decision event rule derive binary fracture, discrete state support or minimal swap?",
+      "repair": "Define event decision/information and stored-token accounting; distinguish logical implications from physical adoption and exact/statistical conservation. A8, event/antipodal/OPA/FSP and specific laws only as invoked. No theorem-dependence as selection or universal bit rule.",
+      "findings": [
+        "A-OFN-08",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 898,
+        "decl_text": "**OPEN-OFN-IQP — Information quantization and conservation reading** [RID: RTG-OFN-OPEN-IQP]",
+        "statement_ranges": [
+          [
+            898,
+            905
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 900,
+            "text": "ACTIVE | Layer: O0→O3"
+          },
+          "Question": {
+            "line": 901,
+            "text": "Can a precisely defined one-decision event rule derive binary fracture, discrete state support or minimal swap?"
+          },
+          "Closure criterion": {
+            "line": 902,
+            "text": "Define decision/information and stored-memory accounting; separate logical implications from physical adoption. Audit exact-versus-statistical conservation without mistaking theorem dependence for selection."
+          },
+          "Dependencies": {
+            "line": 903,
+            "text": "A8; OPEN-OFN-4/5/OPA/FSP; specific technical laws when used."
+          },
+          "Notify": {
+            "line": 904,
+            "text": "TDRG, NUMGEN; foundational users."
+          },
+          "Next required artifact or decision": {
+            "line": 905,
+            "text": "Information functional/state/action definitions and named conditional proofs."
+          }
+        },
+        "additional_source_loci": []
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 206,
+        "id": "RTG-OFN-OPEN-IQP",
+        "old_text": "  ← RTG-OFN-OPEN-IQP one-decision rule ⇒ binary fracture / discreteness / minimal swap?; null-ledger exact vs statistical <A8, 4, 5, OPA, FSP",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          206,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 133,
+          "text": "RTG-OFN-DEF-INERTIA-A8 DEF | discrete free dyad F(Δ,d)=(Δ+d,d); phase moves every step, stored advance changes only at events; branch-local working postulate @OFN§4.5",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 208,
+          "text": "RTG-OFN-OPEN-EVENT (4) | event predicate/response/accounting <RECOG-OPEN-EVENT-RULE (distinct); RF-O09-02 inventory (R9 memory, B/7-gap token R_log, fold, threshold); must independent retention accompany a physical interaction? | >D6 Legacy O2 recognition",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-OPA",
+      "ranges": [
+        [
+          910,
+          925
+        ]
+      ],
+      "home": 202,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_RETYPE_RELATED_INTERFACE",
+      "scope": "Which oriented variable is physical, conserved, observable or gauge in each branch?",
+      "repair": "Physical orientation variable, permitted dynamics, physicality/conservation/trigger distinction; coincidence/opposition shortest-arc, independence only same-premise. RRF OPEN-A related not identical; correct ≡~ in L202/L222 consistent B9.4. Shear sign-conjugacy is family action, not fixed-T symmetry, S_h distinct; isolated passive-vs-role dichotomy not composed result. UVM link HYP; Q5 transformed data, smooth existence not physical exchange. Finding A analogous reference only, no cross-branch bridge. REQ-O08-01 historical construction unverified, new definition/proof task.",
+      "findings": [
+        "A-OFN-20",
+        "A-OFN-22",
+        "A-OFN-26"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 910,
+        "decl_text": "**OPEN-OFN-OPA — Orientation physicality** [RID: RTG-OFN-OPEN-OPA]",
+        "statement_ranges": [
+          [
+            910,
+            925
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 912,
+            "text": "ACTIVE | Layer: O2→O3"
+          },
+          "Question": {
+            "line": 913,
+            "text": "Which oriented variable is physical, conserved, observable or gauge in each branch?"
+          },
+          "Closure criterion": {
+            "line": 914,
+            "text": "Define the physical orientation variable and allowed dynamics. Separate physicality, conservation and trigger selection. Address both coincidence and opposition for a shortest-arc bit; prove genuine independence only against a fully stated common premise set."
+          },
+          "Dependencies": {
+            "line": 915,
+            "text": "§4.5; RECOG parity/swap interface; UVM-OPEN-OPA-LINK is a hypothesis, not a premise resolving OPA."
+          },
+          "Notify": {
+            "line": 916,
+            "text": "TDRG, RECOG, UVM; OPEN-OFN-5."
+          },
+          "Next required artifact or decision": {
+            "line": 917,
+            "text": "REQ-O08-01: new definition/proof task; reviewer found no completed historical construction. A recovered transcript may clarify provenance but is not assumed to contain a certificate."
+          }
+        },
+        "additional_source_loci": [
+          {
+            "line": 919,
+            "text": "Additional source dependency: `RECOG-ALG-SHEAR-ORIENTATION-CONJUGACY` (IMP-O09-03) proves sign-conjugacy of the specified family, not symmetry of fixed $T_1$. The next physical decision is whether that action passively transforms state and role/parameter description together or exchanges distinct oriented roles. RRF OPEN-A's nonlinear $S_h$ is a different candidate action. None resolves the separate orientation-conservation or antipodal-trigger questions, and none changes the OFN definition of global-phase gauge."
+          },
+          {
+            "line": 921,
+            "text": "This passive-relabeling/distinct-role dichotomy is exhaustive only for the isolated-dyad question in the registered family; G1-P1's composition question remains routed to RRF and OFN/OPEN-P0, so passive dyad relabeling does not close orientation for a composed system."
+          },
+          {
+            "line": 923,
+            "text": "Reconciliation input: Q5 (§5.5.2) requires complete-state relabeling covariance in the genuine-triad class and does not require active dynamical reversal on a fixed raw-edge model. Whether physical pole-role exchange is the same operation as bookkeeping relabeling stays here. For class C, radial contraction removes flat ambiguity among admissible smooth commuting realizations (DYAD Lemma F / F3, IMP-O10-04); a real $C^\\infty$ realization exists (IMP-O10-06/07), analytic existence remains open, and identifying any realization with pole exchange needs a separate ontological and representation contract (this OPEN; RRF OPEN-A). Status unchanged."
+          },
+          {
+            "line": 925,
+            "text": "As an OPEN-question cross-reference only, Finding A (§4.1; `RTG-OFN-ALG-STAR-TOKEN-SHIFT`) has the analogous distinction between transporting a rule family and preserving a fixed adopted member, with the token-origin convention fixed modulo $N/2$ (residual $2c=0$); its discrete statement and the continuous $k\\leftrightarrow-k$ conjugacy remain separately scoped and owned, and no physical discrete–continuous bridge is asserted."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 202,
+        "id": "RTG-OFN-OPEN-OPA",
+        "old_text": "  ← RTG-OFN-OPEN-OPA which oriented variable is physical/conserved/observable/gauge; inputs IMP-O09-03 family conjugacy, Q5, DYAD Lemma F/F3 (removes flat ambiguity among smooth commuting realizations; a real C^∞ realization exists, IMP-O10-06/07, analytic open; identifying any realization with pole exchange needs a separate ontological and representation contract), RRF OPEN-A S_h; passive/distinct-role dichotomy exhaustive only for isolated dyad; REQ-O08-01 (no completed June-19 construction found) ≡~ RRF OPEN-A",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          202,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 149,
+          "text": "RTG-OFN-ALG-STAR-TOKEN-SHIFT RES(from ALG) | B_c:δ_i↦δ_i+c; swap/path commute with B_c; star gives d′_AE=−2δ_A ⇒ d′_AE(B_cX)−d′_AE(X)=−2c ⇒ equivariance iff 2c=0 (c∈{0,N/2}, even N); free-history boost (θ_i(n)+nc, δ_i+c) survives permutation stages, star only for residual subgroup | if: fixed covariantly selected component | ¬ unique rest frame, ¬ removes phase gauge | statement accepted by TDR-G and used in SG-14 (tdrg-v2.12.14 §7); custody transfer XFER-O08-01 open, a separate decision of both owners (TDR-G §7), the RID stays OFN's; >NUMGEN RF-06 @OFN§4.1",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 178,
+          "text": "*RRF:swap-identity DEF | −I_NF, S_h, S_lift = one representation-level involution carried along T-h, T-L; involutivity exact; dynamical commutation degree 6 (f̂₆) or formal (f̂_form); OPEN-A proper = (1) is it the physical pole relabelling? (2) is ζ↦ζ⁻¹ the same physical operation? @RRF§4.2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 222,
+          "text": "RRF frontier | OPEN-A physical pole relabelling (≡~ OFN OPA) · OPEN-B genesis identification primitive (node identity vs pole-role identity) → OPEN-E1 canonical network state variables → OPEN-E2 joint constrained normal form of coupled triad (single-dyad h is not E2) · T-net bridge RRF-DYAD-W→RRF-NET-W-RAW · multiplicative network realization (prerequisite for H_×) · interspace token extension j^± · canonicity of S_h under other normalizer conventions/all orders · χ_m for m≥2 · TDR-G discrete profile (after OPEN-B decides σ_e) · effective-geometry profile · Genesis inheritance fields (GIIL) · RER Stage-2 global certificate (pending, uninspected)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-FSP",
+      "ranges": [
+        [
+          931,
+          942
+        ]
+      ],
+      "home": 207,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_ACTIVE_SCOPE",
+      "scope": "Does pointwise FSP follow from a physical principle, and should the stronger scoped FSP-U be adopted?",
+      "repair": "Pointwise versus uniform faithful coding, fixed alphabet/bound, physical distinguishability and stated sector; assess HYP FSP-U. No finite global cap or N/token cardinality without encoding map. Finite-state strict decrease incompatibility only same invariant faithfully encoded sector; no choice of ontology or continuum. IQP-E candidate route, not established implication.",
+      "findings": [
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 931,
+        "decl_text": "**OPEN-OFN-FSP — Finite specifiability versus uniform physical capacity** [RID: RTG-OFN-OPEN-FSP]",
+        "statement_ranges": [
+          [
+            931,
+            942
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 933,
+            "text": "ACTIVE | Layer: O0→O3"
+          },
+          "Question": {
+            "line": 934,
+            "text": "Does pointwise FSP follow from a physical principle, and should the stronger scoped FSP-U be adopted?"
+          },
+          "Closure criterion": {
+            "line": 935,
+            "text": "Assess RTG-OFN-HYP-FSP-U with its fixed finite coding and uniform bound; justify the scope and distinguishability. Show any inference to N/token cardinalities through that domain. Separate subsystem capacity from unbounded network growth and effective continuous charts."
+          },
+          "Dependencies": {
+            "line": 936,
+            "text": "§4.5 FSP and proposed FSP-U; IQP-E is a candidate route, not an established implication."
+          },
+          "Notify": {
+            "line": 937,
+            "text": "TDRG, NUMGEN; foundational users."
+          },
+          "Next required artifact or decision": {
+            "line": 938,
+            "text": "Physical capacity principle or explicit FSP-U postulate decision, plus encoding/realizability map."
+          }
+        },
+        "additional_source_loci": [
+          {
+            "line": 940,
+            "text": "`[MATH]` [scope: standard mathematical input; same-sector compatibility only] A finite state set $\\mathcal S$ cannot contain an indefinitely continued sequence $x_m\\in\\mathcal S$ with a fixed state function $Q$ satisfying $Q(x_{m+1})<Q(x_m)$ for every $m$. Proof: repetition of a state would repeat $Q$, while strict decrease forbids repetition; a finite set cannot supply infinitely many distinct states."
+          },
+          {
+            "line": 942,
+            "text": "Compatibility question within the existing closure criterion: if FSP-U and an injective contraction-orbit interpretation are proposed for exactly the same invariant physical sector, which identification or domain premise is qualified? IMP-O08-20 and the scoped Number Genesis history results supply the effective-model side. FSP-U's statement and HYP status are unchanged; this note selects neither a finite-state ontology nor a physical continuum and imposes no cap on a different growing-network domain."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 207,
+        "id": "RTG-OFN-OPEN-FSP",
+        "old_text": "  ← RTG-OFN-OPEN-FSP pointwise FSP from physics? FSP-U scope? (same-sector incompatibility with contraction orbits recorded)",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          207,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 134,
+          "text": "RTG-OFN-HYP-FSP-U HYP | fixed alphabet 𝒜 (b≥2), state-independent L_max, faithful enc:𝒮_phys↪⋃_{ℓ≤L_max}𝒜^ℓ on a specified sector ⇒ |𝒮_phys|≤(b^{L_max+1}−1)/(b−1) | ¬ finite N/token alphabet without faithful representation; ¬ imposed on exact real charts; scope OPEN | <OPEN-OFN-FSP @OFN§4.5",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 209,
+          "text": "RTG-OFN-OPEN-TIME-INDEX (7) | relational order + duration without external clock <DYAD-THM-PRIM-CTR (IMP-O08-20), NUMGEN history/order/slip, NUMGEN-RESULT-N5AS1-L-BACKBONE, RECOG event rule",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-SECTOR",
+      "ranges": [
+        [
+          948,
+          955
+        ]
+      ],
+      "home": 205,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_ACTIVE_SCOPE",
+      "scope": "What physical interpretation or selection applies to free-dyad cosets that miss the chosen band, and how do interactions alter pairwise accessibility?",
+      "repair": "Free coset missing band distinct from many-node reassignment/birth; IC-selection or dark-sector hypothesis must be specified/tested. Keep TDRG reachability and 3-node no-birth spectrum inputs with owner OPEN-SPECCONS-STAR. No forced exhaustive trichotomy.",
+      "findings": [
+        "A-OFN-07",
+        "A-OFN-21"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 948,
+        "decl_text": "**OPEN-OFN-SECTOR — Noninteracting free sectors and many-node reassignment** [RID: RTG-OFN-OPEN-SECTOR]",
+        "statement_ranges": [
+          [
+            948,
+            955
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 950,
+            "text": "ACTIVE | Layer: O2→O4"
+          },
+          "Question": {
+            "line": 951,
+            "text": "What physical interpretation or selection applies to free-dyad cosets that miss the chosen band, and how do interactions alter pairwise accessibility?"
+          },
+          "Closure criterion": {
+            "line": 952,
+            "text": "Keep isolated free superselection separate from multi-node events and birth. Specify any IC-selection, dark-sector or sector-mixing hypothesis and test it in its declared model."
+          },
+          "Dependencies": {
+            "line": 953,
+            "text": "TDRG-ALG-LEM-REACH; TDRG-ALG-LEM-SPECCONS at three-node no-birth scope; OPEN-SPECCONS-STAR remains with TDRG."
+          },
+          "Notify": {
+            "line": 954,
+            "text": "TDRG, NUMGEN; OPEN-OFN-5A."
+          },
+          "Next required artifact or decision": {
+            "line": 955,
+            "text": "A sector interpretation and many-node invariant/transition analysis, not a forced exhaustive trichotomy."
+          }
+        },
+        "additional_source_loci": []
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 205,
+        "id": "RTG-OFN-OPEN-SECTOR",
+        "old_text": "  ← RTG-OFN-OPEN-SECTOR free cosets missing the band; many-node reassignment <TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-SPECCONS, TDRG OPEN-SPECCONS-STAR",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          205,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 204,
+          "text": "  ← RTG-OFN-OPEN-BANDWIDTH (5A) joint (N,k,Σ_δ) + narrow-band regime <TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG, FSP, SECTOR",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "OFN",
+      "id": "RTG-OFN-OPEN-TRIAD-CLASS",
+      "ranges": [
+        [
+          960,
+          969
+        ]
+      ],
+      "home": 213,
+      "layer": "D1.L3",
+      "type": "PROPOSED_FRONTIER_ENTRY",
+      "grade": "ACTIVE",
+      "action": "RETAIN_THREE_PHYSICAL_OBLIGATIONS",
+      "scope": "Which physical criterion, if any, selects a member of the admitted class-C family (the in-class ψ-modulus) and gives Standard C its physical-isolation reading and the chiral surfaces a physical chirality reading?",
+      "repair": "Modulus/equivalence class selection, physical isolation and chirality dictionary separately; RRF v0.8.4 readout reflection ambiguity and actual primitive clock/chart. Analytic B-an/B-6 prerequisite only for analytic route; smooth existence not selection. Preserve exact I-comp, I-quiet fails κ≠0, I-remove size-indexed law absent; declare intervention class, preserved observables and boundary data. Retain sub-C³ and OPEN-C19-L scope, FMS work and OPA; no compulsory sign scalar, chart convention or numerical basin selection.",
+      "findings": [
+        "A-OFN-13",
+        "A-OFN-14",
+        "A-OFN-15",
+        "A-OFN-17",
+        "A-OFN-18",
+        "A-OFN-19",
+        "A-OFN-21",
+        "A-OFN-23",
+        "A-OFN-25",
+        "A-OFN-26",
+        "A-OFN-27"
+      ],
+      "evidence": "Frozen source statement and attributed receipts read. No new proof, artifact verification, closure or execution.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+        "tag": "ofn-v0.13",
+        "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+        "decl_line": 960,
+        "decl_text": "**OPEN-OFN-TRIAD-CLASS — Physical selection inside the genuine relational-triad class** [RID: RTG-OFN-OPEN-TRIAD-CLASS] *(registered by the v0.10 adoption, 19 October 2026)*",
+        "statement_ranges": [
+          [
+            960,
+            969
+          ]
+        ],
+        "lifecycle_fields": {
+          "Status": {
+            "line": 962,
+            "text": "ACTIVE | Layer: O3→O4"
+          },
+          "Question": {
+            "line": 963,
+            "text": "Which physical criterion, if any, selects a member of the admitted class-C family (the in-class ψ-modulus) and gives Standard C its physical-isolation reading and the chiral surfaces a physical chirality reading?"
+          },
+          "Closure criterion": {
+            "line": 964,
+            "text": "A stated principle or effective-limit argument fixing the modulus (or an explicit equivalence class) in a declared carrier and encoding, consistent with the RRF readout contract (`rrf-v0.8.4` §6.2a); separately, a physical-isolation criterion and a chirality dictionary. A formal invariant, a chart convention such as \"Im c = 0\", or a numerical basin preference does not close it."
+          },
+          "Dependencies": {
+            "line": 965,
+            "text": "§5.5; DYAD OPEN 20 B-an/B-6, only if an analytic model is wanted; RF-O10-02 (modulus and its reflection-limited readout); RRF §6.2a model-contract row and its representation-level readout entry; FMS basin-boundary work; sub-$C^3$ decouplings (Q6-REG); OPEN-C19-L; OPEN-OFN-OPA for exchange."
+          },
+          "Notify": {
+            "line": 966,
+            "text": "FMS, RRF, DYAD, GEN, TRIAD."
+          },
+          "Next required artifact or decision": {
+            "line": 967,
+            "text": "the physical selection, isolation and chirality obligations above. RRF `rrf-v0.8.4` §6.2a supplies the representation-level readout contract (primitive clock and transported chart declared; $|c|$ reads $m$ only up to reflection; \"Im c = 0\" is no selection principle); no sign-reading scalar for $m-m_*$ is mandatory."
+          }
+        },
+        "additional_source_loci": [
+          {
+            "line": 969,
+            "text": "Isolation frame (recorded; none selected). The class-C interface identity (§5.5.4) separates three contracts: **I-comp**, the dyad law on a balanced invariant regime with a compensating interface (active for every nonzero edge), which class C meets exactly; **I-quiet**, the dyad law under zero total interface, which class C fails for $\\kappa\\ne0$; and **I-remove**, the dyad law after the environment is removed from the model, which needs a declared size-indexed family of laws that class C does not supply (its normalization $\\kappa/3$ presupposes three edges). The exact I-comp witness satisfies Standard C, which is not equivalent to $I_e\\equiv0$. The next isolation artifact is a contract declaring the intervention class, the preserved observables, the retained boundary data and, for I-remove, the size-indexed law (working note `records/ofn/OFN_ISOLATION_INTERFACE_WORKING_NOTE.md`)."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D1.L3",
+        "line": 213,
+        "id": "RTG-OFN-OPEN-TRIAD-CLASS",
+        "old_text": "RTG-OFN-OPEN-TRIAD-CLASS (registered at the v0.10 adoption) | physical criterion selecting class-C member (ψ-modulus) + physical-isolation reading of Standard C + chirality dictionary <DYAD OPEN 20 B-an/B-6 (only if an analytic model is wanted), RF-O10-02, RRF §6.2a model-contract row and representation-level readout entry, FMS basin work, sub-C³ (Q6-REG), OPEN-C19-L, OPA | ¬ closed by formal invariant, \"Im c=0\", basin preference | isolation frame (OFN v0.12; recorded, none selected): I-comp — dyad law on a balanced invariant regime with a compensating interface (class C meets it exactly; the exact I-comp witness satisfies Standard C, which is not equivalent to I_e≡0) · I-quiet — dyad law under zero total interface (class C fails for κ≠0) · I-remove — dyad law after the environment is removed from the model (needs a declared size-indexed family of laws; class C does not supply one, its normalization κ/3 presupposes three edges) | next: the physical selection, isolation and chirality obligations; the isolation artifact is a contract declaring the intervention class, preserved observables, retained boundary data and, for I-remove, the size-indexed law; rrf-v0.8.4 §6.2a supplies the representation-level readout contract (primitive clock and transported chart declared; |c| reads m only up to reflection; \"Im c=0\" no selection principle); no sign-reading scalar for m−m* mandatory",
+        "type": "PROPOSED_FRONTIER_ENTRY",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          213,
+          "D1.L3",
+          "FRONTIER_ENTRY_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 155,
+          "text": "RTG-OFN-DEF-TRIAD-MODEL-CONTRACT DEF | sc: genuine interacting relational-triad class | Q1 exact closure not universal (admissible flat node-mediated sector) · Q2 asymptotic closure admissible if dynamically derived · Q3a full primitive edge autonomy not required; minimum = Standard C in its corrected local form, with an explicitly defined, physically admissible, dynamically consistent isolation regime; Standard B alternative; linear-order recovery insufficient · Q3b asymmetric partial autonomy (designated slaved edge) unacceptable unless designation is declared state data (route C-a; necessary, not sufficient for full-state covariance; representation gate RRF-CND-01 Identity/Action, rrf-v0.8.4 §6.2, slot symmetry not identified with node exchange); two-factor + slaved edge = math witness only · Q4 class must permit nonintegrable cycle content; flat sectors admissible; raw defect = candidate observable (not curvature) · Q5 complete-state relabel covariance F_{π·m}(πX)=πF_m(X); clock primitive T; ¬ active reversal on fixed raw-edge model; pole-role exchange vs relabel stays OPEN-OPA · Q6 genuine coupling not removable by passive transformation; Q6-REG passive = local C³ diffeos fixing base point; governing narrow reading: no local C³ conjugacy to a product of three planar edge maps and no neutral planar C³ factor | FMS model part: state = oriented edge relations + incidence + chirality (nodes = endpoint classes, model choice); encoding raw W edge values (identity on fixed incidence/chirality sector); closure not imposed, h=Σ_e r_e tracked as raw additive cycle defect; clock primitive update, T⁶ derived sampling; regularity: real C^∞ update germs admitted, real-analytic laws a distinguished subclass, each candidate states its realized regularity, formal series stay formal candidates; C³ remains Q6-REG and the Standard C manifold minimum (contract amendment OFN11-C02, v0.11; RID retained as the same versioned contract — consumers assess the amendment, METH v1.4 §4.4) | carried distinctions r_BC=0 ≠ node identity B=C ≠ reduction 𝒳₃→𝒳₂; holonomy capacity ≠ nonzero value ≠ dynamical independence ≠ curvature | ¬ universal axiom, primacy, physical selection; sub-C³ decouplings OPEN; d≥4 non-planar decompositions need separate proof @OFN§5.5.1–2,4",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 156,
+          "text": "RTG-OFN-DEF-STANDARD-C DEF [COR v0.11, OFN11-C01] | F_e(r)=T(r_e)+I_e(r); Standard C at cubic order ⟺ a positive-dimensional embedded C³ manifold germ M through the null state, invariant under the declared update as a germ, carrying nonzero edge states arbitrarily near 0, with one common punctured domain on which ‖I_e(r)‖≤C‖r‖⁴ for all edges and 0<‖r‖<ε; carrier, edge readout, norm (complete local network-state norm) and primitive clock declared; a singleton, a finite null-state record or an isolated trajectory does not qualify; not all edges need be nonzero (coincidence embedding admitted); recovers the isolated dyad through the μ-carrying order and the six-step return, linear order alone insufficient; quantifiers match RTG-OFN-ALG-RAW-STANDARD-C-NOGO; order fixed by PI 2026-10-18 | physical-isolation scope: I_e≡0 meets the order-four bound only on a regime satisfying the manifold, nontriviality, domain and clock requirements; algebraic cancellation establishes neither those requirements nor physical isolation; physical-isolation reading OPEN (TRIAD-CLASS) | RID retained: correction of the same proposition (old text at ofn-v0.10, Appendix B OFN11-C01) @OFN§5.5.2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 159,
+          "text": "RTG-OFN-ALG-RAW-STANDARD-C-NOGO RES(from ALG) | raw additive mean-feedback F_κ, κ≠0: no F_κ-invariant C³ submanifold M∋0 of positive dimension with I=O(|r|³) (a fortiori O(|r|⁴)) | sc: local at 0, smooth invariant regimes | keys: T₀M complex A^{×3}-invariant; h=O(|r|²) ⇒ T₀M⊂𝒞; dim 2 Σ_eT₂(u_e)=(0,½Σρ_e²)≢0; dim 1 zz̄ coefficient c₁₁Σ|c_e|², c₁₁=−1/3 (DYAD h₂ chart) | ¬ non-manifold sets, finite amplitude, other carriers (OPEN-C19-L gap) | cert iso_quadratic_nogo.py, iso_check.py (exact degree 2) @OFN§5.5.3",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 164,
+          "text": "*OFN:class-C-cubic ALG(exact, SESSION) | on centre manifold f_e=μ(w_e|w_e|²−⅓Σ_jw_j|w_j|²), κ-independent; chiral p=μ/3, q=2μ/3 | cert transported_pq.py | ~ D4a ER-2B chiral p,q (different carrier) @OFN§5.5.4",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 169,
+          "text": "*OFN:chiral-attraction ALG(leading order, SESSION) | per six-step block Δlog(|u|²/|v|²)=⅓(|u|²−|v|²)+O(4): 𝒮_+={u=0}, 𝒮_−={v=0} relatively attracting; Δχ=S(1/6−2χ²)+O(5) ⇒ |χ|→1/√12 while |S| decays with N_ch; cubic-truncation rate |u_m|/|v_m|≍m^{−1/2} on u→0 | equal-amplitude set |u|=|v| separates only at cubic order, full invariance not shown; coincidence surfaces invariant, transversally repelling; basin-boundary claim conditional on two disjoint chiral basins | numerics degree-5 truncated N, 48/48 runs (cubic separator only) @OFN§5.5.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 172,
+          "text": "*OFN:canonicity INTERP | normalizer-independent: formal lock geometry, isolated edge dynamics on surfaces, leading chiral cubic coefficients; ambient network law is a family, not fixed by generator + lock geometry @OFN§5.5.7",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 214,
+          "text": "OPEN-C19-L (gap, SESSION, no RID) | ER-2B C19 quadratic-carrier family with reimposed linear closure: argument forces q̃=0 (dim 2), only ṽ=0 on equilateral lock lines ⇒ codim-2 subfamily ṽ=0 not excluded at quadratic order; gap in an exclusion, not a candidate | >D4a ER-2B",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "dependency_policy": "PRESERVE_SOURCE_ROUTE_SPECIFIC_FIELDS; G4 EDGE_TYPING_PENDING; NOT_UNIFORM_AND",
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 210,
+      "old_text": "RTG-OPEN-TRIAD-PRIMACY-ONTO (P2A) ≡ RTG-OFN-OPEN-PRIMACY-3A (completeness criterion beyond K₂) | criterion under which triad is more primitive/complete than dyad or minimal network; \"closure\" must specify graph, directedness, dynamical, holonomy meaning; OFN owns; technical results constrain only; next artifact (OFN v0.12): an explicit completeness/observability criterion, with one operational ingredient available — a sufficient causal interface (*OFN:causal-interface), which for class C separates recovery under a compensating interface from recovery in a quiet or removed environment; completeness is not thereby defined, and full edge autonomy everywhere is a stronger demand than Q3a",
+      "action": "SPLIT_PROGRAMME_AND_OFN_LIFECYCLE_KEYS",
+      "reason": "Programme P2A and foundational 3A share a question/criterion; do not identify their governance/lifecycle keys. Retain actual completeness criterion and open status."
+    },
+    {
+      "line": 211,
+      "old_text": "P2B-CRITERION node (one criterion, three citers: RTG-OPEN-TRIAD-REDUCTION (P2B) · RTG-OFN-OPEN-PRIMACY-3B · RTG-OFN-DEF-REDUCTION-TARGET (atlas label O-REDUCTION-TARGET; RID registered v0.11)) | admissible independently specified triadic dynamics with invariant dyad subsystem: state source/target spaces, admissible class, embedding ι, gauges, equivalence; T₃∘ι=ι∘T on an invariant submanifold, coordinate/gauge equivalence explicit; longitudinal c=0 match without transverse invariance insufficient (row-agreement T₃(s,c)|_{c=0}=T(s) insufficient, OFN §8); trivial extension inserting T as factor excluded unless that is the stated target; closure = construction + proof or nonexistence in named class; positive/negative result ≠ ontology verdict; P0 = physical-selection condition, not blocker of a conditional reduction | OFN v0.11 inputs: class-C lock surfaces = a real C^∞ invariant-subsystem witness for a specified coupled triad law (IMP-O10-06/07), not closure (built from T in a transported chart ⇒ \"independently specified admissible T₃\"? undecided); RAW-STANDARD-C-NOGO excludes smooth isolation through 0 ∀κ≠0 | OFN v0.12 evaluation frame for OPEN-OFN-3B (recorded, no standard selected): U-form (recipe G↦T₃[G] fixed on a declared class of single-edge laws) · U-class (that class uses no nonlinear T-data) · C0 (embedding in the declared carrier without a T-derived rechart) · C1 (embedding with T-derived structure) · J (coupling form justified without presupposing recovery of T); class C: U-form passes (T₃[G]=P_κ∘G^{×3}), U-class T-free for ι₀ and relative to the linear data ω=A², A=DT(0) for the chiral pair, C0 fails for the named raw mean-feedback family under Standard C (RTG-OFN-ALG-RAW-STANDARD-C-NOGO, within its scope; separately the raw map is not odd, T(−x)+T(x)=(0,2(coshρ−1)), excluding only the named embedding ι₀ for the raw recipe), C1 passes (T-relative), J open; candidate standards (a) U-form + C1 + reduction witness · (b) also U-class without nonlinear T-data and C0 · (c) also J; class C meets (a), meets (b) only in part, (c) not shown; no primacy conclusion | no technical owner assigned | ~ D4a RER, ER-2B; D6 PREL quotes old row-agreement form @PROG§5,OFN§8",
+      "action": "SPLIT_TWO_OPEN_KEYS_AND_REFERENCE_DEF",
+      "reason": "Programme P2B, OFN 3B and separate reduction-target DEF (B9.5a insertion before L155). Retain complete evaluation frame, no standard selected, no assigned technical owner."
+    },
+    {
+      "line": 536,
+      "old_text": "RTG-OFN-OPEN-HOLONOMY-RANK-DIAGNOSTIC (OFN-owned) | TDR-G phase sector node-difference-flat by construction ⇒ zero-control, not positive-source target | @OFN§4.4",
+      "action": "RETYPE_DUPLICATE_AS_REFERENCE",
+      "reason": "L217 single OFN ACTIVE home. Preserve zero-control text; retain NUMGEN result at L534 and L1352 reference; no whole physical-source closure."
+    },
+    {
+      "line": 202,
+      "old_text": "  ← RTG-OFN-OPEN-OPA which oriented variable is physical/conserved/observable/gauge; inputs IMP-O09-03 family conjugacy, Q5, DYAD Lemma F/F3 (removes flat ambiguity among smooth commuting realizations; a real C^∞ realization exists, IMP-O10-06/07, analytic open; identifying any realization with pole exchange needs a separate ontological and representation contract), RRF OPEN-A S_h; passive/distinct-role dichotomy exhaustive only for isolated dyad; REQ-O08-01 (no completed June-19 construction found) ≡~ RRF OPEN-A",
+      "action": "RETYPE_OPA_RRF_RELATION",
+      "reason": "Different questions; retain related-interface pointer not identity. Corresponding L222 correction in B9.4."
+    },
+    {
+      "line": 201,
+      "old_text": "  ← RTG-OFN-OPEN-DISC-INTERACTION (2) select full TDR-G rule/policy (bound_symmetric = owner's clean branch, not unique) <TDRG-OPEN-INTERACTION-ONSET, TDRG-OPEN-MULTISTAR-AXIOM; next: owner covariance record incl. star token shifts, path ties, \"six constraints\"",
+      "action": "UPDATE_OWNER_RECEIPT_NOT_CLOSURE",
+      "reason": "Owner covariance record delivered, six-constraint list remains. Preserve source/receiver pin and selection scope."
+    }
+  ],
+  "assertions": [
+    "exact frozen source/Atlas identities",
+    "exact prior G3-A/D1/B8b/B9.5a/entry",
+    "exact 21 remaining OFN identities and disjoint B9.5a",
+    "unique full selected key set",
+    "all 21 source declarations and six exact lifecycle fields",
+    "20 ACTIVE and one PARTIAL at source",
+    "prior B8b lifecycle status and primary loci agree",
+    "all unique proposed frontier anchors and prior-reference anchors exist",
+    "19 frontier entries and two distinct shared subrecords",
+    "duplicate holonomy and distinct shared keys preserved",
+    "conditional dependency and receipt text retained",
+    "D1 finding links resolve",
+    "entry insertion anchors"
+  ],
+  "limitations": [
+    "Draft coverage-map precursor, not reviewed/applied coverage or a native checker receipt.",
+    "All 44 prior OFN identities now have B9 dispositions across two disjoint batches; not full OFN semantic coverage. Unnumbered/local/history populations remain separate.",
+    "Source lifecycle fields and additional scope loci preserved; Notify is not an actual import; criteria remain proposed and dependencies route-specific unless necessary. G4 actual edge typing pending.",
+    "No evidence replay, new owner closure, source repin, new RID, governance change or independent review. Original 354 findings/725 identities and RER 18+2 unchanged; G3-B OPEN_PARTIAL, G8 NOT READY."
+  ]
+}
