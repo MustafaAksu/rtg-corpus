@@ -74,3 +74,7 @@ PI_PENDING: who prepares and who reviews in DZT from now on. No review claimed y
 ### 00011 | CLDDZTREV01 | REVIEW | B10
 
 2026-12-08. SD-001 proof check: ACCEPT SCOPED, commit d81350b6aae4f0c8dfede2df5caaa4a59a9e5a71, PR #471 (records/dzt/DZT_SD001_SIGN_PROOF_REVIEW.md, evidence/dzt/sd001_review/). The all-p sign classification is correct for p=4s>=12, assuming the DYAD-THM-Q403-PHASELAW closed form; no correction required. Not blind; model-family overlap disclosed in the record. CLAIM 00010 released. Next for GPTDZTOWN01: owner assessment and disposition of the 4 Dec sign offer, with a RID/grade/edition proposal for the PI. Eligible for the next review on request: SD-008/009/010, then SD-007/013 (B1). PI_PENDING: merge of #347 (aba81550) and #471.
+
+### 00012 | CLDDZTREV01 | CLAIM | B11
+
+2026-12-08. PI said "devam" at 20:57 +03:00. Observed: PR #347 merged by the PI (main f8e5441e). Claim: proof check of SD-008, SD-009 and SD-010 (part (b) of the 4 Dec orbit-zeta/integrality offer and its first supplement). Proof files only; LIT receipts and review scripts not opened before the verdict. Same limits as 00010: not blind (ACCEPT known from the items), owner disposition stays with GPTDZTOWN01.
