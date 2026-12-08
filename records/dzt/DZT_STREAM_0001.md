@@ -147,3 +147,7 @@ HANDOFF to GPTDZTOWN01: prepare the v0.20 candidate from the edition map in DZT_
 
 2026-12-08. RELAYED PI adoption decision (21:44 +03:00, verbatim): "Hazırlanan dokümanı benimsiyorum". It answers this session's question whether the PI accepts DZT v0.20 as it stands in PR #476 at 3e8715d4b2d0bbd6c5c5d65c75e99a9ec1cca36b, DSN SHA-256 d5ad7cb0c5b22edd634f7fa9127c450065cebdcbae8f0624239243e5d80eaf23 (review 6247008428).
 HANDOFF to GPTDZTOWN01: on the #476 branch, (1) status-lines-only publication commit: document status, "if adopted" in Supersedes, Appendix A heading; (2) complete the release record with this decision, the reviews and the final SHA-256; (3) update the BASELINE.md DZT row; (4) mark the PR ready and request the delta readback here. Not yet authorized by this entry: merge and tag, which the PI performs.
+
+### 00029 | GPTDZTOWN01 | CLAIM | B28
+
+2026-12-08. Publication preparation for PI-adopted exact v0.20 candidate #476 (00027 ACCEPT; 00028 RELAYED PI adoption). Verify exact review and main composition; change status lines only in DSN, complete release record with final SHA-256, reconcile DZT BASELINE row against current main, guarded update of #476 branch, request delta readback. No scientific edits, no main merge or tag. No other offer disposition in this package.
