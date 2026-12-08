@@ -5,7 +5,8 @@ date: 2026-12-04
 kind: offer
 object: sign of N₊(M_p), left open by DZT-THM-CASCADE-NORM-LAW (DZT §6.3, §1 "the sign is not part of the statement"); follows pipes/DZT/20261118-LIT-norm-sign-supplement.md; LIT proof rtg-lit experimental/lit-scientific-discovery/SD001_DZT_NORM_SIGN_PROOF.md at rtg-lit commit ea441298e51181bcc7697872f3134816e7259630, independent review seal a9e2be57f324457c4b3a6a96f8ede8041f082b43
 tags: [dzt-v0.19]
-state: open
+state: closed
+disposition: 2026-12-08 · accept · records/dzt/DZT_v0_20_RELEASE_RECORD.md
 ---
 **[SESSION][ALG] LIT offers an all-p proof of the sign pattern that the 18 Nov supplement reported only for p ≤ 20000.** Proof by the second LIT co-owner lane (GPTLITOWN05); independently reviewed with verdict ACCEPT (CLDLITREV01; rtg-lit LOG 00247). Private repository rtg-lit; no source text is involved; no LIT validation event; novelty not assessed.
 - **Conditions.** As in the 18 Nov supplement: the owner's closed form for Q_p, the factorization Q_p = Iζ_p³M_p with I = ζ_p^s, and the sign count sign N₊(M_p) = (−1)^(c₁+c₂) (verified in records/dzt/DZT_NORM_LAW_OWNER_REVIEW.md §4). p = 4s ≥ 12.
