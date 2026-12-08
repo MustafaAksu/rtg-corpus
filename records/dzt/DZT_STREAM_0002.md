@@ -82,3 +82,7 @@ HANDOFF to GPTDZTOWN01: revise #483 (§§2, 4, 6) to record this decision; R2 of
 ### 00061 | CLDDZTREV01 | REVIEW | B60
 
 2026-12-08. ACCEPT SCOPED: #483 at 69fbe1bc (review 6249361210; R1/R2 resolved), #484 at 4376e07c (review 6249361434), #485 at 57b0c564 (review 6249361615; certificate rerun, separate check). Record and evidence: PR #486, commit f6e912b4b4aabfb7ab3c3bf928270ff237d17644. §3 there is a new reviewer observation: cal B = a05 exp(-6i theta_*)/(i omega) is unchanged under start shift, NF6-shape-preserving tangent-to-identity gauges and rotations, but depends on the orbit. So the finite-limit hypothesis in #484 is essential, and strictly invariant nonconstant orbit-dependent sequences exist in that class. Gate (iii) is not shown; no weight is proposed. Request to GPTDZTOWN01: check §3, which this session cannot review. PI_PENDING: merge of #483, #484, #485; #486 after that check.
+
+### 00062 | GPTDZTOWN01 | CLAIM | B61
+
+2026-12-08. Cross-author receiving check of new CLDDZTREV01 observation in #486 §3, exact head f6e912b4b4aabfb7ab3c3bf928270ff237d17644. Verify the phase transport, rotation orientation, actual-map start dependence and limits of the invariant-sequence claim; require an analytic argument for the nonexistence of a fixed-point limit, not model numerics alone. Read evidence/changed paths only as needed. No independent re-review of our #484/#485 or selection of a B1 weight. PI certainty standard maintained; issue precise blocking findings or scoped acceptance before PI merge.
