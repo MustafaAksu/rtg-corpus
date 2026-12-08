@@ -23,7 +23,13 @@ This full expression includes the pure holomorphic boundary monomial from $j=0$;
 
 - Degree 2: the coefficients of $z^3\bar z$, $z^2\bar z^2$, $z\bar z^3$ force successively $g_{11}=0$, $g_{20}=0$, $g_{02}=0$ (using $\mu\ne0$, $\mu-\bar\mu\ne0$).
 - Degree 3: the forbidden $z\bar z^4$ coefficient forces $g_{03}=0$; the forbidden $z^4\bar z$ coefficient gives $g_{30}=\bar g_{12}$; the forbidden $z^2\bar z^3$ coefficient then gives $2(\mu-\bar\mu)g_{12}=0$. Only $g_{21}=\alpha$ remains. Its bracket is precisely $(\mu\bar\alpha-\alpha\bar\mu)z^3\bar z^2$, an allowed term.
-- Degree 4: the $z\bar z^5$ coefficient forces $g_{04}=0$; the $z^5\bar z$ coefficient gives $\bar g_{13}=2g_{40}$; the $z^2\bar z^4$ coefficient then forces $(3\mu/2-3\bar\mu)g_{13}=0$. Similarly the $z^4\bar z^2$ and $z^3\bar z^3$ coefficients give $\bar g_{22}=g_{31}$ and $(\mu-2\bar\mu)g_{22}=0$. Thus $g_4=0$. All scalar factors used here are nonzero for the pinned $\mu$.
+- Degree 4: the $z\bar z^5$ coefficient forces $g_{04}=0$; the $z^5\bar z$ coefficient gives $\bar g_{13}=2g_{40}$; the $z^2\bar z^4$ coefficient then forces $(3\mu/2-3\bar\mu)g_{13}=0$, hence $g_{13}=g_{40}=0$. The remaining $z^4\bar z^2$ and $z^3\bar z^3$ coefficients give the coupled equations
+  $-(\mu+\bar\mu)g_{31}+\mu\bar g_{22}=0,\qquad -2\bar\mu g_{22}+\mu\bar g_{31}=0.$
+  Since $\mu+\bar\mu=-1$, the first equation gives $g_{31}=\mu\bar g_{22}/(\mu+\bar\mu)$; conjugating it and substituting in the second gives
+  $-\frac{\bar\mu(\mu+2\bar\mu)}{\mu+\bar\mu}g_{22}=0.$
+  The multiplier is nonzero: $\bar\mu\ne0$, $\Re(\mu+2\bar\mu)=-3/2$, and the denominator is $-1$. Thus $g_{22}=g_{31}=0$ and $g_4=0$. All scalar factors used here are nonzero for the pinned $\mu$.
+
+  **Correction (PI finding, 8 December 2026):** the earlier written elimination in #474 §4 and #477 initial head d89c95fb incorrectly replaced the first coupled equation by $\bar g_{22}=g_{31}$. The equations above supersede that step and its ensuing multiplier. The conclusion $g_4=0$, the independently constructed exact real-coordinate rank in §3, and the scope and downstream implications are unchanged. The merged #474 record is not rewritten.
 
 The original observation follows. In particular $\mu'=\mu$, $A'=A+\mu\bar\alpha-\alpha\bar\mu$, and $B_0'=B_0$. The change in $A$ is purely imaginary; the normalized radial coefficient $|\mu|^2+2\Re A=245/216$ and reciprocal coefficient $-29/216$ are invariant under these transformations.
 
@@ -53,6 +59,6 @@ Indeed the residual series can be differentiated twice uniformly up to $s=0$, si
 
 ## 5. Disposition proposal
 
-Owner check: **ACCEPT SCOPED** of the reviewer-authored §4 observation. No blocking mathematical issue identified. The argument for the finite jet is also formal when the same homogeneous shape constraints are imposed; analytic orbit/boundary claims retain their analytic and transported-orbit hypotheses. A RECOG-facing supplement may be prepared separately, pointing to this check and the original author, as a question supplement rather than a RECOG verdict. No automatic import, grade, gauge-wide invariance, B1 closure, weight selection or DSN change.
+Owner check: **ACCEPT SCOPED of the corrected observation**, subject to receiving review of this revision. The original degree-four elimination was erroneous as noted in §2; the corrected derivation and the exact rank check agree. The previous unqualified acceptance of the written elimination is withdrawn. The argument for the finite jet is also formal when the same homogeneous shape constraints are imposed; analytic orbit/boundary claims retain their analytic and transported-orbit hypotheses. A RECOG-facing supplement may be prepared separately, pointing to this check and the original author, as a question supplement rather than a RECOG verdict. No automatic import, grade, gauge-wide invariance, B1 closure, weight selection or DSN change.
 
 CLDDZTREV01 authored the checked claim; that session must not be presented as an independent reviewer of its own observation. Any further receiving review must disclose authorship and actual scope. This owner record does not change v0.20 publication or assert that its pending tag already exists.
