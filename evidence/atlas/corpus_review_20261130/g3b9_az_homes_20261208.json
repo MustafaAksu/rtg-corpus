@@ -1,0 +1,1783 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.2",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN04",
+  "claim": "00110",
+  "parent": "df33f9476853d5bf1bd8555b449af71f3b924582",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "AZ": {
+      "tag": "az-v0.10",
+      "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+      "commit": "062a1728d8b98aa026c751ecc77d45026538a8ca",
+      "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+      "bytes": 112562,
+      "lines_LF": 664,
+      "manifest_sha256": "0cc84c9a587bab270624a824d5e004a327f20f41f0c03307e01a6725afe80e6e",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_discrete_historical.json",
+    "git_blob": "1562d515132d5d99a7d9a307f79dd338ed84bb86"
+  },
+  "D5": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+    "git_blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_az_local_routing_20261207.json",
+    "git_blob": "b0dc960612135bf5adfcd8782fffe941cc92e4ab"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_prel_legacy_homes_20261208.json",
+    "git_blob": "f604832cbe1e2e7b378c09c6cde2a7c3a6a10640"
+  },
+  "scope": {
+    "selected_prior_identities": 25,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 9,
+    "cumulative_B9_dispositions": 34,
+    "remaining_prior_identity_rows": 691,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 5,
+    "proposed_shared_subrecords": 6,
+    "proposed_closed_records": 2,
+    "proposed_cert_references": 11,
+    "proposed_exclusions": 1
+  },
+  "records": [
+    {
+      "owner": "AZ",
+      "id": "AZ-OPEN-SCOPE-ZETA",
+      "range": [
+        149,
+        162
+      ],
+      "home": 1379,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "PARTIAL",
+      "action": "RETAIN_DISTINCT_FRONTIER",
+      "scope": "Static Core(G_T) observable bridge-disqualified only at tested scope; dynamical observable still open; two null gates and SG-AZ-5 declarations.",
+      "repair": "Retain exact PARTIAL ID and separate result reference; keep §4.3.6 open target, not a proof of impossibility of every angular statistic.",
+      "findings": [
+        "A-AZ-06",
+        "A-AZ-09",
+        "A-AZ-10"
+      ],
+      "evidence": "Owner status/contract inspected; no new closure or evidence verification.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 149,
+        "decl_text": "**OPEN 1 — Is a graph/transfer-zeta observable dynamical or substrate?** [RID: AZ-OPEN-SCOPE-ZETA]",
+        "statement_ranges": [
+          [
+            149,
+            162
+          ],
+          [
+            441,
+            447
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1379,
+        "id": "AZ-OPEN-SCOPE-ZETA",
+        "old_text": "AZ: AZ-OPEN-SCOPE-ZETA PARTIAL (any graph/transfer-zeta observable dynamical rather than substrate? closed sub-item: the first angular observable is a substrate-geometry diagnostic, TDRG-AZ-STATIC-ZN-4Q; active: a dynamical observable) · AZ-OPEN-SCOPE-ARITH ACTIVE (ℤ_N objects comparable to DYAD p-resonance? needs OPEN-P1 opened + candidate bridge observable + SG-AZ-7) · AZ-OPEN-PROMO ACTIVE (Level-B promotion conditions incl. artifact/transcript provenance; not closed by AZ-NUM-TOKRES-S1 or AZ-NUM-TOKRES-S2) · *AZ:C-open: dynamical graph observable (G_birth(w) sequence — the object has two definitions in the deposited files and has to be fixed before use —, advance-spectrum statistics along trajectory, inter-birth-interval structure e.g. CV ~ TDRG branch-response survivor) null-gated against degree/reciprocal AND ℤ_N geometry nulls; analytic completion of 4|q mechanism (substrate); transfer-zeta determinant/poles as cascade/policy diagnostic (untested)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D5.L3 L1379; distinct keyed subrecord"
+      },
+      "prior_candidates": [
+        [
+          1379,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1358,
+          "text": "TDRG-AZ-STATIC-ZN-4Q NUM·dx · bridge-disqualified (the link to the low-order obstruction is HEUR) | chain 1 (N=120, k=8, bound_symmetric, Core(G_T), full spectrum, Null0+Null1, 1000 nulls × 5 seeds): R_q elevated for 4|q (q∈{4,8,12,20,24}), ≈0 for q with an odd prime factor (3,5,15); generic even-q elevation = bidirected-export artifact collapsing under Null1; 4|q persists above Null1 (z-scores artifact-scoped, AZ-ART-PHASE2-N120-CORE); chain 2 (N∈{120,180,240}, core-matched random-theta antipodal-band null, a per-q comparison, not a 1000-null × 5-seed report; AZ-ART-THETA-CORE-MATCHED): 4|q reproduced with no TDR-G dynamics; strong set tracks 2-adic divisors of N (q=16 only at N=240) ⇒ read as static ℤ_N antipodal-band geometry, not a TDR-G dynamical signal, at the scope of the tested null protocol (one null family, three N); nothing is asserted for every antipodal-band graph or every N (SG-AZ-7) | mechanism partly = low-order obstruction (AZ-ALG-ANTIPODAL-LOWORDER; 4-dominated cycles), the link HEUR; k-dependence prediction falsified | both certifying artifacts source-reported (AZ §9) @AZ§4.3.3",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "TDRG-AZ-STATIC-ZN-4Q",
+      "range": [
+        157,
+        157
+      ],
+      "home": 1358,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "NUM diagnostic; RESULT from NUM at §4.3.5",
+      "action": "RETAIN_HEAD_SCOPE_REPAIR",
+      "scope": "AZ-owned; Chain 1 N120,k8,bound_symmetric,Core(G_T),full spectrum,Null0/1,1000 nulls ×5 seeds; Chain 2 core-matched random-theta null per-q at N120/180/240 without dynamics.",
+      "repair": "Correct odd-prime-factor classifier to specifically tested q=3,5,15 silence; retain q=4,8,12,20,24 and separate null/sample scopes. No universal iff, no dynamical or cross-branch transfer; retain negative-clarifying result from NUM and Level A.",
+      "findings": [
+        "A-AZ-02",
+        "A-AZ-06"
+      ],
+      "evidence": "Both registered Phase2 chains source-reported; smoke not evidence, no original replay.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 157,
+        "decl_text": "- the first angular observable (the Core(G_T) `4|q` rule) is a substrate-geometry diagnostic, not dynamical :: `[NUM diagnostic]` :: [RID: TDRG-AZ-STATIC-ZN-4Q] :: §4.3.3, §4.3.4",
+        "statement_ranges": [
+          [
+            157,
+            157
+          ],
+          [
+            388,
+            396
+          ],
+          [
+            434,
+            439
+          ],
+          [
+            482,
+            482
+          ],
+          [
+            548,
+            548
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1358,
+        "id": "TDRG-AZ-STATIC-ZN-4Q",
+        "old_text": "TDRG-AZ-STATIC-ZN-4Q NUM·dx · bridge-disqualified (the link to the low-order obstruction is HEUR) | chain 1 (N=120, k=8, bound_symmetric, Core(G_T), full spectrum, Null0+Null1, 1000 nulls × 5 seeds): R_q elevated for 4|q (q∈{4,8,12,20,24}), ≈0 for q with an odd prime factor (3,5,15); generic even-q elevation = bidirected-export artifact collapsing under Null1; 4|q persists above Null1 (z-scores artifact-scoped, AZ-ART-PHASE2-N120-CORE); chain 2 (N∈{120,180,240}, core-matched random-theta antipodal-band null, a per-q comparison, not a 1000-null × 5-seed report; AZ-ART-THETA-CORE-MATCHED): 4|q reproduced with no TDR-G dynamics; strong set tracks 2-adic divisors of N (q=16 only at N=240) ⇒ read as static ℤ_N antipodal-band geometry, not a TDR-G dynamical signal, at the scope of the tested null protocol (one null family, three N); nothing is asserted for every antipodal-band graph or every N (SG-AZ-7) | mechanism partly = low-order obstruction (AZ-ALG-ANTIPODAL-LOWORDER; 4-dominated cycles), the link HEUR; k-dependence prediction falsified | both certifying artifacts source-reported (AZ §9) @AZ§4.3.3",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          1358,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1379,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1379,
+          "text": "AZ: AZ-OPEN-SCOPE-ZETA PARTIAL (any graph/transfer-zeta observable dynamical rather than substrate? closed sub-item: the first angular observable is a substrate-geometry diagnostic, TDRG-AZ-STATIC-ZN-4Q; active: a dynamical observable) · AZ-OPEN-SCOPE-ARITH ACTIVE (ℤ_N objects comparable to DYAD p-resonance? needs OPEN-P1 opened + candidate bridge observable + SG-AZ-7) · AZ-OPEN-PROMO ACTIVE (Level-B promotion conditions incl. artifact/transcript provenance; not closed by AZ-NUM-TOKRES-S1 or AZ-NUM-TOKRES-S2) · *AZ:C-open: dynamical graph observable (G_birth(w) sequence — the object has two definitions in the deposited files and has to be fixed before use —, advance-spectrum statistics along trajectory, inter-birth-interval structure e.g. CV ~ TDRG branch-response survivor) null-gated against degree/reciprocal AND ℤ_N geometry nulls; analytic completion of 4|q mechanism (substrate); transfer-zeta determinant/poles as cascade/policy diagnostic (untested)",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1291,
+          "text": "AZ-ALG-ANTIPODAL-LOWORDER ALG | sc: full antipodal-band graph on ℤ_N (edge iff displacement within k of N/2), k<N/6, both orientations | (1) no closed non-backtracking walk of length 2 or 3; (2) length 4 = first constructible closure; (3) odd L: closure impossible when Lk<N/2 (necessary bound only); N=120,k=8: Tr(B^L)=0 for L∈{1,3,5,7}, Tr(B⁹)≠0 | ¬ arbitrary induced/random core subgraphs | ≡~ TDRG narrow-band @AZ",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1360,
+          "text": "*AZ:retractions RET | G_cumulative lead signal (Null0-only ~1.5×; Null1 ratio ~1.00) · \"Core(G_T)/G_T spectrally generic\" (radius bug) · 4|q as TDR-G dynamical law · THM-AZ-ANTIPODAL-4Q v1 (\"Tr(B^L)=0 all odd L\", \"eigenphases exactly at 4th roots\"): counterexample N=120,k=8 walk 0→68→16→84→32→99→46→113→60→0, Tr(B⁹)=4212≠0 · even non-4|q suppression (q∈{2,6,10}) unstable (present 120, gone 180, reversed 240) · \"4|q weakens as k/N rises\" falsified (N=120, k∈{4,8,12,16,19}: R₄ 0.75→0.97) @AZ",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1392,
+          "text": "AZ.A5 ~ D-LINK / SG trap: DZT anomaly set p=8ℓ^a (ℓ^a≡1 mod 4) and AZ 4|q angular rule are both \"divisibility by 4\" in different branches; SG-DZT-1, SG-AZ-7 forbid linking; atlas records NO relation asserted. AZ states its static-geometry reading for the tested null protocol only (SG-AZ-7), and states that the condition 4x≡0 of AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 is no evidence of a relation to the 4|q rule, to DYAD subgroup selection or to any DZT object.",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-OPEN-SCOPE-ARITH",
+      "range": [
+        164,
+        172
+      ],
+      "home": 1379,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "ACTIVE",
+      "action": "RETAIN_DISTINCT_FRONTIER",
+      "scope": "Whether the specified discrete cyclic-memory/divisibility objects are bridge-candidate observables or TDR-G-internal; needs P1 formally open, defined candidate and SG-AZ-7.",
+      "repair": "Retain distinct question and source criterion, not mere comparison to DYAD p-resonance; no P1 closure/physical identification.",
+      "findings": [
+        "A-AZ-06",
+        "A-AZ-11"
+      ],
+      "evidence": "Owner status/contract inspected; no new closure or evidence verification.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 164,
+        "decl_text": "**OPEN 2 — Are the $\\mathbb{Z}_N$ arithmetic objects bridge-candidate observables?** [RID: AZ-OPEN-SCOPE-ARITH]",
+        "statement_ranges": [
+          [
+            164,
+            172
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1379,
+        "id": "AZ-OPEN-SCOPE-ARITH",
+        "old_text": "AZ: AZ-OPEN-SCOPE-ZETA PARTIAL (any graph/transfer-zeta observable dynamical rather than substrate? closed sub-item: the first angular observable is a substrate-geometry diagnostic, TDRG-AZ-STATIC-ZN-4Q; active: a dynamical observable) · AZ-OPEN-SCOPE-ARITH ACTIVE (ℤ_N objects comparable to DYAD p-resonance? needs OPEN-P1 opened + candidate bridge observable + SG-AZ-7) · AZ-OPEN-PROMO ACTIVE (Level-B promotion conditions incl. artifact/transcript provenance; not closed by AZ-NUM-TOKRES-S1 or AZ-NUM-TOKRES-S2) · *AZ:C-open: dynamical graph observable (G_birth(w) sequence — the object has two definitions in the deposited files and has to be fixed before use —, advance-spectrum statistics along trajectory, inter-birth-interval structure e.g. CV ~ TDRG branch-response survivor) null-gated against degree/reciprocal AND ℤ_N geometry nulls; analytic completion of 4|q mechanism (substrate); transfer-zeta determinant/poles as cascade/policy diagnostic (untested)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D5.L3 L1379; distinct keyed subrecord"
+      },
+      "prior_candidates": [
+        [
+          1379,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-OPEN-PROMO",
+      "range": [
+        174,
+        182
+      ],
+      "home": 1379,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "ACTIVE",
+      "action": "RETAIN_DISTINCT_FRONTIER",
+      "scope": "Adopted Level B promotion conditions must include artifact/transcript provenance; current §1.1 success criterion not sufficient as provenance specification.",
+      "repair": "Retain no-prerequisite entry as owner states; S1/S2, ENG PASS and inventory do not close promotion; no new maturity decision.",
+      "findings": [
+        "A-AZ-06",
+        "A-AZ-07"
+      ],
+      "evidence": "Owner status/contract inspected; no new closure or evidence verification.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 174,
+        "decl_text": "**OPEN 3 — Promotion conditions** [RID: AZ-OPEN-PROMO]",
+        "statement_ranges": [
+          [
+            174,
+            182
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1379,
+        "id": "AZ-OPEN-PROMO",
+        "old_text": "AZ: AZ-OPEN-SCOPE-ZETA PARTIAL (any graph/transfer-zeta observable dynamical rather than substrate? closed sub-item: the first angular observable is a substrate-geometry diagnostic, TDRG-AZ-STATIC-ZN-4Q; active: a dynamical observable) · AZ-OPEN-SCOPE-ARITH ACTIVE (ℤ_N objects comparable to DYAD p-resonance? needs OPEN-P1 opened + candidate bridge observable + SG-AZ-7) · AZ-OPEN-PROMO ACTIVE (Level-B promotion conditions incl. artifact/transcript provenance; not closed by AZ-NUM-TOKRES-S1 or AZ-NUM-TOKRES-S2) · *AZ:C-open: dynamical graph observable (G_birth(w) sequence — the object has two definitions in the deposited files and has to be fixed before use —, advance-spectrum statistics along trajectory, inter-birth-interval structure e.g. CV ~ TDRG branch-response survivor) null-gated against degree/reciprocal AND ℤ_N geometry nulls; analytic completion of 4|q mechanism (substrate); transfer-zeta determinant/poles as cascade/policy diagnostic (untested)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D5.L3 L1379; distinct keyed subrecord"
+      },
+      "prior_candidates": [
+        [
+          1362,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1363,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1379,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1362,
+          "text": "AZ-NUM-TOKRES-S1 NUM·dx | sc: pinned TDR-G engine with TDRG-DEF-ORIENT; policy bound_symmetric; N∈{120,122}, k=8; four initial nodes; 800 ticks; node cap 300; endpoint M≥100; conv: orientation reference of TDR-G v2.12.14 (profile P1; TDRG-DEF-ORIENT unchanged at tdrg-v2.12.15) | registered paired intervention on the engine's own initial draw (one of the four initial tokens replaced; the same base draw under every arm; 1,500 base draws per contrast; exact McNemar tests): replacing the token by x with 4x≡0 (mod N) raises the probability that the run ends with M≥100 against a neighbour x±1 — risk difference with 97.5 % paired-proportion interval: PC1 (2x≡0, N=120) +0.2427 [+0.2166, +0.2681]; PC2 (2x≡N/2, N=120) +0.1613 [+0.1381, +0.1841] (PC1, PC2 confirmatory, Holm); PC3 (2x≡0, N=122) +0.2193 [+0.1944, +0.2436] (supportive only); PC4, an equivalence control at N=122 where 2x≡N/2 has no solution (values nearest N/4 against the native state): −0.0073 [−0.0158, +0.0011], equivalent within ±0.05 (supportive only); the registered controls read as required | what it is: the total causal effect of the token replacement on the registered endpoint, for the engine, profile, cells, horizon, cap and threshold of the scope | ¬ mechanism (the parent–child phase law names the arithmetic condition and does not explain the effect; its role in the tail is untested); ¬ other N, k/N, policies, horizons or thresholds; ¬ the TDR-26 birth-anchored discriminator, nothing about TDR-26 or any open module of TDR-G; ¬ relation to the 4|q rule, to DYAD cyclic-subgroup selection or to any DZT object (the shared numeral is not evidence; SG-AZ-3, SG-AZ-7); OPEN-P1 untouched; not a TDR-G result, not a bridge, no bridge-candidate promoted; does not by itself close AZ-OPEN-PROMO or change the maturity level | <TDRG-DEF-ORIENT (the engine and its orientation convention, as pinned in the scope: reference of TDR-G v2.12.14, unchanged at tdrg-v2.12.15; owned by TDR-G) | context (not a dependency): TDRG-ALG-PARENT-CHILD-PHASE (names the arithmetic condition 4x≡0 of the intervention; not shown to be the mechanism of the effect) | checked law (not a dependency): TDRG-ALG-TOKEN-CENSUS-LAW (its registration formulation is the object of the per-tick check of the registered run; no AZ number depends on it) | cert AZ-ART-TOKRES-S1 (in the repository; the registered analysis re-derived byte-identically from the stored records, EV-CODE, EV-RUN; the engine runs were made once and are not rerun; EV-INDEP for the aggregation only) @AZ§4.2.1",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1363,
+          "text": "AZ-NUM-TOKRES-S2 NUM·dx | sc: pinned TDR-G engine with TDRG-DEF-ORIENT; policy bound_symmetric; cells (N,k)∈{(240,16),(242,16),(480,32)}; four initial nodes; node cap 300; endpoint E_θ: M≥θ(N) at the horizon T(N), (T,θ)=(1460,106),(1460,84),(2670,114); endpoint E_100: M≥100 at tick 800; the 2x≡N/2 intervention only at N=240,480; conv: orientation reference of TDR-G v2.12.14 (profile P1; TDRG-DEF-ORIENT unchanged at tdrg-v2.12.15) | the registered paired intervention of AZ-NUM-TOKRES-S1, run in three further cells (1,500 base draws per cell; every arm on the same base draw): replacing one initial token by x with 2x≡0 (mod N) rather than by x±1 raises the probability of the endpoint in all three cells, and by x with 2x≡N/2 in the two cells where such values exist, on both endpoints; all ten contrasts of the single confirmatory family meet the registered support criterion for a risk difference above 0.05 (Holm-adjusted exact McNemar p<0.05 and the lower limit of the 99.5 % simultaneous Agresti–Min interval above 0.05) — E_θ: N=240 +0.2353 [+0.2035, +0.2666] (2x≡0), +0.1507 [+0.1233, +0.1776] (2x≡N/2); N=242 +0.2780 [+0.2435, +0.3118]; N=480 +0.2393 [+0.2065, +0.2715], +0.1580 [+0.1297, +0.1859]; E_100: N=240 +0.2060 [+0.1755, +0.2360], +0.1347 [+0.1083, +0.1606]; N=242 +0.2220 [+0.1913, +0.2521]; N=480 +0.2093 [+0.1787, +0.2394], +0.1427 [+0.1163, +0.1687]; the ten intervals are Bonferroni intervals with nominal 95 % joint coverage under the normal approximation, no exact finite-sample familywise coverage claimed; near-quarter control at N=242, separate from the family (one mixture arm over the four values nearest N/4, 3N/4): E_θ −0.0040 [−0.0144, +0.0064], E_100 −0.0020 [−0.0095, +0.0055], equivalent to the native state within ±0.05; the registered controls read as required | what it is: the total causal effect of the token replacement on each registered endpoint, for the engine, profile, policy, cells, horizons, cap and thresholds of the scope; a separate registration from AZ-NUM-TOKRES-S1, whose scope it does not widen; with it the contrast is observed at N=120,122,240,242,480 | ¬ mechanism (action through the parent–child phase law untested); ¬ dependence or independence of the effect on N, ¬ the endpoints as the same event at different N (θ(N) calibrated on non-resonant native pilot draws; equality of population rates not shown); ¬ other k/N, policies, profiles, horizons or thresholds; ¬ the TDR-26 birth-anchored discriminator, nothing about TDR-26 or any open module of TDR-G; ¬ relation to the 4|q rule, to DYAD cyclic-subgroup selection or to any DZT object (SG-AZ-3, SG-AZ-7); OPEN-P1 untouched; not a TDR-G result (TDR-G receives no separate item for it, PI 16 Nov 2026), not a bridge, no bridge-candidate promoted; does not by itself close AZ-OPEN-PROMO or change the maturity level | <TDRG-DEF-ORIENT (the engine and its orientation convention, as pinned in the scope; owned by TDR-G) | context (not a dependency): TDRG-ALG-PARENT-CHILD-PHASE (names the arithmetic condition of the intervention; not shown to be the mechanism of the effect) | checked law (not a dependency): TDRG-ALG-TOKEN-CENSUS-LAW (its registration formulation is the object of the per-tick check; no violation in the 26,300 campaign runs; no AZ number depends on it) | cert AZ-ART-TOKRES-S2 (in the repository: calibration pilot, registration with its package fixed by hash, authorisation, the 26,300 campaign records, report; the registered analysis re-derived byte-identically from the stored records, EV-CODE, EV-RUN; the engine runs were made once, on the PI's server, and are not rerun; EV-INDEP for the ten statistics from the published discordant counts only) @AZ§4.2.2",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        }
+      ],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-OPEN-ENG-BLOCKERS",
+      "range": [
+        186,
+        186
+      ],
+      "home": 1356,
+      "layer": "D5.L2",
+      "type": "PROPOSED_CLOSED_RECORD",
+      "grade": "CLOSED engineering",
+      "action": "ADD_EXACT_CLOSED_ID",
+      "scope": "Five ENG blockers and three ENG-open items closed per owner, AZ-1A/B/C; evidence availability independent.",
+      "repair": "Attach exact identity to existing engineering record; keep real-export and missing provenance limits. Not active frontier, physics proof or bridge certificate.",
+      "findings": [
+        "A-AZ-07",
+        "A-AZ-09"
+      ],
+      "evidence": "Owner status/contract inspected; no new closure or evidence verification.",
+      "kind": "ENGINEERING_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 186,
+        "decl_text": "- **AZ-OPEN-ENG** [RID: AZ-OPEN-ENG-BLOCKERS] — CLOSED. All five `[ENG-blocker]` items fixed and all three `[ENG-open]` items closed; engine certified by an exit-code-gated suite. Per-item closure record in §4.3.1; artifacts and their availability in §9. The guard that depended on this module (SG-AZ-5) is a provenance guard (§3).",
+        "statement_ranges": [
+          [
+            186,
+            186
+          ],
+          [
+            335,
+            351
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1356,
+        "id": "AZ-OPEN-ENG-BLOCKERS",
+        "old_text": "AZ-1A/1B/1C ENG PASS | Hashimoto engine certified on benchmark ladder (directed/bidirected cycles, bouquet 2^{1/4}, disjoint unions; sparse vs dense <10⁻⁶); fixes gen_bouquet off-by-one, gen_from_json precedence, O(m³) eigensolver (ARPACK which='LM', dense fallback); TDR-G ingestion/export/provenance round-trip with checksums, loud-fail manifest validator; az_v5 hashed package (AZ-ART-AZV5-REGISTRY canonical hash source); manifest checks k/N consistency, ≥1000 nulls, artifact_paths, birth_window_status | power-iteration spectral radius mis-handled ±R dominant pairs (2.879 vs true 3.306 on N=120 core) → AZ-ART-SPECTRAL-RADIUS-PATCH | evidence (AZ §9, per artifact; the Thread C files are in the repository only in part): deposited and replayed — the AZ-1A/AZ-1B registry state of ten files (AZ-ART-AZV5-REGISTRY: nine original files with hashes equal to the registry, the synthetic benchmark report regenerated with the registry's hash; ladder, solver acceptance and AZ-1B gate replayed, exit code 0; EV-BYTES, EV-HASH, EV-RUN) and az1b_certify.py (AZ-ART-AZ1B-CERTIFY), which reads no TDR-G export, so the real-TDR-G-export part of AZ-1B is source-reported; source-reported (EV-SRC-REPORTED, EV-NOT-RERUN; not described as recreated) — the Phase-2 harness (not an entry of the received registry), AZ-ART-SPECTRAL-RADIUS-PATCH, the frozen conventions state with CONV-AZ-ANGLE-ZERO (the deposited conventions file lacks it), and the Phase-2 reports and certificates cited on the nodes of this block; the owner keeps the [ENG PASS] records with these limits @AZ§4.3.1,§9",
+        "type": "PROPOSED_CLOSED_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1281,
+          "text": "CONV-AZ-GRAPH-EXPORT (AZ-OPEN-EDGE-EXPORT RESOLVED) DEF | symmetric defect pair {a,b} exported as directed (a,b),(b,a); Hashimoto operator B is 2|E|×2|E|; one-edge-per-pair silently empties extract_recurrent_core @AZ",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1283,
+          "text": "CONV-AZ-STATS DEF | R_q=|mean exp(iqθ_ℓ)| over Hashimoto eigenphases; R_max over frozen divisor set Q_N (multi-test at R_max); CONV-AZ-ANGLE-ZERO ε=10⁻¹⁰, n_eigs total/used reported; nulls: Null0 degree-exact directed double-edge swap, Null1 reciprocal-pair-preserving swap, ℤ_N random-theta antipodal-band geometry null (raw, core-matched); candidate claims need ≥1000 nulls; graph objects G_T / Core(G_T) / G_birth(w) / G_cumulative; spectrum modes full / leading-K / trace-moment @AZ",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-OPEN-EDGE-EXPORT",
+      "range": [
+        187,
+        187
+      ],
+      "home": 1281,
+      "layer": "D5.L1",
+      "type": "PROPOSED_CLOSED_RECORD",
+      "grade": "CLOSED convention decision",
+      "action": "RETAIN_CLOSED_STATUS_RETYPE",
+      "scope": "Both directed orientations of each symmetric defect pair; canonical bidirected Hashimoto input.",
+      "repair": "Retain CLOSED module identity attached to convention; distinguish closed decision from separate definition and PROP-AZ-CORE-EQUIV. One-orientation failure concerns reported exporter/routine/input convention; not general undefinedness of directed Hashimoto.",
+      "findings": [
+        "A-AZ-08",
+        "A-AZ-09"
+      ],
+      "evidence": "Owner status/contract inspected; no new closure or evidence verification.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 187,
+        "decl_text": "- **AZ-OPEN-EDGE** [RID: AZ-OPEN-EDGE-EXPORT] — CLOSED. Decision: **directed, both orientations.** Each symmetric defect pair $\\{a,b\\}$ is exported as the two directed edges $(a,b)$ and $(b,a)$. One-edge-per-pair makes `extract_recurrent_core` silently empty and the Hashimoto operator ill-defined; both orientations give a well-defined $2|E|\\times2|E|$ Hashimoto operator. Registered in §4.3.1.1 and in the frozen conventions artifact. A consequence of this decision is PROP-AZ-CORE-EQUIV (§4.3.2).",
+        "statement_ranges": [
+          [
+            187,
+            187
+          ],
+          [
+            353,
+            355
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1281,
+        "id": "AZ-OPEN-EDGE-EXPORT",
+        "old_text": "CONV-AZ-GRAPH-EXPORT (AZ-OPEN-EDGE-EXPORT RESOLVED) DEF | symmetric defect pair {a,b} exported as directed (a,b),(b,a); Hashimoto operator B is 2|E|×2|E|; one-edge-per-pair silently empties extract_recurrent_core @AZ",
+        "type": "PROPOSED_CLOSED_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          1281,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1356,
+          "text": "AZ-1A/1B/1C ENG PASS | Hashimoto engine certified on benchmark ladder (directed/bidirected cycles, bouquet 2^{1/4}, disjoint unions; sparse vs dense <10⁻⁶); fixes gen_bouquet off-by-one, gen_from_json precedence, O(m³) eigensolver (ARPACK which='LM', dense fallback); TDR-G ingestion/export/provenance round-trip with checksums, loud-fail manifest validator; az_v5 hashed package (AZ-ART-AZV5-REGISTRY canonical hash source); manifest checks k/N consistency, ≥1000 nulls, artifact_paths, birth_window_status | power-iteration spectral radius mis-handled ±R dominant pairs (2.879 vs true 3.306 on N=120 core) → AZ-ART-SPECTRAL-RADIUS-PATCH | evidence (AZ §9, per artifact; the Thread C files are in the repository only in part): deposited and replayed — the AZ-1A/AZ-1B registry state of ten files (AZ-ART-AZV5-REGISTRY: nine original files with hashes equal to the registry, the synthetic benchmark report regenerated with the registry's hash; ladder, solver acceptance and AZ-1B gate replayed, exit code 0; EV-BYTES, EV-HASH, EV-RUN) and az1b_certify.py (AZ-ART-AZ1B-CERTIFY), which reads no TDR-G export, so the real-TDR-G-export part of AZ-1B is source-reported; source-reported (EV-SRC-REPORTED, EV-NOT-RERUN; not described as recreated) — the Phase-2 harness (not an entry of the received registry), AZ-ART-SPECTRAL-RADIUS-PATCH, the frozen conventions state with CONV-AZ-ANGLE-ZERO (the deposited conventions file lacks it), and the Phase-2 reports and certificates cited on the nodes of this block; the owner keeps the [ENG PASS] records with these limits @AZ§4.3.1,§9",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1357,
+          "text": "PROP-AZ-CORE-EQUIV THM | sc: finite simple undirected graph, both-orientation export, no multiedges/self-loops; closed walks non-backtracking at every index, the closing one included | the set of directed edges on a directed cycle of the Hashimoto transition digraph (DEF-AZ-CORE) = both orientations of the edges of the 2-core; proof: written derivation (closed non-backtracking walk ⇒ minimum degree ≥2; non-bridge edge on a simple cycle; bridge edge between two cycle-carrying sides) | ¬ strong connectivity (a bidirected cycle splits into two SCCs; every directed 2-core edge lies in some cyclic SCC); ¬ arbitrary directed exports or multigraphs; false if backtracking is allowed where the walk closes | corroboration, not the basis of the grade: the reported enumeration AZ-ART-PROP-CORE-EQUIV (2,141,014 graphs, 0 counterexamples; source-reported, EV-NOT-RERUN) and, separately, cert AZ-ART-CORE-EQUIV-CHECK (R(G) from the definition against the 2-core on all 2,131,019 labelled simple graphs with ≤7 vertices, 0 mismatches; EV-CODE, EV-RUN; not a rerun of the former) @AZ§4.3.2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-NUM-TOKRES-S1",
+      "range": [
+        282,
+        300
+      ],
+      "home": 1362,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "NUM diagnostic",
+      "action": "RETAIN_HEAD_CONTROL_SCOPE",
+      "scope": "Paired initial-token replacement, same base draw, N120/122,k8,bound_symmetric, four nodes,800 ticks,cap300,M≥100. PC1/2 confirmatory; PC3/4 supportive; registered intervals and equivalence.",
+      "repair": "Retain every printed contrast and interval; A-AZ-03/05 referral: both native and perturbed slots nonresonant for sham, distinguish detuned subset; PC4 one near-quarter mixture arm and ±0.05, not exact zero/separate tests. Do not silently amend owner text. Arithmetic condition/context and checked token law not proof dependencies; actual pinned profile retained.",
+      "findings": [
+        "A-AZ-03",
+        "A-AZ-05",
+        "A-AZ-11"
+      ],
+      "evidence": "Source reports analysis replay and independent raw-record aggregation, not engine runs.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 282,
+        "decl_text": "`[NUM diagnostic]` `[RID: AZ-NUM-TOKRES-S1]` `[scope: pinned TDR-G engine with TDRG-DEF-ORIENT; policy bound_symmetric; $N\\in\\{120,122\\}$, $k=8$; four initial nodes; 800 ticks; node cap 300; endpoint $M\\ge100$]` `[conv: orientation reference of TDR-G v2.12.14 (profile P1), the edition pinned when the runs were made; TDRG-DEF-ORIENT is unchanged at tdrg-v2.12.15]`",
+        "statement_ranges": [
+          [
+            282,
+            300
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1362,
+        "id": "AZ-NUM-TOKRES-S1",
+        "old_text": "AZ-NUM-TOKRES-S1 NUM·dx | sc: pinned TDR-G engine with TDRG-DEF-ORIENT; policy bound_symmetric; N∈{120,122}, k=8; four initial nodes; 800 ticks; node cap 300; endpoint M≥100; conv: orientation reference of TDR-G v2.12.14 (profile P1; TDRG-DEF-ORIENT unchanged at tdrg-v2.12.15) | registered paired intervention on the engine's own initial draw (one of the four initial tokens replaced; the same base draw under every arm; 1,500 base draws per contrast; exact McNemar tests): replacing the token by x with 4x≡0 (mod N) raises the probability that the run ends with M≥100 against a neighbour x±1 — risk difference with 97.5 % paired-proportion interval: PC1 (2x≡0, N=120) +0.2427 [+0.2166, +0.2681]; PC2 (2x≡N/2, N=120) +0.1613 [+0.1381, +0.1841] (PC1, PC2 confirmatory, Holm); PC3 (2x≡0, N=122) +0.2193 [+0.1944, +0.2436] (supportive only); PC4, an equivalence control at N=122 where 2x≡N/2 has no solution (values nearest N/4 against the native state): −0.0073 [−0.0158, +0.0011], equivalent within ±0.05 (supportive only); the registered controls read as required | what it is: the total causal effect of the token replacement on the registered endpoint, for the engine, profile, cells, horizon, cap and threshold of the scope | ¬ mechanism (the parent–child phase law names the arithmetic condition and does not explain the effect; its role in the tail is untested); ¬ other N, k/N, policies, horizons or thresholds; ¬ the TDR-26 birth-anchored discriminator, nothing about TDR-26 or any open module of TDR-G; ¬ relation to the 4|q rule, to DYAD cyclic-subgroup selection or to any DZT object (the shared numeral is not evidence; SG-AZ-3, SG-AZ-7); OPEN-P1 untouched; not a TDR-G result, not a bridge, no bridge-candidate promoted; does not by itself close AZ-OPEN-PROMO or change the maturity level | <TDRG-DEF-ORIENT (the engine and its orientation convention, as pinned in the scope: reference of TDR-G v2.12.14, unchanged at tdrg-v2.12.15; owned by TDR-G) | context (not a dependency): TDRG-ALG-PARENT-CHILD-PHASE (names the arithmetic condition 4x≡0 of the intervention; not shown to be the mechanism of the effect) | checked law (not a dependency): TDRG-ALG-TOKEN-CENSUS-LAW (its registration formulation is the object of the per-tick check of the registered run; no AZ number depends on it) | cert AZ-ART-TOKRES-S1 (in the repository; the registered analysis re-derived byte-identically from the stored records, EV-CODE, EV-RUN; the engine runs were made once and are not rerun; EV-INDEP for the aggregation only) @AZ§4.2.1",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          597,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1267,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1280,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1301,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1305,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1362,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1363,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1379,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          1392,
+          "D5.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 597,
+          "text": "AZ.A5 ~ D-LINK / SG trap | DZT anomaly set p=8ℓ^a (ℓ^a≡1 mod 4) and AZ 4|q angular rule both \"divisibility by 4\" in different branches; SG-DZT-1, SG-AZ-7 forbid any link: NO relation asserted. AZ states its static-geometry reading for the tested null protocol only (SG-AZ-7), and states that the condition 4x≡0 of AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 is no evidence of a relation to the 4|q rule, to DYAD subgroup selection or to any DZT object.",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1267,
+          "text": "TDRG-DEF-ORIENT DEF (alias TDRG-ORIENT) | P_n listed [v₁..v_n]: S=Σ signed_defect_error(θ_{v_i},θ_{v_{i+1}},N) (TDRG-DEF-SIGNED-DEFECT-ERROR; reversal-odd on defect edges since |·|≤k<N/6); S>0 forward, S<0 reversed; S=0 ⇒ E=signed_centered(δ_{v_n}−δ_{v_1},N) (TDRG-DEF-SIGNED-CENTERED, representative in (−N/2,N/2] — the half-open choice makes signed_centered(±N/2)=+N/2): 0<E<N/2 forward, −N/2<E<0 reversed; S=0 ∧ 2E≡0 (E∈{0,N/2}) ⇒ balanced path-tie (no orientation from the declared invariants; policies treat it as before: bound_path_tie/bound_symmetric inert, trap/bound_multistar ambiguous) | superseded completion: v2.12.13 declared the tie only at S=E=0, and at S=0 ∧ E≡N/2 the v17/v18 engine oriented \"forward\" relative to the node-ID listing (raw_ordered_path) — the arbitrary-label fallback Appendix B rejects; every motif-log and BIND3 result stems from it and is kept [conv: v18 path orientation] EV-NOT-RERUN | reference implementation evidence/tdrg/scripts/tdrg_orient_v2_12_14.py (TDRG-ART-ORIENT-V2-12-14) | >NUMGEN DISC-1/DISC-2 (re-annotation NUMGEN's), OFN REQ-O09-05 (answered), AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 (engine convention of their scopes) @TDRG§6.3",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1280,
+          "text": "AZ-THREADS DEF | A continuous p-resonance (DYAD import-ledger; → D2, reference-only) · B discrete ℤ_N arithmetic (TDRG, bridge-candidate only; owner results are edges to the TDRG nodes; two AZ-owned diagnostics, AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2) · C graph/transfer-zeta diagnostics (AZ-owned); threads firewalled (SG-AZ-3) @AZ",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1301,
+          "text": "TDRG-ALG-TOKEN-CENSUS-LAW ALG | A₀ = set of initial tokens, S₀=A₀∪(−A₀), c_t(y) = number of nodes with token y at tick t | (i) δ_i(t)∈S₀ for every node and tick (at most |S₀|≤2|A₀| distinct tokens ever occur); (ii) a tick whose births have centre snapshot tokens x₁..x_m changes the census by c_{t+1}(y)−c_t(y)=#{a: y≡−x_a}: c_t is coordinatewise non-decreasing, Σ_y c_t(y)=M_t; (iii) the set of signed classes present, I(X_t)={[δ_i]_±}, [x]_±={x,−x}, is invariant at every tick, births included: I(X_t)={[a]_±: a∈A₀} | the object is the global multiset, not node identity (the centre's own token is not conserved); (iii) is a token-state quantity, unchanged by the declared phase gauge and by relabelling; whether it is purely relational is undecided, so it does not close TDR-6 | ¬ growth mechanism, ¬ bridge (SG-10, SG-12) | proposed by AZ, accepted with change, proved and owned by TDR-G | <TDRG-ALG-EVENT-INVENTORY | checked by: AZ-NUM-TOKRES-S1, AZ-NUM-TOKRES-S2 (its registration formulation is the object of the per-tick checks of AZ's registered runs; no AZ number depends on it, none is part of this result) @TDRG§6.13",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1305,
+          "text": "TDRG-ALG-PARENT-CHILD-PHASE ALG | sc: two-body kinematics under a token-persistence hypothesis | star event at tick t₀, centre A with snapshot token x, newborn E; if the next j advances use δ_A=−x and δ_E=x, then θ_E−θ_A≡N/2+2jx (mod N); along the free orbit the separation stays in {N/2,0} for all j iff 4x≡0 (mod N), equivalently ord(2x)≤2: ord 1 iff x∈{0,N/2}, ord 2 iff 4|N and x∈{N/4,3N/4}; for N≡2 (mod 4) no token has order 2 | ¬ bond-persistence or growth mechanism (in a many-node universe further events usually break the hypothesis); no bearing on TDRG-OPEN-LOCKING-FAIL / TDR-26 | proposed by AZ, owned by TDR-G | <TDRG-DEF-STAR | context for: AZ-NUM-TOKRES-S1, AZ-NUM-TOKRES-S2 (names the arithmetic condition of AZ's interventions; not shown to be the mechanism of its effect; AZ's numbers are not part of this result) @TDRG§6.13",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1363,
+          "text": "AZ-NUM-TOKRES-S2 NUM·dx | sc: pinned TDR-G engine with TDRG-DEF-ORIENT; policy bound_symmetric; cells (N,k)∈{(240,16),(242,16),(480,32)}; four initial nodes; node cap 300; endpoint E_θ: M≥θ(N) at the horizon T(N), (T,θ)=(1460,106),(1460,84),(2670,114); endpoint E_100: M≥100 at tick 800; the 2x≡N/2 intervention only at N=240,480; conv: orientation reference of TDR-G v2.12.14 (profile P1; TDRG-DEF-ORIENT unchanged at tdrg-v2.12.15) | the registered paired intervention of AZ-NUM-TOKRES-S1, run in three further cells (1,500 base draws per cell; every arm on the same base draw): replacing one initial token by x with 2x≡0 (mod N) rather than by x±1 raises the probability of the endpoint in all three cells, and by x with 2x≡N/2 in the two cells where such values exist, on both endpoints; all ten contrasts of the single confirmatory family meet the registered support criterion for a risk difference above 0.05 (Holm-adjusted exact McNemar p<0.05 and the lower limit of the 99.5 % simultaneous Agresti–Min interval above 0.05) — E_θ: N=240 +0.2353 [+0.2035, +0.2666] (2x≡0), +0.1507 [+0.1233, +0.1776] (2x≡N/2); N=242 +0.2780 [+0.2435, +0.3118]; N=480 +0.2393 [+0.2065, +0.2715], +0.1580 [+0.1297, +0.1859]; E_100: N=240 +0.2060 [+0.1755, +0.2360], +0.1347 [+0.1083, +0.1606]; N=242 +0.2220 [+0.1913, +0.2521]; N=480 +0.2093 [+0.1787, +0.2394], +0.1427 [+0.1163, +0.1687]; the ten intervals are Bonferroni intervals with nominal 95 % joint coverage under the normal approximation, no exact finite-sample familywise coverage claimed; near-quarter control at N=242, separate from the family (one mixture arm over the four values nearest N/4, 3N/4): E_θ −0.0040 [−0.0144, +0.0064], E_100 −0.0020 [−0.0095, +0.0055], equivalent to the native state within ±0.05; the registered controls read as required | what it is: the total causal effect of the token replacement on each registered endpoint, for the engine, profile, policy, cells, horizons, cap and thresholds of the scope; a separate registration from AZ-NUM-TOKRES-S1, whose scope it does not widen; with it the contrast is observed at N=120,122,240,242,480 | ¬ mechanism (action through the parent–child phase law untested); ¬ dependence or independence of the effect on N, ¬ the endpoints as the same event at different N (θ(N) calibrated on non-resonant native pilot draws; equality of population rates not shown); ¬ other k/N, policies, profiles, horizons or thresholds; ¬ the TDR-26 birth-anchored discriminator, nothing about TDR-26 or any open module of TDR-G; ¬ relation to the 4|q rule, to DYAD cyclic-subgroup selection or to any DZT object (SG-AZ-3, SG-AZ-7); OPEN-P1 untouched; not a TDR-G result (TDR-G receives no separate item for it, PI 16 Nov 2026), not a bridge, no bridge-candidate promoted; does not by itself close AZ-OPEN-PROMO or change the maturity level | <TDRG-DEF-ORIENT (the engine and its orientation convention, as pinned in the scope; owned by TDR-G) | context (not a dependency): TDRG-ALG-PARENT-CHILD-PHASE (names the arithmetic condition of the intervention; not shown to be the mechanism of the effect) | checked law (not a dependency): TDRG-ALG-TOKEN-CENSUS-LAW (its registration formulation is the object of the per-tick check; no violation in the 26,300 campaign runs; no AZ number depends on it) | cert AZ-ART-TOKRES-S2 (in the repository: calibration pilot, registration with its package fixed by hash, authorisation, the 26,300 campaign records, report; the registered analysis re-derived byte-identically from the stored records, EV-CODE, EV-RUN; the engine runs were made once, on the PI's server, and are not rerun; EV-INDEP for the ten statistics from the published discordant counts only) @AZ§4.2.2",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1379,
+          "text": "AZ: AZ-OPEN-SCOPE-ZETA PARTIAL (any graph/transfer-zeta observable dynamical rather than substrate? closed sub-item: the first angular observable is a substrate-geometry diagnostic, TDRG-AZ-STATIC-ZN-4Q; active: a dynamical observable) · AZ-OPEN-SCOPE-ARITH ACTIVE (ℤ_N objects comparable to DYAD p-resonance? needs OPEN-P1 opened + candidate bridge observable + SG-AZ-7) · AZ-OPEN-PROMO ACTIVE (Level-B promotion conditions incl. artifact/transcript provenance; not closed by AZ-NUM-TOKRES-S1 or AZ-NUM-TOKRES-S2) · *AZ:C-open: dynamical graph observable (G_birth(w) sequence — the object has two definitions in the deposited files and has to be fixed before use —, advance-spectrum statistics along trajectory, inter-birth-interval structure e.g. CV ~ TDRG branch-response survivor) null-gated against degree/reciprocal AND ℤ_N geometry nulls; analytic completion of 4|q mechanism (substrate); transfer-zeta determinant/poles as cascade/policy diagnostic (untested)",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1392,
+          "text": "AZ.A5 ~ D-LINK / SG trap: DZT anomaly set p=8ℓ^a (ℓ^a≡1 mod 4) and AZ 4|q angular rule are both \"divisibility by 4\" in different branches; SG-DZT-1, SG-AZ-7 forbid linking; atlas records NO relation asserted. AZ states its static-geometry reading for the tested null protocol only (SG-AZ-7), and states that the condition 4x≡0 of AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 is no evidence of a relation to the 4|q rule, to DYAD subgroup selection or to any DZT object.",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        }
+      ],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-NUM-TOKRES-S2",
+      "range": [
+        303,
+        329
+      ],
+      "home": 1363,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "NUM diagnostic",
+      "action": "RETAIN_HEAD_ENDPOINT_SCOPE",
+      "scope": "Separate registration N240/242/480,k16/16/32, E_theta at calibrated horizons/thresholds and E100 at tick800; ten confirmatory contrasts with RD threshold 0.05, nominal simultaneous coverage, finite scope.",
+      "repair": "Keep two endpoints and cap semantics; exact paired design; near-quarter four-value mixture equivalence and both-slot sham vs native-only detuned; pilot consistency not equivalence test. No N scaling/independence, mechanism, TDR26, bridge or promotion.",
+      "findings": [
+        "A-AZ-05",
+        "A-AZ-11"
+      ],
+      "evidence": "Source reports analysis replay and independent published-count statistics, not independent raw aggregation or engine runs.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 303,
+        "decl_text": "`[NUM diagnostic]` `[RID: AZ-NUM-TOKRES-S2]` `[scope: pinned TDR-G engine with TDRG-DEF-ORIENT; policy bound_symmetric; cells $(N,k)\\in\\{(240,16),(242,16),(480,32)\\}$; four initial nodes; node cap 300; endpoint E_θ: $M\\ge\\theta(N)$ at the horizon $T(N)$, with $(T,\\theta)=(1460,106),(1460,84),(2670,114)$; endpoint E_100: $M\\ge100$ at tick 800; the $2x\\equiv N/2$ intervention only at $N=240,480$]` `[conv: orientation reference of TDR-G v2.12.14 (profile P1), the edition pinned when the runs were made; TDRG-DEF-ORIENT is unchanged at tdrg-v2.12.15]`",
+        "statement_ranges": [
+          [
+            303,
+            329
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1363,
+        "id": "AZ-NUM-TOKRES-S2",
+        "old_text": "AZ-NUM-TOKRES-S2 NUM·dx | sc: pinned TDR-G engine with TDRG-DEF-ORIENT; policy bound_symmetric; cells (N,k)∈{(240,16),(242,16),(480,32)}; four initial nodes; node cap 300; endpoint E_θ: M≥θ(N) at the horizon T(N), (T,θ)=(1460,106),(1460,84),(2670,114); endpoint E_100: M≥100 at tick 800; the 2x≡N/2 intervention only at N=240,480; conv: orientation reference of TDR-G v2.12.14 (profile P1; TDRG-DEF-ORIENT unchanged at tdrg-v2.12.15) | the registered paired intervention of AZ-NUM-TOKRES-S1, run in three further cells (1,500 base draws per cell; every arm on the same base draw): replacing one initial token by x with 2x≡0 (mod N) rather than by x±1 raises the probability of the endpoint in all three cells, and by x with 2x≡N/2 in the two cells where such values exist, on both endpoints; all ten contrasts of the single confirmatory family meet the registered support criterion for a risk difference above 0.05 (Holm-adjusted exact McNemar p<0.05 and the lower limit of the 99.5 % simultaneous Agresti–Min interval above 0.05) — E_θ: N=240 +0.2353 [+0.2035, +0.2666] (2x≡0), +0.1507 [+0.1233, +0.1776] (2x≡N/2); N=242 +0.2780 [+0.2435, +0.3118]; N=480 +0.2393 [+0.2065, +0.2715], +0.1580 [+0.1297, +0.1859]; E_100: N=240 +0.2060 [+0.1755, +0.2360], +0.1347 [+0.1083, +0.1606]; N=242 +0.2220 [+0.1913, +0.2521]; N=480 +0.2093 [+0.1787, +0.2394], +0.1427 [+0.1163, +0.1687]; the ten intervals are Bonferroni intervals with nominal 95 % joint coverage under the normal approximation, no exact finite-sample familywise coverage claimed; near-quarter control at N=242, separate from the family (one mixture arm over the four values nearest N/4, 3N/4): E_θ −0.0040 [−0.0144, +0.0064], E_100 −0.0020 [−0.0095, +0.0055], equivalent to the native state within ±0.05; the registered controls read as required | what it is: the total causal effect of the token replacement on each registered endpoint, for the engine, profile, policy, cells, horizons, cap and thresholds of the scope; a separate registration from AZ-NUM-TOKRES-S1, whose scope it does not widen; with it the contrast is observed at N=120,122,240,242,480 | ¬ mechanism (action through the parent–child phase law untested); ¬ dependence or independence of the effect on N, ¬ the endpoints as the same event at different N (θ(N) calibrated on non-resonant native pilot draws; equality of population rates not shown); ¬ other k/N, policies, profiles, horizons or thresholds; ¬ the TDR-26 birth-anchored discriminator, nothing about TDR-26 or any open module of TDR-G; ¬ relation to the 4|q rule, to DYAD cyclic-subgroup selection or to any DZT object (SG-AZ-3, SG-AZ-7); OPEN-P1 untouched; not a TDR-G result (TDR-G receives no separate item for it, PI 16 Nov 2026), not a bridge, no bridge-candidate promoted; does not by itself close AZ-OPEN-PROMO or change the maturity level | <TDRG-DEF-ORIENT (the engine and its orientation convention, as pinned in the scope; owned by TDR-G) | context (not a dependency): TDRG-ALG-PARENT-CHILD-PHASE (names the arithmetic condition of the intervention; not shown to be the mechanism of the effect) | checked law (not a dependency): TDRG-ALG-TOKEN-CENSUS-LAW (its registration formulation is the object of the per-tick check; no violation in the 26,300 campaign runs; no AZ number depends on it) | cert AZ-ART-TOKRES-S2 (in the repository: calibration pilot, registration with its package fixed by hash, authorisation, the 26,300 campaign records, report; the registered analysis re-derived byte-identically from the stored records, EV-CODE, EV-RUN; the engine runs were made once, on the PI's server, and are not rerun; EV-INDEP for the ten statistics from the published discordant counts only) @AZ§4.2.2",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          597,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1267,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1280,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1301,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1305,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1363,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1379,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          1392,
+          "D5.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 597,
+          "text": "AZ.A5 ~ D-LINK / SG trap | DZT anomaly set p=8ℓ^a (ℓ^a≡1 mod 4) and AZ 4|q angular rule both \"divisibility by 4\" in different branches; SG-DZT-1, SG-AZ-7 forbid any link: NO relation asserted. AZ states its static-geometry reading for the tested null protocol only (SG-AZ-7), and states that the condition 4x≡0 of AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 is no evidence of a relation to the 4|q rule, to DYAD subgroup selection or to any DZT object.",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1267,
+          "text": "TDRG-DEF-ORIENT DEF (alias TDRG-ORIENT) | P_n listed [v₁..v_n]: S=Σ signed_defect_error(θ_{v_i},θ_{v_{i+1}},N) (TDRG-DEF-SIGNED-DEFECT-ERROR; reversal-odd on defect edges since |·|≤k<N/6); S>0 forward, S<0 reversed; S=0 ⇒ E=signed_centered(δ_{v_n}−δ_{v_1},N) (TDRG-DEF-SIGNED-CENTERED, representative in (−N/2,N/2] — the half-open choice makes signed_centered(±N/2)=+N/2): 0<E<N/2 forward, −N/2<E<0 reversed; S=0 ∧ 2E≡0 (E∈{0,N/2}) ⇒ balanced path-tie (no orientation from the declared invariants; policies treat it as before: bound_path_tie/bound_symmetric inert, trap/bound_multistar ambiguous) | superseded completion: v2.12.13 declared the tie only at S=E=0, and at S=0 ∧ E≡N/2 the v17/v18 engine oriented \"forward\" relative to the node-ID listing (raw_ordered_path) — the arbitrary-label fallback Appendix B rejects; every motif-log and BIND3 result stems from it and is kept [conv: v18 path orientation] EV-NOT-RERUN | reference implementation evidence/tdrg/scripts/tdrg_orient_v2_12_14.py (TDRG-ART-ORIENT-V2-12-14) | >NUMGEN DISC-1/DISC-2 (re-annotation NUMGEN's), OFN REQ-O09-05 (answered), AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 (engine convention of their scopes) @TDRG§6.3",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1280,
+          "text": "AZ-THREADS DEF | A continuous p-resonance (DYAD import-ledger; → D2, reference-only) · B discrete ℤ_N arithmetic (TDRG, bridge-candidate only; owner results are edges to the TDRG nodes; two AZ-owned diagnostics, AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2) · C graph/transfer-zeta diagnostics (AZ-owned); threads firewalled (SG-AZ-3) @AZ",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1301,
+          "text": "TDRG-ALG-TOKEN-CENSUS-LAW ALG | A₀ = set of initial tokens, S₀=A₀∪(−A₀), c_t(y) = number of nodes with token y at tick t | (i) δ_i(t)∈S₀ for every node and tick (at most |S₀|≤2|A₀| distinct tokens ever occur); (ii) a tick whose births have centre snapshot tokens x₁..x_m changes the census by c_{t+1}(y)−c_t(y)=#{a: y≡−x_a}: c_t is coordinatewise non-decreasing, Σ_y c_t(y)=M_t; (iii) the set of signed classes present, I(X_t)={[δ_i]_±}, [x]_±={x,−x}, is invariant at every tick, births included: I(X_t)={[a]_±: a∈A₀} | the object is the global multiset, not node identity (the centre's own token is not conserved); (iii) is a token-state quantity, unchanged by the declared phase gauge and by relabelling; whether it is purely relational is undecided, so it does not close TDR-6 | ¬ growth mechanism, ¬ bridge (SG-10, SG-12) | proposed by AZ, accepted with change, proved and owned by TDR-G | <TDRG-ALG-EVENT-INVENTORY | checked by: AZ-NUM-TOKRES-S1, AZ-NUM-TOKRES-S2 (its registration formulation is the object of the per-tick checks of AZ's registered runs; no AZ number depends on it, none is part of this result) @TDRG§6.13",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1305,
+          "text": "TDRG-ALG-PARENT-CHILD-PHASE ALG | sc: two-body kinematics under a token-persistence hypothesis | star event at tick t₀, centre A with snapshot token x, newborn E; if the next j advances use δ_A=−x and δ_E=x, then θ_E−θ_A≡N/2+2jx (mod N); along the free orbit the separation stays in {N/2,0} for all j iff 4x≡0 (mod N), equivalently ord(2x)≤2: ord 1 iff x∈{0,N/2}, ord 2 iff 4|N and x∈{N/4,3N/4}; for N≡2 (mod 4) no token has order 2 | ¬ bond-persistence or growth mechanism (in a many-node universe further events usually break the hypothesis); no bearing on TDRG-OPEN-LOCKING-FAIL / TDR-26 | proposed by AZ, owned by TDR-G | <TDRG-DEF-STAR | context for: AZ-NUM-TOKRES-S1, AZ-NUM-TOKRES-S2 (names the arithmetic condition of AZ's interventions; not shown to be the mechanism of its effect; AZ's numbers are not part of this result) @TDRG§6.13",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1379,
+          "text": "AZ: AZ-OPEN-SCOPE-ZETA PARTIAL (any graph/transfer-zeta observable dynamical rather than substrate? closed sub-item: the first angular observable is a substrate-geometry diagnostic, TDRG-AZ-STATIC-ZN-4Q; active: a dynamical observable) · AZ-OPEN-SCOPE-ARITH ACTIVE (ℤ_N objects comparable to DYAD p-resonance? needs OPEN-P1 opened + candidate bridge observable + SG-AZ-7) · AZ-OPEN-PROMO ACTIVE (Level-B promotion conditions incl. artifact/transcript provenance; not closed by AZ-NUM-TOKRES-S1 or AZ-NUM-TOKRES-S2) · *AZ:C-open: dynamical graph observable (G_birth(w) sequence — the object has two definitions in the deposited files and has to be fixed before use —, advance-spectrum statistics along trajectory, inter-birth-interval structure e.g. CV ~ TDRG branch-response survivor) null-gated against degree/reciprocal AND ℤ_N geometry nulls; analytic completion of 4|q mechanism (substrate); transfer-zeta determinant/poles as cascade/policy diagnostic (untested)",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1392,
+          "text": "AZ.A5 ~ D-LINK / SG trap: DZT anomaly set p=8ℓ^a (ℓ^a≡1 mod 4) and AZ 4|q angular rule are both \"divisibility by 4\" in different branches; SG-DZT-1, SG-AZ-7 forbid linking; atlas records NO relation asserted. AZ states its static-geometry reading for the tested null protocol only (SG-AZ-7), and states that the condition 4x≡0 of AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 is no evidence of a relation to the 4|q rule, to DYAD subgroup selection or to any DZT object.",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        }
+      ],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "PROP-AZ-CORE-EQUIV",
+      "range": [
+        361,
+        378
+      ],
+      "home": 1357,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_HEAD_PROOF_SCOPE",
+      "scope": "Finite simple undirected graph exported with both orientations; cyclic nonbacktracking including closing transition; R(G) equals directed orientations of 2-core edges.",
+      "repair": "Retain written proof as grade basis; no strong connectivity, arbitrary directed or multigraph extension. Separate reported 2,141,014 enumeration and later 2,131,019 labelled graphs ≤7 finite corroboration; not same run.",
+      "findings": [
+        "A-AZ-08",
+        "A-AZ-09"
+      ],
+      "evidence": "Written owner proof inspected; distinct finite corroboration source reports, no fresh run.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 361,
+        "decl_text": "`[THM]` `[RID: PROP-AZ-CORE-EQUIV]` `[proof: written derivation, below]` **PROP-AZ-CORE-EQUIV — the export core equals DEF-AZ-CORE.**  ",
+        "statement_ranges": [
+          [
+            361,
+            378
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1357,
+        "id": "PROP-AZ-CORE-EQUIV",
+        "old_text": "PROP-AZ-CORE-EQUIV THM | sc: finite simple undirected graph, both-orientation export, no multiedges/self-loops; closed walks non-backtracking at every index, the closing one included | the set of directed edges on a directed cycle of the Hashimoto transition digraph (DEF-AZ-CORE) = both orientations of the edges of the 2-core; proof: written derivation (closed non-backtracking walk ⇒ minimum degree ≥2; non-bridge edge on a simple cycle; bridge edge between two cycle-carrying sides) | ¬ strong connectivity (a bidirected cycle splits into two SCCs; every directed 2-core edge lies in some cyclic SCC); ¬ arbitrary directed exports or multigraphs; false if backtracking is allowed where the walk closes | corroboration, not the basis of the grade: the reported enumeration AZ-ART-PROP-CORE-EQUIV (2,141,014 graphs, 0 counterexamples; source-reported, EV-NOT-RERUN) and, separately, cert AZ-ART-CORE-EQUIV-CHECK (R(G) from the definition against the 2-core on all 2,131,019 labelled simple graphs with ≤7 vertices, 0 mismatches; EV-CODE, EV-RUN; not a rerun of the former) @AZ§4.3.2",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          1357,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-ALG-ANTIPODAL-LOWORDER",
+      "range": [
+        380,
+        384
+      ],
+      "home": 1291,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_HEAD_CORRECT_B8B_LOCATOR",
+      "scope": "Full antipodal-band graph, both orientations; no lengths 2/3, odd Lk<N/2 necessary obstruction; four-cycle construction requires even N and integer 1≤k<N/6 per prior A-AZ-01 referral.",
+      "repair": "Use exact registered head L1291, not retraction context L1360 named in B8b.11. Keep k=0 matching exception, no odd existence sufficiency or arbitrary subgraph result. Odd-nine-walk witness distinct from source-reported trace4212 graph locus; do not replace by audit full-graph count. Earlier audit calculation SESSION pending owner review; full angular iff remains HEUR, retired theorem not restored.",
+      "findings": [
+        "A-AZ-01",
+        "A-AZ-04",
+        "A-AZ-06"
+      ],
+      "evidence": "Source-reported corrected artifact and separate audit SESSION referral; no producer recovery or replay.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 382,
+        "decl_text": "(1) There is no closed non-backtracking walk of length 2 or 3 under $k<N/6$. (2) Length 4 is the first possible/constructible non-backtracking closure scale in the full antipodal-band geometry. (3) **Odd-closure obstruction threshold:** for odd $L$, closed non-backtracking walks are impossible when $Lk<N/2$; when $Lk\\ge N/2$ the displacement obstruction is removed, but existence still depends on the discrete displacement set and the available vertices/edges (the threshold is a necessary obstruction bound, not a sufficiency theorem). Verified: at $N=120,k=8$, existence is confirmed by an explicit $L=9$ walk ($\\operatorname{Tr}(B^9)\\ne0$), and $\\operatorname{Tr}(B^L)=0$ for odd $L\\in\\{1,3,5,7\\}$. `[RID: AZ-ALG-ANTIPODAL-LOWORDER]` `[artifact: AZ-ART-ANTIPODAL-LOWORDER]`  ",
+        "statement_ranges": [
+          [
+            380,
+            384
+          ],
+          [
+            398,
+            432
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1291,
+        "id": "AZ-ALG-ANTIPODAL-LOWORDER",
+        "old_text": "AZ-ALG-ANTIPODAL-LOWORDER ALG | sc: full antipodal-band graph on ℤ_N (edge iff displacement within k of N/2), k<N/6, both orientations | (1) no closed non-backtracking walk of length 2 or 3; (2) length 4 = first constructible closure; (3) odd L: closure impossible when Lk<N/2 (necessary bound only); N=120,k=8: Tr(B^L)=0 for L∈{1,3,5,7}, Tr(B⁹)≠0 | ¬ arbitrary induced/random core subgraphs | ≡~ TDRG narrow-band @AZ",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          1290,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1291,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1358,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1290,
+          "text": "TDRG-THM-NARROW-BAND-EXCLUSION THM | k<N/6 ⇒ |E_def∩K₃|≤2 (no fully defective K₃) | ≡ OFN IMP-O08-04B | the owner cites AZ-ALG-ANTIPODAL-LOWORDER (pin az-v0.10) as AZ's strict generalisation (odd L impossible for Lk<N/2); the same arithmetic in two homes, cross-cited @TDRG",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1358,
+          "text": "TDRG-AZ-STATIC-ZN-4Q NUM·dx · bridge-disqualified (the link to the low-order obstruction is HEUR) | chain 1 (N=120, k=8, bound_symmetric, Core(G_T), full spectrum, Null0+Null1, 1000 nulls × 5 seeds): R_q elevated for 4|q (q∈{4,8,12,20,24}), ≈0 for q with an odd prime factor (3,5,15); generic even-q elevation = bidirected-export artifact collapsing under Null1; 4|q persists above Null1 (z-scores artifact-scoped, AZ-ART-PHASE2-N120-CORE); chain 2 (N∈{120,180,240}, core-matched random-theta antipodal-band null, a per-q comparison, not a 1000-null × 5-seed report; AZ-ART-THETA-CORE-MATCHED): 4|q reproduced with no TDR-G dynamics; strong set tracks 2-adic divisors of N (q=16 only at N=240) ⇒ read as static ℤ_N antipodal-band geometry, not a TDR-G dynamical signal, at the scope of the tested null protocol (one null family, three N); nothing is asserted for every antipodal-band graph or every N (SG-AZ-7) | mechanism partly = low-order obstruction (AZ-ALG-ANTIPODAL-LOWORDER; 4-dominated cycles), the link HEUR; k-dependence prediction falsified | both certifying artifacts source-reported (AZ §9) @AZ§4.3.3",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1360,
+          "text": "*AZ:retractions RET | G_cumulative lead signal (Null0-only ~1.5×; Null1 ratio ~1.00) · \"Core(G_T)/G_T spectrally generic\" (radius bug) · 4|q as TDR-G dynamical law · THM-AZ-ANTIPODAL-4Q v1 (\"Tr(B^L)=0 all odd L\", \"eigenphases exactly at 4th roots\"): counterexample N=120,k=8 walk 0→68→16→84→32→99→46→113→60→0, Tr(B⁹)=4212≠0 · even non-4|q suppression (q∈{2,6,10}) unstable (present 120, gone 180, reversed 240) · \"4|q weakens as k/N rises\" falsified (N=120, k∈{4,8,12,16,19}: R₄ 0.75→0.97) @AZ",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-EXPORT-ZETA-SPECTRUM",
+      "range": [
+        547,
+        547
+      ],
+      "home": 1379,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "BLOCKED_EXPORT",
+      "action": "ADD_EXACT_EXPORT_ID",
+      "scope": "Hashimoto/transfer-zeta spectral statistics; engineering certified; cross-branch use blocked OPEN-P1.",
+      "repair": "Distinct export contract, not active import or proof; static 4|q remains disqualified.",
+      "findings": [
+        "A-AZ-06",
+        "A-AZ-07"
+      ],
+      "evidence": "Owner status/contract inspected; no new closure or evidence verification.",
+      "kind": "EXPORT_CONTRACT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 547,
+        "decl_text": "- [RID: AZ-EXPORT-ZETA-SPECTRUM] :: Hashimoto/transfer-zeta spectral statistics :: engine `[ENG PASS]`; cross-branch use still blocked by OPEN-P1",
+        "statement_ranges": [
+          [
+            547,
+            547
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1379,
+        "id": "AZ-EXPORT-ZETA-SPECTRUM",
+        "old_text": "AZ: AZ-OPEN-SCOPE-ZETA PARTIAL (any graph/transfer-zeta observable dynamical rather than substrate? closed sub-item: the first angular observable is a substrate-geometry diagnostic, TDRG-AZ-STATIC-ZN-4Q; active: a dynamical observable) · AZ-OPEN-SCOPE-ARITH ACTIVE (ℤ_N objects comparable to DYAD p-resonance? needs OPEN-P1 opened + candidate bridge observable + SG-AZ-7) · AZ-OPEN-PROMO ACTIVE (Level-B promotion conditions incl. artifact/transcript provenance; not closed by AZ-NUM-TOKRES-S1 or AZ-NUM-TOKRES-S2) · *AZ:C-open: dynamical graph observable (G_birth(w) sequence — the object has two definitions in the deposited files and has to be fixed before use —, advance-spectrum statistics along trajectory, inter-birth-interval structure e.g. CV ~ TDRG branch-response survivor) null-gated against degree/reciprocal AND ℤ_N geometry nulls; analytic completion of 4|q mechanism (substrate); transfer-zeta determinant/poles as cascade/policy diagnostic (untested)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D5.L3 L1379; distinct keyed subrecord"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-EXPORT-ADVANCE-SPECTRUM",
+      "range": [
+        549,
+        549
+      ],
+      "home": 1379,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "BLOCKED_EXPORT",
+      "action": "ADD_EXACT_EXPORT_ID",
+      "scope": "Branch-local TDR-G advance-spectrum statistics candidate until OPEN-P1 defines bridge observable.",
+      "repair": "Distinct contract; contextual candidate, no bridge result or actual transfer.",
+      "findings": [
+        "A-AZ-07",
+        "A-AZ-10"
+      ],
+      "evidence": "Owner status/contract inspected; no new closure or evidence verification.",
+      "kind": "EXPORT_CONTRACT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 549,
+        "decl_text": "- [RID: AZ-EXPORT-ADVANCE-SPECTRUM] :: TDR-G advance-spectrum statistics as candidate OPEN-P1 observable :: branch-local until OPEN-P1 defines a bridge observable",
+        "statement_ranges": [
+          [
+            549,
+            549
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1379,
+        "id": "AZ-EXPORT-ADVANCE-SPECTRUM",
+        "old_text": "AZ: AZ-OPEN-SCOPE-ZETA PARTIAL (any graph/transfer-zeta observable dynamical rather than substrate? closed sub-item: the first angular observable is a substrate-geometry diagnostic, TDRG-AZ-STATIC-ZN-4Q; active: a dynamical observable) · AZ-OPEN-SCOPE-ARITH ACTIVE (ℤ_N objects comparable to DYAD p-resonance? needs OPEN-P1 opened + candidate bridge observable + SG-AZ-7) · AZ-OPEN-PROMO ACTIVE (Level-B promotion conditions incl. artifact/transcript provenance; not closed by AZ-NUM-TOKRES-S1 or AZ-NUM-TOKRES-S2) · *AZ:C-open: dynamical graph observable (G_birth(w) sequence — the object has two definitions in the deposited files and has to be fixed before use —, advance-spectrum statistics along trajectory, inter-birth-interval structure e.g. CV ~ TDRG branch-response survivor) null-gated against degree/reciprocal AND ℤ_N geometry nulls; analytic completion of 4|q mechanism (substrate); transfer-zeta determinant/poles as cascade/policy diagnostic (untested)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D5.L3 L1379; distinct keyed subrecord"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-EXPORT-TDR26-BIRTH-WINDOW",
+      "range": [
+        550,
+        550
+      ],
+      "home": 1379,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "BLOCKED_EXPORT",
+      "action": "ADD_EXACT_EXPORT_ID",
+      "scope": "Branch-local TDR-26 birth-anchored discriminator requires OPEN-P1 plus source batch-scale validation.",
+      "repair": "Preserve NUM vs HEUR classifier scope and distinct from token intervention endpoints; no universal classifier.",
+      "findings": [
+        "A-AZ-07",
+        "A-AZ-11"
+      ],
+      "evidence": "Owner status/contract inspected; no new closure or evidence verification.",
+      "kind": "EXPORT_CONTRACT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 550,
+        "decl_text": "- [RID: AZ-EXPORT-TDR26-BIRTH-WINDOW] :: TDR-26 birth-anchored memory-window discriminator :: branch-local until OPEN-P1 + source batch-scale validation",
+        "statement_ranges": [
+          [
+            550,
+            550
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1379,
+        "id": "AZ-EXPORT-TDR26-BIRTH-WINDOW",
+        "old_text": "AZ: AZ-OPEN-SCOPE-ZETA PARTIAL (any graph/transfer-zeta observable dynamical rather than substrate? closed sub-item: the first angular observable is a substrate-geometry diagnostic, TDRG-AZ-STATIC-ZN-4Q; active: a dynamical observable) · AZ-OPEN-SCOPE-ARITH ACTIVE (ℤ_N objects comparable to DYAD p-resonance? needs OPEN-P1 opened + candidate bridge observable + SG-AZ-7) · AZ-OPEN-PROMO ACTIVE (Level-B promotion conditions incl. artifact/transcript provenance; not closed by AZ-NUM-TOKRES-S1 or AZ-NUM-TOKRES-S2) · *AZ:C-open: dynamical graph observable (G_birth(w) sequence — the object has two definitions in the deposited files and has to be fixed before use —, advance-spectrum statistics along trajectory, inter-birth-interval structure e.g. CV ~ TDRG branch-response survivor) null-gated against degree/reciprocal AND ℤ_N geometry nulls; analytic completion of 4|q mechanism (substrate); transfer-zeta determinant/poles as cascade/policy diagnostic (untested)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D5.L3 L1379; distinct keyed subrecord"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-ART-AZV5-REGISTRY",
+      "range": [
+        558,
+        560
+      ],
+      "home": 1356,
+      "layer": "D5.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "RETAIN_EVIDENCE_REF",
+      "scope": "Registry ten files, nine original hash matches plus regenerated synthetic benchmark report with same registered hash; owner reports AZ-1A/solver/AZ-1B replay. Phase2 harness outside received registry.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor with the stated access/execution limits; G5 binding/custody assessment still required.",
+      "findings": [
+        "A-AZ-07"
+      ],
+      "evidence": "SOURCE_REPORTED_PRIOR_CUSTODY_AND_REPLAY",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 558,
+        "decl_text": "- [RID: AZ-ART-AZV5-REGISTRY] :: `az_v5` package + SHA-256 manifest, as received: the AZ-1A/AZ-1B registry of ten files (lib/hashimoto, graphgen, graphio, manifest; benchmark_ladder; validate_solver; az1b_certify; two benchmark files; the synthetic benchmark report) :: certified engine, exit-code-gated; **canonical hash source** for these ten files :: `[ENG PASS]`  ",
+        "statement_ranges": [
+          [
+            558,
+            560
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1356,
+        "id": "AZ-ART-AZV5-REGISTRY",
+        "old_text": "AZ-1A/1B/1C ENG PASS | Hashimoto engine certified on benchmark ladder (directed/bidirected cycles, bouquet 2^{1/4}, disjoint unions; sparse vs dense <10⁻⁶); fixes gen_bouquet off-by-one, gen_from_json precedence, O(m³) eigensolver (ARPACK which='LM', dense fallback); TDR-G ingestion/export/provenance round-trip with checksums, loud-fail manifest validator; az_v5 hashed package (AZ-ART-AZV5-REGISTRY canonical hash source); manifest checks k/N consistency, ≥1000 nulls, artifact_paths, birth_window_status | power-iteration spectral radius mis-handled ±R dominant pairs (2.879 vs true 3.306 on N=120 core) → AZ-ART-SPECTRAL-RADIUS-PATCH | evidence (AZ §9, per artifact; the Thread C files are in the repository only in part): deposited and replayed — the AZ-1A/AZ-1B registry state of ten files (AZ-ART-AZV5-REGISTRY: nine original files with hashes equal to the registry, the synthetic benchmark report regenerated with the registry's hash; ladder, solver acceptance and AZ-1B gate replayed, exit code 0; EV-BYTES, EV-HASH, EV-RUN) and az1b_certify.py (AZ-ART-AZ1B-CERTIFY), which reads no TDR-G export, so the real-TDR-G-export part of AZ-1B is source-reported; source-reported (EV-SRC-REPORTED, EV-NOT-RERUN; not described as recreated) — the Phase-2 harness (not an entry of the received registry), AZ-ART-SPECTRAL-RADIUS-PATCH, the frozen conventions state with CONV-AZ-ANGLE-ZERO (the deposited conventions file lacks it), and the Phase-2 reports and certificates cited on the nodes of this block; the owner keeps the [ENG PASS] records with these limits @AZ§4.3.1,§9",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          1356,
+          "D5.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-ART-CONVENTIONS-FROZEN",
+      "range": [
+        561,
+        562
+      ],
+      "home": 1283,
+      "layer": "D5.L1",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "ADD_EXACT_EVIDENCE_REF",
+      "scope": "Deposited namesake lacks eps-angle and manifest conventions; exact cited frozen state UNVERIFIED. Link convention object L1281 and ENG context L1356 separately; do not authenticate by basename.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor with the stated access/execution limits; G5 binding/custody assessment still required.",
+      "findings": [
+        "A-AZ-07",
+        "A-AZ-09"
+      ],
+      "evidence": "CUSTODY_GAP_UNVERIFIED_EXACT_STATE",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 561,
+        "decl_text": "- [RID: AZ-ART-CONVENTIONS-FROZEN] :: `CONVENTIONS_FROZEN.md` (CONV-AZ-GRAPH-EXPORT, DEF-AZ-CORE, CONV-AZ-SPECTRUM-MODE, CONV-AZ-STATS-MULTITEST, CONV-AZ-NULLS, CONV-AZ-ANGLE-ZERO, SG-PLAN-*) :: frozen conventions :: `[ENG PASS]`  ",
+        "statement_ranges": [
+          [
+            561,
+            562
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1283,
+        "id": "AZ-ART-CONVENTIONS-FROZEN",
+        "old_text": "CONV-AZ-STATS DEF | R_q=|mean exp(iqθ_ℓ)| over Hashimoto eigenphases; R_max over frozen divisor set Q_N (multi-test at R_max); CONV-AZ-ANGLE-ZERO ε=10⁻¹⁰, n_eigs total/used reported; nulls: Null0 degree-exact directed double-edge swap, Null1 reciprocal-pair-preserving swap, ℤ_N random-theta antipodal-band geometry null (raw, core-matched); candidate claims need ≥1000 nulls; graph objects G_T / Core(G_T) / G_birth(w) / G_cumulative; spectrum modes full / leading-K / trace-moment @AZ",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1281,
+          "text": "CONV-AZ-GRAPH-EXPORT (AZ-OPEN-EDGE-EXPORT RESOLVED) DEF | symmetric defect pair {a,b} exported as directed (a,b),(b,a); Hashimoto operator B is 2|E|×2|E|; one-edge-per-pair silently empties extract_recurrent_core @AZ",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1356,
+          "text": "AZ-1A/1B/1C ENG PASS | Hashimoto engine certified on benchmark ladder (directed/bidirected cycles, bouquet 2^{1/4}, disjoint unions; sparse vs dense <10⁻⁶); fixes gen_bouquet off-by-one, gen_from_json precedence, O(m³) eigensolver (ARPACK which='LM', dense fallback); TDR-G ingestion/export/provenance round-trip with checksums, loud-fail manifest validator; az_v5 hashed package (AZ-ART-AZV5-REGISTRY canonical hash source); manifest checks k/N consistency, ≥1000 nulls, artifact_paths, birth_window_status | power-iteration spectral radius mis-handled ±R dominant pairs (2.879 vs true 3.306 on N=120 core) → AZ-ART-SPECTRAL-RADIUS-PATCH | evidence (AZ §9, per artifact; the Thread C files are in the repository only in part): deposited and replayed — the AZ-1A/AZ-1B registry state of ten files (AZ-ART-AZV5-REGISTRY: nine original files with hashes equal to the registry, the synthetic benchmark report regenerated with the registry's hash; ladder, solver acceptance and AZ-1B gate replayed, exit code 0; EV-BYTES, EV-HASH, EV-RUN) and az1b_certify.py (AZ-ART-AZ1B-CERTIFY), which reads no TDR-G export, so the real-TDR-G-export part of AZ-1B is source-reported; source-reported (EV-SRC-REPORTED, EV-NOT-RERUN; not described as recreated) — the Phase-2 harness (not an entry of the received registry), AZ-ART-SPECTRAL-RADIUS-PATCH, the frozen conventions state with CONV-AZ-ANGLE-ZERO (the deposited conventions file lacks it), and the Phase-2 reports and certificates cited on the nodes of this block; the owner keeps the [ENG PASS] records with these limits @AZ§4.3.1,§9",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-ART-AZ1B-CERTIFY",
+      "range": [
+        563,
+        564
+      ],
+      "home": 1356,
+      "layer": "D5.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "RETAIN_EVIDENCE_REF",
+      "scope": "Owner-reported deposited hash and exit0 replay of synthetic/manifest suite; reads no real TDR-G export. Real export claim source-reported.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor with the stated access/execution limits; G5 binding/custody assessment still required.",
+      "findings": [
+        "A-AZ-07"
+      ],
+      "evidence": "SOURCE_REPORTED_PRIOR_CUSTODY_AND_REPLAY",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 563,
+        "decl_text": "- [RID: AZ-ART-AZ1B-CERTIFY] :: `az1b_certify.py` ingestion/export/provenance + manifest-hardening certification suite :: `[ENG PASS]`  ",
+        "statement_ranges": [
+          [
+            563,
+            564
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1356,
+        "id": "AZ-ART-AZ1B-CERTIFY",
+        "old_text": "AZ-1A/1B/1C ENG PASS | Hashimoto engine certified on benchmark ladder (directed/bidirected cycles, bouquet 2^{1/4}, disjoint unions; sparse vs dense <10⁻⁶); fixes gen_bouquet off-by-one, gen_from_json precedence, O(m³) eigensolver (ARPACK which='LM', dense fallback); TDR-G ingestion/export/provenance round-trip with checksums, loud-fail manifest validator; az_v5 hashed package (AZ-ART-AZV5-REGISTRY canonical hash source); manifest checks k/N consistency, ≥1000 nulls, artifact_paths, birth_window_status | power-iteration spectral radius mis-handled ±R dominant pairs (2.879 vs true 3.306 on N=120 core) → AZ-ART-SPECTRAL-RADIUS-PATCH | evidence (AZ §9, per artifact; the Thread C files are in the repository only in part): deposited and replayed — the AZ-1A/AZ-1B registry state of ten files (AZ-ART-AZV5-REGISTRY: nine original files with hashes equal to the registry, the synthetic benchmark report regenerated with the registry's hash; ladder, solver acceptance and AZ-1B gate replayed, exit code 0; EV-BYTES, EV-HASH, EV-RUN) and az1b_certify.py (AZ-ART-AZ1B-CERTIFY), which reads no TDR-G export, so the real-TDR-G-export part of AZ-1B is source-reported; source-reported (EV-SRC-REPORTED, EV-NOT-RERUN; not described as recreated) — the Phase-2 harness (not an entry of the received registry), AZ-ART-SPECTRAL-RADIUS-PATCH, the frozen conventions state with CONV-AZ-ANGLE-ZERO (the deposited conventions file lacks it), and the Phase-2 reports and certificates cited on the nodes of this block; the owner keeps the [ENG PASS] records with these limits @AZ§4.3.1,§9",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          1356,
+          "D5.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-ART-SPECTRAL-RADIUS-PATCH",
+      "range": [
+        565,
+        566
+      ],
+      "home": 1356,
+      "layer": "D5.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "RETAIN_EVIDENCE_REF",
+      "scope": "Source-reported ARPACK patch and dense agreement; no fresh bytes, exact execution or producer verification.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor with the stated access/execution limits; G5 binding/custody assessment still required.",
+      "findings": [
+        "A-AZ-07"
+      ],
+      "evidence": "SOURCE_REPORTED_NOT_RERUN",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 565,
+        "decl_text": "- [RID: AZ-ART-SPECTRAL-RADIUS-PATCH] :: `spectral_radius_patch.py` (ARPACK `which='LM'`; replaces buggy power-iteration that mis-handles $\\pm R$ dominant pairs; certified to dense $<10^{-6}$) :: `[ENG PASS]`  ",
+        "statement_ranges": [
+          [
+            565,
+            566
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1356,
+        "id": "AZ-ART-SPECTRAL-RADIUS-PATCH",
+        "old_text": "AZ-1A/1B/1C ENG PASS | Hashimoto engine certified on benchmark ladder (directed/bidirected cycles, bouquet 2^{1/4}, disjoint unions; sparse vs dense <10⁻⁶); fixes gen_bouquet off-by-one, gen_from_json precedence, O(m³) eigensolver (ARPACK which='LM', dense fallback); TDR-G ingestion/export/provenance round-trip with checksums, loud-fail manifest validator; az_v5 hashed package (AZ-ART-AZV5-REGISTRY canonical hash source); manifest checks k/N consistency, ≥1000 nulls, artifact_paths, birth_window_status | power-iteration spectral radius mis-handled ±R dominant pairs (2.879 vs true 3.306 on N=120 core) → AZ-ART-SPECTRAL-RADIUS-PATCH | evidence (AZ §9, per artifact; the Thread C files are in the repository only in part): deposited and replayed — the AZ-1A/AZ-1B registry state of ten files (AZ-ART-AZV5-REGISTRY: nine original files with hashes equal to the registry, the synthetic benchmark report regenerated with the registry's hash; ladder, solver acceptance and AZ-1B gate replayed, exit code 0; EV-BYTES, EV-HASH, EV-RUN) and az1b_certify.py (AZ-ART-AZ1B-CERTIFY), which reads no TDR-G export, so the real-TDR-G-export part of AZ-1B is source-reported; source-reported (EV-SRC-REPORTED, EV-NOT-RERUN; not described as recreated) — the Phase-2 harness (not an entry of the received registry), AZ-ART-SPECTRAL-RADIUS-PATCH, the frozen conventions state with CONV-AZ-ANGLE-ZERO (the deposited conventions file lacks it), and the Phase-2 reports and certificates cited on the nodes of this block; the owner keeps the [ENG PASS] records with these limits @AZ§4.3.1,§9",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          1356,
+          "D5.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-ART-PROP-CORE-EQUIV",
+      "range": [
+        567,
+        568
+      ],
+      "home": 1357,
+      "layer": "D5.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "RETAIN_EVIDENCE_REF",
+      "scope": "Original 2,141,014 graph enumeration source-reported; corroboration only, not proof basis and not later finite checker.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor with the stated access/execution limits; G5 binding/custody assessment still required.",
+      "findings": [
+        "A-AZ-07"
+      ],
+      "evidence": "SOURCE_REPORTED_NOT_RERUN",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 567,
+        "decl_text": "- [RID: AZ-ART-PROP-CORE-EQUIV] :: `prove_core_equiv.py` + `CORE_EQUIV_CERT_aggregate.json` + `CORE_EQUIV_CERT_n7.json` (2,141,014 graphs, 0 counterexamples) :: enumeration certificate reported for PROP-AZ-CORE-EQUIV; corroboration, not the basis of its grade (§4.3.2)  ",
+        "statement_ranges": [
+          [
+            567,
+            568
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1357,
+        "id": "AZ-ART-PROP-CORE-EQUIV",
+        "old_text": "PROP-AZ-CORE-EQUIV THM | sc: finite simple undirected graph, both-orientation export, no multiedges/self-loops; closed walks non-backtracking at every index, the closing one included | the set of directed edges on a directed cycle of the Hashimoto transition digraph (DEF-AZ-CORE) = both orientations of the edges of the 2-core; proof: written derivation (closed non-backtracking walk ⇒ minimum degree ≥2; non-bridge edge on a simple cycle; bridge edge between two cycle-carrying sides) | ¬ strong connectivity (a bidirected cycle splits into two SCCs; every directed 2-core edge lies in some cyclic SCC); ¬ arbitrary directed exports or multigraphs; false if backtracking is allowed where the walk closes | corroboration, not the basis of the grade: the reported enumeration AZ-ART-PROP-CORE-EQUIV (2,141,014 graphs, 0 counterexamples; source-reported, EV-NOT-RERUN) and, separately, cert AZ-ART-CORE-EQUIV-CHECK (R(G) from the definition against the 2-core on all 2,131,019 labelled simple graphs with ≤7 vertices, 0 mismatches; EV-CODE, EV-RUN; not a rerun of the former) @AZ§4.3.2",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          1357,
+          "D5.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-ART-CORE-EQUIV-CHECK",
+      "range": [
+        569,
+        570
+      ],
+      "home": 1357,
+      "layer": "D5.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "RETAIN_EVIDENCE_REF",
+      "scope": "Owner-reported 2,131,019 labelled graphs ≤7 and 1,099 small-graph cross-check, four negative controls. Distinct from original enumeration; no fresh replay.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor with the stated access/execution limits; G5 binding/custody assessment still required.",
+      "findings": [
+        "A-AZ-07"
+      ],
+      "evidence": "SOURCE_REPORTED_PRIOR_CUSTODY_AND_REPLAY",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 569,
+        "decl_text": "- [RID: AZ-ART-CORE-EQUIV-CHECK] :: `evidence/az/core_equiv_check/az_core_equiv_check.py` (SHA-256 `bd1ee6f7bf31a3db35f88d45006ff7c1f8ac32960a2bf9cf178ed228d6170b9a`) and its output `output_nmax7.txt` :: finite check of PROP-AZ-CORE-EQUIV made for this edition: the recurrent core computed from the definition against the 2-core on all 2,131,019 labelled simple graphs with at most 7 vertices, 0 mismatches; cross-checked on the 1,099 graphs with at most 5 vertices against the deposited `build_hashimoto` and the deposited exporter's core routine; four negative-control checks of three kinds (a wider closed-walk definition, on one graph and over all labelled graphs on 5 vertices; no stripping; one orientation per pair), each reporting a difference as it must :: corroboration of PROP-AZ-CORE-EQUIV (§4.3.2)  ",
+        "statement_ranges": [
+          [
+            569,
+            570
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1357,
+        "id": "AZ-ART-CORE-EQUIV-CHECK",
+        "old_text": "PROP-AZ-CORE-EQUIV THM | sc: finite simple undirected graph, both-orientation export, no multiedges/self-loops; closed walks non-backtracking at every index, the closing one included | the set of directed edges on a directed cycle of the Hashimoto transition digraph (DEF-AZ-CORE) = both orientations of the edges of the 2-core; proof: written derivation (closed non-backtracking walk ⇒ minimum degree ≥2; non-bridge edge on a simple cycle; bridge edge between two cycle-carrying sides) | ¬ strong connectivity (a bidirected cycle splits into two SCCs; every directed 2-core edge lies in some cyclic SCC); ¬ arbitrary directed exports or multigraphs; false if backtracking is allowed where the walk closes | corroboration, not the basis of the grade: the reported enumeration AZ-ART-PROP-CORE-EQUIV (2,141,014 graphs, 0 counterexamples; source-reported, EV-NOT-RERUN) and, separately, cert AZ-ART-CORE-EQUIV-CHECK (R(G) from the definition against the 2-core on all 2,131,019 labelled simple graphs with ≤7 vertices, 0 mismatches; EV-CODE, EV-RUN; not a rerun of the former) @AZ§4.3.2",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          1357,
+          "D5.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-ART-ANTIPODAL-LOWORDER",
+      "range": [
+        571,
+        572
+      ],
+      "home": 1291,
+      "layer": "D5.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "ADD_EXACT_EVIDENCE_REF",
+      "scope": "Corrected v2 source-reported, low-order ALG distinct from withdrawn v1 theorem and HEUR angular link. Missing loose-file match in B7b; archive members uninspected, exact graph for trace4212 unresolved.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor with the stated access/execution limits; G5 binding/custody assessment still required.",
+      "findings": [
+        "A-AZ-07",
+        "A-AZ-01",
+        "A-AZ-04"
+      ],
+      "evidence": "CUSTODY_GAP_UNVERIFIED_EXACT_STATE",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 571,
+        "decl_text": "- [RID: AZ-ART-ANTIPODAL-LOWORDER] :: `THM_AZ_ANTIPODAL_4Q.md` (corrected v2: low-order obstruction `[ALG]`; angular rule heuristic with numerical support; retraction of v1 exact theorem) :: certificate for `[ALG]` antipodal-band low-order obstruction  ",
+        "statement_ranges": [
+          [
+            571,
+            572
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1291,
+        "id": "AZ-ART-ANTIPODAL-LOWORDER",
+        "old_text": "AZ-ALG-ANTIPODAL-LOWORDER ALG | sc: full antipodal-band graph on ℤ_N (edge iff displacement within k of N/2), k<N/6, both orientations | (1) no closed non-backtracking walk of length 2 or 3; (2) length 4 = first constructible closure; (3) odd L: closure impossible when Lk<N/2 (necessary bound only); N=120,k=8: Tr(B^L)=0 for L∈{1,3,5,7}, Tr(B⁹)≠0 | ¬ arbitrary induced/random core subgraphs | ≡~ TDRG narrow-band @AZ",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1358,
+          "text": "TDRG-AZ-STATIC-ZN-4Q NUM·dx · bridge-disqualified (the link to the low-order obstruction is HEUR) | chain 1 (N=120, k=8, bound_symmetric, Core(G_T), full spectrum, Null0+Null1, 1000 nulls × 5 seeds): R_q elevated for 4|q (q∈{4,8,12,20,24}), ≈0 for q with an odd prime factor (3,5,15); generic even-q elevation = bidirected-export artifact collapsing under Null1; 4|q persists above Null1 (z-scores artifact-scoped, AZ-ART-PHASE2-N120-CORE); chain 2 (N∈{120,180,240}, core-matched random-theta antipodal-band null, a per-q comparison, not a 1000-null × 5-seed report; AZ-ART-THETA-CORE-MATCHED): 4|q reproduced with no TDR-G dynamics; strong set tracks 2-adic divisors of N (q=16 only at N=240) ⇒ read as static ℤ_N antipodal-band geometry, not a TDR-G dynamical signal, at the scope of the tested null protocol (one null family, three N); nothing is asserted for every antipodal-band graph or every N (SG-AZ-7) | mechanism partly = low-order obstruction (AZ-ALG-ANTIPODAL-LOWORDER; 4-dominated cycles), the link HEUR; k-dependence prediction falsified | both certifying artifacts source-reported (AZ §9) @AZ§4.3.3",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-ART-PHASE2-N120-CORE",
+      "range": [
+        573,
+        574
+      ],
+      "home": 1358,
+      "layer": "D5.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "RETAIN_EVIDENCE_REF",
+      "scope": "Chain 1 registered statistical reports source-reported; deposited N120 smoke namesake not registered evidence; per-q scope and producer unresolved.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor with the stated access/execution limits; G5 binding/custody assessment still required.",
+      "findings": [
+        "A-AZ-07"
+      ],
+      "evidence": "SOURCE_REPORTED_NOT_RERUN",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 573,
+        "decl_text": "- [RID: AZ-ART-PHASE2-N120-CORE] :: `run_phase2_baseline.py` + `AZ_PHASE2_MULTIN_RESULT.md` + the three registered Null1 reports `AZ_PHASE2_N120_CORE_NULL1_v1.json`, `AZ_PHASE2_N180_CORE_NULL1_v1.json`, `AZ_PHASE2_N240_CORE_NULL1_v1.json` (per-q tables, Null0+Null1, 1000 nulls × 5 seeds) :: Phase-2 diagnostic evidence (Chain 1)  ",
+        "statement_ranges": [
+          [
+            573,
+            574
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1358,
+        "id": "AZ-ART-PHASE2-N120-CORE",
+        "old_text": "TDRG-AZ-STATIC-ZN-4Q NUM·dx · bridge-disqualified (the link to the low-order obstruction is HEUR) | chain 1 (N=120, k=8, bound_symmetric, Core(G_T), full spectrum, Null0+Null1, 1000 nulls × 5 seeds): R_q elevated for 4|q (q∈{4,8,12,20,24}), ≈0 for q with an odd prime factor (3,5,15); generic even-q elevation = bidirected-export artifact collapsing under Null1; 4|q persists above Null1 (z-scores artifact-scoped, AZ-ART-PHASE2-N120-CORE); chain 2 (N∈{120,180,240}, core-matched random-theta antipodal-band null, a per-q comparison, not a 1000-null × 5-seed report; AZ-ART-THETA-CORE-MATCHED): 4|q reproduced with no TDR-G dynamics; strong set tracks 2-adic divisors of N (q=16 only at N=240) ⇒ read as static ℤ_N antipodal-band geometry, not a TDR-G dynamical signal, at the scope of the tested null protocol (one null family, three N); nothing is asserted for every antipodal-band graph or every N (SG-AZ-7) | mechanism partly = low-order obstruction (AZ-ALG-ANTIPODAL-LOWORDER; 4-dominated cycles), the link HEUR; k-dependence prediction falsified | both certifying artifacts source-reported (AZ §9) @AZ§4.3.3",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          1358,
+          "D5.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-ART-THETA-CORE-MATCHED",
+      "range": [
+        575,
+        576
+      ],
+      "home": 1358,
+      "layer": "D5.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "RETAIN_EVIDENCE_REF",
+      "scope": "Chain 2 source-reported per-q static geometry comparison N120/180/240, not Chain1 sample protocol.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor with the stated access/execution limits; G5 binding/custody assessment still required.",
+      "findings": [
+        "A-AZ-07"
+      ],
+      "evidence": "SOURCE_REPORTED_NOT_RERUN",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 575,
+        "decl_text": "- [RID: AZ-ART-THETA-CORE-MATCHED] :: `AZ_THETA_CORE_MATCHED.json` (core-matched random-theta antipodal-band null reproduces 4|q; per-q, N=120/180/240) :: certificate for the static-geometry reclassification (Chain 2)  ",
+        "statement_ranges": [
+          [
+            575,
+            576
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1358,
+        "id": "AZ-ART-THETA-CORE-MATCHED",
+        "old_text": "TDRG-AZ-STATIC-ZN-4Q NUM·dx · bridge-disqualified (the link to the low-order obstruction is HEUR) | chain 1 (N=120, k=8, bound_symmetric, Core(G_T), full spectrum, Null0+Null1, 1000 nulls × 5 seeds): R_q elevated for 4|q (q∈{4,8,12,20,24}), ≈0 for q with an odd prime factor (3,5,15); generic even-q elevation = bidirected-export artifact collapsing under Null1; 4|q persists above Null1 (z-scores artifact-scoped, AZ-ART-PHASE2-N120-CORE); chain 2 (N∈{120,180,240}, core-matched random-theta antipodal-band null, a per-q comparison, not a 1000-null × 5-seed report; AZ-ART-THETA-CORE-MATCHED): 4|q reproduced with no TDR-G dynamics; strong set tracks 2-adic divisors of N (q=16 only at N=240) ⇒ read as static ℤ_N antipodal-band geometry, not a TDR-G dynamical signal, at the scope of the tested null protocol (one null family, three N); nothing is asserted for every antipodal-band graph or every N (SG-AZ-7) | mechanism partly = low-order obstruction (AZ-ALG-ANTIPODAL-LOWORDER; 4-dominated cycles), the link HEUR; k-dependence prediction falsified | both certifying artifacts source-reported (AZ §9) @AZ§4.3.3",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          1358,
+          "D5.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-ART-ZETA-V3",
+      "range": [
+        577,
+        578
+      ],
+      "home": 1361,
+      "layer": "D5.L2",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "artifact identity, not scientific grade",
+      "action": "EXCLUDE_ACTIVE_CERT_KEEP_HISTORY",
+      "scope": "Superseded prototype; v3 runs unverified; explicitly not source of any AZ result. Keep exact historical artifact registry reference at L1361, not scientific node or active cert.",
+      "repair": "Justified exclusion from active claims/cert coverage: superseded prototype not a source of any AZ result; preserve historical registry pointer and unverified run status.",
+      "findings": [
+        "A-AZ-07"
+      ],
+      "evidence": "HISTORICAL_REGISTER_ONLY",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 577,
+        "decl_text": "- [RID: AZ-ART-ZETA-V3] :: `rtg_graph_zeta_proto_v3.py` :: historical; superseded by `az_v5`; all v3 runs unverified; not the source of any result of this DSN  ",
+        "statement_ranges": [
+          [
+            577,
+            578
+          ]
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [
+        [
+          1361,
+          "D5.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "HISTORICAL_NONUSE_ONLY",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Justified exclusion from active claims/cert coverage: superseded prototype not a source of any AZ result; preserve historical registry pointer and unverified run status.",
+        "registry_reference": {
+          "line": 1361,
+          "old_text": "AZ-ART-ZETA-V3 (artifact registry entry; the owner prints no status tag) | rtg_graph_zeta_proto_v3.py; historical, superseded by az_v5; all v3 runs unverified; not the source of any AZ result; source-reported @AZ§9"
+        },
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-ART-TOKRES-S1",
+      "range": [
+        582,
+        583
+      ],
+      "home": 1362,
+      "layer": "D5.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "RETAIN_EVIDENCE_REF",
+      "scope": "Owner-reported registered package,19,900 records, analysis replay and independent aggregation. Engine executed once, not rerun. Receipt/hash scope not new verification.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor with the stated access/execution limits; G5 binding/custody assessment still required.",
+      "findings": [
+        "A-AZ-07"
+      ],
+      "evidence": "SOURCE_REPORTED_PRIOR_CUSTODY_AND_REPLAY",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 582,
+        "decl_text": "- [RID: AZ-ART-TOKRES-S1] :: registration `records/az/AZ_TOKEN_RESONANCE_PREREGISTRATION.md` with its package `evidence/az/token_resonance/` (`SHA256SUMS`, SHA-256 `81c87dcfc8d326e3c29861b9124c9654535f1c64cc6e5f9c7a9c9cafa6abd6eb`: runner, analysis, fixtures, negative controls, driver; the pinned TDR-G engine `upload/tdrg-records/genesis_mode_b_mc.py` and orientation reference `evidence/tdrg/scripts/tdrg_orient_v2_12_14.py` are used unchanged); campaign output `upload/az-token-resonance-stage1/` (`HASHES.txt`, SHA-256 `5ddbc60516acbeb75f2fc09fabdcaa017a320a68d88ee4904767c1c59b88500a`; 19,900 records); report `records/az/AZ_TOKEN_RESONANCE_STAGE1_REPORT.md`; verification `evidence/az/token_resonance/stage1/verify.sh` with its stored output :: evidence for `AZ-NUM-TOKRES-S1` (§4.2.1)  ",
+        "statement_ranges": [
+          [
+            582,
+            583
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1362,
+        "id": "AZ-ART-TOKRES-S1",
+        "old_text": "AZ-NUM-TOKRES-S1 NUM·dx | sc: pinned TDR-G engine with TDRG-DEF-ORIENT; policy bound_symmetric; N∈{120,122}, k=8; four initial nodes; 800 ticks; node cap 300; endpoint M≥100; conv: orientation reference of TDR-G v2.12.14 (profile P1; TDRG-DEF-ORIENT unchanged at tdrg-v2.12.15) | registered paired intervention on the engine's own initial draw (one of the four initial tokens replaced; the same base draw under every arm; 1,500 base draws per contrast; exact McNemar tests): replacing the token by x with 4x≡0 (mod N) raises the probability that the run ends with M≥100 against a neighbour x±1 — risk difference with 97.5 % paired-proportion interval: PC1 (2x≡0, N=120) +0.2427 [+0.2166, +0.2681]; PC2 (2x≡N/2, N=120) +0.1613 [+0.1381, +0.1841] (PC1, PC2 confirmatory, Holm); PC3 (2x≡0, N=122) +0.2193 [+0.1944, +0.2436] (supportive only); PC4, an equivalence control at N=122 where 2x≡N/2 has no solution (values nearest N/4 against the native state): −0.0073 [−0.0158, +0.0011], equivalent within ±0.05 (supportive only); the registered controls read as required | what it is: the total causal effect of the token replacement on the registered endpoint, for the engine, profile, cells, horizon, cap and threshold of the scope | ¬ mechanism (the parent–child phase law names the arithmetic condition and does not explain the effect; its role in the tail is untested); ¬ other N, k/N, policies, horizons or thresholds; ¬ the TDR-26 birth-anchored discriminator, nothing about TDR-26 or any open module of TDR-G; ¬ relation to the 4|q rule, to DYAD cyclic-subgroup selection or to any DZT object (the shared numeral is not evidence; SG-AZ-3, SG-AZ-7); OPEN-P1 untouched; not a TDR-G result, not a bridge, no bridge-candidate promoted; does not by itself close AZ-OPEN-PROMO or change the maturity level | <TDRG-DEF-ORIENT (the engine and its orientation convention, as pinned in the scope: reference of TDR-G v2.12.14, unchanged at tdrg-v2.12.15; owned by TDR-G) | context (not a dependency): TDRG-ALG-PARENT-CHILD-PHASE (names the arithmetic condition 4x≡0 of the intervention; not shown to be the mechanism of the effect) | checked law (not a dependency): TDRG-ALG-TOKEN-CENSUS-LAW (its registration formulation is the object of the per-tick check of the registered run; no AZ number depends on it) | cert AZ-ART-TOKRES-S1 (in the repository; the registered analysis re-derived byte-identically from the stored records, EV-CODE, EV-RUN; the engine runs were made once and are not rerun; EV-INDEP for the aggregation only) @AZ§4.2.1",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          1362,
+          "D5.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "AZ",
+      "id": "AZ-ART-TOKRES-S2",
+      "range": [
+        584,
+        585
+      ],
+      "home": 1363,
+      "layer": "D5.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "RETAIN_EVIDENCE_REF",
+      "scope": "Owner-reported pilot, registration, authorization,26,300 records, analysis replay; independent ten statistics from published discordant counts, not raw aggregation or engine rerun.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor with the stated access/execution limits; G5 binding/custody assessment still required.",
+      "findings": [
+        "A-AZ-07"
+      ],
+      "evidence": "SOURCE_REPORTED_PRIOR_CUSTODY_AND_REPLAY",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+        "tag": "az-v0.10",
+        "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+        "decl_line": 584,
+        "decl_text": "- [RID: AZ-ART-TOKRES-S2] :: calibration pilot `records/az/AZ_TOKEN_RESONANCE_STAGE2_PILOT_PLAN.md`, its output `upload/az-token-resonance-s2-pilot/` and intake `records/az/AZ_TOKEN_RESONANCE_STAGE2_PILOT_INTAKE.md`; registration `records/az/AZ_TOKEN_RESONANCE_STAGE2_PREREGISTRATION.md` at commit `74ad6946e9710a2272b9d7792d6d8f0c45cda168` with its package `evidence/az/token_resonance/stage2/` (`SHA256SUMS`, SHA-256 `25b796b3890a0e49c8f99f91a8866758b826c87a40dc5918b35928b5fb35eb4b`: Stage 2 analysis, driver, negative controls, validation outputs; the Stage 1 runner, fixtures and analysis library and the pinned TDR-G engine and orientation reference used unchanged); decisions and authorisation `records/az/AZ_TOKEN_RESONANCE_STAGE2_AUTHORISATION.md`; campaign output `upload/az-token-resonance-stage2/` (`HASHES.txt`, SHA-256 `3e211e6a7bab27b9e13af0dd5c0a93128b79c464d64470ea4d6b86775314a7e7`; 26,300 records); report `records/az/AZ_TOKEN_RESONANCE_STAGE2_REPORT.md`; verification `evidence/az/token_resonance/stage2_result/verify.sh` with its stored output :: evidence for `AZ-NUM-TOKRES-S2` (§4.2.2)  ",
+        "statement_ranges": [
+          [
+            584,
+            585
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1363,
+        "id": "AZ-ART-TOKRES-S2",
+        "old_text": "AZ-NUM-TOKRES-S2 NUM·dx | sc: pinned TDR-G engine with TDRG-DEF-ORIENT; policy bound_symmetric; cells (N,k)∈{(240,16),(242,16),(480,32)}; four initial nodes; node cap 300; endpoint E_θ: M≥θ(N) at the horizon T(N), (T,θ)=(1460,106),(1460,84),(2670,114); endpoint E_100: M≥100 at tick 800; the 2x≡N/2 intervention only at N=240,480; conv: orientation reference of TDR-G v2.12.14 (profile P1; TDRG-DEF-ORIENT unchanged at tdrg-v2.12.15) | the registered paired intervention of AZ-NUM-TOKRES-S1, run in three further cells (1,500 base draws per cell; every arm on the same base draw): replacing one initial token by x with 2x≡0 (mod N) rather than by x±1 raises the probability of the endpoint in all three cells, and by x with 2x≡N/2 in the two cells where such values exist, on both endpoints; all ten contrasts of the single confirmatory family meet the registered support criterion for a risk difference above 0.05 (Holm-adjusted exact McNemar p<0.05 and the lower limit of the 99.5 % simultaneous Agresti–Min interval above 0.05) — E_θ: N=240 +0.2353 [+0.2035, +0.2666] (2x≡0), +0.1507 [+0.1233, +0.1776] (2x≡N/2); N=242 +0.2780 [+0.2435, +0.3118]; N=480 +0.2393 [+0.2065, +0.2715], +0.1580 [+0.1297, +0.1859]; E_100: N=240 +0.2060 [+0.1755, +0.2360], +0.1347 [+0.1083, +0.1606]; N=242 +0.2220 [+0.1913, +0.2521]; N=480 +0.2093 [+0.1787, +0.2394], +0.1427 [+0.1163, +0.1687]; the ten intervals are Bonferroni intervals with nominal 95 % joint coverage under the normal approximation, no exact finite-sample familywise coverage claimed; near-quarter control at N=242, separate from the family (one mixture arm over the four values nearest N/4, 3N/4): E_θ −0.0040 [−0.0144, +0.0064], E_100 −0.0020 [−0.0095, +0.0055], equivalent to the native state within ±0.05; the registered controls read as required | what it is: the total causal effect of the token replacement on each registered endpoint, for the engine, profile, policy, cells, horizons, cap and thresholds of the scope; a separate registration from AZ-NUM-TOKRES-S1, whose scope it does not widen; with it the contrast is observed at N=120,122,240,242,480 | ¬ mechanism (action through the parent–child phase law untested); ¬ dependence or independence of the effect on N, ¬ the endpoints as the same event at different N (θ(N) calibrated on non-resonant native pilot draws; equality of population rates not shown); ¬ other k/N, policies, profiles, horizons or thresholds; ¬ the TDR-26 birth-anchored discriminator, nothing about TDR-26 or any open module of TDR-G; ¬ relation to the 4|q rule, to DYAD cyclic-subgroup selection or to any DZT object (SG-AZ-3, SG-AZ-7); OPEN-P1 untouched; not a TDR-G result (TDR-G receives no separate item for it, PI 16 Nov 2026), not a bridge, no bridge-candidate promoted; does not by itself close AZ-OPEN-PROMO or change the maturity level | <TDRG-DEF-ORIENT (the engine and its orientation convention, as pinned in the scope; owned by TDR-G) | context (not a dependency): TDRG-ALG-PARENT-CHILD-PHASE (names the arithmetic condition of the intervention; not shown to be the mechanism of the effect) | checked law (not a dependency): TDRG-ALG-TOKEN-CENSUS-LAW (its registration formulation is the object of the per-tick check; no violation in the 26,300 campaign runs; no AZ number depends on it) | cert AZ-ART-TOKRES-S2 (in the repository: calibration pilot, registration with its package fixed by hash, authorisation, the 26,300 campaign records, report; the registered analysis re-derived byte-identically from the stored records, EV-CODE, EV-RUN; the engine runs were made once, on the PI's server, and are not rerun; EV-INDEP for the ten statistics from the published discordant counts only) @AZ§4.2.2",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          1363,
+          "D5.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 1360,
+      "old_text": "*AZ:retractions RET | G_cumulative lead signal (Null0-only ~1.5×; Null1 ratio ~1.00) · \"Core(G_T)/G_T spectrally generic\" (radius bug) · 4|q as TDR-G dynamical law · THM-AZ-ANTIPODAL-4Q v1 (\"Tr(B^L)=0 all odd L\", \"eigenphases exactly at 4th roots\"): counterexample N=120,k=8 walk 0→68→16→84→32→99→46→113→60→0, Tr(B⁹)=4212≠0 · even non-4|q suppression (q∈{2,6,10}) unstable (present 120, gone 180, reversed 240) · \"4|q weakens as k/N rises\" falsified (N=120, k∈{4,8,12,16,19}: R₄ 0.75→0.97) @AZ",
+      "action": "RETAIN_RETRACTION_CONTEXT_NOT_LOW_ORDER_HOME",
+      "reason": "B8b.11 listed L1360 for AZ-ALG-ANTIPODAL-LOWORDER; exact registered ALG head is L1291. Preserve distinct withdrawn spectral theorem and corrections at L1360. No earlier file overwritten."
+    },
+    {
+      "line": 1379,
+      "old_text": "AZ: AZ-OPEN-SCOPE-ZETA PARTIAL (any graph/transfer-zeta observable dynamical rather than substrate? closed sub-item: the first angular observable is a substrate-geometry diagnostic, TDRG-AZ-STATIC-ZN-4Q; active: a dynamical observable) · AZ-OPEN-SCOPE-ARITH ACTIVE (ℤ_N objects comparable to DYAD p-resonance? needs OPEN-P1 opened + candidate bridge observable + SG-AZ-7) · AZ-OPEN-PROMO ACTIVE (Level-B promotion conditions incl. artifact/transcript provenance; not closed by AZ-NUM-TOKRES-S1 or AZ-NUM-TOKRES-S2) · *AZ:C-open: dynamical graph observable (G_birth(w) sequence — the object has two definitions in the deposited files and has to be fixed before use —, advance-spectrum statistics along trajectory, inter-birth-interval structure e.g. CV ~ TDRG branch-response survivor) null-gated against degree/reciprocal AND ℤ_N geometry nulls; analytic completion of 4|q mechanism (substrate); transfer-zeta determinant/poles as cascade/policy diagnostic (untested)",
+      "action": "SPLIT_KEYED_SHARED_SUBRECORDS",
+      "reason": "Three active/partial lifecycle keys plus three blocked export contracts (missing literal IDs) need distinct statement/status/criterion/reference fields at shared frontier anchor. Not six copies of one claim."
+    },
+    {
+      "line": 1356,
+      "old_text": "AZ-1A/1B/1C ENG PASS | Hashimoto engine certified on benchmark ladder (directed/bidirected cycles, bouquet 2^{1/4}, disjoint unions; sparse vs dense <10⁻⁶); fixes gen_bouquet off-by-one, gen_from_json precedence, O(m³) eigensolver (ARPACK which='LM', dense fallback); TDR-G ingestion/export/provenance round-trip with checksums, loud-fail manifest validator; az_v5 hashed package (AZ-ART-AZV5-REGISTRY canonical hash source); manifest checks k/N consistency, ≥1000 nulls, artifact_paths, birth_window_status | power-iteration spectral radius mis-handled ±R dominant pairs (2.879 vs true 3.306 on N=120 core) → AZ-ART-SPECTRAL-RADIUS-PATCH | evidence (AZ §9, per artifact; the Thread C files are in the repository only in part): deposited and replayed — the AZ-1A/AZ-1B registry state of ten files (AZ-ART-AZV5-REGISTRY: nine original files with hashes equal to the registry, the synthetic benchmark report regenerated with the registry's hash; ladder, solver acceptance and AZ-1B gate replayed, exit code 0; EV-BYTES, EV-HASH, EV-RUN) and az1b_certify.py (AZ-ART-AZ1B-CERTIFY), which reads no TDR-G export, so the real-TDR-G-export part of AZ-1B is source-reported; source-reported (EV-SRC-REPORTED, EV-NOT-RERUN; not described as recreated) — the Phase-2 harness (not an entry of the received registry), AZ-ART-SPECTRAL-RADIUS-PATCH, the frozen conventions state with CONV-AZ-ANGLE-ZERO (the deposited conventions file lacks it), and the Phase-2 reports and certificates cited on the nodes of this block; the owner keeps the [ENG PASS] records with these limits @AZ§4.3.1,§9",
+      "action": "ATTACH_CLOSED_ENGINEERING_ID_AND_TYPED_EVIDENCE",
+      "reason": "Keep five blockers/three ENG-open closure and per-artifact limits. Exact closed ID absent; certificate metadata not scientific nodes."
+    }
+  ],
+  "assertions": [
+    "exact source, Atlas and cross-domain locator blobs",
+    "exact prior inventory, D5, B8b, B9.1 and entry",
+    "B9.1 nine disjoint prior rows",
+    "exact 25 source identities and prior kinds",
+    "all prior declaration anchors and statement ranges",
+    "every primary and reference/context locus exists at frozen Atlas",
+    "five exact unique scientific result heads",
+    "six previously absent literal IDs stay proposals",
+    "D5 finding links retained",
+    "B8b prior routes preserved with explicit low-order correction",
+    "typed partition 5+6+2+11+1",
+    "source-specific evidence boundaries",
+    "distinct result and closed/lifecycle/export keys",
+    "entry insertion anchors"
+  ],
+  "limitations": [
+    "Draft coverage-map precursor; not edition-specific checker input or reviewed/applied semantic coverage.",
+    "All 25 prior AZ rows, not 25 results. Artifact-only references are proposed, not authenticated evidence. Historical exclusion preserves registry pointer.",
+    "B7a/B7b, B8b.11 and D5 scopes retained. B8b low-order locator discrepancy recorded without rewriting prior evidence.",
+    "No source repin (intentional tdrg-v2.12.15 retained), new RID, evidence retrieval/hash/replay, native checker, independent review or applied change. Other owner and unnumbered/local/archival populations remain open. G3-B OPEN_PARTIAL; G8 NOT READY."
+  ]
+}
