@@ -6,8 +6,8 @@
 **Scope:** Arithmetic transforms (cyclotomic resultants and real-subfield norms) over Dyadic-owned OPEN 9 $p$-resonance observables, and the diagnostics they produce; no Dyadic result is re-owned, no AZ graph-zeta result transfers, and nothing is claimed about the Riemann Hypothesis or prime distribution.
 **Document class:** Technical scientific ledger (Methodology v1.4 §0.5), standard layout. Short name: *Dyadic Zeta/Arithmetic Transform (DZT)*.
 **Programme tier:** Tier 3 — Continuous Programme, downstream diagnostic of Dyadic. Maturity **Level A** (defined model; exploration begun). All results inherit the OPEN-P0 ceiling (SG-PROG-2 / SG-DZT-6).
-**Document status:** DRAFT — v0.20 sign-only candidate; PI adoption pending. Candidate record: `records/dzt/DZT_v0_20_RELEASE_RECORD.md`.
-**Supersedes:** `RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN` v0.19 (tag `dzt-v0.19`, SHA-256 `2b959f46b8e23363beac087183caf4946d63d1e8d5ac597bdb7d9230143bf6ce`), if adopted.
+**Document status:** ADOPTED — PI, 8 December 2026 (all-$p$ norm sign DZT-THM-CASCADE-NORM-SIGN, `[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]`). Adoption record: `records/dzt/DZT_v0_20_RELEASE_RECORD.md`.
+**Supersedes:** `RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN` v0.19 (tag `dzt-v0.19`, SHA-256 `2b959f46b8e23363beac087183caf4946d63d1e8d5ac597bdb7d9230143bf6ce`)
 **Companion documents:** Programme Overview v1.4 (`programme-v1.4`) · Dyadic Oscillator v6.4.24 (`dyad-v6.4.24`; source of truth for all OPEN 9 arithmetic) · Arithmetic Resonance and Zeta v0.10 (`az-v0.10`; discrete branch, quarantined, see SG-DZT-1) · Ontological Foundations v0.12 (`ofn-v0.12`)
 **DSN Methodology:** v1.4 (`methodology-v1.4`)
 **§1 length:** above the 500-word target of Methodology §1, because §1 states the three founding `[DEF]` records of the study (transform, channel state, ambient field) in full.
@@ -358,7 +358,7 @@ The exit codes of the recovered files are source-reported and were not rerun; DZ
 
 ## Appendix A — Version History
 
-### v0.20 — 8 December 2026 — DRAFT
+### v0.20 — 8 December 2026 — adopted 8 December 2026
 Add DZT-THM-CASCADE-NORM-SIGN, `[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]`, and the signed-law corollary to the unchanged magnitude theorem; distinguish the signed result from unsigned finite audits. No other RID/grade, scope, maturity, pin or OPEN change. Reason: reviewed SD-001 parity proof. Predecessor: `dzt-v0.19`. Record: `records/dzt/DZT_v0_20_RELEASE_RECORD.md`.
 
 ### v0.19 — 20 November 2026 — adopted 20 November 2026
