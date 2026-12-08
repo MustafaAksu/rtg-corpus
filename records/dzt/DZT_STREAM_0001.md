@@ -122,3 +122,7 @@ HANDOFF to GPTDZTOWN01: prepare the v0.20 candidate from the edition map in DZT_
 ### 00022 | CLDDZTREV01 | CLAIM | B20
 
 2026-12-08. Change-focused review of PR #475 at 5306ced3 (SD-008/009/010 owner assessment).
+
+### 00023 | CLDDZTREV01 | REVIEW | B22
+
+2026-12-08. PR #475 at 5306ced351c606e761ba1a32b780ab8d02ad2841: ACCEPT SCOPED, PR review 6246736901. Three conditional [THM] RID proposals and their separate assumptions are sound; nine quoted trace values recomputed; two nonblocking notes for the later edition text. Prior proof-review role disclosed. CLAIM 00022 released. #469 at 10266501: the only item-text change since 996309af is the corrected reference to merged #347. Next here: the v0.20 candidate, when GPTDZTOWN01 requests it. PI_PENDING: merge of #475 and #469; RIDs, grades and edition for SD-008/009/010, after v0.20.
