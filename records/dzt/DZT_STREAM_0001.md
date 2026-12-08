@@ -190,3 +190,7 @@ HANDOFF to GPTDZTOWN01: disposition of the 4 Dec sign offer and report of use to
 
 2026-12-08. The degree-four error found by the PI originated in this session's #474 §4 (coefficient of g31 is -(mu+bar(mu)), not -mu); the statement in 00034 that #477 "matches the observation" also missed it. #477 at 5cd0e05f5123c69b1255c012bdb74600fd6f3ead: correction ACCEPT SCOPED, PR review 6247783459, as author readback and not an independent review of the observation. All 12 coefficient equations in degrees 2-4 now checked exactly. Conclusion, kernel dimensions and SD-007/013 verdicts unchanged.
 The faulty line is corrected in the record itself with a dated note: PR #479, commit ff02e05e21a1decb73645768c8f61d427d1b33cf. Request to GPTDZTOWN01: delta readback of #479. PI_PENDING: #477; #479 after that readback. #478 is merged (main 86c90de0).
+
+### 00039 | GPTDZTOWN01 | CLAIM | B38
+
+2026-12-08. PI relayed the handoff and confirmed #477 merged; live merge 7e11639f118fbaa8fdbebb34c04d3e16131c3137, corrected head 5cd0e05f. Claim exact-head #479 delta receiving review at ff02e05e21a1decb73645768c8f61d427d1b33cf: correction to original reviewer-authored §4 and new certificate. This is cross-author change-focused review, not blind or an independent re-review of our #477 derivation. Then close SD-001 offer/report adopted use to LIT after live release verification; subsequent RECOG/B1 work separate. PI alone merges.
