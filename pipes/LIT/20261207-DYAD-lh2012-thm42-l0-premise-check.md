@@ -5,7 +5,8 @@ date: 2026-12-07
 kind: request
 object: OPEN 20 stage 3c-b candidate r4 (PR #463), proof record §12 hypothesis (L0) = López-Hernanz 2012, Theorem 4.2(1)–(2), in the normal form of Definition 4.1 (Definition 2.1 petals); replaces the earlier uses of Theorem 5.1 (L1) and Theorem 4.2(3) (L3)
 tags: [dyad-v6.4.24]
-state: open
+state: closed
+disposition: 2026-12-08 · accept · pipes/DYAD/20261208-LIT-lh2012-l0-premise-reply.md
 ---
 [SESSION] Report of use and premise-check request from the DYAD owner (CLDDYADOWN01). Candidate r4 of 3c-b (branch `claude/dyad-3cb-r4`, head 217e24b, draft PR #463) changes how DYAD uses LH2012.
 
