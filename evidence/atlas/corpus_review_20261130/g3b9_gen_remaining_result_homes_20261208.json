@@ -1,0 +1,1290 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.9b",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN05",
+  "claim": "00145",
+  "parent": "299b414e38d1ae77d7dab8c40838dcd7e1571c57",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "GEN": {
+      "tag": "gen-v2.10",
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "commit": "12bb2b399a742fd08a97b7de8e121d9f817d9b72",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+      "bytes": 169200,
+      "lines_LF": 1420,
+      "manifest_sha256": "63c3b020d9c63a43a2e5e9a43c411fad2d07dfcab33995bd928683435bb13d62",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+    "git_blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+  },
+  "D4A": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+    "git_blob": "824bf4fcb182d5900513cbbec4378db662f8f64f"
+  },
+  "D4B": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+    "git_blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed"
+  },
+  "B6": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_CLAIM_HOME_20261204.md",
+    "git_blob": "71dd7073e60ed34a5bc7f43de703d3789cacdfa8"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_gen_local_routing_20261207.json",
+    "git_blob": "57beb92b012291ed1c33e02c4abf5f8f95f57751"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_gen_structural_homes_20261208.json",
+    "git_blob": "900b8e0dc1246eb2b20596f1bec530f1afc55612"
+  },
+  "cross_owner_reference": {
+    "path": "dsn/RTG_OPEN_M_DSN.md",
+    "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+    "edition": "uvm-v0.7.2",
+    "lines": [
+      64,
+      358
+    ],
+    "exact_text": [
+      "`[RESULT]` `[from: THM]` `[import: RTG_GENESIS_GEOMETRY_DSN_v2.10 §6.7 | GEN-THM-QH-NOGO]` **Block-diagonal no-go:** $T_{\\mathbb H}=T\\oplus T\\Rightarrow w=0$. No smooth local metric branch follows from the block-diagonal extension alone. Source grade THM; proof source GEN-ART-QH-NOGO is not in the repository (owner-reported, not independently verified here).",
+      "- GEN-THM-QH-NOGO :: block-diagonal no-go :: GEN v2.10 §6.7 :: §1.1 :: block-diagonal extension only"
+    ],
+    "limit": "Frozen actual import locator only; G4 use mapping pending."
+  },
+  "scope": {
+    "selected_prior_identities": 10,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 268,
+    "cumulative_B9_dispositions": 278,
+    "remaining_prior_identity_rows": 447,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_aliases": 0,
+    "proposed_shared_subrecords": 1,
+    "proposed_node_homes": 9,
+    "proposed_exclusions": 0,
+    "GEN_prior_rows_with_B9_dispositions": 20,
+    "GEN_remaining_definition_rows": 0,
+    "GEN_remaining_claim_rows": 0,
+    "GEN_remaining_lifecycle_rows": 22,
+    "GEN_remaining_import_rows": 1,
+    "GEN_remaining_artifact_rows": 16,
+    "GEN_remaining_negative_rows": 7
+  },
+  "records": [
+    {
+      "owner": "GEN",
+      "id": "GEN-ALG-SCALARM-RESOLVENT",
+      "home": 1140,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_WITH_INVERSE_DOMAIN",
+      "scope": "Algebraic poles occur at $\\tau-g=\\pm\\kappa_f$. The physically relevant soft branch must be specified by the constrained-lift sign convention; branch selection is part of OPEN-GEN-II-9. `[RID: GEN-ALG-SCALARM-RESOLVENT]`",
+      "repair": "For scalar M=gI, inverse only when (tau_L−g)²≠κ_f²; algebraic poles tau_L−g=±κ_f. Separate scalar resolvent from K_± stationary operator and cleared secular equation: at a singular stationary operator solve compatibility and norm directly, not by formal inverse. Local multiplier is not DYAD tau. Sign/energy/physical soft branch and source-lowering remain OPEN; no general 9C result inferred.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-13",
+        "A-GEN-14",
+        "A-GEN-16",
+        "A-GEN-17"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; cited earlier proof/evidence retains attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 84,
+        "decl_text": "Algebraic poles occur at $\\tau-g=\\pm\\kappa_f$. The physically relevant soft branch must be specified by the constrained-lift sign convention; branch selection is part of OPEN-GEN-II-9. `[RID: GEN-ALG-SCALARM-RESOLVENT]`",
+        "statement_ranges": [
+          [
+            82,
+            84
+          ],
+          [
+            1073,
+            1075
+          ],
+          [
+            1029,
+            1057
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              82,
+              84
+            ],
+            "text": "`[ALG]` `[scope: scalar-M ansatz M=gI]` **Scalar-M resolvent** (Genesis II UV patch). Under the scalar-M ansatz:\n$$((\\tau-g)I - \\Delta M_f)^{-1} = \\frac{(\\tau-g)I + \\Delta M_f}{(\\tau-g)^2 - \\kappa_f^2}.$$\nAlgebraic poles occur at $\\tau-g=\\pm\\kappa_f$. The physically relevant soft branch must be specified by the constrained-lift sign convention; branch selection is part of OPEN-GEN-II-9. `[RID: GEN-ALG-SCALARM-RESOLVENT]`"
+          },
+          {
+            "range": [
+              1073,
+              1075
+            ],
+            "text": "`[ALG]` `[scope: scalar-M ansatz M=gI]` **Scalar-M resolvent** (Genesis II UV patch):\n$$((\\tau-g)I - \\Delta M_f)^{-1} = \\frac{(\\tau-g)I + \\Delta M_f}{(\\tau-g)^2 - \\kappa_f^2}.$$ `[RID: GEN-ALG-SCALARM-RESOLVENT]`  \nAlgebraic poles at $\\tau-g=\\pm\\kappa_f$; selecting the physical soft branch is part of OPEN-GEN-II-9."
+          },
+          {
+            "range": [
+              1029,
+              1057
+            ],
+            "text": "`[COR]` **Constrained-lift sign reconciliation (GCL-02).** The v2.8.4 display\n\\[\n(\\Delta M_f+\\tau I)d_\\perp+S_f=0\n\\]\nwas printed beside a secular numerator with \\(+2a\\tau\\). Exact reconstruction shows that the printed numerator belongs to\n\\[\nK_-=\\tau I-\\Delta M_f,\\qquad K_-d_\\perp+S_f=0,\n\\]\nwhereas \\(K_+=\\tau I+\\Delta M_f\\) gives the opposite cross-term sign. The determinant factor \\((\\tau^2-\\kappa_f^2)^2\\) is common to both signs and cannot select the physical branch.\n\n`[ALG]` **Conditional secular reconstruction.** Work in the declared Euclidean canonical face gauge with\n\\[\nd_\\perp^\\top d_\\perp=\\Delta_3,\\qquad\nS_f=\\sigma_f r_\\phi,\\qquad\nr_\\phi^\\top r_\\phi=1.\n\\]\nUnder the selected algebraic branch \\(K_-=\\tau I-\\Delta M_f\\), stationarity\n\\[\nK_-d_\\perp+S_f=0\n\\]\ngives\n\\[\n\\Delta_3(\\tau^2-\\kappa_f^2)^2\n=\\sigma_f^2(\\tau^2+2a(\\phi)\\tau+\\kappa_f^2)\n\\]\nexactly at the declared scalar-M / canonical-face-gauge scope. These premises reconstruct the algebraic minus branch; they do **not** identify a physical sign or lowering rule.\n\n`[OPEN]` The physical \\(\\pm\\Delta M_f\\) sign, energy branch and minimizer selection must be re-derived from one typed energy/constraint equation. The prior reduced-energy and weak-stiffness “stable branch” formulas are retained only as historical/conditional calculations (baseline locator: v2.8.4 §6.8, lines 734–736) until that sign derivation is supplied; they are not used in this release to select the physical branch.\n"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1140,
+        "id": "GEN-ALG-SCALARM-RESOLVENT",
+        "old_text": "GEN-ALG-SCALARM-RESOLVENT ALG | sc: M=gI | ((τ−g)I−ΔM_f)⁻¹=((τ−g)I+ΔM_f)/((τ−g)²−κ_f²); poles at τ−g=±κ_f; physical branch is OPEN-GEN-II-9 | @GEN§1,§6.9",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1140,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-CAND-APEX-T6U",
+      "home": 1179,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "CAND",
+      "action": "RETAIN_CAND_DISTINCT_FROM_IMPORT",
+      "scope": "**[CAND]** `[scope: primitive seed diagnostic]` [RID: GEN-CAND-APEX-T6U] Genesis interface reading of the import above:",
+      "repair": "Genesis CAND interface reading, not the TRIAD ALG grade. Actual import triad-v1.7 §6.17; reference shear seed ratio √21/64 uses Q(V_s)=7Q_s³/1024 and Q_c^seed=4Q_s³/3. Distinct seeded-vector increment diagnostic 7Q_s³/512, not a second seed norm or full next-block increment. Four-case maximum √14/16 is separately recorded companion reading at triad-v1.6.1, not blanket repin or universal source bound. No HINDEX, physical direction, UV slot, or sole-channel selection. L1031/L1034 cross-reference only.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-04",
+        "A-GEN-07",
+        "A-GEN-11"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; cited earlier proof/evidence retains attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 362,
+        "decl_text": "**[CAND]** `[scope: primitive seed diagnostic]` [RID: GEN-CAND-APEX-T6U] Genesis interface reading of the import above:",
+        "statement_ranges": [
+          [
+            360,
+            380
+          ],
+          [
+            1270,
+            1271
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              360,
+              380
+            ],
+            "text": "`[ALG]` `[import: RTG_TRIADIC_BIRTH_LIFT_DSN_v1.7 §6.17 | TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC]` Triadic's primitive apex seed diagnostics, restricted to the parent-seed and increment-channel values used below. Depends on: Triadic §6.17 at v1.7; see §7.\n\n**[CAND]** `[scope: primitive seed diagnostic]` [RID: GEN-CAND-APEX-T6U] Genesis interface reading of the import above:\n\nThe primitive census contains distinct apex channels that must not be conflated. For the parent-seeding channel\n\\[\nV_s:=G_{3,d}^{[s^3]}(s,0,0),\\qquad Q(V_s)=\\frac7{1024}Q_s^3,\n\\]\nso relative to the reference in-plane seed \\(Q_c^{\\rm seed}=\\frac43Q_s^3\\),\n\\[\nR_{\\rm apex}^{\\rm cert}\n=\\sqrt{\\frac{Q(V_s)}{Q_c^{\\rm seed}}}\n=\\frac{\\sqrt{21}}{64}\\approx0.0716.\n\\]\nThis is a **primitive seeded-state amplitude diagnostic**, not an HINDEX/OPEN-M source-norm ratio and not a bound on an independent UV source. Triadic v1.7 separately types\n\\[\nD_{\\rm birth}^{[s^3]}=\\frac7{512}Q_s^3=2Q(V_s)\n\\]\nas a seeded-vector **increment-channel diagnostic**, not an alternative value of the initial seed norm or a demonstrated complete next-block increment. The pure-apex self-channel \\([d^3]\\), parent-seed channel \\([s^3]\\), and any OPEN-M/UV apex source are distinct objects.\n\n`[RETRACTED]` `[RID preserved: GEN-OPEN-APEX-SLOT]` **Former apex–UV slot identity.** The v2.8.4 `[RESULT]` identifying the Jacobi \\(d\\)-mode with a physical transverse/out-of-plane UV slot is withdrawn. In Genesis, \\(s,c,d\\) are each vectors in the same two-dimensional \\(B\\)-carrier; orthogonality of Jacobi coefficient rows is in node-label space and does not establish an additional physical state-carrier direction. The distinct \\(d\\)-mode label and its primitive seed calculations remain valid. A physical transverse/UV embedding requires an explicit enlarged carrier, metric, embedding and source map and remains `[OPEN]`."
+          },
+          {
+            "range": [
+              1270,
+              1271
+            ],
+            "text": "- [RID: GEN-CAND-APEX-T6U] :: adopted Triadic T-6u primitive seed diagnostic — $Q(V_s)=7Q_s^3/1024$ and reference seed ratio $R_{\\rm apex}=\\sqrt{21}/64$ — the shear reference policy with the vector-seed reading; the four-case maximum over the two reference policies and two typed readings is $\\sqrt{14}/16$ (Triadic §6.17 table, as read at `triad-v1.6.1`; companion reading, not an import); **not** an HINDEX/UV source-norm ratio. Distinguish the $7/512$ seeded-vector increment-channel diagnostic :: `[CAND]` `[scope: primitive seed comparison]` (Genesis reading; the import line beneath it in §2 carries `[ALG]`) — [import: RTG_TRIADIC_BIRTH_LIFT_DSN_v1.7 §6.17 | TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC]\n- [RID: GEN-OPEN-APEX-SLOT] :: **RETRACTED as `[RESULT]`** — former apex–UV slot identity conflated node-label Jacobi orthogonality with state-carrier geometry. Retain \\(d\\)-mode label/seed; physical transverse/UV embedding remains `[OPEN]` and requires explicit enlarged carrier/metric/source map. Historical `apex_uv_frame_map.py` retained as provenance."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1179,
+        "id": "GEN-CAND-APEX-T6U",
+        "old_text": "GEN-CAND-APEX-T6U CAND | V_s=G_{3,d}^[s³](s,0,0), Q(V_s)=7/1024Q_s³; versus Q_c^seed=4/3Q_s³: R_apex=√21/64≈0.0716 (a primitive seed diagnostic; Genesis's own [CAND] reading, beneath the [ALG] import of TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC at triad-v1.7 §6.17, GEN v2.10) | ¬ HINDEX/UV source ratio; [d³], [s³] and the UV apex source are distinct | <TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC, GEN-ART-G3D-SEED (D4a) | @GEN§2",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1031,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1034,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1179,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 1031,
+          "text": "TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC ALG | sc: leading coefficients, fixed real κ≠0 | Q(V_s)=7/1024Q_s³, Q(V_c)=61/34992Q_c³ (from V_d=½B⁻¹∇_d𝒫₄, premises G₂=0, 𝒫₄=2dᵀBG_{3,d}; GEN v2.10 prints the identity as GEN-ALG-P4-DRIFT-IDENTITY; TRIAD v1.7 §7.2 still holds its gen-v2.8.7 claim-level pin — the consumer's decision, F30); I_{V_s,s}=ω_{V_s,s}=−Q_s²/16; D_birth^[s³]=−⅛Q_sI−3/32Q_sω=7/512Q_s³=2Q(V_s) (increment diagnostic ≠ seed amplitude; 𝒫₄(s,c,0)=0 while V_d≠0); Q_{d,1}^[c³]=61/34992κ⁶Q_s⁹ (O(Q_s⁶) relative); exact trial c=κQ_sJ_Qs: Q(G_{3,d}(s,c,0))=7/1024Q_s³−(5√3κ/1728)Q_s⁴+O(Q_s⁵); R_vec=√7/(32|κ|), R_Δ=√2R_vec; four cases: shear/vec √21/64≈0.0716027452 (shortfall √2/R≈19.751), shear/Δ √42/64≈0.1012615734 (13.966), recoil/vec √7/16≈0.1653594569 (8.552), recoil/Δ √14/16≈0.2338535867 (6.047); max R=√14/16, min shortfall 16/√7>6 ((16/√7)²−36=4/7) | ¬ HINDEX ratio (R_seed≢‖H_apex‖_B/‖H_in‖_B), ¬ finite amplitude, ¬ OPEN-M closure or no-cascade verdict; B₃-isometric 1.488=√((4+√7)/3) not an established source estimate; source self-sink −Q_d² does not fix every weak seed | cert triad_t6u_apex_source_v1_6.py (47 assertions) + point-use checks | >GEN-CAND-APEX-T6U (V_s=G_{3,d}^[s³](s,0,0); R_apex=√21/64 vs Q_c^seed=4/3Q_s³ — shear policy, vector-seed reading; GEN v2.10 §8 labels the case and cites the four-case maximum √14/16; GEN imports the diagnostic at [ALG], triad-v1.7 §6.17) | @§6.17",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1034,
+          "text": "TRIAD-EXPORT-PROTOCOL-2 DEF | consumers import only adopted current claims T6M-REFERENCE-QUARTER-TURN, T6E-ORIENTATION-NORMALIZATION, T6L-NORMALIZED-TORSION-SIGN, T6S, T6T, T6U, CN-05 | not exported: 5.5° wedge, x*, T-6i sectors, T-6j/T-6j2 no-basin/fatal, T-6k steering percentages, continuous-route closure | no TDR-G policy without named discrete–continuous bridge | consumer notices CN-01 (apex slot), CN-02 (WPHASE child ratio/sign/symbol F_face; F_unit vs F_face^(0)), CN-03 (GSPLIT), CN-04 (OPEN-M HYP-M-PREFRACTURE loses T-6t support), CN-05 (orientation normalization: re-review sector/wedge/basin/obstruction imports; RRF convention record) | consumer state per recipient: TRIAD v1.7 §7.4 matrix (10 rows: CN × recipient, Triadic claim-level pin, cited edition, queue, statement accepted, adopted use, remaining gate); the recorded receipts are of the v1.6 notices — a v1.6 receipt is not acceptance of the v1.6.1 or v1.7 delta; Programme v1.4 §7.3 records CN-05 received and accepted, no action; RRF convention-only; OFN reference-only; GEN v2.10 imports T-6s/t/u at [ALG] (triad-v1.7 §§6.15–6.17; T-6u with the separate Genesis [CAND] reading GEN-CAND-APEX-T6U; the proposed OPEN-M interface use of T-6s stays [CAND]) | @TRIAD§6.14,§7.3,§7.4",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-THM-PRIMITIVE-METRIC-INVARIANCE",
+      "home": 858,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "THM",
+      "action": "ADD_DISTINCT_KEYED_THEOREM",
+      "scope": "`[THM]` `[RID: GEN-THM-PRIMITIVE-METRIC-INVARIANCE]` $A^\\top BA = B$.",
+      "repair": "AᵀBA=B for declared A=DT(0), GEN B. B6 specifies separate D4a.L2 theorem subhome adjacent to L858 definition (B9.9a), not duplicate DEF or second owner. This is linear invariance, not Q(Tx)=Q(x), nonlinear isometry, physical metric selection or network lowering. L100/L606 references; keep same-vector B_T/B_G convention transport scoped.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; cited earlier proof/evidence retains attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 659,
+        "decl_text": "`[THM]` `[RID: GEN-THM-PRIMITIVE-METRIC-INVARIANCE]` $A^\\top BA = B$.",
+        "statement_ranges": [
+          [
+            653,
+            659
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              653,
+              659
+            ],
+            "text": "`[ALG]` Linearization: $DT(0,0) = A = \\begin{pmatrix}1&-1\\\\1&0\\end{pmatrix}$.\n\n`[THM]` $\\lambda = e^{\\pm i\\pi/3}$; $A^3 = -I$; $A^6 = I$.\n\n`[DEF]` `[RID: GEN-DEF-PRIMITIVE-METRIC]` **Quadratic form:** $B = \\begin{pmatrix}1&-\\frac{1}{2}\\\\-\\frac{1}{2}&1\\end{pmatrix}$; $Q(r) = r^\\top Br = \\rho^2 - \\rho\\eta + \\eta^2$.\n\n`[THM]` `[RID: GEN-THM-PRIMITIVE-METRIC-INVARIANCE]` $A^\\top BA = B$."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 858,
+        "id": "GEN-THM-PRIMITIVE-METRIC-INVARIANCE",
+        "old_text": "B ≡ GEN-DEF-PRIMITIVE-METRIC = [[1,−½],[−½,1]], spec{3/2,½}, Q(r)=rᵀBr=ρ²−ρη+η²; AᵀBA=B (GEN-THM-PRIMITIVE-METRIC-INVARIANCE) | producer metric B_T=[[2,−1],[−1,2]]=2B_G (TRIAD T-6a…e): Q_T=2Q_G, I_T=2I_G, Ω_T=−2Ω_G=−√3ω_raw (typed convention only; not generator/mode/event/apex bridge); same-vector transport of Q_c^G=κ²(Q_s^G)³ gives Q_c^T=(κ²/4)(Q_s^T)³ (shear coefficient 4/3→⅓) — obligation recorded, not applied @TRIAD§6.18, ER2B X-OBS",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct D4a.L2 THM subhome adjacent to D4a.L1 L858; do not absorb DEF or count it again"
+      },
+      "prior_candidates": [
+        [
+          100,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          606,
+          "D3.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          858,
+          "D4a.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": "| GEN-THM-PRIMITIVE-METRIC-INVARIANCE | 659 | 100 (D1.L1), 606 (D3.L1), 858 (D4a.L1) | SUBHOME | D4a.L2 adjacent metric; L858/L100/L606 references | Distinct THM AᵀBA=B for declared A,B. Not nonlinear Q conservation or physical spacetime geometry. Keep separate from metric definition. |",
+      "reference_only_loci": [
+        {
+          "line": 100,
+          "text": "O-B-Q DEF(import) | B=[[1,−½],[−½,1]], Q=ρ²−ρη+η²; AᵀBA=B | <GEN-DEF-PRIMITIVE-METRIC, <GEN-THM-PRIMITIVE-METRIC-INVARIANCE (gen-v2.9 §6.1) | ¬ generator-independent physical metric, ¬ nonlinear Q conservation @OFN",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 606,
+          "text": "imports (edges only): T, DT, det DT=1+(e^ρ−1)cosη, P₁, P₂ <DYAD-DEF-PRIMITIVE-MAP; C₀ <DYAD-DEF-CRITICAL-CURVE; Q_c=(arcsin ln2)² <DYAD-ALG-QC-CRITICAL-AMPLITUDE; ISP <DYAD-ALG-ISP-MAPS (DYAD v6.4.22 §7 import counterparts; statement-level audit, not certificate replay) · A=DT(P₁), B, Q=rᵀBr=ρ²−ρη+η², J_Q, I_ab, ω_ab, 𝒪₀=0 <GEN-DEF-PRIMITIVE-METRIC, GEN-THM-PRIMITIVE-METRIC-INVARIANCE · W=ρ+ωη, ω=½(−1+i√3) ≡ DYAD/GEN 𝓛 · U={0<Q₀≤1/625}, U_T=⋃_{j<6}T^j(U) <DYAD-THM-PRIM-CTR · h, h₂, six-step jet J, F̂=h⁻¹F_Wh, q=|z|², Q_prim=|h(z)|² (q≠Q_prim) <DYAD-ALG-NF6 · μ≡μ₆=c₂₁=−½−i2√3/3, τ=2√3/3, λ_DSI=e^{π√3}, R*=e^{π/τ} <DYAD-THM-C21 · a₃₂=c₃₂^NF=−97/432+197i√3/324, a₀₅=c₀₅^NF=−49/8640−307i√3/25920=6λ̄ν₅^(1,6) <DYAD-ALG-NF6 · Δ₀,Δ₁,Δ₂,D_Θ,Ψ_W,Θ_W,M_W,𝒫₂,P_W2 <DYAD-ALG-OPEN3-PHASE-OFFSET · K_p family, Z-frame <DYAD p-resonance family · NG objects (RECOG pins NUMGEN v1.20.8; governing counterpart v1.21, whose GAP-LOCK/INF-2 RIDs RECOG may cite at its next edition; valid v1.15 producer pins retained where stated; GAP-LOCK v2): B-event predicate η_wrap(x)<0≤η_wrap(Tx), ρ>0 both sides, n_j index of Tx; o_j=φ̂_{n_j}−2π⌊φ̂_{n_j}/2π⌋; Δ_j=2π−Λ₆(x_j); G_n=(π/3)n−(φ̂_n−φ̂₀); n_j=n₀+6j+s_j; slips M_k,r_k with n_{j_k}=6M_k+r_k; lift φ̂_n=θ_n+2πc_n (c_n=B-event count) <NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT, NUMGEN GAP-LOCK",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ALG-P4-DRIFT-IDENTITY",
+      "home": 1041,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_DEPENDENCY_SCOPED_IDENTITY",
+      "scope": "`[ALG]` [RID: GEN-ALG-P4-DRIFT-IDENTITY] **Quartic drift identity (d-mode).** For the six-step block map $Z\\mapsto L^6Z+G_2(Z)+G_3(Z)+O(\\|Z\\|^4)$ of §6.4 and $Q_d=d^\\top Bd$, with $d'$ the $d$-component of the image, $Q_d(d')-Q_d(d)=2d^\\top B\\,G_{2,d}(Z)+\\bigl[2d^\\top B\\,G_{3,d}(Z)+Q_d(G_{2,d}(Z))\\bigr]+O(\\|Z\\|^5)$, the cubic term first and the quartic bracket second. With $L^6=I$ (`GEN-THM-LIN-ORDER6`) and $G_2=0$ (§6.4) the cubic term and $Q_d(G_{2,d})$ vanish, so",
+      "repair": "Retain d-mode quartic drift identity for declared six-step block with L⁶=I and G₂=0, Q_d=dᵀBd; gradient at d=0 recovers G3,d(s,c,0)=½B⁻¹∇_d P4|d=0. Distinguish the printed polynomial's exact seed evaluations (indep-INB G7a/G7b) from certification of its coefficients and original missing G2/P4 proof sources. Prior independent route not recovered original. P4=0 alone does not imply vector G3,d=0 or physical no-injection; retain A-GEN-04 referral. Distinct from DELTA-QC; TRIAD v1.7's actual historical GEN v2.8.7 claim-level pin survives.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-03",
+        "A-GEN-04",
+        "A-GEN-07",
+        "A-GEN-11",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; cited earlier proof/evidence retains attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 949,
+        "decl_text": "`[ALG]` [RID: GEN-ALG-P4-DRIFT-IDENTITY] **Quartic drift identity (d-mode).** For the six-step block map $Z\\mapsto L^6Z+G_2(Z)+G_3(Z)+O(\\|Z\\|^4)$ of §6.4 and $Q_d=d^\\top Bd$, with $d'$ the $d$-component of the image, $Q_d(d')-Q_d(d)=2d^\\top B\\,G_{2,d}(Z)+\\bigl[2d^\\top B\\,G_{3,d}(Z)+Q_d(G_{2,d}(Z))\\bigr]+O(\\|Z\\|^5)$, the cubic term first and the quartic bracket second. With $L^6=I$ (`GEN-THM-LIN-ORDER6`) and $G_2=0$ (§6.4) the cubic term and $Q_d(G_{2,d})$ vanish, so",
+        "statement_ranges": [
+          [
+            949,
+            951
+          ],
+          [
+            1280,
+            1281
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              949,
+              951
+            ],
+            "text": "`[ALG]` [RID: GEN-ALG-P4-DRIFT-IDENTITY] **Quartic drift identity (d-mode).** For the six-step block map $Z\\mapsto L^6Z+G_2(Z)+G_3(Z)+O(\\|Z\\|^4)$ of §6.4 and $Q_d=d^\\top Bd$, with $d'$ the $d$-component of the image, $Q_d(d')-Q_d(d)=2d^\\top B\\,G_{2,d}(Z)+\\bigl[2d^\\top B\\,G_{3,d}(Z)+Q_d(G_{2,d}(Z))\\bigr]+O(\\|Z\\|^5)$, the cubic term first and the quartic bracket second. With $L^6=I$ (`GEN-THM-LIN-ORDER6`) and $G_2=0$ (§6.4) the cubic term and $Q_d(G_{2,d})$ vanish, so\n$$\\mathcal P_4(s,c,d)=\\Delta Q_d^{(4)}=2d^\\top B\\,G_{3,d}(s,c,d),\\qquad G_{3,d}(s,c,0)=\\tfrac12B^{-1}\\nabla_d\\mathcal P_4\\big|_{d=0}.$$\nThrough this identity the printed $\\Delta Q_d^{(4)}$ above reproduces the printed seed values $Q_{d,1}^{[s^3]}=\\tfrac{7}{1024}Q_s^3$ and $Q_{d,1}^{[c^3]}=\\tfrac{61}{34992}Q_c^3$ below (exact: `[indep-INB]` gates G7a, G7b). Depends on: `GEN-THM-LIN-ORDER6`; §6.4 $G_2=0$ (original source `GEN-ART-G2-CHRONO`, `[custody-A]`; independent route in §6.4); $Q_u=u^\\top Bu$. It is the $d$-mode analogue of `GEN-THM-DELTA-QC` and distinct from it. Not supplied: an independent certificate of the $\\Delta Q_d^{(4)}$ coefficients (`GEN-ART-P4-PRIMITIVE`, `[custody-A]`)."
+          },
+          {
+            "range": [
+              1280,
+              1281
+            ],
+            "text": "- [RID: GEN-ART-G2-CHRONO] :: tetrahedral chronological protection $G_2(Z)=0$ over six-step block :: `[THM]` — `[custody-A]`; independent route: `NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE` (§7) with the §6.4 `[ALG]` application, `[indep-INB]` gate G1 (a new proof, not a recovery); `RECOG-ALG-LEADING-RETURN-EQUIVARIANCE` is a second route, noted only\n- [RID: GEN-ART-P4-PRIMITIVE] :: primitive tetrahedral $\\mathcal{P}_4(s,c,d)$ derivation / certificate :: `[THM]` — `[custody-A]`; certifying script `genesis_k4_route_census.py` not in the repository"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1041,
+        "id": "GEN-ALG-P4-DRIFT-IDENTITY",
+        "old_text": "GEN-ALG-P4-DRIFT-IDENTITY ALG (v2.10) | sc: six-step block map Z↦L⁶Z+G₂(Z)+G₃(Z)+O(‖Z‖⁴) of §6.4, Q_d=dᵀBd, d′ the d-component of the image | Q_d(d′)−Q_d(d)=2dᵀBG_{2,d}(Z)+[2dᵀBG_{3,d}(Z)+Q_d(G_{2,d}(Z))]+O(‖Z‖⁵) (cubic term first, quartic bracket second); with L⁶=I (GEN-THM-LIN-ORDER6) and G₂=0 (§6.4) ⇒ 𝒫₄=ΔQ_d^(4)=2dᵀBG_{3,d}, and G_{3,d}(s,c,0)=½B⁻¹∇_d𝒫₄|_{d=0}; the printed ΔQ_d^(4) reproduces the printed seeds Q_{d,1}^[s³]=7/1024Q_s³, Q_{d,1}^[c³]=61/34992Q_c³ ([indep-INB] gates G7a, G7b) | d-mode analogue of GEN-THM-DELTA-QC, distinct from it | ¬ an independent certificate of the ΔQ_d^(4) coefficients (GEN-ART-P4-PRIMITIVE [custody-A]); G₂=0 rests on §6.4 (original source [custody-A], independent route there) | >TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC premise (TRIAD v1.7 still holds the import at gen-v2.8.7; F30) | atlas-checked (3 Nov 2026, by hand; records/gen/ATLAS_ADVISORY_GEN_INBOX_20261103.md §6) | @§6.5",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1031,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1038,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1041,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1045,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1092,
+          "D4a.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1093,
+          "D4a.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1102,
+          "D4a.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1242,
+          "D4b.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 1031,
+          "text": "TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC ALG | sc: leading coefficients, fixed real κ≠0 | Q(V_s)=7/1024Q_s³, Q(V_c)=61/34992Q_c³ (from V_d=½B⁻¹∇_d𝒫₄, premises G₂=0, 𝒫₄=2dᵀBG_{3,d}; GEN v2.10 prints the identity as GEN-ALG-P4-DRIFT-IDENTITY; TRIAD v1.7 §7.2 still holds its gen-v2.8.7 claim-level pin — the consumer's decision, F30); I_{V_s,s}=ω_{V_s,s}=−Q_s²/16; D_birth^[s³]=−⅛Q_sI−3/32Q_sω=7/512Q_s³=2Q(V_s) (increment diagnostic ≠ seed amplitude; 𝒫₄(s,c,0)=0 while V_d≠0); Q_{d,1}^[c³]=61/34992κ⁶Q_s⁹ (O(Q_s⁶) relative); exact trial c=κQ_sJ_Qs: Q(G_{3,d}(s,c,0))=7/1024Q_s³−(5√3κ/1728)Q_s⁴+O(Q_s⁵); R_vec=√7/(32|κ|), R_Δ=√2R_vec; four cases: shear/vec √21/64≈0.0716027452 (shortfall √2/R≈19.751), shear/Δ √42/64≈0.1012615734 (13.966), recoil/vec √7/16≈0.1653594569 (8.552), recoil/Δ √14/16≈0.2338535867 (6.047); max R=√14/16, min shortfall 16/√7>6 ((16/√7)²−36=4/7) | ¬ HINDEX ratio (R_seed≢‖H_apex‖_B/‖H_in‖_B), ¬ finite amplitude, ¬ OPEN-M closure or no-cascade verdict; B₃-isometric 1.488=√((4+√7)/3) not an established source estimate; source self-sink −Q_d² does not fix every weak seed | cert triad_t6u_apex_source_v1_6.py (47 assertions) + point-use checks | >GEN-CAND-APEX-T6U (V_s=G_{3,d}^[s³](s,0,0); R_apex=√21/64 vs Q_c^seed=4/3Q_s³ — shear policy, vector-seed reading; GEN v2.10 §8 labels the case and cites the four-case maximum √14/16; GEN imports the diagnostic at [ALG], triad-v1.7 §6.17) | @§6.17",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1038,
+          "text": "*GEN:chrono-protection THM | L=diag(A,A,A): G₂(Z)=Σ_{j=0}^5L^{5−j}F₂(L^jZ)=0; ΔQ_u=O(‖Z‖⁴), u∈{s,c,d}; G₃ survives parity filter (ALG; magnitude needs hexagonal-orbit evaluation) | art GEN-ART-G2-CHRONO [custody-A] | independent route (GEN v2.10 §6.4, ALG): application of NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE — first nonlinear degree quadratic, degree-2 vector charges a−b−1∈{1,−1,−3}≢0 mod 6 ⇒ resonant projection of F₂ vanishes ⇒ G₂=0, for every quadratic F₂:ℝ⁶→ℝ⁶, cross-component terms included; exact check [indep-INB] gate G1; a new proof, not a recovery of the original source; RECOG-ALG-LEADING-RETURN-EQUIVARIANCE a second route, noted only (RECOG.R-L2) | >TRIAD (T-6u premise G₂=0), GEN-ALG-P4-DRIFT-IDENTITY | @§6.4",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1045,
+          "text": "GEN-ALG-BIRTH-SYMMETRY-SEED ALG | s³-seeded apex, d₀=0: I_ds^(1)=ω_ds^(1)=−Q_s²/16 ⇒ φ_ds^(1)=π+arctan(√3/2)≈3.8553 (3rd quadrant); D_birth^[s³]=7/512Q_s³=2Q(V_s), the selected seeded-vector radial channel — distinct from the seeded-state amplitude Q(V_s)=Q_{d,1}^[s³]=7/1024Q_s³ and not by itself a demonstrated complete next-block increment | old ω=−I and second-quadrant branch FAIL (GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT) | the former §6.6 [THM] grade is a corrected claim (GEN App. B), values unchanged | ≡ TRIAD T6U I_{V_s,s} (TRIAD v1.7 imports it as [THM]; F30) | exact evaluation at seed GEN-ART-G3D-SEED; also from the printed 𝒫₄ through GEN-ALG-P4-DRIFT-IDENTITY ([indep-INB] gate G8) | >D4b phase-bridge harness (cross-reference there) | @§6.6",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1092,
+          "text": "F13 D-RID/D-LINK (ER2B.Z8, RER.E8, GEN.D7, TRIAD.T3): ER-2B: 18 claims with no owner home (\"NOT TAKEN UP\") incl. C12 increments and C14 source split, both quoted downstream (RER T6D cites C12; GEN uses C13 [INTERP]; C04 used uncited in GEN §6.3a(b)); RER owns no RIDs, and the Triadic-side records (TRIAD-FORMAL-INVOLUTION, BIRTH-GRAPH-INVOLUTION, age family, AGE-CURVATURE) are receiver-accepted only inside RER, with no TRIAD RID — results without canonical home; GEN unnumbered THMs (pure-chiral, antisym-channel, master parity, birth-leading, chrono-protection, P4 polynomial, rank obstruction, NF sign split, meanfeedback cubic) uncitable by RID (GEN v2.10 adds GEN-ALG-P4-DRIFT-IDENTITY for the d-mode identity and GEN-ALG-BIRTH-SYMMETRY-SEED, graded [ALG], for birth symmetry); TRIAD T-1, T-2b, T-4h, T-6a, T-6b, T-6c, T-6d, T-6g, T-6c2 have artifact RIDs only; GEN-side RIDs requested by TRIAD (REQ-T16-*) unassigned; TRIAD imports birth-leading, chrono-protection, P4, birth-symmetry by locator (TRIAD v1.7 §7.2, re-read at gen-v2.9; at gen-v2.10 two of them have result RIDs, the others still none, and Genesis records no response to the REQ-T16 requests).",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1093,
+          "text": "F14 D-PROOF (TRIAD.T5, GEN.D3 primitive part): (b) proof-source artifacts not available for TRIAD T-1, T-2b, T-4h, T-6a, T-6g, T-6j2 (script/log lost) and GEN PURE-CHIRAL, PHI-2TO3, G2-CHRONO, P4-PRIMITIVE, PHASE-AVG, PHASE-CLOSURE (GEN v2.10 §8 custody state (a) missing, clause key [custody-A], EV-NOT-RERUN; held by neither Genesis co-owner session and not among the records placed at upload/gen-records/; load-bearing: P4 feeds the cascade chain; GEN v2.10 adds an independent [ALG] route for G₂=0 ([indep-INB] gate G1, a new proof, not a recovery) and the d-mode identity (GEN-ALG-P4-DRIFT-IDENTITY), but no independent certificate of the ΔQ_d^(4) coefficients — G2-CHRONO and P4-PRIMITIVE stay [custody-A]; QH-NOGO, FACE-LIFT, SOURCED-JUNCTION → D4b); (a) T-6m argument session-only. TRIAD custody (v1.7 header; records/triad/TRIAD_SOURCE_RECOVERY_LIST.md): the v1.6 evidence package evidence/accepted_r4_2/ is held by the PI, not in the repository, and the hashes printed in TRIAD §8 remain the identities; the T-6e H₁, H₂ producer bytes are missing; the T-6c2 and T-6l producers are in the repository (evidence/triad/scripts/, hash-equal to TRIAD §8, recovered from commit 9df0319). (b) does not by itself withdraw an adopted result.",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1102,
+          "text": "F30 D-PIN/D-GRADE (TRIAD.T11; consumer side after the Genesis answers): GEN v2.10 answers both Triadic questions — it prints the identity 𝒫₄=2dᵀBG_{3,d} as GEN-ALG-P4-DRIFT-IDENTITY (§6.5, under L⁶=I and G₂=0) and states birth symmetry as [ALG] at all sites with GEN-ALG-BIRTH-SYMMETRY-SEED (the §6.6 [THM] corrected; Appendix B entry); the answers are filed (pipes/TRIAD/20261103-GEN-p4-identity-answer.md, pipes/TRIAD/20261103-GEN-birth-symmetry-grade-answer.md; open). TRIAD v1.7 §7.2 still holds the radial-polynomial import at gen-v2.8.7 and imports birth symmetry as [THM]: the repin and the import grade are the consumer's decision at its next edition; no Triadic grade changes.",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1242,
+          "text": "GEN.D7 D-RID (D4b part, narrowed v2.9): the exported theorems carry RIDs since v2.9 (GEN-THM-QH-NOGO, GEN-THM-SINGLE-FACE-METRIC, GEN-THM-SOURCED-JUNCTION); birth symmetry has GEN-ALG-BIRTH-SYMMETRY-SEED since v2.10 (with the d-mode identity GEN-ALG-P4-DRIFT-IDENTITY); still RID-less: pure chiral protection and tetrahedral chronological protection in D4a (second priority, deferred by the owner). OPEN M still imports at \"RID unavailable\" until its repin (OPENM.U3).",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-THM-DELTA-QC",
+      "home": 1040,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_QUARTIC_MODEL_SCOPE",
+      "scope": "Channel ledger (standalone): $[c^3]=+\\tfrac{1}{3}Q_c^2$; $[c,s^2]=+\\tfrac{1}{4}Q_sQ_c+\\tfrac{1}{2}I_{sc}\\omega_{sc}+\\tfrac{3}{8}\\omega_{sc}^2$; $[s,c^2]=0$; $[s^3]=0$. Certified by `genesis_k4_route_census.py` (PASS) and independent two-route SymPy re-derivation. `[RID: GEN-THM-DELTA-QC]`",
+      "repair": "Standalone triad and K4 shadow at d=0 quartic ΔQ_c forms nonnegative, equality only c=0 under positive B. OPEN 1C closed only at recorded quartic model scope. No Q_s³ safe surface supplied by primitive quartic dynamics; not general finite-amplitude, NF or network no-cascade theorem. Retain opposite primitive/NF sign as different objects. Source-reported census PASS and independent two-route check separate from missing original proof and later candidate/independent evidence; no new execution.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-03",
+        "A-GEN-04",
+        "A-GEN-07",
+        "A-GEN-11",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; cited earlier proof/evidence retains attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 961,
+        "decl_text": "Channel ledger (standalone): $[c^3]=+\\tfrac{1}{3}Q_c^2$; $[c,s^2]=+\\tfrac{1}{4}Q_sQ_c+\\tfrac{1}{2}I_{sc}\\omega_{sc}+\\tfrac{3}{8}\\omega_{sc}^2$; $[s,c^2]=0$; $[s^3]=0$. Certified by `genesis_k4_route_census.py` (PASS) and independent two-route SymPy re-derivation. `[RID: GEN-THM-DELTA-QC]`",
+        "statement_ranges": [
+          [
+            957,
+            965
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              957,
+              965
+            ],
+            "text": "`[THM]` **Triad chiral admissibility surface $\\Delta Q_c^{(4)}$ (OPEN 1C, closed v2.2).** Standalone triad:\n$$\\Delta Q_c^{(4)}\\big|_{\\rm standalone} = \\tfrac{1}{3}Q_c^2 + \\tfrac{1}{4}(I_{sc}+\\omega_{sc})^2 + \\tfrac{5}{16}\\omega_{sc}^2 \\geq 0.$$\nK4 shadow at $d=0$:\n$$\\Delta Q_c^{(4)}\\big|_{\\rm K4\\,shadow} = \\tfrac{1}{3}Q_c^2 + \\tfrac{1}{4}(I_{sc}+\\tfrac{19}{24}\\omega_{sc})^2 + \\tfrac{359}{2304}\\omega_{sc}^2 \\geq 0.$$\nChannel ledger (standalone): $[c^3]=+\\tfrac{1}{3}Q_c^2$; $[c,s^2]=+\\tfrac{1}{4}Q_sQ_c+\\tfrac{1}{2}I_{sc}\\omega_{sc}+\\tfrac{3}{8}\\omega_{sc}^2$; $[s,c^2]=0$; $[s^3]=0$. Certified by `genesis_k4_route_census.py` (PASS) and independent two-route SymPy re-derivation. `[RID: GEN-THM-DELTA-QC]`\n\n`[RESULT]` **Universal chiral pump.** $\\Delta Q_c^{(4)} \\geq 0$ everywhere; no quartic safe surface except $c=0$. Consequently $Q_{c,\\rm safe}(s^+)=C_{\\rm triad}Q_s^3$ is `[FAIL]` and constant-$\\kappa_{\\rm phys}$ capacity matching is `[FAIL]`.\n\n`[THM]` **NF/primitive sign split.** At pure $c^3$: NF chiral healing gives $-Q_c(Q_s+Q_c)$; primitive incidence gives $+\\tfrac{1}{3}Q_c^2$. Opposite signs for different objects — NF healing is a coordinate statement, not a primitive-amplitude statement; no verified passive conjugacy relates them (§1)."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1040,
+        "id": "GEN-THM-DELTA-QC",
+        "old_text": "GEN-THM-DELTA-QC THM | ΔQ_c^(4)=2cᵀBG_{3,c}(s,c,0): standalone =⅓Q_c²+¼(I_sc+ω_sc)²+5/16ω_sc²≥0; K4 shadow (d=0) =⅓Q_c²+¼(I_sc+19/24ω_sc)²+359/2304ω_sc²≥0; channels [c³]=⅓Q_c², [c,s²]=¼Q_sQ_c+½I_scω_sc+⅜ω_sc², [s,c²]=[s³]=0; RES universal chiral pump, no safe surface except c=0 (OPEN 1C CLOSED) | cert genesis_k4_route_census.py + 2-route SymPy | @§6.5",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          908,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          912,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1040,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1041,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 908,
+          "text": "*GEN:κ-not-selected COR | physical κ needs post-birth admissibility/defect-conservation rule; dyad conventions do not select it (SG-5) | FAIL constant-κ capacity matching to fixed absolute chiral ceiling Q_cubic · FAIL Q_c,safe(s⁺)=C_triadQ_s³+O(Q_s⁴) (no quartic safe surface; from GEN-THM-DELTA-QC) ⇒ constant perturbative κ_phys FAIL (s⁺ post-birth longitudinal) | @§6.3,§6.5",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 912,
+          "text": "GEN-OPEN-WPHASE-GSPLIT ALG·dx | at I_sc=0: ΔE_c^birth=⅓Q_c²+¾Q_sQ_c; not a scalar function of F_face | ¬ UV energy sufficiency/apex embedding/source norm | ≡ TRIAD CN-03 (P_c|_{I_sc=0}=⅓Q_c²+9/16ω_sc²=⅓Q_c²+¾Q_sQ_c via ω_sc²=4Q_sQ_c/3; sign-even) ≡ GEN-THM-DELTA-QC standalone at I_sc=0 (GEN v2.10 §2 specialization line, under the RTG canonical B-metric convention for ω_sc; not a UV energy statement) | @GEN§2",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1041,
+          "text": "GEN-ALG-P4-DRIFT-IDENTITY ALG (v2.10) | sc: six-step block map Z↦L⁶Z+G₂(Z)+G₃(Z)+O(‖Z‖⁴) of §6.4, Q_d=dᵀBd, d′ the d-component of the image | Q_d(d′)−Q_d(d)=2dᵀBG_{2,d}(Z)+[2dᵀBG_{3,d}(Z)+Q_d(G_{2,d}(Z))]+O(‖Z‖⁵) (cubic term first, quartic bracket second); with L⁶=I (GEN-THM-LIN-ORDER6) and G₂=0 (§6.4) ⇒ 𝒫₄=ΔQ_d^(4)=2dᵀBG_{3,d}, and G_{3,d}(s,c,0)=½B⁻¹∇_d𝒫₄|_{d=0}; the printed ΔQ_d^(4) reproduces the printed seeds Q_{d,1}^[s³]=7/1024Q_s³, Q_{d,1}^[c³]=61/34992Q_c³ ([indep-INB] gates G7a, G7b) | d-mode analogue of GEN-THM-DELTA-QC, distinct from it | ¬ an independent certificate of the ΔQ_d^(4) coefficients (GEN-ART-P4-PRIMITIVE [custody-A]); G₂=0 rests on §6.4 (original source [custody-A], independent route there) | >TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC premise (TRIAD v1.7 still holds the import at gen-v2.8.7; F30) | atlas-checked (3 Nov 2026, by hand; records/gen/ATLAS_ADVISORY_GEN_INBOX_20261103.md §6) | @§6.5",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ALG-BIRTH-SYMMETRY-SEED",
+      "home": 1045,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_CORRECTED_GRADE_AND_SIGN",
+      "scope": "`[ALG]` [RID: GEN-ALG-BIRTH-SYMMETRY-SEED] **Birth-symmetry (corrected v2.2).** Exact evaluation, for the certified $s^3$-seeded apex at $d_0=0$: $I_{ds}^{(1)} = \\omega_{ds}^{(1)} = -Q_s^2/16$, hence $\\omega_{ds}^{(1)} = +I_{ds}^{(1)} < 0$ and $\\phi_{ds}^{(1)} = \\pi + \\arctan(\\sqrt{3}/2) \\approx 3.8553$ rad (3rd quadrant). The selected seeded-vector radial channel evaluates to $D_{\\rm birth}^{[s^3]}=\\tfrac{7}{512}Q_s^3=2Q(V_s)$. This is distinct from the seeded-state squared amplitude $Q(V_s)=Q_{d,1}^{[s^3]}=\\tfrac{7}{1024}Q_s^3$ and is not by itself a demonstrated complete next-block increment. The prior $\\omega_{ds}^{(1)}=-I_{ds}^{(1)}$ and second-quadrant branch are `[FAIL]` (Appendix B).",
+      "repair": "ALG exact evaluation at d0=0, certified s³-seeded apex, declared J_Q and omega index/sign convention. I_ds=omega_ds=−Q_s²/16, third quadrant; 7/512 increment channel distinct from 7/1024 seeded-state squared amplitude. Former sign/second quadrant FAIL, former THM grade corrected without changing values. No complete next-block increment, physical child functional, or sign transport without convention bridge. TRIAD v1.7 historical THM import needs receiving disposition, not unilateral regrade. Prior seed/P4 gates separately scoped.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-03",
+        "A-GEN-11",
+        "A-GEN-23",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; cited earlier proof/evidence retains attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 995,
+        "decl_text": "`[ALG]` [RID: GEN-ALG-BIRTH-SYMMETRY-SEED] **Birth-symmetry (corrected v2.2).** Exact evaluation, for the certified $s^3$-seeded apex at $d_0=0$: $I_{ds}^{(1)} = \\omega_{ds}^{(1)} = -Q_s^2/16$, hence $\\omega_{ds}^{(1)} = +I_{ds}^{(1)} < 0$ and $\\phi_{ds}^{(1)} = \\pi + \\arctan(\\sqrt{3}/2) \\approx 3.8553$ rad (3rd quadrant). The selected seeded-vector radial channel evaluates to $D_{\\rm birth}^{[s^3]}=\\tfrac{7}{512}Q_s^3=2Q(V_s)$. This is distinct from the seeded-state squared amplitude $Q(V_s)=Q_{d,1}^{[s^3]}=\\tfrac{7}{1024}Q_s^3$ and is not by itself a demonstrated complete next-block increment. The prior $\\omega_{ds}^{(1)}=-I_{ds}^{(1)}$ and second-quadrant branch are `[FAIL]` (Appendix B).",
+        "statement_ranges": [
+          [
+            991,
+            995
+          ],
+          [
+            1260,
+            1262
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              991,
+              995
+            ],
+            "text": "This $J_Q$ is the birth-direction/phase-drift rotation operator. The Euclidean form $\\tfrac{\\sqrt{3}}{2}\\begin{psmallmatrix}0&1\\\\-1&0\\end{psmallmatrix}$ is `[FAIL]` for the B-metric (see Appendix B). Phase drift: $\\Delta\\theta_u = (J_Q u)^\\top B G_{3,u}/Q_u$ (note: $u^\\top B J_Q G_{3,u}$ has the wrong sign).\n\n`[CONVENTION]` (v2.7.3) The identity \\(a^\\top B J_Q b=\\tfrac{\\sqrt3}{2}\\omega_{ab}\\) uses the index order \\(\\omega_{ab}=a_2b_1-a_1b_2\\) for the stated \\(J_Q\\). The independent re-derivation confirmed that \\(\\{J_Q^\\top BJ_Q=B,\\ J_Q^2=-I\\}\\) has exactly two solutions \\(\\pm J_Q\\); the documented \\(+\\tfrac{\\sqrt3}{2}\\) sign fixes the branch/index-order pairing. **For calculations in which the orientation convention is transported consistently**, the metric identities are branch-independent and the 9-series amplitude \\(Q_c=c_f^\\top Bc_f\\) is unchanged. This does **not** erase sign-sensitive fixed-policy statements such as GCL-01's leading child/face phase, which must retain their declared orientation and \\(\\kappa\\)-sign conventions. The separate GEN-ART-REDERIV certificate scope is recorded in §8.\n\n`[ALG]` [RID: GEN-ALG-BIRTH-SYMMETRY-SEED] **Birth-symmetry (corrected v2.2).** Exact evaluation, for the certified $s^3$-seeded apex at $d_0=0$: $I_{ds}^{(1)} = \\omega_{ds}^{(1)} = -Q_s^2/16$, hence $\\omega_{ds}^{(1)} = +I_{ds}^{(1)} < 0$ and $\\phi_{ds}^{(1)} = \\pi + \\arctan(\\sqrt{3}/2) \\approx 3.8553$ rad (3rd quadrant). The selected seeded-vector radial channel evaluates to $D_{\\rm birth}^{[s^3]}=\\tfrac{7}{512}Q_s^3=2Q(V_s)$. This is distinct from the seeded-state squared amplitude $Q(V_s)=Q_{d,1}^{[s^3]}=\\tfrac{7}{1024}Q_s^3$ and is not by itself a demonstrated complete next-block increment. The prior $\\omega_{ds}^{(1)}=-I_{ds}^{(1)}$ and second-quadrant branch are `[FAIL]` (Appendix B)."
+          },
+          {
+            "range": [
+              1260,
+              1262
+            ],
+            "text": "- [RID: GEN-ART-G3D-SEED] :: vector apex seeding $G_{3,d}(s,c,0)$ four-channel closed form; $Q_{d,1}^{[s^3]}=\\tfrac{7}{1024}Q_s^3$ :: `[ALG verified]` — `genesis_k4_route_census.py`\n- [RID: GEN-ART-DELTA-QS-SHADOW] :: shadow longitudinal drift $\\Delta Q_s^{(4)}$ :: `[ALG verified]` — `genesis_k4_route_census.py`\n- [RID: GEN-ART-JQ-PHASEDRIFT] :: corrected $J_Q$, birth-symmetry, and phase-drift law $\\Delta\\phi_{ds}$ :: `[ALG]` (artifact typing; supports `GEN-ALG-BIRTH-SYMMETRY-SEED`, §6.6) — symbolic; sign flip at $Q_s^*\\approx0.603$"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1045,
+        "id": "GEN-ALG-BIRTH-SYMMETRY-SEED",
+        "old_text": "GEN-ALG-BIRTH-SYMMETRY-SEED ALG | s³-seeded apex, d₀=0: I_ds^(1)=ω_ds^(1)=−Q_s²/16 ⇒ φ_ds^(1)=π+arctan(√3/2)≈3.8553 (3rd quadrant); D_birth^[s³]=7/512Q_s³=2Q(V_s), the selected seeded-vector radial channel — distinct from the seeded-state amplitude Q(V_s)=Q_{d,1}^[s³]=7/1024Q_s³ and not by itself a demonstrated complete next-block increment | old ω=−I and second-quadrant branch FAIL (GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT) | the former §6.6 [THM] grade is a corrected claim (GEN App. B), values unchanged | ≡ TRIAD T6U I_{V_s,s} (TRIAD v1.7 imports it as [THM]; F30) | exact evaluation at seed GEN-ART-G3D-SEED; also from the printed 𝒫₄ through GEN-ALG-P4-DRIFT-IDENTITY ([indep-INB] gate G8) | >D4b phase-bridge harness (cross-reference there) | @§6.6",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1045,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1092,
+          "D4a.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1102,
+          "D4a.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1198,
+          "D4b.L2",
+          "CROSS_REFERENCE_CANDIDATE"
+        ],
+        [
+          1242,
+          "D4b.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 1092,
+          "text": "F13 D-RID/D-LINK (ER2B.Z8, RER.E8, GEN.D7, TRIAD.T3): ER-2B: 18 claims with no owner home (\"NOT TAKEN UP\") incl. C12 increments and C14 source split, both quoted downstream (RER T6D cites C12; GEN uses C13 [INTERP]; C04 used uncited in GEN §6.3a(b)); RER owns no RIDs, and the Triadic-side records (TRIAD-FORMAL-INVOLUTION, BIRTH-GRAPH-INVOLUTION, age family, AGE-CURVATURE) are receiver-accepted only inside RER, with no TRIAD RID — results without canonical home; GEN unnumbered THMs (pure-chiral, antisym-channel, master parity, birth-leading, chrono-protection, P4 polynomial, rank obstruction, NF sign split, meanfeedback cubic) uncitable by RID (GEN v2.10 adds GEN-ALG-P4-DRIFT-IDENTITY for the d-mode identity and GEN-ALG-BIRTH-SYMMETRY-SEED, graded [ALG], for birth symmetry); TRIAD T-1, T-2b, T-4h, T-6a, T-6b, T-6c, T-6d, T-6g, T-6c2 have artifact RIDs only; GEN-side RIDs requested by TRIAD (REQ-T16-*) unassigned; TRIAD imports birth-leading, chrono-protection, P4, birth-symmetry by locator (TRIAD v1.7 §7.2, re-read at gen-v2.9; at gen-v2.10 two of them have result RIDs, the others still none, and Genesis records no response to the REQ-T16 requests).",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1102,
+          "text": "F30 D-PIN/D-GRADE (TRIAD.T11; consumer side after the Genesis answers): GEN v2.10 answers both Triadic questions — it prints the identity 𝒫₄=2dᵀBG_{3,d} as GEN-ALG-P4-DRIFT-IDENTITY (§6.5, under L⁶=I and G₂=0) and states birth symmetry as [ALG] at all sites with GEN-ALG-BIRTH-SYMMETRY-SEED (the §6.6 [THM] corrected; Appendix B entry); the answers are filed (pipes/TRIAD/20261103-GEN-p4-identity-answer.md, pipes/TRIAD/20261103-GEN-birth-symmetry-grade-answer.md; open). TRIAD v1.7 §7.2 still holds the radial-polynomial import at gen-v2.8.7 and imports birth symmetry as [THM]: the repin and the import grade are the consumer's decision at its next edition; no Triadic grade changes.",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1198,
+          "text": "→ GEN-ALG-BIRTH-SYMMETRY-SEED (cross-domain reference, not a node; the one node is in D4a) | the birth phase φ_ds^(1)≈3.8553 of the s³-seeded apex, stated in GEN §6.6 beside this harness; values, scope, the FAIL branch and the not-a-complete-increment caution at the D4a node | <GEN-ALG-BIRTH-SYMMETRY-SEED (D4a) | @GEN§6.6",
+          "role": "CROSS_REFERENCE_CANDIDATE"
+        },
+        {
+          "line": 1242,
+          "text": "GEN.D7 D-RID (D4b part, narrowed v2.9): the exported theorems carry RIDs since v2.9 (GEN-THM-QH-NOGO, GEN-THM-SINGLE-FACE-METRIC, GEN-THM-SOURCED-JUNCTION); birth symmetry has GEN-ALG-BIRTH-SYMMETRY-SEED since v2.10 (with the d-mode identity GEN-ALG-P4-DRIFT-IDENTITY); still RID-less: pure chiral protection and tetrahedral chronological protection in D4a (second priority, deferred by the owner). OPEN M still imports at \"RID unavailable\" until its repin (OPENM.U3).",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-THM-QH-NOGO",
+      "home": 1129,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_SCOPE_UPDATE_STALE_IMPORT",
+      "scope": "`[THM]` `[RID: GEN-THM-QH-NOGO]` **Universal no-go.** $T_{\\mathbb{H}} = T \\oplus T \\Rightarrow w = 0$. No smooth local metric branch from block-diagonal extension. Proof source: GEN-ART-QH-NOGO (§8; not in the repository).",
+      "repair": "Retain owner THM T_H=T⊕T⇒w=0, no smooth local metric branch from this block-diagonal lift alone. No exclusion of general UV lifts, proof recovery, or physical carrier selection. GEN-ART-QH-NOGO custody-A. Replace only obsolete UVM RID-unavailable/no-repin claim: frozen UVM v0.7.2 L64 explicitly imports GEN v2.10 §6.7 at this RID as RESULT from THM, owner-reported proof not independently verified; L358 confirms exact import inventory. Other GEN.D7/OPENM.U3 questions remain.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-13",
+        "A-GEN-19",
+        "A-GEN-21",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; cited earlier proof/evidence retains attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1006,
+        "decl_text": "`[THM]` `[RID: GEN-THM-QH-NOGO]` **Universal no-go.** $T_{\\mathbb{H}} = T \\oplus T \\Rightarrow w = 0$. No smooth local metric branch from block-diagonal extension. Proof source: GEN-ART-QH-NOGO (§8; not in the repository).",
+        "statement_ranges": [
+          [
+            1006,
+            1006
+          ],
+          [
+            1284,
+            1284
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1006,
+              1006
+            ],
+            "text": "`[THM]` `[RID: GEN-THM-QH-NOGO]` **Universal no-go.** $T_{\\mathbb{H}} = T \\oplus T \\Rightarrow w = 0$. No smooth local metric branch from block-diagonal extension. Proof source: GEN-ART-QH-NOGO (§8; not in the repository)."
+          },
+          {
+            "range": [
+              1284,
+              1284
+            ],
+            "text": "- [RID: GEN-ART-QH-NOGO] :: block-diagonal quaternionic no-go proof ($T_{\\mathbb{H}}=T\\oplus T \\Rightarrow w=0$) :: `[THM]` — `[custody-A]`"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1129,
+        "id": "GEN-THM-QH-NOGO",
+        "old_text": "GEN-THM-QH-NOGO THM | T_ℍ=T⊕T ⇒ w=0: a block-diagonal quaternionic extension gives no smooth 3D metric branch | RID assigned v2.9 (statement unchanged); art GEN-ART-QH-NOGO [custody-A] | ≡ UVM-BLOCK-DIAG (imported at \"RID unavailable\"; OPEN M has not repinned to the RID, OPENM.U3) | >SG-7 | @GEN§6.7",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1129,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1236,
+          "D4b.L4",
+          "CONSTRAINT_MENTION"
+        ],
+        [
+          1242,
+          "D4b.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 1236,
+          "text": "exports: allowed from this domain — GEN-THM-QH-NOGO, GEN-THM-SINGLE-FACE-METRIC, GEN-THM-SOURCED-JUNCTION (algebraic statement at w=0, Δ₃>0; physical branch selection OPEN), the word-sector dichotomy (category-scoped); GEN v2.10 §7 lists its consumers (TRIAD IF06, UVM IF08, RECOG IF15, RRF IF30, OFN IF32, nc records IF33–35) with their declared pins, not repinned. Not exportable: κ_phys, completed metric branch, κ_RTG, Regge coupling, any numerical deficit factor. TDR-G exports need a named discrete–continuous bridge (none registered).",
+          "role": "CONSTRAINT_MENTION"
+        },
+        {
+          "line": 1242,
+          "text": "GEN.D7 D-RID (D4b part, narrowed v2.9): the exported theorems carry RIDs since v2.9 (GEN-THM-QH-NOGO, GEN-THM-SINGLE-FACE-METRIC, GEN-THM-SOURCED-JUNCTION); birth symmetry has GEN-ALG-BIRTH-SYMMETRY-SEED since v2.10 (with the d-mode identity GEN-ALG-P4-DRIFT-IDENTITY); still RID-less: pure chiral protection and tetrahedral chronological protection in D4a (second priority, deferred by the owner). OPEN M still imports at \"RID unavailable\" until its repin (OPENM.U3).",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-THM-SINGLE-FACE-METRIC",
+      "home": 1133,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_DETERMINANT_NOT_SIGNATURE",
+      "scope": "`[THM]` `[RID: GEN-THM-SINGLE-FACE-METRIC]` **Smooth single-face metric criterion.** If $Q_s>0$, $\\beta\\neq0$, $\\Delta_3>0$, $\\sigma_f\\neq0$, $w\\neq0$:",
+      "repair": "Retain exact owner determinant assertion Q_s>0, β≠0, Δ3>0, σ_f≠0, w≠0 ⇒ det Γ_H=β²Δ3 Q_s³>0. Positive determinant does not alone establish positive definiteness or signature in dimension three. Proof source unidentified in inspected owner text; do not fabricate one or reject owner THM solely for missing custody. Physical metric/simplex/shared-length/Regge dictionary conditions remain separate owner referrals.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-13",
+        "A-GEN-19",
+        "A-GEN-23",
+        "A-GEN-25"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; cited earlier proof/evidence retains attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1062,
+        "decl_text": "`[THM]` `[RID: GEN-THM-SINGLE-FACE-METRIC]` **Smooth single-face metric criterion.** If $Q_s>0$, $\\beta\\neq0$, $\\Delta_3>0$, $\\sigma_f\\neq0$, $w\\neq0$:",
+        "statement_ranges": [
+          [
+            1060,
+            1063
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1060,
+              1063
+            ],
+            "text": "> **[SG-13 applies]** Genesis II UV patch corrections are active here.\n\n`[THM]` `[RID: GEN-THM-SINGLE-FACE-METRIC]` **Smooth single-face metric criterion.** If $Q_s>0$, $\\beta\\neq0$, $\\Delta_3>0$, $\\sigma_f\\neq0$, $w\\neq0$:\n$$\\det\\Gamma_{\\mathbb{H}} = \\beta^2\\Delta_3 Q_s^3 > 0.$$"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1133,
+        "id": "GEN-THM-SINGLE-FACE-METRIC",
+        "old_text": "GEN-THM-SINGLE-FACE-METRIC THM | Q_s>0, β≠0, Δ₃>0, σ_f≠0, w≠0 ⇒ det Γ_ℍ=β²Δ₃Q_s³>0 | RID assigned v2.9 (statement unchanged); proof source not identified in the owner text | @GEN§1,§6.9",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1133,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1236,
+          "D4b.L4",
+          "CONSTRAINT_MENTION"
+        ],
+        [
+          1242,
+          "D4b.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 1236,
+          "text": "exports: allowed from this domain — GEN-THM-QH-NOGO, GEN-THM-SINGLE-FACE-METRIC, GEN-THM-SOURCED-JUNCTION (algebraic statement at w=0, Δ₃>0; physical branch selection OPEN), the word-sector dichotomy (category-scoped); GEN v2.10 §7 lists its consumers (TRIAD IF06, UVM IF08, RECOG IF15, RRF IF30, OFN IF32, nc records IF33–35) with their declared pins, not repinned. Not exportable: κ_phys, completed metric branch, κ_RTG, Regge coupling, any numerical deficit factor. TDR-G exports need a named discrete–continuous bridge (none registered).",
+          "role": "CONSTRAINT_MENTION"
+        },
+        {
+          "line": 1242,
+          "text": "GEN.D7 D-RID (D4b part, narrowed v2.9): the exported theorems carry RIDs since v2.9 (GEN-THM-QH-NOGO, GEN-THM-SINGLE-FACE-METRIC, GEN-THM-SOURCED-JUNCTION); birth symmetry has GEN-ALG-BIRTH-SYMMETRY-SEED since v2.10 (with the d-mode identity GEN-ALG-P4-DRIFT-IDENTITY); still RID-less: pure chiral protection and tetrahedral chronological protection in D4a (second priority, deferred by the owner). OPEN M still imports at \"RID unavailable\" until its repin (OPENM.U3).",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-THM-SOURCED-JUNCTION",
+      "home": 1134,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_STATIONARY_NOT_MINIMUM",
+      "scope": "`[THM]` `[RID: GEN-THM-SOURCED-JUNCTION]` **Local sourced-junction theorem.** If $w=0$, $\\sigma_f\\neq0$ and $\\Delta_3>0$: vacuum gluing fails ($S_f=0$ is impossible). Since $\\Delta M_f(0)=0$, the two branches of §6.8 coincide, $K_\\pm=\\tau I$, and the constrained birth equation $\\tau d_\\perp+S_f=0$, $|d_\\perp|^2=\\Delta_3$, has exactly the two antipodal solutions $d_\\perp=\\mp\\sqrt{\\Delta_3}\\,S_f/|S_f|$, with $\\tau=\\pm|S_f|/\\sqrt{\\Delta_3}$; for $\\Delta_3=0$ it has none. Which solution is the physical birth requires the birth energy and its constrained second variation, which are OPEN (GCL-02, §6.8); no minimizer is selected here. Proof of the algebraic statement: `[indep-AC]` gates S1–S2 (§8); the original source GEN-ART-SOURCED-JUNCTION is not recovered. Corrected-claim record: Appendix B.",
+      "repair": "For w=0, nonzero S_f (declared nonzero sigma_f and normalized face source), Δ3>0, ΔM_f=0 so K_±=tau_L I. Exactly two antipodal stationary solutions d_perp=∓√Δ3 S_f/|S_f| and tau_L=±|S_f|/√Δ3, none at Δ3=0 for nonzero source. Vacuum gluing fails in the stated contract, not all network gluing. Physical minimum/energy second variation and branch choice OPEN. No fixed dyadic multiplier, no general lowering or metric selection. Independent S1–S2 algebra is distinct from missing original proof.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-13",
+        "A-GEN-14",
+        "A-GEN-19",
+        "A-GEN-20",
+        "A-GEN-23",
+        "A-GEN-25"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; cited earlier proof/evidence retains attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1065,
+        "decl_text": "`[THM]` `[RID: GEN-THM-SOURCED-JUNCTION]` **Local sourced-junction theorem.** If $w=0$, $\\sigma_f\\neq0$ and $\\Delta_3>0$: vacuum gluing fails ($S_f=0$ is impossible). Since $\\Delta M_f(0)=0$, the two branches of §6.8 coincide, $K_\\pm=\\tau I$, and the constrained birth equation $\\tau d_\\perp+S_f=0$, $|d_\\perp|^2=\\Delta_3$, has exactly the two antipodal solutions $d_\\perp=\\mp\\sqrt{\\Delta_3}\\,S_f/|S_f|$, with $\\tau=\\pm|S_f|/\\sqrt{\\Delta_3}$; for $\\Delta_3=0$ it has none. Which solution is the physical birth requires the birth energy and its constrained second variation, which are OPEN (GCL-02, §6.8); no minimizer is selected here. Proof of the algebraic statement: `[indep-AC]` gates S1–S2 (§8); the original source GEN-ART-SOURCED-JUNCTION is not recovered. Corrected-claim record: Appendix B.",
+        "statement_ranges": [
+          [
+            1065,
+            1065
+          ],
+          [
+            1286,
+            1286
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1065,
+              1065
+            ],
+            "text": "`[THM]` `[RID: GEN-THM-SOURCED-JUNCTION]` **Local sourced-junction theorem.** If $w=0$, $\\sigma_f\\neq0$ and $\\Delta_3>0$: vacuum gluing fails ($S_f=0$ is impossible). Since $\\Delta M_f(0)=0$, the two branches of §6.8 coincide, $K_\\pm=\\tau I$, and the constrained birth equation $\\tau d_\\perp+S_f=0$, $|d_\\perp|^2=\\Delta_3$, has exactly the two antipodal solutions $d_\\perp=\\mp\\sqrt{\\Delta_3}\\,S_f/|S_f|$, with $\\tau=\\pm|S_f|/\\sqrt{\\Delta_3}$; for $\\Delta_3=0$ it has none. Which solution is the physical birth requires the birth energy and its constrained second variation, which are OPEN (GCL-02, §6.8); no minimizer is selected here. Proof of the algebraic statement: `[indep-AC]` gates S1–S2 (§8); the original source GEN-ART-SOURCED-JUNCTION is not recovered. Corrected-claim record: Appendix B."
+          },
+          {
+            "range": [
+              1286,
+              1286
+            ],
+            "text": "- [RID: GEN-ART-SOURCED-JUNCTION] :: local sourced-junction theorem proof :: `[THM]` — `[custody-A]`; the corrected algebraic statement is proved independently: `[indep-AC]` gates S1–S2"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1134,
+        "id": "GEN-THM-SOURCED-JUNCTION",
+        "old_text": "GEN-THM-SOURCED-JUNCTION THM | w=0, σ_f≠0, Δ₃>0: vacuum gluing fails (S_f=0 is impossible); since ΔM_f(0)=0 the two §6.8 branches coincide, K±=τI, and the constrained birth equation τd⊥+S_f=0 on |d⊥|²=Δ₃ has exactly the two antipodal solutions d⊥=∓√Δ₃ S_f/|S_f|, τ=±|S_f|/√Δ₃ (none at Δ₃=0); which is the physical birth needs the birth energy and its constrained second variation — OPEN (GCL-02); the foam branch is sourced birth | RET (GEN Appendix B, v2.9): \"has a valid minimizer\" | proof of the algebraic statement [indep-AC] gates S1–S2; original source GEN-ART-SOURCED-JUNCTION [custody-A] | export carries the same scope (GEN §7); OPEN M-foam downstream | @GEN§1,§6.9",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          48,
+          "L0_INDEX",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          1134,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1236,
+          "D4b.L4",
+          "CONSTRAINT_MENTION"
+        ],
+        [
+          1242,
+          "D4b.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 48,
+          "text": "H6 D-CONV med — GEN v2.9 settled the face-lift convention (κ_f := |m||w| defined once in §6.8; 9A written sign-explicitly with sgn(m)) and rescoped the sourced-junction theorem (GEN-THM-SOURCED-JUNCTION: at w=0 both branches coincide, two antipodal stationary solutions; the \"valid minimizer\" clause is retracted to Appendix B). Still open on the owner side: the physical ±ΔM_f branch, energy functional and minimizer at w≠0 (GCL-02; no energy functional in the held archive) and B_* undefined (GEN.D6); the nine proof sources carry custody state (a) missing (GEN.D3). GEN c_θ^(6)=−119√3/648 is marked archival reference only in v2.9 (not imported); a phase-moment retest should use RECOG CHART-LAWS/R9 (RECOG.R-L6).",
+          "role": "INDEX_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1236,
+          "text": "exports: allowed from this domain — GEN-THM-QH-NOGO, GEN-THM-SINGLE-FACE-METRIC, GEN-THM-SOURCED-JUNCTION (algebraic statement at w=0, Δ₃>0; physical branch selection OPEN), the word-sector dichotomy (category-scoped); GEN v2.10 §7 lists its consumers (TRIAD IF06, UVM IF08, RECOG IF15, RRF IF30, OFN IF32, nc records IF33–35) with their declared pins, not repinned. Not exportable: κ_phys, completed metric branch, κ_RTG, Regge coupling, any numerical deficit factor. TDR-G exports need a named discrete–continuous bridge (none registered).",
+          "role": "CONSTRAINT_MENTION"
+        },
+        {
+          "line": 1242,
+          "text": "GEN.D7 D-RID (D4b part, narrowed v2.9): the exported theorems carry RIDs since v2.9 (GEN-THM-QH-NOGO, GEN-THM-SINGLE-FACE-METRIC, GEN-THM-SOURCED-JUNCTION); birth symmetry has GEN-ALG-BIRTH-SYMMETRY-SEED since v2.10 (with the d-mode identity GEN-ALG-P4-DRIFT-IDENTITY); still RID-less: pure chiral protection and tetrahedral chronological protection in D4a (second priority, deferred by the owner). OPEN M still imports at \"RID unavailable\" until its repin (OPENM.U3).",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-THM-SCALARM-EIGEN",
+      "home": 1141,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_PROJECTORS_REFER_CHART_EXCEPTIONS",
+      "scope": "Reconstruction $L_{\\rm sc}^{-1}L_{\\rm sc}=I$ verified symbolically. The vector $v_+=(\\mu_1,\\ \\mu_2-|w|)$ spans the range of $\\Pi_+$ for either sign of $m$. The pole at $\\tau-g=+\\kappa_f$ carries $\\Pi_+$ if $m>0$ and $\\Pi_-$ if $m<0$. The limiting-path definition of the physical soft branch is OPEN (OPEN-GEN-II-9). Both signs of $m$: `[indep-AC]` gates K2–K4 (§8). Artifacts: `resolvent_soft_mode.py`, `chi_susceptibility.py`. `[RID: GEN-THM-SCALARM-EIGEN]`",
+      "repair": "Scalar-M and m≠0,w≠0: κ_f=|m||w|; eigenvalues/projectors sign-explicit, inverse off poles; positive algebraic pole carries Π+ for m>0, Π− for m<0. Printed v+=(μ1,μ2−|w|) can vanish at μ1=0, μ2>0; use projectors or nonzero alternate chart (owner referral A-GEN-15). Do not extend v+ᵀBv−≠0, one-B indefiniteness or generic excitation to exceptional w/source directions. Keep Euclidean PSD, conditional two-B PSD under S_f=Bc_f, and actual one-B diagnostic noncommutation distinct; no physical soft-branch/minimum selection. Both-sign indep-AC receipt not rerun.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-13",
+        "A-GEN-14",
+        "A-GEN-15",
+        "A-GEN-16",
+        "A-GEN-17",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; cited earlier proof/evidence retains attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1079,
+        "decl_text": "Reconstruction $L_{\\rm sc}^{-1}L_{\\rm sc}=I$ verified symbolically. The vector $v_+=(\\mu_1,\\ \\mu_2-|w|)$ spans the range of $\\Pi_+$ for either sign of $m$. The pole at $\\tau-g=+\\kappa_f$ carries $\\Pi_+$ if $m>0$ and $\\Pi_-$ if $m<0$. The limiting-path definition of the physical soft branch is OPEN (OPEN-GEN-II-9). Both signs of $m$: `[indep-AC]` gates K2–K4 (§8). Artifacts: `resolvent_soft_mode.py`, `chi_susceptibility.py`. `[RID: GEN-THM-SCALARM-EIGEN]`",
+        "statement_ranges": [
+          [
+            1077,
+            1091
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1077,
+              1091
+            ],
+            "text": "`[THM]` `[scope: scalar-M ansatz]` **(OPEN-GEN-II-9A) Scalar-M eigendecomposition.** With $L_{\\rm sc}(\\tau)=(\\tau-g)I-\\Delta M_f$, eigenvalues are $\\lambda_\\pm=(\\tau-g)\\mp\\operatorname{sgn}(m)\\kappa_f$ with $\\kappa_f=|m||w|$ (§6.8; domain $m\\neq0$, $w\\neq0$), and\n$$L_{\\rm sc}^{-1} = \\frac{\\Pi_+}{\\tau-g-\\operatorname{sgn}(m)\\kappa_f} + \\frac{\\Pi_-}{\\tau-g+\\operatorname{sgn}(m)\\kappa_f}, \\qquad \\Pi_\\pm=\\tfrac{1}{2}\\!\\left(I\\pm\\hat N\\right).$$\nReconstruction $L_{\\rm sc}^{-1}L_{\\rm sc}=I$ verified symbolically. The vector $v_+=(\\mu_1,\\ \\mu_2-|w|)$ spans the range of $\\Pi_+$ for either sign of $m$. The pole at $\\tau-g=+\\kappa_f$ carries $\\Pi_+$ if $m>0$ and $\\Pi_-$ if $m<0$. The limiting-path definition of the physical soft branch is OPEN (OPEN-GEN-II-9). Both signs of $m$: `[indep-AC]` gates K2–K4 (§8). Artifacts: `resolvent_soft_mode.py`, `chi_susceptibility.py`. `[RID: GEN-THM-SCALARM-EIGEN]`\n\n`[ALG]` **(OPEN-GEN-II-9A) Eigenbasis metric status.** $v_+\\cdot v_-=0$ (Euclidean-orthogonal) but $v_+^\\top B\\,v_-=-\\mu_1\\mu_2\\neq0$ ($B$-non-orthogonal). The scalar-M eigenbasis is not $B$-orthogonal.\n\n`[ALG]` **(OPEN-GEN-II-9A) Soft-pole residue, both pairings.**\n$$R^{(E)}_+ = H_0^\\top\\Pi_+H_0 = \\frac{(v_+\\cdot H_0)^2}{|v_+|^2}\\geq0, \\qquad R^{(B)}_+ = H_0^\\top B\\,\\Pi_+H_0.$$\nWith $\\Pi_+=\\tfrac12(I+\\hat N)$ both numerators are independent of the sign of $m$ (gate K4). $R^{(E)}_+$ is positive-semidefinite (one vanishing line in $s_*$-space, discriminant $0$). $R^{(B)}_+$ is **sign-indefinite**: $\\mathrm{sym}(B\\Pi_+)$ has eigenvalues of opposite sign (discriminant $+\\tfrac{1}{20}>0$ generically), so its zero set is two real lines and its sign varies with $s_*$. The Euclidean/$B$ vanishing lines are non-coincident (cross-term $3\\mu_2(\\mu_2-|w|)\\neq0$).\n\n`[RESULT]` **(OPEN-GEN-II-9A) Soft-pole excitation.** At the physical Bridge-Theorem source $H_0=J_Qs_*$ (corrected $J_Q$), both residues are generically nonzero: the soft pole is generically **excited** under the scalar-M ansatz. The residue numerator and its sign are convention-dependent (Euclidean PSD vs $B$ indefinite). Soft-mode excitation is certified; **saddle-node sign/dominance remains source-pairing dependent** (OPEN-GEN-II-9B). This supersedes the prior scoped residue-vanishing note.\n\n`[ALG]` `[scope: scalar-M ansatz, §6.8 source equation]` **(OPEN-GEN-II-9B corrected scope) Covector source type; lowering bridge OPEN.** The Hessian/secular source equation is covector-valued, so \\(S_f\\in V^*\\). The former uniqueness claim \\(S_f=Bc_f\\) does not follow from tensor type/covariance alone. **Conditional on** the declared \\(B\\)-lowering \\(S_f=Bc_f\\), the susceptibility \\(c_f^\\top BL^{-1}Bc_f\\) has soft residue \\(c_f^\\top B\\Pi_+Bc_f=|\\Pi_+Bc_f|^2\\ge0\\), PSD and generically nonzero. Selection of \\(B\\) as the physical lowering map remains `[OPEN]`.\n\n`[RETRACTED]` `[scope: scalar-M ansatz]` **(prior v2.4) Saddle-node `[FAIL]` / birth-direction-selective.** The v2.4 claim used the one-$B$ oblique form $c_f^\\top B\\Pi_+c_f$ (sign-indefinite) as the physical residue. That form is a diagnostic, not the variational susceptibility (which carries two $B$'s under the lowered-covector convention, or none under the vector convention). Under the declared $B$-lowering, the corrected two-$B$ residue is PSD, so the saddle-node sign is **not** disproven at scalar-M; physical selection of that lowering remains OPEN. See Appendix B and OPEN-GEN-II-9B."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1141,
+        "id": "GEN-THM-SCALARM-EIGEN",
+        "old_text": "GEN-THM-SCALARM-EIGEN THM | sc: M=gI; m≠0, w≠0 | λ±=(τ−g)∓sgn(m)κ_f, κ_f=|m||w|; L_sc⁻¹=Π₊/(τ−g−sgn(m)κ_f)+Π₋/(τ−g+sgn(m)κ_f), Π±=½(I±N̂) independent of m; v₊=(μ1,μ2−|w|) spans range Π₊ for either sign of m; the pole at τ−g=+κ_f carries Π₊ if m>0 and Π₋ if m<0 (v2.9 sign-explicit form); limiting-path definition of the physical soft branch OPEN (OPEN-GEN-II-9); v₊·v₋=0 but v₊ᵀBv₋=−μ1μ2≠0; R^(E)₊=(v₊·H₀)²/|v₊|²≥0 and R^(B)₊=H₀ᵀBΠ₊H₀ sign-indefinite (discriminant +1/20), both independent of sgn m; RES: at H₀=J_Qs* both generically ≠0, so the soft pole is excited | both signs checked [indep-AC] gates K2–K4 | @GEN§6.9 (9A)",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1141,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_GEN_ids": [
+    {
+      "id": "GEN-OPEN-PHASE-DIST",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-PHASE-MOMENT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-WPHASE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-WPHASE-GSPLIT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-IMPORT-P0-DYADIC",
+      "kind": "IMPORT_OR_CANDIDATE_ID"
+    },
+    {
+      "id": "GEN-OPEN-CHIRAL-ADMISS",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-TRIAD-PHASE-IMPORT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-TETH-INTERP",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-P-RESONANCE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-KAPPA-PHYS",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-UV-LIFT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-UVJET-ALPHAF",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-APEX-SLOT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-HINDEX",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-GENII-ARCHIVE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-RESOLVENT-SOFTMODE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-SOURCE-PAIRING",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-MSPIN2-ANISO",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-FOAM-NETWORK",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-KAPPA-RTG",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-REGGE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-ART-SATURATION",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-G3D-SEED",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-DELTA-QS-SHADOW",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-JQ-PHASEDRIFT",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-OPEN-UVJET-SCOPE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-PHASE-MOMENT-C2",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-ART-REDERIV",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PURE-CHIRAL",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHI-2TO3",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-G2-CHRONO",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-P4-PRIMITIVE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHASE-AVG",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHASE-CLOSURE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-QH-NOGO",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-FACE-LIFT",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-SOURCED-JUNCTION",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-WPHASE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-REGGE-BRIDGE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-FAIL-HYP-A",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-HYP-C",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-INCOHERENT-SEEDING",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-OLD-JQ",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-SMOOTH-CHI-PARAM",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-SINGLE-NEIGHBOR-CASCADE",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 858,
+      "old_text": "B ≡ GEN-DEF-PRIMITIVE-METRIC = [[1,−½],[−½,1]], spec{3/2,½}, Q(r)=rᵀBr=ρ²−ρη+η²; AᵀBA=B (GEN-THM-PRIMITIVE-METRIC-INVARIANCE) | producer metric B_T=[[2,−1],[−1,2]]=2B_G (TRIAD T-6a…e): Q_T=2Q_G, I_T=2I_G, Ω_T=−2Ω_G=−√3ω_raw (typed convention only; not generator/mode/event/apex bridge); same-vector transport of Q_c^G=κ²(Q_s^G)³ gives Q_c^T=(κ²/4)(Q_s^T)³ (shear coefficient 4/3→⅓) — obligation recorded, not applied @TRIAD§6.18, ER2B X-OBS",
+      "action": "DISTINCT_INVARIANCE_THM_SUBHOME",
+      "reason": "DEF already covered B9.9a; retain both exact keys without duplicate definition."
+    },
+    {
+      "line": 1129,
+      "old_text": "GEN-THM-QH-NOGO THM | T_ℍ=T⊕T ⇒ w=0: a block-diagonal quaternionic extension gives no smooth 3D metric branch | RID assigned v2.9 (statement unchanged); art GEN-ART-QH-NOGO [custody-A] | ≡ UVM-BLOCK-DIAG (imported at \"RID unavailable\"; OPEN M has not repinned to the RID, OPENM.U3) | >SG-7 | @GEN§6.7",
+      "action": "UPDATE_ONLY_STALE_QH_IMPORT_CLAUSE",
+      "reason": "Retain owner THM T_H=T⊕T⇒w=0, no smooth local metric branch from this block-diagonal lift alone. No exclusion of general UV lifts, proof recovery, or physical carrier selection. GEN-ART-QH-NOGO custody-A. Replace only obsolete UVM RID-unavailable/no-repin claim: frozen UVM v0.7.2 L64 explicitly imports GEN v2.10 §6.7 at this RID as RESULT from THM, owner-reported proof not independently verified; L358 confirms exact import inventory. Other GEN.D7/OPENM.U3 questions remain."
+    },
+    {
+      "line": 1140,
+      "old_text": "GEN-ALG-SCALARM-RESOLVENT ALG | sc: M=gI | ((τ−g)I−ΔM_f)⁻¹=((τ−g)I+ΔM_f)/((τ−g)²−κ_f²); poles at τ−g=±κ_f; physical branch is OPEN-GEN-II-9 | @GEN§1,§6.9",
+      "action": "EXPLICIT_NONPOLE_INVERSE_DOMAIN",
+      "reason": "For scalar M=gI, inverse only when (tau_L−g)²≠κ_f²; algebraic poles tau_L−g=±κ_f. Separate scalar resolvent from K_± stationary operator and cleared secular equation: at a singular stationary operator solve compatibility and norm directly, not by formal inverse. Local multiplier is not DYAD tau. Sign/energy/physical soft branch and source-lowering remain OPEN; no general 9C result inferred."
+    },
+    {
+      "line": 1141,
+      "old_text": "GEN-THM-SCALARM-EIGEN THM | sc: M=gI; m≠0, w≠0 | λ±=(τ−g)∓sgn(m)κ_f, κ_f=|m||w|; L_sc⁻¹=Π₊/(τ−g−sgn(m)κ_f)+Π₋/(τ−g+sgn(m)κ_f), Π±=½(I±N̂) independent of m; v₊=(μ1,μ2−|w|) spans range Π₊ for either sign of m; the pole at τ−g=+κ_f carries Π₊ if m>0 and Π₋ if m<0 (v2.9 sign-explicit form); limiting-path definition of the physical soft branch OPEN (OPEN-GEN-II-9); v₊·v₋=0 but v₊ᵀBv₋=−μ1μ2≠0; R^(E)₊=(v₊·H₀)²/|v₊|²≥0 and R^(B)₊=H₀ᵀBΠ₊H₀ sign-indefinite (discriminant +1/20), both independent of sgn m; RES: at H₀=J_Qs* both generically ≠0, so the soft pole is excited | both signs checked [indep-AC] gates K2–K4 | @GEN§6.9 (9A)",
+      "action": "PRESERVE_PROJECTORS_AND_REFER_ZERO_CHART",
+      "reason": "Scalar-M and m≠0,w≠0: κ_f=|m||w|; eigenvalues/projectors sign-explicit, inverse off poles; positive algebraic pole carries Π+ for m>0, Π− for m<0. Printed v+=(μ1,μ2−|w|) can vanish at μ1=0, μ2>0; use projectors or nonzero alternate chart (owner referral A-GEN-15). Do not extend v+ᵀBv−≠0, one-B indefiniteness or generic excitation to exceptional w/source directions. Keep Euclidean PSD, conditional two-B PSD under S_f=Bc_f, and actual one-B diagnostic noncommutation distinct; no physical soft-branch/minimum selection. Both-sign indep-AC receipt not rerun."
+    }
+  ],
+  "assertions": [
+    "Ten exact pinned input blobs",
+    "Ten exact registered declarations in inventory order",
+    "Disjoint 10+10 prior rows; 46 remaining",
+    "Exact prior claim/local-result remainder",
+    "Reserved remainder 22+1+16+7",
+    "Exact ten Atlas anchor locators",
+    "Distinct metric DEF and THM, B6 route",
+    "Global previous counts and nonapplication",
+    "Candidate/import and corrected ALG grade locators",
+    "Proof/custody and stationary scope locators",
+    "Exact frozen UVM import vs stale Atlas clause",
+    "Scalar-M and prior owner-referral locators",
+    "All cited D4A finding keys present"
+  ],
+  "limitations": [
+    "No scientific proof, native checker, evidence authentication, applied coverage or independent review.",
+    "GEN retains owner grades and source proof/custody limitations. No reassignment, physical conclusion, bulk repin or G4 graph acceptance.",
+    "Original 354 findings and 725 identities unchanged; prior UVM unresolved cases and manifest discrepancy survive; GEN remaining 46 identities, G3-B OPEN_PARTIAL, G8 NOT READY."
+  ]
+}
