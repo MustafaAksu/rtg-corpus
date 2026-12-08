@@ -48,11 +48,13 @@ $$(2\mu-j\mu-k\bar\mu)\,g_{jk}+\mu\,\overline{g_{k+1,j-1}},$$
 where the last term is absent for $j=0$. Recall $\Re\mu\ne0$ and $\Im\mu\ne0$.
 - **Degree 2.** $(2,0)$: $\mu\overline{g_{11}}=0$. $(1,1)$: then $\mu\overline{g_{20}}=0$. $(0,2)$: $2(\mu-\bar\mu)g_{02}=0$. Hence $g_2=0$.
 - **Degree 3, nonresonant part.** $(0,3)$: $(2\mu-3\bar\mu)g_{03}=0$, so $g_{03}=0$. $(3,0)$: $\overline{g_{12}}=g_{30}$. $(1,2)$: then $2(\mu-\bar\mu)g_{12}=0$. Only $g_{21}=\alpha$ remains, and it feeds only $z^3\bar z^2$.
-- **Degree 4.** $(0,4)$: $(2\mu-4\bar\mu)g_{04}=0$. $(4,0)$: $\overline{g_{13}}=2g_{40}$; $(1,3)$: then $(\tfrac32\mu-3\bar\mu)g_{13}=0$. $(3,1)$: $\overline{g_{22}}=g_{31}$; $(2,2)$: then $(\mu-2\bar\mu)g_{22}=0$. Hence $g_4=0$.
+- **Degree 4.** $(0,4)$: $(2\mu-4\bar\mu)g_{04}=0$. $(4,0)$: $\overline{g_{13}}=2g_{40}$; $(1,3)$: then $(\tfrac32\mu-3\bar\mu)g_{13}=0$. $(3,1)$: $-(\mu+\bar\mu)g_{31}+\mu\overline{g_{22}}=0$; $(2,2)$: then $-\dfrac{\bar\mu(\mu+2\bar\mu)}{\mu+\bar\mu}\,g_{22}=0$, with $\mu+\bar\mu=-1$ and $\Re(\mu+2\bar\mu)=-\tfrac32$. Hence $g_4=0$.
 
 The degree-5 part of $G$ is free. It cancels in $f_5'$ and changes $\lvert G(u)\rvert^2$ only at order $\lvert u\rvert^6$, so §3 applies unchanged. $\square$
 
 Part B of the script confirms the three kernel dimensions exactly (0, 2, 0 over $\mathbb R$).
+
+**Correction (8 December 2026, found by the PI).** The version merged in #474 gave the $(3,1)$ equation as $\overline{g_{22}}=g_{31}$, with $-\mu$ in place of $-(\mu+\bar\mu)$, and so a wrong final factor. The conclusion $g_4=0$ and the exact kernel dimensions are unchanged. All 12 coefficient equations of degrees 2–4 are now checked exactly by `evidence/dzt/sd007_013_review/nf6_gauge_equations_check.py` (SHA-256 `bcbf313dc3e44f0a1cce4cbd535176020af68212f2c9364ba5adce9cabd536bf`; output beside it; exit 0). The owner's check of this section is PR #477.
 
 **Relevance.** `DZT_B1_OBJECT_DEFINITION.md` §4 (d) asks about the full residual-gauge class of the chart. This would cover its tangent-to-identity part. Other linear parts are not treated. The answer to the filed question belongs to RECOG.
 
