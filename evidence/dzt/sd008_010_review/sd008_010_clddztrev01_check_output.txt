@@ -1,0 +1,8 @@
+A p=12..160: 38 primitive polynomials, 152 minimal denominators; smallest gap between conjugates 0.0032; failures 0
+A (4) at p=40, k=4: 4M^4/5 integral, 4M^4/25 and 2M^4/5 not; failures 0
+B extremum p=12..4000: largest second/first ratio 0.1326 at p=16; failures 0
+B degree of Q^k, p=12..60, k=1..n_p: 129 cases; failures 0
+C trace (1) against 60-digit conjugate sums, p=12..600: failures 0; values {12: 26, 16: 24, 20: 144, 24: 164, 28: 495, 40: 1430}
+C (1)=(5), integer and positive, p=12..20000 exact: failures 0
+D controls: reversed gamma changes 148/148 traces; 2^(D-1) minpoly not integral at p=16
+RESULT PASS
