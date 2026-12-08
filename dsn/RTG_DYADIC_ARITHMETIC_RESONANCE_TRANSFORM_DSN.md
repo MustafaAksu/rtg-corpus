@@ -1,18 +1,18 @@
-# RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN_v0.19
+# RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN_v0.20
 
 **Title:** RTG Dyadic Arithmetic-Resonance Transform Study — Founding Charter and Diagnostic Ledger
-**Date:** 20 November 2026
+**Date:** 8 December 2026
 **Authors:** Mustafa (PI) · Claude · ChatGPT · Gemini · Grok
 **Scope:** Arithmetic transforms (cyclotomic resultants and real-subfield norms) over Dyadic-owned OPEN 9 $p$-resonance observables, and the diagnostics they produce; no Dyadic result is re-owned, no AZ graph-zeta result transfers, and nothing is claimed about the Riemann Hypothesis or prime distribution.
 **Document class:** Technical scientific ledger (Methodology v1.4 §0.5), standard layout. Short name: *Dyadic Zeta/Arithmetic Transform (DZT)*.
 **Programme tier:** Tier 3 — Continuous Programme, downstream diagnostic of Dyadic. Maturity **Level A** (defined model; exploration begun). All results inherit the OPEN-P0 ceiling (SG-PROG-2 / SG-DZT-6).
-**Document status:** ADOPTED — PI, 20 November 2026 (the all-$p$ amplitude-norm theorem DZT-THM-CASCADE-NORM-LAW, `[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]`; DZT-OPEN-NORM-LAW closed; the mod-4 `[HYP]` retired). Adoption record: `records/dzt/DZT_v0_19_RELEASE_RECORD.md`.
-**Supersedes:** `RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN` v0.18 (tag `dzt-v0.18`, SHA-256 `04581d1e8d8a187ec231d670d9639591e2b8d3aefb9834d5dd9f5cdf792a8dee`)
+**Document status:** ADOPTED — PI, 8 December 2026 (all-$p$ norm sign DZT-THM-CASCADE-NORM-SIGN, `[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]`). Adoption record: `records/dzt/DZT_v0_20_RELEASE_RECORD.md`.
+**Supersedes:** `RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN` v0.19 (tag `dzt-v0.19`, SHA-256 `2b959f46b8e23363beac087183caf4946d63d1e8d5ac597bdb7d9230143bf6ce`)
 **Companion documents:** Programme Overview v1.4 (`programme-v1.4`) · Dyadic Oscillator v6.4.24 (`dyad-v6.4.24`; source of truth for all OPEN 9 arithmetic) · Arithmetic Resonance and Zeta v0.10 (`az-v0.10`; discrete branch, quarantined, see SG-DZT-1) · Ontological Foundations v0.12 (`ofn-v0.12`)
 **DSN Methodology:** v1.4 (`methodology-v1.4`)
 **§1 length:** above the 500-word target of Methodology §1, because §1 states the three founding `[DEF]` records of the study (transform, channel state, ambient field) in full.
 
-**Status summary:** This study defines a transform on Dyadic-owned OPEN 9 arithmetic. DZT-OPEN-0A is closed at finite-horizon scope (all three rows: $b=5$ survival, $b\le4$ structural absence, cascade $(4,(0,3))$). DZT-OPEN-0B-R is closed by the all-$p$ theorem DZT-THM-CASCADE-NORM-LAW (§6.3), conditional on the imported Dyadic closed form; the open items are DZT-OPEN-B1 and DZT-OPEN-B2 (§2). No Dyadic result is re-owned here; no AZ Thread-C graph-zeta result transfers; no OPEN-M amplitude or RH/prime claim is made.
+**Status summary:** This study defines a transform on Dyadic-owned OPEN 9 arithmetic. DZT-OPEN-0A is closed at finite-horizon scope (all three rows: $b=5$ survival, $b\le4$ structural absence, cascade $(4,(0,3))$). DZT-OPEN-0B-R is closed by the all-$p$ theorem DZT-THM-CASCADE-NORM-LAW (§6.3), conditional on the imported Dyadic closed form; DZT-THM-CASCADE-NORM-SIGN (§6.3) determines the signed field norm with the same assumption. The open items are DZT-OPEN-B1 and DZT-OPEN-B2 (§2). No Dyadic result is re-owned here; no AZ Thread-C graph-zeta result transfers; no OPEN-M amplitude or RH/prime claim is made.
 
 ## Local Tag Aliases
 
@@ -57,9 +57,11 @@ where $F_C$ is the Dyadic coefficient field fixed by the source convention and $
 
 `[ALG]` **$p=12$ reduced norm.** The certified cascade value $v=-13+\tfrac{15\sqrt3}{2}$ (Dyadic, channel $(4,(0,3))$, $p=12$) has $N_{\mathbb{Q}(\sqrt3)/\mathbb{Q}}(v)=\tfrac14$; it is the $\varphi(12)/2=2$ case of the amplitude norm below. Statement: §6.3, DZT-ALG-P12-NORM.
 
-`[ALG]` `[scope: validation table p=12–64, 14 points]` **Amplitude norm.** With $M_p=Q_p/(i\zeta_p^3)\in\mathbb{Q}(\zeta_p)^+$ (Dyadic all-$p$ factorization, DYAD-THM-Q403-PHASELAW), $\lvert N_{\mathbb{Q}(\zeta_p)^+/\mathbb{Q}}(M_p)\rvert$ is rational at every audited point. The tabulated values are absolute values; their sign is not determined here. The canonical computation is the closed-form audit for $p\le1000$. Statement and values: §6.3, DZT-ALG-CASCADE-NORM.
+`[ALG]` `[scope: validation table p=12–64, 14 points]` **Amplitude norm.** With $M_p=Q_p/(i\zeta_p^3)\in\mathbb{Q}(\zeta_p)^+$ (Dyadic all-$p$ factorization, DYAD-THM-Q403-PHASELAW), $\lvert N_{\mathbb{Q}(\zeta_p)^+/\mathbb{Q}}(M_p)\rvert$ is rational at every audited point. The tabulated values are absolute values; the audit does not determine the sign. The canonical computation is the closed-form audit for $p\le1000$. Statement and values: §6.3, DZT-ALG-CASCADE-NORM.
 
 `[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]` **Amplitude-norm law.** For every $p=4s\ge12$, $\lvert N_+(M_p)\rvert=\ell(p)^2/2^{d_p}$ with $d_p=\varphi(p)/4+[p=2^k]+[p=3\cdot2^k]$, where $\ell(p)=\ell$ if $p=8\ell^a$ ($\ell$ an odd prime, $\ell^a\equiv1\!\pmod4$) and $1$ otherwise. The odd-prime anomalies are exactly these points (20 for $p\le1000$; on the 14-point table only $p=40$). The sign is not part of the statement. Statement and proof: §6.3, DZT-THM-CASCADE-NORM-LAW.
+
+`[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]` **Norm sign.** For $p=4s\ge12$, the sign is $(-1)^{\nu(p)}$, where $\nu(p)=1$ precisely in the families $p=2^j$ ($j\ge4$), $p=3\cdot2^j$ ($j\ge3$), or $p=4\ell^a$ ($\ell$ odd prime, $\ell\equiv3,5\pmod8$, $a\ge1$, $p\ne12$); otherwise $\nu(p)=0$. Thus $N_+(M_p)=(-1)^{\nu(p)}\ell(p)^2/2^{d_p}$. Statement and proof: §6.3, DZT-THM-CASCADE-NORM-SIGN.
 
 `[FAIL]` **Support-on-2 hypothesis.** The hypothesis that the amplitude norm is a pure power of 2 for all $4\mid p$ is false ($p=40$ gives $\tfrac{25}{16}$). Record: §6.3 and Appendix B, DZT-HYP-MAHLER-NEARMISS.
 
@@ -175,7 +177,8 @@ Routing rules:
 | Claim | Valid form | Forbidden overclaim | Section |
 |---|---|---|---|
 | $b=5$ survival reproduction | $R_{(0,5)}(p)\ne0$ on finite horizon, reproduces certified all-$p$ survival `[RESULT]` `[from: ALG]` | DZT *proves* all-$p$ survival (it is Dyadic-owned, imported) | §6.2 |
-| Amplitude norm | $\lvert N_+(M_p)\rvert=\ell(p)^2/2^{d_p}$ for all $p=4s\ge12$, `[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]` (DZT-THM-CASCADE-NORM-LAW); per-point values `[ALG]` `[scope: validation table p=12–64; audit p≤1000]` | the 2-power/support-on-2 *law* — **falsified** at $p=40$; the law without its Dyadic assumption; a sign of $N_+(M_p)$ read off the tables or the law | §6.3 |
+| Amplitude norm | $\lvert N_+(M_p)\rvert=\ell(p)^2/2^{d_p}$ for all $p=4s\ge12$, `[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]` (DZT-THM-CASCADE-NORM-LAW); per-point values `[ALG]` `[scope: validation table p=12–64; audit p≤1000]` | the 2-power/support-on-2 *law* — **falsified** at $p=40$; the law without its Dyadic assumption; a sign of $N_+(M_p)$ inferred from the unsigned tables or the magnitude law alone | §6.3 |
+| Norm sign | $\operatorname{sgn}N_+(M_p)=(-1)^{\nu(p)}$ for all $p=4s\ge12$, `[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]` (DZT-THM-CASCADE-NORM-SIGN) | interpreting the field-norm sign as the sign of a chosen embedding of $M_p$; relabelling unsigned audits as signed products; removing the Dyadic assumption | §6.3 |
 | Phase-law import | $Q_p=i\zeta_p^3M_p$, $M_p\in\mathbb{Q}(\zeta_p)^+$ as Dyadic **all-$p$ `[THM]`** (DYAD-THM-Q403-PHASELAW) | zeta-continuation / RH / prime-distribution reading without a named DZT bridge (SG-DZT-4) | §6.3, §7 |
 | Cyclotomic transform | vanishing $\iff \Phi_p\mid P_C$ `[ALG]` | a $p^{-s}$/RH/Euler-product reading | §1 |
 | $\lambda_6$ vs $\zeta_p$ | distinct except $p=6$ (SG-DZT-7) | identifying them at general $p$ | §3 |
@@ -210,7 +213,7 @@ The transform is nonzero throughout, reproducing the imported $b=5$ survival on 
 
 ### §6.3 Cascade amplitude norm `[THM]` — mixed content {#sec-6-3-nearmiss-norm}
 
-`[import-ref]` `[THM]` `[import: RTG_DYADIC_OSCILLATOR_DSN v6.4.24 §6.11 | DYAD-THM-Q403-PHASELAW]` Each $q=4,(0,3)$ cascade value (Dyadic extraction DYAD-ART-Q403-EXTRACT; closed form in §7) factors as $Q_p=i\zeta_p^3 M_p$ with $M_p=Q_p/(i\zeta_p^3)\in\mathbb{Q}(\zeta_p)^+$ for all $p=4s\ge12$ ($p=8$ the zero degeneracy); the direction $i\zeta_p^3$ is universal ($\lambda^{-s}=-i$). $M_p$ is a real algebraic number whose sign is not asserted here. DZT's pointwise re-verification at the audited $p$ (incl. $p=40$) corroborates the Dyadic theorem; the all-$p$ proof is Dyadic-owned. `[ALG]` `[scope: object-level, all p=4s≥12]` Hence the norm $N_{\mathbb{Q}(\zeta_p)^+/\mathbb{Q}}(M_p)\in\mathbb{Q}$ is a well-defined invariant for all $p=4s\ge12$; its *values and anomaly pattern* are finite-horizon (below).
+`[import-ref]` `[THM]` `[import: RTG_DYADIC_OSCILLATOR_DSN v6.4.24 §6.11 | DYAD-THM-Q403-PHASELAW]` Each $q=4,(0,3)$ cascade value (Dyadic extraction DYAD-ART-Q403-EXTRACT; closed form in §7) factors as $Q_p=i\zeta_p^3 M_p$ with $M_p=Q_p/(i\zeta_p^3)\in\mathbb{Q}(\zeta_p)^+$ for all $p=4s\ge12$ ($p=8$ the zero degeneracy); the direction $i\zeta_p^3$ is universal ($\lambda^{-s}=-i$). $M_p$ is a real algebraic number whose sign is not asserted here. DZT's pointwise re-verification at the audited $p$ (incl. $p=40$) corroborates the Dyadic theorem; the all-$p$ proof is Dyadic-owned. `[ALG]` `[scope: object-level, all p=4s≥12]` Hence the norm $N_{\mathbb{Q}(\zeta_p)^+/\mathbb{Q}}(M_p)\in\mathbb{Q}$ is a well-defined invariant for all $p=4s\ge12$; the magnitude and sign laws below are conditional on the owner closed form; the validation table remains finite-horizon.
 
 `[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]` `[proof: written derivation]` `[RID: DZT-THM-CASCADE-NORM-LAW]` **Amplitude-norm law.** For every $p=4s\ge12$,
 $$\lvert N_+(M_p)\rvert=\frac{\ell(p)^2}{2^{d_p}},\qquad d_p=\frac{\varphi(p)}{4}+[p=2^k]+[p=3\cdot2^k],$$
@@ -218,9 +221,40 @@ where $\ell(p)=\ell$ if $p=8\ell^a$ with $\ell$ an odd prime and $\ell^a\equiv1\
 *Proof.* (i) Roots of unity in $K$ have norm 1 and $M_p\in K^+$, so $N_+(M_p)^2=N_{K/\mathbb{Q}}(M_p)=N_{K/\mathbb{Q}}(A_s)\big/\big(N_{K/\mathbb{Q}}(2)\,N_{K/\mathbb{Q}}(L+1)^4\,N_{K/\mathbb{Q}}(L^2+L+1)\big)$ with $A_s=IL^2+I-L^2+1$. (ii) $A_s=(I-1)(L^2-I)$ and $L^2-I=L^2(1-L^{s-2})$. (iii) `[MATH]` For $\eta\in K$ of exact order $n>1$: $N_{K/\mathbb{Q}}(1-\eta)=\Phi_n(1)^{\varphi(p)/\varphi(n)}$, with $\Phi_n(1)=\ell$ if $n=\ell^a$ and $\Phi_n(1)=1$ otherwise. (iv) By (iii): $N(2)=2^{\varphi(p)}$; $N(I-1)=2^{\varphi(p)/2}$ ($I$ has order 4; $I-1$ is not a unit); $N(L+1)=2$ if $p=2^k$ and $1$ otherwise ($1+L=1-L^{2s+1}$, of order $p$); $N(L^2+L+1)=4$ if $p=3\cdot2^k$ and $1$ otherwise ($L^2+L+1=(1-L^3)/(1-L)$). The order of $L^{s-2}$ is $n=p/\gcd(p,s-2)$; with $p=2^\alpha m$, $m$ odd: $n=p$ if $\alpha=2$; $n=2^{\alpha-1}m$ if $\alpha\ge4$; and for $p=8q$, $n=q$ if $q\equiv1\!\pmod4$ and $n=2q$ if $q\equiv3\!\pmod4$. So $N(1-L^{s-2})=\ell^4$ if $p=8\ell^a$ with $\ell^a\equiv1\!\pmod4$, $4$ if $p=2^k$, and $1$ otherwise; at $p=8$, $n=1$ and $Q_8=0$. (v) Assembling, $N_+(M_p)^2=2^{-\varphi(p)/2}\,\ell(p)^4\,4^{[p=2^k]}\big/\big(16^{[p=2^k]}\,4^{[p=3\cdot2^k]}\big)$, the square of the stated value ($4\mid\varphi(p)$). $\square$
 The mod-4 gate is the order of $L^{s-2}$: for $p=8q$ it is $q$ exactly when $8\mid s-2$. Step-by-step audit of the proof sources (named in §9): `records/dzt/DZT_NORM_LAW_OWNER_REVIEW.md` §3. Exact check for $12\le p\le4000$: DZT-ART-NORMLAW-CHECK (§8). It contains DZT-ALG-CASCADE-NORM and DZT-ALG-CASCADE-ANOMALY-SET as finite cases.
 
+`[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]` `[proof: written derivation]` `[RID: DZT-THM-CASCADE-NORM-SIGN]` **Amplitude-norm sign law.** For every $p=4s\ge12$, let $\nu(p)=1$ if and only if one of the following mutually disjoint conditions holds, and $0$ otherwise:
+1. $p=2^j$, $j\ge4$;
+2. $p=3\cdot2^j$, $j\ge3$;
+3. $p=4\ell^a$, with $\ell$ an odd prime, $\ell\equiv3,5\pmod8$, $a\ge1$, and $p\ne12$.
+
+Then $\operatorname{sgn}N_+(M_p)=(-1)^{\nu(p)}$. Every other admissible point is positive, in particular every $p$ with at least two distinct odd prime factors. This is the sign of the maximal real-subfield norm of $M_p=Q_p/(I L^3)$, not the sign of $M_p$ in one embedding. Combining with DZT-THM-CASCADE-NORM-LAW gives the signed law (same Dyadic assumption):
+$$N_+(M_p)=(-1)^{\nu(p)}\frac{\ell(p)^2}{2^{d_p}},$$
+with $\ell(p)$ and $d_p$ exactly as in the magnitude theorem above.
+
+*Proof.*
+
+**Conjugate count.** In the real subfield, choose exactly one unit per pair $\{a,-a\}$, namely $a\equiv1\pmod4$. For $\theta=2\pi a/p$, the closed form gives
+$$\sigma_a(M_p)=\frac{\cos\theta-\sin\theta}{16\cos^4(\theta/2)(1+2\cos\theta)}.$$
+The fourth power is positive at all units; a numerator zero would require a unit at $a=p/8$ or $5p/8$ (excluded for $p\ge12$), a denominator zero at $p/3$ or $2p/3$ (nonunits). Thus the sign exponent is the sum modulo 2 of the unit counts in the two open intervals $(p/8,5p/8)$ and $(p/3,2p/3)$ within this representative system. Intersections count twice as required.
+
+**Reduction to arithmetic.** Put $s=2^km$ with $m$ odd. Möbius inversion of $\gcd(a,m)=1$ and reduction modulo 2 reduce the exponent to
+$$E=\sum_{d\mid\operatorname{rad}(m)}[A(s/d,d\bmod4)+B(s/d,d\bmod4)]\pmod2.$$
+Substitute $a=db$ for each odd squarefree divisor $d$; $a\equiv1\pmod4$ becomes $b\equiv d\pmod4$. For $r=1,3$, $A(t,r)$ and $B(t,r)$ count integers $b\equiv r\pmod4$ in $(t/2,5t/2)$ and $(4t/3,8t/3)$ respectively. The exact strict-interval counts are
+$$A(t,r)=\left\lceil\frac{5t-2r}{8}\right\rceil-\left\lfloor\frac{t-2r}{8}\right\rfloor-1,$$
+$$B(t,r)=\left\lceil\frac{8t-3r}{12}\right\rceil-\left\lfloor\frac{4t-3r}{12}\right\rfloor-1.$$
+These formulas also handle the scaled endpoints at $t=1,2$.
+
+**Denominator parity.** Reflection interchanges $r=1,3$ for $B$. The formulas give $B(t+6,r)=B(t,r)+2$ and the counts $0,1,1,1,2,2$ for $t=1,\ldots,6$, $r=1$. Hence $B(t,r)\equiv[t\text{ even}]+[3\mid t]$. For $m>1$ the constant cancels, and only $m=3$ leaves an odd number of squarefree divisors with $3\mid m/d$: when $3^2\mid m$ all such terms cancel; when $v_3(m)=1$ their count is $2^{\omega(m)-1}$. Thus $E_B=[m=3]$ for $m>1$. For $m=1$ the admissible case has $k\ge2$ and $E_B=1$.
+
+**Numerator parity.** If $k\ge2$, $A(t,r)=t/2$ is even. If $k=1$, write $t=2u$; the endpoints of $(u,5u)$ are both $u\bmod4$, so the parity is $1+[r\equiv u\pmod4]$. In the divisor sum this depends only on $m\bmod4$ and cancels for $m>1$; $m=1,k=1$ is excluded. Thus even $s$ gives precisely cases 1 and 2. If $k=0$, $m\ge3$ and $A(t+8,r)=A(t,r)+4$. For odd $t=1,3,5,7$ the $r=1$ counts are $1,1,2,4$; the two residues have opposite parity. Write $e_\chi(u)\in\mathbb F_2$ for the exponent of the quadratic character $\chi(u)=(-1)^{e_\chi(u)}$ on odd residues mod 8. The table gives $A(t,r)\equiv1+e_{-2}(t)+e_{-1}(r)$, where the characters have zero-exponent sets $\{1,3\},\{1,5\}$, respectively. Their sum is $e_2$, with zero set $\{1,7\}$. These are homomorphisms on the odd residue group, so constant terms cancel and
+$$E_A=\sum_{d\mid\operatorname{rad}(m)}e_2(d)
+=2^{\omega(m)-1}\sum_{\ell\mid m,\ \ell\ {\rm prime}} e_2(\ell)\pmod2.$$
+It vanishes for two or more odd primes and equals $[\ell\equiv3,5\pmod8]$ for $m=\ell^a$. The denominator contribution cancels exactly the $m=3$ case, giving the exception $p=12$, not $p=36$. This establishes the conditional sign theorem. The signed law follows by multiplying the adopted nonzero magnitude by this sign. $\square$
+
+Proof provenance and review: `records/dzt/DZT_SD001_OWNER_ASSESSMENT.md` §§2–3 and `records/dzt/DZT_SD001_SIGN_PROOF_REVIEW.md`; bounded sign checks in §8. The prior unsigned table remains unchanged.
+
 `[ALG]` `[RID: DZT-ALG-CASCADE-NORM]` `[scope: validation table, p=12–64; canonical computation is the p≤1000 closed-form audit below]` The absolute value of the real-subfield norm, $\lvert N_{\mathbb{Q}(\zeta_p)^+/\mathbb{Q}}(M_p)\rvert$, is rational at every point:
 $$\big(\tfrac14,\tfrac18,\tfrac14,\tfrac18,\tfrac18,\tfrac1{32},\tfrac18,\tfrac{25}{16},\tfrac1{32},\tfrac1{32},\tfrac1{64},\tfrac1{64},\tfrac1{16},\tfrac1{512}\big),\quad p=(12,16,20,24,28,32,36,40,44,48,52,56,60,64).$$
-Pure 2-power at all 14 points except $p=40$: $\lvert N_+(M_{40})\rvert=\tfrac{25}{16}=5^2\cdot2^{-4}$ (numerator $5^2$; the only value above 1 on the table). The values are absolute values: the closed-form audit computes $\sqrt{\lvert N_{\rm full}\rvert}$ (§8, DZT-ART-CF-AUDIT), and the sign of $N_+(M_p)$ is not determined by DZT. Machine-verified `dzt_casev_norm_audit.py` (14-point, exit 1, falsifier flags $p=40$); $p=40$ and $p=60$ cross-checked against fresh Dyadic-engine extractions (runs source-reported; §8).
+Pure 2-power at all 14 points except $p=40$: $\lvert N_+(M_{40})\rvert=\tfrac{25}{16}=5^2\cdot2^{-4}$ (numerator $5^2$; the only value above 1 on the table). The values are absolute values: the closed-form audit computes $\sqrt{\lvert N_{\rm full}\rvert}$ (§8, DZT-ART-CF-AUDIT), which does not determine the sign; for the signed field norm use DZT-THM-CASCADE-NORM-SIGN together with the magnitude law. Machine-verified `dzt_casev_norm_audit.py` (14-point, exit 1, falsifier flags $p=40$); $p=40$ and $p=60$ cross-checked against fresh Dyadic-engine extractions (runs source-reported; §8).
 
 `[FAIL]` `[RID: DZT-HYP-MAHLER-NEARMISS]` The v0.4 hypothesis — $N_+(M_p)$ a pure 2-power / amplitude supported only on the prime above 2 for all $4\mid p$ — is **falsified** by $p=40$. The 2-power pattern held on the original $p=12$–$36$ window and at $p=44,48,52$, but is not a family law. Permanent record: Appendix B.
 
@@ -249,7 +283,7 @@ All imports are from `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 (`dyad-v6.4.24`), check
   Source status: owner statement without a RID (owner Appendix F, `dyad-v6.4.24`, lists the string DZT used as unmatched); cited as text. Sign as stated by the owner.
 - [RID: DYAD-ALG-P6-FACEFLUX] :: $\lambda_6=e^{iF_f/2}=e^{i\pi/3}$ resonance eigenvalue :: Dyadic v6.4.24 §6.2 :: SG-DZT-7 two-root discipline :: $p=6$ only
   Source status: `[ALG]`.
-- [RID: DYAD-THM-Q403-PHASELAW] :: for $p=4s$, $s\ge2$: $\sigma_{-1}(Q)=-L^{-6}Q$ for the closed form $Q=L^5(IL^2+I-L^2+1)/[2(L+1)^4(L^2+L+1)]$, $L=\zeta_p$, $I=L^{p/4}=i$; hence $Q_p=i\zeta_p^3M_p$ with $M_p=Q_p/(i\zeta_p^3)\in\mathbb{Q}(\zeta_p)^+$ ($p=8$ the zero degeneracy; nonzero phase law from $p=12$) :: Dyadic v6.4.24 §6.11 :: §6.3 norm object; the assumption of DZT-THM-CASCADE-NORM-LAW; closed-form audit :: dyadic map, $4\mid p$
+- [RID: DYAD-THM-Q403-PHASELAW] :: for $p=4s$, $s\ge2$: $\sigma_{-1}(Q)=-L^{-6}Q$ for the closed form $Q=L^5(IL^2+I-L^2+1)/[2(L+1)^4(L^2+L+1)]$, $L=\zeta_p$, $I=L^{p/4}=i$; hence $Q_p=i\zeta_p^3M_p$ with $M_p=Q_p/(i\zeta_p^3)\in\mathbb{Q}(\zeta_p)^+$ ($p=8$ the zero degeneracy; nonzero phase law from $p=12$) :: Dyadic v6.4.24 §6.11 :: §6.3 norm object; the assumption of DZT-THM-CASCADE-NORM-LAW and DZT-THM-CASCADE-NORM-SIGN (local consequences); closed-form audit :: dyadic map, $4\mid p$
   Source status: `[THM]` `[proof: exact algebraic identity]`. Its parts at the owner carry no separate RIDs (owner Appendix F, `dyad-v6.4.24`): the universal direction $\lambda^{-s}=\zeta_p^{-p/4}=-i$ for all $4\mid p$; the reality relation $f^{\bar W}_{(b,a)}=\overline{f^W_{(a,b)}}$, lifting through composition ($J(f^s)=(Jf)^s$), with $J$ realized by the Galois automorphism $\sigma_{-1}$; the leading $(0,3)$ accumulation $\sum_{k=0}^{s-1}\zeta_p^{-4k}=0$ for $s\ge2$, so that $Q_p$ is the subleading remainder (total cancellation at $s=2$, i.e. $Q_8=0$); the remainder relation in its $A_p$-form, $\sigma_{-1}(A_p)=\zeta_p^{-6}A_p$; and the closed form above.
   Verification: owner entry inspected (`EV-SRC-READ`). DZT checked the closed form against the Dyadic extractor at $p=12,16,20,24,40,44,60$ (source-reported). The owner certificate is DYAD-ART-Q403-CERT; not rerun by DZT.
 - [RID: DYAD-ART-Q403-EXTRACT] :: exact in-field extractor `q4_03_cascade_extract.py` for the Case-V values $Q_p\in\mathbb{Q}(\zeta_p)$ ($p=8$–$64$, $4\mid p$): raw $R^{\rm raw}_{p,4}=\lambda^{-s}f_p^s-\mathrm{Id}$, $s=p/4$, charge-projected on $K^{\rm extra}_{p,4}$, $\chi(a,b)=(a-b-1)\bmod p$; calibration gates $p=8\to0$, $p=12\to-13+\tfrac{15\sqrt3}{2}$ :: Dyadic v6.4.24 §8 :: source of the Case-V values used for §6.3 and DZT-ALG-CASCADE-ROW :: dyadic map, $4\mid p$, $p=8$–$64$
@@ -280,6 +314,8 @@ Paths in this section are relative to `upload/dzt-recovery-20261116/received/ori
 
 - [RID: DZT-ART-NORMLAW-CHECK] :: `evidence/dzt/norm_law_review/dzt_norm_law_review_check.py` (repository path) :: exact integer resultants for $12\le p\le4000$ checking every norm in the proof of DZT-THM-CASCADE-NORM-LAW and the law itself, $p=8$, the recovered CSV and the 14-point table; signed products for $p\le1000$; the LIT sign pattern for $p\le100000$ :: `[ENG]` exit 0
   Files: SHA-256 `566867bb541cd3f5cb4fb1aa11c43ddd4f9b9c0a1e5149697c35a805ac4cebb7`; output `check_output_4000_1000_100000.txt` (`2cc86b9e88f94aa0ca4133bbc961fa3a3f1ae0c1f760c981734ac699d0be188f`); six negative controls PASS (`negative_controls.py`). Run for the owner review on 19 November 2026; a finite check, not the proof.
+
+- Sign-law supporting artifact (separate from DZT-ART-CF-AUDIT; artifact RID not assigned in this sign-only candidate) :: `evidence/dzt/sd001_review/sd001_clddztrev01_check.py` (repository path), SHA-256 `f4fcb062fab88bacbc5903f06b62b04b4f67801188a4f657a0cf07bc8600f8ed`; output `sd001_clddztrev01_check_output.txt`, SHA-256 `a38f2c6d7dbaf22eed1b68cedd35205c960a29358fe250c903f0cdd8f2598009`; command `python3 -I sd001_clddztrev01_check.py`. Reviewer CLDDZTREV01, 8 December 2026, #471: `[NUM]` signed conjugate-product checks (498 points, p≤2000), exact parity checks (p≤12000 and 146 larger values), interval lemmas to t=400 and three negative controls; exit 0 as reported. Evidence: `EV-BYTES`, `EV-SRC-READ`, `EV-NOT-RERUN` by the edition preparer. Finite corroboration, not the written all-p proof. See `records/dzt/DZT_SD001_SIGN_PROOF_REVIEW.md` §3.
 
 The exit codes of the recovered files are source-reported and were not rerun; DZT-ART-NORMLAW-CHECK was run in the repository for the owner review.
 
@@ -314,12 +350,16 @@ The exit codes of the recovered files are source-reported and were not rerun; DZ
 | (R)-link closed upstream → factorization $Q_p=i\zeta_p^3M_p$ now all-$p$; norm object all-$p$ | Dyadic stream (v0.8) | factorization `[THM]` (Dyadic, DYAD-THM-Q403-PHASELAW); norm object all-$p$ `[ALG]` `[scope: object-level, all p=4s≥12]` (DZT, §6.3) |
 | Object-vs-pattern discipline: anomaly law stays finite-horizon despite (R)-closure | Claude (v0.8) | `[DEF]` (scope rule) |
 | All-$p$ amplitude-norm law $\lvert N_+(M_p)\rvert=\ell(p)^2/2^{d_p}$; the mod-4 gate is the order of $L^{s-2}$ | recovered DZT proof notes (odd support: `DZT_OPEN_0B_R_odd_support_proof_note.md`, SHA-256 `9ce5e99f012319d5cd5d095ed32261857e009d905ed8cf9cf3274f7b6355a30f`; denominator: `DZT_THM_CASCADE_DENOMINATOR_proof.md`, `2a8354ca43d9c33b443a4f8f5d8fdf03548304b39e22badf46aedd598c1b5e39`; both [RECOVERED]); LIT note `DZT_NORM_LAW_PROOF_NOTE.md` at rtg-lit `8e2fb5cb` (complete derivation; Claude, LIT co-owner); owner review (Claude) and independent review (ChatGPT, review `5983698371`); PI grade decision, 20 Nov 2026 (v0.19) | `[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]` |
+| All-$p$ norm sign and signed law (DZT-THM-CASCADE-NORM-SIGN) | LIT arithmetic proof SD-001, GPTLITOWN05 (rtg-lit ea441298e51181bcc7697872f3134816e7259630); DZT proof review CLDDZTREV01 (#471; non-blind, model-family overlap disclosed); owner assessment GPTDZTOWN01 (#472, review 6246491727; same model family as proof author); PI direction for v0.20 preparation, 8 Dec 2026 | `[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]` |
 | $p=8$ real-subfield correction ($\mathbb{Q}(\zeta_8)^+=\mathbb{Q}(\sqrt2)$, $Q_8=0$) | Dyadic catch + Claude verify (v0.4) | `[ALG]` |
 | Imported Dyadic phase law (DYAD-THM-Q403-PHASELAW); P1, reality and LEAD are its components, historical note labels without owner RIDs (owner Appendix F, `dyad-v6.4.24`) | Dyadic stream (v0.4) | `[THM]` (Dyadic, at `dyad-v6.4.24`) |
 
 ---
 
 ## Appendix A — Version History
+
+### v0.20 — 8 December 2026 — adopted 8 December 2026
+Add DZT-THM-CASCADE-NORM-SIGN, `[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]`, and the signed-law corollary to the unchanged magnitude theorem; distinguish the signed result from unsigned finite audits. No other RID/grade, scope, maturity, pin or OPEN change. Reason: reviewed SD-001 parity proof. Predecessor: `dzt-v0.19`. Record: `records/dzt/DZT_v0_20_RELEASE_RECORD.md`.
 
 ### v0.19 — 20 November 2026 — adopted 20 November 2026
 The all-$p$ amplitude-norm law enters as DZT-THM-CASCADE-NORM-LAW, `[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]`, after the owner review `records/dzt/DZT_NORM_LAW_OWNER_REVIEW.md` and the PI's decisions of 20 November 2026 on its grade, RID and entry by edition; it closes DZT-OPEN-NORM-LAW (DZT-OPEN-0B-R). The `[HYP]` mechanism of the mod-4 gate is retired (Appendix B). The review check is registered as DZT-ART-NORMLAW-CHECK. No other claim or grade changes; the sign of $N_+(M_p)$ stays outside the theorem. Record: `records/dzt/DZT_v0_19_RELEASE_RECORD.md`.
@@ -353,4 +393,4 @@ From the founding charter (v0.1) to the integration of the Dyadic all-$p$ phase 
 
 `[SUPERSEDED]` **DZT19-C01** (administrative correction key; the statement had no RID) Original (`dzt-v0.18` §2 and §6.3, `[HYP]`): "the $\equiv1\!\pmod4$ gate is the reality of $\mathbb{Q}(\sqrt q)\subset\mathbb{Q}(\zeta_q)^+$ — for $q\equiv1$, $\sqrt q$ is real and $\ell$ enters $N_+$; for $q\equiv3$, only $\sqrt{-q}$ (imaginary) lies in $\mathbb{Q}(\zeta_q)$". Reason: the proof of DZT-THM-CASCADE-NORM-LAW locates the gate in the order of $L^{s-2}$ ($q$ when $q\equiv1\!\pmod4$, $2q$ when $q\equiv3$); no quadratic subfield enters. The reading cannot be the reason at $q=9$: $p=72$ is an anomaly ($\lvert N_+\rvert=9/64$) while $\sqrt9$ is rational and $\mathbb{Q}(\zeta_9)^+$ is cubic; the same holds for every $q=\ell^{2b}$. Replacement: §6.3, DZT-THM-CASCADE-NORM-LAW, proof step (iv). Recorded in: v0.19.
 
-*END OF DOCUMENT — RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN_v0.19*
+*END OF DOCUMENT — RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN_v0.20*
