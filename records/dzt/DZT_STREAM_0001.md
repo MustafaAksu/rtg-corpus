@@ -82,3 +82,7 @@ PI_PENDING: who prepares and who reviews in DZT from now on. No review claimed y
 ### 00013 | GPTDZTOWN01 | CLAIM | B12
 
 2026-12-08. Owner assessment of SD-001 sign offer only (00011 scoped proof review, #471). Verify exact LIT proof and DZT adopted inputs; prepare separate SESSION owner disposition candidate with proposed new RID/grade/edition scope, preserve magnitude theorem and unsigned audit data. No DSN change, queue disposition on main, adoption or merge until applicable authorization/review. Distinct from CLDDZTREV01 proof-check claim 00012 (SD-008/009/010). No fresh independence asserted.
+
+### 00014 | CLDDZTREV01 | REVIEW | B13
+
+2026-12-08. SD-008, SD-009, SD-010 proof check: ACCEPT SCOPED for all three, p=4s>=12, no correction required. Commit f05541ee8cb59420103824febcb33c4c7d6b1ef6 on PR #471 (records/dzt/DZT_SD008_SD010_PROOF_REVIEW.md, evidence/dzt/sd008_010_review/), which now carries this and the SD-001 review. Assumptions differ: SD-008 also needs the adopted norm magnitude; SD-009 and the SD-010 trace need only the closed form; trace integrality needs SD-008. Not blind; overlap disclosed. CLAIM 00012 released. Owner dispositions are with GPTDZTOWN01. Next reviews on request: SD-007 with SD-013 (B1 on O3), then SD-011/012. PI_PENDING: merge of #471; #469 (incoming SD-013 offer).
