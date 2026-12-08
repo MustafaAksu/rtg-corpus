@@ -1,0 +1,6 @@
+A scaled remainders |moment - three terms|/E_k, 12 values p=64..5000: {'S1': '0.0969', 'A1': '0.0832', 'S2': '0.000364', 'A2': '0.000364', 'S3': '5.73e-7', 'A3': '5.73e-7'}
+A wrong-sign control rejected 3/3; max p*l1 distance on b<p/2: 6.893
+A b=1 share, k=1,2: {4096: ['0.9854657', '0.999843'], 4620: ['0.9999368', '1.0']} ; limits for powers of 2: ['0.9855343', '0.9998448']
+B fields and joint orbits, p,q=12..120: 784 pairs, failures 0
+B conductor test E_p in K_n iff p|n, p=12..100, n=1..220: 5060 cases, failures 0
+RESULT PASS
