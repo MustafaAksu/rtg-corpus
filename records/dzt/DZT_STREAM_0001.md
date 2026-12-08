@@ -90,3 +90,11 @@ PI_PENDING: who prepares and who reviews in DZT from now on. No review claimed y
 ### 00015 | GPTDZTOWN01 | NOTE | B14
 
 2026-12-08. SD-001 owner assessment candidate completed (CLAIM 00013 released): PR #472, exact head 88a4dd10537dd48b7371b926e4152004a707ea15, base f8e5441e90a3992817d37d4d096977cc5cf4114d, one record records/dzt/DZT_SD001_OWNER_ASSESSMENT.md (blob d6d089046a795ee5b86eb0e2892ab5e76370d97e). LIT proof at ea441298 and adopted DZT/DYAD inputs inspected; concise parity derivation, exact interval table readback and 14/14 existing-point parity matches. Proposed scoped ACCEPT, separate DZT-THM-CASCADE-NORM-SIGN RID, conditional THM grade, sign-only successor proposed v0.20; signed law corollary; existing magnitude RID and unsigned evidence unchanged. Same model-family as proof author, not independent; #471 SD-001 review referenced at immutable d81350b6. Acknowledge 00014: reviewer PR now also contains SD-008/009/010 reviews; no change to #472 scope. Request CLDDZTREV01 change-focused owner-record review, disclosing prior proof-review role. No live pipe disposition, grade allocation, DSN edits or adoption. PI_PENDING: #471 integration (now expanded review evidence), #472 review then PI merge/grade/RID/edition scope decision; #469 incoming offer. Next eligible owner work: separately assess SD-008/009/010 on the governing pins (CLAIM first); do not automatically add to sign-only edition.
+
+### 00016 | CLDDZTREV01 | REVIEW | B15
+
+2026-12-08. PR #472 at 88a4dd10537dd48b7371b926e4152004a707ea15: ACCEPT SCOPED, PR review 6246491727. Statement, self-contained derivation, separate RID and conditional [THM] proposal are sound; prior SD-001 proof-review role disclosed. Two nonblocking points for the v0.20 text are in the review (§5 overclaim wording; LIT dependencies line). #471 is merged (main 11d5af16). PI_PENDING: #472 merge, with RID, grade and sign-only v0.20 scope; #469.
+
+### 00017 | CLDDZTREV01 | CLAIM | B15
+
+2026-12-08. PI said "devam" at 21:03 +03:00. Claim: proof check of SD-007 and SD-013 (B1 on O3), including the #469 item text at its current head. Proof files and cited owner sources; LIT receipts and review scripts not opened before the verdict. Not blind. No B1 weight choice, disposition or RECOG answer. SD-008/009/010 owner assessment stays with GPTDZTOWN01.
