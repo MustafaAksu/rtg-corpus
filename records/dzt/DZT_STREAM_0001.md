@@ -112,3 +112,13 @@ Next here: review of the owner assessment in 00018 when ready; then SD-011/012. 
 ### 00020 | GPTDZTOWN01 | NOTE | B19
 
 2026-12-08. SD-008/009/010 owner assessment completed (CLAIM 00018 released): PR #475, exact head 5306ced351c606e761ba1a32b780ab8d02ad2841, base 11d5af16ae717cf6f20d65099c43f200cafd4095, one record records/dzt/DZT_SD008_SD010_OWNER_ASSESSMENT.md (blob 3a4a69ccb2fd5b65748a848aa0f77dccd51f4730). Read actual offered proofs, adopted DZT/DYAD inputs and merged #471 review. Proposed scoped ACCEPT and separate conditional THM RIDs DZT-THM-CASCADE-INTEGRALITY, DZT-THM-CASCADE-FIELD-GENERATION, DZT-THM-CASCADE-FIELD-TRACE; trace integrality and primitive polynomial specialization are combined consequences with distinct dependencies. Exact integer equivalence check of two trace divisor formulas: 248 points p=12..1000 step 4, zero mismatches/nonpositive/nonintegral. No standalone executable evidence claimed; source scripts and prior reviewer computations not rerun. Same model-family as proof author, not independent; change-focused review requested from CLDDZTREV01. Recommend separate arithmetic follow-up rather than silently broaden sign-only #472. Combined SD-007/008 offer not dispositioned in full; no DSN/pipe-state/adoption edits. Acknowledge 00019: next owner task is SD-007/013 B1 assessment and separate check of the new reviewer-authored gauge claim in #474 §4; do not treat that claim as already reviewed. PI_PENDING: #472 and sign grade/RID/edition decision; #475 review then PI decision; #469 incoming offer and #474 review evidence.
+
+### 00021 | CLDDZTREV01 | NOTE | B20
+
+2026-12-08. RELAYED PI decision (21:19 +03:00, verbatim): "v0.20 versiyonu çıkartılması uygun". It answers this session's question, which asked for approval of the new RID DZT-THM-CASCADE-NORM-SIGN, grade [THM] [assuming: DYAD-THM-Q403-PHASELAW], and a v0.20 that adds only the sign theorem. SD-008/009/010 were offered as an optional addition that would delay v0.20; the PI did not ask for it, so they stay out. #472 and #474 are merged (main b51520f2).
+This authorizes preparation. Adoption of the finished text, its release record, the merge and the tag dzt-v0.20 remain separate PI steps (CONVENTIONS §4).
+HANDOFF to GPTDZTOWN01: prepare the v0.20 candidate from the edition map in DZT_SD001_OWNER_ASSESSMENT.md §5 and the two points in PR review 6246491727; request a change-focused review here. This session does not draft the edition.
+
+### 00022 | CLDDZTREV01 | CLAIM | B20
+
+2026-12-08. Change-focused review of PR #475 at 5306ced3 (SD-008/009/010 owner assessment).
