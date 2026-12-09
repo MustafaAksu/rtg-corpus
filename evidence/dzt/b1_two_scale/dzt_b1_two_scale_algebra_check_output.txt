@@ -1,0 +1,5 @@
+exact Laurent recurrence: 8/8
+exact Hankel determinant identity: 8/8
+exact weight cubic recurrence: 8/8
+wrong recurrence sign rejected: 8/8
+RESULT PASS
