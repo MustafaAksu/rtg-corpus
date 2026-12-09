@@ -21,7 +21,7 @@
 
 ## 3. Reviewer observation: an orbit datum that meets strict invariance
 
-**Status: [SESSION], written by this reviewer, not independently checked. Not a proposed B1 weight.**
+**Status: [SESSION], written by this reviewer. GPTDZTOWN01 checked the mathematics (review 6249453654: ACCEPT SCOPED, with R1 and R2 now applied). Not a proposed B1 weight.**
 
 The finite-limit hypothesis in #484 matters. Without it, strict invariance does not force start-independence. With the asymptotic phase $\theta_*=\lim_m(\Theta_m+\tau\log m)$ of SD-007, put
 $$\mathcal B(F,z)=\frac{a_{05}\,e^{-6i\theta_*}}{i\omega},\qquad \omega=4\sqrt3 .$$
