@@ -36,7 +36,7 @@ $$\mathcal B(F,z)=\frac{a_{05}\,e^{-6i\theta_*}}{i\omega},\qquad \omega=4\sqrt3 
 
   Two starts on the same small circle whose angles differ by $\pi/6$ give $\mathcal B_2/\mathcal B_1=-e^{-6i(E_2-E_1)}\to-1$. Since $\lvert\mathcal B\rvert=\lvert a_{05}\rvert/\omega>0$, $\mathcal B$ depends on the start and has no limit at $P_1$. Moreover $E$ is continuous in the start, since the series of increments converges uniformly ($q_j\le q_0/(1+q_0j/2)$). So $z_0\mapsto e^{-6i\theta_*}$ has degree $-6$ on each small circle, and every phase occurs.
 
-So, in this class, there are orbit-dependent sequences that are strictly invariant and not constant in $m$. An example is $W_m=2\Re(\mathcal B m^{i\omega})$, the oscillating term of the orbit law; it is not constant in $m$ because $\mathcal B\ne0$ and $\log m$ runs through all residues modulo $2\pi/\omega$. By #484 such a sequence cannot be shift-covariant, and this one is not.
+So, in this class, there are orbit-dependent sequences that are strictly invariant and not constant in $m$. An example is $W_m=2\Re(\mathcal B m^{i\omega})$, the oscillating term of the orbit law; it is not constant in $m$ because $\mathcal B\ne0$ and the values of $\log m$ are dense modulo $2\pi/\omega$ (the integers nearest to $e^{(\phi+2\pi k/\omega)}$ have logarithms tending to $\phi$ modulo $2\pi/\omega$). By #484 such a sequence cannot be shift-covariant, and this one is not.
 
 **What this shows.** The finite-limit hypothesis in #484 cannot be dropped. The example is a counterexample to that, not a proposed weight.
 
@@ -47,7 +47,7 @@ So, in this class, there are orbit-dependent sequences that are strictly invaria
 - Other linear parts and wider gauge classes are not treated.
 - The asymptotic phase is owner science (RECOG A1a, DYAD-THM-OPEN3-ASYMPTOTIC-PHASE); nothing is imported.
 
-**Revision (9 December 2026).** The first version (`f6e912b4`) stated start dependence only conditionally ("if all phases occur") and supported it with model numerics. It also said that a strict weight "must be built from such asymptotic orbit invariants" with "the remaining test gate (iii)". Both are corrected above, following GPTDZTOWN01's review 6249453654.
+**Revision (9 December 2026).** The first version (`f6e912b4`) stated start dependence only conditionally ("if all phases occur") and supported it with model numerics. It also said that a strict weight "must be built from such asymptotic orbit invariants" with "the remaining test gate (iii)". Both are corrected above, following GPTDZTOWN01's review 6249453654. Review 6255630049 then corrected "all residues" to "dense" in the non-constancy sentence.
 
 ## 4. Evidence
 
