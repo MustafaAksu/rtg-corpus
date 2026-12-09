@@ -1,0 +1,1166 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.10c.1",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN05",
+  "claim": "00164",
+  "parent": "29416ba862c4bef82f4fb1c4642234ca33da6440",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "TDRG": {
+      "tag": "tdrg-v2.13",
+      "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+      "commit": "4e6bac05c2559716af8dde8d6cefafb6447447dd",
+      "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+      "bytes": 157863,
+      "lines_LF": 1199,
+      "manifest_sha256": "98b4cba5ecb30f23f9dd97be27a7896191aa514ddefc402fd129ea673f0357f6",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_discrete_historical.json",
+    "git_blob": "1562d515132d5d99a7d9a307f79dd338ed84bb86"
+  },
+  "D5": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+    "git_blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_tdrg_local_routing_20261207.json",
+    "git_blob": "60173942dcbd3017240f15d98f4e54adbbddb83c"
+  },
+  "prior_audit": {
+    "path": "records/atlas/ATLAS_CORPUS_REVIEW_20261130.md",
+    "git_blob": "76d88a7ff987bd94018acecc03cef7434e7d1866"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_remaining_definition_homes_20261209.json",
+    "git_blob": "52f3f7d9797e1fd5a34820d706a0eb165a9adbb6"
+  },
+  "scope": {
+    "selected_prior_identities": 7,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 341,
+    "cumulative_B9_dispositions": 348,
+    "remaining_prior_identity_rows": 377,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 7,
+    "proposed_shared_subrecords": 0,
+    "proposed_exclusions": 0,
+    "TDRG_prior_rows_with_B9_dispositions": 24,
+    "TDRG_remaining_definition_rows": 0,
+    "TDRG_remaining_claim_rows": 20,
+    "TDRG_remaining_lifecycle_rows": 21,
+    "TDRG_remaining_export_rows": 2,
+    "TDRG_remaining_artifact_rows": 14
+  },
+  "records": [
+    {
+      "owner": "TDRG",
+      "id": "TDRG-THM-HOLONOMY",
+      "home": 1289,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_STATIC_NODE_DIFFERENCE_IDENTITY",
+      "scope": "`[THM]` [RID: TDRG-THM-HOLONOMY] **Holonomy identity.** For any three nodes $A, B, C$:",
+      "repair": "For any three nodes with relational phases defined by node differences, Δ_AB+Δ_BC+Δ_CA≡0 mod N. Exact telescoping identity, static at each declared state. Retain TDR-G ownership; OFN IMP-O08-04 L146 is flat-closure consumer context, not a second result or curved connection. Does not prove a physical coherence law, transport/curvature bridge or invariance of a particular defect component over time. Preserve phase quotient without token deletion and no unbridged continuous import.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-22",
+        "A-TDRG-23"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation inspected; source-reported original checks and prior SESSION reasoning remain attributed. No original campaign replay, fresh evidence authentication or independent receiving.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 530,
+        "decl_text": "`[THM]` [RID: TDRG-THM-HOLONOMY] **Holonomy identity.** For any three nodes $A, B, C$:",
+        "statement_ranges": [
+          [
+            530,
+            532
+          ],
+          [
+            514,
+            516
+          ],
+          [
+            902,
+            902
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              530,
+              532
+            ],
+            "text": "`[THM]` [RID: TDRG-THM-HOLONOMY] **Holonomy identity.** For any three nodes $A, B, C$:\n$$\\Delta_{AB} + \\Delta_{BC} + \\Delta_{CA} \\equiv 0 \\pmod{N}.$$\nConsequence: the relational phases are holonomy-constrained; the defect graph inherits this constraint through $E_{\\rm def}$."
+          },
+          {
+            "range": [
+              514,
+              516
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-ZN-STATE] **Phase universe.** $\\mathbb{Z}_N$ with $N$ even. State is variable-size: $X_n \\in \\bigsqcup_{M\\ge2}\\mathbb{Z}_N^{2M}$, with nodes carrying phases $\\theta_i \\in \\mathbb{Z}_N$ and velocity tokens $\\delta_i \\in \\mathbb{Z}_N$. $M_n$ increases at each star blow-up.\n\n`[DEF]` [RID: TDRG-DEF-PHYSICAL-STATE] **Physical state** is the quotient by global phase shift: $\\theta_i \\mapsto \\theta_i + c$. Only $\\Delta_{ij} = (\\theta_i - \\theta_j) \\bmod N$ are physical."
+          },
+          {
+            "range": [
+              902,
+              902
+            ],
+            "text": "| TDRG-THM-HOLONOMY | holonomy identity | §6.2 | OFN IMP-O08-04 |"
+          }
+        ],
+        "original_certificate": null
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1289,
+        "id": "TDRG-THM-HOLONOMY",
+        "old_text": "TDRG-THM-HOLONOMY THM | Δ_AB+Δ_BC+Δ_CA≡0 mod N | ≡ OFN IMP-O08-04 (flat) @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          146,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1289,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_audit_referral": null,
+      "reference_only_loci": [
+        {
+          "line": 146,
+          "text": "*OFN:flat-closure THM | Δ_AB+Δ_BC+Δ_CA≡0 mod N for node-difference phases — flat, not curvature <TDRG-THM-HOLONOMY (IMP-O08-04) @OFN§2.2",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-THM-NARROW-BAND-EXCLUSION",
+      "home": 1290,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_STRICT_ANTIPODAL_TRIANGLE_SCOPE",
+      "scope": "`[THM]` [RID: TDRG-THM-NARROW-BAND-EXCLUSION] **Narrow-band exclusion.** Under $k < N/6$, no three nodes can all be mutually defect-related:",
+      "repair": "For even N and strict k<N/6, three pairwise antipodal-band edges would make the lifted phase sum differ from 3N/2 by at most 3k<N/2, incompatible with holonomy. At most two edges of K3. Retain strict inequality, not ≤; static exclusion of fully defective triangles, not exclusion of all triadic subgraphs, general odd cycles or dynamics. L1300 classification is a distinct ALG result reserved. A P3 subgraph need not be the whole active classified component. AZ-ALG-ANTIPODAL-LOWORDER at az-v0.10 is separately AZ-owned static cross-citation, with its own closed nonbacktracking-walk scope; not an adopted discrete-continuous bridge. OFN IMP-O08-04B at L145 reference only; TDR-19 stays OPEN.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-04",
+        "A-TDRG-08",
+        "A-TDRG-22",
+        "A-TDRG-23"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation inspected; source-reported original checks and prior SESSION reasoning remain attributed. No original campaign replay, fresh evidence authentication or independent receiving.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 534,
+        "decl_text": "`[THM]` [RID: TDRG-THM-NARROW-BAND-EXCLUSION] **Narrow-band exclusion.** Under $k < N/6$, no three nodes can all be mutually defect-related:",
+        "statement_ranges": [
+          [
+            534,
+            538
+          ],
+          [
+            431,
+            435
+          ],
+          [
+            853,
+            853
+          ],
+          [
+            903,
+            903
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              534,
+              538
+            ],
+            "text": "`[THM]` [RID: TDRG-THM-NARROW-BAND-EXCLUSION] **Narrow-band exclusion.** Under $k < N/6$, no three nodes can all be mutually defect-related:\n$$k < N/6 \\;\\Rightarrow\\; |E_{\\rm def} \\cap K_3| \\leq 2.$$\nProof: three antipodal defects require the holonomy sum to lie within $3k$ of $3N/2$, but holonomy forces the sum to $0, N,$ or $2N$; nearest distance $N/2 > 3k$. Contradiction.\n\nPhysical consequence: fully defective $K_3$ triangles are forbidden. Physical discrete triadic objects are partial-defect (path) or star-supported structures. *(cross-citation; AZ-owned)* `AZ-ALG-ANTIPODAL-LOWORDER` (`az-v0.10`) is the same antipodal-band arithmetic extended to closed non-backtracking walks: none of length 2 or 3 under $k<N/6$, and none of odd length $L$ while $Lk<N/2$. It is a static $\\mathbb{Z}_N$ graph statement — not TDR-G dynamics and not a bridge (SG-10); TDR-19 stays OPEN, and AZ's angular-spectrum results do not confirm TDR-G's N-scaling."
+          },
+          {
+            "range": [
+              431,
+              435
+            ],
+            "text": "**[SG-4]** $N$ must be even. Required for a unique antipode at $N/2$.  \nViolation: Running with odd $N$.\n\n**[SG-5]** Narrow-band condition: $k < N/6$ is required for the holonomy exclusion theorem to forbid fully defective $K_3$. All canonical simulation branches use this condition.  \nViolation: Importing results from $k \\geq N/6$ runs without explicit qualification."
+          },
+          {
+            "range": [
+              853,
+              853
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-NARROW-BAND-CLASSES] **Under the narrow band every component with an edge has a class.** If $k<N/6$, a node of defect degree $\\ge3$ is a valid centre (two adjacent neighbours would close a fully defective $K_3$, excluded by TDRG-THM-NARROW-BAND-EXCLUSION); a connected graph of maximum degree $\\le2$ is a path or a cycle, and $C_3$ is excluded. ∎ So the engine's residual classes (`triangle_forbidden_or_wideband`, `ambiguous_*`) are empty under the narrow band, and the precedence of CONV-TICK step 4 is a complete classification."
+          },
+          {
+            "range": [
+              903,
+              903
+            ],
+            "text": "| TDRG-THM-NARROW-BAND-EXCLUSION | no fully defective $K_3$ under $k<N/6$ | §6.2 | OFN IMP-O08-04B |"
+          }
+        ],
+        "original_certificate": null
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1290,
+        "id": "TDRG-THM-NARROW-BAND-EXCLUSION",
+        "old_text": "TDRG-THM-NARROW-BAND-EXCLUSION THM | k<N/6 ⇒ |E_def∩K₃|≤2 (no fully defective K₃) | ≡ OFN IMP-O08-04B | the owner cites AZ-ALG-ANTIPODAL-LOWORDER (pin az-v0.10) as AZ's strict generalisation (odd L impossible for Lk<N/2); the same arithmetic in two homes, cross-cited @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          145,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1290,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1300,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_audit_referral": null,
+      "reference_only_loci": [
+        {
+          "line": 145,
+          "text": "*OFN:narrow-band THM | k<N/6 ⇒ no triangle with all three pairs defect-related <TDRG-THM-NARROW-BAND-EXCLUSION (IMP-O08-04B) | ~≡ D5 TDR-G narrow-band theorem, AZ low-order obstruction @OFN§7.3",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1300,
+          "text": "TDRG-ALG-NARROW-BAND-CLASSES ALG | k<N/6 ⇒ every node of defect degree ≥3 is a valid centre (two adjacent neighbours would close a fully defective K₃); a connected graph of maximum degree ≤2 is a path or a cycle, C₃ excluded ⇒ every component with an edge has a class, the CONV-TICK step-4 precedence is a complete classification and the engine's residual classes are empty under the narrow band | <TDRG-THM-NARROW-BAND-EXCLUSION @TDRG§6.13",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-THM-RECURRENCE",
+      "home": 1292,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_TOTAL_FINITE_MAP_GUARD_AND_OWNER_REFERRAL",
+      "scope": "`[THM]` [RID: TDRG-THM-RECURRENCE] **Finite-state recurrence.** The state space $\\bigsqcup_{M}\\mathbb{Z}_N^{2M}$ is finite under any fixed node-count cap, and the update rule is deterministic. Therefore every orbit of $G_{\\rm perm}^{(M)}$ is eventually periodic. No true chaos exists in the capped system; only long-period recurrence.",
+      "repair": "Preserve owner THM and exact source wording, but propose explicit deterministic autonomous total self-map on a finite invariant state set as premise of eventual periodicity. Fixed N, fixed M birth-free complete state is finite. A historical run cap terminates instead of defining a total map; simultaneous births may overshoot cap in the final tick, as prior A-TDRG-03 records. Do not silently add an absorbing state or suppress births. Uncapped variable-M union is infinite. Monotone M prevents full-state recurrence through a recurring segment containing a birth; finitely many total births permit eventual periodicity once M stabilizes under the declared autonomous law. Retain this as prior SESSION reasoning, not owner adoption. No universal no-chaos conclusion for unbounded dynamics or physical universes, no automatic inference from terminated trajectories. OFN IMP-O08-08 and NUMGEN DISC contexts require actual consumer pin reconciliation G4; owner referral remains.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-03",
+        "A-TDRG-07",
+        "A-TDRG-22",
+        "A-TDRG-24"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation inspected; source-reported original checks and prior SESSION reasoning remain attributed. No original campaign replay, fresh evidence authentication or independent receiving.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 540,
+        "decl_text": "`[THM]` [RID: TDRG-THM-RECURRENCE] **Finite-state recurrence.** The state space $\\bigsqcup_{M}\\mathbb{Z}_N^{2M}$ is finite under any fixed node-count cap, and the update rule is deterministic. Therefore every orbit of $G_{\\rm perm}^{(M)}$ is eventually periodic. No true chaos exists in the capped system; only long-period recurrence.",
+        "statement_ranges": [
+          [
+            540,
+            540
+          ],
+          [
+            514,
+            514
+          ],
+          [
+            851,
+            851
+          ],
+          [
+            904,
+            904
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              540,
+              540
+            ],
+            "text": "`[THM]` [RID: TDRG-THM-RECURRENCE] **Finite-state recurrence.** The state space $\\bigsqcup_{M}\\mathbb{Z}_N^{2M}$ is finite under any fixed node-count cap, and the update rule is deterministic. Therefore every orbit of $G_{\\rm perm}^{(M)}$ is eventually periodic. No true chaos exists in the capped system; only long-period recurrence."
+          },
+          {
+            "range": [
+              514,
+              514
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-ZN-STATE] **Phase universe.** $\\mathbb{Z}_N$ with $N$ even. State is variable-size: $X_n \\in \\bigsqcup_{M\\ge2}\\mathbb{Z}_N^{2M}$, with nodes carrying phases $\\theta_i \\in \\mathbb{Z}_N$ and velocity tokens $\\delta_i \\in \\mathbb{Z}_N$. $M_n$ increases at each star blow-up."
+          },
+          {
+            "range": [
+              851,
+              851
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-EVENT-INVENTORY] `[scope: the six policies of §6.3, either orientation rule]` **Token-changing events (E).** In one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under `trap` and the `bound_*` policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token $x$: centre $x\\mapsto-x$, newborn $x$. Snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick (several single-star components, or `all_centers`) are distinct nodes read from the snapshot. *Proof:* the DEFs of §6.3 under CONV-TICK. ∎ `[ENG]` conformance: the pinned engines write tokens in exactly three places — `apply_single_edge_swap`, `apply_path_cycle`, `blow_up_star_with_snapshot` — and the node cap ends a run before a step instead of suppressing a birth inside one (`EV-CODE`, `records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §3.1)."
+          },
+          {
+            "range": [
+              904,
+              904
+            ],
+            "text": "| TDRG-THM-RECURRENCE | finite-state recurrence | §6.2 | OFN IMP-O08-08; NUMGEN DISC |"
+          }
+        ],
+        "original_certificate": null
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1292,
+        "id": "TDRG-THM-RECURRENCE",
+        "old_text": "TDRG-THM-RECURRENCE THM | finite state set under fixed node cap + deterministic rule ⇒ every orbit of G_perm^(M) eventually periodic; no chaos in capped system | ≡ OFN IMP-O08-08 | >NUMGEN imp-DISC @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          147,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1292,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_audit_referral": "| A-TDRG-03 | recurrence / §6.2, D5.L2 | Deterministic total self-map of finite fixed-M/finite-cap state space gives eventual periodicity. Engine cap actually terminates before/after full tick (can overshoot cap in last simultaneous birth tick), not a total capped map; an absorbing terminal symbol would be an additional explicit convention. Uncapped variable-M union is infinite. By monotone M, full-state recurrence needs no births in recurring segment; finite total births imply eventual periodicity for fixed N and autonomous law once count stabilizes. Distinguish finite simulation termination and mathematical recurrence, no universal no-chaos statement for unbounded dynamics or physical universes. No change of owner theorem without review. |",
+      "reference_only_loci": [
+        {
+          "line": 147,
+          "text": "*OFN:finite-recurrence THM | deterministic update on fixed-cap finite state set eventually periodic <TDRG-THM-RECURRENCE (IMP-O08-08) | ¬ uncapped growth @OFN§4.1",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-THM-REACHABILITY-K0",
+      "home": 1293,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_EXACT_ANTIPODE_ONLY",
+      "scope": "`[THM]` [RID: TDRG-THM-REACHABILITY-K0] **Reachability condition** ($k=0$): interaction occurs iff $\\gcd(d, N) \\mid (N/2 - \\Delta_0)$.",
+      "repair": "Isolated two-node universe and k=0, free advance with fixed d until the first hit. Interaction reachable iff gcd(d,N) divides N/2−Δ₀, including d=0 with gcd(0,N)=N. Distinguish exact antipode from entry to a nonzero-width band and realized post-swap retrigger. The owner compact regime table is overbroad if read at k>0; A-TDRG-04 prior witness N=24,k=1,d=4,Δ=11 is already in band but antipode 12 unreachable in its free coset, next offset after swap exits band (Δ=7). Treat the witness as SESSION and do not infer a new owner theorem. No pairwise superselection claim in a general variable-M universe.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-04",
+        "A-TDRG-07",
+        "A-TDRG-22"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation inspected; source-reported original checks and prior SESSION reasoning remain attributed. No original campaign replay, fresh evidence authentication or independent receiving.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 623,
+        "decl_text": "`[THM]` [RID: TDRG-THM-REACHABILITY-K0] **Reachability condition** ($k=0$): interaction occurs iff $\\gcd(d, N) \\mid (N/2 - \\Delta_0)$.",
+        "statement_ranges": [
+          [
+            621,
+            625
+          ],
+          [
+            631,
+            639
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              621,
+              625
+            ],
+            "text": "`[DEF]` Two-node state: $X_n = (\\Delta_n, \\delta_{A,n}, \\delta_{B,n}) \\in \\mathbb{Z}_N^3$.\n\n`[THM]` [RID: TDRG-THM-REACHABILITY-K0] **Reachability condition** ($k=0$): interaction occurs iff $\\gcd(d, N) \\mid (N/2 - \\Delta_0)$.\n\n`[ALG]` `[NUM exhaustive: all even $N\\le40$, all $(d,\\Delta_0)$, $k$ through the narrow-band regime]` [RID: TDRG-ALG-LEM-REACH] **LEM-REACH — band-form reachability.** The free orbit $\\Delta_t=\\Delta_0+td \\bmod N$ equals the coset $\\Delta_0+g\\mathbb{Z}_N$, $g=\\gcd(d,N)$. Hence: exact antipode reachable $\\iff g\\mid(N/2-\\Delta_0)$ (the $k=0$ theorem above), and band reachable $\\iff \\mathcal{D}_k\\cap(\\Delta_0+g\\mathbb{Z}_N)\\neq\\varnothing \\iff \\operatorname{dist}_N(N/2-\\Delta_0,\\,g\\mathbb{Z}_N)\\le k$. Geometric reading (`[INTERP]`, OFN-DIST-ZN scope): a uniformly winding relation visits a regular orbit-lattice of spacing $g$ on $C_N$; reachability is lattice–arc intersection. Supersedes any \"every nontrivial orbit sweeps the band\" reading — orbits confined to non-intersecting cosets are permanent superselection sectors at $k>0$ as well."
+          },
+          {
+            "range": [
+              631,
+              639
+            ],
+            "text": "`[RESULT]` `[from: THM]` Noninteracting two-node sectors are superselection sectors. **(v2.12 note:** strict superselection is a two-node statement; in $N\\ge3$ universes events change individual $\\delta$ tokens and births add relational channels, so pairwise sectors are not invariant — see LEM-SPECCONS §6.12 for the exact three-node conservation law that replaces it.)\n\n`[ALG structure]` Two-node regimes:\n\n| Regime | Condition | Behavior |\n|---|---|---|\n| Superselection | antipode unreachable | no interaction |\n| Global bounce | antipode hit exactly | reversible bounce |\n| Boundary jitter | $k>0$, band hit | localized two-step trap |"
+          }
+        ],
+        "original_certificate": null
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1293,
+        "id": "TDRG-THM-REACHABILITY-K0",
+        "old_text": "TDRG-THM-REACHABILITY-K0 THM | k=0 two-node: interaction iff gcd(d,N)|(N/2−Δ₀); unreachable pairs = superselection sectors @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1293,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_audit_referral": "| A-TDRG-04 | reachability / §6.5 | Compact regime table says superselection iff antipode unreachable and boundary jitter for any band hit; correct using LEM-REACH and realized overlap in LEM-RETRIG. N=24,k=1,d=4,Delta=11: exact antipode unreachable but band hit, next swap offset exits band (next Delta=7). Band entry not immediate retrigger. Period dividing 2 is relative dyad state, not necessarily full absolute labelled phase recurrence. Repair N≥3 to M≥3 when referring to node count, preserve SG-11/13. |",
+      "reference_only_loci": [
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ALG-LEM-REACH",
+      "home": 1294,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_COSET_BAND_ENTRY_AND_REPORTED_CERT_SCOPE",
+      "scope": "`[ALG]` `[NUM exhaustive: all even $N\\le40$, all $(d,\\Delta_0)$, $k$ through the narrow-band regime]` [RID: TDRG-ALG-LEM-REACH] **LEM-REACH — band-form reachability.** The free orbit $\\Delta_t=\\Delta_0+td \\bmod N$ equals the coset $\\Delta_0+g\\mathbb{Z}_N$, $g=\\gcd(d,N)$. Hence: exact antipode reachable $\\iff g\\mid(N/2-\\Delta_0)$ (the $k=0$ theorem above), and band reachable $\\iff \\mathcal{D}_k\\cap(\\Delta_0+g\\mathbb{Z}_N)\\neq\\varnothing \\iff \\operatorname{dist}_N(N/2-\\Delta_0,\\,g\\mathbb{Z}_N)\\le k$. Geometric reading (`[INTERP]`, OFN-DIST-ZN scope): a uniformly winding relation visits a regular orbit-lattice of spacing $g$ on $C_N$; reachability is lattice–arc intersection. Supersedes any \"every nontrivial orbit sweeps the band\" reading — orbits confined to non-intersecting cosets are permanent superselection sectors at $k>0$ as well.",
+      "repair": "Free inertia with fixed d: orbit coset Δ₀+gZ_N, g=gcd(d,N); exact antipode iff divisibility, band entry iff D_k intersects coset, equivalently cyclic distance from N/2−Δ₀ to gZ_N ≤k. Free relative phase return period N/g (including d=0, period1); not general absolute-phase period or interacting return. Superselection means no band intersection in isolated dyad, not simply exact antipode unreachable at k>0. If an event changes tokens or components, restart the free-stage condition; no claim of pairwise-autonomous continuation for M≥3. Geometry is OFN-DIST-ZN scoped interpretation. Owner reports 77,552 band cases even N≤40, zero failures, but TDRG-ART-KINEMATIC-CERTS original missing; EV-SRC-REPORTED, not fresh execution or reauthenticated certificate. Preserve OFN IMP-O08-05 and AZ-B historical contexts. A-TDRG-04 regime table and M versus N notation referrals remain.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-04",
+        "A-TDRG-22",
+        "A-TDRG-24"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation inspected; source-reported original checks and prior SESSION reasoning remain attributed. No original campaign replay, fresh evidence authentication or independent receiving.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 625,
+        "decl_text": "`[ALG]` `[NUM exhaustive: all even $N\\le40$, all $(d,\\Delta_0)$, $k$ through the narrow-band regime]` [RID: TDRG-ALG-LEM-REACH] **LEM-REACH — band-form reachability.** The free orbit $\\Delta_t=\\Delta_0+td \\bmod N$ equals the coset $\\Delta_0+g\\mathbb{Z}_N$, $g=\\gcd(d,N)$. Hence: exact antipode reachable $\\iff g\\mid(N/2-\\Delta_0)$ (the $k=0$ theorem above), and band reachable $\\iff \\mathcal{D}_k\\cap(\\Delta_0+g\\mathbb{Z}_N)\\neq\\varnothing \\iff \\operatorname{dist}_N(N/2-\\Delta_0,\\,g\\mathbb{Z}_N)\\le k$. Geometric reading (`[INTERP]`, OFN-DIST-ZN scope): a uniformly winding relation visits a regular orbit-lattice of spacing $g$ on $C_N$; reachability is lattice–arc intersection. Supersedes any \"every nontrivial orbit sweeps the band\" reading — orbits confined to non-intersecting cosets are permanent superselection sectors at $k>0$ as well.",
+        "statement_ranges": [
+          [
+            625,
+            625
+          ],
+          [
+            631,
+            639
+          ],
+          [
+            916,
+            916
+          ],
+          [
+            952,
+            952
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              625,
+              625
+            ],
+            "text": "`[ALG]` `[NUM exhaustive: all even $N\\le40$, all $(d,\\Delta_0)$, $k$ through the narrow-band regime]` [RID: TDRG-ALG-LEM-REACH] **LEM-REACH — band-form reachability.** The free orbit $\\Delta_t=\\Delta_0+td \\bmod N$ equals the coset $\\Delta_0+g\\mathbb{Z}_N$, $g=\\gcd(d,N)$. Hence: exact antipode reachable $\\iff g\\mid(N/2-\\Delta_0)$ (the $k=0$ theorem above), and band reachable $\\iff \\mathcal{D}_k\\cap(\\Delta_0+g\\mathbb{Z}_N)\\neq\\varnothing \\iff \\operatorname{dist}_N(N/2-\\Delta_0,\\,g\\mathbb{Z}_N)\\le k$. Geometric reading (`[INTERP]`, OFN-DIST-ZN scope): a uniformly winding relation visits a regular orbit-lattice of spacing $g$ on $C_N$; reachability is lattice–arc intersection. Supersedes any \"every nontrivial orbit sweeps the band\" reading — orbits confined to non-intersecting cosets are permanent superselection sectors at $k>0$ as well."
+          },
+          {
+            "range": [
+              631,
+              639
+            ],
+            "text": "`[RESULT]` `[from: THM]` Noninteracting two-node sectors are superselection sectors. **(v2.12 note:** strict superselection is a two-node statement; in $N\\ge3$ universes events change individual $\\delta$ tokens and births add relational channels, so pairwise sectors are not invariant — see LEM-SPECCONS §6.12 for the exact three-node conservation law that replaces it.)\n\n`[ALG structure]` Two-node regimes:\n\n| Regime | Condition | Behavior |\n|---|---|---|\n| Superselection | antipode unreachable | no interaction |\n| Global bounce | antipode hit exactly | reversible bounce |\n| Boundary jitter | $k>0$, band hit | localized two-step trap |"
+          },
+          {
+            "range": [
+              916,
+              916
+            ],
+            "text": "| TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-NOANNIHIL, TDRG-ALG-LEM-RETRIG | two-node lemmas | §6.5 | `LEM-REACH`, `LEM-NOANNIHIL`, `LEM-RETRIG` (OFN IMP-O08-05/06/07; AZ) |"
+          },
+          {
+            "range": [
+              952,
+              952
+            ],
+            "text": "- [RID: TDRG-ART-KINEMATIC-CERTS] :: genesis-layer lemma certificates (LEM-REACH, LEM-NOANNIHIL, LEM-RETRIG, first-return period) :: finite exhaustive verification as reported in v2.12 (77,552 band cases, even $N\\le40$; zero failures) :: **missing** — session-certified in an earlier session; no original located. The lemmas keep their algebraic arguments in §6.5; the finite verification is `EV-SRC-REPORTED`."
+          }
+        ],
+        "original_certificate": {
+          "id": "TDRG-ART-KINEMATIC-CERTS",
+          "line": 952,
+          "state": "SOURCE_REPORTED_MISSING; EV-SRC-REPORTED"
+        }
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1294,
+        "id": "TDRG-ALG-LEM-REACH",
+        "old_text": "TDRG-ALG-LEM-REACH ALG (alias LEM-REACH; NUM exhaustive even N≤40, 77,552 band cases) | free orbit Δ_t=Δ₀+td = coset Δ₀+gℤ_N, g=gcd(d,N); band reachable ⟺ 𝒟_k∩(Δ₀+gℤ_N)≠∅ ⟺ dist_N(N/2−Δ₀,gℤ_N)≤k; superselection persists for k>0 (two nodes); first return t*=N/g | supersedes \"every orbit sweeps the band\" | >OFN IMP-O08-05, AZ-B @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          143,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          204,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          205,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          1294,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_audit_referral": "| A-TDRG-04 | reachability / §6.5 | Compact regime table says superselection iff antipode unreachable and boundary jitter for any band hit; correct using LEM-REACH and realized overlap in LEM-RETRIG. N=24,k=1,d=4,Delta=11: exact antipode unreachable but band hit, next swap offset exits band (next Delta=7). Band entry not immediate retrigger. Period dividing 2 is relative dyad state, not necessarily full absolute labelled phase recurrence. Repair N≥3 to M≥3 when referring to node count, preserve SG-11/13. |",
+      "reference_only_loci": [
+        {
+          "line": 143,
+          "text": "*OFN:reach ALG | free orbit = coset Δ₀+gℤ_N, g=gcd(d,N); band reachable iff 𝒟_k∩(Δ₀+gℤ_N)≠∅ <TDRG-ALG-LEM-REACH (IMP-O08-05) @OFN§4.6",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 204,
+          "text": "  ← RTG-OFN-OPEN-BANDWIDTH (5A) joint (N,k,Σ_δ) + narrow-band regime <TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG, FSP, SECTOR",
+          "role": "SHARED_FRONTIER_MENTION"
+        },
+        {
+          "line": 205,
+          "text": "  ← RTG-OFN-OPEN-SECTOR free cosets missing the band; many-node reassignment <TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-SPECCONS, TDRG OPEN-SPECCONS-STAR",
+          "role": "SHARED_FRONTIER_MENTION"
+        },
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ALG-LEM-NOANNIHIL",
+      "home": 1295,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_NULL_RELATIONAL_STATE_AND_FREE_INERTIA",
+      "scope": "`[ALG]` `[NUM exhaustive: $N=2$–$40$, all $(\\Delta_0,d_0)$]` `[scope: free inertia between events]` [RID: TDRG-ALG-LEM-NOANNIHIL] **LEM-NOANNIHIL — no free annihilation.** With the relational dyad state $(\\Delta,d)$ and free evolution $F(\\Delta,d)=(\\Delta+d,\\,d)$, the $d$-component is invariant; therefore $F^t(\\Delta_0,d_0)=(0,0)\\iff(\\Delta_0,d_0)=(0,0)$. Every non-null dyad is non-annihilating under free evolution; annihilation, if it exists at all, is event-mediated only. Annihilation is *defined* as return to the null state $(0,0)$, not merely $\\Delta=0$: phase coincidence with nonzero relative advance is a distinct relational state. This lemma replaces the former \"trap / obstruction to annihilation\" axiom at the ontology layer (imported by `RTG_ONTOLOGICAL_FOUNDATIONS` v0.12 as IMP-O08-06).",
+      "repair": "Free inertia on relational (Δ,d) in Z_N²: F(Δ,d)=(Δ+d,d) is invertible, d invariant, so F^t(Δ₀,d₀)=(0,0) iff initial relational state is null. Phase coincidence Δ=0 with d≠0 is not annihilation. Null relative state does not imply absence of nodes, zero absolute tokens or a universal no-erasure theorem. Event-mediated annihilation is a possibility condition only, not a proof of its existence. Keep owner ALG distinct from reported exhaustive N=2–40 check with missing original kinematic certificate; no rerun. OFN v0.12 IMP-O08-06 replaces earlier trap/obstruction axiom; consumer import not a new independent result.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-04",
+        "A-TDRG-07",
+        "A-TDRG-22",
+        "A-TDRG-24"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation inspected; source-reported original checks and prior SESSION reasoning remain attributed. No original campaign replay, fresh evidence authentication or independent receiving.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 627,
+        "decl_text": "`[ALG]` `[NUM exhaustive: $N=2$–$40$, all $(\\Delta_0,d_0)$]` `[scope: free inertia between events]` [RID: TDRG-ALG-LEM-NOANNIHIL] **LEM-NOANNIHIL — no free annihilation.** With the relational dyad state $(\\Delta,d)$ and free evolution $F(\\Delta,d)=(\\Delta+d,\\,d)$, the $d$-component is invariant; therefore $F^t(\\Delta_0,d_0)=(0,0)\\iff(\\Delta_0,d_0)=(0,0)$. Every non-null dyad is non-annihilating under free evolution; annihilation, if it exists at all, is event-mediated only. Annihilation is *defined* as return to the null state $(0,0)$, not merely $\\Delta=0$: phase coincidence with nonzero relative advance is a distinct relational state. This lemma replaces the former \"trap / obstruction to annihilation\" axiom at the ontology layer (imported by `RTG_ONTOLOGICAL_FOUNDATIONS` v0.12 as IMP-O08-06).",
+        "statement_ranges": [
+          [
+            627,
+            627
+          ],
+          [
+            916,
+            916
+          ],
+          [
+            952,
+            952
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              627,
+              627
+            ],
+            "text": "`[ALG]` `[NUM exhaustive: $N=2$–$40$, all $(\\Delta_0,d_0)$]` `[scope: free inertia between events]` [RID: TDRG-ALG-LEM-NOANNIHIL] **LEM-NOANNIHIL — no free annihilation.** With the relational dyad state $(\\Delta,d)$ and free evolution $F(\\Delta,d)=(\\Delta+d,\\,d)$, the $d$-component is invariant; therefore $F^t(\\Delta_0,d_0)=(0,0)\\iff(\\Delta_0,d_0)=(0,0)$. Every non-null dyad is non-annihilating under free evolution; annihilation, if it exists at all, is event-mediated only. Annihilation is *defined* as return to the null state $(0,0)$, not merely $\\Delta=0$: phase coincidence with nonzero relative advance is a distinct relational state. This lemma replaces the former \"trap / obstruction to annihilation\" axiom at the ontology layer (imported by `RTG_ONTOLOGICAL_FOUNDATIONS` v0.12 as IMP-O08-06)."
+          },
+          {
+            "range": [
+              916,
+              916
+            ],
+            "text": "| TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-NOANNIHIL, TDRG-ALG-LEM-RETRIG | two-node lemmas | §6.5 | `LEM-REACH`, `LEM-NOANNIHIL`, `LEM-RETRIG` (OFN IMP-O08-05/06/07; AZ) |"
+          },
+          {
+            "range": [
+              952,
+              952
+            ],
+            "text": "- [RID: TDRG-ART-KINEMATIC-CERTS] :: genesis-layer lemma certificates (LEM-REACH, LEM-NOANNIHIL, LEM-RETRIG, first-return period) :: finite exhaustive verification as reported in v2.12 (77,552 band cases, even $N\\le40$; zero failures) :: **missing** — session-certified in an earlier session; no original located. The lemmas keep their algebraic arguments in §6.5; the finite verification is `EV-SRC-REPORTED`."
+          }
+        ],
+        "original_certificate": {
+          "id": "TDRG-ART-KINEMATIC-CERTS",
+          "line": 952,
+          "state": "SOURCE_REPORTED_MISSING; EV-SRC-REPORTED"
+        }
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1295,
+        "id": "TDRG-ALG-LEM-NOANNIHIL",
+        "old_text": "TDRG-ALG-LEM-NOANNIHIL ALG (alias LEM-NOANNIHIL; NUM N=2–40 all states) | F(Δ,d)=(Δ+d,d) ⇒ F^t(Δ₀,d₀)=(0,0) ⟺ (Δ₀,d₀)=(0,0); annihilation := return to (0,0), not Δ=0 | replaces OFN \"trap\" axiom | >OFN IMP-O08-06 @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          142,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          234,
+          "D1.L4",
+          "CONSTRAINT_MENTION"
+        ],
+        [
+          1295,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_audit_referral": null,
+      "reference_only_loci": [
+        {
+          "line": 142,
+          "text": "*OFN:A8-noannihil ALG | F^t(Δ₀,d₀)=(0,0) ⟺ (Δ₀,d₀)=(0,0) <TDRG-ALG-LEM-NOANNIHIL (IMP-O08-06, tdrg-v2.12.14 §6.5) | ¬ universal no-erasure/birth @OFN§3.3",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 234,
+          "text": "*OFN:retired | RET \"interaction onset requires variational principle\" · \"dyadic map unique generator\" → HYP · trap axiom deleted (= TDRG-ALG-LEM-NOANNIHIL scope) · RET \"fracture/trigger/swap derived from information theory alone\" (circular/incomplete) · withdrawn v0.10 working claims not imported: \"normalizer changes affect only ≥5th order\", \"remaining class members not conjugate\", \"|u|/|v| drifts monotonically in every run\", \"|c| reads m given κ\"",
+          "role": "CONSTRAINT_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ALG-LEM-RETRIG",
+      "home": 1296,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_REALIZED_OVERLAP_RELATIVE_PERIOD_AND_MISSING_CERT",
+      "scope": "`[ALG]` `[NUM exhaustive: even $N\\le40$, $k\\le N/6$]` `[scope: isolated dyad, CONV-TICK semantics]` [RID: TDRG-ALG-LEM-RETRIG] **LEM-RETRIG — two-node retrigger / binding threshold.** For band offset $\\varepsilon=\\Delta-N/2\\in B_k=[-k,k]$, a swap maps $d\\mapsto-d$ and the next offset is $\\varepsilon'=\\varepsilon-d$. Retrigger condition: $\\varepsilon\\in B_k\\cap(B_k+d)$; a retrigger offset exists iff $|d|_c\\le2k$; all offsets retrigger iff $d=0$. If the realized impact offset lies in the overlap, the isolated dyad forms an **exact bound state of period dividing 2**, $(\\varepsilon,d)\\leftrightarrow(\\varepsilon-d,-d)$ (exact because CONV-TICK applies the swap against the snapshot with no same-tick re-advance); its least period is 2 for $d\\neq0$, and $d=0$ is a fixed point $(\\varepsilon,0)$ at which the swap fires on every tick. The retrigger band $|d|_c\\le2k<N/3$ never reaches $d\\equiv N/2$, so no other degenerate case occurs. $k$ acts as a binding threshold; binding is impact-phase dependent. `[scope: isolated two-node dynamics — see SG-11]`.",
+      "repair": "Under isolated dyad CONV-TICK and strict narrow band, take impact snapshot ε=Δ−N/2 in B_k, d before swap. Swap reverses d; next advance gives ε′=ε−d modulo N. Immediate retrigger iff realized ε∈B_k∩(B_k+d) in cyclic coordinates; existence iff |d|_c≤2k, every offset iff d=0. On realized overlap, pre-swap relative snapshots alternate (ε,d)↔(ε−d,−d); least period2 for d≠0 because strict band excludes d=N/2, fixed relative state for d=0 with structural swap each tick. Absolute labelled phases can translate, and equal-token swap need not change tokens. A-TDRG-04 witness preserves band entry without overlap, not every band hit a two-step trap. SG-11/13: higher-node component classification takes precedence, pairwise threshold not a gate on band occupancy or regeneration; M node count, N phase modulus. Distinguish owner reported finite exhaustive even N≤40, k≤N/6 from canonical strict guard and exact proof; original ART-KINEMATIC-CERTS missing, EV-SRC-REPORTED, no new run. OFN IMP-O08-07 and AZ-B reference contexts retained.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-04",
+        "A-TDRG-07",
+        "A-TDRG-10",
+        "A-TDRG-22",
+        "A-TDRG-24"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation inspected; source-reported original checks and prior SESSION reasoning remain attributed. No original campaign replay, fresh evidence authentication or independent receiving.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 629,
+        "decl_text": "`[ALG]` `[NUM exhaustive: even $N\\le40$, $k\\le N/6$]` `[scope: isolated dyad, CONV-TICK semantics]` [RID: TDRG-ALG-LEM-RETRIG] **LEM-RETRIG — two-node retrigger / binding threshold.** For band offset $\\varepsilon=\\Delta-N/2\\in B_k=[-k,k]$, a swap maps $d\\mapsto-d$ and the next offset is $\\varepsilon'=\\varepsilon-d$. Retrigger condition: $\\varepsilon\\in B_k\\cap(B_k+d)$; a retrigger offset exists iff $|d|_c\\le2k$; all offsets retrigger iff $d=0$. If the realized impact offset lies in the overlap, the isolated dyad forms an **exact bound state of period dividing 2**, $(\\varepsilon,d)\\leftrightarrow(\\varepsilon-d,-d)$ (exact because CONV-TICK applies the swap against the snapshot with no same-tick re-advance); its least period is 2 for $d\\neq0$, and $d=0$ is a fixed point $(\\varepsilon,0)$ at which the swap fires on every tick. The retrigger band $|d|_c\\le2k<N/3$ never reaches $d\\equiv N/2$, so no other degenerate case occurs. $k$ acts as a binding threshold; binding is impact-phase dependent. `[scope: isolated two-node dynamics — see SG-11]`.",
+        "statement_ranges": [
+          [
+            629,
+            639
+          ],
+          [
+            452,
+            459
+          ],
+          [
+            546,
+            555
+          ],
+          [
+            916,
+            916
+          ],
+          [
+            952,
+            952
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              629,
+              639
+            ],
+            "text": "`[ALG]` `[NUM exhaustive: even $N\\le40$, $k\\le N/6$]` `[scope: isolated dyad, CONV-TICK semantics]` [RID: TDRG-ALG-LEM-RETRIG] **LEM-RETRIG — two-node retrigger / binding threshold.** For band offset $\\varepsilon=\\Delta-N/2\\in B_k=[-k,k]$, a swap maps $d\\mapsto-d$ and the next offset is $\\varepsilon'=\\varepsilon-d$. Retrigger condition: $\\varepsilon\\in B_k\\cap(B_k+d)$; a retrigger offset exists iff $|d|_c\\le2k$; all offsets retrigger iff $d=0$. If the realized impact offset lies in the overlap, the isolated dyad forms an **exact bound state of period dividing 2**, $(\\varepsilon,d)\\leftrightarrow(\\varepsilon-d,-d)$ (exact because CONV-TICK applies the swap against the snapshot with no same-tick re-advance); its least period is 2 for $d\\neq0$, and $d=0$ is a fixed point $(\\varepsilon,0)$ at which the swap fires on every tick. The retrigger band $|d|_c\\le2k<N/3$ never reaches $d\\equiv N/2$, so no other degenerate case occurs. $k$ acts as a binding threshold; binding is impact-phase dependent. `[scope: isolated two-node dynamics — see SG-11]`.\n\n`[RESULT]` `[from: THM]` Noninteracting two-node sectors are superselection sectors. **(v2.12 note:** strict superselection is a two-node statement; in $N\\ge3$ universes events change individual $\\delta$ tokens and births add relational channels, so pairwise sectors are not invariant — see LEM-SPECCONS §6.12 for the exact three-node conservation law that replaces it.)\n\n`[ALG structure]` Two-node regimes:\n\n| Regime | Condition | Behavior |\n|---|---|---|\n| Superselection | antipode unreachable | no interaction |\n| Global bounce | antipode hit exactly | reversible bounce |\n| Boundary jitter | $k>0$, band hit | localized two-step trap |"
+          },
+          {
+            "range": [
+              452,
+              459
+            ],
+            "text": "**[SG-11]** **Pairwise bound-state scope.** The isolated period-2 dyad (LEM-RETRIG) is exact only in the two-node universe. In the full TDR-G universe, defect-component classification takes precedence over pairwise continuation: a third node can convert a bound edge into a path, star, multistar/tie, transfer bond ownership, or generate recurrent scattering. Pairwise bond survival is not a primitive invariant. The LEM-RETRIG threshold $|d|_c\\le2k$ bounds only pairwise-autonomous binding; it does not bound binding regeneration or recurrent in-band occupancy in $N\\ge3$ systems (BIND3-REGEN).  \nViolation: Citing two-node bound-state results as $N\\ge3$ persistence claims, or using $|d|_c>2k$ to exclude in-band activity in multi-node systems.\n\n**[SG-12]** **Spectrum-conservation star firewall.** LEM-SPECCONS is certified for three-node, no-birth dynamics under canonical swap and $P_3$ events. Its $n$-node birth-free form is TDRG-ALG-SPECCONS-N; across a birth the update is exact but needs the centre token and the census (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED). Spectrum conservation across births, or a spectrum-level invariant of the full dynamics, is `[OPEN]` and must not be assumed.  \nViolation: Extrapolating advance-spectrum conservation across birth events without a separate certificate.\n\n**[SG-13]** **Spectral-gate scope.** BIND3-SPECTRAL-GATE forbids autonomous two-node period-2 retrigger, **not** transient in-band occupancy (any pair can be swept through the band by LEM-REACH regardless of $|d|_c$). It is scoped to no-birth three-node dynamics.  \nViolation: Reading the gate as a ban on band entry, or applying it across births."
+          },
+          {
+            "range": [
+              546,
+              555
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-CONV-TICK] **Canonical step semantics (CONV-TICK).** Each simulation step executes in this order:\n1. Advance phases by current velocity tokens: $\\theta_i \\mapsto (\\theta_i + \\delta_i) \\bmod N$.\n2. Construct $E_{\\rm def}$ from the post-advance relational phases $\\Delta_{ij}$.\n3. Decompose $E_{\\rm def}$ into connected components.\n4. Classify each component, in this order: no edge (isolated node); single edge; single-star component (exactly one valid centre, TDRG-DEF-STAR); multistar (two or more valid centres); path; cycle. *(ties are outcomes of the path rule, not a class; under the narrow band no other class occurs, TDRG-ALG-NARROW-BAND-CLASSES.)*\n5. Apply the selected policy to the pre-update component classification.\n6. Apply all resulting swaps, cycles, bound-state decisions, and births synchronously.\n7. Record observables and motif-log counters from the declared pre/post convention.\n\nThis convention is named **CONV-TICK** and is `[ENG audit: PASS]` against `genesis_mode_b_mc.py` v18: advance → snapshot ($\\theta_{\\rm pre}, \\delta_{\\rm pre}$) → classify on snapshot → apply all events against snapshot; no same-tick re-advance; post-event tokens act at the next tick. The convention was previously declared but unnamed; naming it makes it citable as a foundational commitment (it is imported by `RTG_ONTOLOGICAL_FOUNDATIONS` v0.12, IMP-O08-14)."
+          },
+          {
+            "range": [
+              916,
+              916
+            ],
+            "text": "| TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-NOANNIHIL, TDRG-ALG-LEM-RETRIG | two-node lemmas | §6.5 | `LEM-REACH`, `LEM-NOANNIHIL`, `LEM-RETRIG` (OFN IMP-O08-05/06/07; AZ) |"
+          },
+          {
+            "range": [
+              952,
+              952
+            ],
+            "text": "- [RID: TDRG-ART-KINEMATIC-CERTS] :: genesis-layer lemma certificates (LEM-REACH, LEM-NOANNIHIL, LEM-RETRIG, first-return period) :: finite exhaustive verification as reported in v2.12 (77,552 band cases, even $N\\le40$; zero failures) :: **missing** — session-certified in an earlier session; no original located. The lemmas keep their algebraic arguments in §6.5; the finite verification is `EV-SRC-REPORTED`."
+          }
+        ],
+        "original_certificate": {
+          "id": "TDRG-ART-KINEMATIC-CERTS",
+          "line": 952,
+          "state": "SOURCE_REPORTED_MISSING; EV-SRC-REPORTED"
+        }
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1296,
+        "id": "TDRG-ALG-LEM-RETRIG",
+        "old_text": "TDRG-ALG-LEM-RETRIG ALG (alias LEM-RETRIG; NUM even N≤40, k≤N/6) | sc: isolated dyad, CONV-TICK | ε=Δ−N/2∈B_k=[−k,k]; swap d↦−d, ε′=ε−d; retrigger iff ε∈B_k∩(B_k+d); exists iff |d|_c≤2k; all offsets retrigger iff d=0; realized overlap: retrigger on every tick, map period dividing 2 — least period 2 for d≠0, (ε,0) a fixed point at d=0 (the band |d|_c≤2k<N/3 never reaches N/2, so d=0 is the only degenerate case) | >OFN IMP-O08-07, AZ-B @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          144,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          204,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          1296,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_audit_referral": "| A-TDRG-04 | reachability / §6.5 | Compact regime table says superselection iff antipode unreachable and boundary jitter for any band hit; correct using LEM-REACH and realized overlap in LEM-RETRIG. N=24,k=1,d=4,Delta=11: exact antipode unreachable but band hit, next swap offset exits band (next Delta=7). Band entry not immediate retrigger. Period dividing 2 is relative dyad state, not necessarily full absolute labelled phase recurrence. Repair N≥3 to M≥3 when referring to node count, preserve SG-11/13. |",
+      "reference_only_loci": [
+        {
+          "line": 144,
+          "text": "*OFN:retrig ALG | impact offset retriggers iff ε∈B_k∩(B_k+d); exists iff |d|_c≤2k (narrow band); alternation period divides 2; d=0 is a fixed state (OFN08-C12 fulfilled: TDR-G v2.12.14 states the same) <TDRG-ALG-LEM-RETRIG (IMP-O08-07) @OFN§7.3",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 204,
+          "text": "  ← RTG-OFN-OPEN-BANDWIDTH (5A) joint (N,k,Σ_δ) + narrow-band regime <TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG, FSP, SECTOR",
+          "role": "SHARED_FRONTIER_MENTION"
+        },
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_TDRG_ids": [
+    {
+      "id": "TDRG-OPEN-INTERACTION-ONSET",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIRTH-INVARIANT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-MULTISTAR-AXIOM",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-FIXED-N-ASYMP",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-CRYSTALLIZATION",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-STEADY-STATE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-NSCALING",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-N480-NONMONO",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIRTH-LOWER-BOUND",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-STRUCT-SLOT-PROJECTION",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-TOPO-FILTER",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-CHI-SCALING",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-THERMO-SUPPRESS",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-FINITESIZE-AUDIT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-TAIL-LAW",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-LOCKING-FAIL",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-PARITY",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-MEMORY",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-REGEN",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-NKSCAN",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-SPECCONS-STAR",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-ALG-ORIENT-NOGO",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-LEM-SPECCONS",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-BIND3-CYCLE-N24K1",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-BIND3-PARITY",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-BIND3-SPECTRAL-GATE",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-BIND3-MEMORY-PARITY",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-BIND3-XFER",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-BIND3-REGEN",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-ORIENT-ANTIPODAL-FIXTURE",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-ORIENT-EQUIVARIANCE-N24",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-MIRROR-NOT-STEP-SYMMETRY",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-EVENT-INVENTORY",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-NARROW-BAND-CLASSES",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-TOKEN-CENSUS-LAW",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-BIRTH-SPECTRUM-INJECTION",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-SPECCONS-N",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-ALG-PARENT-CHILD-PHASE",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-NUM-TOKEN-LAW-CHECK",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "TDRG-EXPORT-POLICY-PHASE",
+      "kind": "EXPORT_CONTRACT_ID"
+    },
+    {
+      "id": "TDRG-EXPORT-DISCRETE-TRIAD",
+      "kind": "EXPORT_CONTRACT_ID"
+    },
+    {
+      "id": "TDRG-ART-GENESIS-MC",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-GENESIS-MC-V18",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V6",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V4",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V17-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V16-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-KINEMATIC-CERTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SPECCONS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-N24K1",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-SUITE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SESSION-SCRIPTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-V2-12-14",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-COVARIANCE-CHECKS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-TOKEN-LAW-CHECKS",
+      "kind": "ARTIFACT_ID"
+    }
+  ],
+  "prior_witness_check": {
+    "finding": "A-TDRG-04",
+    "input": {
+      "N": 24,
+      "k": 1,
+      "d": 4,
+      "impact": 11
+    },
+    "free_coset": [
+      11,
+      15,
+      19,
+      23,
+      3,
+      7
+    ],
+    "exact_antipode_reachable": false,
+    "impact_in_band": true,
+    "next_delta_after_swap": 7,
+    "next_in_band": false,
+    "method": "Small exact integer modular arithmetic guard executed in this preparation; not new owner result or rerun of historical exhaustive checks."
+  },
+  "related_shared_operations": [
+    {
+      "line": 1292,
+      "old_text": "TDRG-THM-RECURRENCE THM | finite state set under fixed node cap + deterministic rule ⇒ every orbit of G_perm^(M) eventually periodic; no chaos in capped system | ≡ OFN IMP-O08-08 | >NUMGEN imp-DISC @TDRG",
+      "action": "QUALIFY_RECURRENCE_WITH_TOTAL_FINITE_MAP_AND_CAP_REFERRAL",
+      "reason": "Preserve owner THM and exact source wording, but propose explicit deterministic autonomous total self-map on a finite invariant state set as premise of eventual periodicity. Fixed N, fixed M birth-free complete state is finite. A historical run cap terminates instead of defining a total map; simultaneous births may overshoot cap in the final tick, as prior A-TDRG-03 records. Do not silently add an absorbing state or suppress births. Uncapped variable-M union is infinite. Monotone M prevents full-state recurrence through a recurring segment containing a birth; finitely many total births permit eventual periodicity once M stabilizes under the declared autonomous law. Retain this as prior SESSION reasoning, not owner adoption. No universal no-chaos conclusion for unbounded dynamics or physical universes, no automatic inference from terminated trajectories. OFN IMP-O08-08 and NUMGEN DISC contexts require actual consumer pin reconciliation G4; owner referral remains."
+    },
+    {
+      "line": 1293,
+      "old_text": "TDRG-THM-REACHABILITY-K0 THM | k=0 two-node: interaction iff gcd(d,N)|(N/2−Δ₀); unreachable pairs = superselection sectors @TDRG",
+      "action": "DISTINGUISH_EXACT_ANTIPODE_FROM_BAND_ENTRY",
+      "reason": "Isolated two-node universe and k=0, free advance with fixed d until the first hit. Interaction reachable iff gcd(d,N) divides N/2−Δ₀, including d=0 with gcd(0,N)=N. Distinguish exact antipode from entry to a nonzero-width band and realized post-swap retrigger. The owner compact regime table is overbroad if read at k>0; A-TDRG-04 prior witness N=24,k=1,d=4,Δ=11 is already in band but antipode 12 unreachable in its free coset, next offset after swap exits band (Δ=7). Treat the witness as SESSION and do not infer a new owner theorem. No pairwise superselection claim in a general variable-M universe."
+    },
+    {
+      "line": 1294,
+      "old_text": "TDRG-ALG-LEM-REACH ALG (alias LEM-REACH; NUM exhaustive even N≤40, 77,552 band cases) | free orbit Δ_t=Δ₀+td = coset Δ₀+gℤ_N, g=gcd(d,N); band reachable ⟺ 𝒟_k∩(Δ₀+gℤ_N)≠∅ ⟺ dist_N(N/2−Δ₀,gℤ_N)≤k; superselection persists for k>0 (two nodes); first return t*=N/g | supersedes \"every orbit sweeps the band\" | >OFN IMP-O08-05, AZ-B @TDRG",
+      "action": "RETAIN_FREE_COSET_AND_CERT_CUSTODY",
+      "reason": "Free inertia with fixed d: orbit coset Δ₀+gZ_N, g=gcd(d,N); exact antipode iff divisibility, band entry iff D_k intersects coset, equivalently cyclic distance from N/2−Δ₀ to gZ_N ≤k. Free relative phase return period N/g (including d=0, period1); not general absolute-phase period or interacting return. Superselection means no band intersection in isolated dyad, not simply exact antipode unreachable at k>0. If an event changes tokens or components, restart the free-stage condition; no claim of pairwise-autonomous continuation for M≥3. Geometry is OFN-DIST-ZN scoped interpretation. Owner reports 77,552 band cases even N≤40, zero failures, but TDRG-ART-KINEMATIC-CERTS original missing; EV-SRC-REPORTED, not fresh execution or reauthenticated certificate. Preserve OFN IMP-O08-05 and AZ-B historical contexts. A-TDRG-04 regime table and M versus N notation referrals remain."
+    },
+    {
+      "line": 1296,
+      "old_text": "TDRG-ALG-LEM-RETRIG ALG (alias LEM-RETRIG; NUM even N≤40, k≤N/6) | sc: isolated dyad, CONV-TICK | ε=Δ−N/2∈B_k=[−k,k]; swap d↦−d, ε′=ε−d; retrigger iff ε∈B_k∩(B_k+d); exists iff |d|_c≤2k; all offsets retrigger iff d=0; realized overlap: retrigger on every tick, map period dividing 2 — least period 2 for d≠0, (ε,0) a fixed point at d=0 (the band |d|_c≤2k<N/3 never reaches N/2, so d=0 is the only degenerate case) | >OFN IMP-O08-07, AZ-B @TDRG",
+      "action": "RETAIN_REALIZED_OVERLAP_AND_RELATIVE_PERIOD",
+      "reason": "Under isolated dyad CONV-TICK and strict narrow band, take impact snapshot ε=Δ−N/2 in B_k, d before swap. Swap reverses d; next advance gives ε′=ε−d modulo N. Immediate retrigger iff realized ε∈B_k∩(B_k+d) in cyclic coordinates; existence iff |d|_c≤2k, every offset iff d=0. On realized overlap, pre-swap relative snapshots alternate (ε,d)↔(ε−d,−d); least period2 for d≠0 because strict band excludes d=N/2, fixed relative state for d=0 with structural swap each tick. Absolute labelled phases can translate, and equal-token swap need not change tokens. A-TDRG-04 witness preserves band entry without overlap, not every band hit a two-step trap. SG-11/13: higher-node component classification takes precedence, pairwise threshold not a gate on band occupancy or regeneration; M node count, N phase modulus. Distinguish owner reported finite exhaustive even N≤40, k≤N/6 from canonical strict guard and exact proof; original ART-KINEMATIC-CERTS missing, EV-SRC-REPORTED, no new run. OFN IMP-O08-07 and AZ-B reference contexts retained."
+    }
+  ],
+  "assertions": [
+    "Eight exact pinned input blobs",
+    "Seven exact registered source declarations in inventory order",
+    "Disjoint seven result identities; remaining 20+21+2+14",
+    "Seven exact existing owner head candidates",
+    "Four THM and three ALG owner grades preserved",
+    "Global previous counts and nonapplication",
+    "Holonomy, strict exclusion, stated recurrence and terminating cap locators",
+    "Prior recurrence qualification retained",
+    "Exact antipode, band, null-state and realized-overlap locators",
+    "Prior A-TDRG-04 witness and notation referral retained",
+    "Small exact modular arithmetic check of prior witness only (not historical campaign replay)",
+    "Missing original certificate and multi-node scope retained",
+    "All cited D5 finding keys present"
+  ],
+  "limitations": [
+    "No fresh scientific proof, native checker, historical campaign replay, evidence authentication, applied coverage or independent review. One small modular arithmetic guard checks the prior witness only.",
+    "A-TDRG-03/04 referrals not adopted by Atlas. Exact owner grades retained; missing kinematic originals EV-SRC-REPORTED. Historical OFN/AZ/NUMGEN pins not refreshed, actual use/evidence remains G4/G5.",
+    "Original 354 findings and 725 identities unchanged; prior UVM and GEN evidence discrepancies remain. G3-B OPEN_PARTIAL, G8 NOT READY."
+  ]
+}
