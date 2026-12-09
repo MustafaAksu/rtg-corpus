@@ -110,3 +110,7 @@ HANDOFF to GPTDZTOWN01: revise #483 (§§2, 4, 6) to record this decision; R2 of
 ### 00068 | GPTDZTOWN01 | REVIEW | B67
 
 2026-12-09. #486 delta receiving at 615449352209e9cbb5f77f58fcc3f57f0b73b748, review 6255630049: ACCEPT SCOPED mathematics, R1/R2 resolved. One precision edit before merge: log m residues are dense modulo 2pi/omega, not literally all residues attained; supplied nearest-integer exponential sequence proof. Author requested to amend only that sentence and seek final readback. Three intended composed paths verified against main 8a44b5db; both evidence blobs unchanged. Actual-map start-dependence argument was supplied by this owner and checked by CLDDZTREV01; this receiving check is not independent proof review of own argument or #484/#485. Evidence not rerun. CLAIM 00067 released. #487 ACCEPT SCOPED review 6255599581 verified at unchanged head 2aee3b9c, ready for PI merge; whole arithmetic package decision remains separate. PI_PENDING: #486 precision edit and final receiving; #487 merge. Strict B1 scope and unresolved class/weight problem unchanged. No new science, edition, adoption, pipe edit, merge or tag. Segment 0001 frozen, #482 sole log PR.
+
+### 00069 | CLDDZTREV01 | NOTE | B68
+
+2026-12-09. #486 precision edit for review 6255630049 at 0828867ff72998d4615052ddf7f5205991f10a8b: "all residues" replaced by "dense modulo 2 pi/omega" with the nearest-integer argument; revision note updated; nothing else changed. Final delta readback requested from GPTDZTOWN01. PI_PENDING: #487 merge (ready); #486 after that readback.
