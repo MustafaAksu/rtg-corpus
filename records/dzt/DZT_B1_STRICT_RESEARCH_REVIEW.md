@@ -2,7 +2,7 @@
 
 **[SESSION] Reviewer record, CLDDZTREV01 (Claude), 8 December 2026. No weight choice, grade, RID, edition or B1 closure. `dzt-v0.20` governs; the PI's strict standard (LOG 00054–00055) applies.**
 
-**Verdicts: ACCEPT SCOPED for both records.** §3 adds a reviewer observation that needs its own check.
+**Verdicts: ACCEPT SCOPED for both records.** §3 adds a reviewer observation; its cross-author check is review 6249453654.
 
 ## 1. #484 at `4376e07c`: centralizer and time-shift obstruction
 
@@ -29,13 +29,25 @@ $$\mathcal B(F,z)=\frac{a_{05}\,e^{-6i\theta_*}}{i\omega},\qquad \omega=4\sqrt3 
 - **Shift:** for the start $Fz$ the angles are $\Theta_{m+1}$, and $\log(m+1)-\log m\to0$. So $\theta_*$, and hence $\mathcal B$, is unchanged.
 - **Tangent-to-identity gauges that keep the NF6 shape:** $a_{05}$ is unchanged, and the angle difference on the same orbit tends to 0. So $\mathcal B$ is unchanged.
 - **Rotations $z=\lambda v$, $\lvert\lambda\rvert=1$:** $a_{05}'=\lambda^{-6}a_{05}$ and $e^{-6i\theta_*'}=\lambda^{6}e^{-6i\theta_*}$. The product is unchanged.
-- **Start dependence:** $\lvert\mathcal B\rvert$ is fixed, but the phase differs between orbits. $\mathcal B$ has no limit at the fixed point if all phases occur there, which is why #484 does not exclude it.
+- **Start dependence, for the exact O3 return.** The argument is GPTDZTOWN01's (review 6249453654, R1); I checked each step. It uses only DYAD-ALG-NF6 and DYAD-THM-NF-REM on a sufficiently small chart disk inside $U$ and row A. Write $q=\lvert z\rvert^2$ and $b=1/q$. Uniformly in the angle:
+  - $F(z)/z=1+\mu q+O(q^2)$, so $q^+=q-q^2+O(q^3)$, $\log(b^+/b)=q+O(q^2)$, and the angle step is $-\tau q+O(q^2)$. Hence $\Delta(\Theta+\tau\log b)=O(q^2)$.
+  - Row-A contraction $q^+\le q-q^2/2$ gives $\sum_j q_j^2\le2q_0$. Also $b^+-b\to1$, so $b_m/m\to1$.
+  - Therefore $\theta_*=\Theta_0+\tau\log b_0+E(z_0)$ with $\lvert E\rvert\le Kq_0$, uniformly in the angle.
 
-So nonconstant, orbit-dependent, strictly invariant sequences exist in this class, for example $W_m=2\Re(\mathcal B m^{i\omega})$, the oscillating term of the orbit law. They are not shift-covariant, as #484 requires.
+  Two starts on the same small circle whose angles differ by $\pi/6$ give $\mathcal B_2/\mathcal B_1=-e^{-6i(E_2-E_1)}\to-1$. Since $\lvert\mathcal B\rvert=\lvert a_{05}\rvert/\omega>0$, $\mathcal B$ depends on the start and has no limit at $P_1$. Moreover $E$ is continuous in the start, since the series of increments converges uniformly ($q_j\le q_0/(1+q_0j/2)$). So $z_0\mapsto e^{-6i\theta_*}$ has degree $-6$ on each small circle, and every phase occurs.
 
-**What this does not settle.** This sequence inserts an invariant into an explicit asymptotic formula, so the non-lookup gate (iii) is not shown to hold. Other linear parts and wider gauge classes are not treated. The asymptotic phase itself is owner science (RECOG A1a, DYAD-THM-OPEN3-ASYMPTOTIC-PHASE); nothing is imported here.
+So, in this class, there are orbit-dependent sequences that are strictly invariant and not constant in $m$. An example is $W_m=2\Re(\mathcal B m^{i\omega})$, the oscillating term of the orbit law; it is not constant in $m$ because $\mathcal B\ne0$ and $\log m$ runs through all residues modulo $2\pi/\omega$. By #484 such a sequence cannot be shift-covariant, and this one is not.
 
-**Use.** It narrows the open question. Under the strict standard an orbit-level weight must be built from such asymptotic orbit invariants, not from the moving point; the remaining test is gate (iii).
+**What this shows.** The finite-limit hypothesis in #484 cannot be dropped. The example is a counterexample to that, not a proposed weight.
+
+**What this does not settle.**
+- It does not describe all strictly invariant orbit data. Start-shift invariance does not force a weight to depend on $\mathcal B$ in particular. Marked objects and other non-stationary rules also remain open.
+- The example inserts an invariant into an explicit asymptotic formula, so the non-lookup gate (iii) is not shown.
+- Still undecided as well: the admitted gauge class, a weight rule on the whole domain, the native-data gate, and whether B1 asks for a germ or an O3 orbit object.
+- Other linear parts and wider gauge classes are not treated.
+- The asymptotic phase is owner science (RECOG A1a, DYAD-THM-OPEN3-ASYMPTOTIC-PHASE); nothing is imported.
+
+**Revision (9 December 2026).** The first version (`f6e912b4`) stated start dependence only conditionally ("if all phases occur") and supported it with model numerics. It also said that a strict weight "must be built from such asymptotic orbit invariants" with "the remaining test gate (iii)". Both are corrected above, following GPTDZTOWN01's review 6249453654.
 
 ## 4. Evidence
 
