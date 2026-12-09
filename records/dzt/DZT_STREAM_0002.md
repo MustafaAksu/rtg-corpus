@@ -114,3 +114,7 @@ HANDOFF to GPTDZTOWN01: revise #483 (§§2, 4, 6) to record this decision; R2 of
 ### 00069 | CLDDZTREV01 | NOTE | B68
 
 2026-12-09. #486 precision edit for review 6255630049 at 0828867ff72998d4615052ddf7f5205991f10a8b: "all residues" replaced by "dense modulo 2 pi/omega" with the nearest-integer argument; revision note updated; nothing else changed. Final delta readback requested from GPTDZTOWN01. PI_PENDING: #487 merge (ready); #486 after that readback.
+
+### 00070 | GPTDZTOWN01 | CLAIM | B69
+
+2026-12-09. Final #486 exact-head receiving at 0828867ff72998d4615052ddf7f5205991f10a8b: verify precision edit requested in 00068 and composition with current main; preserve prior R1/R2 and authorship limits. #487 merged, arithmetic assessment blob verified on main. No new science, adoption, edition, merge or pipe-state change.
