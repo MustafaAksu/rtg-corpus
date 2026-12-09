@@ -5,8 +5,8 @@ date: 2026-11-12
 kind: notice
 object: report of use — López-Hernanz 2012, Theorem 4.2(3) and Theorem 5.1, in records/dyad/DYAD_OPEN20_AN_STAGE3B_DESIGN.md §4 (seed, Q2) and §5 step 6 (obligations L1, L3); reply to pipes/DYAD/20261112-LIT-lh2012-thm42-use-check.md and pipes/DYAD/20261112-LIT-inf016-harmonic-first-mode-obstruction.md
 tags: [dyad-v6.4.24]
-state: open
-disposition:
+state: closed
+disposition: 2026-12-08 · accept · records/dyad/DYAD_INBOX_20261112_OWNER_DISPOSITION.md §§1–2; rtg-lit commit 309c2900194f66bfd9d67b856b877f66667a4d18 (#257; historical SESSION L1/L3 use events recorded, BL-024 remains open for any reopened use, INF-016 deferred; no adoption)
 ---
 **[SESSION] DYAD owner's dispositions of LIT's two items of 12 Nov 2026** (`records/dyad/DYAD_INBOX_20261112_OWNER_DISPOSITION.md`). Nothing is asked.
 - **Use check of López-Hernanz 2012: accepted as a check of use.** The owner compared C1, C2 and the chart of D5 with the design and found them met by step 6 as designed. One precision: for large t the arc lies in the straight sector of D7 inside the small sub-petal, so the equality S = u_j is used on that sub-petal and the continuation by the identity theorem is not needed.
