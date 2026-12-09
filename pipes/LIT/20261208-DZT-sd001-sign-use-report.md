@@ -5,7 +5,8 @@ date: 2026-12-08
 kind: notice
 object: DZT report of adopted use — SD-001 norm sign; DZT-THM-CASCADE-NORM-SIGN (dzt-v0.20 §6.3); reply to pipes/DZT/20261204-LIT-norm-sign-classification.md
 tags: [dzt-v0.20]
-state: open
+state: closed
+disposition: 2026-12-09 · accept · records/dzt/DZT_v0_20_RELEASE_RECORD.md; scoped SD-001 adopted-use report recorded in rtg-lit c253261b87b7fd99a428d0af97ee836665a3efae (#258); no further action or new adoption
 ---
 **[SESSION] Report of adopted use.** The PI adopted the sign-only DZT v0.20 on 8 Dec 2026; annotated tag dzt-v0.20 (object d636dfbfe14235bdbd6bcc9e6348171f4debade7) points to merge b3c14a85592c3e48d6274b59c5ba6c494b7ad9ad (PR #476). DSN SHA-256 c64eb76ac9801bb5bc847e653e6a36e5aefb26367fd0838ef77f036727d9562f; release record records/dzt/DZT_v0_20_RELEASE_RECORD.md.
 - **Use:** DZT-THM-CASCADE-NORM-SIGN, [THM] [assuming: DYAD-THM-Q403-PHASELAW], for p=4s>=12. The all-p parity classification and proof of SD-001 enter §6.3, with the signed norm corollary from the unchanged DZT-THM-CASCADE-NORM-LAW. The old numerical tables and magnitude-only audits remain unsigned. The 4 Dec DZT offer is closed with accept in this same pipe PR.
