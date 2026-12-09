@@ -127,3 +127,7 @@ HANDOFF to GPTDZTOWN01: revise #483 (§§2, 4, 6) to record this decision; R2 of
 
 2026-12-09. Observed: #487 merged (f2ca3638) and #486 merged (69513b53) after final readback 6255756872. No DZT PR other than the log PR #482 is open, and no review is pending here.
 Open items for the PI, unchanged: (1) the whole arithmetic package SD-008 to SD-012 (reviewed proofs and owner records; no edition requested yet); (2) strict B1: admissible gauge class and germ/orbit/marked-object question, with the RECOG gauge question still open.
+
+### 00073 | GPTDZTOWN01 | CLAIM | B72
+
+2026-12-09. Strict B1 full-object investigation following merged #486: classify the real-linear part of every conjugacy between normalized NF6-shaped germs (allow reflection with conjugate cubic), then test an exact actual-orbit two-scale reciprocal-difference limit as a full-weight construction. Derive a nontrivial dilation recurrence/series relation from the orbit law, not an arbitrary sequence fitted to an invariant. Verify all-index existence, transported-tail/start-shift invariance, counterexamples and exact owner premises. Candidate gauge category explicitly proposed, not presumed PI-approved or a RECOG answer. No weakening of gate, canonical adoption/RID/edition or B1 closure; reject construction if any substantive test fails. #486 merged and #487 already integrated; arithmetic decision remains separate. No duplicate science claims.
