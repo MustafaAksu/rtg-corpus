@@ -1,0 +1,1320 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.10d.1",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN06",
+  "claim": "00174",
+  "parent": "8e6f53c9ed033f9152137f763bbd3afe6765af62",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "TDRG": {
+      "tag": "tdrg-v2.13",
+      "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+      "commit": "4e6bac05c2559716af8dde8d6cefafb6447447dd",
+      "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+      "bytes": 157863,
+      "lines_LF": 1199,
+      "manifest_sha256": "98b4cba5ecb30f23f9dd97be27a7896191aa514ddefc402fd129ea673f0357f6",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    },
+    "OFN_historical": {
+      "tag": "ofn-v0.12",
+      "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+      "git_blob": "0862abb20bec2e4f3705b9eec77f14f46ed77b19",
+      "range": [
+        702,
+        709
+      ],
+      "role": "Historical producer pin, dependency not identity"
+    },
+    "OFN_frozen": {
+      "tag": "ofn-v0.13",
+      "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+      "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+      "range": [
+        704,
+        711
+      ],
+      "role": "Frozen cross-owner receiving navigation; not a producer repin"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_discrete_historical.json",
+    "git_blob": "1562d515132d5d99a7d9a307f79dd338ed84bb86"
+  },
+  "D5": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+    "git_blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_tdrg_local_routing_20261207.json",
+    "git_blob": "60173942dcbd3017240f15d98f4e54adbbddb83c"
+  },
+  "prior_audit": {
+    "path": "records/atlas/ATLAS_CORPUS_REVIEW_20261130.md",
+    "git_blob": "76d88a7ff987bd94018acecc03cef7434e7d1866"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_event_token_spectrum_homes_20261209.json",
+    "git_blob": "4625378a903840b75dee10fa87b917391d2b9e18"
+  },
+  "scope": {
+    "selected_prior_identities": 9,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 368,
+    "cumulative_B9_dispositions": 377,
+    "remaining_prior_identity_rows": 348,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 0,
+    "proposed_shared_subrecords": 9,
+    "proposed_exclusions": 0,
+    "selected_ACTIVE": 8,
+    "selected_ACTIVE_PARTIAL": 1,
+    "TDRG_prior_rows_with_B9_dispositions": 53,
+    "TDRG_remaining_definition_rows": 0,
+    "TDRG_remaining_claim_rows": 0,
+    "TDRG_remaining_lifecycle_rows": 12,
+    "TDRG_remaining_export_rows": 2,
+    "TDRG_remaining_artifact_rows": 14
+  },
+  "records": [
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-INTERACTION-ONSET",
+      "home": 1370,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_DISTINCT_INTERACTION_DERIVATION_FRONTIER",
+      "scope": "**OPEN TDR-1 — Interaction onset derivation** [RID: TDRG-OPEN-INTERACTION-ONSET]",
+      "repair": "TDR-1, Layer O2→O4: derive defect band D_k and swap/star interaction from relational distinguishability, closure or finite-state consistency; bounded distinguishability remains HEUR, no variational/extremal derivation. Replace shared L1370 equivalence sign to OFN OPEN-OFN-2 with a dependency/related-frontier reference: OFN's broader O3→O4 question explicitly depends on TDR-1 and TDR-19, not identical claims. TDR-G's historical ofn-v0.12 pin remains; frozen OFN v0.13 records tdrg-v2.13 rule/covariance delivery, six-constraint recovery and RF-O08-04 census/interface vs event-selection distinction, not ontological selection. L201 OFN-side navigation only; no new rule, gauge, cross-branch bridge or repin.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-22"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; all historical NUM/HEUR evidence retains owner attribution. No engine replay, re-fit or original-run authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 81,
+        "decl_text": "**OPEN TDR-1 — Interaction onset derivation** [RID: TDRG-OPEN-INTERACTION-ONSET]",
+        "status_line": 83,
+        "status_text": "Status: ACTIVE | Layer: O2→O4  ",
+        "statement_ranges": [
+          [
+            81,
+            86
+          ],
+          [
+            425,
+            429
+          ],
+          [
+            443,
+            449
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              81,
+              86
+            ],
+            "text": "**OPEN TDR-1 — Interaction onset derivation** [RID: TDRG-OPEN-INTERACTION-ONSET]\n\nStatus: ACTIVE | Layer: O2→O4  \nQuestion: Derive the defect band $\\mathcal{D}_k$ and the swap/blow-up interaction law from relational distinguishability, closure, or finite-state consistency alone.  \nCurrent state: The bounded distinguishability principle (`[HEUR]`) motivates interaction; no variational or extremal derivation has been produced.  \nConnection: OPEN-OFN-2 (RTG-OFN-OPEN-DISC-INTERACTION) in `RTG_ONTOLOGICAL_FOUNDATIONS` v0.12 (`ofn-v0.12`)."
+          },
+          {
+            "range": [
+              425,
+              429
+            ],
+            "text": "**[SG-2]** Absolute phase is gauge. Only relational differences $\\Delta_{ij}$ are physical.  \nViolation: Assigning physical meaning to absolute $\\theta_i$ values.\n\n**[SG-3]** Total additive momentum $P = \\sum \\delta_i$ is not adopted as a physical observable. $P$ is not conserved across star births — a birth at centre token $x$ changes it by $-x \\pmod N$ (TDRG-ALG-BIRTH-SPECTRUM-INJECTION) — and it is invariant under the declared phase gauge (SG-2) and under relabelling (SG-14), so it is not a gauge quantity; the earlier labels \"gauge-like\" and \"gauge artifact\" gave a wrong reason.  \nViolation: Using $P$-conservation as a constraint on interaction rules; calling $P$ a gauge quantity."
+          },
+          {
+            "range": [
+              443,
+              449
+            ],
+            "text": "**[SG-8]** `bound_symmetric` is the canonical clean branch by convention and empirical certification, not by derivation from first principles. See OPEN TDR-19.  \nViolation: Claiming `bound_symmetric` is uniquely selected by the ontology.\n\n**[SG-9]** CLI provenance matters. Runs before the v13 CLI patch (which added `argparse`) may have silently ignored `--N`, `--k`, `--T`, `--batch`, `--max-nodes`. Pre-patch results are invalid for N-scaling claims.  \nViolation: Including pre-v13 data in N-scaling fits without labeling them as suspect.\n\n**[SG-10]** Cross-branch firewall (Programme-level SG-PROG-1 applies). No result from the continuous RTG programme (dyadic, triadic, Genesis) may be imported into TDR-G without a named bridge theorem tagged `[ALG]` or stronger. Sine coupling, continuous coordinates, $P_{\\rm floor}$, and fixed-motif $K_3/K_4$ structures are `[FAIL]` as TDR-G primitives. Conversely, TDR-G coefficients must not flow to the continuous $\\Phi_{2\\to3}$ bridge without an explicit asymptotic limit derivation.  "
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1370,
+        "id": "TDRG-OPEN-INTERACTION-ONSET",
+        "old_text": "policy/selection: TDR-19 TDRG-OPEN-MULTISTAR-AXIOM (select policy; derive bound_symmetric; needed by EXPORT-POLICY-PHASE) · TDR-1 TDRG-OPEN-INTERACTION-ONSET (derive 𝒟_k, swap, blow-up from distinguishability; only HEUR bounded-distinguishability motivation) ≡ OFN OPEN-OFN-2 · *TDRG:OPEN-POLICY-GEOMETRY (4 runs, compute-gated) · P2 antipodal-endpoint ruling requested by NUMGEN (NG_TO_TDRG_REPRODUCIBILITY_GAP v3) — blocks NUMGEN C7C M-4 realization search and future DISC campaigns",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct RID-keyed lifecycle subrecord inside shared line; no duplicate owner science."
+      },
+      "prior_candidates": [
+        [
+          201,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          1370,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 81,
+        "id": "TDRG-OPEN-INTERACTION-ONSET",
+        "status_line": 83,
+        "status": "Status: ACTIVE | Layer: O2→O4",
+        "atlas_literal_lines": [
+          201,
+          1370
+        ]
+      },
+      "reference_only_loci": [
+        {
+          "line": 201,
+          "text": "  ← RTG-OFN-OPEN-DISC-INTERACTION (2) select full TDR-G rule/policy (bound_symmetric = owner's clean branch, not unique) <TDRG-OPEN-INTERACTION-ONSET, TDRG-OPEN-MULTISTAR-AXIOM; next: owner covariance record incl. star token shifts, path ties, \"six constraints\"",
+          "role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-BIRTH-INVARIANT",
+      "home": 1371,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE — PARTIAL",
+      "action": "RETAIN_PARTIAL_CENSUS_AND_UNRESOLVED_RELATIONAL_INVARIANT",
+      "scope": "**OPEN TDR-6 — Birth invariant** [RID: TDRG-OPEN-BIRTH-INVARIANT]",
+      "repair": "TDR-6 remains ACTIVE/PARTIAL. Token census and spectrum predictable change given centre tokens and census, not closed on spectrum alone. Signed-class set is exactly invariant but purely relational status undecided; no token-origin physical/gauge selection. Total P is a FAIL candidate as a general birth invariant (change −sum centres mod N; not a gauge artifact). Retain owner squared-token sum FAIL with its stated one-centre increment, clarify representative convention before using as numerical identity: the +x² increment follows for squared centered magnitudes, not generally for raw least-nonnegative residues when centre inverts. No new definition or owner grade imposed. New-triangle holonomy structural; dynamical invariant status OPEN. Distinct from SPECCONS-STAR at same L1371; prior A-TDRG-09 post-first-birth gcd and signed-alphabet subgroup remain SESSION owner referrals, not closure or proof of relational status.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-09",
+        "A-TDRG-22"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; all historical NUM/HEUR evidence retains owner attribution. No engine replay, re-fit or original-run authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 90,
+        "decl_text": "**OPEN TDR-6 — Birth invariant** [RID: TDRG-OPEN-BIRTH-INVARIANT]",
+        "status_line": 92,
+        "status_text": "Status: ACTIVE — PARTIAL  ",
+        "statement_ranges": [
+          [
+            90,
+            100
+          ],
+          [
+            36,
+            36
+          ],
+          [
+            425,
+            429
+          ],
+          [
+            455,
+            456
+          ],
+          [
+            855,
+            861
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              90,
+              100
+            ],
+            "text": "**OPEN TDR-6 — Birth invariant** [RID: TDRG-OPEN-BIRTH-INVARIANT]\n\nStatus: ACTIVE — PARTIAL  \nQuestion: Identify a purely relational invariant preserved (or predictably changed) across star blow-up.\n\nActive sub-items:\n- Total additive momentum $P$: `[FAIL]` as a birth invariant — it changes by $-x$ at a birth with centre token $x$; it is invariant under the declared gauge, so not a gauge artifact (SG-3).\n- $\\sum \\delta_i^2$: `[FAIL]` — increases by $\\delta_A^2$.\n- Token census and pairwise difference multiset: **predictable-change law** `[ALG]` — TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-BIRTH-SPECTRUM-INJECTION (§6.13): exact, given the centre token(s) and the token census; the multiset alone does not determine its update (TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED). The sub-item is resolved in that form: the full pairwise-advance spectrum is not preserved at births, and $D_{t+1}$ is not a function of $D_t$ alone, so no closed update law computable from $D_t$ exists.\n- Signed-class set $\\mathcal I(X_t)=\\{[\\delta_i]_\\pm: i\\in V_t\\}$, $[x]_\\pm=\\{x,-x\\}$: **exactly invariant** `[ALG]` — TDRG-ALG-TOKEN-CENSUS-LAW (iii): preserved at every tick, births included, for all six policies; a token-state quantity, unchanged by the declared phase gauge and by relabelling (SG-14). Whether it meets the purely relational condition of this question is undecided, so it does not close TDR-6. Pointed out by the ChatGPT co-owner change-focused review (PR #250).\n- Holonomy closure of new triangles: structurally automatic; dynamical invariant status `[OPEN]`"
+          },
+          {
+            "range": [
+              36,
+              36
+            ],
+            "text": "`[ALG]` Genesis-layer kinematics: no free annihilation; the two-node retrigger threshold $|d|_c\\le2k$; advance-spectrum conservation for three nodes without births (TDRG-ALG-LEM-SPECCONS) and for $n$ nodes on ticks without births (TDRG-ALG-SPECCONS-N) (§6.5, §6.12, §6.13). `[ALG]` Token laws: each birth at centre token $x$ adds one token $-x$, the signed-class set is invariant, and the birth update of the spectrum is exact but not closed on the spectrum (§6.13; TDR-6 is PARTIAL)."
+          },
+          {
+            "range": [
+              425,
+              429
+            ],
+            "text": "**[SG-2]** Absolute phase is gauge. Only relational differences $\\Delta_{ij}$ are physical.  \nViolation: Assigning physical meaning to absolute $\\theta_i$ values.\n\n**[SG-3]** Total additive momentum $P = \\sum \\delta_i$ is not adopted as a physical observable. $P$ is not conserved across star births — a birth at centre token $x$ changes it by $-x \\pmod N$ (TDRG-ALG-BIRTH-SPECTRUM-INJECTION) — and it is invariant under the declared phase gauge (SG-2) and under relabelling (SG-14), so it is not a gauge quantity; the earlier labels \"gauge-like\" and \"gauge artifact\" gave a wrong reason.  \nViolation: Using $P$-conservation as a constraint on interaction rules; calling $P$ a gauge quantity."
+          },
+          {
+            "range": [
+              455,
+              456
+            ],
+            "text": "**[SG-12]** **Spectrum-conservation star firewall.** LEM-SPECCONS is certified for three-node, no-birth dynamics under canonical swap and $P_3$ events. Its $n$-node birth-free form is TDRG-ALG-SPECCONS-N; across a birth the update is exact but needs the centre token and the census (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED). Spectrum conservation across births, or a spectrum-level invariant of the full dynamics, is `[OPEN]` and must not be assumed.  \nViolation: Extrapolating advance-spectrum conservation across birth events without a separate certificate."
+          },
+          {
+            "range": [
+              855,
+              861
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-TOKEN-CENSUS-LAW] **Signed token alphabet and census law.** Let $A_0$ be the set of initial tokens, $S_0=A_0\\cup(-A_0)$, and $c_t(y)$ the number of nodes with token $y$ at tick $t$. Under TDRG-ALG-EVENT-INVENTORY: (i) $\\delta_i(t)\\in S_0$ for every node and tick, so at most $|S_0|\\le2|A_0|$ distinct tokens ever occur; (ii) a tick whose births have centre snapshot tokens $x_1,\\dots,x_m$ changes the census by $c_{t+1}(y)-c_t(y)=\\#\\{a: y\\equiv-x_a\\}$, so $c_t$ is coordinatewise non-decreasing and $\\sum_y c_t(y)=M_t$; (iii) the set of signed classes present, $\\mathcal I(X_t)=\\{[\\delta_i]_\\pm\\}$ with $[x]_\\pm=\\{x,-x\\}$, is invariant at every tick, births included: $\\mathcal I(X_t)=\\{[a]_\\pm: a\\in A_0\\}$. *Proof.* (a) and (b) leave the multiset of tokens unchanged; in (c) the centre's $x$ becomes $-x$ and the newborn adds $x$, a net gain of one $-x$; distinct centres compose; (i) follows by induction because $S_0=-S_0$. (iii): by (ii) no token count decreases, so no class disappears, and a birth adds only $-x$, whose class $[x]_\\pm$ is already present at the centre. ∎ The object is the global multiset, not node identity: the centre's own token is not conserved. Item (iii) was pointed out by the ChatGPT co-owner change-focused review (PR #250).\n\n`[ALG]` [RID: TDRG-ALG-BIRTH-SPECTRUM-INJECTION] **Birth update of the advance spectrum.** Let $C_t$ be the token multiset before the tick and $D(C)$ the multiset of $|y-y'|_c$ over unordered pairs of $C$. With births at centre snapshot tokens $x_1,\\dots,x_m$: $C_{t+1}=C_t\\uplus\\{-x_1,\\dots,-x_m\\}$ and $$D(C_{t+1})=D(C_t)\\uplus\\{|x_a+y|_c: 1\\le a\\le m,\\ y\\in C_t\\}\\uplus\\{|x_a-x_b|_c: a<b\\},$$ which adds $mM_t+\\binom m2$ entries; the token sum changes by $-\\sum_a x_a \\pmod N$. *Proof:* census law (ii) and $|{-x_a}-y|_c=|x_a+y|_c$. ∎ This is an identity of unlabelled multisets, not a list of edges at the newborn: the centre's own differences change ($|x-y|_c\\to|x+y|_c$) and the identity holds only after the centre's and the newborn's contributions are combined. Applying the one-birth form $m$ times against the pre-tick multiset would miss the newborn–newborn pairs.\n\n`[ALG]` [RID: TDRG-ALG-SPECCONS-N] **$n$-node birth-free conservation.** On any tick without a star event, for any number of nodes, the token multiset and hence $\\{|d_{ij}|_c\\}_{i<j}$ are exactly conserved. *Proof:* only events (a) and (b) occur. ∎ This proves the $n$-node generalization that LEM-SPECCONS recorded as conjectured (§6.12); for three nodes it is LEM-SPECCONS.\n\n`[ALG]` [RID: TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED] **The spectrum alone does not determine its birth update.** At $N=24$, $C=(1,3,4,5)$ and $C'=(2,4,5,6)$ have $D(C)=D(C')=\\{1,1,2,2,3,4\\}$; a birth at the centre with token $1$, respectively $2$, adds $\\{2,4,5,6\\}$, respectively $\\{4,6,7,8\\}$. Both are realised on the pinned engine with one geometry ($k=1$, post-advance $\\theta=(0,11,12,13)$, a $K_{1,3}$ at centre 0; fixture F2 of TDRG-NUM-TOKEN-LAW-CHECK). So $D_{t+1}$ is not a function of $D_t$: the update needs the centre token(s) and the census. $C'=C+1$ is a common token shift: $D$ is shift-invariant and the star map is not (imported Finding A, §7). Counterexample from the ChatGPT co-owner review (`records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §7.2)."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1371,
+        "id": "TDRG-OPEN-BIRTH-INVARIANT",
+        "old_text": "invariants: TDR-6 TDRG-OPEN-BIRTH-INVARIANT ACTIVE — PARTIAL (a purely relational invariant preserved or predictably changed across star blow-up): total P FAIL as a birth invariant (ΔP≡−x at a birth with centre token x; P is invariant under the declared gauge, so not a gauge artifact; SG-3); Σδ² FAIL (+δ_A²); new-triangle holonomy structural (dynamical status OPEN); token census and pairwise-difference multiset resolved as a predictable-change law (TDRG-ALG-TOKEN-CENSUS-LAW, TDRG-ALG-BIRTH-SPECTRUM-INJECTION): the spectrum is not preserved at births and no update law computable from D_t alone exists (TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED); signed-class set I(X_t) exactly invariant (TDRG-ALG-TOKEN-CENSUS-LAW (iii)), its purely relational status undecided, so TDR-6 is not closed by it · TDRG-OPEN-SPECCONS-STAR ACTIVE: a spectrum-level quantity preserved across births, or updated by a law closed on the spectrum, and which centre tokens fire (a dynamical question); cited by OFN OPEN-OFN-SECTOR (SPECCONS-STAR only)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct RID-keyed lifecycle subrecord inside shared line; no duplicate owner science."
+      },
+      "prior_candidates": [
+        [
+          1371,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 90,
+        "id": "TDRG-OPEN-BIRTH-INVARIANT",
+        "status_line": 92,
+        "status": "Status: ACTIVE — PARTIAL",
+        "atlas_literal_lines": [
+          1371
+        ]
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-MULTISTAR-AXIOM",
+      "home": 1370,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_POLICY_SELECTION_NOT_MODEL_ADOPTION",
+      "scope": "**OPEN TDR-19 — Multistar axiom derivation** [RID: TDRG-OPEN-MULTISTAR-AXIOM]",
+      "repair": "TDR-19 seeks physical principle and derivation of bound_symmetric; both OPEN. Canonical choice convention and empirical certification, not unique ontology. Three physically characterized branches distinct from the six declared policies and conditional dynamic equivalence of bookkeeping variants. Keep largest_center equal-degree ID noncovariance and tested all_centers scope, no G-alternative adoption. OFN OPEN-OFN-2 depends on TDR-1 and TDR-19; preserve ofn-v0.12 producer pin, frozen OFN v0.13 receiving state only as navigation. EXPORT-POLICY-PHASE dependency remains, export identity reserved. P2 was ruled and A-TDRG-20 receiving correction already staged: do not restore obsolete ruling request, release M4 or launch policy-geometry experiments.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-08",
+        "A-TDRG-22"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; all historical NUM/HEUR evidence retains owner attribution. No engine replay, re-fit or original-run authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 104,
+        "decl_text": "**OPEN TDR-19 — Multistar axiom derivation** [RID: TDRG-OPEN-MULTISTAR-AXIOM]",
+        "status_line": 106,
+        "status_text": "Status: ACTIVE  ",
+        "statement_ranges": [
+          [
+            104,
+            114
+          ],
+          [
+            437,
+            449
+          ],
+          [
+            579,
+            590
+          ],
+          [
+            461,
+            462
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              104,
+              114
+            ],
+            "text": "**OPEN TDR-19 — Multistar axiom derivation** [RID: TDRG-OPEN-MULTISTAR-AXIOM]\n\nStatus: ACTIVE  \nQuestion: What principle selects the canonical multistar resolution policy?\n\nActive sub-items:\n- Physical selection principle (minimal information / closure preservation / relational extremum): `[OPEN]`\n- Derivation of `bound_symmetric` as canonical: `[OPEN]`\n\nCurrent state: Three policies are characterized and physically distinct (`[NUM]`). No first-principles derivation selects among them. See §6.3.  \nConnection: OPEN-OFN-2 (RTG-OFN-OPEN-DISC-INTERACTION) in `RTG_ONTOLOGICAL_FOUNDATIONS` v0.12 (`ofn-v0.12`)."
+          },
+          {
+            "range": [
+              437,
+              449
+            ],
+            "text": "**[SG-6]** All numerical claims are finite-horizon unless explicitly stated. No infinite-$N$ or infinite-$T$ claim is made from finite runs.  \nViolation: Asserting thermodynamic crystallization as fact rather than `[HEUR strong]`.\n\n**[SG-7]** Policy choice is physically real. `bound_symmetric`, `largest_center`, and `all_centers` define distinct physical universes, not implementation variants. Results from one policy do not transfer to another.  \nViolation: Treating policy as a numerical parameter to be optimized.\n\n**[SG-8]** `bound_symmetric` is the canonical clean branch by convention and empirical certification, not by derivation from first principles. See OPEN TDR-19.  \nViolation: Claiming `bound_symmetric` is uniquely selected by the ontology.\n\n**[SG-9]** CLI provenance matters. Runs before the v13 CLI patch (which added `argparse`) may have silently ignored `--N`, `--k`, `--T`, `--batch`, `--max-nodes`. Pre-patch results are invalid for N-scaling claims.  \nViolation: Including pre-v13 data in N-scaling fits without labeling them as suspect.\n\n**[SG-10]** Cross-branch firewall (Programme-level SG-PROG-1 applies). No result from the continuous RTG programme (dyadic, triadic, Genesis) may be imported into TDR-G without a named bridge theorem tagged `[ALG]` or stronger. Sine coupling, continuous coordinates, $P_{\\rm floor}$, and fixed-motif $K_3/K_4$ structures are `[FAIL]` as TDR-G primitives. Conversely, TDR-G coefficients must not flow to the continuous $\\Phi_{2\\to3}$ bridge without an explicit asymptotic limit derivation.  "
+          },
+          {
+            "range": [
+              579,
+              590
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-MULTISTAR] **Multistar** (two or more valid centres, any shape): a component with several equally valid blow-up centres. Policy fork required (table below): `trap` and the `bound_*` policies leave it inert; `largest_center` fires one centre (TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK); `all_centers` fires every centre, each against the snapshot.\n\n| Policy | Multistar treatment | Path tie ($S=0$, $2E\\equiv0$) | Character |\n|---|---|---|---|\n| `trap` | ambiguous (no birth) | ambiguous | strict unresolved |\n| `bound_multistar` | inert bound state | ambiguous | semantic crystallization |\n| `bound_path_tie` | inert bound state | inert | clean crystallization |\n| `bound_symmetric` | inert bound state | inert | canonical clean crystallization |\n| `largest_center` | one center fires | as configured | continuous inflation |\n| `all_centers` | all centers fire | as configured | avalanche inflation |\n\n`[ALG]` **Dynamic equivalence.** On state evolution, `trap`, `bound_multistar`, and `bound_path_tie` are dynamically equivalent whenever multistars/path-ties generate no births and no momentum transfer. They may differ in bookkeeping, ambiguity counters, and run-status semantics."
+          },
+          {
+            "range": [
+              461,
+              462
+            ],
+            "text": "**[SG-14]** **Relabelling covariance.** On the canonical branch `bound_symmetric` — and on any other policy branch only once its covariance is separately established — the TDR-G step must commute with $G_{\\rm cov}=\\mathrm{Sym}(V)\\times\\mathbb{Z}_N^{\\rm phase}$: every permutation of node labels (path-listing reversal included) together with the global phase shift $\\theta_i\\mapsto\\theta_i+c$ (SG-2). Equality of the two sides is understood **modulo a relabelling of freshly born nodes**: a newborn node has no prior label, so the outputs are compared after a one-to-one matching of the newborn nodes (as a multiset of $(\\theta,\\delta)$), as the checks of §6.12 do. Tie conditions are declared on $G_{\\rm cov}$-invariant data only; a rule that consults node IDs, listing order or creation order is an implementation presentation, not a law (Appendix B). **Not in $G_{\\rm cov}$:** (i) the common token shift $\\delta_i\\mapsto\\delta_i+c$ — it commutes with swaps, path successor shifts and ties and is broken by star blow-up unless $2c\\equiv0$ (imported OFN statement, §7); it is a symmetry of the birth-free sector only, not a gauge; (ii) the mirror $(\\theta,\\delta)\\mapsto(-\\theta,-\\delta)$ — the step is not mirror-equivariant at $P_3$ events (TDRG-ALG-MIRROR-NOT-STEP-SYMMETRY, §6.12). **Branch scope and evidence:** for `bound_symmetric` the finite checks of §6.12 (TDRG-NUM-ORIENT-EQUIVARIANCE-N24) support SG-14 on their tested scope; they are not a theorem for all $N$ or all policies. `trap`, `bound_multistar` and `bound_path_tie` differ from `bound_symmetric` only in bookkeeping on ties and multistars (§6.3, dynamic equivalence). In `largest_center` the choice between equal-degree multistar centres is by node ID (TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK, §6.6), so that branch does not satisfy SG-14 — a recorded non-covariance of a non-canonical branch, to be resolved with TDR-19. `all_centers` is equivariant modulo the relabelling of newborn nodes on the tested fixture (§6.6).  \nViolation: an event rule or tie-break that depends on node labels; reading the common token shift or the mirror as a gauge; citing SG-14 for a policy branch whose covariance has not been established."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1370,
+        "id": "TDRG-OPEN-MULTISTAR-AXIOM",
+        "old_text": "policy/selection: TDR-19 TDRG-OPEN-MULTISTAR-AXIOM (select policy; derive bound_symmetric; needed by EXPORT-POLICY-PHASE) · TDR-1 TDRG-OPEN-INTERACTION-ONSET (derive 𝒟_k, swap, blow-up from distinguishability; only HEUR bounded-distinguishability motivation) ≡ OFN OPEN-OFN-2 · *TDRG:OPEN-POLICY-GEOMETRY (4 runs, compute-gated) · P2 antipodal-endpoint ruling requested by NUMGEN (NG_TO_TDRG_REPRODUCIBILITY_GAP v3) — blocks NUMGEN C7C M-4 realization search and future DISC campaigns",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct RID-keyed lifecycle subrecord inside shared line; no duplicate owner science."
+      },
+      "prior_candidates": [
+        [
+          201,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          1370,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 104,
+        "id": "TDRG-OPEN-MULTISTAR-AXIOM",
+        "status_line": 106,
+        "status": "Status: ACTIVE",
+        "atlas_literal_lines": [
+          201,
+          1370
+        ]
+      },
+      "reference_only_loci": [
+        {
+          "line": 201,
+          "text": "  ← RTG-OFN-OPEN-DISC-INTERACTION (2) select full TDR-G rule/policy (bound_symmetric = owner's clean branch, not unique) <TDRG-OPEN-INTERACTION-ONSET, TDRG-OPEN-MULTISTAR-AXIOM; next: owner covariance record incl. star token shifts, path ties, \"six constraints\"",
+          "role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-FIXED-N-ASYMP",
+      "home": 1372,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_FIXED_N_INFINITE_TIME_QUESTION",
+      "scope": "**OPEN TDR-22a — Fixed-N asymptotics** [RID: TDRG-OPEN-FIXED-N-ASYMP]",
+      "repair": "TDR-22a asks indefinite accretion versus termination at fixed N,k. N=120,k=8 observed rN_late=0.0201 and 0.0202 at T=5000,10000; ratio 0.894 at T=10000 supports near-steady accretion over that horizon only. Not a proof of infinite-time survival or positive all-state rate. Distinguish finite N from finite total state space when births increase M; capped termination not a recurrent total map. Keep policy, initial ensemble, denominators, actual vs requested steps and cap/horizon semantics. Diagnostic TDR-22c is related but separate RID, not duplicate. L1320 is NUM evidence navigation, not a lifecycle home.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-03",
+        "A-TDRG-12",
+        "A-TDRG-16"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; all historical NUM/HEUR evidence retains owner attribution. No engine replay, re-fit or original-run authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 118,
+        "decl_text": "**OPEN TDR-22a — Fixed-N asymptotics** [RID: TDRG-OPEN-FIXED-N-ASYMP]",
+        "status_line": 120,
+        "status_text": "Status: ACTIVE  ",
+        "statement_ranges": [
+          [
+            118,
+            122
+          ],
+          [
+            437,
+            438
+          ],
+          [
+            679,
+            681
+          ],
+          [
+            763,
+            770
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              118,
+              122
+            ],
+            "text": "**OPEN TDR-22a — Fixed-N asymptotics** [RID: TDRG-OPEN-FIXED-N-ASYMP]\n\nStatus: ACTIVE  \nQuestion: For fixed $N, k$, does slow accretion continue indefinitely or terminate?  \nCurrent state: $N=120, k=8$ shows $rN_{\\rm late} \\approx 0.02$ through $T=10000$ with $rN_{\\rm late}/rN_T \\to 0.894$, consistent with approach to steady accretion rather than terminal cooling."
+          },
+          {
+            "range": [
+              437,
+              438
+            ],
+            "text": "**[SG-6]** All numerical claims are finite-horizon unless explicitly stated. No infinite-$N$ or infinite-$T$ claim is made from finite runs.  \nViolation: Asserting thermodynamic crystallization as fact rather than `[HEUR strong]`."
+          },
+          {
+            "range": [
+              679,
+              681
+            ],
+            "text": "`[NUM]` **Long-horizon** ($N=120, k=8$): system does not freeze through $T=10000$. Exact late-rate values: $rN_{\\rm late} = 0.0201$ at $T=5000$ and $0.0202$ at $T=10000$ — stabilizing rather than continuing to fall. $rN_{\\rm late}/rN_T$ progression: $0.473, 0.600, 0.801, 0.894$ at $T=1000, 2000, 5000, 10000$. The ratio approaching $\\sim 0.89$ is the signature of near-steady slow accretion, not terminal cooling (evidence for OPEN TDR-22c).\n\n`[NUM]` **N=240 long-horizon band.** At $N=240$, $T=5000$: $rN_{\\rm late}(k=12) \\approx rN_{\\rm late}(k=16) \\approx 0.0075$. Late accretion is more strongly controlled by $N$ than by $k/N$ within the $k/N \\in [0.05, 0.0667]$ band."
+          },
+          {
+            "range": [
+              763,
+              770
+            ],
+            "text": "- `bf` :: fraction of runs with at least one birth\n- `mf` :: mean final node count\n- `q50, q90, q99` :: final-node quantiles\n- `rN_T` :: $\\sum \\text{births} / (\\text{batch} \\cdot T)$\n- `rN_s` :: $\\sum \\text{births} / \\sum \\text{steps}$\n- `rN_late` :: mean second-half birth rate\n- `birth_steps` :: birth-step fraction\n- `b/step` :: conditional births per birth step"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1372,
+        "id": "TDRG-OPEN-FIXED-N-ASYMP",
+        "old_text": "asymptotics: TDR-22a TDRG-OPEN-FIXED-N-ASYMP · TDR-22b TDRG-OPEN-CRYSTALLIZATION · TDR-22c TDRG-OPEN-STEADY-STATE · TDR-23 TDRG-OPEN-NSCALING (α stable beyond N=1440? α range-dependent, see bulk-fits) · TDR-23a TDRG-OPEN-N480-NONMONO (rN_late(480)=0.0054>rN_late(360)=0.0044; N=720 gives 0.0028) · TDR-24 TDRG-OPEN-BIRTH-LOWER-BOUND (rN_late(N)>0 ∀ finite N?)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct RID-keyed lifecycle subrecord inside shared line; no duplicate owner science."
+      },
+      "prior_candidates": [
+        [
+          1372,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 118,
+        "id": "TDRG-OPEN-FIXED-N-ASYMP",
+        "status_line": 120,
+        "status": "Status: ACTIVE",
+        "atlas_literal_lines": [
+          1372
+        ]
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-CRYSTALLIZATION",
+      "home": 1372,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_THERMODYNAMIC_LIMIT_AND_GRADE_QUESTION",
+      "scope": "**OPEN TDR-22b — Thermodynamic crystallization** [RID: TDRG-OPEN-CRYSTALLIZATION]",
+      "repair": "TDR-22b asks N→∞ late birth-rate limit with declared k/N, separate from fixed-N time asymptotics. Owner full-range bulk-conditioned fit exponent −0.869, N120–1440, R²=.973; high-N −0.730, N480–1440. Neither is an asymptotic theorem; bulk-conditioned B_bulk/step not automatically identical to aggregate rN_late. Preserve HEUR in §1/§2 vs HEUR strong in administrative line L273/SG-6 L438 as existing owner grade referral A-TDRG-16; no Atlas regrade. Historical v18, declared clean branch and finite horizons only. Distinguish sequence of integer (N,k) and order of N,T limits, require measure/conditioning. L1364 AZ context pin tdrg-v2.12.15 retained; no imported numerical growth law or continuous bridge.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-15",
+        "A-TDRG-16",
+        "A-TDRG-22"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; all historical NUM/HEUR evidence retains owner attribution. No engine replay, re-fit or original-run authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 126,
+        "decl_text": "**OPEN TDR-22b — Thermodynamic crystallization** [RID: TDRG-OPEN-CRYSTALLIZATION]",
+        "status_line": 128,
+        "status_text": "Status: ACTIVE  ",
+        "statement_ranges": [
+          [
+            126,
+            130
+          ],
+          [
+            42,
+            42
+          ],
+          [
+            273,
+            273
+          ],
+          [
+            437,
+            449
+          ],
+          [
+            685,
+            687
+          ],
+          [
+            709,
+            724
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              126,
+              130
+            ],
+            "text": "**OPEN TDR-22b — Thermodynamic crystallization** [RID: TDRG-OPEN-CRYSTALLIZATION]\n\nStatus: ACTIVE  \nQuestion: Does $\\lim_{N\\to\\infty} rN_{\\rm late}(N, k/N) = 0$?  \nCurrent state: `[NUM]` full-range fit $B_{\\rm bulk}/\\text{step} \\sim N^{-0.869}$ (v17/v6, $N=120$–$1440$, $R^2=0.973$; window-dependent — $N^{-0.730}$ on $480$–$1440$, §1); the $N\\to\\infty$ limit is `[HEUR]`. Analytic derivation still open."
+          },
+          {
+            "range": [
+              42,
+              42
+            ],
+            "text": "`[NUM]` `[scope: full-range fit, N=120–1440]` `[conv: v18 path orientation]` On the canonical branch `bound_symmetric` at $k/N=1/15$, $T=5000$, $B_{\\rm bulk}/\\text{step}\\sim N^{-0.869}$; the exponent is window-dependent ($N^{-0.730}$ on $480$–$1440$) and not a structural constant (§6.8, TDR-23). `[HEUR]` Thermodynamic crystallization, $B_{\\rm bulk}/\\text{step}\\to0$ as $N\\to\\infty$, is an extrapolation (TDR-22b)."
+          },
+          {
+            "range": [
+              273,
+              273
+            ],
+            "text": "- **`[ADMIN]` Note:** the \"thermodynamic crystallization\" `[HEUR strong]` claim (§2 TDR-22b, status summary) is a separate, pre-existing $B_{\\rm bulk}/\\text{step}\\to0$ extrapolation and is *not* affected by this rank analysis; the rank-1 finding concerns the scaling-layer observable geometry, not the crystallization limit. The two are independent and neither is upgraded here."
+          },
+          {
+            "range": [
+              437,
+              449
+            ],
+            "text": "**[SG-6]** All numerical claims are finite-horizon unless explicitly stated. No infinite-$N$ or infinite-$T$ claim is made from finite runs.  \nViolation: Asserting thermodynamic crystallization as fact rather than `[HEUR strong]`.\n\n**[SG-7]** Policy choice is physically real. `bound_symmetric`, `largest_center`, and `all_centers` define distinct physical universes, not implementation variants. Results from one policy do not transfer to another.  \nViolation: Treating policy as a numerical parameter to be optimized.\n\n**[SG-8]** `bound_symmetric` is the canonical clean branch by convention and empirical certification, not by derivation from first principles. See OPEN TDR-19.  \nViolation: Claiming `bound_symmetric` is uniquely selected by the ontology.\n\n**[SG-9]** CLI provenance matters. Runs before the v13 CLI patch (which added `argparse`) may have silently ignored `--N`, `--k`, `--T`, `--batch`, `--max-nodes`. Pre-patch results are invalid for N-scaling claims.  \nViolation: Including pre-v13 data in N-scaling fits without labeling them as suspect.\n\n**[SG-10]** Cross-branch firewall (Programme-level SG-PROG-1 applies). No result from the continuous RTG programme (dyadic, triadic, Genesis) may be imported into TDR-G without a named bridge theorem tagged `[ALG]` or stronger. Sine coupling, continuous coordinates, $P_{\\rm floor}$, and fixed-motif $K_3/K_4$ structures are `[FAIL]` as TDR-G primitives. Conversely, TDR-G coefficients must not flow to the continuous $\\Phi_{2\\to3}$ bridge without an explicit asymptotic limit derivation.  "
+          },
+          {
+            "range": [
+              685,
+              687
+            ],
+            "text": "### §6.8 N-Scaling Results `[NUM strong]` {#sec-6-8-nscaling}\n\n> **[Local guard SG-6 applies]** All claims are finite-horizon (canonical scan currently N = 120–1440, T=5000, with high-N asymptotic claims separately guarded; the v18-orientation scope of §6.6 applies)."
+          },
+          {
+            "range": [
+              709,
+              724
+            ],
+            "text": "`[NUM]` `[scope: full-range fits; composite exponents are window-dependent — §1, §2 TDR-24A/B]` **Bulk-conditioned N-scaling** (v4 motif analysis, $k/N=1/15$, $T=5000$, $t \\geq 4001$, $M \\leq 500$):\n\n| Observable | Fit (v17/v6 canonical) | $R^2$ |\n|---|---|---:|\n| $C_{\\rm birth}^{\\rm bulk}$ | $9.514 \\cdot N^{-1.593}$ | 0.993 |\n| $C_{\\rm component}^{\\rm bulk}$ | $0.7366 \\cdot N^{-0.757}$ | 0.939 |\n| $\\chi^{\\rm bulk}$ | composite ratio — not a power law; $\\texttt{cs}/\\text{row}\\sim N^{-0.73}$ | 0.86 |\n| $B_{\\rm bulk}/\\text{step}$ | $1.041 \\cdot N^{-0.869}$ | 0.973 |\n| $O_{\\rm bulk}/\\text{step}$ | $0.1094 \\cdot N^{+0.723}$ | 0.972 |\n| $M_{\\rm bulk}$ | $419.5 \\cdot N^{-0.295}$ | 0.881 |\n| $O_{\\rm slot}^{\\rm bulk}/\\text{step}$ | $53.69 \\cdot N^{+0.709}$ | 0.976 |\n| $\\psi_{\\rm slot}^{\\rm bulk}$ | $0.00204 \\cdot N^{+0.014}$ | 0.015 |\n\n(Supersedes the v4 6-point fit, $N=120$–$1080$. The v17/v6 scan spans $N=120$–$1440$. The low $R^2$ on $\\psi_{\\rm slot}^{\\rm bulk}$ reflects that it is nearly N-flat — there is little variance for the power law to explain, which is the point: $\\psi$ is intensive.)\n\n`[NUM]` [scope: full-range fits] $0.869 \\approx 1.593 - 0.723$ reflects the exact factorization $B/\\text{step}=O/\\text{step}\\cdot C_{\\rm birth}$ (§6.4) read on fitted exponents; it does not confirm a power-law form, and the composite exponents drift with the fit window. `[COR]` The former companion check $1.593\\approx0.757+0.836$ used the $\\chi$ exponent $+0.836$ superseded in v2.12.1 (§2 TDR-24B) and is withdrawn; no replacement sum is promoted."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1372,
+        "id": "TDRG-OPEN-CRYSTALLIZATION",
+        "old_text": "asymptotics: TDR-22a TDRG-OPEN-FIXED-N-ASYMP · TDR-22b TDRG-OPEN-CRYSTALLIZATION · TDR-22c TDRG-OPEN-STEADY-STATE · TDR-23 TDRG-OPEN-NSCALING (α stable beyond N=1440? α range-dependent, see bulk-fits) · TDR-23a TDRG-OPEN-N480-NONMONO (rN_late(480)=0.0054>rN_late(360)=0.0044; N=720 gives 0.0028) · TDR-24 TDRG-OPEN-BIRTH-LOWER-BOUND (rN_late(N)>0 ∀ finite N?)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct RID-keyed lifecycle subrecord inside shared line; no duplicate owner science."
+      },
+      "prior_candidates": [
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1372,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 126,
+        "id": "TDRG-OPEN-CRYSTALLIZATION",
+        "status_line": 128,
+        "status": "Status: ACTIVE",
+        "atlas_literal_lines": [
+          1364,
+          1372
+        ]
+      },
+      "reference_only_loci": [
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-STEADY-STATE",
+      "home": 1372,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_DISTINCT_FINITE_TIME_DIAGNOSTIC",
+      "scope": "**OPEN TDR-22c — Steady-state vs. cooling at fixed N** [RID: TDRG-OPEN-STEADY-STATE]",
+      "repair": "TDR-22c ACTIVE, diagnostic refinement of TDR-22a: ratio rN_late/rN_T→1 versus 0 at fixed N is the question, not a proved exhaustive alternative for arbitrary dynamics. Reported N120,k8 sequence .473,.600,.801,.894 for T1000,2000,5000,10000; finite observations consistent with near-steady accretion only. Keep rN_T requested-horizon normalization, rN_s actual steps and second-half rN_late distinct, require positive denominator and cap/termination rules. Ratio evidence does not establish stationary measure, positive rate in every IC, infinite-time limit, or the thermodynamic limit. L1320 NUM evidence and TDR-22a dependency separate.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-12",
+        "A-TDRG-16"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; all historical NUM/HEUR evidence retains owner attribution. No engine replay, re-fit or original-run authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 134,
+        "decl_text": "**OPEN TDR-22c — Steady-state vs. cooling at fixed N** [RID: TDRG-OPEN-STEADY-STATE]",
+        "status_line": 136,
+        "status_text": "Status: ACTIVE | Diagnostic refinement of TDR-22a  ",
+        "statement_ranges": [
+          [
+            134,
+            138
+          ],
+          [
+            118,
+            122
+          ],
+          [
+            437,
+            438
+          ],
+          [
+            679,
+            679
+          ],
+          [
+            766,
+            770
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              134,
+              138
+            ],
+            "text": "**OPEN TDR-22c — Steady-state vs. cooling at fixed N** [RID: TDRG-OPEN-STEADY-STATE]\n\nStatus: ACTIVE | Diagnostic refinement of TDR-22a  \nQuestion: Does $rN_{\\rm late}/rN_T \\to 1$ (steady accretion) or $\\to 0$ (terminal cooling) at fixed $N$?  \nCurrent state: At $N=120, k=8$: ratio $= 0.473, 0.600, 0.801, 0.894$ at $T = 1000, 2000, 5000, 10000$. Consistent with approach to steady accretion."
+          },
+          {
+            "range": [
+              118,
+              122
+            ],
+            "text": "**OPEN TDR-22a — Fixed-N asymptotics** [RID: TDRG-OPEN-FIXED-N-ASYMP]\n\nStatus: ACTIVE  \nQuestion: For fixed $N, k$, does slow accretion continue indefinitely or terminate?  \nCurrent state: $N=120, k=8$ shows $rN_{\\rm late} \\approx 0.02$ through $T=10000$ with $rN_{\\rm late}/rN_T \\to 0.894$, consistent with approach to steady accretion rather than terminal cooling."
+          },
+          {
+            "range": [
+              437,
+              438
+            ],
+            "text": "**[SG-6]** All numerical claims are finite-horizon unless explicitly stated. No infinite-$N$ or infinite-$T$ claim is made from finite runs.  \nViolation: Asserting thermodynamic crystallization as fact rather than `[HEUR strong]`."
+          },
+          {
+            "range": [
+              679,
+              679
+            ],
+            "text": "`[NUM]` **Long-horizon** ($N=120, k=8$): system does not freeze through $T=10000$. Exact late-rate values: $rN_{\\rm late} = 0.0201$ at $T=5000$ and $0.0202$ at $T=10000$ — stabilizing rather than continuing to fall. $rN_{\\rm late}/rN_T$ progression: $0.473, 0.600, 0.801, 0.894$ at $T=1000, 2000, 5000, 10000$. The ratio approaching $\\sim 0.89$ is the signature of near-steady slow accretion, not terminal cooling (evidence for OPEN TDR-22c)."
+          },
+          {
+            "range": [
+              766,
+              770
+            ],
+            "text": "- `rN_T` :: $\\sum \\text{births} / (\\text{batch} \\cdot T)$\n- `rN_s` :: $\\sum \\text{births} / \\sum \\text{steps}$\n- `rN_late` :: mean second-half birth rate\n- `birth_steps` :: birth-step fraction\n- `b/step` :: conditional births per birth step"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1372,
+        "id": "TDRG-OPEN-STEADY-STATE",
+        "old_text": "asymptotics: TDR-22a TDRG-OPEN-FIXED-N-ASYMP · TDR-22b TDRG-OPEN-CRYSTALLIZATION · TDR-22c TDRG-OPEN-STEADY-STATE · TDR-23 TDRG-OPEN-NSCALING (α stable beyond N=1440? α range-dependent, see bulk-fits) · TDR-23a TDRG-OPEN-N480-NONMONO (rN_late(480)=0.0054>rN_late(360)=0.0044; N=720 gives 0.0028) · TDR-24 TDRG-OPEN-BIRTH-LOWER-BOUND (rN_late(N)>0 ∀ finite N?)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct RID-keyed lifecycle subrecord inside shared line; no duplicate owner science."
+      },
+      "prior_candidates": [
+        [
+          1372,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 134,
+        "id": "TDRG-OPEN-STEADY-STATE",
+        "status_line": 136,
+        "status": "Status: ACTIVE | Diagnostic refinement of TDR-22a",
+        "atlas_literal_lines": [
+          1372
+        ]
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-NSCALING",
+      "home": 1372,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_RANGE_TAGS_AND_OPEN_N_EXTENSION",
+      "scope": "**OPEN TDR-23 — N-scaling exponent** [RID: TDRG-OPEN-NSCALING]",
+      "repair": "TDR-23 asks extension beyond N1440 and stability/regime of exponent. Full-range v17/v6 120–1440 α=.869, R²=.973; high-N 480–1440 α≈.730; aggregate α≈1 tail-inflated and superseded. Do not mix aggregate late rates with bulk-conditioned fit. Preserve t≥4001 vs second-half late window, same rows/weights for slope identities, final_M run-level filter vs ambiguous M≤500 wording, near-ratio 718/722 not exact k/N=1/15, historical batch and orientation pins. Old χ=.836 check withdrawn; no new fit or structural exponent, no claim of extension data or launch. L1321/1322 evidence navigation; AZ L1364 remains actual historical context only.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-12",
+        "A-TDRG-15",
+        "A-TDRG-16",
+        "A-TDRG-22",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; all historical NUM/HEUR evidence retains owner attribution. No engine replay, re-fit or original-run authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 142,
+        "decl_text": "**OPEN TDR-23 — N-scaling exponent** [RID: TDRG-OPEN-NSCALING]",
+        "status_line": 144,
+        "status_text": "Status: ACTIVE  ",
+        "statement_ranges": [
+          [
+            142,
+            146
+          ],
+          [
+            42,
+            42
+          ],
+          [
+            437,
+            449
+          ],
+          [
+            685,
+            724
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              142,
+              146
+            ],
+            "text": "**OPEN TDR-23 — N-scaling exponent** [RID: TDRG-OPEN-NSCALING]\n\nStatus: ACTIVE  \nQuestion: Confirm $B_{\\rm bulk}/\\text{step} \\sim N^{-\\alpha}$ for $N > 1440$; identify whether $\\alpha \\approx 0.869$ is stable or changes regime.  \nCurrent state: `[NUM]` full-range fit ($N=120$–$1440$): $\\alpha = 0.869$, $R^2=0.973$; window-dependent ($\\alpha\\approx0.730$ on $480$–$1440$, §1). Aggregate $\\alpha \\approx 1$ is tail-inflated and superseded. Stable across the extension from $N=1080$ to $N=1440$."
+          },
+          {
+            "range": [
+              42,
+              42
+            ],
+            "text": "`[NUM]` `[scope: full-range fit, N=120–1440]` `[conv: v18 path orientation]` On the canonical branch `bound_symmetric` at $k/N=1/15$, $T=5000$, $B_{\\rm bulk}/\\text{step}\\sim N^{-0.869}$; the exponent is window-dependent ($N^{-0.730}$ on $480$–$1440$) and not a structural constant (§6.8, TDR-23). `[HEUR]` Thermodynamic crystallization, $B_{\\rm bulk}/\\text{step}\\to0$ as $N\\to\\infty$, is an extrapolation (TDR-22b)."
+          },
+          {
+            "range": [
+              437,
+              449
+            ],
+            "text": "**[SG-6]** All numerical claims are finite-horizon unless explicitly stated. No infinite-$N$ or infinite-$T$ claim is made from finite runs.  \nViolation: Asserting thermodynamic crystallization as fact rather than `[HEUR strong]`.\n\n**[SG-7]** Policy choice is physically real. `bound_symmetric`, `largest_center`, and `all_centers` define distinct physical universes, not implementation variants. Results from one policy do not transfer to another.  \nViolation: Treating policy as a numerical parameter to be optimized.\n\n**[SG-8]** `bound_symmetric` is the canonical clean branch by convention and empirical certification, not by derivation from first principles. See OPEN TDR-19.  \nViolation: Claiming `bound_symmetric` is uniquely selected by the ontology.\n\n**[SG-9]** CLI provenance matters. Runs before the v13 CLI patch (which added `argparse`) may have silently ignored `--N`, `--k`, `--T`, `--batch`, `--max-nodes`. Pre-patch results are invalid for N-scaling claims.  \nViolation: Including pre-v13 data in N-scaling fits without labeling them as suspect.\n\n**[SG-10]** Cross-branch firewall (Programme-level SG-PROG-1 applies). No result from the continuous RTG programme (dyadic, triadic, Genesis) may be imported into TDR-G without a named bridge theorem tagged `[ALG]` or stronger. Sine coupling, continuous coordinates, $P_{\\rm floor}$, and fixed-motif $K_3/K_4$ structures are `[FAIL]` as TDR-G primitives. Conversely, TDR-G coefficients must not flow to the continuous $\\Phi_{2\\to3}$ bridge without an explicit asymptotic limit derivation.  "
+          },
+          {
+            "range": [
+              685,
+              724
+            ],
+            "text": "### §6.8 N-Scaling Results `[NUM strong]` {#sec-6-8-nscaling}\n\n> **[Local guard SG-6 applies]** All claims are finite-horizon (canonical scan currently N = 120–1440, T=5000, with high-N asymptotic claims separately guarded; the v18-orientation scope of §6.6 applies).\n\n`[NUM strong]` **Full N-scaling table** (fixed $k/N = 0.0667$, $T=5000$):\n\n| $N$ | $k$ | bulk $mf$ | $rN_{\\rm late}$ | $p_{>100}$ | $p_{>500}$ | batch | notes |\n|---:|---:|---:|---:|---:|---:|---:|---|\n| 120 | 8 | 117 | 0.0201 | 0.440 | 0.040 | 50 | tail-inflated raw mf=129.5 |\n| 180 | 12 | — | 0.0078 | 0.133 | 0.000 | 30 | |\n| 240 | 16 | 76 | 0.0076 | 0.160 | 0.000 | 50 | |\n| 360 | 24 | — | 0.0044 | 0.000 | 0.000 | 30 | |\n| 480 | 32 | 59 | 0.0054 | 0.060 | 0.000 | 100 | non-monotone; see TDR-23a |\n| 718 | 48 | — | 0.0023 | 0.000 | 0.000 | 20 | arithmetic control |\n| 720 | 48 | 61 | 0.0105 | 0.035 | 0.005 | 200 | pooled; tail from 1 run (r43) |\n| 722 | 48 | — | 0.0038 | 0.050 | 0.000 | 20 | arithmetic control |\n| 960 | 64 | 55 | 0.0028 | 0.010 | 0.000 | 100 | |\n| 1080 | 72 | 53 | 0.0023 | 0.000 | 0.000 | 20 | factor-rich control |\n| 840 | 56 | 54 | 0.0025 | 0.000 | 0.000 | 100 | factor-rich 7-divisible control ($2^3\\cdot3\\cdot5\\cdot7$) |\n| 1200 | 80 | 54 | 0.0024 | 0.000 | 0.000 | 50 | asymptotic extension |\n| 1440 | 96 | 55 | 0.0019 | 0.000 | 0.000 | 50 | asymptotic extension |\n\n`[NUM strong]` **Tail suppression with rare locking failure.** High-growth tails are strongly suppressed with increasing $N$. The pooled $N=720$ campaign (batch=200) shows $p_{>100}=0.035$ and $p_{>500}=0.005$ driven by one locking-failure run (r43). The correct reading is bulk suppression plus rare locking-failure events; $N=720$ does not have zero tail probability. Legacy batch-20 controls at N=718 and N=722 showed no >500 tails but were weakly constrained (binomial CI upper 0.168). The v17 batch-100 campaign supersedes this: N=722 has one matching locking-failure tail (1/100), while N=718 remains clean (0/100). N=722 is therefore no longer a clean arithmetic control; it is a stochastic-neighborhood tail witness. N=718 and N=840 remain the clean controls.\n\n`[NUM]` `[scope: full-range fits; composite exponents are window-dependent — §1, §2 TDR-24A/B]` **Bulk-conditioned N-scaling** (v4 motif analysis, $k/N=1/15$, $T=5000$, $t \\geq 4001$, $M \\leq 500$):\n\n| Observable | Fit (v17/v6 canonical) | $R^2$ |\n|---|---|---:|\n| $C_{\\rm birth}^{\\rm bulk}$ | $9.514 \\cdot N^{-1.593}$ | 0.993 |\n| $C_{\\rm component}^{\\rm bulk}$ | $0.7366 \\cdot N^{-0.757}$ | 0.939 |\n| $\\chi^{\\rm bulk}$ | composite ratio — not a power law; $\\texttt{cs}/\\text{row}\\sim N^{-0.73}$ | 0.86 |\n| $B_{\\rm bulk}/\\text{step}$ | $1.041 \\cdot N^{-0.869}$ | 0.973 |\n| $O_{\\rm bulk}/\\text{step}$ | $0.1094 \\cdot N^{+0.723}$ | 0.972 |\n| $M_{\\rm bulk}$ | $419.5 \\cdot N^{-0.295}$ | 0.881 |\n| $O_{\\rm slot}^{\\rm bulk}/\\text{step}$ | $53.69 \\cdot N^{+0.709}$ | 0.976 |\n| $\\psi_{\\rm slot}^{\\rm bulk}$ | $0.00204 \\cdot N^{+0.014}$ | 0.015 |\n\n(Supersedes the v4 6-point fit, $N=120$–$1080$. The v17/v6 scan spans $N=120$–$1440$. The low $R^2$ on $\\psi_{\\rm slot}^{\\rm bulk}$ reflects that it is nearly N-flat — there is little variance for the power law to explain, which is the point: $\\psi$ is intensive.)\n\n`[NUM]` [scope: full-range fits] $0.869 \\approx 1.593 - 0.723$ reflects the exact factorization $B/\\text{step}=O/\\text{step}\\cdot C_{\\rm birth}$ (§6.4) read on fitted exponents; it does not confirm a power-law form, and the composite exponents drift with the fit window. `[COR]` The former companion check $1.593\\approx0.757+0.836$ used the $\\chi$ exponent $+0.836$ superseded in v2.12.1 (§2 TDR-24B) and is withdrawn; no replacement sum is promoted."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1372,
+        "id": "TDRG-OPEN-NSCALING",
+        "old_text": "asymptotics: TDR-22a TDRG-OPEN-FIXED-N-ASYMP · TDR-22b TDRG-OPEN-CRYSTALLIZATION · TDR-22c TDRG-OPEN-STEADY-STATE · TDR-23 TDRG-OPEN-NSCALING (α stable beyond N=1440? α range-dependent, see bulk-fits) · TDR-23a TDRG-OPEN-N480-NONMONO (rN_late(480)=0.0054>rN_late(360)=0.0044; N=720 gives 0.0028) · TDR-24 TDRG-OPEN-BIRTH-LOWER-BOUND (rN_late(N)>0 ∀ finite N?)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct RID-keyed lifecycle subrecord inside shared line; no duplicate owner science."
+      },
+      "prior_candidates": [
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1372,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 142,
+        "id": "TDRG-OPEN-NSCALING",
+        "status_line": 144,
+        "status": "Status: ACTIVE",
+        "atlas_literal_lines": [
+          1364,
+          1372
+        ]
+      },
+      "reference_only_loci": [
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-N480-NONMONO",
+      "home": 1372,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_LOCAL_ANOMALY_AND_FLAG_RATE_PROVENANCE",
+      "scope": "**OPEN TDR-23a — N=480 non-monotonicity** [RID: TDRG-OPEN-N480-NONMONO]",
+      "repair": "TDR-23a asks N480 late rate .0054>N360 .0044 at T5000, source-reported reproducible N480 batch100; N360 table batch30. Local nonmonotonicity not universal resonance or plateau/floor refutation. Frozen §2 L154 and Atlas L1372 also say N720 .0028, whereas §6.8 L699 / Atlas L1321 list pooled N720 batch200 .0105 (tail r43), and L701 assigns .0028 to N960 batch100. These may refer to different run pools or an old/incorrect locator; exact identity of §2's N720 .0028 UNVERIFIED. Retain all exact locators, refer owner/G5 to identify campaign, filter, statistic, horizon and source before any numerical replacement; do not silently relabel N720 as N960 or equate bulk and pooled values. Existing N720/722 rare-tail scope, no rerun. Possible resonance/topological fluctuation remains hypothesis.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-15",
+        "A-TDRG-19",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; all historical NUM/HEUR evidence retains owner attribution. No engine replay, re-fit or original-run authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 150,
+        "decl_text": "**OPEN TDR-23a — N=480 non-monotonicity** [RID: TDRG-OPEN-N480-NONMONO]",
+        "status_line": 152,
+        "status_text": "Status: ACTIVE  ",
+        "statement_ranges": [
+          [
+            150,
+            154
+          ],
+          [
+            685,
+            707
+          ],
+          [
+            766,
+            770
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              150,
+              154
+            ],
+            "text": "**OPEN TDR-23a — N=480 non-monotonicity** [RID: TDRG-OPEN-N480-NONMONO]\n\nStatus: ACTIVE  \nQuestion: Why does $rN_{\\rm late}(480) = 0.0054 > rN_{\\rm late}(360) = 0.0044$ at $T=5000$?  \nCurrent state: Reproducible at batch=100. $N=720$ gives $rN_{\\rm late} = 0.0028$, weakening plateau/floor hypothesis. Possible finite-$N$ resonance or topological fluctuation."
+          },
+          {
+            "range": [
+              685,
+              707
+            ],
+            "text": "### §6.8 N-Scaling Results `[NUM strong]` {#sec-6-8-nscaling}\n\n> **[Local guard SG-6 applies]** All claims are finite-horizon (canonical scan currently N = 120–1440, T=5000, with high-N asymptotic claims separately guarded; the v18-orientation scope of §6.6 applies).\n\n`[NUM strong]` **Full N-scaling table** (fixed $k/N = 0.0667$, $T=5000$):\n\n| $N$ | $k$ | bulk $mf$ | $rN_{\\rm late}$ | $p_{>100}$ | $p_{>500}$ | batch | notes |\n|---:|---:|---:|---:|---:|---:|---:|---|\n| 120 | 8 | 117 | 0.0201 | 0.440 | 0.040 | 50 | tail-inflated raw mf=129.5 |\n| 180 | 12 | — | 0.0078 | 0.133 | 0.000 | 30 | |\n| 240 | 16 | 76 | 0.0076 | 0.160 | 0.000 | 50 | |\n| 360 | 24 | — | 0.0044 | 0.000 | 0.000 | 30 | |\n| 480 | 32 | 59 | 0.0054 | 0.060 | 0.000 | 100 | non-monotone; see TDR-23a |\n| 718 | 48 | — | 0.0023 | 0.000 | 0.000 | 20 | arithmetic control |\n| 720 | 48 | 61 | 0.0105 | 0.035 | 0.005 | 200 | pooled; tail from 1 run (r43) |\n| 722 | 48 | — | 0.0038 | 0.050 | 0.000 | 20 | arithmetic control |\n| 960 | 64 | 55 | 0.0028 | 0.010 | 0.000 | 100 | |\n| 1080 | 72 | 53 | 0.0023 | 0.000 | 0.000 | 20 | factor-rich control |\n| 840 | 56 | 54 | 0.0025 | 0.000 | 0.000 | 100 | factor-rich 7-divisible control ($2^3\\cdot3\\cdot5\\cdot7$) |\n| 1200 | 80 | 54 | 0.0024 | 0.000 | 0.000 | 50 | asymptotic extension |\n| 1440 | 96 | 55 | 0.0019 | 0.000 | 0.000 | 50 | asymptotic extension |\n\n`[NUM strong]` **Tail suppression with rare locking failure.** High-growth tails are strongly suppressed with increasing $N$. The pooled $N=720$ campaign (batch=200) shows $p_{>100}=0.035$ and $p_{>500}=0.005$ driven by one locking-failure run (r43). The correct reading is bulk suppression plus rare locking-failure events; $N=720$ does not have zero tail probability. Legacy batch-20 controls at N=718 and N=722 showed no >500 tails but were weakly constrained (binomial CI upper 0.168). The v17 batch-100 campaign supersedes this: N=722 has one matching locking-failure tail (1/100), while N=718 remains clean (0/100). N=722 is therefore no longer a clean arithmetic control; it is a stochastic-neighborhood tail witness. N=718 and N=840 remain the clean controls."
+          },
+          {
+            "range": [
+              766,
+              770
+            ],
+            "text": "- `rN_T` :: $\\sum \\text{births} / (\\text{batch} \\cdot T)$\n- `rN_s` :: $\\sum \\text{births} / \\sum \\text{steps}$\n- `rN_late` :: mean second-half birth rate\n- `birth_steps` :: birth-step fraction\n- `b/step` :: conditional births per birth step"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1372,
+        "id": "TDRG-OPEN-N480-NONMONO",
+        "old_text": "asymptotics: TDR-22a TDRG-OPEN-FIXED-N-ASYMP · TDR-22b TDRG-OPEN-CRYSTALLIZATION · TDR-22c TDRG-OPEN-STEADY-STATE · TDR-23 TDRG-OPEN-NSCALING (α stable beyond N=1440? α range-dependent, see bulk-fits) · TDR-23a TDRG-OPEN-N480-NONMONO (rN_late(480)=0.0054>rN_late(360)=0.0044; N=720 gives 0.0028) · TDR-24 TDRG-OPEN-BIRTH-LOWER-BOUND (rN_late(N)>0 ∀ finite N?)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct RID-keyed lifecycle subrecord inside shared line; no duplicate owner science."
+      },
+      "prior_candidates": [
+        [
+          1372,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 150,
+        "id": "TDRG-OPEN-N480-NONMONO",
+        "status_line": 152,
+        "status": "Status: ACTIVE",
+        "atlas_literal_lines": [
+          1372
+        ]
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-BIRTH-LOWER-BOUND",
+      "home": 1372,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_CONDITIONED_LOWER_BOUND_NOT_UNIFORM_ALL_STATES",
+      "scope": "**OPEN TDR-24 — Graph-theoretic lower bound on finite-N birth rate** [RID: TDRG-OPEN-BIRTH-LOWER-BOUND]",
+      "repair": "TDR-24 asks a positive finite-N late birth-rate lower bound and thermodynamic-only crystallization. Existing A-TDRG-16 witness: all phases equal and all tokens equal ⇒ free common advance preserves all zero phase differences, outside antipodal band for even N, 0≤k<N/6; graph empty, no births. Uniform positive birth rate over all ICs impossible. This does not settle a positive rate for an actual conditioned ensemble/locked measure: specify N,k, policy, sampling measure, conditioning, actual vs requested denominator, cap and T/N limiting protocol. At k=0 or other birth-free sectors do not assume growth. Keep TDR-24 as ACTIVE; D/F mechanism closures and analytic residuals, A→B→C and TDR-T gates distinct. No owner decision, new theorem/RID or claim of empirical refutation.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-12",
+        "A-TDRG-13",
+        "A-TDRG-14",
+        "A-TDRG-16",
+        "A-TDRG-23"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; all historical NUM/HEUR evidence retains owner attribution. No engine replay, re-fit or original-run authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 158,
+        "decl_text": "**OPEN TDR-24 — Graph-theoretic lower bound on finite-N birth rate** [RID: TDRG-OPEN-BIRTH-LOWER-BOUND]",
+        "status_line": 160,
+        "status_text": "Status: ACTIVE  ",
+        "statement_ranges": [
+          [
+            158,
+            161
+          ],
+          [
+            165,
+            176
+          ],
+          [
+            437,
+            449
+          ],
+          [
+            766,
+            770
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              158,
+              161
+            ],
+            "text": "**OPEN TDR-24 — Graph-theoretic lower bound on finite-N birth rate** [RID: TDRG-OPEN-BIRTH-LOWER-BOUND]\n\nStatus: ACTIVE  \nQuestion: Can one derive $rN_{\\rm late}(N) > 0$ for all finite $N$ from defect-graph combinatorics, establishing crystallization as a thermodynamic-limit phenomenon only?"
+          },
+          {
+            "range": [
+              165,
+              176
+            ],
+            "text": "### TDR-24 Dependency Chain\n\n$$\\boxed{\\text{TDR-24D (closed)} \\;\\to\\; \\text{TDR-24F (closed)} \\;\\to\\; \\text{TDR-24A} \\;\\to\\; \\text{TDR-24B} \\;\\to\\; \\text{TDR-24C} \\;\\to\\; \\text{TDR-T}}$$\n\nTDR-24D and TDR-24F are closed at the mechanism level. TDR-24A current residual: the clean-star supply cap has been decomposed into an N-independent shedding-burst hazard and an N-dependent clean-exposure conditional. The remaining analytic target is to derive $P(\\text{clean exposure}\\,|\\,\\text{other-channel burst})\\sim N^{-0.6}$ from debris-recapture competition against the multistar absorption zone in the stationary locked measure.\n\n| OPEN | Closure criterion |\n|---|---|\n| TDR-24D | $\\epsilon_{\\rm slot}$ machine-small and $\\psi_{\\rm slot}^{\\rm bulk}$ approximately N-independent across the N-scan |\n| TDR-24A | Derived or certified scaling law for $C_{\\rm component}^{\\rm bulk}$ from multistar embedding statistics |\n| TDR-24B | Derived or certified scaling law for the clean-star-count collapse $\\texttt{clean\\_star\\_components}/\\text{row}\\sim N^{-0.73}$ (the $\\chi$ denominator; the composite $\\chi$ exponent is not a power law — v2.12.1) |\n| TDR-24C | Combine A/B/D to show $C_{\\rm birth}(N)\\to0$ or identify the obstruction |"
+          },
+          {
+            "range": [
+              437,
+              449
+            ],
+            "text": "**[SG-6]** All numerical claims are finite-horizon unless explicitly stated. No infinite-$N$ or infinite-$T$ claim is made from finite runs.  \nViolation: Asserting thermodynamic crystallization as fact rather than `[HEUR strong]`.\n\n**[SG-7]** Policy choice is physically real. `bound_symmetric`, `largest_center`, and `all_centers` define distinct physical universes, not implementation variants. Results from one policy do not transfer to another.  \nViolation: Treating policy as a numerical parameter to be optimized.\n\n**[SG-8]** `bound_symmetric` is the canonical clean branch by convention and empirical certification, not by derivation from first principles. See OPEN TDR-19.  \nViolation: Claiming `bound_symmetric` is uniquely selected by the ontology.\n\n**[SG-9]** CLI provenance matters. Runs before the v13 CLI patch (which added `argparse`) may have silently ignored `--N`, `--k`, `--T`, `--batch`, `--max-nodes`. Pre-patch results are invalid for N-scaling claims.  \nViolation: Including pre-v13 data in N-scaling fits without labeling them as suspect.\n\n**[SG-10]** Cross-branch firewall (Programme-level SG-PROG-1 applies). No result from the continuous RTG programme (dyadic, triadic, Genesis) may be imported into TDR-G without a named bridge theorem tagged `[ALG]` or stronger. Sine coupling, continuous coordinates, $P_{\\rm floor}$, and fixed-motif $K_3/K_4$ structures are `[FAIL]` as TDR-G primitives. Conversely, TDR-G coefficients must not flow to the continuous $\\Phi_{2\\to3}$ bridge without an explicit asymptotic limit derivation.  "
+          },
+          {
+            "range": [
+              766,
+              770
+            ],
+            "text": "- `rN_T` :: $\\sum \\text{births} / (\\text{batch} \\cdot T)$\n- `rN_s` :: $\\sum \\text{births} / \\sum \\text{steps}$\n- `rN_late` :: mean second-half birth rate\n- `birth_steps` :: birth-step fraction\n- `b/step` :: conditional births per birth step"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1372,
+        "id": "TDRG-OPEN-BIRTH-LOWER-BOUND",
+        "old_text": "asymptotics: TDR-22a TDRG-OPEN-FIXED-N-ASYMP · TDR-22b TDRG-OPEN-CRYSTALLIZATION · TDR-22c TDRG-OPEN-STEADY-STATE · TDR-23 TDRG-OPEN-NSCALING (α stable beyond N=1440? α range-dependent, see bulk-fits) · TDR-23a TDRG-OPEN-N480-NONMONO (rN_late(480)=0.0054>rN_late(360)=0.0044; N=720 gives 0.0028) · TDR-24 TDRG-OPEN-BIRTH-LOWER-BOUND (rN_late(N)>0 ∀ finite N?)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct RID-keyed lifecycle subrecord inside shared line; no duplicate owner science."
+      },
+      "prior_candidates": [
+        [
+          1372,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 158,
+        "id": "TDRG-OPEN-BIRTH-LOWER-BOUND",
+        "status_line": 160,
+        "status": "Status: ACTIVE",
+        "atlas_literal_lines": [
+          1372
+        ]
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_TDRG_ids": [
+    {
+      "id": "TDRG-OPEN-STRUCT-SLOT-PROJECTION",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-TOPO-FILTER",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-CHI-SCALING",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-THERMO-SUPPRESS",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-FINITESIZE-AUDIT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-TAIL-LAW",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-LOCKING-FAIL",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-PARITY",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-MEMORY",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-REGEN",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-NKSCAN",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-SPECCONS-STAR",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-EXPORT-POLICY-PHASE",
+      "kind": "EXPORT_CONTRACT_ID"
+    },
+    {
+      "id": "TDRG-EXPORT-DISCRETE-TRIAD",
+      "kind": "EXPORT_CONTRACT_ID"
+    },
+    {
+      "id": "TDRG-ART-GENESIS-MC",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-GENESIS-MC-V18",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V6",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V4",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V17-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V16-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-KINEMATIC-CERTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SPECCONS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-N24K1",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-SUITE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SESSION-SCRIPTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-V2-12-14",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-COVARIANCE-CHECKS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-TOKEN-LAW-CHECKS",
+      "kind": "ARTIFACT_ID"
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 201,
+      "old_text": "  ← RTG-OFN-OPEN-DISC-INTERACTION (2) select full TDR-G rule/policy (bound_symmetric = owner's clean branch, not unique) <TDRG-OPEN-INTERACTION-ONSET, TDRG-OPEN-MULTISTAR-AXIOM; next: owner covariance record incl. star token shifts, path ties, \"six constraints\"",
+      "action": "OFN_DEPENDENCY_NAVIGATION_NOT_EQUIVALENCE"
+    },
+    {
+      "line": 1370,
+      "old_text": "policy/selection: TDR-19 TDRG-OPEN-MULTISTAR-AXIOM (select policy; derive bound_symmetric; needed by EXPORT-POLICY-PHASE) · TDR-1 TDRG-OPEN-INTERACTION-ONSET (derive 𝒟_k, swap, blow-up from distinguishability; only HEUR bounded-distinguishability motivation) ≡ OFN OPEN-OFN-2 · *TDRG:OPEN-POLICY-GEOMETRY (4 runs, compute-gated) · P2 antipodal-endpoint ruling requested by NUMGEN (NG_TO_TDRG_REPRODUCIBILITY_GAP v3) — blocks NUMGEN C7C M-4 realization search and future DISC campaigns",
+      "action": "TWO_DISTINCT_KEYED_SUBRECORDS_AND_PRIOR_A_TDRG_20_UPDATE_RETAINED"
+    },
+    {
+      "line": 1371,
+      "old_text": "invariants: TDR-6 TDRG-OPEN-BIRTH-INVARIANT ACTIVE — PARTIAL (a purely relational invariant preserved or predictably changed across star blow-up): total P FAIL as a birth invariant (ΔP≡−x at a birth with centre token x; P is invariant under the declared gauge, so not a gauge artifact; SG-3); Σδ² FAIL (+δ_A²); new-triangle holonomy structural (dynamical status OPEN); token census and pairwise-difference multiset resolved as a predictable-change law (TDRG-ALG-TOKEN-CENSUS-LAW, TDRG-ALG-BIRTH-SPECTRUM-INJECTION): the spectrum is not preserved at births and no update law computable from D_t alone exists (TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED); signed-class set I(X_t) exactly invariant (TDRG-ALG-TOKEN-CENSUS-LAW (iii)), its purely relational status undecided, so TDR-6 is not closed by it · TDRG-OPEN-SPECCONS-STAR ACTIVE: a spectrum-level quantity preserved across births, or updated by a law closed on the spectrum, and which centre tokens fire (a dynamical question); cited by OFN OPEN-OFN-SECTOR (SPECCONS-STAR only)",
+      "action": "KEEP_TDR6_AND_SPECCONS_STAR_DISTINCT; LATTER_RESERVED"
+    },
+    {
+      "line": 1372,
+      "old_text": "asymptotics: TDR-22a TDRG-OPEN-FIXED-N-ASYMP · TDR-22b TDRG-OPEN-CRYSTALLIZATION · TDR-22c TDRG-OPEN-STEADY-STATE · TDR-23 TDRG-OPEN-NSCALING (α stable beyond N=1440? α range-dependent, see bulk-fits) · TDR-23a TDRG-OPEN-N480-NONMONO (rN_late(480)=0.0054>rN_late(360)=0.0044; N=720 gives 0.0028) · TDR-24 TDRG-OPEN-BIRTH-LOWER-BOUND (rN_late(N)>0 ∀ finite N?)",
+      "action": "SIX_DISTINCT_ASYMPTOTIC_SUBRECORDS; N720_PROVENANCE_UNVERIFIED"
+    },
+    {
+      "line": 1320,
+      "old_text": "*TDRG:long-horizon NUM | N=120,k=8: no freeze through T=10000; rN_late=0.0201 (T=5000), 0.0202 (T=10000); rN_late/rN_T=0.473, 0.600, 0.801, 0.894 at T=1000, 2000, 5000, 10000 (steady accretion); N=240,T=5000: rN_late(k=12)≈rN_late(k=16)≈0.0075; defect density ρ≈0.12≈2k/N at k/N=0.0667 @TDRG",
+      "action": "FINITE_TIME_NUM_REFERENCE_ONLY"
+    },
+    {
+      "line": 1321,
+      "old_text": "*TDRG:N-scaling-table NUM strong | k/N=1/15, T=5000; (N,k,bulk mf,rN_late,p>100,p>500,batch): (120,8,117,0.0201,0.440,0.040,50) (180,12,—,0.0078,0.133,0,30) (240,16,76,0.0076,0.160,0,50) (360,24,—,0.0044,0,0,30) (480,32,59,0.0054,0.060,0,100) (718,48,—,0.0023,0,0,20) (720,48,61,0.0105,0.035,0.005,200 pooled, tail r43) (722,48,—,0.0038,0.050,0,20) (840,56,54,0.0025,0,0,100) (960,64,55,0.0028,0.010,0,100) (1080,72,53,0.0023,0,0,20) (1200,80,54,0.0024,0,0,50) (1440,96,55,0.0019,0,0,50) @TDRG",
+      "action": "KEEP_POOLED_RATE_AND_LEGACY_TABLE_SCOPE; NO_REPLACEMENT"
+    },
+    {
+      "line": 1322,
+      "old_text": "*TDRG:bulk-fits NUM (fits; one grade) / HEUR (exponent reading beyond the scan) | range-tagged by the owner (§1, §5, §6.8). FULL range N=120–1440, t≥4001, M≤500, k/N=1/15, T=5000, bound_symmetric: C_birth 9.514N^{−1.593} (R² 0.993); C_component 0.7366N^{−0.757} (0.939); χ composite (cs/row ~N^{−0.73}); B_bulk/step 1.041N^{−0.869} (0.973) [headline α=0.869 = full-range composite, window-dependent]; O_bulk/step 0.1094N^{+0.723} (0.972); M_bulk 419.5N^{−0.295} (0.881); O_slot/step 53.69N^{+0.709} (0.976); ψ_slot 0.00204N^{+0.014} (0.015, intensive); consistency 0.709+0.014=0.723, 0.869≈1.593−0.723. HIGH-N window 480–1440 (owner §2 OPEN-POLICY-GEOMETRY Exp-0 line): C_component N^{−0.936}, χ N^{+0.697}, C_birth N^{−1.633} (R² 0.976), O/step N^{+0.903}, B/step N^{−0.730}. The former §1 check \"1.593≈0.757+0.836\" (superseded χ exponent) is withdrawn as [COR] in v2.12.14 | >AZ-B (quotes 0.869) @TDRG§1,§5",
+      "action": "RETAIN_RANGE_TAGGED_FITS_AND_A_TDRG_15_REFERRAL"
+    },
+    {
+      "line": 1364,
+      "old_text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+      "action": "KEEP_AZ_HISTORICAL_CONTEXT_PIN"
+    }
+  ],
+  "rate_provenance_discrepancy": {
+    "status": "OPEN_OWNER_G5_PROVENANCE_UNVERIFIED",
+    "id": "TDRG-OPEN-N480-NONMONO",
+    "source": [
+      {
+        "line": 154,
+        "text": "Current state: Reproducible at batch=100. $N=720$ gives $rN_{\\rm late} = 0.0028$, weakening plateau/floor hypothesis. Possible finite-$N$ resonance or topological fluctuation."
+      },
+      {
+        "line": 699,
+        "text": "| 720 | 48 | 61 | 0.0105 | 0.035 | 0.005 | 200 | pooled; tail from 1 run (r43) |"
+      },
+      {
+        "line": 701,
+        "text": "| 960 | 64 | 55 | 0.0028 | 0.010 | 0.000 | 100 | |"
+      }
+    ],
+    "atlas": [
+      {
+        "line": 1321,
+        "text": "*TDRG:N-scaling-table NUM strong | k/N=1/15, T=5000; (N,k,bulk mf,rN_late,p>100,p>500,batch): (120,8,117,0.0201,0.440,0.040,50) (180,12,—,0.0078,0.133,0,30) (240,16,76,0.0076,0.160,0,50) (360,24,—,0.0044,0,0,30) (480,32,59,0.0054,0.060,0,100) (718,48,—,0.0023,0,0,20) (720,48,61,0.0105,0.035,0.005,200 pooled, tail r43) (722,48,—,0.0038,0.050,0,20) (840,56,54,0.0025,0,0,100) (960,64,55,0.0028,0.010,0,100) (1080,72,53,0.0023,0,0,20) (1200,80,54,0.0024,0,0,50) (1440,96,55,0.0019,0,0,50) @TDRG"
+      },
+      {
+        "line": 1372,
+        "text": "asymptotics: TDR-22a TDRG-OPEN-FIXED-N-ASYMP · TDR-22b TDRG-OPEN-CRYSTALLIZATION · TDR-22c TDRG-OPEN-STEADY-STATE · TDR-23 TDRG-OPEN-NSCALING (α stable beyond N=1440? α range-dependent, see bulk-fits) · TDR-23a TDRG-OPEN-N480-NONMONO (rN_late(480)=0.0054>rN_late(360)=0.0044; N=720 gives 0.0028) · TDR-24 TDRG-OPEN-BIRTH-LOWER-BOUND (rN_late(N)>0 ∀ finite N?)"
+      }
+    ],
+    "decision": "Do not change values or assume same cohort; exact origin of §2 N720 0.0028 not established. Owner/G5 must bind run IDs, filters, statistic and time window. Not a new RID or refutation."
+  },
+  "static_guard": {
+    "status": "EXECUTED",
+    "scope": "Pure static integer membership, no engine",
+    "even_N_range": [
+      2,
+      120
+    ],
+    "condition": "0 <= k and 6*k < N",
+    "pairs": 630,
+    "zero_in_band": 0,
+    "limit": "Supports prior equal-phase witness only; no ensemble rate or trajectory campaign."
+  },
+  "assertions": [
+    "Six exact publication input blobs",
+    "Nine exact registered lifecycle declarations/statuses and existing shared Atlas locators",
+    "Exact remaining partition and inherited global counts",
+    "Eight ACTIVE, one ACTIVE/PARTIAL; three shared lines; unselected SPECCONS-STAR retained",
+    "Exact producer pins, shared-frontier equivalence correction and nonderivation guard",
+    "Thermodynamic grade discrepancy and fit-window/source guards",
+    "Exact N720/N960 rate-provenance discrepancy locators retained; no campaign identity inferred",
+    "Executed finite static band-membership guard for even 2≤N≤120, integer 0≤k<N/6; zero not in band",
+    "Exact consolidation entry anchors",
+    "Separate preceding query in this turn verified 81 unique TDR-G IDs and exact disjoint six-shard prior union of 44; exact 37-ID residual.",
+    "Separate preceding reads verified TDR-G tagged/frozen equality, D5, original audit, OFN historical/frozen dependency passages and absent output paths at parent."
+  ],
+  "limitations": [
+    "No new scientific identity, proof adoption, native engine/campaign replay, re-fit, historical certificate authentication, applied coverage or independent review. Static arithmetic guard only.",
+    "Prior 368 global count inherited from exact preceding package; exact TDR-G shard partition rechecked. Original 354 findings unchanged. N720 rate origin remains UNVERIFIED; owner referral only. Squared-token representative qualification is a draft scope clarification, not owner edit. Prior BIND3 missing originals and UVM/GEN discrepancies retained."
+  ]
+}
