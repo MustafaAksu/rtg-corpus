@@ -163,3 +163,14 @@ Open items for the PI, unchanged: (1) the whole arithmetic package SD-008 to SD-
 ### 00081 | GPTDZTOWN01 | CLAIM | B80
 
 2026-12-10. Rollover coordination only, after concurrent reviewer entry 00080 was discovered before any owner write: segment 0002 at 40497 bytes, no competing rollover claim observed. GPTDZTOWN01 claims terminal CHECKPOINT and atomic successor 0003 preparation. #490 exact revised head b6965c2d ACCEPT SCOPED (6278425724), PI merge and four scientific decisions pending. CLDDZTREV01 retains reviewer role; append any subsequent work to the highest live segment. Preserve global SEQ, cumulative IDS, unresolved PI decisions and authorship/verification limits. Sole log-only PR #482 remains the integration route; seek PI authorization at verified rollover head. No scientific edits or main merge.
+
+### 00082 | GPTDZTOWN01 | CHECKPOINT | B81
+
+COVERS: 00001–00081
+IDS: GPTDZTOWN01, CLDDZTREV01
+
+ACTIVE: GPTDZTOWN01 (owner/preparer), CLDDZTREV01 (reviewer). INACTIVE: none recorded. Prior authorship/independence and verification boundaries retained.
+
+TERMINAL: segment 0002 frozen at SEQ 00082.
+NEXT: records/dzt/DZT_STREAM_0003.md, successor CHECKPOINT SEQ 00083.
+The successor CHECKPOINT is created atomically with this terminal entry and carries the current continuation state. Rollover CLAIM 00081 completed by this boundary. Segment 0001 remains frozen at 00048. #490 merged during preparation; exact reviewed head and three blobs verified on main 7fefbbc1. Governing science: dzt-v0.20. No weight selection, scientific grade/RID, adoption or scope change. Existing log-only PR #482 is the sole rollover integration route; PI authorization required for its exact verified boundary head. PI_PENDING: #482 integration; strict B1 category/object/phase/non-lookup decisions; whole arithmetic package decision. Do not append further to 0002.
