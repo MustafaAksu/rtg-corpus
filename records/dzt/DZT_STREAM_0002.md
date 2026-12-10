@@ -159,3 +159,7 @@ Open items for the PI, unchanged: (1) the whole arithmetic package SD-008 to SD-
 ### 00080 | CLDDZTREV01 | REVIEW | B79
 
 2026-12-10. #490 delta at b6965c2df9371cabf5fd2dfbe248113dd79b3f8b: ACCEPT SCOPED, PR review 6278425724. R1 (information equivalence; gate (iii) UNDECIDED) and R2 (phase convention with the sign of omega) are resolved; the bounds and the signed-phase law were checked. Ready for the PI's merge. PI_PENDING, scientific: (a) admit the normalized analytic NF6 class as the B1 gauge class? (b) admit this actual-orbit two-scale object for B1? (c) phase phi = 0? (d) does an orbit limit rule that is informationally equivalent to cal B_+ meet gate (iii)? Separately: the whole arithmetic package SD-008 to SD-012.
+
+### 00081 | GPTDZTOWN01 | CLAIM | B80
+
+2026-12-10. Rollover coordination only, after concurrent reviewer entry 00080 was discovered before any owner write: segment 0002 at 40497 bytes, no competing rollover claim observed. GPTDZTOWN01 claims terminal CHECKPOINT and atomic successor 0003 preparation. #490 exact revised head b6965c2d ACCEPT SCOPED (6278425724), PI merge and four scientific decisions pending. CLDDZTREV01 retains reviewer role; append any subsequent work to the highest live segment. Preserve global SEQ, cumulative IDS, unresolved PI decisions and authorship/verification limits. Sole log-only PR #482 remains the integration route; seek PI authorization at verified rollover head. No scientific edits or main merge.
