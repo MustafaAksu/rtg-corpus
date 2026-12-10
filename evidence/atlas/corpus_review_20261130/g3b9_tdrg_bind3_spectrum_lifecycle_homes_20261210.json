@@ -1,0 +1,950 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.10d.3",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN06",
+  "claim": "00181",
+  "parent": "cfbf8073087396a5c0ab88659306234783d8af0e",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "TDRG": {
+      "tag": "tdrg-v2.13",
+      "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+      "commit": "4e6bac05c2559716af8dde8d6cefafb6447447dd",
+      "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+      "bytes": 157863,
+      "lines_LF": 1199,
+      "manifest_sha256": "98b4cba5ecb30f23f9dd97be27a7896191aa514ddefc402fd129ea673f0357f6",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    },
+    "OFN_frozen": {
+      "tag": "ofn-v0.13",
+      "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+      "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+      "lines": [
+        948,
+        953
+      ],
+      "role": "OPEN-OFN-SECTOR dependency, SPECCONS-STAR remains TDRG owner"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_discrete_historical.json",
+    "git_blob": "1562d515132d5d99a7d9a307f79dd338ed84bb86"
+  },
+  "D5": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+    "git_blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec"
+  },
+  "B7a": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_NONARTIFACT_GAPS_20261204.md",
+    "git_blob": "3d37a091c1577ab63f96739972150dbe758a1424",
+    "lines": [
+      71,
+      73,
+      82
+    ]
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_tdrg_local_routing_20261207.json",
+    "git_blob": "60173942dcbd3017240f15d98f4e54adbbddb83c"
+  },
+  "prior_audit": {
+    "path": "records/atlas/ATLAS_CORPUS_REVIEW_20261130.md",
+    "git_blob": "76d88a7ff987bd94018acecc03cef7434e7d1866"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_growth_tail_lifecycle_homes_20261210.json",
+    "git_blob": "fba367280781d9813b3ae090f704697e0bf10799"
+  },
+  "scope": {
+    "selected_prior_identities": 5,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 384,
+    "cumulative_B9_dispositions": 389,
+    "remaining_prior_identity_rows": 336,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 0,
+    "proposed_shared_subrecords": 5,
+    "proposed_exclusions": 0,
+    "selected_ACTIVE": 5,
+    "selected_missing_literal_aliases": 3,
+    "TDRG_prior_rows_with_B9_dispositions": 65,
+    "TDRG_remaining_definition_rows": 0,
+    "TDRG_remaining_claim_rows": 0,
+    "TDRG_remaining_lifecycle_rows": 0,
+    "TDRG_remaining_export_rows": 2,
+    "TDRG_remaining_artifact_rows": 14
+  },
+  "records": [
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-BIND3-PARITY",
+      "home": 1374,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_GENERAL_SPECTATOR_AVOIDANCE_OBLIGATION",
+      "scope": "**OPEN-BIND3-PARITY-GEN — General spectator-lattice avoidance** [RID: TDRG-OPEN-BIND3-PARITY]",
+      "repair": "ACTIVE, substantially resolved at N=24,k∈{1,2}, not general closure. Retain owner odd-d necessity at N24, finite even-survivor classification, k2 0/6912 odd survivors and populated deep/marginal even classes; historical v18 orientation numerical scope and original suite missing. The two-tick spectator increment v=2c−a−b and g=gcd(N,v) describe cosets. Avoidance requires both spectator relations and both tick parities at a genuine post-advance isolated AB edge satisfying realized retrigger overlap; even d is not sufficient. Prior A-TDRG-10 exact four-coset criterion (audit §10.2B) is SESSION and referral to owner; not adopted closure or proof of arbitrary BIND3 class proportions. Prior N30,k1 odd-d witness retained, with 4-snapshot relative recurrence rechecked under hypothetical isolated AB swaps; no all-N parity rule, no basin/occupancy inference. L1374 is shared keyed lifecycle, not another result node.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-04",
+        "A-TDRG-05",
+        "A-TDRG-10",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and exact located scope/negative/evidence declarations; historical numerical claims EV-SRC-REPORTED/EV-NOT-RERUN where applicable, no recovery or authentication. Prior SESSION checks remain separate.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 377,
+        "decl_text": "**OPEN-BIND3-PARITY-GEN — General spectator-lattice avoidance** [RID: TDRG-OPEN-BIND3-PARITY]",
+        "status_line": 379,
+        "status_text": "Status: ACTIVE | Substantially resolved at $N=24$, $k\\in\\{1,2\\}$  ",
+        "statement_ranges": [
+          [
+            377,
+            381
+          ],
+          [
+            801,
+            803
+          ],
+          [
+            823,
+            823
+          ],
+          [
+            953,
+            955
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              377,
+              381
+            ],
+            "text": "**OPEN-BIND3-PARITY-GEN — General spectator-lattice avoidance** [RID: TDRG-OPEN-BIND3-PARITY]\n\nStatus: ACTIVE | Substantially resolved at $N=24$, $k\\in\\{1,2\\}$  \nQuestion: Derive the general $(N,k,d)$ condition under which a third node's relative orbit-lattice avoids the defect arc of a bound dyad. Expected structure: lattice spacing and alignment versus arc width $(2k+1)$.  \nCurrent state: odd-$d$ impossibility `[ALG]` at $N=24$ (spacing-$\\{1,3\\}$ lattices cannot avoid a 3-or-5-point arc); even-$d$ survivor classes characterized (co-moving $\\delta_C=d/2$ frames + wide-sublattice cosets) `[NUM strong]`; $k=2$ falsification target executed and passed (zero odd survivors; deep even class populated). Remaining: full sufficiency characterization including both tick-parity offsets and the second-spectator constraint; generalization beyond $N=24$ (note $3\\nmid$-structure caveats)."
+          },
+          {
+            "range": [
+              801,
+              803
+            ],
+            "text": "### §6.12 Three-Node Universe and BIND3 Certification `[ALG]` — mixed content (exact lemma and enumerations; numerical suites) {#sec-6-12-threenode}\n\n> **[SG-11, SG-12, SG-13 apply.]** All results in this section are scoped to the three-node, no-birth universe under `bound_symmetric` with canonical v18 conventions (CONV-TICK, CONV-P3CYC) unless stated otherwise. The enumerations and suites were run with the v18 path orientation (label-dependent at $S=0\\wedge E\\equiv N/2$; replaced by TDRG-DEF-ORIENT): their numbers carry `[conv: v18 path orientation]` and are not rerun (`EV-NOT-RERUN`; census bound in the orientation-covariance block at the end of this section). LEM-SPECCONS is unaffected (ties act as identity)."
+          },
+          {
+            "range": [
+              823,
+              823
+            ],
+            "text": "`[NUM strong]` `[scope: $N=24$, $k\\in\\{1,2\\}$, exhaustive over retrigger ICs]` [RID: TDRG-NUM-BIND3-PARITY] **BIND3-PARITY** *(replaces BIND3-KNIFE, which is `[FAIL]` `[REPLACED]` — see Appendix B)*. Pure-bound survival is controlled by **even/odd parity of the relative advance $d$, not by marginality** of the two-node retrigger band. At $k=2$: odd classes $d=\\pm1,\\pm3$ have **zero** survivors (0/6912); even classes $d=\\pm2$ (deep, 4.3%) and $d=\\pm4$ (marginal, 5.2%) both survive. Mechanism (`[ALG]` necessity, $N=24$): while the dyad executes its period-2 cycle, a spectator's relative phase advances by $2\\delta_C-d$ per two ticks; for odd $d$ this step is odd, so $\\gcd(2\\delta_C-d,24)\\in\\{1,3\\}$ and no coset can avoid a $(2k+1)$-point antipodal arc — spectator avoidance is arithmetically impossible. For even $d$, co-moving ($\\delta_C=d/2$, exactly or antipodally shifted — the largest survivor classes) and wide-sublattice (spacing $\\ge4$) spectator frames exist; all observed survivor token classes satisfy the coset-avoidance condition (zero inconsistencies). Full $(N,k,d)$ sufficiency characterization: OPEN-BIND3-PARITY-GEN."
+          },
+          {
+            "range": [
+              953,
+              955
+            ],
+            "text": "- [RID: TDRG-ART-SPECCONS] :: LEM-SPECCONS verification (signed-permutation argument; 3000 random ICs × 500 steps) :: **missing**; the algebraic argument stands in §6.12; the sampled verification is `EV-SRC-REPORTED`.\n- [RID: TDRG-ART-BIND3-N24K1] :: BIND3-CYCLE-N24K1 exact enumeration (3456 post-advance ICs, both $P_3$ conventions; taxonomy, d-resolved anatomy, transfer, period spectrum) :: **missing**; the numbers are `EV-SRC-REPORTED` and carry `[conv: v18 path orientation]`.\n- [RID: TDRG-ART-BIND3-SUITE] :: NKSCAN falsification suite ($k=2$ parity, spectral gate, memory stratification) :: **missing**; the numbers are `EV-SRC-REPORTED` and carry `[conv: v18 path orientation]`."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1374,
+        "id": "TDRG-OPEN-BIND3-PARITY",
+        "old_text": "BIND3: TDRG-OPEN-BIND3-PARITY (general (N,k,d) spectator-lattice avoidance; k=2 target passed) · -BIND3-MEMORY (residence-time mechanism; must reproduce absence in odd and control classes) · -BIND3-REGEN (P₃ lattice action; dynamical ordering of reassignments) · -BIND3-NKSCAN (N-dependence; marginal class |d|_c=2k separately)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct RID-keyed lifecycle subrecord in shared line."
+      },
+      "prior_candidates": [
+        [
+          1374,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 377,
+        "id": "TDRG-OPEN-BIND3-PARITY",
+        "status_line": 379,
+        "status": "Status: ACTIVE | Substantially resolved at $N=24$, $k\\in\\{1,2\\}$",
+        "atlas_literal_lines": [
+          1374
+        ]
+      },
+      "prior_B7a": null,
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-BIND3-MEMORY",
+      "home": 1374,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "EXPAND_EXACT_RID_RETAIN_RESIDENCE_TIME_OBLIGATION",
+      "scope": "**OPEN-BIND3-MEMORY — Residence-time mechanism** [RID: TDRG-OPEN-BIND3-MEMORY]",
+      "repair": "ACTIVE, expand abbreviated -BIND3-MEMORY to exact registered RID at frozen L1374; original audit L1375 locator already corrected by B7a. Explain residence-time bias of initially bound even-advance pairs in recurrent scattering, conditioned on conserved spectrum; derive which spacing a pair holds and how long between reassignments. Retain COR of unstratified composition mixture and FAIL of general equipartition in initially bound families. Mechanism must reproduce lack of genuine bias in odd-sector and non-binding-entry controls; near-equipartition of those controls is not universal. Numerical evidence N24,k1 no-birth under historical v18; missing suite, no reanalysis. Parity avoidance alone does not derive residence-time dynamics. No new separate node or owner closure.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-10",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and exact located scope/negative/evidence declarations; historical numerical claims EV-SRC-REPORTED/EV-NOT-RERUN where applicable, no recovery or authentication. Prior SESSION checks remain separate.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 385,
+        "decl_text": "**OPEN-BIND3-MEMORY — Residence-time mechanism** [RID: TDRG-OPEN-BIND3-MEMORY]",
+        "status_line": 387,
+        "status_text": "Status: ACTIVE  ",
+        "statement_ranges": [
+          [
+            385,
+            389
+          ],
+          [
+            801,
+            803
+          ],
+          [
+            827,
+            827
+          ],
+          [
+            955,
+            955
+          ],
+          [
+            1140,
+            1141
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              385,
+              389
+            ],
+            "text": "**OPEN-BIND3-MEMORY — Residence-time mechanism** [RID: TDRG-OPEN-BIND3-MEMORY]\n\nStatus: ACTIVE  \nQuestion: Explain the persistent occupancy bias toward an initially bound **even-advance** pair in recurrent scattering cycles (BIND3-MEMORY-PARITY, §6.12), as residence-time dynamics on the conserved spectrum: how long does each pair hold each spacing between reassignment events, and why does parity protect residence?  \nConstraint: any proposed mechanism must also reproduce the **absence** of bias in odd-advance classes and in non-binding-entry controls."
+          },
+          {
+            "range": [
+              801,
+              803
+            ],
+            "text": "### §6.12 Three-Node Universe and BIND3 Certification `[ALG]` — mixed content (exact lemma and enumerations; numerical suites) {#sec-6-12-threenode}\n\n> **[SG-11, SG-12, SG-13 apply.]** All results in this section are scoped to the three-node, no-birth universe under `bound_symmetric` with canonical v18 conventions (CONV-TICK, CONV-P3CYC) unless stated otherwise. The enumerations and suites were run with the v18 path orientation (label-dependent at $S=0\\wedge E\\equiv N/2$; replaced by TDRG-DEF-ORIENT): their numbers carry `[conv: v18 path orientation]` and are not rerun (`EV-NOT-RERUN`; census bound in the orientation-covariance block at the end of this section). LEM-SPECCONS is unaffected (ties act as identity)."
+          },
+          {
+            "range": [
+              827,
+              827
+            ],
+            "text": "`[COR]` **BIND3-MEMORY correction + `[NUM strong]` BIND3-MEMORY-PARITY** [RID: TDRG-NUM-BIND3-MEMORY-PARITY] `[scope: $N=24$, $k=1$, even-advance initial bonds]`. The prior unstratified claim (initially bound families retain memory-biased occupancy, $\\langle f_{AB}\\rangle\\approx0.30$ vs $\\approx0.15$) was **composition-mixed**. Stratified by conserved-spectrum class: odd-advance initial bonds show **no** genuine bias (e.g. class $(1,2,3)$: $f_{AB}=0.154$ vs $f_{\\rm other}=0.154$; matches non-binding-entry control) — the odd-sector memory claim is a composition artifact. Even-advance initial bonds retain a **strong, genuine** residence-time bias within fixed spectrum classes (e.g. $(2,2,4)$: 0.306 vs control 0.183; $(2,3,5)$: 0.382 vs 0.134; $(2,5,7)$: 0.425 vs 0.126). Binding-history memory is an even-advance parity-sector effect — the same parity that controls pure-bound survival (BIND3-PARITY) confers partial occupancy protection on the non-surviving even-$d$ majority. Control: non-binding-entry ICs relax toward near-equipartition ($f_{AB}\\approx f_{AC/BC}\\approx0.13$–$0.15$). *(The earlier equipartition candidate BIND3-EQUIP is `[FAIL]` — Appendix B.)*"
+          },
+          {
+            "range": [
+              955,
+              955
+            ],
+            "text": "- [RID: TDRG-ART-BIND3-SUITE] :: NKSCAN falsification suite ($k=2$ parity, spectral gate, memory stratification) :: **missing**; the numbers are `EV-SRC-REPORTED` and carry `[conv: v18 path orientation]`."
+          },
+          {
+            "range": [
+              1140,
+              1141
+            ],
+            "text": "- [FAIL] *(v2.12)* **BIND3-EQUIP** — near-equipartition of band occupancy in initially bound BIND3 families — refuted by the d-resolved anatomy ($f_{AB}\\approx2\\times f_{AC/BC}$ in even-advance classes); equipartition holds only in non-binding-entry controls. Replaced by BIND3-MEMORY-PARITY (§6.12).\n- [COR] *(v2.12)* Unstratified BIND3-MEMORY claim — composition-mixed; genuine memory is confined to even-advance spectrum classes (§6.12)."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1374,
+        "id": "TDRG-OPEN-BIND3-MEMORY",
+        "old_text": "BIND3: TDRG-OPEN-BIND3-PARITY (general (N,k,d) spectator-lattice avoidance; k=2 target passed) · -BIND3-MEMORY (residence-time mechanism; must reproduce absence in odd and control classes) · -BIND3-REGEN (P₃ lattice action; dynamical ordering of reassignments) · -BIND3-NKSCAN (N-dependence; marginal class |d|_c=2k separately)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Expand existing shorthand -BIND3-MEMORY; preserve separate lifecycle status; prior audit L1375 corrected by B7a to L1374."
+      },
+      "prior_candidates": [],
+      "prior_B8b": {
+        "source_line": 385,
+        "id": "TDRG-OPEN-BIND3-MEMORY",
+        "status_line": 387,
+        "status": "Status: ACTIVE",
+        "atlas_literal_lines": []
+      },
+      "prior_B7a": {
+        "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_NONARTIFACT_GAPS_20261204.md",
+        "git_blob": "3d37a091c1577ab63f96739972150dbe758a1424",
+        "line": 71
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-BIND3-REGEN",
+      "home": 1374,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "EXPAND_EXACT_RID_RETAIN_DYNAMIC_ORDERING_OBLIGATION",
+      "scope": "**OPEN-BIND3-REGEN — $P_3$ lattice-action theorem** [RID: TDRG-OPEN-BIND3-REGEN]",
+      "repair": "ACTIVE, spectral criterion certified, not lattice-action/transfer-graph closure. Expand exact RID at L1374 (B7a correction of prior L1375). LEM-SPECCONS fixes multiset of all pair spacings, P3 and swaps reassign existing spacings rather than create them in no-birth sector. Distinguish orbit-lattice coset alignment, band entry, autonomous retrigger compatibility and realized impact. All-spacing spectral gate >2k excludes autonomous retrigger, not transient band occupancy or all interactions; N24,k1 finite source-reported zero violations with detector controls, not replayed. Prior XFER/REGEN numbers retain separate primary and supplementary denominators and historical v18. Derive which ordering of reassignments actually occurs (whole classified component and current policy matter), transfer graph, relation to residence-time MEMORY. No all-N or birth-sector extrapolation, no structural theorem accepted.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-04",
+        "A-TDRG-05",
+        "A-TDRG-10",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and exact located scope/negative/evidence declarations; historical numerical claims EV-SRC-REPORTED/EV-NOT-RERUN where applicable, no recovery or authentication. Prior SESSION checks remain separate.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 393,
+        "decl_text": "**OPEN-BIND3-REGEN — $P_3$ lattice-action theorem** [RID: TDRG-OPEN-BIND3-REGEN]",
+        "status_line": 395,
+        "status_text": "Status: ACTIVE | Spectral criterion certified  ",
+        "statement_ranges": [
+          [
+            393,
+            397
+          ],
+          [
+            801,
+            807
+          ],
+          [
+            825,
+            825
+          ],
+          [
+            829,
+            833
+          ],
+          [
+            452,
+            459
+          ],
+          [
+            953,
+            955
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              393,
+              397
+            ],
+            "text": "**OPEN-BIND3-REGEN — $P_3$ lattice-action theorem** [RID: TDRG-OPEN-BIND3-REGEN]\n\nStatus: ACTIVE | Spectral criterion certified  \nQuestion: Derive the action of the $P_3$ successor-shift on the triple of pairwise orbit-lattices and characterize when reassignment creates a band-reaching or retrigger-compatible pair.  \nCurrent state: the conservation backbone is `[ALG]` (LEM-SPECCONS); the gate consequence is certified `[NUM strong]` at $N=24$, $k=1$ (BIND3-SPECTRAL-GATE: spectrum all-above-$2k$ ⇒ zero autonomous retrigger; detector-sane). Remaining: which *orderings* of reassignment occur dynamically (the transfer graph of §6.12 as a derived object), and the residence-time link to OPEN-BIND3-MEMORY."
+          },
+          {
+            "range": [
+              801,
+              807
+            ],
+            "text": "### §6.12 Three-Node Universe and BIND3 Certification `[ALG]` — mixed content (exact lemma and enumerations; numerical suites) {#sec-6-12-threenode}\n\n> **[SG-11, SG-12, SG-13 apply.]** All results in this section are scoped to the three-node, no-birth universe under `bound_symmetric` with canonical v18 conventions (CONV-TICK, CONV-P3CYC) unless stated otherwise. The enumerations and suites were run with the v18 path orientation (label-dependent at $S=0\\wedge E\\equiv N/2$; replaced by TDRG-DEF-ORIENT): their numbers carry `[conv: v18 path orientation]` and are not rerun (`EV-NOT-RERUN`; census bound in the orientation-covariance block at the end of this section). LEM-SPECCONS is unaffected (ties act as identity).\n\n`[ALG]` `[NUM: 3000 random ICs × 500 steps, zero violations]` `[scope: 3 nodes, no star blow-up]` [RID: TDRG-ALG-LEM-SPECCONS] **LEM-SPECCONS — conservation of the relational advance spectrum.** Define pairwise advances $d_{AB}=\\delta_A-\\delta_B$, $d_{BC}=\\delta_B-\\delta_C$, $d_{CA}=\\delta_C-\\delta_A$, with $d_{AB}+d_{BC}+d_{CA}\\equiv0\\pmod N$. Free advance leaves $\\delta$ unchanged; the antipodal swap acts on the difference triple as a signed transposition; the $P_3$ successor-shift acts as a cyclic permutation; balanced ties act as identity. Every event is therefore a signed permutation of the difference triple, and the multiset\n$$\\{|d_{AB}|_c,\\ |d_{BC}|_c,\\ |d_{CA}|_c\\}$$\nis **exactly conserved** — therefore, in particular, the multiset of orbit-lattice spacings $\\{\\gcd(d_{ij},N)\\}$ is conserved *(the converse fails — at $N=24$, $|d|_c=1$ and $|d|_c=5$ share $\\gcd=1$)*. Under TDRG-DEF-ORIENT the extended balanced tie also acts as identity, so the lemma holds unchanged. Geometric reading (`[INTERP]`): the three-node universe has a conserved stock of pairwise orbit-lattice spacings on $C_N$; events reassign lattices to pairs, never create, destroy, or rescale them. **Generalization**: the $n$-node birth-free statement is proved, TDRG-ALG-SPECCONS-N (§6.13), replacing the former conjecture; across star blow-up the update is exact but not determined by the spectrum (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED), and a spectrum-level invariant of the full dynamics is `[OPEN]` (SG-12)."
+          },
+          {
+            "range": [
+              825,
+              825
+            ],
+            "text": "`[NUM strong]` `[scope: $N=24$, $k=1$, 9216 ICs, no-birth]` [RID: TDRG-NUM-BIND3-SPECTRAL-GATE] **BIND3-SPECTRAL-GATE.** If every spacing in the conserved advance spectrum satisfies $|d_{ij}|_c>2k$, then **no pair exhibits autonomous two-node retrigger episodes at any time** (0 violations across 4352 all-above-threshold ICs in 27 spectrum classes; detector sanity: 1906 retrigger episodes observed in below-threshold ICs). Confirms the LEM-SPECCONS consequence: no-birth three-node dynamics can reassign but not create autonomous-retrigger-compatible spacings. The gate forbids autonomous period-2 retrigger only, **not transient in-band occupancy** (SG-13)."
+          },
+          {
+            "range": [
+              829,
+              833
+            ],
+            "text": "`[NUM strong]` `[scope: $N=24$, $k=1$]` [RID: TDRG-NUM-BIND3-XFER] **BIND3-XFER — bond transfer.** Transfer of the bonded pair appears inside the exact cycle of 81.8% of retrigger-entry ICs (and 90–98% of one-pass ICs): a third node inherits the resonant token relation through $P_3$ component dynamics. Transfer is the generic mechanism of the recurrent class, not a rare side channel. Under LEM-SPECCONS this is **spectrum reassignment**, never spacing creation. Structural ($P_3$-action-level) explanation: OPEN-BIND3-REGEN.\n\n`[NUM strong]` `[scope: $N=24$, $k=1$]` [RID: TDRG-NUM-BIND3-REGEN] **BIND3-REGEN — regeneration beyond the two-node threshold.** Initial pairs with $|d_{AB}|_c>2k$ cannot bind autonomously (LEM-RETRIG), yet three-node dynamics give pure-AB cycles 0.0%, transfer 95.2%, $\\langle f_{AB}\\rangle=0.146$: third-node $P_3$ token rotation regenerates band-reaching and retrigger-compatible pairs by reassigning the conserved spectrum. The LEM-RETRIG threshold bounds only pairwise-autonomous binding, not binding or in-band occupancy in $N\\ge3$ systems (SG-11).\n\n**Synthesis** `[INTERP]`: The BIND3 layer is not governed by \"bound survival versus dissolution.\" It is governed by a **conserved advance spectrum** whose **parity/lattice-avoidance structure** controls which pairs can autonomously retrigger (SPECTRAL-GATE), which spectators can avoid disruption (PARITY), and which initial bonds leave residence-time memory (MEMORY-PARITY)."
+          },
+          {
+            "range": [
+              452,
+              459
+            ],
+            "text": "**[SG-11]** **Pairwise bound-state scope.** The isolated period-2 dyad (LEM-RETRIG) is exact only in the two-node universe. In the full TDR-G universe, defect-component classification takes precedence over pairwise continuation: a third node can convert a bound edge into a path, star, multistar/tie, transfer bond ownership, or generate recurrent scattering. Pairwise bond survival is not a primitive invariant. The LEM-RETRIG threshold $|d|_c\\le2k$ bounds only pairwise-autonomous binding; it does not bound binding regeneration or recurrent in-band occupancy in $N\\ge3$ systems (BIND3-REGEN).  \nViolation: Citing two-node bound-state results as $N\\ge3$ persistence claims, or using $|d|_c>2k$ to exclude in-band activity in multi-node systems.\n\n**[SG-12]** **Spectrum-conservation star firewall.** LEM-SPECCONS is certified for three-node, no-birth dynamics under canonical swap and $P_3$ events. Its $n$-node birth-free form is TDRG-ALG-SPECCONS-N; across a birth the update is exact but needs the centre token and the census (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED). Spectrum conservation across births, or a spectrum-level invariant of the full dynamics, is `[OPEN]` and must not be assumed.  \nViolation: Extrapolating advance-spectrum conservation across birth events without a separate certificate.\n\n**[SG-13]** **Spectral-gate scope.** BIND3-SPECTRAL-GATE forbids autonomous two-node period-2 retrigger, **not** transient in-band occupancy (any pair can be swept through the band by LEM-REACH regardless of $|d|_c$). It is scoped to no-birth three-node dynamics.  \nViolation: Reading the gate as a ban on band entry, or applying it across births."
+          },
+          {
+            "range": [
+              953,
+              955
+            ],
+            "text": "- [RID: TDRG-ART-SPECCONS] :: LEM-SPECCONS verification (signed-permutation argument; 3000 random ICs × 500 steps) :: **missing**; the algebraic argument stands in §6.12; the sampled verification is `EV-SRC-REPORTED`.\n- [RID: TDRG-ART-BIND3-N24K1] :: BIND3-CYCLE-N24K1 exact enumeration (3456 post-advance ICs, both $P_3$ conventions; taxonomy, d-resolved anatomy, transfer, period spectrum) :: **missing**; the numbers are `EV-SRC-REPORTED` and carry `[conv: v18 path orientation]`.\n- [RID: TDRG-ART-BIND3-SUITE] :: NKSCAN falsification suite ($k=2$ parity, spectral gate, memory stratification) :: **missing**; the numbers are `EV-SRC-REPORTED` and carry `[conv: v18 path orientation]`."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1374,
+        "id": "TDRG-OPEN-BIND3-REGEN",
+        "old_text": "BIND3: TDRG-OPEN-BIND3-PARITY (general (N,k,d) spectator-lattice avoidance; k=2 target passed) · -BIND3-MEMORY (residence-time mechanism; must reproduce absence in odd and control classes) · -BIND3-REGEN (P₃ lattice action; dynamical ordering of reassignments) · -BIND3-NKSCAN (N-dependence; marginal class |d|_c=2k separately)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Expand existing shorthand -BIND3-REGEN; preserve separate lifecycle status; prior audit L1375 corrected by B7a to L1374."
+      },
+      "prior_candidates": [],
+      "prior_B8b": {
+        "source_line": 393,
+        "id": "TDRG-OPEN-BIND3-REGEN",
+        "status_line": 395,
+        "status": "Status: ACTIVE | Spectral criterion certified",
+        "atlas_literal_lines": []
+      },
+      "prior_B7a": {
+        "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_NONARTIFACT_GAPS_20261204.md",
+        "git_blob": "3d37a091c1577ab63f96739972150dbe758a1424",
+        "line": 72
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-BIND3-NKSCAN",
+      "home": 1374,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "EXPAND_EXACT_RID_RETAIN_PENDING_STRATIFIED_SCAN",
+      "scope": "**OPEN-BIND3-NKSCAN — Stratified parameter scan** [RID: TDRG-OPEN-BIND3-NKSCAN]",
+      "repair": "ACTIVE, three preregistered targets executed in v2.12 per owner. Expand exact RID at L1374 (B7a). Preserve k2 parity and one-pass spectral gate PASS, memory target partial demotion with even-sector bias retained; not a current-rule validation or general scan completion. Remaining N-dependence of class fractions and even-sector amplitude, stratification by d, gcd(d,N), |d|_c/(2k) for k>0, spectrum class, parity and separate marginal |d|_c=2k. If k=0 is included in a future design, ratio is undefined and needs a separate convention, not silent division. Keep N24,k1 headline 3456 retrigger-entry and 10368 one-pass distinct, v18 orientation, exact IC construction and original suite missing. 4.9% census whole reduced universe not original panel exposure; NUMGEN reconstruction and A-TDRG-20 receiving update separate, no M4 clearance. No campaign launch, no cross-birth extrapolation.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-10",
+        "A-TDRG-20",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and exact located scope/negative/evidence declarations; historical numerical claims EV-SRC-REPORTED/EV-NOT-RERUN where applicable, no recovery or authentication. Prior SESSION checks remain separate.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 401,
+        "decl_text": "**OPEN-BIND3-NKSCAN — Stratified parameter scan** [RID: TDRG-OPEN-BIND3-NKSCAN]",
+        "status_line": 403,
+        "status_text": "Status: ACTIVE | Three pre-registered targets executed in v2.12  ",
+        "statement_ranges": [
+          [
+            401,
+            406
+          ],
+          [
+            801,
+            831
+          ],
+          [
+            837,
+            843
+          ],
+          [
+            953,
+            955
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              401,
+              406
+            ],
+            "text": "**OPEN-BIND3-NKSCAN — Stratified parameter scan** [RID: TDRG-OPEN-BIND3-NKSCAN]\n\nStatus: ACTIVE | Three pre-registered targets executed in v2.12  \nQuestion: Run the $(N,k)$ scan of BIND3 class fractions stratified by $d$, $\\gcd(d,N)$, $|d|_c/(2k)$, and conserved-spectrum class, tracking even/odd parity sectors separately.  \nExecuted targets: (1) $k=2$ parity prediction — PASS (BIND3-PARITY); (2) spectral criterion on the one-pass family — PASS (BIND3-SPECTRAL-GATE); (3) memory stratification — partial demotion with structure (BIND3-MEMORY-PARITY).  \nRemaining targets: $N$-dependence of class fractions and the even-sector memory amplitude; the marginal class $|d|_c=2k$ tracked separately; **no extrapolation across star blow-up** (SG-12)."
+          },
+          {
+            "range": [
+              801,
+              831
+            ],
+            "text": "### §6.12 Three-Node Universe and BIND3 Certification `[ALG]` — mixed content (exact lemma and enumerations; numerical suites) {#sec-6-12-threenode}\n\n> **[SG-11, SG-12, SG-13 apply.]** All results in this section are scoped to the three-node, no-birth universe under `bound_symmetric` with canonical v18 conventions (CONV-TICK, CONV-P3CYC) unless stated otherwise. The enumerations and suites were run with the v18 path orientation (label-dependent at $S=0\\wedge E\\equiv N/2$; replaced by TDRG-DEF-ORIENT): their numbers carry `[conv: v18 path orientation]` and are not rerun (`EV-NOT-RERUN`; census bound in the orientation-covariance block at the end of this section). LEM-SPECCONS is unaffected (ties act as identity).\n\n`[ALG]` `[NUM: 3000 random ICs × 500 steps, zero violations]` `[scope: 3 nodes, no star blow-up]` [RID: TDRG-ALG-LEM-SPECCONS] **LEM-SPECCONS — conservation of the relational advance spectrum.** Define pairwise advances $d_{AB}=\\delta_A-\\delta_B$, $d_{BC}=\\delta_B-\\delta_C$, $d_{CA}=\\delta_C-\\delta_A$, with $d_{AB}+d_{BC}+d_{CA}\\equiv0\\pmod N$. Free advance leaves $\\delta$ unchanged; the antipodal swap acts on the difference triple as a signed transposition; the $P_3$ successor-shift acts as a cyclic permutation; balanced ties act as identity. Every event is therefore a signed permutation of the difference triple, and the multiset\n$$\\{|d_{AB}|_c,\\ |d_{BC}|_c,\\ |d_{CA}|_c\\}$$\nis **exactly conserved** — therefore, in particular, the multiset of orbit-lattice spacings $\\{\\gcd(d_{ij},N)\\}$ is conserved *(the converse fails — at $N=24$, $|d|_c=1$ and $|d|_c=5$ share $\\gcd=1$)*. Under TDRG-DEF-ORIENT the extended balanced tie also acts as identity, so the lemma holds unchanged. Geometric reading (`[INTERP]`): the three-node universe has a conserved stock of pairwise orbit-lattice spacings on $C_N$; events reassign lattices to pairs, never create, destroy, or rescale them. **Generalization**: the $n$-node birth-free statement is proved, TDRG-ALG-SPECCONS-N (§6.13), replacing the former conjecture; across star blow-up the update is exact but not determined by the spectrum (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED), and a spectrum-level invariant of the full dynamics is `[OPEN]` (SG-12).\n\n`[ALG]` `[scope: $N=24$, $k=1$, post-advance BIND3 ICs, exact cycle enumeration, 3456 ICs, both $P_3$ conventions]` `[conv: v18 path orientation]` [RID: TDRG-ALG-BIND3-CYCLE-N24K1] **BIND3-CYCLE-N24K1 — exact certification.** Exact finite-state cycle enumeration replaces all prior horizon-based BIND3 classifications (which are superseded as windowing-contaminated). A two-node period-2 dyad is **not a persistent primitive** in the three-node universe. Exact class taxonomy: multi-pair recurrent scattering cycles **96.4%**; pure AB-bound cycles **3.6%**; free and single-pair-partial cycles **0%**. Bond transfer occurs inside the exact cycle of **81.8%** of ICs. Cycle structure: median preperiod 0 (max 830); median period 138, max 1638, 79 distinct lengths (dominant: 15, 48, 357, 396, 228, 1638). $K_3$ fully defective components: **0** across all periods, consistent with narrow-band exclusion ($k<N/6$). The coarse class taxonomy is identical under both $P_3$ rotation conventions (3332/124 in each); trajectory-level outcomes are convention-sensitive, hence CONV-P3CYC.\n\n`[ALG]` `[scope: $N=24$, $k=1$]` `[conv: v18 path orientation]` **d-resolved anatomy — primary retrigger-entry family plus supplementary one-pass family.**\n\n| $d$ | $\\gcd(d,N)$ | $|d|_c$ | ICs | pure AB % | scatter % | transfer % | $\\langle f_{AB}\\rangle$ | $\\langle f_{AC/BC}\\rangle$ |\n|---|---|---|---|---|---|---|---|---|\n| ±1 | 1 | 1 | 1152×2 | 0.0 | 100.0 | 82.4 | 0.290 | 0.167 |\n| ±2 | 2 | 2 | 576×2 | 10.8 | 89.2 | 80.6 | 0.319 | 0.125 |\n| ±3 | 3 | 3 | 1728×2 | 0.0 | 100.0 | 97.9 | 0.143 | 0.140 |\n| ±4 | 4 | 4 | 1728×2 | 0.0 | 100.0 | 90.0 | 0.155 | 0.130 |\n| ±5 | 1 | 5 | 1728×2 | 0.0 | 100.0 | 97.6 | 0.139 | 0.131 |\n\nRows $|d|_c\\le2$ are retrigger-entry ICs (totaling the 3456 of the headline certification); $|d|_c\\ge3$ are one-pass supplementary ICs (10368). **The 96.4% / 3.6% BIND3-CYCLE headline percentages refer only to the $|d|_c\\le2$ retrigger-entry family. Rows $|d|_c\\ge3$ are the supplementary regeneration-control family and must not be pooled into the headline taxonomy.** Exact $\\pm d$ mirror symmetry of the class inventory holds in both families (mirror-inventory check: PASS). *(this is not node-relabelling covariance (SG-14), and the step itself is not mirror-equivariant at $P_3$ events — TDRG-ALG-MIRROR-NOT-STEP-SYMMETRY, below.)*\n\n`[NUM strong]` `[scope: $N=24$, $k\\in\\{1,2\\}$, exhaustive over retrigger ICs]` [RID: TDRG-NUM-BIND3-PARITY] **BIND3-PARITY** *(replaces BIND3-KNIFE, which is `[FAIL]` `[REPLACED]` — see Appendix B)*. Pure-bound survival is controlled by **even/odd parity of the relative advance $d$, not by marginality** of the two-node retrigger band. At $k=2$: odd classes $d=\\pm1,\\pm3$ have **zero** survivors (0/6912); even classes $d=\\pm2$ (deep, 4.3%) and $d=\\pm4$ (marginal, 5.2%) both survive. Mechanism (`[ALG]` necessity, $N=24$): while the dyad executes its period-2 cycle, a spectator's relative phase advances by $2\\delta_C-d$ per two ticks; for odd $d$ this step is odd, so $\\gcd(2\\delta_C-d,24)\\in\\{1,3\\}$ and no coset can avoid a $(2k+1)$-point antipodal arc — spectator avoidance is arithmetically impossible. For even $d$, co-moving ($\\delta_C=d/2$, exactly or antipodally shifted — the largest survivor classes) and wide-sublattice (spacing $\\ge4$) spectator frames exist; all observed survivor token classes satisfy the coset-avoidance condition (zero inconsistencies). Full $(N,k,d)$ sufficiency characterization: OPEN-BIND3-PARITY-GEN.\n\n`[NUM strong]` `[scope: $N=24$, $k=1$, 9216 ICs, no-birth]` [RID: TDRG-NUM-BIND3-SPECTRAL-GATE] **BIND3-SPECTRAL-GATE.** If every spacing in the conserved advance spectrum satisfies $|d_{ij}|_c>2k$, then **no pair exhibits autonomous two-node retrigger episodes at any time** (0 violations across 4352 all-above-threshold ICs in 27 spectrum classes; detector sanity: 1906 retrigger episodes observed in below-threshold ICs). Confirms the LEM-SPECCONS consequence: no-birth three-node dynamics can reassign but not create autonomous-retrigger-compatible spacings. The gate forbids autonomous period-2 retrigger only, **not transient in-band occupancy** (SG-13).\n\n`[COR]` **BIND3-MEMORY correction + `[NUM strong]` BIND3-MEMORY-PARITY** [RID: TDRG-NUM-BIND3-MEMORY-PARITY] `[scope: $N=24$, $k=1$, even-advance initial bonds]`. The prior unstratified claim (initially bound families retain memory-biased occupancy, $\\langle f_{AB}\\rangle\\approx0.30$ vs $\\approx0.15$) was **composition-mixed**. Stratified by conserved-spectrum class: odd-advance initial bonds show **no** genuine bias (e.g. class $(1,2,3)$: $f_{AB}=0.154$ vs $f_{\\rm other}=0.154$; matches non-binding-entry control) — the odd-sector memory claim is a composition artifact. Even-advance initial bonds retain a **strong, genuine** residence-time bias within fixed spectrum classes (e.g. $(2,2,4)$: 0.306 vs control 0.183; $(2,3,5)$: 0.382 vs 0.134; $(2,5,7)$: 0.425 vs 0.126). Binding-history memory is an even-advance parity-sector effect — the same parity that controls pure-bound survival (BIND3-PARITY) confers partial occupancy protection on the non-surviving even-$d$ majority. Control: non-binding-entry ICs relax toward near-equipartition ($f_{AB}\\approx f_{AC/BC}\\approx0.13$–$0.15$). *(The earlier equipartition candidate BIND3-EQUIP is `[FAIL]` — Appendix B.)*\n\n`[NUM strong]` `[scope: $N=24$, $k=1$]` [RID: TDRG-NUM-BIND3-XFER] **BIND3-XFER — bond transfer.** Transfer of the bonded pair appears inside the exact cycle of 81.8% of retrigger-entry ICs (and 90–98% of one-pass ICs): a third node inherits the resonant token relation through $P_3$ component dynamics. Transfer is the generic mechanism of the recurrent class, not a rare side channel. Under LEM-SPECCONS this is **spectrum reassignment**, never spacing creation. Structural ($P_3$-action-level) explanation: OPEN-BIND3-REGEN.\n\n`[NUM strong]` `[scope: $N=24$, $k=1$]` [RID: TDRG-NUM-BIND3-REGEN] **BIND3-REGEN — regeneration beyond the two-node threshold.** Initial pairs with $|d_{AB}|_c>2k$ cannot bind autonomously (LEM-RETRIG), yet three-node dynamics give pure-AB cycles 0.0%, transfer 95.2%, $\\langle f_{AB}\\rangle=0.146$: third-node $P_3$ token rotation regenerates band-reaching and retrigger-compatible pairs by reassigning the conserved spectrum. The LEM-RETRIG threshold bounds only pairwise-autonomous binding, not binding or in-band occupancy in $N\\ge3$ systems (SG-11)."
+          },
+          {
+            "range": [
+              837,
+              843
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-ORIENT-ANTIPODAL-FIXTURE] `[scope: one explicit state; pinned v18 engine]` **The v2.12.13/v18 orientation is not relabelling-covariant.** $N=24$, $k=1$, $\\theta_{\\rm pre}=(0,11,12)$, $\\delta=(0,1,12)$: after the advance $\\theta=(0,12,0)$; the defect graph is the path $0$–$1$–$2$ with $S=0$ and $E=+12=N/2$ under both listings. Exchanging the endpoint labels changes the v18 outcome (it gives $\\delta'=(1,12,0)$, which is not the relabelled image of the outcome in the other labelling); under TDRG-DEF-ORIENT the event is a balanced tie and the step is equivariant (the recorded G-alternative gives $\\delta'=(12,0,1)$, also equivariant). Evidence: `evidence/tdrg/disposition/antipodal_fixture.txt` (`c47d78b9…`); checker `evidence/tdrg/scripts/check_tdrg_v2_12_14.py`, gate C10 (negative control).\n\n`[NUM]` [RID: TDRG-NUM-ORIENT-EQUIVARIANCE-N24] `[scope: N=24; three nodes exhaustive over the 331,776 gauge-reduced states (θ₀=δ₀=0) at k=1 and k=3, generators (01) and (12) of S₃; four nodes, 100,000 random (state, k∈{1,2,3}, permutation∈S₄) samples; bound_symmetric, and largest_center at four nodes; the pinned engine's own step_universe with only orient_path exchanged]` **Relabelling equivariance of the step.** Failures per generator: v18 72 / 72 at $k=1$ and 168 / 168 at $k=3$; TDRG-DEF-ORIENT 0; the G-alternative 0. Four nodes: v18 112 failures; TDRG-DEF-ORIENT and the G-alternative 0. Global phase shift: 0 failures in every variant (1/97 sample). Evidence: `evidence/tdrg/disposition/owner_relabel_equivariance_check.py` (`2f54e0fc…`), output `owner_relabel_equivariance_check_output.txt` (`a0b33690…`). A finite check, not a theorem for all $N$ or all policies.\n\n`[NUM]` `[scope: N=24, k=1, three nodes, the whole gauge-reduced state space; atlas independent check]` **Census bound for results computed under v18.** Under the v18 completion, 77 of 9,800 eventual cycles contain a listing-dependent event and 16,322 of 331,776 states (4.9 %) flow into such a cycle; under the extended tie the same universe has 9,789 eventual cycles, 66 of which contain a tie event on the stratum. Whether any of the 3,456 retrigger-entry or 10,368 one-pass BIND3 ICs reaches the stratum is not determined (the IC construction script is missing, §8). Source: `evidence/atlas/tdrg/atlas_tdrg_orientation_covariance_check.py` (`5684da96…`), results `atlas_tdrg_orientation_covariance_check.json` (`2d15b12f…`), rerun byte-identically by the owner session (owner disposition record claude01SKePJ, §5 (i)).\n\n`[NUM]` `[scope: NUMGEN DISC-2 ratified panel, 136 witnesses; atlas rerun of NUMGEN's audit verdict logic]` **DISC-2 witness effect.** 40 witnesses touch the stratum; under TDRG-DEF-ORIENT **20 of 136** records change verdict or class (for comparison: reverse completion 10, G-alternative 12); the ten admitted labels are unchanged; the 96 unexposed witnesses are unchanged by construction. DISC-1 and other panels are not covered; re-annotation is NUMGEN's."
+          },
+          {
+            "range": [
+              953,
+              955
+            ],
+            "text": "- [RID: TDRG-ART-SPECCONS] :: LEM-SPECCONS verification (signed-permutation argument; 3000 random ICs × 500 steps) :: **missing**; the algebraic argument stands in §6.12; the sampled verification is `EV-SRC-REPORTED`.\n- [RID: TDRG-ART-BIND3-N24K1] :: BIND3-CYCLE-N24K1 exact enumeration (3456 post-advance ICs, both $P_3$ conventions; taxonomy, d-resolved anatomy, transfer, period spectrum) :: **missing**; the numbers are `EV-SRC-REPORTED` and carry `[conv: v18 path orientation]`.\n- [RID: TDRG-ART-BIND3-SUITE] :: NKSCAN falsification suite ($k=2$ parity, spectral gate, memory stratification) :: **missing**; the numbers are `EV-SRC-REPORTED` and carry `[conv: v18 path orientation]`."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1374,
+        "id": "TDRG-OPEN-BIND3-NKSCAN",
+        "old_text": "BIND3: TDRG-OPEN-BIND3-PARITY (general (N,k,d) spectator-lattice avoidance; k=2 target passed) · -BIND3-MEMORY (residence-time mechanism; must reproduce absence in odd and control classes) · -BIND3-REGEN (P₃ lattice action; dynamical ordering of reassignments) · -BIND3-NKSCAN (N-dependence; marginal class |d|_c=2k separately)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Expand existing shorthand -BIND3-NKSCAN; preserve separate lifecycle status; prior audit L1375 corrected by B7a to L1374."
+      },
+      "prior_candidates": [],
+      "prior_B8b": {
+        "source_line": 401,
+        "id": "TDRG-OPEN-BIND3-NKSCAN",
+        "status_line": 403,
+        "status": "Status: ACTIVE | Three pre-registered targets executed in v2.12",
+        "atlas_literal_lines": []
+      },
+      "prior_B7a": {
+        "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_NONARTIFACT_GAPS_20261204.md",
+        "git_blob": "3d37a091c1577ab63f96739972150dbe758a1424",
+        "line": 73
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-SPECCONS-STAR",
+      "home": 1371,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_SPECTRUM_LEVEL_OPEN_AND_DISTINGUISH_SUPPORT",
+      "scope": "**OPEN-SPECCONS-STAR — Spectrum across birth** [RID: TDRG-OPEN-SPECCONS-STAR]",
+      "repair": "ACTIVE, theoretically loaded. Exact multiset birth injection given snapshot centre tokens and pre-tick census, not a law closed on D alone; simultaneous births include cross terms and changed labelled centre differences. Source L416 phrase 'token support is fixed at t=0' must be qualified: signed alphabet bound S0=A0∪(-A0) fixed and signed-class set invariant; actual unsigned value support supp(C_t) is nondecreasing and can enlarge when −x absent initially. Preserve exact owner wording and refer clarification, not owner edit or new theorem; F2 arithmetic C=(1,3,4,5), x=1 adds 23 mod24, compatible with census law. Distinguish multiset inclusion, support/frequency, full relational invariant and choice of centre tokens. Prior A-TDRG-09 signed-alphabet subgroup/post-first-birth gcd law remains SESSION owner referral, not closure, initial D alone does not fix first update. TDR-6 ACTIVE/PARTIAL distinct at same L1371; OFN frozen v0.13 L948–953 explicitly leaves SPECCONS-STAR with TDRG, cross-owner reference only, no repin or custody decision. No birth mechanism, bridge or ontology selected.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-09",
+        "A-TDRG-22",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and exact located scope/negative/evidence declarations; historical numerical claims EV-SRC-REPORTED/EV-NOT-RERUN where applicable, no recovery or authentication. Prior SESSION checks remain separate.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 410,
+        "decl_text": "**OPEN-SPECCONS-STAR — Spectrum across birth** [RID: TDRG-OPEN-SPECCONS-STAR]",
+        "status_line": 412,
+        "status_text": "Status: ACTIVE | Theoretically loaded  ",
+        "statement_ranges": [
+          [
+            410,
+            416
+          ],
+          [
+            90,
+            100
+          ],
+          [
+            455,
+            456
+          ],
+          [
+            849,
+            865
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              410,
+              416
+            ],
+            "text": "**OPEN-SPECCONS-STAR — Spectrum across birth** [RID: TDRG-OPEN-SPECCONS-STAR]\n\nStatus: ACTIVE | Theoretically loaded  \nQuestion: Does star blow-up conserve, controllably extend, or break the relational advance spectrum? The birth creates $\\theta_E=(\\theta_A+N/2)$, $\\delta_E=\\delta_A$ with center inversion $\\delta_A\\mapsto-\\delta_A$, adding new pairwise advances and modifying existing ones non-permutationally.  \nStakes: a controlled extension law would be a candidate exact invariant of full TDR-G dynamics; a characterized breaking law would quantify what births physically inject. Connects to TDR-24A. Either outcome is valuable; neither is assumed (SG-12).\n\n**Current status:** the birth update is exact (TDRG-ALG-BIRTH-SPECTRUM-INJECTION) and the token support is fixed at $t=0$ (TDRG-ALG-TOKEN-CENSUS-LAW): a birth extends the spectrum by an explicit injection that depends on the centre token and the census, not on the spectrum alone (TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED). This is a characterized extension law for each birth. Still open: a spectrum-level quantity preserved across births, or updated by a law closed on the spectrum (the token-level invariant of TDRG-ALG-TOKEN-CENSUS-LAW (iii) is not a function of the spectrum), and which centre tokens fire (a dynamical question). Status stays ACTIVE."
+          },
+          {
+            "range": [
+              90,
+              100
+            ],
+            "text": "**OPEN TDR-6 — Birth invariant** [RID: TDRG-OPEN-BIRTH-INVARIANT]\n\nStatus: ACTIVE — PARTIAL  \nQuestion: Identify a purely relational invariant preserved (or predictably changed) across star blow-up.\n\nActive sub-items:\n- Total additive momentum $P$: `[FAIL]` as a birth invariant — it changes by $-x$ at a birth with centre token $x$; it is invariant under the declared gauge, so not a gauge artifact (SG-3).\n- $\\sum \\delta_i^2$: `[FAIL]` — increases by $\\delta_A^2$.\n- Token census and pairwise difference multiset: **predictable-change law** `[ALG]` — TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-BIRTH-SPECTRUM-INJECTION (§6.13): exact, given the centre token(s) and the token census; the multiset alone does not determine its update (TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED). The sub-item is resolved in that form: the full pairwise-advance spectrum is not preserved at births, and $D_{t+1}$ is not a function of $D_t$ alone, so no closed update law computable from $D_t$ exists.\n- Signed-class set $\\mathcal I(X_t)=\\{[\\delta_i]_\\pm: i\\in V_t\\}$, $[x]_\\pm=\\{x,-x\\}$: **exactly invariant** `[ALG]` — TDRG-ALG-TOKEN-CENSUS-LAW (iii): preserved at every tick, births included, for all six policies; a token-state quantity, unchanged by the declared phase gauge and by relabelling (SG-14). Whether it meets the purely relational condition of this question is undecided, so it does not close TDR-6. Pointed out by the ChatGPT co-owner change-focused review (PR #250).\n- Holonomy closure of new triangles: structurally automatic; dynamical invariant status `[OPEN]`"
+          },
+          {
+            "range": [
+              455,
+              456
+            ],
+            "text": "**[SG-12]** **Spectrum-conservation star firewall.** LEM-SPECCONS is certified for three-node, no-birth dynamics under canonical swap and $P_3$ events. Its $n$-node birth-free form is TDRG-ALG-SPECCONS-N; across a birth the update is exact but needs the centre token and the census (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED). Spectrum conservation across births, or a spectrum-level invariant of the full dynamics, is `[OPEN]` and must not be assumed.  \nViolation: Extrapolating advance-spectrum conservation across birth events without a separate certificate."
+          },
+          {
+            "range": [
+              849,
+              865
+            ],
+            "text": "> **[SG-12 applies.]** These are statements about tokens and the unlabelled advance spectrum under the event rules of §6.3. They describe the token and spectrum updates exactly; none closes TDR-6 or OPEN-SPECCONS-STAR, and none is a growth mechanism or a bridge (SG-10). Sources: proposed by the AZ co-owner, `records/az/AZ_TOKEN_RESONANCE_PREREGISTRATION.md` §2 (SHA-256 `198d2f4a…fb829`; Propositions 1–3, Corollaries 1.1–1.2), offered as `pipes/TDRG/20261112-AZ-token-alphabet-law-offer.md`; verified by the TDR-G owner sessions (`records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md`, §3 and §7) and registered here as TDR-G results, credited to AZ. AZ's registered Stage 1 campaign and its numbers are not part of them.\n\n`[ALG]` [RID: TDRG-ALG-EVENT-INVENTORY] `[scope: the six policies of §6.3, either orientation rule]` **Token-changing events (E).** In one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under `trap` and the `bound_*` policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token $x$: centre $x\\mapsto-x$, newborn $x$. Snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick (several single-star components, or `all_centers`) are distinct nodes read from the snapshot. *Proof:* the DEFs of §6.3 under CONV-TICK. ∎ `[ENG]` conformance: the pinned engines write tokens in exactly three places — `apply_single_edge_swap`, `apply_path_cycle`, `blow_up_star_with_snapshot` — and the node cap ends a run before a step instead of suppressing a birth inside one (`EV-CODE`, `records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §3.1).\n\n`[ALG]` [RID: TDRG-ALG-NARROW-BAND-CLASSES] **Under the narrow band every component with an edge has a class.** If $k<N/6$, a node of defect degree $\\ge3$ is a valid centre (two adjacent neighbours would close a fully defective $K_3$, excluded by TDRG-THM-NARROW-BAND-EXCLUSION); a connected graph of maximum degree $\\le2$ is a path or a cycle, and $C_3$ is excluded. ∎ So the engine's residual classes (`triangle_forbidden_or_wideband`, `ambiguous_*`) are empty under the narrow band, and the precedence of CONV-TICK step 4 is a complete classification.\n\n`[ALG]` [RID: TDRG-ALG-TOKEN-CENSUS-LAW] **Signed token alphabet and census law.** Let $A_0$ be the set of initial tokens, $S_0=A_0\\cup(-A_0)$, and $c_t(y)$ the number of nodes with token $y$ at tick $t$. Under TDRG-ALG-EVENT-INVENTORY: (i) $\\delta_i(t)\\in S_0$ for every node and tick, so at most $|S_0|\\le2|A_0|$ distinct tokens ever occur; (ii) a tick whose births have centre snapshot tokens $x_1,\\dots,x_m$ changes the census by $c_{t+1}(y)-c_t(y)=\\#\\{a: y\\equiv-x_a\\}$, so $c_t$ is coordinatewise non-decreasing and $\\sum_y c_t(y)=M_t$; (iii) the set of signed classes present, $\\mathcal I(X_t)=\\{[\\delta_i]_\\pm\\}$ with $[x]_\\pm=\\{x,-x\\}$, is invariant at every tick, births included: $\\mathcal I(X_t)=\\{[a]_\\pm: a\\in A_0\\}$. *Proof.* (a) and (b) leave the multiset of tokens unchanged; in (c) the centre's $x$ becomes $-x$ and the newborn adds $x$, a net gain of one $-x$; distinct centres compose; (i) follows by induction because $S_0=-S_0$. (iii): by (ii) no token count decreases, so no class disappears, and a birth adds only $-x$, whose class $[x]_\\pm$ is already present at the centre. ∎ The object is the global multiset, not node identity: the centre's own token is not conserved. Item (iii) was pointed out by the ChatGPT co-owner change-focused review (PR #250).\n\n`[ALG]` [RID: TDRG-ALG-BIRTH-SPECTRUM-INJECTION] **Birth update of the advance spectrum.** Let $C_t$ be the token multiset before the tick and $D(C)$ the multiset of $|y-y'|_c$ over unordered pairs of $C$. With births at centre snapshot tokens $x_1,\\dots,x_m$: $C_{t+1}=C_t\\uplus\\{-x_1,\\dots,-x_m\\}$ and $$D(C_{t+1})=D(C_t)\\uplus\\{|x_a+y|_c: 1\\le a\\le m,\\ y\\in C_t\\}\\uplus\\{|x_a-x_b|_c: a<b\\},$$ which adds $mM_t+\\binom m2$ entries; the token sum changes by $-\\sum_a x_a \\pmod N$. *Proof:* census law (ii) and $|{-x_a}-y|_c=|x_a+y|_c$. ∎ This is an identity of unlabelled multisets, not a list of edges at the newborn: the centre's own differences change ($|x-y|_c\\to|x+y|_c$) and the identity holds only after the centre's and the newborn's contributions are combined. Applying the one-birth form $m$ times against the pre-tick multiset would miss the newborn–newborn pairs.\n\n`[ALG]` [RID: TDRG-ALG-SPECCONS-N] **$n$-node birth-free conservation.** On any tick without a star event, for any number of nodes, the token multiset and hence $\\{|d_{ij}|_c\\}_{i<j}$ are exactly conserved. *Proof:* only events (a) and (b) occur. ∎ This proves the $n$-node generalization that LEM-SPECCONS recorded as conjectured (§6.12); for three nodes it is LEM-SPECCONS.\n\n`[ALG]` [RID: TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED] **The spectrum alone does not determine its birth update.** At $N=24$, $C=(1,3,4,5)$ and $C'=(2,4,5,6)$ have $D(C)=D(C')=\\{1,1,2,2,3,4\\}$; a birth at the centre with token $1$, respectively $2$, adds $\\{2,4,5,6\\}$, respectively $\\{4,6,7,8\\}$. Both are realised on the pinned engine with one geometry ($k=1$, post-advance $\\theta=(0,11,12,13)$, a $K_{1,3}$ at centre 0; fixture F2 of TDRG-NUM-TOKEN-LAW-CHECK). So $D_{t+1}$ is not a function of $D_t$: the update needs the centre token(s) and the census. $C'=C+1$ is a common token shift: $D$ is shift-invariant and the star map is not (imported Finding A, §7). Counterexample from the ChatGPT co-owner review (`records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §7.2).\n\n`[ALG]` [RID: TDRG-ALG-PARENT-CHILD-PHASE] `[scope: two-body kinematics under a token-persistence hypothesis]` **Free parent–child phase law and order classification.** If a star event at tick $t_0$ has centre $A$ with snapshot token $x$ and newborn $E$, and the next $j$ advances use $\\delta_A=-x$ and $\\delta_E=x$, then after the advance of tick $t_0+j$, $\\theta_E-\\theta_A\\equiv N/2+2jx \\pmod N$. *Proof:* the separation is $N/2$ at birth (TDRG-DEF-STAR) and each advance adds $2x$. ∎ Along the free orbit — the hypothesis holding for every $j\\ge0$ — the separation stays in $\\{N/2,0\\}$ for all $j$ iff $4x\\equiv0 \\pmod N$; already $j=1$ forces $2x\\in\\{0,N/2\\}$, so the same holds on any window with at least one advance, while a window with no advance imposes no condition. Equivalently $\\operatorname{ord}(2x)\\le2$: $\\operatorname{ord}(2x)=1$ iff $x\\in\\{0,N/2\\}$, and $\\operatorname{ord}(2x)=2$ iff $4\\mid N$ and $x\\in\\{N/4,3N/4\\}$; for $N\\equiv2 \\pmod 4$ no token has order 2. This is a kinematic identity, not a bond-persistence or growth mechanism: in a many-node universe further events usually break the hypothesis, and it has no bearing on TDRG-OPEN-LOCKING-FAIL or TDR-26.\n\n`[NUM]` [RID: TDRG-NUM-TOKEN-LAW-CHECK] `[scope: pinned v18 engine with TDRG-DEF-ORIENT; six policies × (N,k) ∈ {(24,1),(30,2),(60,4),(120,8)} × 30 random four-node starts, up to 400 ticks or 70 nodes]` **Owner check of the token laws on the engine.** 223,651 ticks (21,838 with births; 33,121 births): census law and alphabet on every tick, birth injection on every birth tick ($M_{\\rm post}$ up to 136), birth-free conservation on all 201,813 birth-free ticks, and the phase law on 765,224 parent–child advances with the parent taken from the engine's own birth call — 0 violations. Single-star events in the same sample: 17,466, of which pure $K_{1,3}$ 4,648, pure $K_{1,m}$ with $m\\ge4$ 9,045, and not pure 3,773 (trees 1,944; containing a cycle 1,829); the shares in the canonical scans are not measured. Fixtures: F1 (a five-node tailed tree blown up as a single star) and F2 (above). Evidence: `evidence/tdrg/inbox_20261112/owner_token_law_check_v2.py` (`491cee3b…`), output `owner_token_law_check_v2_output.json` (`acbc55db…`). AZ's own machine checks (exhaustive at $N=6,k=0$ and $N=8,k=1$, 16 ticks) are `EV-SRC-REPORTED`. A finite check, not a proof."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1371,
+        "id": "TDRG-OPEN-SPECCONS-STAR",
+        "old_text": "invariants: TDR-6 TDRG-OPEN-BIRTH-INVARIANT ACTIVE — PARTIAL (a purely relational invariant preserved or predictably changed across star blow-up): total P FAIL as a birth invariant (ΔP≡−x at a birth with centre token x; P is invariant under the declared gauge, so not a gauge artifact; SG-3); Σδ² FAIL (+δ_A²); new-triangle holonomy structural (dynamical status OPEN); token census and pairwise-difference multiset resolved as a predictable-change law (TDRG-ALG-TOKEN-CENSUS-LAW, TDRG-ALG-BIRTH-SPECTRUM-INJECTION): the spectrum is not preserved at births and no update law computable from D_t alone exists (TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED); signed-class set I(X_t) exactly invariant (TDRG-ALG-TOKEN-CENSUS-LAW (iii)), its purely relational status undecided, so TDR-6 is not closed by it · TDRG-OPEN-SPECCONS-STAR ACTIVE: a spectrum-level quantity preserved across births, or updated by a law closed on the spectrum, and which centre tokens fire (a dynamical question); cited by OFN OPEN-OFN-SECTOR (SPECCONS-STAR only)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct RID-keyed lifecycle subrecord in shared line."
+      },
+      "prior_candidates": [
+        [
+          1371,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 410,
+        "id": "TDRG-OPEN-SPECCONS-STAR",
+        "status_line": 412,
+        "status": "Status: ACTIVE | Theoretically loaded",
+        "atlas_literal_lines": [
+          1371
+        ]
+      },
+      "prior_B7a": null,
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_TDRG_ids": [
+    {
+      "id": "TDRG-EXPORT-POLICY-PHASE",
+      "kind": "EXPORT_CONTRACT_ID"
+    },
+    {
+      "id": "TDRG-EXPORT-DISCRETE-TRIAD",
+      "kind": "EXPORT_CONTRACT_ID"
+    },
+    {
+      "id": "TDRG-ART-GENESIS-MC",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-GENESIS-MC-V18",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V6",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V4",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V17-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V16-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-KINEMATIC-CERTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SPECCONS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-N24K1",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-SUITE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SESSION-SCRIPTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-V2-12-14",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-COVARIANCE-CHECKS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-TOKEN-LAW-CHECKS",
+      "kind": "ARTIFACT_ID"
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 1371,
+      "old_text": "invariants: TDR-6 TDRG-OPEN-BIRTH-INVARIANT ACTIVE — PARTIAL (a purely relational invariant preserved or predictably changed across star blow-up): total P FAIL as a birth invariant (ΔP≡−x at a birth with centre token x; P is invariant under the declared gauge, so not a gauge artifact; SG-3); Σδ² FAIL (+δ_A²); new-triangle holonomy structural (dynamical status OPEN); token census and pairwise-difference multiset resolved as a predictable-change law (TDRG-ALG-TOKEN-CENSUS-LAW, TDRG-ALG-BIRTH-SPECTRUM-INJECTION): the spectrum is not preserved at births and no update law computable from D_t alone exists (TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED); signed-class set I(X_t) exactly invariant (TDRG-ALG-TOKEN-CENSUS-LAW (iii)), its purely relational status undecided, so TDR-6 is not closed by it · TDRG-OPEN-SPECCONS-STAR ACTIVE: a spectrum-level quantity preserved across births, or updated by a law closed on the spectrum, and which centre tokens fire (a dynamical question); cited by OFN OPEN-OFN-SECTOR (SPECCONS-STAR only)",
+      "action": "KEEP_TDR6_AND_SPECCONS_STAR_DISTINCT"
+    },
+    {
+      "line": 1374,
+      "old_text": "BIND3: TDRG-OPEN-BIND3-PARITY (general (N,k,d) spectator-lattice avoidance; k=2 target passed) · -BIND3-MEMORY (residence-time mechanism; must reproduce absence in odd and control classes) · -BIND3-REGEN (P₃ lattice action; dynamical ordering of reassignments) · -BIND3-NKSCAN (N-dependence; marginal class |d|_c=2k separately)",
+      "action": "FOUR_DISTINCT_RID_KEYED_LIFECYCLE_SUBRECORDS"
+    },
+    {
+      "line": 1375,
+      "old_text": "TDR-T ladder (App C, gated): T0 discrete triad definition → T1 discrete chirality → T2 birth-policy orientation → T3 \"safe-wedge reachability\" (historical continuous reference: TRIAD v1.6.1 wedge / x*, CN-05) → T4 survival scaling; native triad classes under k<N/6: fully defective K₃ forbidden (null class), active P₃, clean P₃, embedded P₃, star-supported germ (K_{1,3} in K₄), degenerate orientation, multistar-shell triad; R0 continuous coefficients (1/3, 3/4, x*, −32r⁴, Plücker) need native ℤ_N derivation",
+      "action": "TDR_T_LADDER_NOT_BIND3_HOME"
+    },
+    {
+      "line": 1298,
+      "old_text": "TDRG-ALG-LEM-SPECCONS ALG (alias LEM-SPECCONS; NUM 3000 ICs × 500 steps, 0 violations) | sc: 3 nodes, no star | free advance fixes δ; swap = signed transposition of (d_AB,d_BC,d_CA) (Σ≡0); P₃ shift = cyclic permutation; ties = identity ⇒ multiset {|d_AB|_c,|d_BC|_c,|d_CA|_c} exactly conserved; therefore, in particular, the gcd-spacing multiset is conserved (converse fails: N=24, |d|_c=1 and 5 share gcd 1); the extended balanced tie of TDRG-DEF-ORIENT is identity too, so the lemma is unchanged by the ruling | n-node birth-free form proved (TDRG-ALG-SPECCONS-N); across a birth the update is exact but not determined by the spectrum (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED); a spectrum-level invariant of the full dynamics OPEN (SG-12) | >OFN IMP-O08-16, AZ-B, NUMGEN DISC @TDRG",
+      "action": "PRIOR_RESULT_SCOPE_AND_EVIDENCE_NAVIGATION_ONLY_NOT_RECOUNTED"
+    },
+    {
+      "line": 1301,
+      "old_text": "TDRG-ALG-TOKEN-CENSUS-LAW ALG | A₀ = set of initial tokens, S₀=A₀∪(−A₀), c_t(y) = number of nodes with token y at tick t | (i) δ_i(t)∈S₀ for every node and tick (at most |S₀|≤2|A₀| distinct tokens ever occur); (ii) a tick whose births have centre snapshot tokens x₁..x_m changes the census by c_{t+1}(y)−c_t(y)=#{a: y≡−x_a}: c_t is coordinatewise non-decreasing, Σ_y c_t(y)=M_t; (iii) the set of signed classes present, I(X_t)={[δ_i]_±}, [x]_±={x,−x}, is invariant at every tick, births included: I(X_t)={[a]_±: a∈A₀} | the object is the global multiset, not node identity (the centre's own token is not conserved); (iii) is a token-state quantity, unchanged by the declared phase gauge and by relabelling; whether it is purely relational is undecided, so it does not close TDR-6 | ¬ growth mechanism, ¬ bridge (SG-10, SG-12) | proposed by AZ, accepted with change, proved and owned by TDR-G | <TDRG-ALG-EVENT-INVENTORY | checked by: AZ-NUM-TOKRES-S1, AZ-NUM-TOKRES-S2 (its registration formulation is the object of the per-tick checks of AZ's registered runs; no AZ number depends on it, none is part of this result) @TDRG§6.13",
+      "action": "PRIOR_RESULT_SCOPE_AND_EVIDENCE_NAVIGATION_ONLY_NOT_RECOUNTED"
+    },
+    {
+      "line": 1304,
+      "old_text": "TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED ALG | N=24: C=(1,3,4,5) and C′=(2,4,5,6) have D(C)=D(C′)={1,1,2,2,3,4}; a birth at the centre with token 1, respectively 2, adds {2,4,5,6}, respectively {4,6,7,8}; both realised on the pinned engine with one geometry (k=1, post-advance θ=(0,11,12,13), a K_{1,3} at centre 0) ⇒ D_{t+1} is not a function of D_t: the update needs the centre token(s) and the census | C′=C+1 is a common token shift: D is shift-invariant, the star map is not (<RTG-OFN-ALG-STAR-TOKEN-SHIFT) @TDRG§6.13",
+      "action": "PRIOR_RESULT_SCOPE_AND_EVIDENCE_NAVIGATION_ONLY_NOT_RECOUNTED"
+    },
+    {
+      "line": 1335,
+      "old_text": "TDRG-ALG-BIND3-CYCLE-N24K1 ALG + NUM strong (alias BIND3-CYCLE-N24K1; [conv: v18 path orientation], EV-NOT-RERUN, census bound in TDRG-NUM-ORIENT-EQUIVARIANCE-N24) | N=24, k=1, 3456 post-advance retrigger-entry ICs (|d|_c≤2), exact cycle enumeration, both P₃ rotation conventions (3332/124 each — an inventory statement, not trajectory covariance; the \"relabeling-covariance check\" of v2.12.13 is the ±d mirror-inventory check, v2.12.14): multi-pair recurrent scattering 96.4%, pure AB-bound 3.6%, free/single-pair 0%; bond transfer in-cycle 81.8%; preperiod median 0 (max 830); period median 138, max 1638, 79 lengths (dominant 15, 48, 357, 396, 228, 1638); fully defective K₃=0 | isolated period-2 dyad not a persistent primitive | horizon-based percentages RETRACTED | >NUMGEN DISC-1 (same 3456-seed panel) @TDRG",
+      "action": "PRIOR_RESULT_SCOPE_AND_EVIDENCE_NAVIGATION_ONLY_NOT_RECOUNTED"
+    },
+    {
+      "line": 1336,
+      "old_text": "*BIND3:d-table ALG (sc: N=24, k=1; conv: v18 path orientation) | (d, gcd, |d|_c, ICs, pure%, scatter%, transfer%, ⟨f_AB⟩, ⟨f_AC/BC⟩): ±1 (1,1,1152×2,0,100,82.4,0.290,0.167); ±2 (2,2,576×2,10.8,89.2,80.6,0.319,0.125); ±3 (3,3,1728×2,0,100,97.9,0.143,0.140); ±4 (4,4,1728×2,0,100,90.0,0.155,0.130); ±5 (1,5,1728×2,0,100,97.6,0.139,0.131) | |d|_c≥3 = supplementary one-pass family (10368), not poolable into headline; ±d mirror symmetry PASS | >NUMGEN DISC-2 (same 10368 family) @TDRG",
+      "action": "PRIOR_RESULT_SCOPE_AND_EVIDENCE_NAVIGATION_ONLY_NOT_RECOUNTED"
+    },
+    {
+      "line": 1337,
+      "old_text": "TDRG-NUM-BIND3-PARITY NUM strong (alias BIND3-PARITY; +ALG necessity at N=24; [conv: v18 path orientation]) | N=24, k∈{1,2}: pure-bound survival controlled by parity of d, not marginality; k=2 odd d=±1,±3: 0/6912; even ±2 (deep) 4.3%, ±4 (marginal) 5.2% | mechanism: spectator relative phase steps 2δ_C−d per two ticks; odd d ⇒ gcd(step,24)∈{1,3} ⇒ cannot avoid (2k+1)-point arc; even survivors co-moving δ_C=d/2 (or antipodal shift), sublattice spacing ≥4; zero inconsistencies | replaces BIND3-KNIFE (FAIL) @TDRG",
+      "action": "PRIOR_RESULT_SCOPE_AND_EVIDENCE_NAVIGATION_ONLY_NOT_RECOUNTED"
+    },
+    {
+      "line": 1338,
+      "old_text": "TDRG-NUM-BIND3-SPECTRAL-GATE NUM strong (alias BIND3-SPECTRAL-GATE; [conv: v18 path orientation]) | N=24, k=1, 9216 ICs: all |d_ij|_c>2k ⇒ no autonomous two-node retrigger (0 violations over 4352 ICs in 27 spectrum classes; 1906 episodes in below-threshold controls) | forbids autonomous period-2 retrigger only, not transient band occupancy (SG-13) @TDRG",
+      "action": "PRIOR_RESULT_SCOPE_AND_EVIDENCE_NAVIGATION_ONLY_NOT_RECOUNTED"
+    },
+    {
+      "line": 1339,
+      "old_text": "TDRG-NUM-BIND3-MEMORY-PARITY NUM strong (alias BIND3-MEMORY-PARITY; +COR; [conv: v18 path orientation]) | unstratified f_AB≈0.30 vs 0.15 claim composition-mixed; odd-advance bonds no bias (class (1,2,3): 0.154 vs 0.154); even-advance genuine: (2,2,4) 0.306 vs control 0.183; (2,3,5) 0.382 vs 0.134; (2,5,7) 0.425 vs 0.126; non-binding-entry controls f≈0.13–0.15 | FAIL BIND3-EQUIP @TDRG",
+      "action": "PRIOR_RESULT_SCOPE_AND_EVIDENCE_NAVIGATION_ONLY_NOT_RECOUNTED"
+    },
+    {
+      "line": 1340,
+      "old_text": "TDRG-NUM-BIND3-XFER NUM strong (alias BIND3-XFER; [conv: v18 path orientation]) | transfer 81.8% (retrigger-entry), 90–98% (one-pass); = spectrum reassignment, never spacing creation @TDRG",
+      "action": "PRIOR_RESULT_SCOPE_AND_EVIDENCE_NAVIGATION_ONLY_NOT_RECOUNTED"
+    },
+    {
+      "line": 1341,
+      "old_text": "TDRG-NUM-BIND3-REGEN NUM strong (alias BIND3-REGEN; [conv: v18 path orientation]) | |d_AB|_c>2k initial pairs: pure-AB 0.0%, transfer 95.2%, ⟨f_AB⟩=0.146; P₃ rotation regenerates band-reaching pairs | LEM-RETRIG bounds only pairwise-autonomous binding (SG-11) @TDRG",
+      "action": "PRIOR_RESULT_SCOPE_AND_EVIDENCE_NAVIGATION_ONLY_NOT_RECOUNTED"
+    }
+  ],
+  "static_guards": {
+    "status": "EXECUTED",
+    "parity_witness": {
+      "N": 30,
+      "k": 1,
+      "theta0": [
+        0,
+        15,
+        4
+      ],
+      "delta0": [
+        1,
+        0,
+        8
+      ],
+      "snapshots": [
+        {
+          "j": 0,
+          "theta": [
+            0,
+            15,
+            4
+          ],
+          "tokens": [
+            1,
+            0,
+            8
+          ],
+          "relative": [
+            15,
+            4
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "j": 1,
+          "theta": [
+            0,
+            16,
+            12
+          ],
+          "tokens": [
+            0,
+            1,
+            8
+          ],
+          "relative": [
+            14,
+            12
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "j": 2,
+          "theta": [
+            1,
+            16,
+            20
+          ],
+          "tokens": [
+            1,
+            0,
+            8
+          ],
+          "relative": [
+            15,
+            19
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "j": 3,
+          "theta": [
+            1,
+            17,
+            28
+          ],
+          "tokens": [
+            0,
+            1,
+            8
+          ],
+          "relative": [
+            14,
+            27
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "final_relative": [
+        15,
+        4
+      ],
+      "final_tokens": [
+        1,
+        0,
+        8
+      ],
+      "limit": "Four snapshots under isolated AB swaps; recurrence modulo common phase, not full labelled absolute recurrence, original BIND3 enumeration or basin probability."
+    },
+    "support_witness": {
+      "N": 24,
+      "A0": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "centre": 1,
+      "oldSupport": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "newSupport": [
+        1,
+        3,
+        4,
+        5,
+        23
+      ],
+      "oldSignedClasses": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "newSignedClasses": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "limit": "Static census arithmetic on prior F2 tokens; not new owner result or native run."
+    }
+  },
+  "assertions": [
+    "Six exact publication input blobs",
+    "Five exact source ACTIVE lifecycle declarations; two exact RID and three shorthand shared-home locators",
+    "Exact remaining partition and inherited global counts",
+    "Four separate subrecords at L1374, one at L1371; locator correction and unselected TDR-6 preserved",
+    "Exact residual questions and support-terminology locator retained",
+    "Historical v18 and missing original suites/IC construction guards",
+    "Executed prior N30,k1 odd-d witness, four isolated AB snapshots, relative recurrence only",
+    "Executed prior F2 census arithmetic: unsigned support enlarges; signed-class set unchanged, no engine",
+    "Exact consolidation entry anchors",
+    "Separate preceding query in this turn verified 81 unique TDR-G IDs and exact disjoint eight-shard prior union60, residual21, selected5.",
+    "Separate preceding reads verified TDR-G tagged/frozen equality, D5, original audit, B7a L71–73/82, OFN frozen L948/953 and absent output paths at parent."
+  ],
+  "limitations": [
+    "No new scientific identity, proof adoption, native engine/campaign replay, re-fit, historical certificate authentication, applied coverage or independent review. Two small prior-witness arithmetic checks only.",
+    "Prior 384 global count inherited from exact preceding package; exact TDR-G partition rechecked. Original354 unchanged. A-TDRG-09/10 SESSION not adopted; owner clarification of support wording and k=0 stratification only. Prior N720 rate-provenance ambiguity, BIND3 missing originals and UVM/GEN discrepancies retained."
+  ]
+}
