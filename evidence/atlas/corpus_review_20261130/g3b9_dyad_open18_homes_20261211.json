@@ -1,0 +1,708 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.6",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN07",
+  "claim": "00208",
+  "parent": "bbf50077ada5a82b6cdc1230a230522d19fc692a",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "tag": "atlas-v0.15",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+  },
+  "sources": {
+    "DYAD": {
+      "tag": "dyad-v6.4.24",
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "commit": "f0af6392ed560b55aedc640bc166f0b87f612f7c",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+      "bytes": 285321,
+      "lines_LF": 1638,
+      "manifest_sha256": "10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    },
+    "NUMGEN": {
+      "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 2,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 426,
+    "cumulative_B9_dispositions": 428,
+    "remaining_prior_identity_rows": 297,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 1,
+    "proposed_historical_homes": 1,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 23,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 41,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 1,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-THM-OPEN18",
+      "home": 416,
+      "layer": "D2.L2",
+      "type": "PROPOSED_HISTORICAL_NODE",
+      "grade": "THM-ALG via IA",
+      "action": "RETAIN_HISTORICAL_GRADE_EXPLICIT_NONEXPORT_GUARD",
+      "scope": "Historical first-footprint formulation at its recorded owner grade; missing footprint/branch legality evidence; not available for a new downstream claim.",
+      "repair": "Retain L416 as a historical typed claim home, not a live exportable theorem. Carry the entire owner L602 scope explicitly: footprint predicate, membership/legality of Gamma_3,Gamma_4 and original q_* split not substantiated by recovered archive; evidence obligation OPEN. The step-indexed successor is materially narrower, not an equivalent proof or grade change of the historical statement. PI-supplied C++ file open18_arb_cert3.cpp is identified by its self-name and recorded hash; its own header assigns branch legality and root isolation to separate footprint audits. Stored micro/macro SUCCESS/THM-READY lines verify what was reported, not first-footprint legality or original producer byte identity beyond recorded custody. O4's angular-window-only grid (200000 samples, last match 200000, first match 189308, both steps [3,4] at 10692) is NUM only, no adopted footprint definition. Do not equate angular window with the full ISP safe funnel, crossing predicate, historical footprint or a theorem on all q. Keep historical grade and record, with explicit non-export guard; current OPEN18 closure refers to successor L417. Prior owner reconciliation reports micro MVT and box logic not re-audited; retain. No source recovery search beyond pinned reads, no replay or new owner decision.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-06",
+        "A-DYAD-18",
+        "A-DYAD-19",
+        "A-DYAD-23"
+      ],
+      "evidence": "EV-SRC-READ; selected EV-CODE and stored EV-SRC-REPORTED output inspected; historical footprint evidence OPEN; EV-NOT-RERUN.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 602,
+        "decl_text": "`[THM-ALG via IA]` `[RID: DYAD-THM-OPEN18]` **OPEN 18 closed.** First-footprint branch monotonicity: $dQ/dq>0$ and $d\\Theta/dq<0$ on both branches $\\Gamma_3$, $\\Gamma_4$; $q=q_*$ is the branch split. Certificate: `open18_arb_cert_final.cpp`. `[scope: historical first-footprint formulation; the footprint predicate and branch legality are not substantiated by the recovered archive and are not available for a new downstream claim (evidence obligation open; records/dyad/DYAD_SOURCE_RECOVERY_LIST.md). The separately certified step-indexed content is DYAD-THM-OPEN18-STEP-MONOTONE. The isolation of the $\\rho_4$ zero in $G$ does not establish equivalence with the missing footprint audit.]`",
+        "statement_ranges": [
+          [
+            79,
+            79
+          ],
+          [
+            309,
+            309
+          ],
+          [
+            602,
+            604
+          ],
+          [
+            1191,
+            1192
+          ],
+          [
+            1298,
+            1298
+          ],
+          [
+            1509,
+            1510
+          ],
+          [
+            1579,
+            1580
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              79,
+              79
+            ],
+            "text": "`[THM-ALG via IA]` **OPEN 18 closed (step-indexed).** On the canonical family $(0,q)$: $dQ_3/dq>0$, $d\\Theta_3/dq<0$ on $(0,q_{3/4}]$ and $dQ_4/dq>0$, $d\\Theta_4/dq<0$ on $[q_{3/4},2]$; $q_{3/4}\\approx1.2602142026$ is the zero of $\\rho_4$ in the certificate gap. `DYAD-THM-OPEN18-STEP-MONOTONE`; the historical first-footprint formulation `DYAD-THM-OPEN18` is kept with a scope note (§6.8)"
+          },
+          {
+            "range": [
+              309,
+              309
+            ],
+            "text": "- **OPEN 18** `DYAD-THM-OPEN18-STEP-MONOTONE` :: `[THM-ALG via IA]` ✓ CLOSED — step-indexed monotonicity on the canonical family; the historical first-footprint formulation `DYAD-THM-OPEN18` keeps its grade with a scope note (§6.8)."
+          },
+          {
+            "range": [
+              602,
+              604
+            ],
+            "text": "`[THM-ALG via IA]` `[RID: DYAD-THM-OPEN18]` **OPEN 18 closed.** First-footprint branch monotonicity: $dQ/dq>0$ and $d\\Theta/dq<0$ on both branches $\\Gamma_3$, $\\Gamma_4$; $q=q_*$ is the branch split. Certificate: `open18_arb_cert_final.cpp`. `[scope: historical first-footprint formulation; the footprint predicate and branch legality are not substantiated by the recovered archive and are not available for a new downstream claim (evidence obligation open; records/dyad/DYAD_SOURCE_RECOVERY_LIST.md). The separately certified step-indexed content is DYAD-THM-OPEN18-STEP-MONOTONE. The isolation of the $\\rho_4$ zero in $G$ does not establish equivalence with the missing footprint audit.]`\n\n`[THM-ALG via IA]` [RID: DYAD-THM-OPEN18-STEP-MONOTONE] `[v6.4.23]` `[scope: canonical family $(\\rho_0,\\eta_0)=(0,q)$; step-indexed; the labels $\\Gamma_3:=(0,q_{3/4}]$, $\\Gamma_4:=[q_{3/4},2]$ are a presentation convention, not a footprint-branch claim]` **OPEN 18, step-indexed form.** With $Q_n=\\rho_n^2-\\rho_n\\eta_n+\\eta_n^2$ and $\\Theta_n=\\operatorname{Arg}(\\rho_n+\\omega\\eta_n)$, $\\omega=e^{2\\pi i/3}$, along the orbit of $(0,q)$ (unwrapped $\\eta$, as in the certificate; this is the §6.8 angle wherever $|\\eta_n|<\\pi$): $dQ_3/dq>0$ and $d\\Theta_3/dq<0$ for $q\\in(0,\\,1.26021520256]$; $dQ_4/dq>0$ and $d\\Theta_4/dq<0$ for $q\\in[1.26021320256,\\,2]$. In $G=[1.26021320256,\\,1.26021520256]$, $\\rho_4$ has exactly one zero $q_{3/4}\\in[1.260214202563477114872438560955,\\ 1.260214202563477114872438560958]$, and $\\Theta_4(q_{3/4})=-\\pi/3$ (the ISP-funnel edge). Uniqueness is stated in $G$ only. *Evidence:* DYAD-ART-OPEN18 (macro sweeps $n=3$ on $[0.001,\\inf G]$ and $n=4$ on $[\\sup G,2]$, micro strip on $(0,0.001]$; the program exits 0 unconditionally, so its result is read from its printed lines) and DYAD-ART-INBOX-20261030 checks O1 (isolation) and O3 (both steps on all of $G$). $q_{3/4}$ is not NUMGEN's $q_*$ (a root of $\\eta_6(q)-q$): $\\eta_6(q_{3/4})-q_{3/4}\\approx-0.5537$ (O2)."
+          },
+          {
+            "range": [
+              1191,
+              1192
+            ],
+            "text": "- [RID: DYAD-ART-OPEN18] :: `open18_arb_cert_final.cpp` (recovered as `upload/dyad-sources/rtg-engine/open18_arb_cert3.cpp`, identified by its first line; SHA-256 `a9acb69f532a8535c6e18a1da3658a33587737874436ff7020734fba01d36ae4`, PI-supplied) :: FLINT/Arb certificate of the step-3 and step-4 derivative signs on the canonical family (sweeps outside the gap $G$) :: `[THM-ALG via IA]` ✓ :: Atlas rerun and owner rerun (g++ 13, FLINT 3.0.1), byte-identical output\n- [RID: DYAD-ART-INBOX-20261030] `[v6.4.23]` :: `evidence/dyad/scripts/dyad_inbox_20261030_owner_checks.py` (SHA-256 `21aec87c555b8b68e0ea2e84833b13fae0f1a1a63f3b1c66959805e2791649e1`) and `evidence/dyad/scripts/dyad_inbox_20261030_l902_chain.py` (`aac9996fed172a0784244a1233b0f0b946a6440afb1329a00c09f6f34e477553`); outputs `evidence/dyad/inbox-20261030/` :: O1–O3 (OPEN 18 isolation and gap closure, python-flint 256-bit), O5 ($C_7$ bounds), O6–O7 (row-A constants, FIN with the published ceilings), L1–L3 (displayed chain); controls A–D exit 1 :: evidence for DYAD-THM-OPEN18-STEP-MONOTONE, DYAD-THM-NF-REM-C7-SHARP and DYAD-THM-LPHASE-ROWA-BRIDGE at statement and constant level; OWNER-RUN"
+          },
+          {
+            "range": [
+              1298,
+              1298
+            ],
+            "text": "- **OPEN 18 [scope] (D1):** successor `DYAD-THM-OPEN18-STEP-MONOTONE` (step-indexed monotonicity; $q_{3/4}$ isolated in $G$); `DYAD-THM-OPEN18` keeps its text and grade with a historical-formulation `[scope:]` note; summary lines cite the successor (§1, §2, §6.8, §8, Appendix E). NUMGEN's $q_*$ is a different number."
+          },
+          {
+            "range": [
+              1509,
+              1510
+            ],
+            "text": "| `DYAD-THM-OPEN18` | THM-ALG via IA | historical first-footprint formulation (scope note at the entry) | §6.8 | `open18_arb_cert_final.cpp` (DYAD-ART-OPEN18) | `a9acb69f…6ae4` (recovered, PI-supplied) | FLINT/Arb (C++) | footprint predicate and branch legality: evidence obligation open |\n| `DYAD-THM-OPEN18-STEP-MONOTONE` | THM-ALG via IA — new in v6.4.23 | step-indexed; canonical family | §6.8 | DYAD-ART-OPEN18 and DYAD-ART-INBOX-20261030 (O1, O3) | `a9acb69f…6ae4`; `21aec87c…49e1` | FLINT/Arb (C++); python-flint | $n=3$ on $(0,\\sup G]$, $n=4$ on $[\\inf G,2]$; zero of $\\rho_4$ unique in $G$ |"
+          },
+          {
+            "range": [
+              1579,
+              1580
+            ],
+            "text": "| `DYAD-THM-OPEN18` | historical; certificate rerun 30 Oct 2026 (Atlas, owner) | not recorded | not recorded | not recorded | footprint audits not recovered |\n| `DYAD-THM-OPEN18-STEP-MONOTONE` | v6.4.23 (C++ rerun; O1, O3) | not recorded | not recorded | co-owner mpmath sanity check of $q_{3/4}$ (not an interval certificate) | micro-strip MVT step and box logic not re-audited |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 416,
+        "id": "DYAD-THM-OPEN18",
+        "old_text": "DYAD-THM-OPEN18 THM-ALG(IA) (historical first-footprint formulation; text and grade kept with the owner scope note; current form DYAD-THM-OPEN18-STEP-MONOTONE) | first-footprint branch monotonicity dQ/dq>0, dΘ/dq<0 on Γ₃, Γ₄; q=q* branch split | cert open18_arb_cert_final.cpp | @DYAD§6.8",
+        "type": "PROPOSED_HISTORICAL_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null,
+        "downstream_scope": "HISTORICAL_NONEXPORT"
+      },
+      "prior_candidates": [
+        [
+          416,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-THM-OPEN18-STEP-MONOTONE",
+      "home": 417,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM-ALG via IA",
+      "action": "RETAIN_STEP_INDEXED_SUCCESSOR_WITH_EXPLICIT_EVIDENCE_DOMAINS",
+      "scope": "Current narrower step-indexed monotonicity on canonical (rho0,eta0)=(0,q); overlapping ranges, unwrapped eta; unique rho4 zero only within G.",
+      "repair": "Retain L417 and owner compound IA grade. Use actual certified overlapping intervals n=3 on (0,1.26021520256], n=4 on [1.26021320256,2], with dQ_n/dq>0 and dTheta_n/dq<0 for the stated unwrapped coordinates and local Arg branch; the wrapped-angle identification needs |eta_n|<pi, not global branch continuity from denominator positivity alone. Gamma_3/Gamma_4 presentation meeting at q_{3/4} is not a footprint predicate. Source-reported C++ macro sweeps n3 [0.001,inf G], n4 [sup G,2] and micro (0,0.001] together with O3 both steps on G supply interval coverage. C++ main exits 0 unconditionally; printed SUCCESS/THM-READY matter. O1 stored sign change, nonzero derivative and negative eta4 on G support unique rho4 zero in G only and Theta4=-pi/3 (negative eta4 with rho4=0). Exact decimal arithmetic confirms published outward bracket contains recorded QSTAR+-1e-30 and lies in G; do not promote the printed midpoint digits into certified digits. O2 code L72-74 evaluates eta6(q)-q at arb(QSTAR), not the full isolated root enclosure; report its stored nonzero ball at midpoint, not as an interval check on the exact rho4 root. For a certified nonzero residual on the isolated root, request evaluation over its entire outward enclosure or a justified continuity bound. This is a new evidence-scope clarification, not a refutation of step monotonicity, root isolation or the named-root distinction. NUMGEN q_* is a numerical eta6(q)-q candidate with bracket (0.31562,0.31563), disjoint from the rho4 enclosure, not a second certified root or global uniqueness result. Its v1.22 §6.2 and §9.1 already record the disambiguation/NC-17 closure at dyad-v6.4.24 with no import changed; replace stale v1.21 deferral wording at Atlas L352 in a later anchored edit. Preserve O4 NUM only, previous owner sanity-check versus IA distinction, historical micro MVT/box audit debt, and no new downstream acceptance.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-06",
+        "A-DYAD-07",
+        "A-DYAD-18",
+        "A-DYAD-20",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; selected EV-CODE and stored output inspection, exact decimal endpoint arithmetic only; historical IA owner results source-reported; EV-NOT-RERUN. O2 full-root residual check not present in the inspected code.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 604,
+        "decl_text": "`[THM-ALG via IA]` [RID: DYAD-THM-OPEN18-STEP-MONOTONE] `[v6.4.23]` `[scope: canonical family $(\\rho_0,\\eta_0)=(0,q)$; step-indexed; the labels $\\Gamma_3:=(0,q_{3/4}]$, $\\Gamma_4:=[q_{3/4},2]$ are a presentation convention, not a footprint-branch claim]` **OPEN 18, step-indexed form.** With $Q_n=\\rho_n^2-\\rho_n\\eta_n+\\eta_n^2$ and $\\Theta_n=\\operatorname{Arg}(\\rho_n+\\omega\\eta_n)$, $\\omega=e^{2\\pi i/3}$, along the orbit of $(0,q)$ (unwrapped $\\eta$, as in the certificate; this is the §6.8 angle wherever $|\\eta_n|<\\pi$): $dQ_3/dq>0$ and $d\\Theta_3/dq<0$ for $q\\in(0,\\,1.26021520256]$; $dQ_4/dq>0$ and $d\\Theta_4/dq<0$ for $q\\in[1.26021320256,\\,2]$. In $G=[1.26021320256,\\,1.26021520256]$, $\\rho_4$ has exactly one zero $q_{3/4}\\in[1.260214202563477114872438560955,\\ 1.260214202563477114872438560958]$, and $\\Theta_4(q_{3/4})=-\\pi/3$ (the ISP-funnel edge). Uniqueness is stated in $G$ only. *Evidence:* DYAD-ART-OPEN18 (macro sweeps $n=3$ on $[0.001,\\inf G]$ and $n=4$ on $[\\sup G,2]$, micro strip on $(0,0.001]$; the program exits 0 unconditionally, so its result is read from its printed lines) and DYAD-ART-INBOX-20261030 checks O1 (isolation) and O3 (both steps on all of $G$). $q_{3/4}$ is not NUMGEN's $q_*$ (a root of $\\eta_6(q)-q$): $\\eta_6(q_{3/4})-q_{3/4}\\approx-0.5537$ (O2).",
+        "statement_ranges": [
+          [
+            79,
+            79
+          ],
+          [
+            339,
+            340
+          ],
+          [
+            590,
+            606
+          ],
+          [
+            1191,
+            1192
+          ],
+          [
+            1298,
+            1302
+          ],
+          [
+            1510,
+            1510
+          ],
+          [
+            1580,
+            1580
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              79,
+              79
+            ],
+            "text": "`[THM-ALG via IA]` **OPEN 18 closed (step-indexed).** On the canonical family $(0,q)$: $dQ_3/dq>0$, $d\\Theta_3/dq<0$ on $(0,q_{3/4}]$ and $dQ_4/dq>0$, $d\\Theta_4/dq<0$ on $[q_{3/4},2]$; $q_{3/4}\\approx1.2602142026$ is the zero of $\\rho_4$ in the certificate gap. `DYAD-THM-OPEN18-STEP-MONOTONE`; the historical first-footprint formulation `DYAD-THM-OPEN18` is kept with a scope note (§6.8)"
+          },
+          {
+            "range": [
+              339,
+              340
+            ],
+            "text": "**[SG-8]** ISP pre-crossing tables built from sector membership alone are diagnostic overlays. Canonical pre-crossing requires: $\\rho<0$, $\\sin\\eta<0$, $\\rho-\\sin\\eta\\ge0$.  \nViolation: Treating sector-based ISP tables as theorem-grade pre-crossing certification."
+          },
+          {
+            "range": [
+              590,
+              606
+            ],
+            "text": "### §6.8 ISP Transport and Footprint — entry grades: THM-ALG via IA, ALG {#sec-6-8-transport}\n\n> **[Local guard SG-8 applies]**\n> **[Local guard SG-9 applies]**\n\n`[ALG]` `[scope: structure]` **Cubic-vector truncation only.** At cubic vector order:\n$$Q_{m+1}=Q_m-Q_m^2+\\tfrac{19}{12}Q_m^3+O(Q_m^4),\\quad\\Theta_{m+1}=\\Theta_m-\\tau Q_m+O(Q_m^2).$$\n\n> The $19/12$ coefficient is the cubic-vector truncation contribution — it is not the raw fixed-radius angular-mean coefficient $47/54$ (§6.5). These are distinct objects; do not substitute one for the other.\n\n`[ALG]` **Overshoot $R$ monotonicity.** $R$ is monotone non-decreasing in $\\Theta$; strict monotonicity can fail only at isolated $Q=(2k-1)^2\\pi^2$.\n\n`[THM-ALG via IA]` `[RID: DYAD-THM-OPEN18]` **OPEN 18 closed.** First-footprint branch monotonicity: $dQ/dq>0$ and $d\\Theta/dq<0$ on both branches $\\Gamma_3$, $\\Gamma_4$; $q=q_*$ is the branch split. Certificate: `open18_arb_cert_final.cpp`. `[scope: historical first-footprint formulation; the footprint predicate and branch legality are not substantiated by the recovered archive and are not available for a new downstream claim (evidence obligation open; records/dyad/DYAD_SOURCE_RECOVERY_LIST.md). The separately certified step-indexed content is DYAD-THM-OPEN18-STEP-MONOTONE. The isolation of the $\\rho_4$ zero in $G$ does not establish equivalence with the missing footprint audit.]`\n\n`[THM-ALG via IA]` [RID: DYAD-THM-OPEN18-STEP-MONOTONE] `[v6.4.23]` `[scope: canonical family $(\\rho_0,\\eta_0)=(0,q)$; step-indexed; the labels $\\Gamma_3:=(0,q_{3/4}]$, $\\Gamma_4:=[q_{3/4},2]$ are a presentation convention, not a footprint-branch claim]` **OPEN 18, step-indexed form.** With $Q_n=\\rho_n^2-\\rho_n\\eta_n+\\eta_n^2$ and $\\Theta_n=\\operatorname{Arg}(\\rho_n+\\omega\\eta_n)$, $\\omega=e^{2\\pi i/3}$, along the orbit of $(0,q)$ (unwrapped $\\eta$, as in the certificate; this is the §6.8 angle wherever $|\\eta_n|<\\pi$): $dQ_3/dq>0$ and $d\\Theta_3/dq<0$ for $q\\in(0,\\,1.26021520256]$; $dQ_4/dq>0$ and $d\\Theta_4/dq<0$ for $q\\in[1.26021320256,\\,2]$. In $G=[1.26021320256,\\,1.26021520256]$, $\\rho_4$ has exactly one zero $q_{3/4}\\in[1.260214202563477114872438560955,\\ 1.260214202563477114872438560958]$, and $\\Theta_4(q_{3/4})=-\\pi/3$ (the ISP-funnel edge). Uniqueness is stated in $G$ only. *Evidence:* DYAD-ART-OPEN18 (macro sweeps $n=3$ on $[0.001,\\inf G]$ and $n=4$ on $[\\sup G,2]$, micro strip on $(0,0.001]$; the program exits 0 unconditionally, so its result is read from its printed lines) and DYAD-ART-INBOX-20261030 checks O1 (isolation) and O3 (both steps on all of $G$). $q_{3/4}$ is not NUMGEN's $q_*$ (a root of $\\eta_6(q)-q$): $\\eta_6(q_{3/4})-q_{3/4}\\approx-0.5537$ (O2).\n\n`[ALG]` `[scope: structure]` **ISP-safe funnel:** $\\mathcal{S}_{\\rm ISP}:=\\{(Q,\\Theta):Q<Q_c,\\Theta\\in[-2\\pi/3,-\\pi/3]\\}$."
+          },
+          {
+            "range": [
+              1191,
+              1192
+            ],
+            "text": "- [RID: DYAD-ART-OPEN18] :: `open18_arb_cert_final.cpp` (recovered as `upload/dyad-sources/rtg-engine/open18_arb_cert3.cpp`, identified by its first line; SHA-256 `a9acb69f532a8535c6e18a1da3658a33587737874436ff7020734fba01d36ae4`, PI-supplied) :: FLINT/Arb certificate of the step-3 and step-4 derivative signs on the canonical family (sweeps outside the gap $G$) :: `[THM-ALG via IA]` ✓ :: Atlas rerun and owner rerun (g++ 13, FLINT 3.0.1), byte-identical output\n- [RID: DYAD-ART-INBOX-20261030] `[v6.4.23]` :: `evidence/dyad/scripts/dyad_inbox_20261030_owner_checks.py` (SHA-256 `21aec87c555b8b68e0ea2e84833b13fae0f1a1a63f3b1c66959805e2791649e1`) and `evidence/dyad/scripts/dyad_inbox_20261030_l902_chain.py` (`aac9996fed172a0784244a1233b0f0b946a6440afb1329a00c09f6f34e477553`); outputs `evidence/dyad/inbox-20261030/` :: O1–O3 (OPEN 18 isolation and gap closure, python-flint 256-bit), O5 ($C_7$ bounds), O6–O7 (row-A constants, FIN with the published ceilings), L1–L3 (displayed chain); controls A–D exit 1 :: evidence for DYAD-THM-OPEN18-STEP-MONOTONE, DYAD-THM-NF-REM-C7-SHARP and DYAD-THM-LPHASE-ROWA-BRIDGE at statement and constant level; OWNER-RUN"
+          },
+          {
+            "range": [
+              1298,
+              1302
+            ],
+            "text": "- **OPEN 18 [scope] (D1):** successor `DYAD-THM-OPEN18-STEP-MONOTONE` (step-indexed monotonicity; $q_{3/4}$ isolated in $G$); `DYAD-THM-OPEN18` keeps its text and grade with a historical-formulation `[scope:]` note; summary lines cite the successor (§1, §2, §6.8, §8, Appendix E). NUMGEN's $q_*$ is a different number.\n- **Registrations (D2, D3):** `DYAD-THM-NF-REM-C7-SHARP` ($C_7\\le85.1$ / $27.7$) and `DYAD-THM-LPHASE-ROWA-BRIDGE` ($c_Q=0.79246$, $c'_Q=0.36916$), §6.14.\n- **[COR] displayed decimals:** NF-REM table certificate values; L-PHASE proof outline $0.36915/1.51632/1.06252/1.61112\\to0.36916/1.51633/1.06253/1.61115$; $\\tfrac{403}{250}$ and all adopted constants unchanged.\n- **Consumer register (D4–D7):** §7.0, §7 and the NUMGEN import state in §6.14 and §7.0a to NUMGEN v1.21, RECOG v0.3.26, OFN v0.12, Genesis v2.9, Programme v1.3, Methodology v1.4; receipts N4/N6/N14 (OFN), N15 (NUMGEN).\n- No existing RID, grade or OPEN status changed; three result RIDs and one artifact RID (DYAD-ART-INBOX-20261030) added. Evidence: `evidence/dyad/scripts/dyad_inbox_20261030_owner_checks.py`, `evidence/dyad/scripts/dyad_inbox_20261030_l902_chain.py` (DYAD-ART-INBOX-20261030). Reconciliation `records/dyad/DYAD_INBOX_20261030_RECONCILIATION.md`; release record `records/dyad/RTG_DYADIC_v6_4_23_RELEASE_RECORD.md`; predecessor tag `dyad-v6.4.22`."
+          },
+          {
+            "range": [
+              1510,
+              1510
+            ],
+            "text": "| `DYAD-THM-OPEN18-STEP-MONOTONE` | THM-ALG via IA — new in v6.4.23 | step-indexed; canonical family | §6.8 | DYAD-ART-OPEN18 and DYAD-ART-INBOX-20261030 (O1, O3) | `a9acb69f…6ae4`; `21aec87c…49e1` | FLINT/Arb (C++); python-flint | $n=3$ on $(0,\\sup G]$, $n=4$ on $[\\inf G,2]$; zero of $\\rho_4$ unique in $G$ |"
+          },
+          {
+            "range": [
+              1580,
+              1580
+            ],
+            "text": "| `DYAD-THM-OPEN18-STEP-MONOTONE` | v6.4.23 (C++ rerun; O1, O3) | not recorded | not recorded | co-owner mpmath sanity check of $q_{3/4}$ (not an interval certificate) | micro-strip MVT step and box logic not re-audited |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 417,
+        "id": "DYAD-THM-OPEN18-STEP-MONOTONE",
+        "old_text": "DYAD-THM-OPEN18-STEP-MONOTONE THM-ALG(IA) (v6.4.23) | sc: canonical family (ρ₀,η₀)=(0,q); step-indexed; the labels Γ₃:=(0,q_{3/4}], Γ₄:=[q_{3/4},2] are a presentation convention, not a footprint-branch claim | Q_n=ρ_n²−ρ_nη_n+η_n², Θ_n=Arg(ρ_n+ωη_n), ω=e^{2πi/3}, unwrapped η: dQ₃/dq>0, dΘ₃/dq<0 on (0,1.26021520256]; dQ₄/dq>0, dΘ₄/dq<0 on [1.26021320256,2]; in G=[1.26021320256,1.26021520256] ρ₄ has exactly one zero q_{3/4}∈[1.260214202563477114872438560955, 1.260214202563477114872438560958], Θ₄(q_{3/4})=−π/3 (the ISP-funnel edge); uniqueness stated in G only | q_{3/4} ≠ NUMGEN q_* (a root of η₆(q)−q): η₆(q_{3/4})−q_{3/4}≈−0.5537 | cert DYAD-ART-OPEN18 (macro sweeps n=3 on [0.001, inf G] and n=4 on [sup G, 2], micro strip on (0,0.001]; the program exits 0 unconditionally, its result is read from its printed lines), DYAD-ART-INBOX-20261030 (O1–O3) | @DYAD§6.8",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null,
+        "downstream_scope": "OWNER_STEP_INDEXED_SCOPE_ONLY"
+      },
+      "prior_candidates": [
+        [
+          352,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          382,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          416,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          417,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 352,
+          "layer": "D2.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*NUMGEN:qstar-witness NUM(HP) | canonical family ρ₀=0: 120-digit bisection root q*=0.315625883659561602974267621967906111219946754…, bracket (0.31562,0.31563) for η₆(q)−q; ρ₆=0.0307238042627433867190601685564488191195569081…, Q₀=0.0996196984358791160983187970418465600227462970…, Q₆=0.0908664227144426977744415962653614974931240880…, Q₆−Q₀=−0.00875327572143641832387720077648506252962220892…; scan (0.005,2.0] step 0.005: one sign change (uniqueness at scan resolution only) | existence/location NUM until Arb certificate | ≠ DYAD q_{3/4} (DYAD-THM-OPEN18-STEP-MONOTONE: η₆(q_{3/4})−q_{3/4}≈−0.5537; two different numbers under one symbol; NUMGEN defers the cross-citation, v1.21 NC-17) | @NUMGEN§6.2"
+        },
+        {
+          "line": 382,
+          "layer": "D2.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*DYAD:closed-modules | DYAD-OPEN-SPIRAL-RESIDUAL (OPEN 3) CLOSED within its defined scope: 3a OPEN3-LEADING + OPEN3-SPIRAL-REM, 3b OPEN3-ASYMPTOTIC-PHASE (T1/T2 ·c R9), 3c historical-fit comparison (*DYAD:historical-fit-P0) · DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER (OPEN 21) CLOSED by OPEN21-PRIMITIVE-PHASE-REMAINDER (·c R9) · DYAD-OPEN-FORMAL-CENTRALIZER (OPEN 19) CLOSED formal scope by FORMAL-CENTRALIZER, FORMAL-INVOLUTION-UNIQUE, CENT-KERNEL (realization → OPEN 20) · DYAD-OPEN-B5-ALLP (closed lifecycle item, untagged; not an owner RID of a result) CLOSED by DYAD-ALG-B5-ALLP-NONVANISHING · OPEN 1 (C21), OPEN 11, OPEN 13 (archived, LIEGAUGE-NORM), OPEN 17 (through a₂), OPEN 18 closed (current form DYAD-THM-OPEN18-STEP-MONOTONE) | @DYAD§2"
+        },
+        {
+          "line": 416,
+          "layer": "D2.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "DYAD-THM-OPEN18 THM-ALG(IA) (historical first-footprint formulation; text and grade kept with the owner scope note; current form DYAD-THM-OPEN18-STEP-MONOTONE) | first-footprint branch monotonicity dQ/dq>0, dΘ/dq<0 on Γ₃, Γ₄; q=q* branch split | cert open18_arb_cert_final.cpp | @DYAD§6.8"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            908,
+            923
+          ],
+          "text": "```text\nq_* = 0.315625883659561602974267621967906111219946754...\n```\n\nwith a sign-changing bracket `(0.31562,0.31563)` for `eta_6(q)-q`. At the high-precision root candidate,\n\n```text\nrho_6 = 0.0307238042627433867190601685564488191195569081...,\nQ_0   = 0.0996196984358791160983187970418465600227462970...,\nQ_6   = 0.0908664227144426977744415962653614974931240880...,\nQ_6-Q_0 = -0.00875327572143641832387720077648506252962220892....\n```\n\nA scan on `(0.005,2.0]` with step `0.005` finds exactly one sign-change bracket. This is **uniqueness at the stated scan resolution**, not a global uniqueness theorem. Exact existence/location remains `[NUM]` until the accepted interval/Arb certificate is run. `q_*` is not Dyadic's branch-split value `q_{3/4} ≈ 1.2602142`, a zero of `rho_4` with `eta_6(q_{3/4})-q_{3/4} ≈ -0.5537` (`DYAD-THM-OPEN18-STEP-MONOTONE`, `dyad-v6.4.24` §6.8): different objects.\n\n`[RESULT] [from: ALG] [conditional on an exact return root]` **Exact witness identities and active memory.** If `eta_6=eta_0=q_*` exactly on the canonical family `rho_0=0`, then one-line primitive-map algebra gives",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            2781,
+            2781
+          ],
+          "text": "| `q_{3/4}` answer; N15 receipt; v6.4.24 unchanged imports | Dyadic (v6.4.23, v6.4.24) | accept: §6.2 disambiguation; NC-17 closed; no import changed |",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-ALG-A1A2-LIEGAUGE",
+    "DYAD-ALG-BRIDGE-LEMMA",
+    "DYAD-ALG-KP-FRAME-SCALE",
+    "DYAD-THM-OPEN11",
+    "DYAD-ALG-NU5-P5",
+    "DYAD-ALG-GLATTICE5",
+    "DYAD-ALG-VANISH-B2",
+    "DYAD-ALG-VANISH-B3",
+    "DYAD-ALG-VANISH-B4",
+    "DYAD-ALG-B5-ALLP-NONVANISHING",
+    "DYAD-CAND-P0-DYADIC",
+    "DYAD-ALG-Q3-DEG2-CANCEL",
+    "DYAD-THM-Q403-PHASELAW",
+    "DYAD-ALG-PROTECTION-MATRIX",
+    "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+    "DYAD-ALG-NF6",
+    "DYAD-ALG-NF6-OBS",
+    "DYAD-ALG-P5-RADIAL",
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "evidence_readbacks": [
+    {
+      "path": "upload/dyad-sources/rtg-engine/open18_arb_cert3.cpp",
+      "git_blob": "09ed17a5ba32833d1d48c3605ce1312085fd32b4",
+      "scope": "header and micro/main code",
+      "lines": [
+        {
+          "range": [
+            1,
+            5
+          ],
+          "text": "// open18_arb_cert_final.cpp\n// Independent Arb/C++ certification for RTG OPEN 18\n// Certifies derivative signs and Theta-denominator positivity via Adaptive Bisection.\n// Note: Branch legality and q_* root isolation are supplied by independent footprint audits.\n"
+        },
+        {
+          "range": [
+            305,
+            365
+          ],
+          "text": "int certify_micro(slong prec) {\n    arb_t q_iv, a, b;\n    arb_init(q_iv); arb_init(a); arb_init(b);\n    \n    arb_set_ui(a, 0);\n    arb_set_str(b, \"0.001\", prec);\n    \n    set_interval(q_iv, a, b, prec);\n    \n    arb_t r, e, dr, de, d2r, d2e, d3r, d3e;\n    arb_init(r); arb_init(e); arb_init(dr); arb_init(de);\n    arb_init(d2r); arb_init(d2e); arb_init(d3r); arb_init(d3e);\n    \n    evaluate(r, e, dr, de, d2r, d2e, d3r, d3e, q_iv, 3, prec);\n    \n    arb_t res_d2Q, res_d2N;\n    arb_init(res_d2Q); arb_init(res_d2N);\n    \n    d2Q_calc(res_d2Q, r, e, dr, de, d2r, d2e, prec);\n    d2Ntheta_calc(res_d2N, r, e, dr, de, d2r, d2e, d3r, d3e, prec);\n    \n    printf(\"--- Micro Certificate: q in (0, 0.001] ---\\n\");\n    printf(\"d^2Q_3/dq^2 interval:   \"); arb_printn(res_d2Q, 15, 0); printf(\"\\n\");\n    printf(\"d^2N_Th,3/dq^2 int.:    \"); arb_printn(res_d2N, 15, 0); printf(\"\\n\");\n    \n    int ok = arb_is_positive(res_d2Q) && arb_is_negative(res_d2N);\n    \n    arb_clear(q_iv); arb_clear(a); arb_clear(b);\n    arb_clear(r); arb_clear(e); arb_clear(dr); arb_clear(de);\n    arb_clear(d2r); arb_clear(d2e); arb_clear(d3r); arb_clear(d3e);\n    arb_clear(res_d2Q); arb_clear(res_d2N);\n    \n    return ok;\n}\n\nint main() {\n    slong prec = 400; // ~120 decimal digits\n\n    printf(\"========================================================================\\n\");\n    printf(\"OPEN 18 Arb/C++ Independent Certification (Adaptive Bisection + Denom Check)\\n\");\n    printf(\"========================================================================\\n\\n\");\n\n    int ok1 = certify_micro(prec);\n    if (ok1) printf(\"[SUCCESS] Micro-strip bounds strictly verified via Arb MVT.\\n\\n\");\n    else printf(\"[FAIL] Micro-strip bounds failed.\\n\\n\");\n    \n    printf(\"--- Macro Sweeps (Adaptive Bounds) ---\\n\");\n    printf(\"Gamma_3 macro sweep (n=3): \");\n    fflush(stdout);\n    int ok2 = sweep_macro_adaptive(3, \"0.001\", \"1.26021320256\", prec);\n    \n    printf(\"Gamma_4 macro sweep (n=4): \");\n    fflush(stdout);\n    int ok3 = sweep_macro_adaptive(4, \"1.26021520256\", \"2.0\", prec);\n    \n    if (ok1 && ok2 && ok3) {\n        printf(\"\\n[THM-READY] All interval phase pieces natively closed in FLINT/Arb!\\n\");\n    }\n    \n    return 0;\n}"
+        }
+      ]
+    },
+    {
+      "path": "evidence/dyad/scripts/dyad_inbox_20261030_owner_checks.py",
+      "git_blob": "ee4e70a7d04ef96a9513d2f4ca8204f864165aa9",
+      "scope": "O1–O4 selected code",
+      "lines": [
+        {
+          "range": [
+            43,
+            44
+          ],
+          "text": "QSTAR = '1.26021420256347711487243856095650439'\nGAP = ('1.26021320256', '1.26021520256')"
+        },
+        {
+          "range": [
+            50,
+            110
+          ],
+          "text": "def d1_checks(control):\n    from flint import arb, ctx\n    ctx.prec = 256\n    def step(r, e, dr, de):\n        s, c = e.sin(), e.cos(); ex = r.exp()\n        return r - s, e + ex - 1 - s, dr - c * de, de + ex * dr - c * de\n    def orb(q, n):\n        r, e, dr, de = arb(0), q, arb(0), arb(1)\n        for _ in range(n): r, e, dr, de = step(r, e, dr, de)\n        return r, e, dr, de\n    lo, hi = arb(GAP[0]).lower(), arb(GAP[1]).upper()\n    G = arb((lo + hi) / 2, (hi - lo) / 2)\n    qs = arb(QSTAR) + (arb('1e-20') if control == 'A' else 0)\n    eps = arb('1e-30')\n    rm = orb(qs - eps, 4)[0]; rp = orb(qs + eps, 4)[0]\n    _, e4, d4, _ = orb(G, 4)\n    out, ok = {}, {}\n    ok['O1_sign_change'] = bool((rm > 0 and rp < 0) or (rm < 0 and rp > 0))\n    ok['O1_derivative_nonzero_on_gap'] = bool(not d4.contains(0))\n    ok['O1_eta4_negative_on_gap'] = bool(e4 < 0)\n    out['O1'] = {'q_star_36_digits': QSTAR, 'enclosure_half_width': '1e-30', 'rho4_at_q*-1e-30': rm.str(6), 'rho4_at_q*+1e-30': rp.str(6),\n                 'drho4_dq_on_gap': d4.str(8), 'eta4_on_gap': e4.str(8)}\n    r6, e6, _, _ = orb(arb(QSTAR), 6)\n    ok['O2_eta6_minus_q_nonzero'] = bool(not (e6 - arb(QSTAR)).contains(0))\n    out['O2'] = {'eta6(q*)-q*': (e6 - arb(QSTAR)).str(10), 'numgen_q*_prefix': '0.3156258836595616'}\n    o3 = {}\n    for n in (3, 4):\n        r, e, dr, de = orb(G, n)\n        dQ = (2 * r - e) * dr + (2 * e - r) * de; N = r * de - e * dr; den = (2 * r - e) ** 2 + 3 * e * e\n        ok['O3_n%d' % n] = bool(dQ > 0 and N < 0 and den > 0)\n        o3['n=%d' % n] = {'dQ_dq': dQ.str(6), 'N_Theta': N.str(6), 'denominator': den.str(6)}\n    out['O3'] = o3\n    # O4: [NUM] grid reading (double precision)\n    w = complex(-0.5, math.sqrt(3) / 2); qsf = float(QSTAR)\n    def forb(q, n=6):\n        r, e = 0.0, q; o = [(r, e)]\n        for _ in range(n): r, e = r - math.sin(e), e + math.expm1(r) - math.sin(e); o.append((r, e))\n        return o\n    inwin = lambda t: -2 * math.pi / 3 <= t <= -math.pi / 3\n    M = 200000; last_ok = first_ok = 0; sets = {}\n    for i in range(1, M + 1):\n        q = 2.0 * i / M; o = forb(q)\n        ks = [k for k in range(1, 7) if inwin(cmath.phase(complex(o[k][0], 0) + w * o[k][1]))]\n        expn = 3 if q < qsf else 4\n        last_ok += bool(ks) and max(ks) == expn; first_ok += bool(ks) and min(ks) == expn\n        sets[str(ks)] = sets.get(str(ks), 0) + 1\n    import mpmath as mp\n    mp.mp.dps = 30\n    wm = (-1 + mp.sqrt(3) * 1j) / 2; Qc = mp.asin(mp.log(2)) ** 2\n    def morb(q, n):\n        r, e = mp.mpf(0), q\n        for _ in range(n): r, e = r - mp.sin(e), e + mp.expm1(r) - mp.sin(e)\n        return r, e\n    th = lambda p: mp.arg(p[0] + wm * p[1]); Qf = lambda p: p[0] ** 2 - p[0] * p[1] + p[1] ** 2\n    q3w = mp.findroot(lambda q: th(morb(q, 3)) + 2 * mp.pi / 3, 1.3)\n    q3c = mp.findroot(lambda q: Qf(morb(q, 3)) - Qc, 1.35); q4c = mp.findroot(lambda q: Qf(morb(q, 4)) - Qc, 1.95)\n    out['O4_NUM'] = {'grid_points': M, 'last_window_step_matches_split': last_ok, 'first_window_step_matches_split': first_ok,\n                     'window_step_sets': dict(sorted(sets.items())), 'Theta_3=-2pi/3_at_q': mp.nstr(q3w, 15),\n                     'Q_3=Q_c_at_q': mp.nstr(q3c, 15), 'Q_4=Q_c_at_q': mp.nstr(q4c, 15), 'Q_c': mp.nstr(Qc, 15),\n                     'status': 'NUM reading only; not a certificate of branch legality'}\n    return ok, out"
+        }
+      ]
+    },
+    {
+      "path": "evidence/dyad/inbox-20261030/open18_arb_cert3_owner_rerun.out.txt",
+      "git_blob": "6ad0598bcacf16378b5830643f4c3ac3317880b7",
+      "scope": "stored C++ printed owner output",
+      "text": "========================================================================\nOPEN 18 Arb/C++ Independent Certification (Adaptive Bisection + Denom Check)\n========================================================================\n\n--- Micro Certificate: q in (0, 0.001] ---\nd^2Q_3/dq^2 interval:   [2.0 +/- 0.0473]\nd^2N_Th,3/dq^2 int.:    [-1.0 +/- 0.0242]\n[SUCCESS] Micro-strip bounds strictly verified via Arb MVT.\n\n--- Macro Sweeps (Adaptive Bounds) ---\nGamma_3 macro sweep (n=3): [SUCCESS] Certified strictly using 11701 adaptively refined boxes.\nGamma_4 macro sweep (n=4): [SUCCESS] Certified strictly using 81 adaptively refined boxes.\n\n[THM-READY] All interval phase pieces natively closed in FLINT/Arb!\n"
+    },
+    {
+      "path": "evidence/dyad/inbox-20261030/owner_checks.json",
+      "git_blob": "d5f89301b5c548b643eefe55428ce60927661285",
+      "scope": "stored owner O1–O4 subset",
+      "gates": {
+        "O1_derivative_nonzero_on_gap": true,
+        "O1_eta4_negative_on_gap": true,
+        "O1_sign_change": true,
+        "O2_eta6_minus_q_nonzero": true,
+        "O3_n3": true,
+        "O3_n4": true
+      },
+      "O1": {
+        "drho4_dq_on_gap": "[-0.6849 +/- 2.57e-5]",
+        "enclosure_half_width": "1e-30",
+        "eta4_on_gap": "[-0.5639 +/- 4.50e-5]",
+        "q_star_36_digits": "1.26021420256347711487243856095650439",
+        "rho4_at_q*+1e-30": "[-6.84881e-31 +/- 1.30e-38]",
+        "rho4_at_q*-1e-30": "[6.84887e-31 +/- 3.60e-39]"
+      },
+      "O2": {
+        "eta6(q*)-q*": "[-0.5536956463 +/- 2.49e-11]",
+        "numgen_q*_prefix": "0.3156258836595616"
+      },
+      "O3": {
+        "n=3": {
+          "N_Theta": "[-0.4761 +/- 3.07e-5]",
+          "dQ_dq": "[0.7901 +/- 4.30e-5]",
+          "denominator": "[2.0739 +/- 6.12e-5]"
+        },
+        "n=4": {
+          "N_Theta": "[-0.3862 +/- 3.42e-5]",
+          "dQ_dq": "[0.2134 +/- 9.00e-5]",
+          "denominator": "[1.2718 +/- 8.70e-5]"
+        }
+      },
+      "O4_NUM": {
+        "Q_3=Q_c_at_q": "1.34159703299155",
+        "Q_4=Q_c_at_q": "1.97865695123502",
+        "Q_c": "0.586520394118865",
+        "Theta_3=-2pi/3_at_q": "1.3671304521669",
+        "first_window_step_matches_split": 189308,
+        "grid_points": 200000,
+        "last_window_step_matches_split": 200000,
+        "status": "NUM reading only; not a certificate of branch legality",
+        "window_step_sets": {
+          "[3, 4]": 10692,
+          "[3]": 126021,
+          "[4]": 63287
+        }
+      }
+    },
+    {
+      "path": "records/dyad/DYAD_INBOX_20261030_RECONCILIATION.md",
+      "git_blob": "7875655d0a74149637c252c7863467fd9f466f6b",
+      "scope": "prior reconciliation",
+      "lines": [
+        {
+          "range": [
+            41,
+            62
+          ],
+          "text": "**Why a successor.** The adopted `DYAD-THM-OPEN18` (L600) claims *first-footprint branch* monotonicity on $\\Gamma_3,\\Gamma_4$, with $q_*$ as the branch split. Its branch predicate is defined only in footprint audits that are not in the repository. The certified content now available is narrower. It is monotonicity of the step-3 and step-4 quantities on declared $q$-intervals, plus an isolated zero of $\\rho_4$. It carries no claim that these intervals are footprint branches. Under §4.4 that is a materially narrower proposition. No written equivalence argument exists that would let the old RID stand for it.\n\n**Proposed successor** (name for review: `DYAD-THM-OPEN18-STEP-MONOTONE`), `[THM-ALG via IA]`:\n\n> On the canonical family $(\\rho_0,\\eta_0)=(0,q)$ of the primitive map, with $Q_n=\\rho_n^2-\\rho_n\\eta_n+\\eta_n^2$ and $\\Theta_n=\\operatorname{Arg}(\\rho_n+\\omega\\eta_n)$: $dQ_3/dq>0$ and $d\\Theta_3/dq<0$ for $q\\in(0,\\,1.26021520256]$; $dQ_4/dq>0$ and $d\\Theta_4/dq<0$ for $q\\in[1.26021320256,\\,2]$. In $G=[1.26021320256,\\,1.26021520256]$, $\\rho_4$ has exactly one zero $q_{3/4}\\in[1.260214202563477114872438560955,\\ 1.260214202563477114872438560958]$, and $\\Theta_4(q_{3/4})=-\\pi/3$. `[scope: step-indexed; the labels $\\Gamma_3:=(0,q_{3/4}]$, $\\Gamma_4:=[q_{3/4},2]$ are an adopted presentation convention, not a footprint-branch claim]`\n\nThe statement uses the certified overlapping ranges. The presentation intervals meet at $q_{3/4}$, and both lie inside the certified ranges.\n\n**Evidence:**\n- DYAD-ART-OPEN18, `open18_arb_cert3.cpp` (self-named `open18_arb_cert_final.cpp`), SHA-256 `a9acb69f532a8535c6e18a1da3658a33587737874436ff7020734fba01d36ae4`, PI-supplied.\n  - Owner rerun (g++ 13, FLINT 3.0.1): micro strip, $\\Gamma_3$ 11 701 boxes, $\\Gamma_4$ 81 boxes, all SUCCESS.\n  - The output is byte-identical to the Atlas rerun (`45b30e01…4163`).\n  - The micro-strip MVT step and the box logic are not re-audited by either owner.\n- Owner checks O1 (isolation in $G$) and O3 (gap closure for $n=3,4$).\n\n**Old RID.** `DYAD-THM-OPEN18` keeps its adopted verdict and text, with one `[scope:]` note: \"the definition of the first footprint, the branch membership of $\\Gamma_3,\\Gamma_4$ and the root isolation of $q_*$ rest on footprint audits not in the repository record (`records/dyad/DYAD_SOURCE_RECOVERY_LIST.md`). The certified step-indexed content is `DYAD-THM-OPEN18-STEP-MONOTONE`.\"\n- The OPEN 18 \"closed\" lines at L12, L79 and L307 cite the successor.\n- §8 `DYAD-ART-OPEN18` (L1162) and the evidence row (L1456) get the recovered hash and the owner-check evidence.\n\n**Not adopted as a definition.** The `[NUM]` reading \"last step $k\\le6$ in the angular window\" reproduces the certificate's split on a 200 000-point grid, but it is recorded as an observation only. A footprint `[DEF]` with its own legality certificate would be a separate later item.\n\n**Symbol.** The Dyadic value becomes $q_{3/4}$ (pattern of $q_{10/11}$, L642). NUMGEN keeps $q_*$. NC-17 closes on NUMGEN's side as a disambiguation, not as a common-root statement."
+        },
+        {
+          "range": [
+            122,
+            127
+          ],
+          "text": "- **D1 successor:** accepted, with the name `DYAD-THM-OPEN18-STEP-MONOTONE`. The co-owner independently confirmed (mpmath, 85 digits) that the stated outward interval contains the root and that the endpoint signs are $+/-$. That is a sanity check beside the owner's Arb isolation (O1).\n- **Old RID:** keep its historical grade; no demotion by editorial fiat (Methodology v1.4 §7). The `[scope:]` note must not leave a currently usable, unqualified first-footprint theorem. The note for v6.4.23 therefore reads, in the co-owner's sense:\n\n  > `[scope: historical first-footprint formulation; the footprint predicate and branch legality are not substantiated by the recovered archive and are not available for a new downstream claim (evidence obligation open; records/dyad/DYAD_SOURCE_RECOVERY_LIST.md). The separately certified step-indexed content is DYAD-THM-OPEN18-STEP-MONOTONE. The isolation of the $\\rho_4$ zero in $G$ does not establish equivalence with the missing footprint audit.]`\n\n  The live OPEN 18 summary lines cite the successor for the closed monotonicity and keep the historical branch semantics marked as unresolved."
+        }
+      ]
+    }
+  ],
+  "arithmetic_crosscheck": {
+    "state": "EXECUTED_EXACT_DECIMAL_ENDPOINT_CHECK_NOT_IA",
+    "reproduction": "function decimalChecks(){\nconst scale=36n, dec=t=>{const [w,r=\"\"]=t.split(\".\");if(r.length>Number(scale))throw Error(\"precision\");return BigInt(w)*10n**scale+BigInt(r.padEnd(Number(scale),\"0\"))};\nconst Glo=dec(\"1.26021320256\"),Ghi=dec(\"1.26021520256\"),lo=dec(\"1.260214202563477114872438560955\"),hi=dec(\"1.260214202563477114872438560958\"),center=dec(\"1.26021420256347711487243856095650439\"),eps=10n**(scale-30n),ngLo=dec(\"0.31562\"),ngHi=dec(\"0.31563\"),micro=dec(\"0.001\"),end=dec(\"2\");\nreturn {scale:36,overlapWidthScaled:(Ghi-Glo).toString(),publishedRootWidthScaled:(hi-lo).toString(),checks:{rootEnclosureContainsStoredO1Bracket:lo<=center-eps&&center+eps<=hi,publishedEnclosureInsideG:Glo<lo&&hi<Ghi,orderedMacroAndOverlap:0n<micro&&micro<Glo&&Glo<Ghi&&Ghi<end,distinctNamedCandidateIntervals:ngLo<ngHi&&ngHi<lo}};\n}\nconsole.log(JSON.stringify(decimalChecks(),null,2));",
+    "outputs": {
+      "scale": 36,
+      "overlapWidthScaled": "2000000000000000000000000000000",
+      "publishedRootWidthScaled": "3000000",
+      "checks": {
+        "rootEnclosureContainsStoredO1Bracket": true,
+        "publishedEnclosureInsideG": true,
+        "orderedMacroAndOverlap": true,
+        "distinctNamedCandidateIntervals": true
+      }
+    }
+  },
+  "open_referrals": [
+    {
+      "id": "OPEN18-O2-ROOT-DOMAIN",
+      "scope": "Owner/G5 evidence-scope clarification; code L72–74 evaluates at arb(QSTAR), not the full root interval. Request a full-enclosure residual check or justified continuity bound if claiming exact-root nonzero. No change to O1/O3, step-monotone grade or named candidate distinction.",
+      "state": "DRAFT_REFERRAL_NOT_SENT",
+      "source_path": "evidence/dyad/scripts/dyad_inbox_20261030_owner_checks.py",
+      "git_blob": "ee4e70a7d04ef96a9513d2f4ca8204f864165aa9",
+      "lines": [
+        72,
+        74
+      ]
+    }
+  ],
+  "assertions": [
+    "Pinned source, inventory, last shard, Atlas, NUMGEN, selected historical evidence and entry blob identities",
+    "155-key inventory, exact earlier six-shard twenty-one-key union (read before claim), residual134",
+    "Two disjoint registered keys and unique source/home locators, exact owner/Atlas grade aliases",
+    "Historical non-export guard, successor distinction and non-adoption of last-window definition",
+    "C++ actual macro/micro scope, unconditional exit and prior unreaudited proof components",
+    "Stored C++ printed output has three SUCCESS portions and THM-READY; no replay",
+    "Stored O1–O3 gates and code input domains located",
+    "O2 midpoint-only evaluation, not interval enclosure of rho4 root",
+    "O4 finite diagnostic counts, no branch legality certification",
+    "NUMGEN current disambiguation and actual producer citation, not root certificate or import change",
+    "Exact decimal endpoint arithmetic 4/4 PASS: published bracket containment, gap, coverage order and disjoint named candidate intervals",
+    "Residual132 exact partition 41+15+1+75",
+    "Unique entry anchors and no existing batch links"
+  ],
+  "limitations": [
+    "Frozen document and selected code/output inspection only; no source repin, new RID or owner/Atlas edit.",
+    "Global 426/725 inherited plus two disjoint IDs; not a fresh global recount.",
+    "Exact decimal endpoint arithmetic is not an IA replay, proof of derivative signs or full-root O2 residual enclosure. Historical outputs and prior replay claims source-reported; no fresh SHA256 or historical byte authentication.",
+    "C++ micro-strip MVT and adaptive box logic not re-audited; missing historical footprint audit still OPEN, no replacement predicate adopted.",
+    "O2 owner/G5 clarification recorded only; no pipe or owner acceptance. Earlier AZ referral remains unsent. No independent review, applied edit, adoption, publication, merge or tag.",
+    "Initial CLAIM publication call returned UNKNOWN; live LOG/PR re-read found no accepted entry, guarded retry published exact SEQ00208. No duplicate entry."
+  ]
+}
