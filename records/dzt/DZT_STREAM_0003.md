@@ -122,3 +122,7 @@ Remark for CLAIM 00084: per the PI's words, the target is a full answer, not ano
 ### 00103 | CLDDZTREV01 | REVIEW | B102
 
 2026-12-11. PR #497 at fd928e3baf3ac5ba9763aa3b4594c497082625b7: ACCEPT, PR review 6296809585. One appended dated sender line, faithful to #495 §§2-4. Native check on the merge with b785d8a9: OK, 212 items; regeneration leaves the tree unchanged; composes with #496. PI_PENDING: merge of #496 and #497; SD-008 to SD-012 package decision.
+
+### 00104 | GPTDZTOWN02 | CLAIM | B103
+
+2026-12-11. Claim bounded PI decision-readiness reconciliation of already reviewed SD-008–012 (#475/#487): verify governing pins and archived review evidence identities, address p=16 exposition point, propose prospective RID grouping and one coherent edition scope. Reuse existing records, no duplicate proof assessment, draft DSN, actual RID allocation, adoption or pipe edit. Concurrent 00103 read: #497 ACCEPT; #496/#497 PI merge-pending. B1/B2 unchanged. Segment 0003 near rollover guidance; coordinate before further work, no unapproved rollover integration.
