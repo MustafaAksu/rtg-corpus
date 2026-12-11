@@ -1,0 +1,821 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.1",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN07",
+  "claim": "00195",
+  "parent": "05017e59368864f35ca8e2a56d203bf8e0bbe40a",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "tag": "atlas-v0.15",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+  },
+  "sources": {
+    "DYAD": {
+      "tag": "dyad-v6.4.24",
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "commit": "f0af6392ed560b55aedc640bc166f0b87f612f7c",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+      "bytes": 285321,
+      "lines_LF": 1638,
+      "manifest_sha256": "10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    },
+    "AZ": {
+      "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+      "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99"
+    },
+    "GEN": {
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+    "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1",
+    "keys": [
+      "DYAD-DEF-PRIMITIVE-MAP",
+      "DYAD-DEF-CRITICAL-CURVE"
+    ]
+  },
+  "scope": {
+    "selected_prior_identities": 4,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 407,
+    "cumulative_B9_dispositions": 411,
+    "remaining_prior_identity_rows": 314,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 4,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 6,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 58,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 1,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-THM-RAW-CUBIC",
+      "home": 436,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_RAW_ONESTEP_SCOPE_AND_PROVENANCE_CAVEAT",
+      "scope": "Declared K_p family, raw Z_p eigenframe, one-step z² zbar coefficient, p>=3; not normalized nu3, six-step mu, or raw p-return.",
+      "repair": "Retain existing owner THM and exact formula at L436 with p>=3 and nonreal-eigenvalue condition. Do not equate the recovered formula with the historical OPEN 9 proposition, whose provenance comparison is not completed. P1-2 owner re-derivation and historical reviewer independent formula derivation are recorded, not performed here. Preserve AZ IMP-A reference-only scope at dyad-v6.4.24; earlier dyad-v6.4.23 source read and synchronization statement are separate.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-16",
+        "A-DYAD-20"
+      ],
+      "evidence": "EV-SRC-READ; source-reported P1-2 and reviewer formula check; EV-NOT-RERUN. Historical proposition identity UNVERIFIED.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 190,
+        "decl_text": "- Raw cubic theorem: `[THM]` ✓ [RID: DYAD-THM-RAW-CUBIC] `[v6.4.21: formula recovered and algebraically verified; identity with the historical proposition not yet established (Appendix E)]` For the declared $K_p$ family in the raw $Z_p$ eigenframe ($\\eta=Z+\\bar Z$, $\\rho=uZ+\\bar u\\bar Z$, $u=1/(1-\\lambda)$, $\\lambda=e^{2\\pi i/p}$), the $z^2\\bar z$ coefficient of the **raw one-step map** (before any normalizer $h_d$) is $\\nu_{3,\\rm raw}^{(p)}=\\tfrac{K_p}{4}+i\\,\\tfrac{2\\cos^2(2\\pi/p)-2\\cos(2\\pi/p)+1}{4\\sin(2\\pi/p)}$. Source: `OPEN9_full_onestep_normalization_table_v2.md` §4 (companion to DSN v5.4.x; SHA-256 `af90dc13…700e`). Proof: a one-step coefficient involves no composition, so it is read off the cubic Taylor terms $\\rho'\\ni\\eta^3/6$, $\\eta'\\ni K_p(\\rho^3+\\eta^3)/6$; owner re-derivation in P1 (`dyad_p1_math_checks.py` P1-2). Scope: one-step, raw frame; $p\\ge3$ (the raw $Z_p$ eigenframe needs $\\lambda\\ne\\bar\\lambda$; the denominator $4\\sin(2\\pi/p)$ vanishes at $p=2$). It is not the normalized $\\nu_3$ of RECOG-ALG-NU3-CLOSED-FORM, not the six-step $\\mu$, and not a statement about the raw $p$-step map.",
+        "statement_ranges": [
+          [
+            183,
+            190
+          ],
+          [
+            1521,
+            1521
+          ],
+          [
+            1591,
+            1591
+          ],
+          [
+            1615,
+            1615
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              183,
+              190
+            ],
+            "text": "**OPEN 9 — $p$-Resonance generalization** [RID: DYAD-OPEN-P-RESONANCE]\n\nStatus: PARTIAL  \nOwner branch: RTG_DYADIC_OSCILLATOR_DSN  \nImports to: RTG_TRIADIC_BIRTH_LIFT_DSN, RTG_GENESIS_GEOMETRY_DSN\n\nClosed sub-items:\n- Raw cubic theorem: `[THM]` ✓ [RID: DYAD-THM-RAW-CUBIC] `[v6.4.21: formula recovered and algebraically verified; identity with the historical proposition not yet established (Appendix E)]` For the declared $K_p$ family in the raw $Z_p$ eigenframe ($\\eta=Z+\\bar Z$, $\\rho=uZ+\\bar u\\bar Z$, $u=1/(1-\\lambda)$, $\\lambda=e^{2\\pi i/p}$), the $z^2\\bar z$ coefficient of the **raw one-step map** (before any normalizer $h_d$) is $\\nu_{3,\\rm raw}^{(p)}=\\tfrac{K_p}{4}+i\\,\\tfrac{2\\cos^2(2\\pi/p)-2\\cos(2\\pi/p)+1}{4\\sin(2\\pi/p)}$. Source: `OPEN9_full_onestep_normalization_table_v2.md` §4 (companion to DSN v5.4.x; SHA-256 `af90dc13…700e`). Proof: a one-step coefficient involves no composition, so it is read off the cubic Taylor terms $\\rho'\\ni\\eta^3/6$, $\\eta'\\ni K_p(\\rho^3+\\eta^3)/6$; owner re-derivation in P1 (`dyad_p1_math_checks.py` P1-2). Scope: one-step, raw frame; $p\\ge3$ (the raw $Z_p$ eigenframe needs $\\lambda\\ne\\bar\\lambda$; the denominator $4\\sin(2\\pi/p)$ vanishes at $p=2$). It is not the normalized $\\nu_3$ of RECOG-ALG-NU3-CLOSED-FORM, not the six-step $\\mu$, and not a statement about the raw $p$-step map."
+          },
+          {
+            "range": [
+              1521,
+              1521
+            ],
+            "text": "| `DYAD-THM-RAW-CUBIC` | THM | as stated at the entry | §2 | source `OPEN9_full_onestep_normalization_table_v2.md` §4 (`af90dc13…700e`); P1-2 re-derivation | source not in the P1 review package | SymPy | one-step raw frame, declared $K_p$ family |"
+          },
+          {
+            "range": [
+              1591,
+              1591
+            ],
+            "text": "| `DYAD-THM-RAW-CUBIC` | P1 (formula) | reviewer independent derivation via $\\tan(\\theta/2)$ | — | yes (formula) | historical provenance comparison not done |"
+          },
+          {
+            "range": [
+              1615,
+              1615
+            ],
+            "text": "| AZ v0.7 §4.1, §8 | DYAD-THM-RAW-CUBIC | exact match | `DYAD-THM-RAW-CUBIC` | AZ states it as the raw one-step coefficient for $p\\ge3$, with the owner caveat; identity with the historical proposition not established (Appendix E) |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 436,
+        "id": "DYAD-THM-RAW-CUBIC",
+        "old_text": "DYAD-THM-RAW-CUBIC THM | declared K_p family, raw Z_p eigenframe (η=Z+Z̄, ρ=uZ+ūZ̄, u=1/(1−λ), λ=e^{2πi/p}): the z²z̄ coefficient of the raw one-step map (before any normalizer) is ν_{3,raw}^(p)=K_p/4+i(2cos²(2π/p)−2cos(2π/p)+1)/(4 sin(2π/p)); read off the cubic Taylor terms ρ′∋η³/6, η′∋K_p(ρ³+η³)/6 | sc: one step, raw frame, p≥3 (eigenframe needs λ≠λ̄; 4 sin(2π/p) vanishes at p=2) | ¬ normalized ν₃ of RECOG-ALG-NU3-CLOSED-FORM; ¬ six-step μ; ¬ raw p-step map | formula recovered and algebraically verified (owner P1-2; reviewer independent derivation); identity with the historical OPEN-9 proposition not established | >AZ Thread A (AZ imports it at this scope, with the caveat) | @DYAD§2 OPEN 9, App E, App F",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          436,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            510,
+            510
+          ],
+          "text": "- **IMP-A** (rows of the first group). Local use: reference-only index of Thread A (`[import-ref]`); no local consequence is derived. Depends on: the owner's definitions and conventions and the selected continuous generator (SG-PROG-2); no bridge is used or claimed (SG-AZ-3). Verification: owner statements read at `dyad-v6.4.23` for edition v0.7 (`EV-SRC-READ`; `records/az/AZ_v0_7_RELEASE_RECORD.md`); no owner artifact inspected or rerun (`EV-NOT-RERUN`). Synchronization: checked against `dyad-v6.4.24` — the difference between the two owner editions changes no statement of a cited identifier (it changes the owner's table of consumer strings, which names this document).",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            515,
+            515
+          ],
+          "text": "- [RID: DYAD-THM-RAW-CUBIC] :: Raw cubic theorem (raw one-step map, $p\\ge3$; owner caveat on the historical proposition). It is not a statement about the raw $p$-step map. Owner caveat: the formula is recovered and algebraically verified; its identity with the historical proposition is not yet established (Dyadic Appendix E, `dyad-v6.4.24`). :: `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 §2 OPEN 9 :: `[THM]`",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-P567-LEDGER",
+      "home": 437,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_FINITE_LEDGER_CORRECT_FIELD_LABEL",
+      "scope": "Exact finite one-step coefficients only for p=5,6,7, with source conventions; not universal nu5^(p).",
+      "repair": "At L437 replace the overcompressed p=5 field wording: complex nu5^(5) is exact in Q(zeta_5), and its real and imaginary parts lie in the real field Q(sqrt(5),sqrt(10+2sqrt(5))). Value unchanged. Keep one-step K5/W_p, resonant h=0 convention; leave the independently keyed closed form at L438 for its own later batch, no duplicate node. At p=6 n05 equals c05^(1,6) in one-step bridge convention, distinct from raw six-step Lie-gauge c05; retain p=7 exact field statement without inventing a coefficient. No universal p claim or proof replay. GEN L1160/1161 and Atlas L902 are receiving/navigation only, preserve explicit dyad-v6.4.23 pin for the closed form; AZ IMP-A references dyad-v6.4.24 with synchronization caveat.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-16",
+        "A-DYAD-20",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; finite exact cyclotomic ledger and certificates source-reported; EV-NOT-RERUN. Original custody not adjudicated.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 192,
+        "decl_text": "- Finite one-step ledger $p=5,6,7$: `[ALG]` ✓ [RID: DYAD-ALG-P567-LEDGER]",
+        "statement_ranges": [
+          [
+            192,
+            192
+          ],
+          [
+            350,
+            350
+          ],
+          [
+            638,
+            638
+          ],
+          [
+            650,
+            658
+          ],
+          [
+            1235,
+            1236
+          ],
+          [
+            1479,
+            1479
+          ],
+          [
+            1549,
+            1549
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              192,
+              192
+            ],
+            "text": "- Finite one-step ledger $p=5,6,7$: `[ALG]` ✓ [RID: DYAD-ALG-P567-LEDGER]"
+          },
+          {
+            "range": [
+              350,
+              350
+            ],
+            "text": "**[SG-11]** OPEN 9 has a sealed finite one-step ledger for $p=5,6,7$ but not a universal $\\nu_5^{(p)}$ theorem. Arithmetic-horizon claims about $C_{\\rm sub}$ and bridge gaps must distinguish exact divisor definitions from thresholded broad-scan numerics.  "
+          },
+          {
+            "range": [
+              638,
+              638
+            ],
+            "text": "`[ALG]` `[v6.4.10]` Confirmed exactly at $p=6$ in the conjugacy chart: $\\mu=6\\bar\\lambda n_{21}$ with $n_{21}=\\tfrac18-\\tfrac{7i\\sqrt3}{72}$; the lattice slot transports the same way, $a_{05}=6\\bar\\lambda n_{05}$ with $n_{05}=\\tfrac{43}{17280}-\\tfrac{227i\\sqrt3}{155520}$ (this $n_{05}$ equals the existing one-step ledger value $c^{(1,6)}_{05}$). **The $(3,2)$ slot does not transport linearly:** with $A=\\bar\\lambda n_{21}$, $B=\\bar\\lambda n_{32}$, iteration of the tangent-to-identity jet gives $[g^{\\circ m}]_{32}=mB+\\binom m2\\,(2A^2+A\\bar A)$, hence"
+          },
+          {
+            "range": [
+              650,
+              658
+            ],
+            "text": "### §6.11 OPEN 9 — $p$-Resonance Arithmetic Horizon — entry grades: ALG, THM, OPEN, FAIL {#sec-6-11-open9}\n\n> **[Local guard SG-11 applies]**\n> **[Local guard SG-12 applies]**\n\n`[ALG]` `[family: p=5,6,7]` **Finite one-step ledger.** Exact coefficients:\n- $p=6$: $c_{05}^{(1,6)} = \\frac{43}{17280} - i\\frac{227\\sqrt{3}}{155520}$ in the one-step engine/DSN bridge convention; distinct from the raw six-step Lie-gauge coefficient $c_{05}^{({\\rm raw},6\\text{-step})}=-61/2160-i\\,43\\sqrt{3}/6480$ recorded in §6.9\n- $p=5$: $\\nu_5^{(5)}$ exact in $\\mathbb{Q}(\\zeta_5)$, $\\zeta_5=e^{2\\pi i/5}$ (real and imaginary parts in $\\mathbb{Q}(\\sqrt5,\\sqrt{10+2\\sqrt5})$; `[v6.4.20]` field label corrected; value unchanged). `[v6.4.13]` `[ALG]` [RID: DYAD-ALG-NU5-P5] Closed form $\\nu_5^{(5)}=\\tfrac{355-159\\sqrt5}{48}+i\\,\\tfrac{(1106\\sqrt5-2473)\\sqrt{10+2\\sqrt5}}{48}$, the $(3,2)$ coefficient of the one-step normal form of the declared $K_5$ family ($\\rho'=\\rho-\\sin\\eta$, $\\eta'=\\eta+K_5(e^\\rho-1)-K_5\\sin\\eta$) in the frame $W_p=\\rho+\\tfrac{\\lambda-1}{K_p}\\eta$ (equal to the §1 frame at $p=6$) with resonant normalizer coefficients set to zero (the DYAD-ALG-NF6 convention). Certificate `dyad_m2c_nu5_p5_exact.py`: exact arithmetic in $\\mathbb{Q}(\\zeta_5)$; calibrated by reproducing $n_{21},n_{32},n_{05}$ of DYAD-ALG-NF6 exactly at $p=6$; negative control exits 1. This answers the Genesis provenance item M2c: the value printed in Genesis v2.8.7 §6.2 is confirmed in this convention.\n- $p=7$: $c_{06}^{(7)}$ exact over $\\mathbb{Q}(\\zeta_7)$"
+          },
+          {
+            "range": [
+              1235,
+              1236
+            ],
+            "text": "- [RID: DYAD-ART-CYCLOTOMIC-P567] :: `normalize_p_full_onestep_cyclotomic.py` :: Unified exact cyclotomic full one-step Birkhoff engine for $p=5,6,7$ :: `[ENG]`\n- [RID: DYAD-ART-P7-C06] :: `normalize_p7_c06_full_cyclotomic_optimized.py` :: Exact $c_{06}^{(7)}$ over $\\mathbb{Q}(\\zeta_7)$ :: `[ALG]`"
+          },
+          {
+            "range": [
+              1479,
+              1479
+            ],
+            "text": "| `DYAD-ALG-P567-LEDGER` | ALG | as stated at the entry | §2 | `normalize_p_full_onestep_cyclotomic.py`, `normalize_p7_c06_full_cyclotomic_optimized.py` | not recorded | exact cyclotomic | $p=5,6,7$ |"
+          },
+          {
+            "range": [
+              1549,
+              1549
+            ],
+            "text": "| `DYAD-ALG-P567-LEDGER` | historical | not recorded | not recorded | not recorded | general $\\nu_5^{(p)}$ OPEN |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 437,
+        "id": "DYAD-ALG-P567-LEDGER",
+        "old_text": "DYAD-ALG-P567-LEDGER ALG | p=6: c₀₅^(1,6)=43/17280−227i√3/155520 (one-step convention =n₀₅; ≠ raw six-step Lie-gauge c₀₅=−61/2160−i43√3/6480); p=5: ν₅^(5) exact over ℚ(√5,√(10+2√5)); p=7: c₀₆^(7)∈ℚ(ζ₇) | >AZ | @DYAD§6.11",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          437,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          902,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 902,
+          "layer": "D4a.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "GEN OPEN-9 imports (no GEN claim; owner D2): DYAD-ALG-P567-LEDGER, -GLATTICE5, -NU5-P5 [GEN v2.10 §7 label: exact in ℚ(ζ₅), real and imaginary parts in ℚ(√5, √(10+2√5)), pin dyad-v6.4.23 §6.11; ν₅^(5)=(355−159√5)/48+i(1106√5−2473)√(10+2√5)/48, conv one-step NF/K₅/W_p/resonant h=0], p=7 c₀₆^(7)∈ℚ(ζ₇), p=12 boundary −13+15√3/2≠0 (~ D2: DZT-ALG-P12-NORM), c_θ^(6)=−119√3/648 [Lie strict-kernel; GEN v2.10 §6.2: archival reference only, not imported, not a chart or phase-moment input]"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            510,
+            510
+          ],
+          "text": "- **IMP-A** (rows of the first group). Local use: reference-only index of Thread A (`[import-ref]`); no local consequence is derived. Depends on: the owner's definitions and conventions and the selected continuous generator (SG-PROG-2); no bridge is used or claimed (SG-AZ-3). Verification: owner statements read at `dyad-v6.4.23` for edition v0.7 (`EV-SRC-READ`; `records/az/AZ_v0_7_RELEASE_RECORD.md`); no owner artifact inspected or rerun (`EV-NOT-RERUN`). Synchronization: checked against `dyad-v6.4.24` — the difference between the two owner editions changes no statement of a cited identifier (it changes the owner's table of consumer strings, which names this document).",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            516,
+            516
+          ],
+          "text": "- [RID: DYAD-ALG-P567-LEDGER] :: Finite one-step ledger $p=5,6,7$ ($p=6$: in the one-step engine/DSN bridge convention; distinct from the raw six-step Lie-gauge coefficient) :: `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 §2 OPEN 9 / §6.11 (located by identifier) :: `[ALG]`",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1160,
+            1161
+          ],
+          "text": "- [RID: DYAD-ALG-P567-LEDGER] :: $p=5,6,7$ finite one-step ledger exact coefficients :: §6.2 OPEN 9 imports\n- [RID: DYAD-ALG-NU5-P5] :: $\\nu_5^{(5)}$ closed form, exact in $\\mathbb{Q}(\\zeta_5)$, $\\zeta_5=e^{2\\pi i/5}$, with real and imaginary parts in $\\mathbb{Q}(\\sqrt5,\\sqrt{10+2\\sqrt5})$ `[conv: one-step NF, declared K_5 family, frame W_p, resonant h=0]` (exact certificate `dyad_m2c_nu5_p5_exact.py`, Dyadic owner; claim-level pin `dyad-v6.4.23` §6.11, where the field label is corrected; value unchanged) :: §6.2 OPEN 9 imports",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-DIRECT-WEIGHT",
+      "home": 441,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "CLARIFY_WEIGHT_VERSUS_ORBIT_SUM",
+      "scope": "Direct contribution to channel (0,b) only; primitive p-th root, complete p-orbit, vanishes when p does not divide b+1.",
+      "repair": "At L441 make explicit that the weight lambda^{-(b+1)k} is nonzero and the complete orbit sum vanishes. For q=lambda^{-(b+1)}, q^p=1, sum_{k=0}^{p-1} q^k=0 for q!=1, equals p for q=1; this is a geometric-series identity, not a nonzero full coefficient when resonant. Direct cancellation does not account for all nonlinear cascade paths. At degree 2 there are no nonlinear cross paths because a+b-1>=3 for a,b>=2 (owner corrected earlier >=4 wording); higher-degree B3/B4 need their complete path enumeration, and B5 survival needs its separate secular/nondivision proof. No closure of those separate RIDs in this batch.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-15",
+        "A-DYAD-19",
+        "A-DYAD-20"
+      ],
+      "evidence": "EV-SRC-READ; geometric-series reasoning recorded; scan's exact symbolic component and finite numerical sweep source-reported, EV-NOT-RERUN. G5 artifact binding open.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 204,
+        "decl_text": "- Direct-accumulation weight $\\lambda^{-(b+1)k}$ for channel $(0,b)$, vanishing for $p\\nmid(b+1)$: `[ALG]` ✓ [RID: DYAD-ALG-DIRECT-WEIGHT]",
+        "statement_ranges": [
+          [
+            204,
+            204
+          ],
+          [
+            206,
+            211
+          ],
+          [
+            666,
+            672
+          ],
+          [
+            1257,
+            1257
+          ],
+          [
+            1466,
+            1466
+          ],
+          [
+            1536,
+            1536
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              204,
+              204
+            ],
+            "text": "- Direct-accumulation weight $\\lambda^{-(b+1)k}$ for channel $(0,b)$, vanishing for $p\\nmid(b+1)$: `[ALG]` ✓ [RID: DYAD-ALG-DIRECT-WEIGHT]"
+          },
+          {
+            "range": [
+              206,
+              211
+            ],
+            "text": "- Degree-2 raw-vanishing $F_{\\rm raw}^p(0,2)=0$ for $p\\ge4$ (no cross-path at degree 2): `[ALG]` ✓ `DYAD-ALG-VANISH-B2`\n- Degree-3 raw-vanishing $F_{\\rm raw}^p(0,3)=0$ for $p\\ge5$ ($\\beta$-set $\\{-3,-2,0\\}$, no secular): `[ALG]` ✓ `DYAD-ALG-VANISH-B3`\n- Degree-4 raw-vanishing $F_{\\rm raw}^p(0,4)=0$ for $p\\ge6$ ($\\beta$-set $\\{-4,-3,-2,-1,0,2\\}$, no secular): `[ALG]` ✓ `DYAD-ALG-VANISH-B4`\n- All-$p$ cubic radial contraction $\\Re\\mu_p^Z=-p\\sin^2(\\pi/p)<0$, $k_{\\rm ret}(p)=3$, $p\\ge5$ (declared $K_p$ family): `[ALG]` ✓ imported, owner RECOG [RID: RECOG-ALG-NU3-CLOSED-FORM, RECOG-ALG-NU3-NONVANISHING] (v6.4.11)\n- Exact cubic cascade formula for $q=4,(0,3)$: **CLOSED (v6.4.9)** `[THM]` `[proof: exact algebraic identity]` — all-$p$ closed form, $Q_p=i\\zeta_p^3 M_p$, $M_p\\in\\mathbb{Q}(\\zeta_p)^+$ (DYAD-THM-Q403-PHASELAW)\n- Channel boundary all-$p$ (DYAD-OPEN-B5-ALLP): **CLOSED `[ALG]`**. `[v6.4.20: result RID registered at adoption, DYAD-ALG-B5-ALLP-NONVANISHING (§6.11); the lifecycle identifier is unchanged]` For $p\\ge13$, $F_{\\rm raw}^p(0,5)=p\\lambda^{p-1}S_{\\rm eff}$ with $S_{\\rm eff}/S=N/D$, $N=2\\lambda^6+\\lambda^5-5\\lambda^4-3\\lambda^3-4\\lambda^2+2\\lambda+1$. Cyclotomic non-division: $\\deg N=6$ so $\\Phi_p\\mid N$ requires $\\varphi(p)\\le6$ (finite set); exact check shows $\\Phi_p\\nmid N$ for all, so $N(\\lambda_p)\\ne0$ for all $p$, hence $S_{\\rm eff}\\ne0$ for all $p\\ge13$. With the exact sweep $p=6..12$: $F_{\\rm raw}^p(0,5)\\ne0$ for ALL $p\\ge6$. Remaining (separate): all-$b\\ge5$ persistence and the general-coefficient version: `[OPEN]`"
+          },
+          {
+            "range": [
+              666,
+              672
+            ],
+            "text": "`[ALG]` `[RID: DYAD-ALG-VANISH-B2]` **Degree-2 raw-vanishing.** $F_{\\rm raw}^p(0,2)=0$ for all $p\\ge4$. The direct accumulated contribution carries weight $\\lambda^{-3k}$ with orbit sum $\\sum_{k=0}^{p-1}\\lambda^{-3k}=0$ for $p\\nmid3$. No pure anti-holomorphic cross-term exists at degree 2: under composition a term built from nonlinear parts of degrees $a,b\\ge2$ has degree $a+b-1\\ge3>2$ (`[COR]` `[v6.4.20]` v6.4.19 said \"degree $\\ge4$\"; quadratic–quadratic composition already contributes at degree 3, e.g. $(x+x^2)\\circ(x+x^2)=x+2x^2+2x^3+x^4$; the conclusion is unchanged). The direct mechanism is therefore the complete account, and the result is `[ALG]`. Resonant exception $p=3$ (nonzero). Verified numerically through $p=35$ as regression.\n\n`[ALG]` `[RID: DYAD-ALG-VANISH-B3]` **Degree-3 raw-vanishing.** $F_{\\rm raw}^p(0,3)=0$ for all $p\\ge5$. Proof by automatic $\\beta$-mode path enumeration (β-graded jet composition, which enumerates ALL cascade paths — resolving the earlier gap exposed by the $p=3$ nonzero case where the direct term already vanishes). The complete source $\\beta$-set of the $(0,3)$ channel is $\\{-3,-2,0\\}$; it contains no secular mode ($\\beta=1$). At a primitive $p$-th root, each term carries $\\sum_{k=0}^{p-1}\\lambda^{(\\beta-1)k}=0$ unless $p\\mid(\\beta-1)$; the exceptional orders are $\\{2,3,4\\}$, so for $p\\ge5$ every term vanishes. Boundary cases $p=3,4$ nonzero. Doubly certified: exact symbolic evaluation at $\\lambda=e^{2\\pi i/p}$ ($p=5..13$) and direct 50–60 dps iteration. Promoted from `[CAND]` `[target: ALG]` in v6.2. [cert: degree_b_vanishing_cert_v2.py] `[v6.4.20: registry name only; this file is not available in the project and has not been recreated; available evidence: rtg_betagraded_vanishing.py and degree_b_vanishing_cert.py (FA-DYAD-04)]`\n\n`[ALG]` `[RID: DYAD-ALG-VANISH-B4]` **Degree-4 raw-vanishing.** $F_{\\rm raw}^p(0,4)=0$ for all $p\\ge6$. Proof by automatic $\\beta$-mode path enumeration. The complete source $\\beta$-set of the $(0,4)$ channel is $\\{-4,-3,-2,-1,0,2\\}$; it contains no secular mode ($\\beta=1$). The exceptional orders are $\\{2,3,4,5\\}$, so for $p\\ge6$ every geometric sum $\\sum_{k=0}^{p-1}\\lambda^{(\\beta-1)k}$ vanishes, hence $F_{\\rm raw}^p(0,4)=0$. The $(c_{02})^2$ quadratic-quadratic path (orbit sum $\\tfrac12[(\\sum_j\\lambda^{2j})^2-\\sum_j\\lambda^{4j}]=0$ for $p\\ge5$) is one contributing path among those the enumeration captures, not the whole story. Boundary cases $p=4,5$ nonzero ($p=5$ is the unique lattice anomaly $G_{\\rm lattice}(5)=0$). Doubly certified: $\\beta$-graded engine (exact) and direct high-precision iteration. Promoted from `[CAND]` `[target: ALG]` in v6.2. [cert: degree_b_vanishing_cert_v2.py] `[v6.4.20: registry name only; this file is not available in the project and has not been recreated; available evidence: rtg_betagraded_vanishing.py and degree_b_vanishing_cert.py (FA-DYAD-04)]`\n\n`[ALG]` `[v6.4.20]` **Certificate audit (FA-DYAD-04).** Both available engines compose the full jet ($g_{n+1}=F\\circ g_n$ with all lower-degree parts), so every degree-$(a+b-1)$ cross term is enumerated; neither uses the withdrawn \"degree $\\ge4$\" argument. Owner reruns, 21 Oct 2026: `rtg_betagraded_vanishing.py` (SHA-256 `dec08174…d774`, DYAD-ART-VANISH-BGRADED) exits 0 with source $\\beta$-sets $\\{-2\\}$, $\\{-3,-2,0\\}$, $\\{-4,-3,-2,-1,0,2\\}$ for $b=2,3,4$, matching the text; the source coefficients have denominators only in $\\Phi_1\\Phi_2\\Phi_3\\Phi_4$, nonzero at primitive $p$-th roots for $p\\ge5$. `degree_b_vanishing_cert.py` (`c9a369e6…0dc6`) exits 0; its symbolic Route A treats the one-step coefficients as self-conjugate and reports the $(0,3)$ source set $\\{-3,0\\}$ (the $\\beta=-2$ coefficient cancels under that simplification); the vanishing range is the same. The registry name `degree_b_vanishing_cert_v2.py` (DYAD-ART-VANISH-CERT) is not available in the project; the two files above are the available evidence. Grades unchanged."
+          },
+          {
+            "range": [
+              1257,
+              1257
+            ],
+            "text": "- [RID: DYAD-ART-VANISH-B234] :: `degree_b_vanishing_scan.py` :: Direct-weight $\\lambda^{-(b+1)k}$ vanishing (exact symbolic) + $(c_{02})^2$ cyclotomic identity (exact symbolic) + finite verification of $F_{\\rm raw}^p(0,b)=0$ through $p=35$ at 80 dps. $b=2$ proof complete (no cross-path); $b=3,4$ finite scan is `[NUM]` `[scope: strong numerical evidence]`, general-$p$ path-enumeration NOT included (open) :: `[ENG]` `[NUM]` `[scope: strong numerical evidence]`"
+          },
+          {
+            "range": [
+              1466,
+              1466
+            ],
+            "text": "| `DYAD-ALG-DIRECT-WEIGHT` | ALG | as stated at the entry | §2 | `degree_b_vanishing_scan.py` (DYAD-ART-VANISH-B234) | not recorded | SymPy exact | all $p$ with $p\\nmid(b+1)$ |"
+          },
+          {
+            "range": [
+              1536,
+              1536
+            ],
+            "text": "| `DYAD-ALG-DIRECT-WEIGHT` | historical | not recorded | not recorded | not recorded | — |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 441,
+        "id": "DYAD-ALG-DIRECT-WEIGHT",
+        "old_text": "DYAD-ALG-DIRECT-WEIGHT ALG | channel (0,b) direct accumulation weight λ^{−(b+1)k}, vanishing for p∤(b+1) | @DYAD§2 OPEN 9",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          441,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            510,
+            510
+          ],
+          "text": "- **IMP-A** (rows of the first group). Local use: reference-only index of Thread A (`[import-ref]`); no local consequence is derived. Depends on: the owner's definitions and conventions and the selected continuous generator (SG-PROG-2); no bridge is used or claimed (SG-AZ-3). Verification: owner statements read at `dyad-v6.4.23` for edition v0.7 (`EV-SRC-READ`; `records/az/AZ_v0_7_RELEASE_RECORD.md`); no owner artifact inspected or rerun (`EV-NOT-RERUN`). Synchronization: checked against `dyad-v6.4.24` — the difference between the two owner editions changes no statement of a cited identifier (it changes the owner's table of consumer strings, which names this document).",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            525,
+            525
+          ],
+          "text": "- [RID: DYAD-ALG-DIRECT-WEIGHT] :: direct weight $\\lambda^{-(b+1)k}$, orbit-sum vanishing for $p\\nmid(b+1)$. Scope precision: the all-$p$ $b=5$ failure is not a consequence of the direct-weight argument alone; it uses a separate secular-coefficient nonvanishing and cyclotomic non-division proof for the dyadic map (`DYAD-ALG-B5-ALLP-NONVANISHING`, with `DYAD-ART-B5-SECULAR` as the secular-coefficient artifact; `DYAD-OPEN-B5-ALLP` is the closed lifecycle identifier). :: `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 §2 OPEN 9 :: `[ALG]` (exact)",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-CROSS-IDENTITY",
+      "home": 442,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_CYCLOTOMIC_IDENTITY_LIMIT_TO_ONE_PATH_REFER_AZ",
+      "scope": "Primitive p-th root, p>=5, complete p-orbit cyclotomic sum; one quadratic-quadratic path, not the whole degree-4 proof.",
+      "repair": "At L442 specify both sums j=0,...,p-1. For p>=5 neither 2 nor 4 is divisible by p; both complete geometric sums vanish, giving the printed identity (equivalently the unordered-pair sum). Keep p>=5 as owner scope, do not extend it here. Source L670 explicitly says the (c02)^2 path is one contributing path among the enumeration, not the whole story; complete B4 vanishing depends on the full beta-mode set and its distinct p>=6 boundary. AZ v0.10 IMP-A L526 says 'only possible cross-path contribution in the clean range'; mark receiver wording for owner clarification/correction, not a new refutation of its sum identity. Proposed wording: 'one quadratic-quadratic contribution; the full degree-4 vanishing proof uses complete beta-mode path enumeration.' Preserve AZ reference-only import and pin; no change to AZ, no pipe sent in this batch. The older B234 scan's b=3,4 outputs are finite NUM; later beta-graded evidence is distinct, and the named v2 cert is unavailable according to source. No artifact authentication, replay or whole-jet proof here.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-15",
+        "A-DYAD-19",
+        "A-DYAD-20"
+      ],
+      "evidence": "EV-SRC-READ; elementary complete-orbit sum reasoning; historical scan and later source-reported proof evidence separate; EV-NOT-RERUN.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 205,
+        "decl_text": "- Cyclotomic cross-term identity $\\tfrac12[(\\sum_j\\lambda^{2j})^2-\\sum_j\\lambda^{4j}]=0$ for $p\\ge5$: `[ALG]` ✓ [RID: DYAD-ALG-CROSS-IDENTITY]",
+        "statement_ranges": [
+          [
+            205,
+            205
+          ],
+          [
+            668,
+            672
+          ],
+          [
+            1255,
+            1257
+          ],
+          [
+            1464,
+            1464
+          ],
+          [
+            1534,
+            1534
+          ],
+          [
+            1621,
+            1621
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              205,
+              205
+            ],
+            "text": "- Cyclotomic cross-term identity $\\tfrac12[(\\sum_j\\lambda^{2j})^2-\\sum_j\\lambda^{4j}]=0$ for $p\\ge5$: `[ALG]` ✓ [RID: DYAD-ALG-CROSS-IDENTITY]"
+          },
+          {
+            "range": [
+              668,
+              672
+            ],
+            "text": "`[ALG]` `[RID: DYAD-ALG-VANISH-B3]` **Degree-3 raw-vanishing.** $F_{\\rm raw}^p(0,3)=0$ for all $p\\ge5$. Proof by automatic $\\beta$-mode path enumeration (β-graded jet composition, which enumerates ALL cascade paths — resolving the earlier gap exposed by the $p=3$ nonzero case where the direct term already vanishes). The complete source $\\beta$-set of the $(0,3)$ channel is $\\{-3,-2,0\\}$; it contains no secular mode ($\\beta=1$). At a primitive $p$-th root, each term carries $\\sum_{k=0}^{p-1}\\lambda^{(\\beta-1)k}=0$ unless $p\\mid(\\beta-1)$; the exceptional orders are $\\{2,3,4\\}$, so for $p\\ge5$ every term vanishes. Boundary cases $p=3,4$ nonzero. Doubly certified: exact symbolic evaluation at $\\lambda=e^{2\\pi i/p}$ ($p=5..13$) and direct 50–60 dps iteration. Promoted from `[CAND]` `[target: ALG]` in v6.2. [cert: degree_b_vanishing_cert_v2.py] `[v6.4.20: registry name only; this file is not available in the project and has not been recreated; available evidence: rtg_betagraded_vanishing.py and degree_b_vanishing_cert.py (FA-DYAD-04)]`\n\n`[ALG]` `[RID: DYAD-ALG-VANISH-B4]` **Degree-4 raw-vanishing.** $F_{\\rm raw}^p(0,4)=0$ for all $p\\ge6$. Proof by automatic $\\beta$-mode path enumeration. The complete source $\\beta$-set of the $(0,4)$ channel is $\\{-4,-3,-2,-1,0,2\\}$; it contains no secular mode ($\\beta=1$). The exceptional orders are $\\{2,3,4,5\\}$, so for $p\\ge6$ every geometric sum $\\sum_{k=0}^{p-1}\\lambda^{(\\beta-1)k}$ vanishes, hence $F_{\\rm raw}^p(0,4)=0$. The $(c_{02})^2$ quadratic-quadratic path (orbit sum $\\tfrac12[(\\sum_j\\lambda^{2j})^2-\\sum_j\\lambda^{4j}]=0$ for $p\\ge5$) is one contributing path among those the enumeration captures, not the whole story. Boundary cases $p=4,5$ nonzero ($p=5$ is the unique lattice anomaly $G_{\\rm lattice}(5)=0$). Doubly certified: $\\beta$-graded engine (exact) and direct high-precision iteration. Promoted from `[CAND]` `[target: ALG]` in v6.2. [cert: degree_b_vanishing_cert_v2.py] `[v6.4.20: registry name only; this file is not available in the project and has not been recreated; available evidence: rtg_betagraded_vanishing.py and degree_b_vanishing_cert.py (FA-DYAD-04)]`\n\n`[ALG]` `[v6.4.20]` **Certificate audit (FA-DYAD-04).** Both available engines compose the full jet ($g_{n+1}=F\\circ g_n$ with all lower-degree parts), so every degree-$(a+b-1)$ cross term is enumerated; neither uses the withdrawn \"degree $\\ge4$\" argument. Owner reruns, 21 Oct 2026: `rtg_betagraded_vanishing.py` (SHA-256 `dec08174…d774`, DYAD-ART-VANISH-BGRADED) exits 0 with source $\\beta$-sets $\\{-2\\}$, $\\{-3,-2,0\\}$, $\\{-4,-3,-2,-1,0,2\\}$ for $b=2,3,4$, matching the text; the source coefficients have denominators only in $\\Phi_1\\Phi_2\\Phi_3\\Phi_4$, nonzero at primitive $p$-th roots for $p\\ge5$. `degree_b_vanishing_cert.py` (`c9a369e6…0dc6`) exits 0; its symbolic Route A treats the one-step coefficients as self-conjugate and reports the $(0,3)$ source set $\\{-3,0\\}$ (the $\\beta=-2$ coefficient cancels under that simplification); the vanishing range is the same. The registry name `degree_b_vanishing_cert_v2.py` (DYAD-ART-VANISH-CERT) is not available in the project; the two files above are the available evidence. Grades unchanged."
+          },
+          {
+            "range": [
+              1255,
+              1257
+            ],
+            "text": "- [RID: DYAD-ART-VANISH-CERT] :: `degree_b_vanishing_cert_v2.py` `[v6.4.20: custody OPEN; the file is not available in the project and has not been recreated; available evidence DYAD-ART-VANISH-BGRADED and degree_b_vanishing_cert.py (FA-DYAD-04, §6.11)]` :: Exit-code-gated certificate: Route A (β-mode path enumeration, exact source β-sets) + Route B (direct high-precision dyadic-map iteration); certifies $F_{\\rm raw}^p(0,b)=0$ for $p\\ge b+2$, $b\\in\\{2,3,4\\}$ :: `[ALG]`\n- [RID: DYAD-ART-VANISH-BGRADED] :: `rtg_betagraded_vanishing.py` :: β-graded jet-composition engine; computes exact source β-sets and vanishing ranges; scales to $b\\ge5$ for the channel-boundary scan :: `[ENG]` `[ALG]`\n- [RID: DYAD-ART-VANISH-B234] :: `degree_b_vanishing_scan.py` :: Direct-weight $\\lambda^{-(b+1)k}$ vanishing (exact symbolic) + $(c_{02})^2$ cyclotomic identity (exact symbolic) + finite verification of $F_{\\rm raw}^p(0,b)=0$ through $p=35$ at 80 dps. $b=2$ proof complete (no cross-path); $b=3,4$ finite scan is `[NUM]` `[scope: strong numerical evidence]`, general-$p$ path-enumeration NOT included (open) :: `[ENG]` `[NUM]` `[scope: strong numerical evidence]`"
+          },
+          {
+            "range": [
+              1464,
+              1464
+            ],
+            "text": "| `DYAD-ALG-CROSS-IDENTITY` | ALG | as stated at the entry | §2 | `degree_b_vanishing_scan.py` (DYAD-ART-VANISH-B234) | not recorded | SymPy exact | $p\\ge5$ |"
+          },
+          {
+            "range": [
+              1534,
+              1534
+            ],
+            "text": "| `DYAD-ALG-CROSS-IDENTITY` | historical | not recorded | not recorded | not recorded | — |"
+          },
+          {
+            "range": [
+              1621,
+              1621
+            ],
+            "text": "| AZ v0.7 §4.1, §8 | DYAD-ALG-CROSS-IDENTITY | exact match | `DYAD-ALG-CROSS-IDENTITY` | — |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 442,
+        "id": "DYAD-ALG-CROSS-IDENTITY",
+        "old_text": "DYAD-ALG-CROSS-IDENTITY ALG | ½[(Σλ^{2j})²−Σλ^{4j}]=0 for p≥5 | @DYAD§2",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          442,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            510,
+            510
+          ],
+          "text": "- **IMP-A** (rows of the first group). Local use: reference-only index of Thread A (`[import-ref]`); no local consequence is derived. Depends on: the owner's definitions and conventions and the selected continuous generator (SG-PROG-2); no bridge is used or claimed (SG-AZ-3). Verification: owner statements read at `dyad-v6.4.23` for edition v0.7 (`EV-SRC-READ`; `records/az/AZ_v0_7_RELEASE_RECORD.md`); no owner artifact inspected or rerun (`EV-NOT-RERUN`). Synchronization: checked against `dyad-v6.4.24` — the difference between the two owner editions changes no statement of a cited identifier (it changes the owner's table of consumer strings, which names this document).",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            522,
+            526
+          ],
+          "text": "- [RID: DYAD-ALG-VANISH-B4] :: $F_{\\rm raw}^p(0,4)=0$ for $p\\ge6$; boundary $p=4,5$, by automatic $\\beta$-mode path enumeration; boundary cases $p=4$ and $p=5$ are nonzero, with $p=4$ a small-$p$ cross-contribution case and $p=5$ the direct-resonant/lattice-anomaly boundary. :: `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 §2 OPEN 9 / §6.11 (located by identifier) :: `[ALG]`\n  For the three vanishing rows: Boundary precision: the clean statement is $p\\ge b+2$, not \"$p\\ne b+1$\". Nonzero boundary cases include the direct-resonant $p=b+1$ cases and additional small-$p$ cross-contribution cases: $p=3,4$ for $b=3$ and $p=4,5$ for $b=4$.\n- [RID: DYAD-ALG-B5-ALLP-NONVANISHING] :: channel boundary at $b=4$: vanishing for $b\\in\\{2,3,4\\}$, failure at $b=5$ for every $p\\ge6$. The all-$p$ $b=5$ failure is proved by secular-mode extraction plus cyclotomic non-division, not merely finite scan. No \"iff $b\\le4$\" statement is made (the owner withdrew that shorthand). :: `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 §6.11 :: `[ALG]`; dyadic-map scope; all-$b\\ge5$/general-coefficient `[OPEN]`; `DYAD-OPEN-B5-ALLP` is the closed lifecycle identifier\n- [RID: DYAD-ALG-DIRECT-WEIGHT] :: direct weight $\\lambda^{-(b+1)k}$, orbit-sum vanishing for $p\\nmid(b+1)$. Scope precision: the all-$p$ $b=5$ failure is not a consequence of the direct-weight argument alone; it uses a separate secular-coefficient nonvanishing and cyclotomic non-division proof for the dyadic map (`DYAD-ALG-B5-ALLP-NONVANISHING`, with `DYAD-ART-B5-SECULAR` as the secular-coefficient artifact; `DYAD-OPEN-B5-ALLP` is the closed lifecycle identifier). :: `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 §2 OPEN 9 :: `[ALG]` (exact)\n- [RID: DYAD-ALG-CROSS-IDENTITY] :: cyclotomic cross-term identity for $p\\ge5$. This exact cyclotomic sum cancellation is used in the degree-4 vanishing proof to eliminate the only possible cross-path contribution in the clean range. :: `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 §2 OPEN 9 :: `[ALG]` (exact)",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-ALG-ALIAS-PHASE",
+    "DYAD-ALG-LIEGAUGE-NORM",
+    "DYAD-ALG-NOT-AREA-PRESERVING",
+    "DYAD-ALG-P6-FACEFLUX",
+    "DYAD-THM-C21",
+    "DYAD-ALG-Q-INVARIANT-FORM",
+    "DYAD-ALG-TAU-DETB",
+    "DYAD-ALG-CUBIC-PARABOLIC",
+    "DYAD-ALG-ISP-MAPS",
+    "DYAD-ALG-QC-CRITICAL-AMPLITUDE",
+    "DYAD-ALG-RAW-ANGULAR-MEAN",
+    "DYAD-ALG-ONE-BLOCK-BURST",
+    "DYAD-ALG-P6-LINEAR-ORDER",
+    "DYAD-ALG-HOMOLOGICAL-RESONANCE",
+    "DYAD-ALG-SIXSTEP-CUBIC-JET",
+    "DYAD-THM-OPEN18",
+    "DYAD-THM-OPEN18-STEP-MONOTONE",
+    "DYAD-ALG-A1A2-LIEGAUGE",
+    "DYAD-ALG-BRIDGE-LEMMA",
+    "DYAD-ALG-KP-FRAME-SCALE",
+    "DYAD-THM-OPEN11",
+    "DYAD-ALG-NU5-P5",
+    "DYAD-ALG-GLATTICE5",
+    "DYAD-ALG-VANISH-B2",
+    "DYAD-ALG-VANISH-B3",
+    "DYAD-ALG-VANISH-B4",
+    "DYAD-ALG-B5-ALLP-NONVANISHING",
+    "DYAD-CAND-P0-DYADIC",
+    "DYAD-ALG-Q3-DEG2-CANCEL",
+    "DYAD-THM-Q403-PHASELAW",
+    "DYAD-ALG-PROTECTION-MATRIX",
+    "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+    "DYAD-ALG-NF6",
+    "DYAD-ALG-NF6-OBS",
+    "DYAD-ALG-P5-RADIAL",
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "receiver_referrals": [
+    {
+      "owner": "AZ",
+      "source_path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "source_line": 670,
+      "receiver_path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+      "receiver_line": 526,
+      "classification": "OPEN_SCOPE_WORDING",
+      "status": "DRAFT_REFERRAL_NOT_SENT",
+      "proposed": "One quadratic-quadratic contribution; full degree-4 vanishing proof uses complete beta-mode path enumeration."
+    }
+  ],
+  "assertions": [
+    "Exact pinned inventory, previous shard, frozen source/Atlas/receiver blobs and entry",
+    "155-key inventory and exact prior two-key/residual153 partition",
+    "Four new registered claim/local-result keys disjoint from prior shard",
+    "Exact source declarations and four unique candidate heads",
+    "Raw cubic scope and historical identity caveat verified",
+    "P567 field discrepancy and GEN claim-level pin verified",
+    "Direct-only and full-path evidence boundaries verified",
+    "AZ IMP-A reference-only scope and exact cross-path wording discrepancy verified",
+    "Residual149 exact partition 58+15+1+75",
+    "Unique entry anchors and no existing batch links"
+  ],
+  "limitations": [
+    "Freeze only; no source repin, new RID or science/Atlas edit.",
+    "Global 407/725 inherited from NOTE00193; 411 is that count plus four disjoint IDs, not a fresh global recount.",
+    "No native scientific run, coefficient or certificate replay, fresh SHA-256, or historical producer authentication. Geometric sums checked by direct algebraic reasoning only.",
+    "AZ discrepancy is a receiver wording referral in this draft; no pipe filed, owner disposition or use-edge certification.",
+    "No acceptance, adoption, publication, merge or tag; G3-B OPEN_PARTIAL and G8 NOT_READY."
+  ]
+}
