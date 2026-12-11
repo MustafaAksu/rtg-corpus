@@ -1,0 +1,788 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.9",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN07",
+  "claim": "00214",
+  "parent": "b49c60e3e0548b24e2067e59fd9b25158bd5cc31",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "tag": "atlas-v0.15",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+  },
+  "sources": {
+    "DYAD": {
+      "tag": "dyad-v6.4.24",
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "commit": "f0af6392ed560b55aedc640bc166f0b87f612f7c",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+      "bytes": 285321,
+      "lines_LF": 1638,
+      "manifest_sha256": "10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    },
+    "GEN": {
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2"
+    },
+    "AZ": {
+      "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 2,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 432,
+    "cumulative_B9_dispositions": 434,
+    "remaining_prior_identity_rows": 291,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 2,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 29,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 35,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 1,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-NU5-P5",
+      "home": 438,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_P5_ONE_STEP_NF_COMPLEX_FIELD_AND_FRAME",
+      "scope": "Declared K5 family; one-step degree-five (3,2) NF coefficient in W_p with resonant normalizer coefficients zero.",
+      "repair": "Retain L438 ALG. Explicitly identify complex nu5^(5) in Q(zeta5), not the real field containing its two components. Radical closed form unchanged; separate old L437 P567 field-label repair already recorded. The finite one-step additive NF in W_p with zero resonant normalizer coefficients is neither a raw coefficient nor an all-p quintic law nor a gauge-universal quantity. Located source candidate dyad_m2c_nu5_p5_exact.py has a degree-five homological solve in Q(zeta_p), p=6 n21/n32/n05 calibration, p=5 radical comparison and neg control path; source lists recorded SHA256 and owner PASS, but original byte identity, historical script, calibration and control not rerun here. New bounded exact Q(zeta5) computation constructs primitive Taylor jet in Z, solves additive degree-five homological equation with residual zero and resonant h slots absent, transports coefficient via W_p=(u-u_bar)Z, c32^W=c32^Z/|u-u_bar|^4. Reproduces coefficient and radical expression exactly. This is a new bounded session check, not historical certificate replay or independent receiving acceptance. GEN v2.10 L691 convention and L1161 claim-level dyad-v6.4.23 pin preserved, not bulk historical .13 repin; IF05 L184 navigation not a second result. Genesis replay NUM 4/4 is source-reported. Preserve projection warning L694; no observable or physical transfer, no alternative convention identification.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-08",
+        "A-DYAD-16",
+        "A-DYAD-20",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; selected candidate code inspected; new exact finite Q(zeta5) arithmetic executed; historical owner certificate and GEN numerical replay not rerun.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 657,
+        "decl_text": "- $p=5$: $\\nu_5^{(5)}$ exact in $\\mathbb{Q}(\\zeta_5)$, $\\zeta_5=e^{2\\pi i/5}$ (real and imaginary parts in $\\mathbb{Q}(\\sqrt5,\\sqrt{10+2\\sqrt5})$; `[v6.4.20]` field label corrected; value unchanged). `[v6.4.13]` `[ALG]` [RID: DYAD-ALG-NU5-P5] Closed form $\\nu_5^{(5)}=\\tfrac{355-159\\sqrt5}{48}+i\\,\\tfrac{(1106\\sqrt5-2473)\\sqrt{10+2\\sqrt5}}{48}$, the $(3,2)$ coefficient of the one-step normal form of the declared $K_5$ family ($\\rho'=\\rho-\\sin\\eta$, $\\eta'=\\eta+K_5(e^\\rho-1)-K_5\\sin\\eta$) in the frame $W_p=\\rho+\\tfrac{\\lambda-1}{K_p}\\eta$ (equal to the §1 frame at $p=6$) with resonant normalizer coefficients set to zero (the DYAD-ALG-NF6 convention). Certificate `dyad_m2c_nu5_p5_exact.py`: exact arithmetic in $\\mathbb{Q}(\\zeta_5)$; calibrated by reproducing $n_{21},n_{32},n_{05}$ of DYAD-ALG-NF6 exactly at $p=6$; negative control exits 1. This answers the Genesis provenance item M2c: the value printed in Genesis v2.8.7 §6.2 is confirmed in this convention.",
+        "statement_ranges": [
+          [
+            350,
+            350
+          ],
+          [
+            635,
+            637
+          ],
+          [
+            655,
+            658
+          ],
+          [
+            1095,
+            1095
+          ],
+          [
+            1113,
+            1113
+          ],
+          [
+            1218,
+            1218
+          ],
+          [
+            1430,
+            1433
+          ],
+          [
+            1474,
+            1474
+          ],
+          [
+            1544,
+            1544
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              350,
+              350
+            ],
+            "text": "**[SG-11]** OPEN 9 has a sealed finite one-step ledger for $p=5,6,7$ but not a universal $\\nu_5^{(p)}$ theorem. Arithmetic-horizon claims about $C_{\\rm sub}$ and bridge gaps must distinguish exact divisor definitions from thresholded broad-scan numerics.  "
+          },
+          {
+            "range": [
+              635,
+              637
+            ],
+            "text": "`[ALG]` [RID: DYAD-ALG-KP-FRAME-SCALE] `[v6.4.20; RID registered at adoption, 21 Oct 2026]` `[proof: exact algebra; `dyad_p1_math_checks.py` P1-1]` **Frame qualifier for the bridge lemma.** The lemma holds in each linear eigenframe for that frame's one-step coefficient. For the declared $K_p$ family the two frames in use are $Z$ ($\\eta=Z+\\bar Z$, $\\rho=uZ+\\bar u\\bar Z$, $u=1/(1-\\lambda)$; RECOG) and $W_p=\\rho+\\tfrac{\\lambda-1}{K_p}\\eta$ (Dyadic; the §1 frame at $p=6$). Since $\\bar u+\\tfrac{\\lambda-1}{K_p}=0$ and $u=\\tfrac12+\\tfrac i2\\cot(\\pi/p)$,\n$$W_p=i\\cot(\\pi/p)\\,Z .$$\nUnder $w=sz$ the coefficient of $z^a\\bar z^b$ scales by $s^{1-a}\\bar s^{-b}$, for $(a,b)=(2,1)$ by $|s|^{-2}$, and the convention \"resonant normalizer coefficients zero\" is preserved. Hence $\\nu_3^{Z}=\\cot^2(\\pi/p)\\,\\nu_3^{W_p}$ and $\\mu_p^{Z}=\\cot^2(\\pi/p)\\,\\mu_p^{W_p}$; arguments are frame-independent. At $p=6$: $W=i\\sqrt3\\,Z$, $\\mu_6^Z=3\\mu_6^W$, $\\nu_3^Z(\\zeta_6)=3n_{21}$. `[NUM]` One-step normal form computed in $W_p$, $p=5,\\dots,50$: deviation from the rule $\\le5\\cdot10^{-13}$ (disposition check E5). **Interface rule:** an exported $\\mu_p$ or $\\nu_3$ names its frame.  "
+          },
+          {
+            "range": [
+              655,
+              658
+            ],
+            "text": "`[ALG]` `[family: p=5,6,7]` **Finite one-step ledger.** Exact coefficients:\n- $p=6$: $c_{05}^{(1,6)} = \\frac{43}{17280} - i\\frac{227\\sqrt{3}}{155520}$ in the one-step engine/DSN bridge convention; distinct from the raw six-step Lie-gauge coefficient $c_{05}^{({\\rm raw},6\\text{-step})}=-61/2160-i\\,43\\sqrt{3}/6480$ recorded in §6.9\n- $p=5$: $\\nu_5^{(5)}$ exact in $\\mathbb{Q}(\\zeta_5)$, $\\zeta_5=e^{2\\pi i/5}$ (real and imaginary parts in $\\mathbb{Q}(\\sqrt5,\\sqrt{10+2\\sqrt5})$; `[v6.4.20]` field label corrected; value unchanged). `[v6.4.13]` `[ALG]` [RID: DYAD-ALG-NU5-P5] Closed form $\\nu_5^{(5)}=\\tfrac{355-159\\sqrt5}{48}+i\\,\\tfrac{(1106\\sqrt5-2473)\\sqrt{10+2\\sqrt5}}{48}$, the $(3,2)$ coefficient of the one-step normal form of the declared $K_5$ family ($\\rho'=\\rho-\\sin\\eta$, $\\eta'=\\eta+K_5(e^\\rho-1)-K_5\\sin\\eta$) in the frame $W_p=\\rho+\\tfrac{\\lambda-1}{K_p}\\eta$ (equal to the §1 frame at $p=6$) with resonant normalizer coefficients set to zero (the DYAD-ALG-NF6 convention). Certificate `dyad_m2c_nu5_p5_exact.py`: exact arithmetic in $\\mathbb{Q}(\\zeta_5)$; calibrated by reproducing $n_{21},n_{32},n_{05}$ of DYAD-ALG-NF6 exactly at $p=6$; negative control exits 1. This answers the Genesis provenance item M2c: the value printed in Genesis v2.8.7 §6.2 is confirmed in this convention.\n- $p=7$: $c_{06}^{(7)}$ exact over $\\mathbb{Q}(\\zeta_7)$"
+          },
+          {
+            "range": [
+              1095,
+              1095
+            ],
+            "text": "| Genesis Geometry | v2.10 | ADOPTED 3 Nov 2026 | `63c3b020d9c63a43a2e5e9a43c411fad2d07dfcab33995bd928683435bb13d62` | tag `gen-v2.10`; Genesis release record | consumer; `DYAD-ALG-NU5-P5` row with the corrected field label and a claim-level pin `dyad-v6.4.23` §6.11 (answer to the 3 Nov notice); scoped import of DYAD-THM-SMOOTH-EMBEDDING and DYAD-THM-SMOOTH-EQUIVARIANT-CHART at `dyad-v6.4.22` (§6.3c G-20 note); its other Dyadic pins remain v6.4.13 |"
+          },
+          {
+            "range": [
+              1113,
+              1113
+            ],
+            "text": "- `RTG_GENESIS_GEOMETRY_DSN` (v2.10, adopted 3 Nov 2026) — imports $\\mu_6$, $\\tau$, the bridge frame and protection matrix, `DYAD-ALG-NF6`, the OPEN 9 finite ledger, `DYAD-ALG-NU5-P5`, `DYAD-ALG-GLATTICE5`, `DYAD-ALG-ALIAS-PHASE`, `DYAD-ALG-A1A2-LIEGAUGE` and the conditional `DYAD-CAND-P0-DYADIC`. Genesis pins Dyadic v6.4.13 for these rows (historical proof pins; no bulk repin), except `DYAD-ALG-NU5-P5`, which it pins at `dyad-v6.4.23` (§6.11, field label). It also has a scoped import of `DYAD-THM-SMOOTH-EMBEDDING` and `DYAD-THM-SMOOTH-EQUIVARIANT-CHART` at `dyad-v6.4.22` for its §6.3c G-20 note only."
+          },
+          {
+            "range": [
+              1218,
+              1218
+            ],
+            "text": "- [RID: DYAD-ART-NU5-P5] `[v6.4.13]` :: `dyad_m2c_nu5_p5_exact.py` (SHA-256 `5fcccb9d38a7dcafe317044ca341cbead38047e24041da92e6fe891faa5cd464`) :: exact $\\mathbb{Q}(\\zeta_5)$ one-step normal form of the $K_5$ family through degree 5; $p=6$ calibration against DYAD-ALG-NF6 ($n_{21},n_{32},n_{05}$); exit-gated, negative control exits 1; owner run 18 Oct 2026 PASS :: `[ALG]`"
+          },
+          {
+            "range": [
+              1430,
+              1433
+            ],
+            "text": "| $K_p$ family | $\\rho'=\\rho-\\sin\\eta$, $\\eta'=\\eta+K_p(e^\\rho-1)-K_p\\sin\\eta$, $K_p=2-2\\cos(2\\pi/p)$, $\\lambda=e^{2\\pi i/p}$ | OPEN9 definitions §1 |\n| $W_{\\rm new}$, $\\gamma$ | $W_{\\rm new}=\\rho+\\gamma\\eta$, $\\gamma=(\\lambda-1)/K_p$ | OPEN9 definitions §1 |\n| Frame theorem | $W_{\\rm new}=D\\,Z_{\\rm eng}$, $D=(1+\\lambda)/(1-\\lambda)=i\\cot(\\pi/p)$ `[ALG]` (same scale as DYAD-ALG-KP-FRAME-SCALE) | OPEN9 definitions §1 |\n| $N_p$, $F_1^p$, $F_{\\rm raw}^p$ | $N_p=\\Phi_1^{-1}f_p\\Phi_1$; $F_1^p=N_p^p$; $F_{\\rm raw}^p=f_p^p$ | OPEN9 definitions §2 |"
+          },
+          {
+            "range": [
+              1474,
+              1474
+            ],
+            "text": "| `DYAD-ALG-NU5-P5` | ALG | as stated at the entry | §6.11 | `dyad_m2c_nu5_p5_exact.py` (DYAD-ART-NU5-P5) | `5fcccb9d…d464` | exact $\\mathbb Q(\\zeta_5)$ | $p=5$ |"
+          },
+          {
+            "range": [
+              1544,
+              1544
+            ],
+            "text": "| `DYAD-ALG-NU5-P5` | v6.4.13 | not recorded | not recorded | Genesis replay `[NUM]` 4/4 | — |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 438,
+        "id": "DYAD-ALG-NU5-P5",
+        "old_text": "DYAD-ALG-NU5-P5 ALG | ν₅^(5)=(355−159√5)/48+i(1106√5−2473)√(10+2√5)/48; conv: one-step NF of declared K₅ family, frame W_p, resonant normalizer coefficients 0; calibrated against NF6 at p=6 | ¬ equivalence of alternative conventions | >GEN | @DYAD§6.11",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          184,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          438,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 184,
+          "layer": "D1.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*PROG:IF-register | IF01 METH→PROG normative · IF02 OFN→DYAD constraint (commitments, not derivation of T; DYAD pin v0.12, programme context) · IF03 OFN→TDRG constraint and declared import (RTG-OFN-ALG-STAR-TOKEN-SHIFT for SG-14; claim pin v0.10, v0.6/v0.7 historical) · IF04 DYAD→TRIAD (fracture state, local return, frame; v6.4.23 claim by claim) · IF05 DYAD→GEN (v6.4.13 historical proof pins; v6.4.22 §6.3c (C2); v6.4.23 DYAD-ALG-NU5-P5) · IF06 GEN→TRIAD (tetrahedral seed, metric conventions; v2.9 claim by claim, radial polynomial held at v2.8.7) · IF07 TRIAD→GEN (T-6 scoped exports; v1.7 claim by claim) · IF08 GEN→UVM (secular frame, norms, cascade test; GEN keeps verdict custody; v2.8.5) · IF09 UVM→GEN requested UV blocks (open; no cascade implied) · IF10 DYAD→UVM · IF11 TRIAD→UVM (chirality, seed comparison; OPEN M's own pin v1.6) · IF12 DYAD→NUMGEN continuous (v6.4.18; v6.4.22 for the L-PHASE row-A remainder) · IF13 TDRG→NUMGEN DISC · IF14 NUMGEN→RECOG by RID at v1.21 (N5AS1 DEFECT/INF1, L1, N1C, GAP-LOCK Lemma 3 by NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO; v1.15 producer pins retained where load-bearing) · IF15 GEN→RECOG (B, J_Q, pairings, phase memory) · IF16 DYAD→RECOG (map, return coefficients, normal form, chart laws, row-A bridge and C₇ rows; v6.4.23 by RID and section) · IF17 RECOG↔DYAD mutual citation (bridge-lemma statement RID Dyadic's, general-p proof RECOG's; retired as transfer-proposal; settled) · IF18 DYAD→DZT · IF19 DZT→DYAD feedback-proposal (open) · IF20 DYAD→AZ-A reference-only · IF21 TDRG→AZ-B/C · IF22 LEGACY→PREL historical · IF23 PREL→UVM historical-hypothesis (harmonic/log-frustration, ladder priors) · IF24 NUMGEN→OFN reference-only feedback (OFN §11.3: RF-O08-09, -10, RF-O09-04) · IF25 TDRG→GEN blocked-cross-branch (consumer pin v2.12.14; blocked until a named P1 bridge) · IF26 RECOG→DYAD (R9 memory as `[assuming:]` of OPEN 3/21; reciprocal amplitude; v0.3.22 claim-level) · IF27 NUMGEN records RECOG as consumer and RECOG's explicit-domain A1a/A1b theorems as independent agreement, not inputs (v0.3.24) · IF28 RECOG→OFN claim-level IMP-O08-17–19, IMP-O09-01–03 (further RECOG feedback reference-only) · IF29 RRF→DYAD/TRIAD/RECOG/OFN standard reference (all v0.8.4) · IF30 owners→RRF verbatim import with RID · IF31 OFN↔RRF class-C contract (OFN N-O10-3 / RRF §6.2a; RRF pins OFN v0.10, OFN pins RRF v0.8.4) · IF32 DYAD/GEN/TDRG→OFN claim-level imports (IMP-O08-01–16, -20; IMP-O10-01–07), TRIAD/UVM→OFN reference-only · IF33 RER, IF34 FMS, IF35 ER2B noncanonical records (RER RECOG pin v0.3.20 frozen) · IF36 owners→ATLAS derived map · IF37 GEN→NUMGEN (GEN-ART-SATURATION, NG-10 only; v2.9) · IF38 NUMGEN→GEN (NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE route row; v1.21); consumer pins per row @PROG§7.2"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            689,
+            694
+          ],
+          "text": "`[ALG structure]` **OPEN 9 imports.** Low-horizon normalization results (all `[scope: conditional on postulated generator T]`; primary ledger in `RTG_DYADIC_OSCILLATOR_DSN_v6.4.13`):\n- $p=6$: $c_\\theta^{(6)} = -119\\sqrt{3}/648$ `[conv: Lie strict-kernel gauge]` — archival reference only (`DYAD-ALG-LIEGAUGE-NORM`, not imported; §7 note); not a chart or phase-moment input. The Dyadic chart quintic phase coefficient is $+89\\sqrt3/324$ (Dyadic v6.4.22, $c_\\theta^{(6)}$ row).\n- $p=5$: $\\nu_5^{(5)} = \\frac{355-159\\sqrt{5}}{48} + i\\frac{(1106\\sqrt{5}-2473)\\sqrt{10+2\\sqrt{5}}}{48}$ `[RID: DYAD-ALG-NU5-P5]` `[conv: one-step NF, declared K_5 family, frame W_p, resonant h=0]`\n- $p=7$: $c_{06}^{(7)}$ exact over $\\mathbb{Q}(\\zeta_7)$ (see Dyadic DSN §6.11)\n\n`[DEF]` **Projection warning.** Each imported dyadic quantity must be tagged as: primitive / normalized / convention-fixed / cycle-averaged / observable-projected. No observable phase may be identified with an internal mode phase without a named projection bridge.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1161,
+            1161
+          ],
+          "text": "- [RID: DYAD-ALG-NU5-P5] :: $\\nu_5^{(5)}$ closed form, exact in $\\mathbb{Q}(\\zeta_5)$, $\\zeta_5=e^{2\\pi i/5}$, with real and imaginary parts in $\\mathbb{Q}(\\sqrt5,\\sqrt{10+2\\sqrt5})$ `[conv: one-step NF, declared K_5 family, frame W_p, resonant h=0]` (exact certificate `dyad_m2c_nu5_p5_exact.py`, Dyadic owner; claim-level pin `dyad-v6.4.23` §6.11, where the field label is corrected; value unchanged) :: §6.2 OPEN 9 imports",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1242,
+            1242
+          ],
+          "text": "- Dyadic: v6.4.13 for the historical rows above (proof pins), except `DYAD-ALG-NU5-P5` at v6.4.23 (`dyad-v6.4.23`, field label); v6.4.22 (`dyad-v6.4.22`) for the two §6.3c (C2) rows only.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null,
+      "inspected_code": {
+        "path": "upload/corpus-originals-20261123/dyad_m2c_nu5_p5_exact.py",
+        "git_blob": "0add566a0c58fe03c7e46387e7b975a1b2b3cbac",
+        "state": "EV-CODE_NOT_EXECUTED",
+        "original_identity": "UNVERIFIED_RECORDED_SHA256_NOT_RECOMPUTED",
+        "recorded_sha256": "5fcccb9d38a7dcafe317044ca341cbead38047e24041da92e6fe891faa5cd464",
+        "lines": [
+          {
+            "range": [
+              1,
+              9
+            ],
+            "text": "# DYAD M2c certificate (exit-gated): exact one-step normal form of the K_p family (rho'=rho-sin eta, eta'=eta+K_p(e^rho-1)-K_p sin eta) in the frame W=rho+((lambda-1)/K_p) eta, normalizer with resonant coefficients zero (DYAD-ALG-NF6 convention). p=6 calibrated against DYAD-ALG-NF6; p=5 nu5 = n_32 compared with the Genesis v2.8.7 section 6.2 closed form. Optional argv[1]=\"neg\" perturbs the target (must exit 1).\nimport sympy as sp, sys\nL=sp.symbols('L'); N=5\ndef make(p):\n    Phi=sp.Poly(sp.cyclotomic_poly(p,L),L,domain='QQ')\n    def red(e): return sp.Poly(e,L,domain='QQ').rem(Phi).as_expr()\n    def inv(e): return sp.invert(sp.Poly(e,L,domain='QQ'),Phi).as_expr()\n    lb=red(L**(p-1))\n    return Phi,red,inv,lb"
+          },
+          {
+            "range": [
+              43,
+              68
+            ],
+            "text": "    K=R(2-L-lb); beta=R((L-1)*inv(K)); betab=conjE(beta)\n    z={(1,0):sp.Integer(1)}; zb={(0,1):sp.Integer(1)}\n    eta=scal(add(z,zb,-1),inv(R(beta-betab)))\n    rho=add(z,scal(eta,-beta))\n    f=add(add(rho,sin_(eta),-1),scal(add(add(eta,scal(expm1(rho),K)),scal(sin_(eta),-K)),beta))\n    assert R(f[(1,0)]-L)==0 and f.get((0,1),0)==0\n    h=dict(z); n={(1,0):L}\n    for k in range(2,N+1):\n        E=deg(add(compose(f,h),compose(h,n),-1),k)\n        for (a,b),v in E.items():\n            if (a-b-1)%p==0: n[(a,b)]=R(n.get((a,b),0)+v)\n            else: h[(a,b)]=R(h.get((a,b),0)-v*inv(R(L-L**a*lb**b)))\n    return n,R\nok=True\nn6,R6=run(6)   # calibration against DYAD-ALG-NF6 (L=zeta6, sqrt3 i = 2L-1)\ns3i=2*L-1\nref={(2,1):sp.Rational(1,8)-sp.Rational(7,72)*s3i,(3,2):-sp.Rational(5,432)+sp.Rational(23,3888)*s3i,(0,5):sp.Rational(43,17280)-sp.Rational(227,155520)*s3i}\nfor k,v in ref.items():\n    d=R6(n6[k]-v); print('p=6',k,'match DYAD-ALG-NF6:',d==0); ok&=(d==0)\nn5,R5=run(5)\ns5=2*(L+L**4)+1; is10=2*(L-L**4)   # sqrt5, i*sqrt(10+2sqrt5) in Q(zeta5)\nNEG=len(sys.argv)>1 and sys.argv[1]==\"neg\"\ng=(355+(1 if NEG else 0)-159*s5)/48+(1106*s5-2473)*is10/48\nd=R5(n5[(3,2)]-g); print('p=5 n32 == Genesis closed form:',d==0); ok&=(d==0)\nprint('p=5 n32 =',n5[(3,2)]); print('p=5 n21 =',n5[(2,1)]); print('p=5 n04 =',n5[(0,4)])\nprint('PASS' if ok else 'FAIL'); sys.exit(0 if ok else 1)"
+          }
+        ]
+      }
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-GLATTICE5",
+      "home": 439,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_NONZERO_LATTICE_COEFFICIENT_EQUALITY_TYPED_GAP",
+      "scope": "p=5 degree-four (0,4) bridge-gap modulus zero; both return coefficients nonzero in the Z eigenframe; uniqueness limited to declared finite lattice context.",
+      "repair": "Retain L439 ALG. Explicit definition G_lattice(5)=|[F_1^5-F_raw^5]_(0,4)|, F_1^5=N_5^5, F_raw^5=f_5^5. Common printed value is in Z frame, where rho=uZ+ubar Zbar and eta=Z+Zbar, as inspected candidate constructs; W_p scale transforms the (0,4) coefficient by s*sbar^(-4), not the cubic scale. New exact degree-five additive NF solve and five-fold raw/NF composition give both Z coefficients equal to (-9/4,-5/3,-13/24,-83/24) in basis 1,lambda,lambda²,lambda³, hence nonzero by basis uniqueness. Common W coefficient is different but equality preserved under matched linear rescaling. This is cancellation of a bridge difference, not absence of resonant lattice harmonic, raw degree-four vanishing at p=5 or zero total normalizer. Historical candidate prove_p5_lattice_anomaly_exact.py self-names v2; uses sequential homogeneous changes in Z and prints PASS for gap=0, lacks explicit failure exit and nonzero/value assertions. Its original identity has no recorded source hash; no historical replay. New additive-convention check establishes same selected coefficient equality at p=5 only, not equivalence of entire sequential and additive charts. Preserve uniqueness claim at certified finite ledger scope, no new all-p uniqueness proof; separate p>=6 B4 raw-vanishing and p=10 reinterpretation, retracted inheritance and p=7 failure remain distinct. AZ v0.10 IMP-A L510/517 reference-only at .24, explicit nonzero equality, not AZ consequence or rerun. GEN §7 L1162 precise bridge statement, historical .13 pin; L294 'primary lattice harmonic cancellation' is ambiguous in isolation and should state bridge-gap cancellation rather than harmonic vanishing. Draft receiver wording clarification only; no owner change/pipe.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-08",
+        "A-DYAD-16",
+        "A-DYAD-18",
+        "A-DYAD-20",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; selected candidate code inspected; new exact finite Q(zeta5) equality, printed-value and nonzero checks executed; historical producer and full uniqueness range not rerun.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 660,
+        "decl_text": "`[ALG]` `[RID: DYAD-ALG-GLATTICE5]` **$p=5$ lattice cancellation.** $G_{\\rm lattice}(5)=0$: both $F_1^5(0,4)$ and $F_{\\rm raw}^5(0,4)$ are nonzero and equal:",
+        "statement_ranges": [
+          [
+            87,
+            87
+          ],
+          [
+            193,
+            193
+          ],
+          [
+            406,
+            406
+          ],
+          [
+            635,
+            637
+          ],
+          [
+            660,
+            670
+          ],
+          [
+            1113,
+            1113
+          ],
+          [
+            1237,
+            1237
+          ],
+          [
+            1430,
+            1441
+          ],
+          [
+            1467,
+            1467
+          ],
+          [
+            1537,
+            1537
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              87,
+              87
+            ],
+            "text": "`[ALG]` `[family: p=5,6,7]` **OPEN 9 finite ledger sealed.** Raw cubic theorem `[THM]`; one-step ledger exact for $p=5,6,7$; $G_{\\rm lattice}(5)=0$ `[ALG]` — unique non-trivial degree-4 lattice bridge cancellation. Sub-horizon inheritance conjecture `[RETRACTED]` `[scope: reframed]`: $G_{04}(10)=0$ is an instance of the observed degree-4 raw-vanishing pattern, not divisor inheritance. Universal $q=4,(0,3)$ cancellation `[FAIL]` (channel survives for $p\\ge12$); cascade boundary $p=12,q=4,(0,3)$: exact value $-13+15\\sqrt{3}/2\\ne0$, modulus $\\approx 0.0096$. The surviving value is now characterized all-$p$: $Q_p=i\\zeta_p^3 M_p$, $M_p\\in\\mathbb{Q}(\\zeta_p)^+$ `[THM]` `[proof: exact algebraic identity]` (DYAD-THM-Q403-PHASELAW, §6.11)."
+          },
+          {
+            "range": [
+              193,
+              193
+            ],
+            "text": "- $G_{\\rm lattice}(5)=0$ (both sides nonzero and equal): `[ALG]` ✓ `DYAD-ALG-GLATTICE5`"
+          },
+          {
+            "range": [
+              406,
+              406
+            ],
+            "text": "| $G_{\\rm lattice}(5)=0$ | Unique non-trivial degree-4 bridge cancellation `[ALG]` | Pattern for other $p$ | §6.11 |"
+          },
+          {
+            "range": [
+              635,
+              637
+            ],
+            "text": "`[ALG]` [RID: DYAD-ALG-KP-FRAME-SCALE] `[v6.4.20; RID registered at adoption, 21 Oct 2026]` `[proof: exact algebra; `dyad_p1_math_checks.py` P1-1]` **Frame qualifier for the bridge lemma.** The lemma holds in each linear eigenframe for that frame's one-step coefficient. For the declared $K_p$ family the two frames in use are $Z$ ($\\eta=Z+\\bar Z$, $\\rho=uZ+\\bar u\\bar Z$, $u=1/(1-\\lambda)$; RECOG) and $W_p=\\rho+\\tfrac{\\lambda-1}{K_p}\\eta$ (Dyadic; the §1 frame at $p=6$). Since $\\bar u+\\tfrac{\\lambda-1}{K_p}=0$ and $u=\\tfrac12+\\tfrac i2\\cot(\\pi/p)$,\n$$W_p=i\\cot(\\pi/p)\\,Z .$$\nUnder $w=sz$ the coefficient of $z^a\\bar z^b$ scales by $s^{1-a}\\bar s^{-b}$, for $(a,b)=(2,1)$ by $|s|^{-2}$, and the convention \"resonant normalizer coefficients zero\" is preserved. Hence $\\nu_3^{Z}=\\cot^2(\\pi/p)\\,\\nu_3^{W_p}$ and $\\mu_p^{Z}=\\cot^2(\\pi/p)\\,\\mu_p^{W_p}$; arguments are frame-independent. At $p=6$: $W=i\\sqrt3\\,Z$, $\\mu_6^Z=3\\mu_6^W$, $\\nu_3^Z(\\zeta_6)=3n_{21}$. `[NUM]` One-step normal form computed in $W_p$, $p=5,\\dots,50$: deviation from the rule $\\le5\\cdot10^{-13}$ (disposition check E5). **Interface rule:** an exported $\\mu_p$ or $\\nu_3$ names its frame.  "
+          },
+          {
+            "range": [
+              660,
+              670
+            ],
+            "text": "`[ALG]` `[RID: DYAD-ALG-GLATTICE5]` **$p=5$ lattice cancellation.** $G_{\\rm lattice}(5)=0$: both $F_1^5(0,4)$ and $F_{\\rm raw}^5(0,4)$ are nonzero and equal:\n$$F_1^5(0,4)=F_{\\rm raw}^5(0,4)=-\\tfrac{83}{24}\\lambda^3-\\tfrac{13}{24}\\lambda^2-\\tfrac53\\lambda-\\tfrac94.$$\nUnique non-trivial degree-4 lattice bridge cancellation.\n\n`[ALG]` **Exact $G_{04}(10)=0$ reinterpretation.** The $p=10$ result is not divisor inheritance: $(0,4)$ is dynamically active in $J^{extra,raw}_{10,5,D}$.\n\n`[ALG]` `[RID: DYAD-ALG-VANISH-B2]` **Degree-2 raw-vanishing.** $F_{\\rm raw}^p(0,2)=0$ for all $p\\ge4$. The direct accumulated contribution carries weight $\\lambda^{-3k}$ with orbit sum $\\sum_{k=0}^{p-1}\\lambda^{-3k}=0$ for $p\\nmid3$. No pure anti-holomorphic cross-term exists at degree 2: under composition a term built from nonlinear parts of degrees $a,b\\ge2$ has degree $a+b-1\\ge3>2$ (`[COR]` `[v6.4.20]` v6.4.19 said \"degree $\\ge4$\"; quadratic–quadratic composition already contributes at degree 3, e.g. $(x+x^2)\\circ(x+x^2)=x+2x^2+2x^3+x^4$; the conclusion is unchanged). The direct mechanism is therefore the complete account, and the result is `[ALG]`. Resonant exception $p=3$ (nonzero). Verified numerically through $p=35$ as regression.\n\n`[ALG]` `[RID: DYAD-ALG-VANISH-B3]` **Degree-3 raw-vanishing.** $F_{\\rm raw}^p(0,3)=0$ for all $p\\ge5$. Proof by automatic $\\beta$-mode path enumeration (β-graded jet composition, which enumerates ALL cascade paths — resolving the earlier gap exposed by the $p=3$ nonzero case where the direct term already vanishes). The complete source $\\beta$-set of the $(0,3)$ channel is $\\{-3,-2,0\\}$; it contains no secular mode ($\\beta=1$). At a primitive $p$-th root, each term carries $\\sum_{k=0}^{p-1}\\lambda^{(\\beta-1)k}=0$ unless $p\\mid(\\beta-1)$; the exceptional orders are $\\{2,3,4\\}$, so for $p\\ge5$ every term vanishes. Boundary cases $p=3,4$ nonzero. Doubly certified: exact symbolic evaluation at $\\lambda=e^{2\\pi i/p}$ ($p=5..13$) and direct 50–60 dps iteration. Promoted from `[CAND]` `[target: ALG]` in v6.2. [cert: degree_b_vanishing_cert_v2.py] `[v6.4.20: registry name only; this file is not available in the project and has not been recreated; available evidence: rtg_betagraded_vanishing.py and degree_b_vanishing_cert.py (FA-DYAD-04)]`\n\n`[ALG]` `[RID: DYAD-ALG-VANISH-B4]` **Degree-4 raw-vanishing.** $F_{\\rm raw}^p(0,4)=0$ for all $p\\ge6$. Proof by automatic $\\beta$-mode path enumeration. The complete source $\\beta$-set of the $(0,4)$ channel is $\\{-4,-3,-2,-1,0,2\\}$; it contains no secular mode ($\\beta=1$). The exceptional orders are $\\{2,3,4,5\\}$, so for $p\\ge6$ every geometric sum $\\sum_{k=0}^{p-1}\\lambda^{(\\beta-1)k}$ vanishes, hence $F_{\\rm raw}^p(0,4)=0$. The $(c_{02})^2$ quadratic-quadratic path (orbit sum $\\tfrac12[(\\sum_j\\lambda^{2j})^2-\\sum_j\\lambda^{4j}]=0$ for $p\\ge5$) is one contributing path among those the enumeration captures, not the whole story. Boundary cases $p=4,5$ nonzero ($p=5$ is the unique lattice anomaly $G_{\\rm lattice}(5)=0$). Doubly certified: $\\beta$-graded engine (exact) and direct high-precision iteration. Promoted from `[CAND]` `[target: ALG]` in v6.2. [cert: degree_b_vanishing_cert_v2.py] `[v6.4.20: registry name only; this file is not available in the project and has not been recreated; available evidence: rtg_betagraded_vanishing.py and degree_b_vanishing_cert.py (FA-DYAD-04)]`"
+          },
+          {
+            "range": [
+              1113,
+              1113
+            ],
+            "text": "- `RTG_GENESIS_GEOMETRY_DSN` (v2.10, adopted 3 Nov 2026) — imports $\\mu_6$, $\\tau$, the bridge frame and protection matrix, `DYAD-ALG-NF6`, the OPEN 9 finite ledger, `DYAD-ALG-NU5-P5`, `DYAD-ALG-GLATTICE5`, `DYAD-ALG-ALIAS-PHASE`, `DYAD-ALG-A1A2-LIEGAUGE` and the conditional `DYAD-CAND-P0-DYADIC`. Genesis pins Dyadic v6.4.13 for these rows (historical proof pins; no bulk repin), except `DYAD-ALG-NU5-P5`, which it pins at `dyad-v6.4.23` (§6.11, field label). It also has a scoped import of `DYAD-THM-SMOOTH-EMBEDDING` and `DYAD-THM-SMOOTH-EQUIVARIANT-CHART` at `dyad-v6.4.22` for its §6.3c G-20 note only."
+          },
+          {
+            "range": [
+              1237,
+              1237
+            ],
+            "text": "- [RID: DYAD-ART-P5-LATTICE] :: `prove_p5_lattice_anomaly_exact.py` :: Exact cyclotomic proof $F_1^5(0,4)=F_{\\rm raw}^5(0,4)$ :: `[ALG]`"
+          },
+          {
+            "range": [
+              1430,
+              1441
+            ],
+            "text": "| $K_p$ family | $\\rho'=\\rho-\\sin\\eta$, $\\eta'=\\eta+K_p(e^\\rho-1)-K_p\\sin\\eta$, $K_p=2-2\\cos(2\\pi/p)$, $\\lambda=e^{2\\pi i/p}$ | OPEN9 definitions §1 |\n| $W_{\\rm new}$, $\\gamma$ | $W_{\\rm new}=\\rho+\\gamma\\eta$, $\\gamma=(\\lambda-1)/K_p$ | OPEN9 definitions §1 |\n| Frame theorem | $W_{\\rm new}=D\\,Z_{\\rm eng}$, $D=(1+\\lambda)/(1-\\lambda)=i\\cot(\\pi/p)$ `[ALG]` (same scale as DYAD-ALG-KP-FRAME-SCALE) | OPEN9 definitions §1 |\n| $N_p$, $F_1^p$, $F_{\\rm raw}^p$ | $N_p=\\Phi_1^{-1}f_p\\Phi_1$; $F_1^p=N_p^p$; $F_{\\rm raw}^p=f_p^p$ | OPEN9 definitions §2 |\n| $S(p)$ | $\\{d: d\\mid p,\\ 1<d<p\\}$ | OPEN9 definitions §3 |\n| $G^Z_{p,d}$, $\\Delta^Z_{p,d}$ | $G^Z_{p,d}=\\lambda^{-d}(f_p^d)^Z$; $\\Delta^Z_{p,d}=G^Z_{p,d}-Z$ | OPEN9 definitions §3 |\n| $C^Z_{\\rm sub}(p;D)$ | $\\sum_{d\\in S(p)}\\#\\operatorname{supp}(\\Delta^Z_{p,d})_{\\le D}$ | OPEN9 definitions §3 |\n| $M(D)$ | $(D+1)(D+2)/2-3$ | OPEN9 definitions §3 |\n| Dense-lattice formula | $C_{\\rm sub}=(\\tau(p)-2)M(D)-\\sum_dZ_{p,d}(D)$, $Z_{p,d}(D)=M(D)-\\#\\operatorname{supp}$; the cancellation rules $Z_{p,d}$ are `[OPEN]` | OPEN9 definitions §3 |\n| Resonance, ladder, first harmonic | resonant monomials $a-b\\equiv1\\pmod p$; ladder $(j+1,j)$; first lattice harmonic $(0,p-1)$ | OPEN9 definitions §4 |\n| $\\Delta_p$, $G_{ab}(p)$, $G_{32}$, $G_{\\rm lattice}(5)$ | $\\Delta_p=F_1^p-F_{\\rm raw}^p$; $G_{ab}(p)=\\vert \\Delta_p(a,b)\\vert $; $G_{32}=G_{(3,2)}$; $G_{\\rm lattice}(5)=G_{(0,4)}(5)$ | OPEN9 definitions §5 |\n| Bridge norms $G^{(1)}$, $G^{(2)}$ | norms of $\\Delta_p$ over the resonant set $a-b\\equiv1\\pmod p$ | OPEN9 definitions §6 |"
+          },
+          {
+            "range": [
+              1467,
+              1467
+            ],
+            "text": "| `DYAD-ALG-GLATTICE5` | ALG | as stated at the entry | §6.11 | `prove_p5_lattice_anomaly_exact.py` (DYAD-ART-P5-LATTICE) | not recorded | exact cyclotomic | $p=5$ |"
+          },
+          {
+            "range": [
+              1537,
+              1537
+            ],
+            "text": "| `DYAD-ALG-GLATTICE5` | historical | not recorded | not recorded | not recorded | — |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 439,
+        "id": "DYAD-ALG-GLATTICE5",
+        "old_text": "DYAD-ALG-GLATTICE5 ALG | F₁⁵(0,4)=F_raw⁵(0,4)=−83/24λ³−13/24λ²−5/3λ−9/4 ⇒ G_lattice(5)=0 (unique nontrivial degree-4 lattice bridge cancellation) | >AZ | @DYAD§6.11",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          439,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            288,
+            299
+          ],
+          "text": "**OPEN 9 — General $p$-resonance theory** [RID: GEN-OPEN-P-RESONANCE]\n\nStatus: PARTIAL — see `RTG_DYADIC_OSCILLATOR_DSN_v6.4.13` for the primary ledger  \n\nClosed sub-items (imported from Dyadic):\n- $p=5,6,7$ finite one-step ledgers: `[ALG]` ✓ `[RID: DYAD-ALG-P567-LEDGER]`\n- $p=5$ primary lattice harmonic $(0,4)$ cancellation: `[ALG]` ✓ `[RID: DYAD-ALG-GLATTICE5]`\n- Exact $G_{04}(10)=0$ reinterpretation: `[ALG]` ✓\n- Cascade boundary $p=12, q=4,(0,3)$: $-13+15\\sqrt{3}/2 \\neq 0$: `[ALG]` ✓\n\nActive sub-items:\n- Universal $\\nu_5^{(p)}$ generator: `[OPEN]`",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1162,
+            1162
+          ],
+          "text": "- [RID: DYAD-ALG-GLATTICE5] :: $G_{\\rm lattice}(5)=0$ — unique non-trivial degree-4 lattice bridge cancellation :: §6.2 OPEN 9",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1242,
+            1242
+          ],
+          "text": "- Dyadic: v6.4.13 for the historical rows above (proof pins), except `DYAD-ALG-NU5-P5` at v6.4.23 (`dyad-v6.4.23`, field label); v6.4.22 (`dyad-v6.4.22`) for the two §6.3c (C2) rows only.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            510,
+            510
+          ],
+          "text": "- **IMP-A** (rows of the first group). Local use: reference-only index of Thread A (`[import-ref]`); no local consequence is derived. Depends on: the owner's definitions and conventions and the selected continuous generator (SG-PROG-2); no bridge is used or claimed (SG-AZ-3). Verification: owner statements read at `dyad-v6.4.23` for edition v0.7 (`EV-SRC-READ`; `records/az/AZ_v0_7_RELEASE_RECORD.md`); no owner artifact inspected or rerun (`EV-NOT-RERUN`). Synchronization: checked against `dyad-v6.4.24` — the difference between the two owner editions changes no statement of a cited identifier (it changes the owner's table of consumer strings, which names this document).",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            517,
+            518
+          ],
+          "text": "- [RID: DYAD-ALG-GLATTICE5] :: $p=5$ lattice cancellation $G_{\\rm lattice}(5)=0$; both $F_1^5(0,4)$ and $F_{\\rm raw}^5(0,4)$ are nonzero and equal. This remains the unique non-trivial degree-4 lattice bridge cancellation in the certified finite ledger. :: `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 §6.11 :: `[ALG]`\n- [RID: DYAD-OPEN-P-RESONANCE] :: items of the owner's OPEN 9 record (the sub-labels are not identifiers). $G_{04}(10)=0$ reinterpretation `[ALG]`: Not divisor inheritance: $(0,4)$ is dynamically active in $J^{extra,raw}_{10,5,D}$. Sub-horizon inheritance conjecture `[RETRACTED]` `[scope: reframed]`. Cascade boundary $p=12$, $q=4$, $(0,3)$ `[ALG]`: Exact value $-13 + 15\\sqrt{3}/2 \\neq 0$; $|-13+15\\sqrt{3}/2| \\approx 0.0096$. Universal $q=4$, $(0,3)$ cancellation `[FAIL]`: Not universal; $p=12$ is a counterexample. Prime-horizon first-lattice transparency `[FAIL]`: $G_{06}(7) \\neq 0$: exact $p=7$ counterexample. Subgroup-charge projector / missing-slot formalism `[ALG]`: The closed cardinality lemma $|K^{\\rm extra}_{p,q}|=s-1$ makes the formalism computable without raw case enumeration in the registered sub-horizon setting. Owner evidence boundary (Dyadic Appendix D, `dyad-v6.4.24`): $\\chi_p$, $K^{\\rm extra}_{p,q}$ and the cardinality lemma are defined; the other eight objects ($\\mathcal{Q}(p)$, $\\Pi^{\\rm extra}_{p,q}$, $J^{extra,raw}_{p,q,D}$, $\\mathcal{B}^{extra}_{p,q,D}$, $Z^{\\rm miss}_{p,q,D}$, $C^{\\rm mult}_{\\rm sub}$, $C^{\\rm uniq}_{\\rm sub}$, $\\Delta_{\\rm overlap}$) keep their names without a recovered definition, so they are not usable here for independent computation. :: `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 §2 OPEN 9 :: owner tags per item, as printed",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null,
+      "inspected_code": {
+        "path": "upload/corpus-originals-20261123/prove_p5_lattice_anomaly_exact.py",
+        "git_blob": "be55bb1133926977ef527f0585a9d4812de91afe",
+        "state": "EV-CODE_NOT_EXECUTED",
+        "original_identity": "UNVERIFIED_NO_SOURCE_RECORDED_HASH",
+        "lines": [
+          {
+            "range": [
+              3,
+              6
+            ],
+            "text": "prove_p5_lattice_anomaly_exact_v2.py\r\n====================================\r\nExact proof that G_{lattice}(5) = |F_1^5(0,4) - F_{raw}^5(0,4)| = 0\r\nExecutes fully in Q(zeta_5) using the exact DictPoly engine.\r"
+          },
+          {
+            "range": [
+              93,
+              116
+            ],
+            "text": "def construct_base_map_deg4(F):\r\n    Z, W = sp.symbols('Z W')\r\n    lam = F.lam\r\n    K = F.reduce(2 - lam - lam**(F.p - 1))\r\n    u = F.reduce(1 / (1 - lam))\r\n    u_bar = F.reduce(1 / (1 - lam**(F.p - 1)))\r\n    inv_D = F.reduce(1 / (u - u_bar))\r\n\r\n    rho = u*Z + u_bar*W\r\n    eta = Z + W\r\n\r\n    exp_rho_m1 = rho + rho**2/2 + rho**3/6 + rho**4/24\r\n    sin_eta = eta - eta**3/6\r\n\r\n    rho_prime = rho - sin_eta\r\n    eta_prime = eta + K * exp_rho_m1 - K * sin_eta\r\n    Z_map_raw = sp.expand((rho_prime - u_bar * eta_prime) * inv_D)\r\n\r\n    terms = {}\r\n    for d in range(1, 5):\r\n        for i in range(d + 1):\r\n            c = Z_map_raw.coeff(Z, i).coeff(W, d - i)\r\n            if c != 0: terms[(i, d - i)] = c\r\n    return DictPoly(F, terms)\r"
+          },
+          {
+            "range": [
+              118,
+              165
+            ],
+            "text": "def fixed_point_inverse(F_field, h_Z, h_W, max_deg=4):\r\n    Id_Z = DictPoly(F_field, {(1,0): 1})\r\n    Id_W = DictPoly(F_field, {(0,1): 1})\r\n    Z_inv, W_inv = Id_Z, Id_W\r\n    for _ in range(max_deg):\r\n        Z_inv = Id_Z - h_Z.compose(Z_inv, W_inv, max_deg)\r\n        W_inv = Id_W - h_W.compose(Z_inv, W_inv, max_deg)\r\n    return Z_inv, W_inv\r\n\r\ndef apply_transformation(F_field, F_Z, h_Z, max_deg=4):\r\n    h_W = h_Z.conjugate()\r\n    Id_Z = DictPoly(F_field, {(1,0): 1})\r\n    Id_W = DictPoly(F_field, {(0,1): 1})\r\n    Phi_Z = Id_Z + h_Z\r\n    Phi_W = Id_W + h_W\r\n    Phi_inv_Z, Phi_inv_W = fixed_point_inverse(F_field, h_Z, h_W, max_deg)\r\n    \r\n    F_W = F_Z.conjugate()\r\n    inner_Z = F_Z.compose(Phi_Z, Phi_W, max_deg)\r\n    inner_W = F_W.compose(Phi_Z, Phi_W, max_deg)\r\n    return Phi_inv_Z.compose(inner_Z, inner_W, max_deg)\r\n\r\ndef run_exact_p5_anomaly():\r\n    print(\"=\"*65)\r\n    print(\"OPEN 9: EXACT PROOF of p=5 LATTICE ANOMALY G_{04}^{(5)} = 0\")\r\n    print(\"=\"*65)\r\n    \r\n    F_field = CyclotomicField(5)\r\n    print(\"  -> Constructing raw map f_raw through degree 4...\")\r\n    f_raw = construct_base_map_deg4(F_field)\r\n\r\n    print(\"\\n1. Computing F_{raw}^5 (5-fold composition of raw map)...\")\r\n    F_raw_5 = f_raw\r\n    for step in range(4):\r\n        F_raw_5 = f_raw.compose(F_raw_5, F_raw_5.conjugate(), 4)\r\n        \r\n    print(\"\\n2. Computing F_1 (One-Step Normal Form)...\")\r\n    F_1 = f_raw\r\n    for deg in [2, 3, 4]:\r\n        F_deg = F_1.extract_degree(deg)\r\n        h_terms = {}\r\n        for (a, b), c in F_deg.terms.items():\r\n            if F_field.is_resonant(a, b):\r\n                continue\r\n            divisor = F_field.reduce(F_field.lam**a * F_field.lam**(b*4) - F_field.lam)\r\n            h_terms[(a, b)] = F_field.reduce(c / divisor)\r\n        if h_terms:\r\n            F_1 = apply_transformation(F_field, F_1, DictPoly(F_field, h_terms), 4)\r"
+          },
+          {
+            "range": [
+              167,
+              191
+            ],
+            "text": "    print(\"\\n3. Computing F_1^5 (5-fold composition of normal form)...\")\r\n    F_1_5 = F_1\r\n    for step in range(4):\r\n        F_1_5 = F_1.compose(F_1_5, F_1_5.conjugate(), 4)\r\n\r\n    print(\"\\n\" + \"=\"*65)\r\n    print(\"EXTRACTION AND COMPARISON\")\r\n    print(\"=\"*65)\r\n    \r\n    c_raw_04 = F_raw_5.terms.get((0, 4), 0)\r\n    c_norm_04 = F_1_5.terms.get((0, 4), 0)\r\n    gap = F_field.reduce(c_norm_04 - c_raw_04)\r\n    \r\n    print(f\"F_{{raw}}^5(0,4) = {c_raw_04}\")\r\n    print(f\"F_1^5(0,4)   = {c_norm_04}\")\r\n    print(f\"Gap (Difference) = {gap}\")\r\n    \r\n    if gap == 0:\r\n        print(\"\\n[PASS] Exact cyclotomic cancellation verified.\")\r\n        print(\"Status Promotion: [NUM strong] -> [ALG]\")\r\n    else:\r\n        print(\"\\n[FAIL] Exact gap is non-zero.\")\r\n\r\nif __name__ == \"__main__\":\r\n    run_exact_p5_anomaly()"
+          }
+        ]
+      }
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-ALG-VANISH-B2",
+    "DYAD-ALG-VANISH-B3",
+    "DYAD-ALG-VANISH-B4",
+    "DYAD-ALG-B5-ALLP-NONVANISHING",
+    "DYAD-CAND-P0-DYADIC",
+    "DYAD-ALG-Q3-DEG2-CANCEL",
+    "DYAD-THM-Q403-PHASELAW",
+    "DYAD-ALG-PROTECTION-MATRIX",
+    "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+    "DYAD-ALG-NF6",
+    "DYAD-ALG-NF6-OBS",
+    "DYAD-ALG-P5-RADIAL",
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "open_referrals": [
+    {
+      "id": "GLATTICE5-GEN-SUMMARY-WORDING",
+      "state": "DRAFT_REFERRAL_NOT_SENT",
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "lines": [
+        294,
+        294
+      ],
+      "request": "Clarify that the p=5 primary lattice bridge gap is zero, while both (0,4) return coefficients are nonzero and equal; align with GEN L1162 and owner DYAD L660-662."
+    }
+  ],
+  "arithmetic_crosscheck": {
+    "state": "EXECUTED_BOUNDED_EXACT_SESSION_CHECK_NOT_HISTORICAL_REPLAY",
+    "reproduction": "function exactP5(){\n  const gcd=(a,b)=>{a=a<0n?-a:a;b=b<0n?-b:b;while(b)[a,b]=[b,a%b];return a||1n};\n  const q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(!b)throw Error(\"zero denominator\");if(b<0n){a=-a;b=-b}const g=gcd(a,b);return[a/g,b/g]};\n  const qa=(a,b)=>q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),qn=a=>q(-a[0],a[1]),qm=(a,b)=>q(a[0]*b[0],a[1]*b[1]),qd=(a,b)=>q(a[0]*b[1],a[1]*b[0]);\n  const zq=q(0),oq=q(1),zero=()=>Array.from({length:4},()=>q(0)),K=(a,b=1)=>[q(a,b),q(0),q(0),q(0)],one=K(1),L=[q(0),q(1),q(0),q(0)];\n  const add=(a,b)=>a.map((v,i)=>qa(v,b[i])),neg=a=>a.map(qn),sub=(a,b)=>add(a,neg(b)),scale=(a,n,d=1)=>a.map(v=>qm(v,q(n,d))),is0=a=>a.every(v=>v[0]===0n);\n  const mul=(a,b)=>{const r=Array.from({length:7},()=>q(0));for(let i=0;i<4;i++)for(let j=0;j<4;j++)r[i+j]=qa(r[i+j],qm(a[i],b[j]));for(let k=6;k>=4;k--)for(let j=1;j<=4;j++)r[k-j]=qa(r[k-j],qn(r[k]));return r.slice(0,4)};\n  const pow=(a,n)=>{let r=one;for(let i=0;i<n;i++)r=mul(r,a);return r},lb=pow(L,4),bar=a=>a.reduce((r,v,i)=>add(r,pow(lb,i).map(w=>qm(w,v))),zero());\n  const inv=a=>{const cols=Array.from({length:4},(_,j)=>mul(a,Array.from({length:4},(_,i)=>q(i===j?1:0))));const M=Array.from({length:4},(_,i)=>[...cols.map(c=>c[i]),q(i===0?1:0)]);for(let i=0;i<4;i++){const j=M.findIndex((r,k)=>k>=i&&r[i][0]!==0n);if(j<0)throw Error(\"singular field inversion\");[M[i],M[j]]=[M[j],M[i]];const p=M[i][i];M[i]=M[i].map(v=>qd(v,p));for(let k=0;k<4;k++)if(k!==i){const c=M[k][i];M[k]=M[k].map((v,h)=>qa(v,qn(qm(c,M[i][h]))))}}return M.map(r=>r[4])};\n  const D=5,encode=(a,b)=>a*10+b,decode=k=>[Math.floor(k/10),k%10],P=(a,b,c=one)=>new Map([[encode(a,b),c]]),Z=P(1,0),B=P(0,1),c0=P(0,0);\n  const pa=(...ps)=>{const r=new Map;for(const p of ps)for(const[k,v]of p){const w=add(r.get(k)||zero(),v);if(is0(w))r.delete(k);else r.set(k,w)}return r},ps=(p,c)=>new Map([...p].map(([k,v])=>[k,mul(v,c)]).filter(([k,v])=>!is0(v))),pm=(a,b,cut=D)=>{const r=new Map;for(const[k,v]of a)for(const[l,w]of b){const[i,j]=decode(k),[h,t]=decode(l);if(i+j+h+t>cut)continue;const key=encode(i+h,j+t),u=add(r.get(key)||zero(),mul(v,w));if(is0(u))r.delete(key);else r.set(key,u)}return r},pb=p=>new Map([...p].map(([k,v])=>{const[i,j]=decode(k);return[encode(j,i),bar(v)]})),powers=(p,n)=>{let r=[c0];for(let i=1;i<=n;i++)r.push(pm(r[i-1],p));return r},comp=(p,h)=>{const hp=powers(h,D),bp=powers(pb(h),D);return pa(...[...p].map(([k,c])=>{const[i,j]=decode(k);return ps(pm(hp[i],bp[j]),c)}))},hom=(p,k)=>new Map([...p].filter(([key])=>decode(key).reduce((a,b)=>a+b)===k)),coeff=(p,a,b)=>p.get(encode(a,b))||zero();\n  const u=inv(sub(one,L)),ub=bar(u),scaleW=sub(u,ub),kp=sub(sub(K(2),L),lb),rho=pa(ps(Z,u),ps(B,ub)),eta=pa(Z,B),rp=powers(rho,5),ep=powers(eta,5),exp=pa(rho,ps(rp[2],K(1,2)),ps(rp[3],K(1,6)),ps(rp[4],K(1,24)),ps(rp[5],K(1,120))),sin=pa(eta,ps(ep[3],K(-1,6)),ps(ep[5],K(1,120))),rn=pa(rho,ps(sin,K(-1))),en=pa(eta,ps(exp,kp),ps(sin,neg(kp))),raw=ps(pa(rn,ps(en,neg(ub))),inv(scaleW));\n  let h=Z,n=ps(Z,L);\n  for(let k=2;k<=D;k++){const E=hom(pa(comp(raw,h),ps(comp(h,n),K(-1))),k);for(const[key,v]of E){const[a,b]=decode(key);if((a-b-1)%5===0)n=pa(n,P(a,b,v));else h=pa(h,P(a,b,neg(mul(v,inv(sub(L,mul(pow(L,a),pow(lb,b))))))));}}\n  const iterate=p=>{let r=Z;for(let i=0;i<5;i++)r=comp(p,r);return r},raw5=iterate(raw),norm5=iterate(n),raw04=coeff(raw5,0,4),norm04=coeff(norm5,0,4),latticeTarget=[q(-9,4),q(-5,3),q(-13,24),q(-83,24)];\n  const sq5=add(scale(add(L,lb),2),one),iRad=scale(sub(L,lb),2),nuTarget=scale(add(sub(K(355),scale(sq5,159)),mul(sub(scale(sq5,1106),K(2473)),iRad)),1,48),nuZ=coeff(n,3,2),nuW=mul(nuZ,inv(mul(pow(scaleW,2),pow(bar(scaleW),2)))),w04=mul(raw04,mul(scaleW,inv(pow(bar(scaleW),4))));\n  const show=a=>a.map(v=>`${v[0]}/${v[1]}`),resid=pa(comp(raw,h),ps(comp(h,n),K(-1)));\n  return {basis:\"1,L,L^2,L^3; Phi5=L^4+L^3+L^2+L+1; L=e^(2pi i/5)\",raw04Z:show(raw04),normalizedReturn04Z:show(norm04),raw04W:show(w04),normalizedOneStep32Z:show(nuZ),normalizedOneStep32W:show(nuW),radicalExpression:show(nuTarget),normalizerResidualTerms:resid.size,checks:{linear: is0(sub(coeff(raw,1,0),L))&&is0(coeff(raw,0,1)),normalFormIdentity:resid.size===0,zeroResonantNormalizer:[...h].every(([key,v])=>{const[a,b]=decode(key);return a+b===1||(a-b-1)%5!==0}),onlyResonantNormalForm:[...n].every(([key,v])=>{const[a,b]=decode(key);return(a-b-1)%5===0}),nu5W:is0(sub(nuW,nuTarget)),latticeGap:is0(sub(raw04,norm04)),latticeValue:is0(sub(raw04,latticeTarget)),latticeNonzero:!is0(raw04),frameScaleNonzero:!is0(scaleW)}};\n}\nconsole.log(JSON.stringify(exactP5(),null,2));",
+    "outputs": {
+      "basis": "1,L,L^2,L^3; Phi5=L^4+L^3+L^2+L+1; L=e^(2pi i/5)",
+      "raw04Z": [
+        "-9/4",
+        "-5/3",
+        "-13/24",
+        "-83/24"
+      ],
+      "normalizedReturn04Z": [
+        "-9/4",
+        "-5/3",
+        "-13/24",
+        "-83/24"
+      ],
+      "raw04W": [
+        "775/12",
+        "-175/6",
+        "465/8",
+        "85/8"
+      ],
+      "normalizedOneStep32Z": [
+        "-31/60",
+        "-5/4",
+        "1/2",
+        "-47/30"
+      ],
+      "normalizedOneStep32W": [
+        "-185/4",
+        "-1367/12",
+        "251/6",
+        "-285/2"
+      ],
+      "radicalExpression": [
+        "-185/4",
+        "-1367/12",
+        "251/6",
+        "-285/2"
+      ],
+      "normalizerResidualTerms": 0,
+      "checks": {
+        "linear": true,
+        "normalFormIdentity": true,
+        "zeroResonantNormalizer": true,
+        "onlyResonantNormalForm": true,
+        "nu5W": true,
+        "latticeGap": true,
+        "latticeValue": true,
+        "latticeNonzero": true,
+        "frameScaleNonzero": true
+      }
+    }
+  },
+  "assertions": [
+    "Pinned inventory, last shard, source, Atlas, receivers, selected evidence and entry blobs",
+    "Exact 155-key inventory, earlier nine-shard 27-key union checked before claim and residual128",
+    "Two disjoint registered keys and unique owner/Atlas locators",
+    "NU5 field/convention, recorded hash and historical replay scope",
+    "Located NU5 code has finite homological solve, p6 calibration and exit-gated negative-control path",
+    "GLATTICE5 is a coefficient-difference modulus, not vanishing harmonic",
+    "Located lattice code has Z eigenframe, sequential normalizer, gap-only printed gate and no explicit failure exit",
+    "GEN actual claim pins and ambiguous summary, AZ reference-only precise statement",
+    "Executed exact Q(zeta5) degree-five additive homological solve and five-return coefficient checks 9/9 PASS",
+    "Residual126 exact partition 35+15+1+75",
+    "Unique entry anchors and no existing batch links"
+  ],
+  "limitations": [
+    "Frozen document and selected code inspection plus bounded exact p=5 computation; no owner/Atlas edit or source repin.",
+    "Global 432/725 inherited plus two disjoint IDs; not a fresh global recount.",
+    "New Q(zeta5) exact calculation only, degree five, additive normalizer, named frames and selected coefficients. No general-p uniqueness proof, higher jet, equivalence of whole charts, or physical transfer.",
+    "Historical NU5 and lattice source candidates not executed; p6 calibration, historical negative control and original SHA256 not recomputed; original custody and separate artifact dispositions pending.",
+    "No independent acceptance, applied edit, new RID, pipe sent, adoption, publication, merge or tag. Prior AZ, OPEN18 O2 and OPEN11 referrals remain unsent."
+  ]
+}
