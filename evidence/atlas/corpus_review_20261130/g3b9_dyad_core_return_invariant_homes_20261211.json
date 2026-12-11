@@ -1,0 +1,986 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.3",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN07",
+  "claim": "00202",
+  "parent": "6f8cb8730089ee7ada3dac05acdf956ac1fb4908",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "tag": "atlas-v0.15",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+  },
+  "sources": {
+    "DYAD": {
+      "tag": "dyad-v6.4.24",
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "commit": "f0af6392ed560b55aedc640bc166f0b87f612f7c",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+      "bytes": 285321,
+      "lines_LF": 1638,
+      "manifest_sha256": "10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    },
+    "NUMGEN": {
+      "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa"
+    },
+    "RECOG": {
+      "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846"
+    },
+    "TRIAD": {
+      "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957"
+    },
+    "GEN": {
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 4,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 415,
+    "cumulative_B9_dispositions": 419,
+    "remaining_prior_identity_rows": 306,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 4,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 14,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 50,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 1,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-THM-C21",
+      "home": 319,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_RAW_C21_AND_QUALIFY_RADIAL_CROSSCHECK",
+      "scope": "Exact local cubic coefficient of raw six-step return, selected T, p=6, K=1, lifted primitive linear W frame.",
+      "repair": "Retain L319 THM and mu=c21=-1/2-i tau. State F_W(W)=W+mu|W|²W+O(|W|⁴) with nonzero raw quartic part; O(|z|⁵) applies to adopted conjugacy chart (or odd-projected raw residual under its own definition), not raw F_W. At degree four [Delta Q]_4=2 Re(mu) Q²=-Q²; the full raw amplitude difference has nonzero degree-five part (separate DYAD-ALG-P5-RADIAL), so Delta Q=-Q²+O(Q^(5/2)) locally, not an exact scalar recurrence. Re(mu) follows from the separately established degree-four radial law; 'only Im new' is NUMGEN's cross-check context, not a universal priority or proof-custody verdict. Preserve source-reported v1.12 NUMGEN independent expansion and 11-family certificate scope, owner P2 M5 recheck not independent; archival OPEN1 proof identity not freshly authenticated. Keep C21 distinct from one-step raw and normalized nu3 and from separately keyed SIXSTEP-CUBIC-JET. RECOG dyad-v6.4.10, TRIAD v6.4.23 and GEN v6.4.13 C21 pins retained, no automatic repin. Physical generator selection and birth policy remain open.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-08",
+        "A-DYAD-16",
+        "A-DYAD-18",
+        "A-DYAD-20",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; leading-order coefficient comparison only; owner and NUMGEN/RECOG verification source-reported; EV-NOT-RERUN.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 469,
+        "decl_text": "`[THM]` `[RID: DYAD-THM-C21]` **Cubic coefficient:**",
+        "statement_ranges": [
+          [
+            67,
+            71
+          ],
+          [
+            305,
+            305
+          ],
+          [
+            318,
+            327
+          ],
+          [
+            360,
+            360
+          ],
+          [
+            469,
+            471
+          ],
+          [
+            575,
+            588
+          ],
+          [
+            716,
+            725
+          ],
+          [
+            787,
+            787
+          ],
+          [
+            1498,
+            1498
+          ],
+          [
+            1568,
+            1568
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              67,
+              71
+            ],
+            "text": "`[ALG]` **Primary observable.** $Q_{\\rm true} = \\rho^2 - \\rho\\eta_{\\rm wrap} + \\eta_{\\rm wrap}^2 = |W_{\\rm DSN}|^2$ where $W_{\\rm DSN} = u + iv$, $u = \\rho - \\eta_{\\rm wrap}/2$, $v = (\\sqrt{3}/2)\\eta_{\\rm wrap}$. This is the $p=6$, $K=1$ Birkhoff frame. $Q_{\\rm euclid} = \\rho^2 + \\eta_{\\rm wrap}^2$ is comparison-only.\n\n`[THM]` **Cubic coefficient.** $c_{21} = -\\frac{1}{2} - i\\frac{2\\sqrt{3}}{3}$. `DYAD-THM-C21`\n\n`[ALG]` **Canonical constants.** $\\tau = 2\\sqrt{3}/3$, $|\\sigma|^2 = 19/12$, $\\lambda_{\\rm DSI} = e^{\\pi\\sqrt{3}} \\approx 230.76$. Definition-ledger identities (v6.4.11, §6.3): $Q_{\\rm true}$ is the unique $A$-invariant quadratic form up to scale; $\\tau=(\\det B)^{-1/2}$; $F=T^6$ is a cubic parabolic germ."
+          },
+          {
+            "range": [
+              305,
+              305
+            ],
+            "text": "- **OPEN 1** `DYAD-THM-C21` :: `[THM]` ✓ CLOSED — archival proof of $c_{21}$."
+          },
+          {
+            "range": [
+              318,
+              327
+            ],
+            "text": "**[SG-1]** $Q_{\\rm true}$ is the sole primary radial observable. $Q_{\\rm euclid}$ is comparison-only and must never appear in certification claims.  \nViolation: Using $Q_{\\rm euclid}$ as a primary observable.\n\n**[SG-2]** All canonical asymptotic dyad claims use six-step sampled data: $n=6,12,\\ldots$, block index $m=n/6$.  \nViolation: Mixing step-level and block-level claims without explicit conversion.\n\n**[SG-3]** $W_{\\rm DSN}=u+iv$ is the $p=6$ primitive master analytic coordinate, derived from $(\\rho,\\eta)$. It does not replace the primitive ontology. For general $p$-resonance work use $Z_{\\rm eng}/W_{\\rm new}$ (§6.11).  \nViolation: Treating $W_{\\rm DSN}$ as a generic $p$-resonance coordinate.\n\n**[SG-4]** The exact six-step finite iterate of the primitive map is the canonical nonlinear object. Continuous Birkhoff vector fields are permitted as structural surrogates or cross-checks, not as primary extraction vehicles for new certification claims.  "
+          },
+          {
+            "range": [
+              360,
+              360
+            ],
+            "text": "**[SG-14]** Programme guards SG-PROG-1 (cross-branch firewall) and SG-PROG-2 (`RTG_PROGRAMME_OVERVIEW_v1.2`) apply. `[v6.4.20]` Every dyadic result is conditional on the selected generator $T$: it is not physically primitive, inevitable or universal beyond the support of an explicit selection/universality result (`RTG-OPEN-GENERATOR-SELECTION`). Exact local mathematics stays established while physical selection is open.  "
+          },
+          {
+            "range": [
+              469,
+              471
+            ],
+            "text": "`[THM]` `[RID: DYAD-THM-C21]` **Cubic coefficient:**\n$$c_{21}=-\\tfrac12-i\\tfrac{2\\sqrt3}{3}.$$\n$\\Re(c_{21})=-\\frac{1}{2}$ (radial contraction); $\\Im(c_{21})=-\\frac{2\\sqrt{3}}{3}$ (nonlinear phase shear)."
+          },
+          {
+            "range": [
+              575,
+              588
+            ],
+            "text": "### §6.7 Six-Step Cubic Jet and Complex Form — entry grades: ALG {#sec-6-7-jet}\n\n`[ALG]` [RID: DYAD-ALG-SIXSTEP-CUBIC-JET] `[v6.4.20; RID registered at adoption, 21 Oct 2026; covers the jet and M+M^T=-I; owner check M5]` **6-step cubic jet** in primitive $(\\rho,\\eta)$ coordinates:\n$$\\rho_{n+6}=\\rho+\\tfrac43\\eta^3-\\tfrac52\\rho\\eta^2+\\tfrac52\\rho^2\\eta-\\tfrac76\\rho^3+O(4),$$\n$$\\eta_{n+6}=\\eta+\\tfrac16\\eta^3-\\tfrac32\\rho\\eta^2+\\tfrac32\\rho^2\\eta-\\tfrac43\\rho^3+O(4).$$\n\nIn the linear primitive eigenframe $X=(\\Re W,\\Im W)^\\top$, $Q=\\|X\\|_2^2$: $X_{m+1}=X_m+MX_mQ_m+O(\\|X_m\\|^4)$,\n$$M=\\begin{pmatrix}-\\tfrac12&\\tfrac{2}{\\sqrt3}\\\\-\\tfrac{2}{\\sqrt3}&-\\tfrac12\\end{pmatrix},\\quad M+M^T=-I.$$\nThe identity $M+M^T=-I$ forces isotropic leading radial contraction.\n\n`[ALG]` **Complex form (raw linear $W$-frame):**\n$$W_{m+1}=W_m+\\mu|W_m|^2W_m+O(|W_m|^4),\\quad\\mu=-\\tfrac12-i\\tau,\\quad\\tau=\\tfrac{2\\sqrt3}{3}.$$\n`[COR]` `[v6.4.10]` The raw six-step jet has a nonzero quartic part (channels $(4,0),(3,1),(2,2),(1,3)$), so the remainder is $O(|W|^4)$, not $O(|W|^5)$; on the positive real ray $F_4(t)=-\\tfrac{5+25i\\sqrt3}{48}t^4$. The degree-4 term is removed only in the conjugacy chart $W=h(z,\\bar z)$, where $\\widehat F(z)=z+\\mu z^2\\bar z+O(|z|^5)$ in $z$, $q=|z|^2$ (§6.14).\n$$\\sigma=\\tfrac12+i\\tfrac{2\\sqrt3}{3},\\quad c_{21}=-\\sigma.$$"
+          },
+          {
+            "range": [
+              716,
+              725
+            ],
+            "text": "| Item | Source RID / location | Grade | Frame / scope |\n|---|---|---|---|\n| primitive linear frame $W=\\mathcal L(\\rho,\\eta)=\\rho+\\omega\\eta$, $v_\\perp$ | §1, §6.14 definition of $\\mathcal L$ | `[DEF]` | lifted local; no gauge choice |\n| $\\mu=-\\tfrac12-i\\tau$ | DYAD-THM-C21 | `[THM]` | raw six-step, $p=6$, $K=1$ |\n| $\\tau=2\\sqrt3/3$ | §6.3 | `[ALG]` | constant |\n| shear/healing ratio $4\\sqrt3/3=\\vert \\Im\\mu\\vert /\\vert \\Re\\mu\\vert $ | derived from DYAD-THM-C21 | `[ALG]` | ratio of cubic coefficients; bookkeeping cross-reference (FC-DYAD-34): $(4\\sqrt3/3)^2=16/3$ equals Genesis v2.8.9 §6.3's leading homogeneous-graph ratio $Q(c_{0,\\rm shear}^{[3]})/Q(c_{0,\\rm recoil}^{[3]})$ ($\\kappa_{\\rm shear}=-2\\sqrt3/3$, $\\kappa_{\\rm recoil}=-\\tfrac12$); arithmetic identity only, selects no birth policy |\n| $\\mathcal P_{\\rm dyad}(R^2)$ | DYAD-ALG-PROTECTION-MATRIX | `[ALG]` | linear eigenframe, cubic order |\n| $\\mu_p=p\\bar\\lambda\\nu_3^{(1,p)}$ | DYAD-ALG-BRIDGE-LEMMA | `[ALG]` | normalized one-step frame |\n\nNone of these items depends on the Lie strict-kernel gauge. Consumers currently routing them through `DYAD-ALG-LIEGAUGE-NORM` (Genesis v2.8.5 §7; Triadic v1.6 §7.1) are notified to repin (§7 notices); `DYAD-ALG-LIEGAUGE-NORM` remains the RID of the archival Lie-gauge normalization only."
+          },
+          {
+            "range": [
+              787,
+              787
+            ],
+            "text": "`[ALG]` `[v6.4.20 entry; RID registered at adoption, 21 Oct 2026]` [RID: DYAD-ALG-P5-RADIAL] **Degree-five radial part of the six-step return.** In primitive coordinates $Q(T^6x)-Q=-Q^2+P_5+O(\\|x\\|^6)$ with $P_5=\\tfrac{Q}{24}(5\\eta^3-43\\eta^2\\rho+4\\eta\\rho^2-5\\rho^3)$, $Q=\\rho^2-\\rho\\eta+\\eta^2$; the quadratic and cubic parts vanish. This registers as a result the identity used inside `DYAD-THM-PRIM-CTR` below; no statement changes. Owner check M6."
+          },
+          {
+            "range": [
+              1498,
+              1498
+            ],
+            "text": "| `DYAD-THM-C21` | THM | as stated at the entry | §6.2 | archival proof (OPEN 1) | not recorded | not recorded | full statement |"
+          },
+          {
+            "range": [
+              1568,
+              1568
+            ],
+            "text": "| `DYAD-THM-C21` | historical; P2 M5 re-derives $\\mu$ from the exact six-step jet | not recorded | not recorded | P2 M5 is an owner recheck, not independent | — |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 319,
+        "id": "DYAD-THM-C21",
+        "old_text": "DYAD-THM-C21 THM | c₂₁=μ=−½−i2√3/3 (raw six-step); Re = radial contraction −½, Im = phase shear | >GEN, TRIAD, RECOG, NUMGEN (Re c₂₁=−½ forced by Δ|W|²=2Re(c₂₁)|W|⁴=−Q², only Im c₂₁=−τ new; NUMGEN cross-check RES[ALG], cert ng_n5as1_closure_verification_v1.py 11 families) | @DYAD§6.2",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          271,
+          "D2.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          319,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          606,
+          "D3.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          643,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          677,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          730,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          860,
+          "D4a.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 271,
+          "layer": "D2.L1",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "μ=c₂₁=−½−iτ, τ=2√3/3 (DYAD-THM-C21); σ=−c₂₁=½+i2√3/3, |σ|²=19/12; λ_DSI=e^{π√3}≈230.7646; R*=e^{π/τ}≈15.1909; α_block=√3/(3π), α_step=√3/(18π)"
+        },
+        {
+          "line": 606,
+          "layer": "D3.L1",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "imports (edges only): T, DT, det DT=1+(e^ρ−1)cosη, P₁, P₂ <DYAD-DEF-PRIMITIVE-MAP; C₀ <DYAD-DEF-CRITICAL-CURVE; Q_c=(arcsin ln2)² <DYAD-ALG-QC-CRITICAL-AMPLITUDE; ISP <DYAD-ALG-ISP-MAPS (DYAD v6.4.22 §7 import counterparts; statement-level audit, not certificate replay) · A=DT(P₁), B, Q=rᵀBr=ρ²−ρη+η², J_Q, I_ab, ω_ab, 𝒪₀=0 <GEN-DEF-PRIMITIVE-METRIC, GEN-THM-PRIMITIVE-METRIC-INVARIANCE · W=ρ+ωη, ω=½(−1+i√3) ≡ DYAD/GEN 𝓛 · U={0<Q₀≤1/625}, U_T=⋃_{j<6}T^j(U) <DYAD-THM-PRIM-CTR · h, h₂, six-step jet J, F̂=h⁻¹F_Wh, q=|z|², Q_prim=|h(z)|² (q≠Q_prim) <DYAD-ALG-NF6 · μ≡μ₆=c₂₁=−½−i2√3/3, τ=2√3/3, λ_DSI=e^{π√3}, R*=e^{π/τ} <DYAD-THM-C21 · a₃₂=c₃₂^NF=−97/432+197i√3/324, a₀₅=c₀₅^NF=−49/8640−307i√3/25920=6λ̄ν₅^(1,6) <DYAD-ALG-NF6 · Δ₀,Δ₁,Δ₂,D_Θ,Ψ_W,Θ_W,M_W,𝒫₂,P_W2 <DYAD-ALG-OPEN3-PHASE-OFFSET · K_p family, Z-frame <DYAD p-resonance family · NG objects (RECOG pins NUMGEN v1.20.8; governing counterpart v1.21, whose GAP-LOCK/INF-2 RIDs RECOG may cite at its next edition; valid v1.15 producer pins retained where stated; GAP-LOCK v2): B-event predicate η_wrap(x)<0≤η_wrap(Tx), ρ>0 both sides, n_j index of Tx; o_j=φ̂_{n_j}−2π⌊φ̂_{n_j}/2π⌋; Δ_j=2π−Λ₆(x_j); G_n=(π/3)n−(φ̂_n−φ̂₀); n_j=n₀+6j+s_j; slips M_k,r_k with n_{j_k}=6M_k+r_k; lift φ̂_n=θ_n+2πc_n (c_n=B-event count) <NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT, NUMGEN GAP-LOCK"
+        },
+        {
+          "line": 643,
+          "layer": "D3.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*RECOG:p6-defect ALG | T⁶(W)=W+μ₆|W|²W+O(|W|⁴) raw frame; quadratic part vanishes (master parity), cubic in (2,1) channel; k_ret(6)=3; O(|W|⁵) only for odd projection or NF chart | <DYAD-THM-C21 | @§1,§6.2"
+        },
+        {
+          "line": 677,
+          "layer": "D3.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "RECOG-ALG-SHEAR-JET ALG | ∀ real (a,b): six-step quadratic part vanishes, cubic residual confined to (2,1), μ₆(a,b)=3b−4a²−i√3(⅓+2a²−b); (½,⅙) reproduces DYAD-THM-C21 | sc: radial row ρ′=ρ−sinη, p=6, K=1 | cert recog_shear_jet_cert.py (1)–(7),(9), two derivations | >R5 | @§1,§6.7"
+        },
+        {
+          "line": 730,
+          "layer": "D3.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "RECOG-THM-A1B-SLIP-SCHEDULE-U THM | sc: postulated T; x₀∈U={0<Q₀≤1/625}; lifted primitive chart, frame W=ρ+ωη, increasing lift φ̂ with principal one-step increments δ_T; token conventions §6.16a (F2(b)); block count M, a=Q₀⁻¹ | (A) events are lift crossings: x_n→x_{n+1} is a canonical B-event iff ⌊φ̂_{n+1}/2π⌋=⌊φ̂_n/2π⌋+1 · (C′) six-step deficit: ∀y∈U_T, Δ(y):=2π−Λ₆(y) satisfies Δ>0.927τQ(y)>0 and |Δ−τQ|<1.82Q^{3/2} · (B) alphabet: every gap is 6 or 7; s(M)=(3τ/π)log M+O(1)→∞ sevens among the first 6M steps · (S) schedule: τψ(a+M_k)−(k−1)π/3=L+ε_k, L(x₀)=(π/3)n₀−2πℓ₀+Ψ_{W,∞}(x₀), |ε_k|≤τQ+1.82Q^{3/2}+5arcsin(0.705√Q+0.257Q)+τ|S^tail_{M_k}|+|R^tail_{M_k}|=O((a+M_k)^{−1/2}), Q the largest primitive amplitude among the points of the k-th slip block, S^tail/R^tail the tails of the A1a series (a-priori quantities, not record data); hence τlog M_k−(k−1)π/3→L and M_{k+1}/M_k→e^{π/(3τ)} (no computable finite-record decoder guarantee follows from this ceiling) | <RECOG-THM-A1A-PHASE-EXISTENCE-U (Ψ_{W,∞}, series tails), RECOG-THM-A1A-PHASE-EXISTENCE-ALT, RECOG-THM-A1A-LIFT-ALIGNMENT, RECOG-THM-A1A-RECIPROCAL-AMPLITUDE, DYAD-THM-C21 (cubic coefficient of the deficit, reproduced exactly), DYAD-THM-PRIM-CTR, DYAD-THM-NF-REM (ingredients only), DYAD-THM-LPHASE-ROWA-REMAINDER | ¬ anything outside U; ¬ ε_k computable from (a,k,M_k) alone (tails and block maximum are a-priori quantities); ¬ decoding of a from a finite record; ¬ statements about M_W, M(z₀) or an event mechanism; ¬ Dyadic domain widened; GAP-LOCK/INF-1 remain NUMGEN's (NUMGEN informed, no custody change; recorded by NUMGEN v1.21 as independent agreement) | RECOG-THM-A1C-SHARPENED-SCHEDULE [import: DYAD-THM-LPHASE-ROWA-BRIDGE, DYAD-THM-OPEN3-SPIRAL-REM (dyad-v6.4.23) and RECOG-ALG-A1C-JET-REMAINDER-BOUNDS] — same schedule with the known-a / declared-data centre c'''_k(a)=τψ(a+M_k)−(k−1)π/3+(√3/8)(a+M_k)^{−1/2}+(τ/2)(a+M_k)^{−1} and an error bound E''' (|ε'''_k|≤E''') computable from (a, M_k, r_k) — not from the record alone; the order E'''=O_a((1+log(a+M_k))/(a+M_k))=o((a+M_k)^{−1/2}) holds for the corrected closed forms (Lg_corr, M-dependent bracket for q_M⁻¹; a pure O((a+M_k)⁻¹) not claimed); the v0.3.25 sentence for the majorants as then defined is retracted (Appendix B RECOG-THM-A1C-SHARPENED-SCHEDULE-ORDER-V0325: constant floor of Lg, uniform κ slack), the inequality remains valid and the reported grid values at M≤10⁵ change by less than 0.5 %; harmonic tails with the universal ceiling E'≤0.31 (RECOG-ALG-A1C-TAIL-HARMONICS, -INBLOCK-ANGLE; limit sentences restated for the corrected forms, the v0.3.25 ones retracted as RECOG-ALG-A1C-TAIL-HARMONICS-LIMITS-V0325; cert RECOG-ART-A1C-CORRECTED-GRID), the two tails combine exactly into one boundary term (RECOG-ALG-A1C-COMBINED-TAIL); cert RECOG-ART-A1C-SHARPENED-SCHEDULE; the A1b \"Not supplied\" status for a computable envelope is supplied in place (known-a only; the unknown-a windows are at the readout node) | cert RECOG-ART-A1B-SIXSTEP-DEFICIT (exact six-step jet in ℚ(i√3); NUM illustration separate) | >RECOG-RESULT-A1C-RECORD-PHASE-READOUT | @§6.13b"
+        },
+        {
+          "line": 860,
+          "layer": "D4a.L1",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "h = isolated-dyad normalizing chart (owner DYAD-ALG-NF6; no coupled/network normalizer in GEN) | μ6=−½−iτ, τ=2√3/3 (<DYAD-THM-C21), μ6=6λ̄ν^NF_{3;6}; ν^raw,anti_3=¼−i7√3/108; ν^NF_{3;6}=⅛−i7√3/72 (≡ n_T ≡ DYAD n21)"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            2242,
+            2246
+          ],
+          "text": "`[RESULT] [from: ALG]` **Independent verification of the closure (v1.12).** Every exact assertion re-derived with an independent expansion routine. **Additional cross-check not present in the original certificate:** the cubic angular jet contracted against `grad Q` induces at degree 4\n```text\n(2 rho - eta) Delta rho_3 + (2 eta - rho) Delta eta_3 = (Q/6)(-6Q) = -Q^2\n```\n**exactly**, independently reproducing the certified L1 radial law from an expansion computed for a different purpose — two independently derived objects agreeing with no free parameters. Corollary: `Re(c21) = -1/2` is **forced** by `Delta|W|^2 = 2 Re(c21)|W|^4 = -Q^2`, so only `Im(c21) = -tau` carries new information. Certificate: `NG_N5AS1_CLOSURE_VERIFICATION_v1.md`, `ng_n5as1_closure_verification_v1.py` / `.log` (11 assertion families, exit 0).",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            2872,
+            2873
+          ],
+          "text": "| `NG_N5AS1_CLOSURE_VERIFICATION_v1.md` | independent verification of the closure incl. the exact `dQ = -Q^2` cross-check and L-MONO sharpening; its v1.12 physical-slip-rate promotion is scope-corrected by `NG_N5AS1_SLIP_RATE_SCOPE_AUDIT_v1.md` | `[RESULT][from: ALG]` for closure cross-checks + `[COR]` on slip-rate interpretation |\n| `ng_n5as1_closure_verification_v1.py` / `.log` | 11 assertion families, exact symbolic + high-precision, exit 0 | `[ENG/ALG audit]` |",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            29,
+            29
+          ],
+          "text": "**Return defect.** `[DEF]` For a resonant return germ — $F^p$ with identity linear part at the reference fixed point — the return defect is $D_p=F^p-\\mathrm{id}$; the return order $k_{\\rm ret}(p)$ is the degree of its first nonzero homogeneous term modulo near-identity conjugacy. `[ALG]` [import: Dyadic §6.7 | DYAD-THM-C21] For $p=6$: $k_{\\rm ret}=3$, $J_3(W)=\\mu_6|W|^2W$, $\\mu_6=-\\tfrac12-i\\tfrac{2\\sqrt3}{3}$. `[ALG consequence]` $\\chi_6(W)=C_\\to(W,T^6W)/C_\\to(W,W)=1+\\mu_6Q+O(Q^{3/2})$ (raw $W$; $O(Q^2)$ post-$H_2$): the eigenvalue is the linearised recognition multiplier; $\\chi$ is the diagonal case of $C$. `[ALG]` In the raw eigenframe $T^6(W)=W+\\mu_6QW+O(|W|^4)$ and $\\chi_6=1+\\mu_6Q+O(Q^{3/2})$ (the $O(Q^2)$ remainder holds post-$H_2$, §6.2); $\\chi_6(0):=1$ by continuous extension. In a small punctured neighbourhood of $P_1$, $|\\chi_6|<1$, hence no nontrivial period-6 points; the recognition content of $p=6$ lives entirely in the nonlinear return germ, not in periodic-orbit spectra.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            387,
+            387
+          ],
+          "text": "`[ALG]` [import: Dyadic §6.7 | DYAD-THM-C21] For $p=6$ the six-step quadratic part vanishes identically (master parity lemma), the cubic residual collapses to the resonant $(2,1)$ channel, and",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            1142,
+            1142
+          ],
+          "text": "- [RID: DYAD-THM-C21] :: $\\mu_6=c_{21}=-\\tfrac12-i\\tfrac{2\\sqrt3}{3}$ :: RTG_DYADIC_OSCILLATOR_DSN_v6.4.10 §6.2, §6.7 :: return defect, jet-law anchor; §6.13b RECOG-THM-A1B-SLIP-SCHEDULE-U (cubic coefficient of the six-step deficit; reproduced exactly by the A1b certificate, v0.3.24) :: p=6, K=1, conditional on postulated $T$",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+          "range": [
+            788,
+            788
+          ],
+          "text": "- [RID: DYAD-THM-C21] (Dyadic v6.4.23 §6.2) :: $\\mu_6 = -\\frac{1}{2}-i\\tau$, $\\tau=2\\sqrt{3}/3$ :: birth kinematics source condition",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1150,
+            1154
+          ],
+          "text": "### From `RTG_DYADIC_OSCILLATOR_DSN_v6.4.13`\n\nAll imports carry `[scope: conditional on postulated continuous generator T]` and `[scope: local p=6, K=1 dyadic module]`.\n\n- [RID: DYAD-THM-C21] :: $\\mu_6 = -\\frac{1}{2}-i\\tau$, $\\tau=2\\sqrt{3}/3$; $\\lambda=e^{i\\pi/3}$; $A^3=-I$ :: §6.2 six-step healing module",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-Q-INVARIANT-FORM",
+      "home": 317,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_LINEAR_INVARIANT_FORM_NORMALIZATION_GUARD",
+      "scope": "One-dimensional space of real symmetric invariant forms for A=DT(P1); selected positive-definite B normalization.",
+      "repair": "Retain L317. For G=[[a,b],[b,c]], A=[[1,-1],[1,0]], A^T G A=[[a+2b+c,-a-b],[-a-b,a]]; equality gives c=a, b=-a/2, hence G=aB (including zero and negative scales in the linear space; a>0 for PD). Uniqueness up to scale only under this fixed A, not global nonlinear invariance, a unique physical metric or an automatic normalization. Q_true uses wrapped eta as defined in §1 and agrees with lifted primitive Q on its local chart; invariant-form statement concerns linear transport at P1, not Q_true conservation along T. Preserve NUMGEN relay (not a NUMGEN-owned new result; actual v1.22 §9.2 reference to dyad-v6.4.22) and distinct RECOG invariant-form/comparator RID, whose phase orientation and PD scope add conditions; no custody transfer.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-08",
+        "A-DYAD-20",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; direct linear algebra reasoning; no certificate replay.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 490,
+        "decl_text": "`[ALG]` [RID: DYAD-ALG-Q-INVARIANT-FORM] With $A=DT(P_1)$ elliptic of order 6, the real symmetric bilinear forms $G$ with $A^\\top GA=G$ form a one-dimensional space spanned by $B=\\begin{psmallmatrix}1&-\\frac12\\\\-\\frac12&1\\end{psmallmatrix}$; hence $Q_{\\rm true}=x^\\top Bx$ is the unique $A$-invariant quadratic form up to scale. (Proof: $A$ is conjugate to a rotation by $\\pi/3\\notin\\pi\\mathbb Z$, whose invariant forms are multiples of the identity.) This fixes SG-1 up to normalization; the normalization itself is the §1 convention.",
+        "statement_ranges": [
+          [
+            61,
+            71
+          ],
+          [
+            318,
+            324
+          ],
+          [
+            488,
+            490
+          ],
+          [
+            1482,
+            1482
+          ],
+          [
+            1552,
+            1552
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              61,
+              71
+            ],
+            "text": "Local results concern germs at $P_1$ under the §6.15 domain convention unless stated otherwise. The winding inventory agrees with RECOG §6.3 (v0.3.22). Owner check: `dyad_p2_math_checks.py` M9.\n\n`[ALG]` `DYAD-ALG-NOT-AREA-PRESERVING` The map is not globally area-preserving:\n$$\\det J = 1+(e^\\rho-1)\\cos\\eta.$$\nThe equality $\\det J=1$ holds on $\\rho=0$ and on $\\cos\\eta=0$, not globally. Non-symplectic structure is the local mechanism allowing $Q_{\\rm true}$ to decay.\n\n`[ALG]` **Primary observable.** $Q_{\\rm true} = \\rho^2 - \\rho\\eta_{\\rm wrap} + \\eta_{\\rm wrap}^2 = |W_{\\rm DSN}|^2$ where $W_{\\rm DSN} = u + iv$, $u = \\rho - \\eta_{\\rm wrap}/2$, $v = (\\sqrt{3}/2)\\eta_{\\rm wrap}$. This is the $p=6$, $K=1$ Birkhoff frame. $Q_{\\rm euclid} = \\rho^2 + \\eta_{\\rm wrap}^2$ is comparison-only.\n\n`[THM]` **Cubic coefficient.** $c_{21} = -\\frac{1}{2} - i\\frac{2\\sqrt{3}}{3}$. `DYAD-THM-C21`\n\n`[ALG]` **Canonical constants.** $\\tau = 2\\sqrt{3}/3$, $|\\sigma|^2 = 19/12$, $\\lambda_{\\rm DSI} = e^{\\pi\\sqrt{3}} \\approx 230.76$. Definition-ledger identities (v6.4.11, §6.3): $Q_{\\rm true}$ is the unique $A$-invariant quadratic form up to scale; $\\tau=(\\det B)^{-1/2}$; $F=T^6$ is a cubic parabolic germ."
+          },
+          {
+            "range": [
+              318,
+              324
+            ],
+            "text": "**[SG-1]** $Q_{\\rm true}$ is the sole primary radial observable. $Q_{\\rm euclid}$ is comparison-only and must never appear in certification claims.  \nViolation: Using $Q_{\\rm euclid}$ as a primary observable.\n\n**[SG-2]** All canonical asymptotic dyad claims use six-step sampled data: $n=6,12,\\ldots$, block index $m=n/6$.  \nViolation: Mixing step-level and block-level claims without explicit conversion.\n\n**[SG-3]** $W_{\\rm DSN}=u+iv$ is the $p=6$ primitive master analytic coordinate, derived from $(\\rho,\\eta)$. It does not replace the primitive ontology. For general $p$-resonance work use $Z_{\\rm eng}/W_{\\rm new}$ (§6.11).  "
+          },
+          {
+            "range": [
+              488,
+              490
+            ],
+            "text": "**Definition-ledger identities (v6.4.11).** Registration of known identities relayed by NUMGEN (`NG_TO_DYAD_RELAY_RIEMANN_LENS_v1.md`); not new results.\n\n`[ALG]` [RID: DYAD-ALG-Q-INVARIANT-FORM] With $A=DT(P_1)$ elliptic of order 6, the real symmetric bilinear forms $G$ with $A^\\top GA=G$ form a one-dimensional space spanned by $B=\\begin{psmallmatrix}1&-\\frac12\\\\-\\frac12&1\\end{psmallmatrix}$; hence $Q_{\\rm true}=x^\\top Bx$ is the unique $A$-invariant quadratic form up to scale. (Proof: $A$ is conjugate to a rotation by $\\pi/3\\notin\\pi\\mathbb Z$, whose invariant forms are multiples of the identity.) This fixes SG-1 up to normalization; the normalization itself is the §1 convention."
+          },
+          {
+            "range": [
+              1482,
+              1482
+            ],
+            "text": "| `DYAD-ALG-Q-INVARIANT-FORM` | ALG | as stated at the entry | §6.3 | proof in the entry | — | — | full statement |"
+          },
+          {
+            "range": [
+              1552,
+              1552
+            ],
+            "text": "| `DYAD-ALG-Q-INVARIANT-FORM` | — | not recorded | not recorded | — | — |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 317,
+        "id": "DYAD-ALG-Q-INVARIANT-FORM",
+        "old_text": "DYAD-ALG-Q-INVARIANT-FORM ALG | real symmetric G with AᵀGA=G is 1-dim, spanned by B; Q_true unique A-invariant form up to scale | >NUMGEN relay (cited by RID in NUMGEN v1.21 §9.2) | @DYAD§6.3",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          317,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          569,
+          "D2.L4",
+          "CONSTRAINT_MENTION"
+        ],
+        [
+          635,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 569,
+          "layer": "D2.L4",
+          "role": "CONSTRAINT_MENTION",
+          "text": "**exports** NUMGEN: N-3C+ reachability → DYAD OPEN-9; NG-7A operator half → OFN; INF-1, D_M, φ̂, L-BACKBONE, L-MONO, L-PHASE, defect-threshold ratio → RECOG (A1a, lattice clock, F2/B-token); GAP-LOCK Lemma 3 (NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO since v1.21) → RECOG; relay identities → DYAD (NG_TO_DYAD_RELAY_RIEMANN_LENS_v1; registered DYAD v6.4.11 as DYAD-ALG-Q-INVARIANT-FORM, -TAU-DETB, -CUBIC-PARABOLIC, cited by RID in NUMGEN v1.21 §9.2)."
+        },
+        {
+          "line": 635,
+          "layer": "D3.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "RECOG-ALG-INVARIANT-FORM ALG | symmetric H with AᵀHA=H ⇔ H=cB (1-dim), c>0 by PD ⇒ RES: C_→ is the canonical local comparator induced by p=6 linear transport at P₁, up to scale and complex conjugation (until J_Q branch fixed) | ¬ global transport invariance on nonlinear state space | ~≡ DYAD-ALG-Q-INVARIANT-FORM | cert (11) | @§1,§6.1"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            2875,
+            2875
+          ],
+          "text": "| `NG_TO_DYAD_RELAY_RIEMANN_LENS_v1.md` | relay to Dyadic owner: `Q_true` unique invariant form, `tau = 1/sqrt(det g)`, cubic-parabolic class | `[RESULT][from: ALG]` relay — not claimed in NG; owner records `DYAD-ALG-Q-INVARIANT-FORM`, `DYAD-ALG-TAU-DETB`, `DYAD-ALG-CUBIC-PARABOLIC` (`dyad-v6.4.22` §6.3) |",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            27,
+            27
+          ],
+          "text": "**Comparators.** `[DEF]` Two comparators are distinguished and must not be substituted for one another (SG-R2): the *pole comparator* $C_{\\rm pole}(A,B)=e^{i\\eta}$ between the two poles of one dyad, and the *state comparator* $C_\\to(a,b)=\\overline W_aW_b$ between two dyad states in the canonical $p=6$ eigenframe $W=\\rho+\\omega\\eta$. `[ALG consequence]` $C_\\to(a,b)=a^\\top Bb-i\\,a^\\top BJ_Qb=I_{ab}-i\\tfrac{\\sqrt3}{2}\\omega_{ab}$ with the certified Genesis $J_Q$ (the conjugate orientation of the Genesis $I+i\\tfrac{\\sqrt3}{2}\\omega$ pairing). `[ALG]` [RID: RECOG-ALG-INVARIANT-FORM] Every symmetric $H$ with $A^\\top HA=H$ is $H=cB$; so $C_\\to$ is the canonical local comparator induced by the $p=6$, $P_1$ linear transport, up to scale and complex conjugation (SG-R9). $\\widehat C$ is defined only for $Q_aQ_b>0$. `[ALG consequence]` Normalised, $\\widehat C=C/\\sqrt{C(a,a)C(b,b)}=e^{i\\theta_{ab}}\\in U(1)$, and pair swap acts as $\\widehat C\\mapsto\\widehat C^{-1}$; swap-fixed values are exactly $\\widehat C=\\pm1$.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            370,
+            370
+          ],
+          "text": "`[ALG]` [RID: RECOG-ALG-INVARIANT-FORM] [cert: check (11)] **Invariant-form uniqueness.** With $A=\\begin{psmallmatrix}1&-1\\\\1&0\\end{psmallmatrix}$, the linear system $A^\\top HA=H$ on symmetric $2\\times2$ matrices has the one-dimensional solution space $H=cB$; positive definiteness gives $c>0$. The scale cancels in every ratio below. `[RESULT]` `[from: ALG]` $C_\\to$ is the canonical local comparator induced by the $p=6$, $P_1$ linear transport $A$ — up to scale, and up to complex conjugation until the $J_Q$ sign branch is fixed (SG-R9). No global transport-invariance of $C_\\to$ over the nonlinear state space is claimed.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-TAU-DETB",
+      "home": 318,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_FIXED_NORMALIZATION_IDENTITY_NOT_STRUCTURAL_PROOF",
+      "scope": "Exact arithmetic identity for B=[[1,-1/2],[-1/2,1]] in the owner's fixed p=6 primitive normalization.",
+      "repair": "Retain L318 ALG: det B=3/4 and (det B)^(-1/2)=2/sqrt(3)=tau. This is a fixed-normalization identity: for positive scale c, det(cB)=c² det B and (det(cB))^(-1/2)=tau/c; under a general coordinate change both B and cubic coefficient conventions need explicit typing. No structural derivation of Im(mu), gauge-invariance theorem, physical area or explanation from linear geometry alone; source marks this explanation HEUR. Keep NUMGEN relay at dyad-v6.4.22, owner grade and non-claim status, no source repin.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-16",
+        "A-DYAD-20",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; elementary determinant arithmetic; structural explanation remains HEUR.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 492,
+        "decl_text": "`[ALG]` [RID: DYAD-ALG-TAU-DETB] $\\det B=\\tfrac34$, hence $\\tau=\\tfrac{2\\sqrt3}{3}=(\\det B)^{-1/2}$. `[HEUR]` Any structural explanation of this equality (e.g. as the area normalization of the Birkhoff frame entering $\\Im\\mu$) is not established here.",
+        "statement_ranges": [
+          [
+            67,
+            71
+          ],
+          [
+            481,
+            492
+          ],
+          [
+            1487,
+            1487
+          ],
+          [
+            1557,
+            1557
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              67,
+              71
+            ],
+            "text": "`[ALG]` **Primary observable.** $Q_{\\rm true} = \\rho^2 - \\rho\\eta_{\\rm wrap} + \\eta_{\\rm wrap}^2 = |W_{\\rm DSN}|^2$ where $W_{\\rm DSN} = u + iv$, $u = \\rho - \\eta_{\\rm wrap}/2$, $v = (\\sqrt{3}/2)\\eta_{\\rm wrap}$. This is the $p=6$, $K=1$ Birkhoff frame. $Q_{\\rm euclid} = \\rho^2 + \\eta_{\\rm wrap}^2$ is comparison-only.\n\n`[THM]` **Cubic coefficient.** $c_{21} = -\\frac{1}{2} - i\\frac{2\\sqrt{3}}{3}$. `DYAD-THM-C21`\n\n`[ALG]` **Canonical constants.** $\\tau = 2\\sqrt{3}/3$, $|\\sigma|^2 = 19/12$, $\\lambda_{\\rm DSI} = e^{\\pi\\sqrt{3}} \\approx 230.76$. Definition-ledger identities (v6.4.11, §6.3): $Q_{\\rm true}$ is the unique $A$-invariant quadratic form up to scale; $\\tau=(\\det B)^{-1/2}$; $F=T^6$ is a cubic parabolic germ."
+          },
+          {
+            "range": [
+              481,
+              492
+            ],
+            "text": "### §6.3 Canonical Constants — entry grades: ALG {#sec-6-3-constants}\n\n$$\\tau=\\tfrac{2\\sqrt3}{3}\\approx1.154700538,\\quad|\\sigma|^2=\\tfrac{19}{12},\\quad\\alpha_{\\rm block}=\\tfrac{\\sqrt3}{3\\pi},\\quad\\alpha_{\\rm step}=\\tfrac{\\sqrt3}{18\\pi}$$\n$$R^*=\\exp(\\pi/\\tau)\\approx15.1909377,\\quad\\lambda_{\\rm DSI}=e^{\\pi\\sqrt3}\\approx230.7645883$$\n\n`[ALG]` `[v6.4.20 entry]` **Constant identities.** $R^*=e^{\\pi/\\tau}=e^{\\pi\\sqrt3/2}=\\lambda_{\\rm DSI}^{1/2}$ and $e^{\\pi/(3\\tau)}=e^{\\sqrt3\\pi/6}=\\lambda_{\\rm DSI}^{1/6}$. The second number is the limit in `NUMGEN-THM-N5AS1-DEFECT-THRESHOLD-RATIO` (NUMGEN v1.20.8 §6.6). NUMGEN SG-NG-23 types constants of this kind as chart/normal-form diagnostics, not a commensurability class; RECOG SG-R10 records that the lattice clock ratio is invariant under linear frame changes and $U(1)$-equivariant residual gauge. No physical identification is made. Owner check M1.\n\n**Definition-ledger identities (v6.4.11).** Registration of known identities relayed by NUMGEN (`NG_TO_DYAD_RELAY_RIEMANN_LENS_v1.md`); not new results.\n\n`[ALG]` [RID: DYAD-ALG-Q-INVARIANT-FORM] With $A=DT(P_1)$ elliptic of order 6, the real symmetric bilinear forms $G$ with $A^\\top GA=G$ form a one-dimensional space spanned by $B=\\begin{psmallmatrix}1&-\\frac12\\\\-\\frac12&1\\end{psmallmatrix}$; hence $Q_{\\rm true}=x^\\top Bx$ is the unique $A$-invariant quadratic form up to scale. (Proof: $A$ is conjugate to a rotation by $\\pi/3\\notin\\pi\\mathbb Z$, whose invariant forms are multiples of the identity.) This fixes SG-1 up to normalization; the normalization itself is the §1 convention.\n\n`[ALG]` [RID: DYAD-ALG-TAU-DETB] $\\det B=\\tfrac34$, hence $\\tau=\\tfrac{2\\sqrt3}{3}=(\\det B)^{-1/2}$. `[HEUR]` Any structural explanation of this equality (e.g. as the area normalization of the Birkhoff frame entering $\\Im\\mu$) is not established here."
+          },
+          {
+            "range": [
+              1487,
+              1487
+            ],
+            "text": "| `DYAD-ALG-TAU-DETB` | ALG | as stated at the entry | §6.3 | proof in the entry | — | — | full statement |"
+          },
+          {
+            "range": [
+              1557,
+              1557
+            ],
+            "text": "| `DYAD-ALG-TAU-DETB` | — | not recorded | not recorded | — | structural explanation `[HEUR]` only |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 318,
+        "id": "DYAD-ALG-TAU-DETB",
+        "old_text": "DYAD-ALG-TAU-DETB ALG | det B=¾ ⇒ τ=(det B)^{−1/2}; structural explanation HEUR only | >NUMGEN relay | @DYAD§6.3",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          318,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            2875,
+            2875
+          ],
+          "text": "| `NG_TO_DYAD_RELAY_RIEMANN_LENS_v1.md` | relay to Dyadic owner: `Q_true` unique invariant form, `tau = 1/sqrt(det g)`, cubic-parabolic class | `[RESULT][from: ALG]` relay — not claimed in NG; owner records `DYAD-ALG-Q-INVARIANT-FORM`, `DYAD-ALG-TAU-DETB`, `DYAD-ALG-CUBIC-PARABOLIC` (`dyad-v6.4.22` §6.3) |",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-CUBIC-PARABOLIC",
+      "home": 320,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_CUBIC_GERM_LIMIT_CYCLIC_AVERAGE_EDGE",
+      "scope": "Local cubic-parabolic germ of selected T^6 at P1: identity derivative, zero quadratic term, nonzero cubic term; raw quartic part nonzero.",
+      "repair": "Retain L320 ALG. Replace broad equivalence marker to NUMGEN cyclic-average consequence by a typed supporting dependency for the quadratic-zero component only. A^6=I; for degree-two output-vector charges a-b-1 in {1,-1,-3}, no charge is zero mod 6, so exact-order first-nonlinear cyclic average gives [T^6-id]_2=0. That identity does not establish nonzero cubic or raw quartic, which require DYAD-THM-C21 and owner §6.7 respectively. Cubic return order is a local germ statement, not an exact cubic map, global decay, all-p result, or physical birth mechanism. Preserve NUMGEN theorem and owner relay as distinct typed relations; RECOG defect-order reading and GEN separate diag(A,A,A) application are navigation only. GEN's new proof of its own G2=0 does not recover the historical GEN artifact. No new proof or custody transfer.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-08",
+        "A-DYAD-16",
+        "A-DYAD-20"
+      ],
+      "evidence": "EV-SRC-READ; degree/charge reasoning; source-reported owner P2 M5 and cyclic-average result; EV-NOT-RERUN.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 494,
+        "decl_text": "`[ALG]` [RID: DYAD-ALG-CUBIC-PARABOLIC] $F=T^6$ is tangent to the identity at $P_1$ with vanishing quadratic return and nonzero cubic term ($\\mu\\ne0$, DYAD-THM-C21): a cubic parabolic germ in the raw frame (its raw quartic part is nonzero, §6.7).",
+        "statement_ranges": [
+          [
+            324,
+            327
+          ],
+          [
+            461,
+            463
+          ],
+          [
+            488,
+            494
+          ],
+          [
+            575,
+            588
+          ],
+          [
+            1465,
+            1465
+          ],
+          [
+            1535,
+            1535
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              324,
+              327
+            ],
+            "text": "**[SG-3]** $W_{\\rm DSN}=u+iv$ is the $p=6$ primitive master analytic coordinate, derived from $(\\rho,\\eta)$. It does not replace the primitive ontology. For general $p$-resonance work use $Z_{\\rm eng}/W_{\\rm new}$ (§6.11).  \nViolation: Treating $W_{\\rm DSN}$ as a generic $p$-resonance coordinate.\n\n**[SG-4]** The exact six-step finite iterate of the primitive map is the canonical nonlinear object. Continuous Birkhoff vector fields are permitted as structural surrogates or cross-checks, not as primary extraction vehicles for new certification claims.  "
+          },
+          {
+            "range": [
+              461,
+              463
+            ],
+            "text": "`[ALG]`\n$$J(P_1)=\\begin{pmatrix}1&-1\\\\1&0\\end{pmatrix},\\qquad \\lambda_\\pm=e^{\\pm i\\pi/3}.$$\nOrder-6 elliptic resonance: one step $=60°$ rotation; six steps $=$ one full rotation at linear order."
+          },
+          {
+            "range": [
+              488,
+              494
+            ],
+            "text": "**Definition-ledger identities (v6.4.11).** Registration of known identities relayed by NUMGEN (`NG_TO_DYAD_RELAY_RIEMANN_LENS_v1.md`); not new results.\n\n`[ALG]` [RID: DYAD-ALG-Q-INVARIANT-FORM] With $A=DT(P_1)$ elliptic of order 6, the real symmetric bilinear forms $G$ with $A^\\top GA=G$ form a one-dimensional space spanned by $B=\\begin{psmallmatrix}1&-\\frac12\\\\-\\frac12&1\\end{psmallmatrix}$; hence $Q_{\\rm true}=x^\\top Bx$ is the unique $A$-invariant quadratic form up to scale. (Proof: $A$ is conjugate to a rotation by $\\pi/3\\notin\\pi\\mathbb Z$, whose invariant forms are multiples of the identity.) This fixes SG-1 up to normalization; the normalization itself is the §1 convention.\n\n`[ALG]` [RID: DYAD-ALG-TAU-DETB] $\\det B=\\tfrac34$, hence $\\tau=\\tfrac{2\\sqrt3}{3}=(\\det B)^{-1/2}$. `[HEUR]` Any structural explanation of this equality (e.g. as the area normalization of the Birkhoff frame entering $\\Im\\mu$) is not established here.\n\n`[ALG]` [RID: DYAD-ALG-CUBIC-PARABOLIC] $F=T^6$ is tangent to the identity at $P_1$ with vanishing quadratic return and nonzero cubic term ($\\mu\\ne0$, DYAD-THM-C21): a cubic parabolic germ in the raw frame (its raw quartic part is nonzero, §6.7)."
+          },
+          {
+            "range": [
+              575,
+              588
+            ],
+            "text": "### §6.7 Six-Step Cubic Jet and Complex Form — entry grades: ALG {#sec-6-7-jet}\n\n`[ALG]` [RID: DYAD-ALG-SIXSTEP-CUBIC-JET] `[v6.4.20; RID registered at adoption, 21 Oct 2026; covers the jet and M+M^T=-I; owner check M5]` **6-step cubic jet** in primitive $(\\rho,\\eta)$ coordinates:\n$$\\rho_{n+6}=\\rho+\\tfrac43\\eta^3-\\tfrac52\\rho\\eta^2+\\tfrac52\\rho^2\\eta-\\tfrac76\\rho^3+O(4),$$\n$$\\eta_{n+6}=\\eta+\\tfrac16\\eta^3-\\tfrac32\\rho\\eta^2+\\tfrac32\\rho^2\\eta-\\tfrac43\\rho^3+O(4).$$\n\nIn the linear primitive eigenframe $X=(\\Re W,\\Im W)^\\top$, $Q=\\|X\\|_2^2$: $X_{m+1}=X_m+MX_mQ_m+O(\\|X_m\\|^4)$,\n$$M=\\begin{pmatrix}-\\tfrac12&\\tfrac{2}{\\sqrt3}\\\\-\\tfrac{2}{\\sqrt3}&-\\tfrac12\\end{pmatrix},\\quad M+M^T=-I.$$\nThe identity $M+M^T=-I$ forces isotropic leading radial contraction.\n\n`[ALG]` **Complex form (raw linear $W$-frame):**\n$$W_{m+1}=W_m+\\mu|W_m|^2W_m+O(|W_m|^4),\\quad\\mu=-\\tfrac12-i\\tau,\\quad\\tau=\\tfrac{2\\sqrt3}{3}.$$\n`[COR]` `[v6.4.10]` The raw six-step jet has a nonzero quartic part (channels $(4,0),(3,1),(2,2),(1,3)$), so the remainder is $O(|W|^4)$, not $O(|W|^5)$; on the positive real ray $F_4(t)=-\\tfrac{5+25i\\sqrt3}{48}t^4$. The degree-4 term is removed only in the conjugacy chart $W=h(z,\\bar z)$, where $\\widehat F(z)=z+\\mu z^2\\bar z+O(|z|^5)$ in $z$, $q=|z|^2$ (§6.14).\n$$\\sigma=\\tfrac12+i\\tfrac{2\\sqrt3}{3},\\quad c_{21}=-\\sigma.$$"
+          },
+          {
+            "range": [
+              1465,
+              1465
+            ],
+            "text": "| `DYAD-ALG-CUBIC-PARABOLIC` | ALG | as stated at the entry | §6.3 | proof in the entry; §6.7 jet | — | — | full statement |"
+          },
+          {
+            "range": [
+              1535,
+              1535
+            ],
+            "text": "| `DYAD-ALG-CUBIC-PARABOLIC` | P2 M5 (jet) | not recorded | not recorded | — | — |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 320,
+        "id": "DYAD-ALG-CUBIC-PARABOLIC",
+        "old_text": "DYAD-ALG-CUBIC-PARABOLIC ALG | F=T⁶ tangent to id, no quadratic return, μ≠0: cubic parabolic germ (raw quartic part nonzero) | ≡ NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE consequence [T⁶−id]₂=0 | >NUMGEN relay | @DYAD§6.3",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          320,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            1499,
+            1509
+          ],
+          "text": "This is the exact representation-theoretic origin of the one-step p-resonance condition. `[COR v1.19]` The exact-order hypothesis is load-bearing: `lambda^p=1` alone is insufficient (for example `lambda=1` makes the conjugation action trivial). The output-vector `-1` charge is essential; the rule must not be derived from a scalar `rho^a chi_b` projector.\n\n`[RESULT][from: ALG]` [RID: NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE] **First-nonlinear cyclic-average theorem.** If `f=R+h_d+O(d+1)` with `h_d` the lowest nonlinear homogeneous degree, then\n\\[\n[f^p-id]_d=pR^{-1}\\Pi_0h_d.\n\\]\nTherefore nonresonant slots at the first nonlinear degree vanish before any cascade algebra is needed. For the primitive dyad, the first nonlinearity is quadratic and the `p=6` degree-2 resonant support is empty, so\n\\[\n\\boxed{[T^6-id]_2=0}\n\\]\nis a pure kinematic cancellation.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            2875,
+            2875
+          ],
+          "text": "| `NG_TO_DYAD_RELAY_RIEMANN_LENS_v1.md` | relay to Dyadic owner: `Q_true` unique invariant form, `tau = 1/sqrt(det g)`, cubic-parabolic class | `[RESULT][from: ALG]` relay — not claimed in NG; owner records `DYAD-ALG-Q-INVARIANT-FORM`, `DYAD-ALG-TAU-DETB`, `DYAD-ALG-CUBIC-PARABOLIC` (`dyad-v6.4.22` §6.3) |",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            29,
+            29
+          ],
+          "text": "**Return defect.** `[DEF]` For a resonant return germ — $F^p$ with identity linear part at the reference fixed point — the return defect is $D_p=F^p-\\mathrm{id}$; the return order $k_{\\rm ret}(p)$ is the degree of its first nonzero homogeneous term modulo near-identity conjugacy. `[ALG]` [import: Dyadic §6.7 | DYAD-THM-C21] For $p=6$: $k_{\\rm ret}=3$, $J_3(W)=\\mu_6|W|^2W$, $\\mu_6=-\\tfrac12-i\\tfrac{2\\sqrt3}{3}$. `[ALG consequence]` $\\chi_6(W)=C_\\to(W,T^6W)/C_\\to(W,W)=1+\\mu_6Q+O(Q^{3/2})$ (raw $W$; $O(Q^2)$ post-$H_2$): the eigenvalue is the linearised recognition multiplier; $\\chi$ is the diagonal case of $C$. `[ALG]` In the raw eigenframe $T^6(W)=W+\\mu_6QW+O(|W|^4)$ and $\\chi_6=1+\\mu_6Q+O(Q^{3/2})$ (the $O(Q^2)$ remainder holds post-$H_2$, §6.2); $\\chi_6(0):=1$ by continuous extension. In a small punctured neighbourhood of $P_1$, $|\\chi_6|<1$, hence no nontrivial period-6 points; the recognition content of $p=6$ lives entirely in the nonlinear return germ, not in periodic-orbit spectra.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            919,
+            919
+          ],
+          "text": "`[ALG]` **Independent route (application of `NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE`, §7).** For $L=\\operatorname{diag}(A,A,A)$ with $A=DT(0)$, $A^6=I$, the first nonlinear degree is quadratic and the degree-2 vector charges $a-b-1\\in\\{1,-1,-3\\}$ are nonzero mod 6, so the resonant projection of $F_2$ vanishes and $G_2=0$; this holds for every quadratic $F_2:\\mathbb R^6\\to\\mathbb R^6$, cross-component terms included. Exact check: `[indep-INB]` gate G1. This is a new proof of the §6.4 statement, not a recovery of its original source (`GEN-ART-G2-CHRONO`, `[custody-A]`).",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-ALG-ISP-MAPS",
+    "DYAD-ALG-QC-CRITICAL-AMPLITUDE",
+    "DYAD-ALG-RAW-ANGULAR-MEAN",
+    "DYAD-ALG-ONE-BLOCK-BURST",
+    "DYAD-ALG-P6-LINEAR-ORDER",
+    "DYAD-ALG-HOMOLOGICAL-RESONANCE",
+    "DYAD-ALG-SIXSTEP-CUBIC-JET",
+    "DYAD-THM-OPEN18",
+    "DYAD-THM-OPEN18-STEP-MONOTONE",
+    "DYAD-ALG-A1A2-LIEGAUGE",
+    "DYAD-ALG-BRIDGE-LEMMA",
+    "DYAD-ALG-KP-FRAME-SCALE",
+    "DYAD-THM-OPEN11",
+    "DYAD-ALG-NU5-P5",
+    "DYAD-ALG-GLATTICE5",
+    "DYAD-ALG-VANISH-B2",
+    "DYAD-ALG-VANISH-B3",
+    "DYAD-ALG-VANISH-B4",
+    "DYAD-ALG-B5-ALLP-NONVANISHING",
+    "DYAD-CAND-P0-DYADIC",
+    "DYAD-ALG-Q3-DEG2-CANCEL",
+    "DYAD-THM-Q403-PHASELAW",
+    "DYAD-ALG-PROTECTION-MATRIX",
+    "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+    "DYAD-ALG-NF6",
+    "DYAD-ALG-NF6-OBS",
+    "DYAD-ALG-P5-RADIAL",
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "assertions": [
+    "Pinned inventory, three prior shards, source, Atlas, receivers and entry blob identities",
+    "155-key inventory, exact ten prior keys and residual145",
+    "Four disjoint registered keys and unique source/home locators and grades",
+    "C21 source scope, raw quartic correction, owner recheck boundary and NUMGEN degree-four cross-check",
+    "Invariant-form linear scope, normalization and receiver comparator limit",
+    "Determinant identity separated from structural explanation and NUMGEN relay pin",
+    "Cubic-parabolic definition and limited cyclic-average consequence, exact-order guard",
+    "Actual RECOG/TRIAD/GEN C21 pins located, no repin",
+    "Residual141 exact partition 50+15+1+75",
+    "Unique entry anchors and no existing batch links"
+  ],
+  "limitations": [
+    "Frozen document inspection and elementary scope reasoning only; no source repin, new proof/RID or owner/Atlas change.",
+    "Prior global 415/725 inherited plus four disjoint IDs; not a fresh global recount.",
+    "No native scientific run, P2 M5/NUMGEN/RECOG certificate replay, fresh SHA256 or historical original-proof authentication.",
+    "Historical receiver pins and owner provenance retained; no actual-use edge certified or pipe sent. Earlier AZ referral remains unsent.",
+    "No independent acceptance, applied edit, adoption, publication, merge or tag."
+  ]
+}
