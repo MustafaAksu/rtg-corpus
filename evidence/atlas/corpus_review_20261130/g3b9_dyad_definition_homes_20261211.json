@@ -1,0 +1,501 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11a.1",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN07",
+  "claim": "00192",
+  "parent": "57d27f19a124c0a676d1c3c9c92187ffd2037278",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "tag": "atlas-v0.15",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+  },
+  "sources": {
+    "DYAD": {
+      "tag": "dyad-v6.4.24",
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "commit": "f0af6392ed560b55aedc640bc166f0b87f612f7c",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+      "bytes": 285321,
+      "lines_LF": 1638,
+      "manifest_sha256": "10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "release_record": {
+    "path": "records/dyad/RTG_DYADIC_v6_4_24_RELEASE_RECORD.md",
+    "git_blob": "2a71fad2d3c395533d4c842cfc25ab44b09a7ac5",
+    "recorded_final_sha256": "10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16",
+    "sha256_recomputed": false
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "D2": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md",
+    "git_blob": "d37ccd3a01a387894818e16c70caeb107f9f550f"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_dyad_local_routing_20261206.json",
+    "git_blob": "ebf425aca2fca84a8285ed45b4e50ab2aeb9f53a"
+  },
+  "scope": {
+    "selected_prior_identities": 2,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 405,
+    "cumulative_B9_dispositions": 407,
+    "remaining_prior_identity_rows": 318,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 2,
+    "proposed_shared_subrecords": 0,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 2,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 62,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 1,
+    "DYAD_remaining_artifact_rows": 75,
+    "global_totals_basis": "inherited NOTE00190 plus current disjoint two"
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-DEF-PRIMITIVE-MAP",
+      "home": 260,
+      "layer": "D2.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_REFERENCE_MAP_AND_EXPLICIT_SCOPE",
+      "scope": "Selected reference map; lifted/wrapped chart and custody; generator selection open.",
+      "repair": "Retain the unique owner definition at L260, explicitly carry the §1 scope added in v6.4.24: Programme reference map; generator selection OPEN-P0/RTG-OPEN-GENERATOR-SELECTION remains OPEN. Retain DYAD custody and GEN-DEF-PRIMITIVE-MAP as an import/alias (not retired), not a new independent result. Preserve lifted eta and wrapped representative (-pi,pi]; fixed-point list, linear eigenvalues and approximate escape law are separate adjacent results. Wrapped nonzero-winding fixed points are not fixed on the lift. Local germ statements retain P1 and §6.15. Preserve NUMGEN v6.4.18 RID-unavailable, OFN and RECOG v6.4.22 historical references; actual use and repinning outside this batch.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-07"
+      ],
+      "evidence": "EV-SRC-READ; source definition and release record.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 438,
+        "decl_text": "`[DEF]` [RID: DYAD-DEF-PRIMITIVE-MAP] **Dyad map** (custody note §1):",
+        "statement_ranges": [
+          [
+            47,
+            61
+          ],
+          [
+            438,
+            450
+          ],
+          [
+            1290,
+            1290
+          ],
+          [
+            1496,
+            1496
+          ],
+          [
+            1566,
+            1566
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              47,
+              61
+            ],
+            "text": "`[DEF]` `DYAD-DEF-PRIMITIVE-MAP` `[v6.4.11]` `[scope: the Programme's reference map (Programme Overview v1.4 §5); the selection of the generator is open (`RTG-OPEN-GENERATOR-SELECTION`, OPEN-P0)]` **Dyad map.** The primitive continuous dyadic generator is the 2D non-symplectic map\n$$\\rho' = \\rho - \\sin\\eta, \\qquad \\eta' = \\eta + (e^\\rho - 1) - \\sin\\eta.$$\n*Custody (OFN v0.9 CUST-O09-01 / REQ-O09-04):* Dyadic is the source lineage and owns this definition. Genesis uses `GEN-DEF-PRIMITIVE-MAP` for the same formula; that RID is **not** retired by this document. `[v6.4.13]` Genesis v2.8.6 (G-B02, retained in v2.8.7 §1) records it as an import/alias of DYAD-DEF-PRIMITIVE-MAP (notice N1 answered); both identifiers resolve to the identical formula and neither owner's theorem RIDs change.\n\n`[ALG]` Fixed points: $P_1=(0,0)$ elliptic order-6; $P_2=(0,\\pi)$ hyperbolic saddle.\n\n`[ALG]` `[v6.4.20]` **Fixed-point scope.**\n\n| Chart | Fixed points of $T$ | Note |\n|---|---|---|\n| Lifted chart $(\\rho,\\eta)\\in\\mathbb R^2$ | $\\{(0,m\\pi):m\\in\\mathbb Z\\}$ | lifts of $P_1$ ($m$ even) and $P_2$ ($m$ odd) |\n| Wrapped cylinder ($\\eta$ mod $2\\pi$), zero winding | $P_1=(0,0)$, $P_2=(0,\\pi)$ | the fixed points used in §6 |\n| Wrapped cylinder, winding $k\\ge1$ | $(\\log(1+2\\pi k),0)$ and $(\\log(1+2\\pi k),\\pi)$ | on the lift $T$ adds $2\\pi k$ to $\\eta$, so these are not fixed in the lifted chart |\n\nLocal results concern germs at $P_1$ under the §6.15 domain convention unless stated otherwise. The winding inventory agrees with RECOG §6.3 (v0.3.22). Owner check: `dyad_p2_math_checks.py` M9."
+          },
+          {
+            "range": [
+              438,
+              450
+            ],
+            "text": "`[DEF]` [RID: DYAD-DEF-PRIMITIVE-MAP] **Dyad map** (custody note §1):\n$$\\rho' = \\rho - \\sin\\eta, \\qquad \\eta' = \\eta + (e^\\rho - 1) - \\sin\\eta.$$\n$\\eta$ treated as a lifted angle; $\\eta_{\\rm wrap} = \\text{wrap}_{(-\\pi,\\pi]}(\\eta)$.\n\n`[ALG]` Fixed points: $P_1=(0,0)$ elliptic order-6; $P_2=(0,\\pi)$ hyperbolic saddle.\n\n`[DEF]` `[v6.4.20 entry]` Fixed-point scope (lifted chart; zero-winding $P_1,P_2$; winding fixed points of the wrapped cylinder): §1 table. Germs at $P_1$ follow the §6.15 domain convention.\n\n`[ALG]` **Jacobian:**\n$$J(\\rho,\\eta)=\\begin{pmatrix}1&-\\cos\\eta\\\\e^\\rho&1-\\cos\\eta\\end{pmatrix},\\qquad\\det J=1+(e^\\rho-1)\\cos\\eta.$$\n\n`[ALG]` [RID: DYAD-ALG-NOT-AREA-PRESERVING] Map is not globally area-preserving. The equality $\\det J=1$ holds when $(e^\\rho-1)\\cos\\eta=0$, i.e. on $\\rho=0$ or $\\cos\\eta=0$, not globally.\n"
+          },
+          {
+            "range": [
+              1290,
+              1290
+            ],
+            "text": "- **`DYAD-DEF-PRIMITIVE-MAP`:** the bare \"provisional\" is replaced by a `[scope:]` note (the Programme's reference map; generator selection open). Definition, RID and imports unchanged."
+          },
+          {
+            "range": [
+              1496,
+              1496
+            ],
+            "text": "| `DYAD-DEF-PRIMITIVE-MAP` | DEF | as stated at the entry | §6.1 | definition | — | — | — |"
+          },
+          {
+            "range": [
+              1566,
+              1566
+            ],
+            "text": "| `DYAD-DEF-PRIMITIVE-MAP` | — | — | — | — | Genesis alias recorded (N1) |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L1",
+        "line": 260,
+        "id": "DYAD-DEF-PRIMITIVE-MAP",
+        "old_text": "DYAD-DEF-PRIMITIVE-MAP DEF | T(ρ,η)=(ρ−sinη, η+e^ρ−1−sinη); η lifted, η_wrap=wrap_(−π,π](η) | ≡ GEN alias name ≡ PROG P0 map ≡ NUMGEN T (imported \"RID unavailable\", pin v6.4.18) | @DYAD§1",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          60,
+          "L0_INDEX",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          101,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          193,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          223,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          260,
+          "D2.L1",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          606,
+          "D3.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          856,
+          "D4a.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 60,
+          "layer": "L0_INDEX",
+          "role": "INDEX_MENTION_NOT_HOME",
+          "text": "T primitive map · DYAD-DEF-PRIMITIVE-MAP (D2) ≡ PROG P0 reference map ≡ GEN primitive dyadic module ≡ OFN raw selected generator"
+        },
+        {
+          "line": 101,
+          "layer": "D1.L1",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "O-T ≡ PROG-P0-MAP DEF(adopted effective model, not derived) | T(ρ,η)=(ρ−sinη, η+e^ρ−1−sinη) | <DYAD-DEF-PRIMITIVE-MAP (≡ GEN-DEF-PRIMITIVE-MAP alias; OFN IMP-O08-12 at dyad-v6.4.22 §6.1; CUST-O09-01 answered, REQ-O09-04 fulfilled) | selection = OPEN-OFN-1 / RTG-OPEN-GENERATOR-SELECTION @OFN,PROG§5"
+        },
+        {
+          "line": 193,
+          "layer": "D1.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*ATLAS:checked-D1 | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: μ=6λ̄n₂₁ with n₂₁=⅛−7i√3/72 gives −½−i2√3/3 (= DYAD c₂₁ = RECOG μ₆(|k|=1)); c₁₁=−1/3 ⇔ RRF s₂=2h₂ (WW̄ coefficient −⅔); Im c=−(2/9)(m−m*), (2/9)²=4/81; PRIM-CTR decay from Q′≤Q−½Q²; narrow band k<N/6; LEM-RETRIG |d|≤2k; Finding A 2c=0; Gram spectrum; |ρ|→1/√12 fixed point of Δρ=S(1/6−2ρ²); RRF 2C₇=200 (C₇=100), 60 (C₇=30); 119/960<π; s₂=2h₂ = DYAD h₂ | source: P0 map = DYAD-DEF-PRIMITIVE-MAP; PROG cites DYAD-THM-Q403-PHASELAW (owner RID); PROG \"Legacy not an active scientific branch\" consistent with Legacy v0.7 limited module; atlas grade vocabulary = METH §8.1, D-* are not truth tags; OFN owner counts 11 DEF / 21 OPEN; Q_c^T consistent with TRIAD"
+        },
+        {
+          "line": 223,
+          "layer": "D1.L3",
+          "role": "SHARED_FRONTIER_MENTION",
+          "text": "admin queue (OFN, v0.11 §12.3–§12.4) | XFER-O08-01 Finding A: statement accepted by TDR-G, custody deferred to TDR-G v2.13 as this OFN queue records it (TDR-G §7: open, a separate decision of both owners), RID stays OFN's · CUST-O09-01 answered, REQ-O09-04 fulfilled (DYAD-DEF-PRIMITIVE-MAP, Genesis alias) · REQ-O09-02 fulfilled (records/recog/RECOG_v0_3_20_FREEZE_DECISION_PROVENANCE.md, 5c00f66d…9b55, with its evidence qualification) · REQ-O09-03 fulfilled (NUMGEN-RESULT-N5AS1-L-BACKBONE) · REQ-O09-05 endpoint component fulfilled (TDRG-DEF-ORIENT, SG-14 on the canonical branch, largest_center exception), custody component deferred, six-constraint list not recovered (OPEN-OFN-2) · REQ-O09-06 primary FMS closeout record (open) · REQ-O08-01 OPA definition/proof task (open) · IMP-O08-01 zero-origin cited by Genesis section (no Genesis RID) · custody: v0.10 release record and builders placed unchanged under upload/ofn-records/ (20/20 hash-checked); transported_chiral_pq.py, the FMS ψ scripts, ER-2B v0.3.1 and the v0.9 records missing"
+        },
+        {
+          "line": 606,
+          "layer": "D3.L1",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "imports (edges only): T, DT, det DT=1+(e^ρ−1)cosη, P₁, P₂ <DYAD-DEF-PRIMITIVE-MAP; C₀ <DYAD-DEF-CRITICAL-CURVE; Q_c=(arcsin ln2)² <DYAD-ALG-QC-CRITICAL-AMPLITUDE; ISP <DYAD-ALG-ISP-MAPS (DYAD v6.4.22 §7 import counterparts; statement-level audit, not certificate replay) · A=DT(P₁), B, Q=rᵀBr=ρ²−ρη+η², J_Q, I_ab, ω_ab, 𝒪₀=0 <GEN-DEF-PRIMITIVE-METRIC, GEN-THM-PRIMITIVE-METRIC-INVARIANCE · W=ρ+ωη, ω=½(−1+i√3) ≡ DYAD/GEN 𝓛 · U={0<Q₀≤1/625}, U_T=⋃_{j<6}T^j(U) <DYAD-THM-PRIM-CTR · h, h₂, six-step jet J, F̂=h⁻¹F_Wh, q=|z|², Q_prim=|h(z)|² (q≠Q_prim) <DYAD-ALG-NF6 · μ≡μ₆=c₂₁=−½−i2√3/3, τ=2√3/3, λ_DSI=e^{π√3}, R*=e^{π/τ} <DYAD-THM-C21 · a₃₂=c₃₂^NF=−97/432+197i√3/324, a₀₅=c₀₅^NF=−49/8640−307i√3/25920=6λ̄ν₅^(1,6) <DYAD-ALG-NF6 · Δ₀,Δ₁,Δ₂,D_Θ,Ψ_W,Θ_W,M_W,𝒫₂,P_W2 <DYAD-ALG-OPEN3-PHASE-OFFSET · K_p family, Z-frame <DYAD p-resonance family · NG objects (RECOG pins NUMGEN v1.20.8; governing counterpart v1.21, whose GAP-LOCK/INF-2 RIDs RECOG may cite at its next edition; valid v1.15 producer pins retained where stated; GAP-LOCK v2): B-event predicate η_wrap(x)<0≤η_wrap(Tx), ρ>0 both sides, n_j index of Tx; o_j=φ̂_{n_j}−2π⌊φ̂_{n_j}/2π⌋; Δ_j=2π−Λ₆(x_j); G_n=(π/3)n−(φ̂_n−φ̂₀); n_j=n₀+6j+s_j; slips M_k,r_k with n_{j_k}=6M_k+r_k; lift φ̂_n=θ_n+2πc_n (c_n=B-event count) <NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT, NUMGEN GAP-LOCK"
+        },
+        {
+          "line": 856,
+          "layer": "D4a.L1",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "T ≡ DYAD-DEF-PRIMITIVE-MAP (owner D2; aliases GEN-DEF-PRIMITIVE-MAP, RER T_e, ER-2B X-T-JET) | jet T=Ax+q_G+r_G+O(4), q_G=(0,ρ²/2), r_G=(η³/6,(ρ³+η³)/6)"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-DEF-CRITICAL-CURVE",
+      "home": 263,
+      "layer": "D2.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_EXACT_RANK_LOCUS_SEPARATE_APPROXIMATION",
+      "scope": "Exact rank-one locus and kernel direction; approximate minimum distinct.",
+      "repair": "Retain exact rank-one definition at L263, determinant-zero equivalence and kernel direction. The first row contains 1, so determinant zero implies rank one; multiplying DT by (cos eta,1)^T gives (0,det DT)^T. For rho<ln 2 the zero equation has no solution, since e^rho>0 and |cos eta|<=1; equality rho=ln 2 permits cos eta=-1. Separate source's approximate Q_min≈2.9159 and adjacent saddle/escape statements from exact DEF. No certified global minimum, global hitting or escape bound. Preserve owner non-invertibility wording without asserting global injectivity on any complement or proving receiving Whitney-fold theorem. Q_c pre-crossing guard belongs to separate reserved DYAD-ALG-QC-CRITICAL-AMPLITUDE. Preserve RECOG reference and historical pin; G4/G5 open.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-07"
+      ],
+      "evidence": "EV-SRC-READ; elementary algebra reasoning; owner M2 and historical same-script replay source-reported; EV-NOT-RERUN.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 451,
+        "decl_text": "`[DEF]` `[v6.4.20 entry; RID registered at adoption, 21 Oct 2026]` [RID: DYAD-DEF-CRITICAL-CURVE] **Critical curve (rank-one locus).** $C_0:=\\{\\det DT=0\\}=\\{1+(e^\\rho-1)\\cos\\eta=0\\}$. Because $|\\cos\\eta|\\le1$, this is the set described in the next entry ($\\rho\\ge\\ln2$). On $C_0$ the kernel of $DT$ is spanned by $k=(\\cos\\eta,1)$, since $DT\\,k=(0,\\det DT)$ identically; RECOG-ALG-P2-C0-WHITNEY-FOLD uses this direction. Owner check M2.",
+        "statement_ranges": [
+          [
+            445,
+            454
+          ],
+          [
+            1495,
+            1495
+          ],
+          [
+            1565,
+            1565
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              445,
+              454
+            ],
+            "text": "\n`[ALG]` **Jacobian:**\n$$J(\\rho,\\eta)=\\begin{pmatrix}1&-\\cos\\eta\\\\e^\\rho&1-\\cos\\eta\\end{pmatrix},\\qquad\\det J=1+(e^\\rho-1)\\cos\\eta.$$\n\n`[ALG]` [RID: DYAD-ALG-NOT-AREA-PRESERVING] Map is not globally area-preserving. The equality $\\det J=1$ holds when $(e^\\rho-1)\\cos\\eta=0$, i.e. on $\\rho=0$ or $\\cos\\eta=0$, not globally.\n\n`[DEF]` `[v6.4.20 entry; RID registered at adoption, 21 Oct 2026]` [RID: DYAD-DEF-CRITICAL-CURVE] **Critical curve (rank-one locus).** $C_0:=\\{\\det DT=0\\}=\\{1+(e^\\rho-1)\\cos\\eta=0\\}$. Because $|\\cos\\eta|\\le1$, this is the set described in the next entry ($\\rho\\ge\\ln2$). On $C_0$ the kernel of $DT$ is spanned by $k=(\\cos\\eta,1)$, since $DT\\,k=(0,\\det DT)$ identically; RECOG-ALG-P2-C0-WHITNEY-FOLD uses this direction. Owner check M2.\n\n`[ALG]` **Critical curve:** $C_0=\\{\\rho\\ge\\ln2,\\;\\cos\\eta=-1/(e^\\rho-1)\\}$. Map not globally invertible beyond $C_0$. $Q_{\\min}(C_0)\\approx2.9159$.\n"
+          },
+          {
+            "range": [
+              1495,
+              1495
+            ],
+            "text": "| `DYAD-DEF-CRITICAL-CURVE` | DEF — new in v6.4.20 | as stated at the entry | §6.1 | P2 M2 | `dyad_p2_math_checks.py` | SymPy exact | full statement |"
+          },
+          {
+            "range": [
+              1565,
+              1565
+            ],
+            "text": "| `DYAD-DEF-CRITICAL-CURVE` | P2, 21 Oct 2026 | r1 review, 21 Oct 2026: `dyad_p2_math_checks.py` M2 rerun from the r1 package (same script) | — | no (same-script replay, not a second method) | new RID (v6.4.20) |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L1",
+        "line": 263,
+        "id": "DYAD-DEF-CRITICAL-CURVE",
+        "old_text": "DYAD-DEF-CRITICAL-CURVE DEF | C₀:={det DT=0}={1+(e^ρ−1)cosη=0}={ρ≥ln2, cosη=−1/(e^ρ−1)}; on C₀ ker DT=span k, k=(cosη,1) (DT k=(0,det DT)); T not globally invertible beyond C₀; Q_min(C₀)≈2.9159 | >RECOG-ALG-P2-C0-WHITNEY-FOLD | @DYAD§6.1",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          263,
+          "D2.L1",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          606,
+          "D3.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 606,
+          "layer": "D3.L1",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "imports (edges only): T, DT, det DT=1+(e^ρ−1)cosη, P₁, P₂ <DYAD-DEF-PRIMITIVE-MAP; C₀ <DYAD-DEF-CRITICAL-CURVE; Q_c=(arcsin ln2)² <DYAD-ALG-QC-CRITICAL-AMPLITUDE; ISP <DYAD-ALG-ISP-MAPS (DYAD v6.4.22 §7 import counterparts; statement-level audit, not certificate replay) · A=DT(P₁), B, Q=rᵀBr=ρ²−ρη+η², J_Q, I_ab, ω_ab, 𝒪₀=0 <GEN-DEF-PRIMITIVE-METRIC, GEN-THM-PRIMITIVE-METRIC-INVARIANCE · W=ρ+ωη, ω=½(−1+i√3) ≡ DYAD/GEN 𝓛 · U={0<Q₀≤1/625}, U_T=⋃_{j<6}T^j(U) <DYAD-THM-PRIM-CTR · h, h₂, six-step jet J, F̂=h⁻¹F_Wh, q=|z|², Q_prim=|h(z)|² (q≠Q_prim) <DYAD-ALG-NF6 · μ≡μ₆=c₂₁=−½−i2√3/3, τ=2√3/3, λ_DSI=e^{π√3}, R*=e^{π/τ} <DYAD-THM-C21 · a₃₂=c₃₂^NF=−97/432+197i√3/324, a₀₅=c₀₅^NF=−49/8640−307i√3/25920=6λ̄ν₅^(1,6) <DYAD-ALG-NF6 · Δ₀,Δ₁,Δ₂,D_Θ,Ψ_W,Θ_W,M_W,𝒫₂,P_W2 <DYAD-ALG-OPEN3-PHASE-OFFSET · K_p family, Z-frame <DYAD p-resonance family · NG objects (RECOG pins NUMGEN v1.20.8; governing counterpart v1.21, whose GAP-LOCK/INF-2 RIDs RECOG may cite at its next edition; valid v1.15 producer pins retained where stated; GAP-LOCK v2): B-event predicate η_wrap(x)<0≤η_wrap(Tx), ρ>0 both sides, n_j index of Tx; o_j=φ̂_{n_j}−2π⌊φ̂_{n_j}/2π⌋; Δ_j=2π−Λ₆(x_j); G_n=(π/3)n−(φ̂_n−φ̂₀); n_j=n₀+6j+s_j; slips M_k,r_k with n_{j_k}=6M_k+r_k; lift φ̂_n=θ_n+2πc_n (c_n=B-event count) <NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT, NUMGEN GAP-LOCK"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-THM-RAW-CUBIC",
+    "DYAD-ALG-P567-LEDGER",
+    "DYAD-ALG-DIRECT-WEIGHT",
+    "DYAD-ALG-CROSS-IDENTITY",
+    "DYAD-ALG-ALIAS-PHASE",
+    "DYAD-ALG-LIEGAUGE-NORM",
+    "DYAD-ALG-NOT-AREA-PRESERVING",
+    "DYAD-ALG-P6-FACEFLUX",
+    "DYAD-THM-C21",
+    "DYAD-ALG-Q-INVARIANT-FORM",
+    "DYAD-ALG-TAU-DETB",
+    "DYAD-ALG-CUBIC-PARABOLIC",
+    "DYAD-ALG-ISP-MAPS",
+    "DYAD-ALG-QC-CRITICAL-AMPLITUDE",
+    "DYAD-ALG-RAW-ANGULAR-MEAN",
+    "DYAD-ALG-ONE-BLOCK-BURST",
+    "DYAD-ALG-P6-LINEAR-ORDER",
+    "DYAD-ALG-HOMOLOGICAL-RESONANCE",
+    "DYAD-ALG-SIXSTEP-CUBIC-JET",
+    "DYAD-THM-OPEN18",
+    "DYAD-THM-OPEN18-STEP-MONOTONE",
+    "DYAD-ALG-A1A2-LIEGAUGE",
+    "DYAD-ALG-BRIDGE-LEMMA",
+    "DYAD-ALG-KP-FRAME-SCALE",
+    "DYAD-THM-OPEN11",
+    "DYAD-ALG-NU5-P5",
+    "DYAD-ALG-GLATTICE5",
+    "DYAD-ALG-VANISH-B2",
+    "DYAD-ALG-VANISH-B3",
+    "DYAD-ALG-VANISH-B4",
+    "DYAD-ALG-B5-ALLP-NONVANISHING",
+    "DYAD-CAND-P0-DYADIC",
+    "DYAD-ALG-Q3-DEG2-CANCEL",
+    "DYAD-THM-Q403-PHASELAW",
+    "DYAD-ALG-PROTECTION-MATRIX",
+    "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+    "DYAD-ALG-NF6",
+    "DYAD-ALG-NF6-OBS",
+    "DYAD-ALG-P5-RADIAL",
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "assertions": [
+    "Exact pinned inventory/source/Atlas blob IDs match earlier reads",
+    "155 unique IDs; exact partition 2+62+1+15+75",
+    "Both exact registered declaration locators",
+    "Two unique existing candidate heads L260/L263",
+    "Reference-map scope, alias custody, winding and germ boundaries",
+    "Exact kernel identity and approximate minimum located",
+    "Exact residual 153 unique DYAD keys",
+    "Three unique entry update anchors"
+  ],
+  "limitations": [
+    "Frozen inventory only; no source repin or owner/Atlas change.",
+    "Prior global 405/725 and original 354 findings inherited from NOTE00190, not globally recomputed. Only current DYAD inventory and two disjoint dispositions checked.",
+    "No certificate execution, numerical minimization, owner M2 replay or native scientific run. Exact elementary identity checked by algebraic reasoning only.",
+    "Historical pin/alias references are navigation; actual-use graph, evidence authentication, applied edits and independent acceptance remain open.",
+    "No coverage PASS, new RID, adoption, merge, tag or publication."
+  ]
+}
