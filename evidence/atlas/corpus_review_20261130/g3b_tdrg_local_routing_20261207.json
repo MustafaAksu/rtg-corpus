@@ -1,0 +1,897 @@
+{
+  "schema": "atlas-g3-b8b-tdrg-local-routing/1",
+  "status": "DRAFT_UNAPPLIED",
+  "date": "2026-12-07",
+  "preparer": "GPTATLASOWN03",
+  "claim": "00089",
+  "draft_parent": "05e0d099fecde5c0f2c7ae17610befb26298b4f9",
+  "freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "inputs": {
+    "source": {
+      "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+      "blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+      "tag": "tdrg-v2.13",
+      "tag_commit": "4e6bac05c2559716af8dde8d6cefafb6447447dd"
+    },
+    "atlas": {
+      "path": "atlas/RTG_STATE_ATLAS.md",
+      "blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+    },
+    "inventory": {
+      "path": "evidence/atlas/corpus_review_20261130/g3a_discrete_historical.json",
+      "blob": "1562d515132d5d99a7d9a307f79dd338ed84bb86"
+    },
+    "d5": {
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+      "blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec"
+    }
+  },
+  "checks": {
+    "description": "Exact frozen blobs and bounded structural/locator assertions; no native checker or scientific replay.",
+    "assertions": 11
+  },
+  "counts": {
+    "provisional_rows": 17,
+    "prior_ids": 81,
+    "lifecycle_rows": 21,
+    "scope_guards": 14,
+    "high_risk_rows": 14,
+    "appendix_b_rows": 25,
+    "fail_markers": 22,
+    "cor_markers": 1,
+    "retracted_markers": 1,
+    "superseded_markers": 1,
+    "appendix_c_ladder_rows": 8,
+    "appendix_c_requirement_rows": 4,
+    "appendix_c_class_rows": 7,
+    "selected_local_exceptions": 10
+  },
+  "heads": [
+    {
+      "atlas_line": 1297,
+      "slug": "*TDRG:two-node-regimes",
+      "source_loci": "621–640",
+      "role": "REWORD_SCOPE",
+      "scope": "Exact antipode reachability, band intersection and realized overlap are distinct; d=0 fixed, otherwise period two for retriggered relative state only. D5 A-TDRG-04."
+    },
+    {
+      "atlas_line": 1309,
+      "slug": "*TDRG:birth-rate-invariant",
+      "source_loci": "596–605,766–770",
+      "role": "SPLIT_ALG_NUM",
+      "scope": "Denominators and cap convention must match. Exact identity distinct from finite numerical residual. A-TDRG-12."
+    },
+    {
+      "atlas_line": 1310,
+      "slug": "*TDRG:TDR-24-factorization",
+      "source_loci": "607–614,265",
+      "role": "CONDITIONAL_POOL_ALG",
+      "scope": "Same pool; positive denominators; first equality needs microscopic birth law. B/step count rate not probability; log-fit agreement not structural exponent. A-TDRG-12/13/15."
+    },
+    {
+      "atlas_line": 1311,
+      "slug": "*TDRG:microscopic-birth-law",
+      "source_loci": "613–615,497",
+      "role": "KEEP_NUM",
+      "scope": "Owner log result bound_symmetric only; rule-level clean-centre count distinct from certificate; zero-birth steps and multiple components not extrapolated. A-TDRG-08."
+    },
+    {
+      "atlas_line": 1312,
+      "slug": "*TDRG:dynamic-equivalence",
+      "source_loci": "590",
+      "role": "KEEP_CONDITIONAL_ALG",
+      "scope": "State equality only when no multistar/path-tie births or momentum transfer; counters/cap status may differ."
+    },
+    {
+      "atlas_line": 1313,
+      "slug": "*TDRG:edge-builder",
+      "source_loci": "617",
+      "role": "KEEP_ENG",
+      "scope": "500 sampled input comparisons; not general complexity proof or new exhaustive equivalence."
+    },
+    {
+      "atlas_line": 1314,
+      "slug": "*TDRG:slot-volume",
+      "source_loci": "173,180–203,726–732",
+      "role": "SPLIT_IDENTITY_NUM",
+      "scope": "Identity by definition with finite intensive fit. Mechanism D/F closed, analytic constants and asymptotic boundedness open. Run-level filtering, not M_pre cutoff."
+    },
+    {
+      "atlas_line": 1318,
+      "slug": "*TDRG:policies",
+      "source_loci": "642–664",
+      "role": "SPLIT_NUM_ALG_HEUR",
+      "scope": "Keep owner grades, cap protocol, finite domains, definitional ms_bpe for largest_center, surviving node-ID tie exception. Universal wording limited to campaign."
+    },
+    {
+      "atlas_line": 1319,
+      "slug": "*TDRG:k/N-regimes",
+      "source_loci": "670–677",
+      "role": "KEEP_NUM",
+      "scope": "T=500 sampled crossover, IC distribution and policy scope; no phase boundary theorem."
+    },
+    {
+      "atlas_line": 1320,
+      "slug": "*TDRG:long-horizon",
+      "source_loci": "679–683",
+      "role": "KEEP_NUM",
+      "scope": "Finite N,k,T observations, including T=10000; not infinite-time accretion theorem."
+    },
+    {
+      "atlas_line": 1321,
+      "slug": "*TDRG:N-scaling-table",
+      "source_loci": "689–707",
+      "role": "KEEP_NUM",
+      "scope": "Exact finite table, N718/722 near-ratio controls not exact 1/15; run counts, horizon and r43 tail scope. No new fit."
+    },
+    {
+      "atlas_line": 1322,
+      "slug": "*TDRG:bulk-fits",
+      "source_loci": "42,260–265,277,709–732",
+      "role": "SPLIT_NUM_HEUR",
+      "scope": "Full versus high-N exponents, χ composite and identical-pool/weights requirement; no structural constant. A-TDRG-15."
+    },
+    {
+      "atlas_line": 1323,
+      "slug": "*TDRG:crystallization",
+      "source_loci": "42,126–133,255–294,437,494",
+      "role": "KEEP_HEUR_GRADE_REFERRAL",
+      "scope": "Finite fit extrapolation only; source HEUR/HEUR strong wording remains owner question, not regraded. A-TDRG-16."
+    },
+    {
+      "atlas_line": 1326,
+      "slug": "*TDRG:OPEN-POLICY-GEOMETRY",
+      "source_loci": "275–277,960,1039",
+      "role": "LOCAL_DESIGN_HOLD",
+      "scope": "Factorization test; existing Exp0, four additional runs, compute-gated in frozen source. Post-edition telemetry not claim evidence. No run launch."
+    },
+    {
+      "atlas_line": 1327,
+      "slug": "*TDRG:branch-response-tensor",
+      "source_loci": "279–283",
+      "role": "KEEP_FIREWALLED_NUM",
+      "scope": "Control-rank-limited; sparse-series null, feature-map noninjectivity, finite diagnostic. Replace categorical no hidden DOF with no additional extractable signal in tested slice. A-TDRG-17/18."
+    },
+    {
+      "atlas_line": 1383,
+      "slug": "*TDRG:high-risk",
+      "source_loci": "493–506",
+      "role": "GUARD_INDEX",
+      "scope": "Keep all individual scope rows; not new results. Full/high-N fits and historical artifacts distinct."
+    },
+    {
+      "atlas_line": 1384,
+      "slug": "*TDRG:retired",
+      "source_loci": "1130–1154,446–450",
+      "role": "HISTORY_AND_SCOPED_NEGATIVES",
+      "scope": "Split genuine scoped failures, revised interpretations, historical data exclusions and continuous reference. Cosmological interpretation not new scientific RES; join A-TDRG-24."
+    }
+  ],
+  "lifecycle": [
+    {
+      "source_line": 81,
+      "id": "TDRG-OPEN-INTERACTION-ONSET",
+      "status_line": 83,
+      "status": "Status: ACTIVE | Layer: O2→O4",
+      "atlas_literal_lines": [
+        201,
+        1370
+      ]
+    },
+    {
+      "source_line": 90,
+      "id": "TDRG-OPEN-BIRTH-INVARIANT",
+      "status_line": 92,
+      "status": "Status: ACTIVE — PARTIAL",
+      "atlas_literal_lines": [
+        1371
+      ]
+    },
+    {
+      "source_line": 104,
+      "id": "TDRG-OPEN-MULTISTAR-AXIOM",
+      "status_line": 106,
+      "status": "Status: ACTIVE",
+      "atlas_literal_lines": [
+        201,
+        1370
+      ]
+    },
+    {
+      "source_line": 118,
+      "id": "TDRG-OPEN-FIXED-N-ASYMP",
+      "status_line": 120,
+      "status": "Status: ACTIVE",
+      "atlas_literal_lines": [
+        1372
+      ]
+    },
+    {
+      "source_line": 126,
+      "id": "TDRG-OPEN-CRYSTALLIZATION",
+      "status_line": 128,
+      "status": "Status: ACTIVE",
+      "atlas_literal_lines": [
+        1364,
+        1372
+      ]
+    },
+    {
+      "source_line": 134,
+      "id": "TDRG-OPEN-STEADY-STATE",
+      "status_line": 136,
+      "status": "Status: ACTIVE | Diagnostic refinement of TDR-22a",
+      "atlas_literal_lines": [
+        1372
+      ]
+    },
+    {
+      "source_line": 142,
+      "id": "TDRG-OPEN-NSCALING",
+      "status_line": 144,
+      "status": "Status: ACTIVE",
+      "atlas_literal_lines": [
+        1364,
+        1372
+      ]
+    },
+    {
+      "source_line": 150,
+      "id": "TDRG-OPEN-N480-NONMONO",
+      "status_line": 152,
+      "status": "Status: ACTIVE",
+      "atlas_literal_lines": [
+        1372
+      ]
+    },
+    {
+      "source_line": 158,
+      "id": "TDRG-OPEN-BIRTH-LOWER-BOUND",
+      "status_line": 160,
+      "status": "Status: ACTIVE",
+      "atlas_literal_lines": [
+        1372
+      ]
+    },
+    {
+      "source_line": 180,
+      "id": "TDRG-OPEN-STRUCT-SLOT-PROJECTION",
+      "status_line": 182,
+      "status": "Status: **RESOLVED (mechanism)** `[NUM strong]` | exponent inconsistency closed",
+      "atlas_literal_lines": [
+        1315
+      ]
+    },
+    {
+      "source_line": 209,
+      "id": "TDRG-OPEN-TOPO-FILTER",
+      "status_line": 211,
+      "status": "Status: **ACTIVE / mechanism-resolved / analytic residual sharp** | **BLOCKS TDR-T** | Builds on TDR-24D (closed), TDR-24F (closed)",
+      "atlas_literal_lines": [
+        1324,
+        1364,
+        1369
+      ]
+    },
+    {
+      "source_line": 255,
+      "id": "TDRG-OPEN-CHI-SCALING",
+      "status_line": 257,
+      "status": "Status: ACTIVE | **BLOCKS TDR-T** | Builds on TDR-24D (closed), TDR-24A",
+      "atlas_literal_lines": [
+        1325,
+        1364,
+        1369
+      ]
+    },
+    {
+      "source_line": 287,
+      "id": "TDRG-OPEN-THERMO-SUPPRESS",
+      "status_line": 289,
+      "status": "Status: ACTIVE | Requires TDR-24F, TDR-24A, TDR-24B",
+      "atlas_literal_lines": [
+        1364,
+        1369
+      ]
+    },
+    {
+      "source_line": 295,
+      "id": "TDRG-OPEN-FINITESIZE-AUDIT",
+      "status_line": 297,
+      "status": "Status: ACTIVE",
+      "atlas_literal_lines": [
+        1330
+      ]
+    },
+    {
+      "source_line": 316,
+      "id": "TDRG-OPEN-TAIL-LAW",
+      "status_line": 318,
+      "status": "Status: ACTIVE (**bridge to TDR-24A established; burst-quantile model rejected; basin-selection hypothesis posed**)",
+      "atlas_literal_lines": [
+        1331
+      ]
+    },
+    {
+      "source_line": 337,
+      "id": "TDRG-OPEN-LOCKING-FAIL",
+      "status_line": 339,
+      "status": "Status: ACTIVE (**reframed by the N=720 part-2 result**)",
+      "atlas_literal_lines": [
+        1305,
+        1332,
+        1364
+      ]
+    },
+    {
+      "source_line": 377,
+      "id": "TDRG-OPEN-BIND3-PARITY",
+      "status_line": 379,
+      "status": "Status: ACTIVE | Substantially resolved at $N=24$, $k\\in\\{1,2\\}$",
+      "atlas_literal_lines": [
+        1374
+      ]
+    },
+    {
+      "source_line": 385,
+      "id": "TDRG-OPEN-BIND3-MEMORY",
+      "status_line": 387,
+      "status": "Status: ACTIVE",
+      "atlas_literal_lines": []
+    },
+    {
+      "source_line": 393,
+      "id": "TDRG-OPEN-BIND3-REGEN",
+      "status_line": 395,
+      "status": "Status: ACTIVE | Spectral criterion certified",
+      "atlas_literal_lines": []
+    },
+    {
+      "source_line": 401,
+      "id": "TDRG-OPEN-BIND3-NKSCAN",
+      "status_line": 403,
+      "status": "Status: ACTIVE | Three pre-registered targets executed in v2.12",
+      "atlas_literal_lines": []
+    },
+    {
+      "source_line": 410,
+      "id": "TDRG-OPEN-SPECCONS-STAR",
+      "status_line": 412,
+      "status": "Status: ACTIVE | Theoretically loaded",
+      "atlas_literal_lines": [
+        1371
+      ]
+    }
+  ],
+  "guards": [
+    {
+      "source_line": 422,
+      "key": "SG-1",
+      "text": "**[SG-1]** No continuous space/time assumed. All $\\theta_i, \\delta_i \\in \\mathbb{Z}_N$.  ",
+      "violation": "Violation: Treating phase variables as real-valued without discretization proof.",
+      "role": "SCOPE_GUARD"
+    },
+    {
+      "source_line": 425,
+      "key": "SG-2",
+      "text": "**[SG-2]** Absolute phase is gauge. Only relational differences $\\Delta_{ij}$ are physical.  ",
+      "violation": "Violation: Assigning physical meaning to absolute $\\theta_i$ values.",
+      "role": "SCOPE_GUARD"
+    },
+    {
+      "source_line": 428,
+      "key": "SG-3",
+      "text": "**[SG-3]** Total additive momentum $P = \\sum \\delta_i$ is not adopted as a physical observable. $P$ is not conserved across star births — a birth at centre token $x$ changes it by $-x \\pmod N$ (TDRG-ALG-BIRTH-SPECTRUM-INJECTION) — and it is invariant under the declared phase gauge (SG-2) and under relabelling (SG-14), so it is not a gauge quantity; the earlier labels \"gauge-like\" and \"gauge artifact\" gave a wrong reason.  ",
+      "violation": "Violation: Using $P$-conservation as a constraint on interaction rules; calling $P$ a gauge quantity.",
+      "role": "SCOPE_GUARD"
+    },
+    {
+      "source_line": 431,
+      "key": "SG-4",
+      "text": "**[SG-4]** $N$ must be even. Required for a unique antipode at $N/2$.  ",
+      "violation": "Violation: Running with odd $N$.",
+      "role": "SCOPE_GUARD"
+    },
+    {
+      "source_line": 434,
+      "key": "SG-5",
+      "text": "**[SG-5]** Narrow-band condition: $k < N/6$ is required for the holonomy exclusion theorem to forbid fully defective $K_3$. All canonical simulation branches use this condition.  ",
+      "violation": "Violation: Importing results from $k \\geq N/6$ runs without explicit qualification.",
+      "role": "SCOPE_GUARD"
+    },
+    {
+      "source_line": 437,
+      "key": "SG-6",
+      "text": "**[SG-6]** All numerical claims are finite-horizon unless explicitly stated. No infinite-$N$ or infinite-$T$ claim is made from finite runs.  ",
+      "violation": "Violation: Asserting thermodynamic crystallization as fact rather than `[HEUR strong]`.",
+      "role": "SCOPE_GUARD"
+    },
+    {
+      "source_line": 440,
+      "key": "SG-7",
+      "text": "**[SG-7]** Policy choice is physically real. `bound_symmetric`, `largest_center`, and `all_centers` define distinct physical universes, not implementation variants. Results from one policy do not transfer to another.  ",
+      "violation": "Violation: Treating policy as a numerical parameter to be optimized.",
+      "role": "SCOPE_GUARD"
+    },
+    {
+      "source_line": 443,
+      "key": "SG-8",
+      "text": "**[SG-8]** `bound_symmetric` is the canonical clean branch by convention and empirical certification, not by derivation from first principles. See OPEN TDR-19.  ",
+      "violation": "Violation: Claiming `bound_symmetric` is uniquely selected by the ontology.",
+      "role": "SCOPE_GUARD"
+    },
+    {
+      "source_line": 446,
+      "key": "SG-9",
+      "text": "**[SG-9]** CLI provenance matters. Runs before the v13 CLI patch (which added `argparse`) may have silently ignored `--N`, `--k`, `--T`, `--batch`, `--max-nodes`. Pre-patch results are invalid for N-scaling claims.  ",
+      "violation": "Violation: Including pre-v13 data in N-scaling fits without labeling them as suspect.",
+      "role": "SCOPE_GUARD"
+    },
+    {
+      "source_line": 449,
+      "key": "SG-10",
+      "text": "**[SG-10]** Cross-branch firewall (Programme-level SG-PROG-1 applies). No result from the continuous RTG programme (dyadic, triadic, Genesis) may be imported into TDR-G without a named bridge theorem tagged `[ALG]` or stronger. Sine coupling, continuous coordinates, $P_{\\rm floor}$, and fixed-motif $K_3/K_4$ structures are `[FAIL]` as TDR-G primitives. Conversely, TDR-G coefficients must not flow to the continuous $\\Phi_{2\\to3}$ bridge without an explicit asymptotic limit derivation.  ",
+      "violation": "Violation: Any unbridged cross-branch import. See Programme Overview §3.2.",
+      "role": "SCOPE_GUARD"
+    },
+    {
+      "source_line": 452,
+      "key": "SG-11",
+      "text": "**[SG-11]** **Pairwise bound-state scope.** The isolated period-2 dyad (LEM-RETRIG) is exact only in the two-node universe. In the full TDR-G universe, defect-component classification takes precedence over pairwise continuation: a third node can convert a bound edge into a path, star, multistar/tie, transfer bond ownership, or generate recurrent scattering. Pairwise bond survival is not a primitive invariant. The LEM-RETRIG threshold $|d|_c\\le2k$ bounds only pairwise-autonomous binding; it does not bound binding regeneration or recurrent in-band occupancy in $N\\ge3$ systems (BIND3-REGEN).  ",
+      "violation": "Violation: Citing two-node bound-state results as $N\\ge3$ persistence claims, or using $|d|_c>2k$ to exclude in-band activity in multi-node systems.",
+      "role": "SCOPE_GUARD"
+    },
+    {
+      "source_line": 455,
+      "key": "SG-12",
+      "text": "**[SG-12]** **Spectrum-conservation star firewall.** LEM-SPECCONS is certified for three-node, no-birth dynamics under canonical swap and $P_3$ events. Its $n$-node birth-free form is TDRG-ALG-SPECCONS-N; across a birth the update is exact but needs the centre token and the census (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED). Spectrum conservation across births, or a spectrum-level invariant of the full dynamics, is `[OPEN]` and must not be assumed.  ",
+      "violation": "Violation: Extrapolating advance-spectrum conservation across birth events without a separate certificate.",
+      "role": "SCOPE_GUARD"
+    },
+    {
+      "source_line": 458,
+      "key": "SG-13",
+      "text": "**[SG-13]** **Spectral-gate scope.** BIND3-SPECTRAL-GATE forbids autonomous two-node period-2 retrigger, **not** transient in-band occupancy (any pair can be swept through the band by LEM-REACH regardless of $|d|_c$). It is scoped to no-birth three-node dynamics.  ",
+      "violation": "Violation: Reading the gate as a ban on band entry, or applying it across births.",
+      "role": "SCOPE_GUARD"
+    },
+    {
+      "source_line": 461,
+      "key": "SG-14",
+      "text": "**[SG-14]** **Relabelling covariance.** On the canonical branch `bound_symmetric` — and on any other policy branch only once its covariance is separately established — the TDR-G step must commute with $G_{\\rm cov}=\\mathrm{Sym}(V)\\times\\mathbb{Z}_N^{\\rm phase}$: every permutation of node labels (path-listing reversal included) together with the global phase shift $\\theta_i\\mapsto\\theta_i+c$ (SG-2). Equality of the two sides is understood **modulo a relabelling of freshly born nodes**: a newborn node has no prior label, so the outputs are compared after a one-to-one matching of the newborn nodes (as a multiset of $(\\theta,\\delta)$), as the checks of §6.12 do. Tie conditions are declared on $G_{\\rm cov}$-invariant data only; a rule that consults node IDs, listing order or creation order is an implementation presentation, not a law (Appendix B). **Not in $G_{\\rm cov}$:** (i) the common token shift $\\delta_i\\mapsto\\delta_i+c$ — it commutes with swaps, path successor shifts and ties and is broken by star blow-up unless $2c\\equiv0$ (imported OFN statement, §7); it is a symmetry of the birth-free sector only, not a gauge; (ii) the mirror $(\\theta,\\delta)\\mapsto(-\\theta,-\\delta)$ — the step is not mirror-equivariant at $P_3$ events (TDRG-ALG-MIRROR-NOT-STEP-SYMMETRY, §6.12). **Branch scope and evidence:** for `bound_symmetric` the finite checks of §6.12 (TDRG-NUM-ORIENT-EQUIVARIANCE-N24) support SG-14 on their tested scope; they are not a theorem for all $N$ or all policies. `trap`, `bound_multistar` and `bound_path_tie` differ from `bound_symmetric` only in bookkeeping on ties and multistars (§6.3, dynamic equivalence). In `largest_center` the choice between equal-degree multistar centres is by node ID (TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK, §6.6), so that branch does not satisfy SG-14 — a recorded non-covariance of a non-canonical branch, to be resolved with TDR-19. `all_centers` is equivariant modulo the relabelling of newborn nodes on the tested fixture (§6.6).  ",
+      "violation": "Violation: an event rule or tie-break that depends on node labels; reading the common token shift or the mirror as a gauge; citing SG-14 for a policy branch whose covariance has not been established.",
+      "role": "SCOPE_GUARD"
+    }
+  ],
+  "high_risk": [
+    {
+      "source_line": 493,
+      "text": "| N-scaling exponent | $B_{\\rm bulk}/\\text{step} \\sim N^{-0.869}$ `[NUM]`, full-range composite fit, bulk-conditioned, $k/N=1/15$, $T=5000$, $N=120$–$1440$; window-dependent ($N^{-0.730}$ on $480$–$1440$) | Aggregate exponent $\\alpha \\approx 1$ as primary (tail-contaminated); $0.869$ as a structural or $N\\to\\infty$ exponent | §1, §6.8 |",
+      "role": "HIGH_RISK_SCOPE_ROW",
+      "atlas_route": "L1383 and corresponding scoped result home"
+    },
+    {
+      "source_line": 494,
+      "text": "| Thermodynamic crystallization | `[HEUR]` extrapolation of finite-$N$ fits; requires the $N\\to\\infty$ limit | Established theorem | §2 TDR-22b |",
+      "role": "HIGH_RISK_SCOPE_ROW",
+      "atlas_route": "L1383 and corresponding scoped result home"
+    },
+    {
+      "source_line": 495,
+      "text": "| `bound_symmetric` as canonical | Clean background-independent certified branch | Uniquely derived from first principles | §3 SG-8 |",
+      "role": "HIGH_RISK_SCOPE_ROW",
+      "atlas_route": "L1383 and corresponding scoped result home"
+    },
+    {
+      "source_line": 496,
+      "text": "| TDR-24 factorization | Pool-level identity `[ALG]` (given the microscopic birth law), verified to machine precision | Individual-run per-step factorization (not tested) | §6.4 |",
+      "role": "HIGH_RISK_SCOPE_ROW",
+      "atlas_route": "L1383 and corresponding scoped result home"
+    },
+    {
+      "source_line": 497,
+      "text": "| Microscopic birth law | `births_step = clean_star_components` under `bound_symmetric` `[NUM]` | Any other policy | §6.4 |",
+      "role": "HIGH_RISK_SCOPE_ROW",
+      "atlas_route": "L1383 and corresponding scoped result home"
+    },
+    {
+      "source_line": 498,
+      "text": "| Slot-volume model | Identity `[ALG]` (by construction); $\\psi_{\\rm slot}^{\\rm bulk}$ N-independent `[NUM strong]` | Analytic derivation of $\\psi_t$ intensiveness (the TDR-24F mechanism is closed numerically; its analytic constants are OPEN) | §6.8 |",
+      "role": "HIGH_RISK_SCOPE_ROW",
+      "atlas_route": "L1383 and corresponding scoped result home"
+    },
+    {
+      "source_line": 499,
+      "text": "| $V_{\\rm pair\\_load}$ | Load/multiplicity diagnostic; may exceed 1 `[NUM]` | Interpreting it as a probability or fraction | §6.10 |",
+      "role": "HIGH_RISK_SCOPE_ROW",
+      "atlas_route": "L1383 and corresponding scoped result home"
+    },
+    {
+      "source_line": 500,
+      "text": "| TDR-24F projection $q_{\\rm proj}$ | $q_{\\rm proj}\\sim N^{1.06}$, $\\bar{c}_{\\rm struct}\\approx5$ bounded, $\\psi$ intensive `[NUM strong]` | Citing $q_{\\rm proj}\\sim N^{1.371}$ (fit artifact, refuted by two methods) | §2 TDR-24F |",
+      "role": "HIGH_RISK_SCOPE_ROW",
+      "atlas_route": "L1383 and corresponding scoped result home"
+    },
+    {
+      "source_line": 501,
+      "text": "| Policy ordering | `largest_center` > `all_centers` > `bound_symmetric` at $k/N \\approx 0.0667$ under cap protocol `[NUM]` | Universal ordering at all $(N, k)$ | §6.6 |",
+      "role": "HIGH_RISK_SCOPE_ROW",
+      "atlas_route": "L1383 and corresponding scoped result home"
+    },
+    {
+      "source_line": 502,
+      "text": "| N=720 tail mechanism | Topological filtering failure (one event in 200 runs) `[NUM]` | Deterministic instability | §6.9 |",
+      "role": "HIGH_RISK_SCOPE_ROW",
+      "atlas_route": "L1383 and corresponding scoped result home"
+    },
+    {
+      "source_line": 503,
+      "text": "| $K_3$ global explosiveness | Historical continuous reference only: TRIAD v1.6.1 keeps the 96:1 healing/pump ratio as coefficient bookkeeping with the same-object correspondence `[OPEN]`; not a current fact about either branch | Importing continuous $K_3$ explosiveness or 96:1 language into TDR-G | Appendix B |",
+      "role": "HIGH_RISK_SCOPE_ROW",
+      "atlas_route": "L1383 and corresponding scoped result home"
+    },
+    {
+      "source_line": 504,
+      "text": "| Two-node retrigger | Exact isolated retrigger result under LEM-RETRIG (period dividing 2; fixed point at $d=0$) | Persistent pairwise bond in $N\\ge3$ | §6.5, SG-11 |",
+      "role": "HIGH_RISK_SCOPE_ROW",
+      "atlas_route": "L1383 and corresponding scoped result home"
+    },
+    {
+      "source_line": 505,
+      "text": "| Spectral gate | Gates autonomous two-node retrigger in no-birth three-node dynamics | Forbids transient in-band occupancy or applies across births | §6.12, SG-13 |",
+      "role": "HIGH_RISK_SCOPE_ROW",
+      "atlas_route": "L1383 and corresponding scoped result home"
+    },
+    {
+      "source_line": 506,
+      "text": "| Advance-spectrum conservation | Exact for three-node no-birth swap/$P_3$/tie dynamics | Conserved across star blow-up | §6.12, SG-12 |",
+      "role": "HIGH_RISK_SCOPE_ROW",
+      "atlas_route": "L1383 and corresponding scoped result home"
+    }
+  ],
+  "history": [
+    {
+      "source_line": 1130,
+      "marker": "FAIL",
+      "text": "- [FAIL] Sine coupling as a primitive TDR-G interaction law — imports smooth continuum without derivation.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Unbridged continuous primitive excluded, not all mathematical uses."
+    },
+    {
+      "source_line": 1131,
+      "marker": "FAIL",
+      "text": "- [FAIL] Total additive momentum $P = \\sum \\delta_i$ as a conserved physical observable — not conserved across births ($\\Delta P\\equiv-x$ for centre token $x$). *(v2.12.15 `[COR]`: formerly \"gauge artifact\"; $P$ is invariant under the declared gauge, SG-3.)*",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Birth nonconservation; prior gauge-artifact reason withdrawn; preserve phase-gauge invariance."
+    },
+    {
+      "source_line": 1132,
+      "marker": "FAIL",
+      "text": "- [FAIL] $\\sum \\delta_i^2$ conserved under birth — increases by $\\delta_A^2$.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Birth update of token square sum, not a general conservation law."
+    },
+    {
+      "source_line": 1133,
+      "marker": "FAIL",
+      "text": "- [FAIL] All three triad edges can simultaneously defect under narrow band — holonomy exclusion theorem.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Narrow-band fully defective triangle excluded under theorem scope."
+    },
+    {
+      "source_line": 1134,
+      "marker": "FAIL",
+      "text": "- [FAIL] Arbitrary path label fallback as tie-breaking — background-independence violation.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Label-dependent fallback incompatible with canonical covariance."
+    },
+    {
+      "source_line": 1135,
+      "marker": "FAIL",
+      "text": "- [FAIL] *(v2.12.14)* Path-orientation completion by node-ID listing at $S=0\\wedge E\\equiv N/2$ (the v17/v18 engine's `orient_path` with `raw_ordered_path`, standing in for the v2.12.13 rule there) — not relabelling-covariant (TDRG-ALG-ORIENT-ANTIPODAL-FIXTURE): an unintended instance of the arbitrary-label fallback above. Replaced by the extended balanced tie (TDRG-DEF-ORIENT). Results computed under it are kept with `[conv: v18 path orientation]`.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Historical v17/v18 orientation evidence retained with convention; corrected balanced tie not retroactive."
+    },
+    {
+      "source_line": 1136,
+      "marker": "FAIL",
+      "text": "- [FAIL] First valid star center as multistar resolution — hidden label/referee bias.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Hidden referee/first-valid-center not canonical."
+    },
+    {
+      "source_line": 1137,
+      "marker": "FAIL",
+      "text": "- [FAIL] v7 runaway inflation was universal — multistar bias artifact.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "v7 biased multistar run, not universal inflation."
+    },
+    {
+      "source_line": 1138,
+      "marker": "FAIL",
+      "text": "- [FAIL] *(v2.12)* \"Any nontrivial dyad orbit sweeps the antipodal band\" — false; orbits are cosets $\\Delta_0+g\\mathbb{Z}_N$ and non-intersecting cosets never reach the band. Superseded by LEM-REACH (§6.5).",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Coset criterion replaces universal band-sweep claim."
+    },
+    {
+      "source_line": 1139,
+      "marker": "FAIL",
+      "text": "- [FAIL] *(v2.12)* **BIND3-KNIFE** — \"pure-bound survival is tied to the marginal class $|d|_c=2k$\" — refuted by the $k=2$ scan (deep even class $d=\\pm2$ survives; all odd classes have zero survivors at both $k$). Replaced by BIND3-PARITY (§6.12).",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Finite k2 parity counterexample; no all-N parity theorem."
+    },
+    {
+      "source_line": 1140,
+      "marker": "FAIL",
+      "text": "- [FAIL] *(v2.12)* **BIND3-EQUIP** — near-equipartition of band occupancy in initially bound BIND3 families — refuted by the d-resolved anatomy ($f_{AB}\\approx2\\times f_{AC/BC}$ in even-advance classes); equipartition holds only in non-binding-entry controls. Replaced by BIND3-MEMORY-PARITY (§6.12).",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Initial bound family vs non-binding controls, not universal occupancy."
+    },
+    {
+      "source_line": 1141,
+      "marker": "COR",
+      "text": "- [COR] *(v2.12)* Unstratified BIND3-MEMORY claim — composition-mixed; genuine memory is confined to even-advance spectrum classes (§6.12).",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "COR: composition-stratified memory, not blanket memory erasure."
+    },
+    {
+      "source_line": 1142,
+      "marker": "RETRACTED",
+      "text": "- [RETRACTED] *(v2.12, numbers only)* Horizon-based BIND3 percentages (all pre-exact-enumeration classifications, including the non-canonical-rotation and pre-advance-IC runs) — windowing and convention contamination; taxonomy categories stand; exact values are those of BIND3-CYCLE-N24K1 (§6.12).",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Only old horizon percentages retracted; taxonomy retained, exact finite enumeration distinct."
+    },
+    {
+      "source_line": 1143,
+      "marker": "FAIL",
+      "text": "- [FAIL] $T=500$ $mf \\approx 30$–$52$ is asymptotic equilibrium — $T=1000+$ showed continued growth.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "T=500 sample not asymptotic equilibrium."
+    },
+    {
+      "source_line": 1144,
+      "marker": "FAIL",
+      "text": "- [FAIL] Fixed $N=120, k=8$ freezes — slow accretion persists through $T=10000$.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Finite observed nonfreeze through T=10000, not all-time claim."
+    },
+    {
+      "source_line": 1145,
+      "marker": "FAIL",
+      "text": "- [FAIL] Logarithmic growth established — data favors slow accretion with nontrivial exponent.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Log-growth establishment unsupported by sample."
+    },
+    {
+      "source_line": 1146,
+      "marker": "FAIL",
+      "text": "- `[FAIL]` `[scope: as primary explanation]` $B/\\text{step} \\sim N^{-1}$ (aggregate) — tail-inflated; bulk-conditioned value is $N^{-0.876}$.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Aggregate fit not primary; historical exponent not current full/high-N fit."
+    },
+    {
+      "source_line": 1147,
+      "marker": "FAIL",
+      "text": "- `[FAIL]` `[scope: as primary explanation]` Final-$M$ mean scales as $N^{-0.416}$ — tail-contaminated; bulk-conditioned value $\\approx N^{-0.26}$.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Final-M aggregate slope tail-contaminated; keep historical comparison."
+    },
+    {
+      "source_line": 1148,
+      "marker": "FAIL",
+      "text": "- [FAIL] Simple divisor count explains $N=720$ tail.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Divisor count alone not tail law."
+    },
+    {
+      "source_line": 1149,
+      "marker": "FAIL",
+      "text": "- [FAIL] $3^2 \\mid N$ alone explains tails.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "3² divisibility alone insufficient."
+    },
+    {
+      "source_line": 1150,
+      "marker": "FAIL",
+      "text": "- [FAIL] 15-commensurability fraction alone explains tails.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "15-commensurability alone insufficient."
+    },
+    {
+      "source_line": 1151,
+      "marker": "FAIL",
+      "text": "- [FAIL] $N=720$ is deterministically unstable.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "N720 deterministic instability claim rejected; ensemble tail witness scope."
+    },
+    {
+      "source_line": 1152,
+      "marker": "FAIL",
+      "text": "- [FAIL] $O \\sim M^2 \\cdot (2k/N)$ as occupancy model — wrong structural dependence; predicts negative N-scaling.",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "M² pair model rejected at specified occupancy scaling."
+    },
+    {
+      "source_line": 1153,
+      "marker": "FAIL",
+      "text": "- [FAIL] $K_3$ globally explosive — only a quartic pump *channel* exists; the full six-step return has dominant healing terms (96:1 healing/pump ratio). See Triadic DSN. *(v2.12.14: historical continuous reference — TRIAD v1.6.1 keeps 96:1 as coefficient bookkeeping with the same-object correspondence OPEN; not a current fact about either branch.)*",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Historical continuous K3/96:1 reference only; no current cross-branch fact."
+    },
+    {
+      "source_line": 1154,
+      "marker": "SUPERSEDED",
+      "text": "- `[SUPERSEDED]` Failed-relock hypothesis for the $N=720$ runaway (v2.8, TDR-25). Original: \"the runaway is *not* an anomalously large single-step burst but an **ordinary-scale burst whose one-step snap-back fails** (cf. TDR-24A provenance: locked-phase anomalies are strictly single-step). Persistent re-lock failure lets clean-star production compound *across* steps instead of resolving within one.\" Reason: too late-stage — r43 is in the clean-star-producing mode from the first window and never engages the lock (TDR-25, bridge part 2). Replacement: early lock-nonengagement / relock-defective attractor (TDR-25, TDR-26). Recorded in: v2.13 (removed from §2 TDR-25).",
+      "role": "HISTORICAL_OR_SCOPED_NONUSE",
+      "scope": "Failed-relock timing hypothesis superseded by early nonengagement observation; no universal attractor proof."
+    }
+  ],
+  "ladder": [
+    {
+      "source_line": 1166,
+      "text": "| TDR-24D | Slot-volume identity | Derive candidate-pool scaling | closed (mechanism level) |",
+      "role": "NAVIGATION_LADDER"
+    },
+    {
+      "source_line": 1167,
+      "text": "| TDR-24A | Topological filtering | Derive multistar suppression | Immediate |",
+      "role": "NAVIGATION_LADDER"
+    },
+    {
+      "source_line": 1168,
+      "text": "| TDR-24B | Geometric compression | Derive component compression | Immediate |",
+      "role": "NAVIGATION_LADDER"
+    },
+    {
+      "source_line": 1169,
+      "text": "| TDR-T0 | Discrete triad definition | Classify clean/embedded/degenerate | TDR-24 closed |",
+      "role": "NAVIGATION_LADDER"
+    },
+    {
+      "source_line": 1170,
+      "text": "| TDR-T1 | Discrete chirality | Derive $\\theta_{\\rm disc}$ analog | TDR-T0 |",
+      "role": "NAVIGATION_LADDER"
+    },
+    {
+      "source_line": 1171,
+      "text": "| TDR-T2 | Birth-policy orientation | Compute $\\theta_{\\rm birth}^{\\rm TDR}$ | TDR-T1 |",
+      "role": "NAVIGATION_LADDER"
+    },
+    {
+      "source_line": 1172,
+      "text": "| TDR-T3 | Safe-wedge reachability *(historical continuous reference: the sector/wedge imports were withdrawn by TRIAD v1.6.1 CN-05; to be restated natively before use)* | Determine if safe orientation reachable | TDR-T2 |",
+      "role": "NAVIGATION_LADDER"
+    },
+    {
+      "source_line": 1173,
+      "text": "| TDR-T4 | Triad survival scaling | Large-N survival laws | TDR-T3 |",
+      "role": "NAVIGATION_LADDER"
+    }
+  ],
+  "requirements": [
+    {
+      "source_line": 1177,
+      "text": "**R0** `[ALG structure]` Continuous tensors and coefficients ($1/3$, $3/4$, $x_*$, $-32r^4$, Plücker constants) cannot be used in TDR-G unless reproduced by a native $\\mathbb{Z}_N$ derivation. *(v2.12.14: $x_*$ is a historical root of the continuous T-6 chain, and TRIAD v1.6.1 withdraws its safe-wedge reading (CN-05); it is listed here only as a historical example.)*",
+      "role": "REQUIREMENT"
+    },
+    {
+      "source_line": 1179,
+      "text": "**R1** `[DEF]` Native state space: $\\mathbb{Z}_N$, $k$, $\\mathcal{D}_k$, $E_{\\rm def}$, component map. Discrete closure: $\\Delta_{AB}+\\Delta_{BC}+\\Delta_{CA}\\equiv0\\pmod{N}$ already certified `[THM]`.",
+      "role": "REQUIREMENT"
+    },
+    {
+      "source_line": 1181,
+      "text": "**R2** `[OPEN]` Multistar vacuum prerequisite: TDR-24A → TDR-24B → TDR-24C must close before discrete triadic dynamics (TDR-24D and TDR-24F are closed at the mechanism level).",
+      "role": "REQUIREMENT"
+    },
+    {
+      "source_line": 1183,
+      "text": "**R3–R10** `[OPEN reserved]` Reserved for the future `RTG_DISCRETE_BIRTH_DSN` / TDR-T document. Do not cite as active OPEN Registry entries until TDR-T0 is opened.",
+      "role": "RESERVED_NOT_ACTIVE"
+    }
+  ],
+  "classes": [
+    {
+      "source_line": 1189,
+      "text": "| Fully defective $K_3$ | All three edges in $E_{\\rm def}$; **forbidden** under narrow band — null class only |",
+      "role": "CLASS_DEFINITION"
+    },
+    {
+      "source_line": 1190,
+      "text": "| Active path triad $P_3$ | Exactly two defect edges; current native interaction class |",
+      "role": "CLASS_DEFINITION"
+    },
+    {
+      "source_line": 1191,
+      "text": "| Clean path triad | $P_3$ not embedded in multistar component |",
+      "role": "CLASS_DEFINITION"
+    },
+    {
+      "source_line": 1192,
+      "text": "| Embedded path triad | $P_3$ inside multistar component |",
+      "role": "CLASS_DEFINITION"
+    },
+    {
+      "source_line": 1193,
+      "text": "| Star-supported triadic germ | $K_{1,3}$-like in $K_4$; birth precursor |",
+      "role": "CLASS_DEFINITION"
+    },
+    {
+      "source_line": 1194,
+      "text": "| Degenerate orientation class | Zero or ambiguous cyclic order |",
+      "role": "CLASS_DEFINITION"
+    },
+    {
+      "source_line": 1195,
+      "text": "| Multistar-shell triad | Triadic substructure inside bound multistar shell |",
+      "role": "CLASS_DEFINITION"
+    }
+  ],
+  "locals": [
+    {
+      "source_line": 32,
+      "label": "complete state",
+      "role": "PRIOR_REFERRAL",
+      "scope": "Only relative phases physical wording does not delete tokens; A-TDRG-02."
+    },
+    {
+      "source_line": 540,
+      "label": "TDRG-THM-RECURRENCE",
+      "role": "EXISTING_RID_SCOPE",
+      "scope": "Finite total self-map, terminating cap requires extension; A-TDRG-03."
+    },
+    {
+      "source_line": 569,
+      "label": "TDRG-DEF-ORIENT",
+      "role": "EXISTING_RID_SCOPE",
+      "scope": "Adopted balanced ties, no regrading historical v18 label-dependent evidence."
+    },
+    {
+      "source_line": 180,
+      "label": "TDR-24F",
+      "role": "EXISTING_LIFECYCLE",
+      "scope": "Mechanism resolved NUM, analytic constants OPEN."
+    },
+    {
+      "source_line": 277,
+      "label": "OPEN-POLICY-GEOMETRY",
+      "role": "LOCAL_DESIGN",
+      "scope": "10→4 refined new-run count; no launch."
+    },
+    {
+      "source_line": 279,
+      "label": "TDRG-RESPONSE-TENSOR",
+      "role": "FIREWALLED_BRANCH",
+      "scope": "Diagnostic branch, not adopted scientific dimension."
+    },
+    {
+      "source_line": 351,
+      "label": "birth-anchored classifier",
+      "role": "NUM_HEUR_SPLIT",
+      "scope": "TP2/TN198 on named cells; out-of-sample HEUR."
+    },
+    {
+      "source_line": 855,
+      "label": "TDRG-ALG-TOKEN-CENSUS-LAW",
+      "role": "EXISTING_RID_SCOPE",
+      "scope": "Signed alphabet/census with snapshot centers; not autonomous D spectrum."
+    },
+    {
+      "source_line": 863,
+      "label": "TDRG-ALG-PARENT-CHILD-PHASE",
+      "role": "PRIOR_REFERRAL",
+      "scope": "Token-persistence assumption and relevant ord(2x); A-TDRG-11, no adopted correction."
+    },
+    {
+      "source_line": 960,
+      "label": "post-edition data",
+      "role": "EVIDENCE_NOT_CITED",
+      "scope": "No claim evidence by presence in registry."
+    }
+  ],
+  "limits": [
+    "Overlapping locator populations, original 354 findings/725 identities unchanged. 22 printed FAIL markers are not 22 new scientific failures; retained historical and scoped negatives.",
+    "No exhaustive unnumbered statement or actual semantic coverage audit; existing D5 referrals remain. Historical v18 evidence not retroactively repinned to current balanced orientation.",
+    "No native replay, new simulation, independent review, canonical change, source repin, merge or adoption."
+  ]
+}

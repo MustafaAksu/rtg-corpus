@@ -1,0 +1,1775 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.6a",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN04",
+  "claim": "00120",
+  "parent": "9de1ebf529c3990f153861589770c7761d7f0bdb",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "NUMGEN": {
+      "tag": "numgen-v1.22",
+      "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+      "commit": "c5acda99de18598108e9b5e368ad15fa74f5488d",
+      "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+      "bytes": 282105,
+      "lines_LF": 2990,
+      "manifest_sha256": "36b31755c1bd73f1d5f69117c63b1556afacc18c2505e1b865b7a3adf512d40b",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "D2": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md",
+    "git_blob": "d37ccd3a01a387894818e16c70caeb107f9f550f"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_numgen_local_routing_20261207.json",
+    "git_blob": "88488e24e20be9c8605beb60b481b4049c517ff7"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_ofn_lifecycle_homes_20261208.json",
+    "git_blob": "94eeba034bffb38a5473f271ea03f92b26a9a3cd"
+  },
+  "scope": {
+    "selected_prior_identities": 19,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 112,
+    "cumulative_B9_dispositions": 131,
+    "remaining_prior_identity_rows": 594,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 19,
+    "existing_head_candidates": 18,
+    "split_contexts": 1,
+    "proposed_exclusions": 0,
+    "NUMGEN_remaining_lifecycle_rows": 24
+  },
+  "records": [
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-ALG-N1A-MIN",
+      "ranges": [
+        [
+          558,
+          610
+        ]
+      ],
+      "home": 487,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG; spectator clause conditional",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Isolated abstract oriented dyadic phase-step; reduced transition strict equivalence refines sign-counting equivalence properly. Inert disjoint spectator independence conditional on adopted axiom; opposite orientations distinct.",
+      "repair": "Keep strict versus counting quotient, gauge and oriented transition data; spectator condition not connected-boundary robustness. Do not equate abstract sign predicate with selected primitive T mechanism or close arbitrary connected history.",
+      "findings": [
+        "A-NUMGEN-09"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 558,
+        "decl_text": "**RID:** `NUMGEN-ALG-N1A-MIN`  ",
+        "statement_ranges": [
+          [
+            558,
+            610
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 487,
+        "id": "NUMGEN-ALG-N1A-MIN",
+        "old_text": "NUMGEN-ALG-N1A-MIN ALG | sc: isolated abstract oriented dyadic phase-step | strict test; counting-not-strict: e1:0.3→0.8, e3:1.1→1.6 ⇒ e1~_Pe3, e1≁_str e3; ~_str⊊~_P; inert spectator P_NG(N_e⊔C)=P_NG(N_e) (ALG·c on adopted spectator axiom); δ>0, δ′<0 ⇒ P_NG(e+)≠P_NG(e−) | ¬ connected-context robustness | @NUMGEN§6.2",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          487,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 485,
+          "text": "NUMGEN-OPEN-N1A0 OPEN→ALG (ACTIVE) | once G_adm is a groupoid, ~_str is an equivalence relation; ~_str intentionally fine | @NUMGEN§6.2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 486,
+          "text": "NUMGEN-OPEN-N1A1 OPEN (PARTIAL: closed for N-1A-MIN; general boundary-aware form → N-1A2) | ~_P equivalence; admissible P requires ~_str⇒~_P (converse not required); spectator policy P(N_e⊔C)=P(N_e) for inert C (admissibility condition, not theorem); orientation policy P_orient(E+)≠P_orient(E−); coarser orientation quotients must be declared | closure: G_adm + one P_NG, both equivalences, gauge/spectator/orientation on explicit RTG-compatible model | @NUMGEN§6.2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 488,
+          "text": "NUMGEN-OPEN-N1A2 ALG | sc: abstract three-node boundary-aware phase-step, F_S=x+1+β, x=0.4 | A2-1 β₁=β₂=0.5 (Δ_jk=0.1, F_S=1.9, P=+1) strictly boundary-compatible; A2-2 β₃=0.2 (Δ_jk=−0.2, F_S=1.6, P=+1; amplitude 1.5 vs 1.2) boundary context, same type; A2-3 β₄=−2.0 (Δ_jk=−2.4, F_S=−0.6, P=−1) causal/type-changing; β↦(Δ_ik,Δ_jk)=(β,β−x) fiber coordinate iso; minimality: non-injective q would force F_S(x,β_a)=F_S(x,β_b) | ¬ arbitrary RTG dynamics | FAIL: \"proper quotient by common shift\" minimality argument | @NUMGEN§6.2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-N1C-DYAD-RADIAL",
+      "ranges": [
+        [
+          886,
+          942
+        ],
+        [
+          1033,
+          1041
+        ],
+        [
+          1044,
+          1165
+        ]
+      ],
+      "home": 492,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG; local",
+      "action": "SPLIT_RESULT_FROM_MODULE",
+      "scope": "Local primitive-dyad radial memory, strict six-step block contraction on sufficiently small punctured sector; distinct powers, aligned exact T-invariant tube, deterministic free-monogenic history realization. Numerical canonical return witness not needed for local freeness.",
+      "repair": "Create distinct keyed result at L492 insertion/split anchor; do not identify NUMGEN-OPEN-N1C lifecycle with result. Retain separately the finite 3000-block witness, numerical q_* root/scan vs q_{3/4} and conditional exact-return identities; no global uniqueness or interval certification inferred. Preserve block-to-T freeness and puncture-avoidance referral; orbit noncollision is full-state argument, not scalar Q injectivity on every primitive step. General branching/nondeterministic/topology-changing quotient open. L1 separate result; N1/N1C lifecycle reconciliation reserved.",
+      "findings": [
+        "A-NUMGEN-07",
+        "A-NUMGEN-08",
+        "A-NUMGEN-09",
+        "A-NUMGEN-24"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 886,
+        "decl_text": "**RID:** `NUMGEN-N1C-DYAD-RADIAL`  ",
+        "statement_ranges": [
+          [
+            886,
+            942
+          ],
+          [
+            1033,
+            1041
+          ],
+          [
+            1044,
+            1165
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 492,
+        "id": "NUMGEN-N1C-DYAD-RADIAL",
+        "old_text": "NUMGEN-OPEN-N1C RES[ALG] (≡ head NUMGEN-N1C-DYAD-RADIAL, L5 NUMGEN.N-R2) | sc: local primitive-dyad tube; deterministic transformation monoid | obligations 1–6 (quotient, congruence, associativity/identity, no collapse E^m vs E^n, universal property, ≅(ℕ,+,0)) discharged on M_T; extensional ≅op on powers is a two-sided congruence when U and continuations are composition-closed; one state/observable witness separates powers; radial memory closes N-1C locally (L1 + six-phase tube) | general branching/nondeterministic/topology-changing quotient OPEN | @NUMGEN§6.2",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "SPLIT_CONTEXT_NOT_EXISTING_RESULT_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          492,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 339,
+          "text": "NUMGEN-RESULT-L1-PRIMITIVE-CONTRACTION RES[ALG] | sc: small punctured p=6 primitive sector, |η|<π | quartic exact composition: no quadratic F term; Δρ₄=−(25η⁴−48η³ρ+48η²ρ²−32ηρ³+15ρ⁴)/24, Δη₄=−(10η⁴−20η³ρ+36η²ρ²−20ηρ³+25ρ⁴)/24; ΔQ₄=−Q², ΔQ₅=Q(5η³−43η²ρ+4ηρ²−5ρ³)/24 (≡ DYAD P₅); Q(Fx)−Q=−Q²+ΔQ₅+O(‖·‖⁶); in (U,V): ΔQ₅=Q^{5/2}A(φ), A(φ)=−sinφ/3−13sin3φ/24−11√3cosφ/18+√3cos3φ/8, |A|≤C5=7/8+53√3/72≈2.149981844460424; ∃C,ε: |Q(Fx)−Q+Q²|≤CQ^{5/2} on 0<Q<ε; with C√ε<½, ε+Cε^{3/2}<1: 0<Q(Fx)<Q(x), sector forward invariant | existential C, ε (explicit version = DYAD-THM-PRIM-CTR, L5 NUMGEN.N-L1) | cert ng_l1_primitive_contraction_cert_v1.py | >RECOG *RECOG:no-period6, NUMGEN N-1, N-2-ORD, L-BACKBONE | @NUMGEN§6.2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 494,
+          "text": "FAIL (NUMGEN) | memoryless wrapped-S¹ recurrence (complete state x∈S¹, Markov x→R_d(x), observables factor through wrapped state): rational return loop L≅op 1_x ⇒ successor extensibility alone gives no free physical monoid (≡ RECOG pairwise-symmetry dependency <NUMGEN-OPEN-N1C) · local N-1 tube: dyadic η-winding is not the local counting memory (deck map trivial) | @NUMGEN§6.2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 496,
+          "text": "*NUMGEN:block-freeness RES[ALG] | F^r≇op F^s (r≠s; Q_true separates); T-vs-F lemma: on composition-closed T-invariant sector T^r=T^s ⇒ F^r=F^s | ¬ identifies sign-based N-1A predicate with one T | @NUMGEN§6.2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 497,
+          "text": "NUMGEN-OPEN-N1 RES[ALG] | sc: local tube U_T (also explicit DYAD U_T, L5 NUMGEN.N-SC1) | N-1A on tube (strict from G_adm after gauge reduction, counting = equality under P_T); N-1B (T(U_T)⊆U_T ⇒ no terminal vertex); orbit non-collapse T^rx≠T^sx ∀x, r≠s (T^dy=y ⇒ F^dy=y contradicts L1); T^r≠T^s; free-monogenic universal property ⇒ M_T≅(ℕ,+,0), T^k↔k (metalanguage); all e_x counting-equivalent, strictly equivalent only via G_adm iso | Track-A only; ¬ maximal tube, globality, growth robustness, NG-8, uniqueness of T as event decomposition, p=6 ontological | cert NG_N1_UNIFIED_T_ALIGNMENT_CERT_v1 | @NUMGEN§6.2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-RESULT-L1-PRIMITIVE-CONTRACTION",
+      "ranges": [
+        [
+          946,
+          1025
+        ],
+        [
+          967,
+          967
+        ]
+      ],
+      "home": 339,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Exact primitive quartic composition and homogeneous ΔQ4=−Q², ΔQ5=P5; uniform local bound ΔQ=−Q²+O(Q^(5/2)) and positive strict contraction after shrinking the punctured sector. Local |η|<π, primitive Q_true.",
+      "repair": "Retain all exact coefficients and NUMGEN existential C,epsilon; DYAD P5 polynomial identity not whole theorem/constant identity, explicit DYAD and RECOG domains separate. Old Q_NF=Q_true claim rejected; raw, positive-ray, angular mean and normalized radial law distinct. L1 is not an explicit or maximal tube. Keep N1 puncture avoidance separate; no fresh execution.",
+      "findings": [
+        "A-NUMGEN-06",
+        "A-NUMGEN-07",
+        "A-NUMGEN-08",
+        "A-NUMGEN-15"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 946,
+        "decl_text": "**RID:** `NUMGEN-RESULT-L1-PRIMITIVE-CONTRACTION`  ",
+        "statement_ranges": [
+          [
+            946,
+            1025
+          ],
+          [
+            967,
+            967
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 339,
+        "id": "NUMGEN-RESULT-L1-PRIMITIVE-CONTRACTION",
+        "old_text": "NUMGEN-RESULT-L1-PRIMITIVE-CONTRACTION RES[ALG] | sc: small punctured p=6 primitive sector, |η|<π | quartic exact composition: no quadratic F term; Δρ₄=−(25η⁴−48η³ρ+48η²ρ²−32ηρ³+15ρ⁴)/24, Δη₄=−(10η⁴−20η³ρ+36η²ρ²−20ηρ³+25ρ⁴)/24; ΔQ₄=−Q², ΔQ₅=Q(5η³−43η²ρ+4ηρ²−5ρ³)/24 (≡ DYAD P₅); Q(Fx)−Q=−Q²+ΔQ₅+O(‖·‖⁶); in (U,V): ΔQ₅=Q^{5/2}A(φ), A(φ)=−sinφ/3−13sin3φ/24−11√3cosφ/18+√3cos3φ/8, |A|≤C5=7/8+53√3/72≈2.149981844460424; ∃C,ε: |Q(Fx)−Q+Q²|≤CQ^{5/2} on 0<Q<ε; with C√ε<½, ε+Cε^{3/2}<1: 0<Q(Fx)<Q(x), sector forward invariant | existential C, ε (explicit version = DYAD-THM-PRIM-CTR, L5 NUMGEN.N-L1) | cert ng_l1_primitive_contraction_cert_v1.py | >RECOG *RECOG:no-period6, NUMGEN N-1, N-2-ORD, L-BACKBONE | @NUMGEN§6.2",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          339,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          646,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 646,
+          "domain": "D3.L2",
+          "text": "*RECOG:no-period6 ALG | 0<Q<ε: |χ₆|<1 ⇒ T⁶ has no fixed point ≠P₁ in punctured sector; Q=0 ⇒ D₆=0 | <NUMGEN-RESULT-L1-PRIMITIVE-CONTRACTION | @§1,§6.2",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 351,
+          "text": "NUMGEN-RESULT-N5AS1-L-BACKBONE RES[ALG] | sc: existential tube | from q_{m+1}=q_m−q_m²+O(q_m^{5/2}): ½≤1/q_{m+1}−1/q_m≤3 ⇒ q_m=Θ(1/m); 1/q_{m+1}−1/q_m=1+O(√q_m), 1/q_M=M+O(√M), q_M=1/M+O(M^{−3/2}); Σq_m=∞, Σq_m²<∞, Σq_m^{3/2}<∞, Σ_{m<M}q_m=log M+C_Q+o(1) | <L1 | ~≡ RECOG-THM-A1A-RECIPROCAL-AMPLITUDE on explicit U (reciprocal-increment bound 15/2 (an ingredient, not the complete backbone error constant); L5 NUMGEN.N-B) | >INF-1, LOGSLIP | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-N3A-DECK-TRIVIAL",
+      "ranges": [
+        [
+          1332,
+          1363
+        ]
+      ],
+      "home": 507,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Natural lift to R² commutes with deck translations. Further shrink the local six-phase tube inside |η̃|<π/2 with injective projection; finite forward orbits stay in one sheet, deck cocycle zero, ker ρ_wind=G_T.",
+      "repair": "Keep deck translation vs physical history and abstract isomorphism separate; not every bounded orbit and not no elliptic rotation. RRF cycle-invariant reference not second home or actual bridge.",
+      "findings": [
+        "A-NUMGEN-06",
+        "A-NUMGEN-10"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 1332,
+        "decl_text": "**RID:** `NUMGEN-N3A-DECK-TRIVIAL`",
+        "statement_ranges": [
+          [
+            1332,
+            1363
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 507,
+        "id": "NUMGEN-N3A-DECK-TRIVIAL",
+        "old_text": "NUMGEN-N3A-DECK-TRIVIAL RES[ALG] | sc: small one-chart tube | T̃ commutes with τ_k; lifted six-phase tube in |η̃|<π/2 with injective projection; finite orbits stay in one sheet ⇒ deck cocycle 0, ker ρ_wind=G_T | ¬ every bounded orbit; abstract G_T≅Deck≅ℤ not dynamically induced | @NUMGEN§6.4",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          117,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          507,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 117,
+          "domain": "D1.L1",
+          "text": "RRF-CYCLE-INV DEF | H_×(γ)=∏R_e∈ℂ* (needs unregistered multiplicative network; vertex gauge R_ij↦g_i⁻¹R_ijg_j; node-mediated ⇒ H_×=1) · H₂(γ)=∏σ_e∈ℤ₂ (pole-identification connection; not representable in node-mediated attachment) · k∈ℤ (lift history; k=0 in certified one-chart tube <NUMGEN-N3A-DECK-TRIVIAL); one-way obstructions H_×≠1 ⇒ no node presentation, H₂=−1 ⇒ node-mediated insufficient, additive Ca≠0 ⇒ no node potential (<NUMGEN-OPEN-REC-HOL-OPERATOR); no coupling among them claimed @RRF",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 117,
+          "text": "RRF-CYCLE-INV DEF | H_×(γ)=∏R_e∈ℂ* (needs unregistered multiplicative network; vertex gauge R_ij↦g_i⁻¹R_ijg_j; node-mediated ⇒ H_×=1) · H₂(γ)=∏σ_e∈ℤ₂ (pole-identification connection; not representable in node-mediated attachment) · k∈ℤ (lift history; k=0 in certified one-chart tube <NUMGEN-N3A-DECK-TRIVIAL); one-way obstructions H_×≠1 ⇒ no node presentation, H₂=−1 ⇒ node-mediated insufficient, additive Ca≠0 ⇒ no node potential (<NUMGEN-OPEN-REC-HOL-OPERATOR); no coupling among them claimed @RRF",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-N3B-CHAR-ISO",
+      "ranges": [
+        [
+          1369,
+          1392
+        ]
+      ],
+      "home": 508,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM abstract representation",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Abstract Track-A group G_T from N2, unique homomorphism g↦χ1, ρ_char(g^k)=χ_k, bijective by circle-character theorem.",
+      "repair": "Retain abstract scope, N2 dependency and distinguished generator. No physical T-update harmonic translation or Koopman identification.",
+      "findings": [
+        "A-NUMGEN-10"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 1369,
+        "decl_text": "**RID:** `NUMGEN-N3B-CHAR-ISO`",
+        "statement_ranges": [
+          [
+            1369,
+            1392
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 508,
+        "id": "NUMGEN-N3B-CHAR-ISO",
+        "old_text": "NUMGEN-N3B-CHAR-ISO THM | sc: abstract | ρ_char(g^k)=χ_k unique homomorphism, bijective ⇒ G_T≅Ŝ¹ (uses Ŝ¹≅ℤ) | ¬ one T update increments a harmonic label; ¬ Koopman action | @NUMGEN§6.4",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          508,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-N3C-PULLBACK",
+      "ranges": [
+        [
+          1398,
+          1429
+        ]
+      ],
+      "home": 509,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG; structural",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Exact primitive pullback T*χ_m=e^{im(e^ρ−1)}∑_n J_n(−m)χ_(m+n); nonzero m gives nontrivial ρ dependence on open dyadic domain and sector mixing, not fixed index translation.",
+      "repair": "Keep structural result separate from detailed decomposition OPEN and vector-map charge/projector algebra; no coefficient transfer to discrete dynamics, no implicit bridge.",
+      "findings": [
+        "A-NUMGEN-10"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 1398,
+        "decl_text": "**RID:** `NUMGEN-N3C-PULLBACK`",
+        "statement_ranges": [
+          [
+            1398,
+            1429
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 509,
+        "id": "NUMGEN-N3C-PULLBACK",
+        "old_text": "NUMGEN-N3C-PULLBACK RES[ALG] | T^*χ_m=e^{im(e^ρ−1)}e^{−im sinη}χ_m=e^{im(e^ρ−1)}Σ_nJ_n(−m)χ_{m+n}; m≠0 not χ_{m+c} for fixed c ⇒ primitive T mixes character sectors | detailed decomposition OPEN | @NUMGEN§6.4",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          509,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-N3D-FINITE-CHAR",
+      "ranges": [
+        [
+          1435,
+          1467
+        ]
+      ],
+      "home": 510,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM pure representation theory",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "For N≥1, restriction to C_N surjective with kernel χ_(qN); G_T/NG_T≅dual(C_N)≅Z_N; TDRG application uses its already specified even N.",
+      "repair": "Keep pure representation and discrete dynamical realization OPEN; cross-reference L1353 not another home. No continuous map/normal form, thresholds or Track A/B/C identity transferred.",
+      "findings": [
+        "A-NUMGEN-10"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 1435,
+        "decl_text": "**RID:** `NUMGEN-N3D-FINITE-CHAR`",
+        "statement_ranges": [
+          [
+            1435,
+            1467
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 510,
+        "id": "NUMGEN-N3D-FINITE-CHAR",
+        "old_text": "NUMGEN-N3D-FINITE-CHAR THM | sc: pure representation theory | res_N surjective, kernel {χ_{qN}}; ρ_N(g^k)=ψ_{[k]_N}, ker ρ_N=NG_T, G_T/NG_T≅Ĉ_N≅ℤ_N; for TDR-G N = even phase size | ¬ dynamics/coefficient/observable transfer; ¬ continuum limit; ¬ Track A=B=C | @NUMGEN§6.4",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          510,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1353,
+          "D5.L2",
+          "CROSS_REFERENCE_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1353,
+          "domain": "D5.L2",
+          "text": "→ NUMGEN-N3D-FINITE-CHAR (cross-domain reference, not a node; the node is in D2) | D5 use: res_N:Ĝ→Ĉ_N, G_T/NG_T≅ℤ_N, N may be TDR-G's even phase size; pure representation theory | ¬ dynamics/coefficient/observable transfer, ¬ continuum limit (SG-NG-3/4) | <NUMGEN-N3D-FINITE-CHAR (D2) | @NUMGEN§6.4",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "CROSS_REFERENCE_CANDIDATE"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1353,
+          "text": "→ NUMGEN-N3D-FINITE-CHAR (cross-domain reference, not a node; the node is in D2) | D5 use: res_N:Ĝ→Ĉ_N, G_T/NG_T≅ℤ_N, N may be TDR-G's even phase size; pure representation theory | ¬ dynamics/coefficient/observable transfer, ¬ continuum limit (SG-NG-3/4) | <NUMGEN-N3D-FINITE-CHAR (D2) | @NUMGEN§6.4",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE",
+      "ranges": [
+        [
+          1473,
+          1509
+        ]
+      ],
+      "home": 321,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_ADD_EXACT_ORDER",
+      "scope": "Formal complex vector-map monomials with ord(λ)=p; output-vector charge a−b−1, exact projectors; first nonlinear homogeneous degree d of f=R+h_d+O(d+1) gives [f^p−id]_d=p R⁻¹Π0 h_d. p=6 quadratic support empty.",
+      "repair": "Explicit exact-order hypothesis, vector-map charge and lowest nonlinear degree; λ^p=1 alone insufficient. Retain DYAD cubic-parabolic consequence as shared identity of the specific quadratic cancellation only, not whole-result equivalence. GEN v2.10 independent G2=0 route at L=diag(A,A,A), dated NUMGEN v1.21 import; not recovery of GEN-ART-G2-CHRONO or universal missing-slot theorem.",
+      "findings": [
+        "A-NUMGEN-10",
+        "A-NUMGEN-23"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 1501,
+        "decl_text": "`[RESULT][from: ALG]` [RID: NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE] **First-nonlinear cyclic-average theorem.** If `f=R+h_d+O(d+1)` with `h_d` the lowest nonlinear homogeneous degree, then",
+        "statement_ranges": [
+          [
+            1473,
+            1509
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 321,
+        "id": "NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE",
+        "old_text": "NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE RES[ALG] | f=R+h_d+O(d+1), h_d lowest nonlinear degree ⇒ [f^p−id]_d=pR⁻¹Π₀h_d: non-resonant first-degree slots vanish kinematically | >GEN §6.4 independent route to G₂=0 (GEN v2.10 [ALG] application for L=diag(A,A,A); Programme IF38) | @NUMGEN§6.4",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          47,
+          "L0_INDEX",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          184,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          320,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          321,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          587,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1038,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 47,
+          "domain": "L0_INDEX",
+          "text": "H5 D-LINK high — explicit-domain phase existence is owner science: RECOG-THM-A1A-PHASE-EXISTENCE-U proves C_D^ext on U without R9 or INF-1, and RECOG v0.3.24 adds on the same U the slip-schedule theorem RECOG-THM-A1B-SLIP-SCHEDULE-U (events = lift crossings; gaps {6,7}; digamma schedule) and the infinite-record readout RECOG-RESULT-A1C-RECORD-PHASE-READOUT (D3; NUMGEN informed, no custody change); RECOG v0.3.25 adds the known-a sharpened schedule RECOG-THM-A1C-SHARPENED-SCHEDULE, a record-only outer enclosure of (a, L, a−b, Θ₀) by an interval contractor (RECOG-ALG-A1C-JOINT-CONTRACTOR; windows, not identification, no uniqueness) and the record-fiber result (fibers on one C¹ level curve of Ψ_∞; A1c-Q1′ stays OPEN), plus the sharpened R9 rows (259.2, 1/400), (81.49, 1/1600); since v0.3.27 the known-a chain (sharpened schedule, start offset, decoder blocks, log-free envelope) rests on imported Dyadic theorem rows — DYAD-THM-LPHASE-ROWA-BRIDGE (c′_Q=0.36916, with the owner rerun of the eight A1c certificates) and DYAD-THM-OPEN3-SPIRAL-REM — and on RECOG-ALG-A1C-JET-REMAINDER-BOUNDS (c_J, c₇ bounded from DYAD-ALG-NF6 and DYAD-THM-NF-REM alone), with no [assuming:] on Dyadic proof constants; the C₇ rows import DYAD-THM-NF-REM-C7-SHARP; grades unchanged. RECOG v0.3.26 corrects the v0.3.25 asymptotic-order sentences about the closed-form majorants ([COR]; two Appendix B retractions — they hold for the corrected forms Lg_corr with the M-dependent bracket; every inequality, E'≤0.31, grade, RID and OPEN status unchanged) and adds the chart reciprocal drift RECOG-ALG-A1C-RECIPROCAL-DRIFT (adopted Dyadic rows only; log-free K_ε) and the log-free envelope RECOG-ALG-A1C-LOGFREE-ENVELOPE (E^(5)≤C(a,r)/(a+M) term by term). NUMGEN v1.21 §9.1 records the RECOG v0.3.24 A1a/A1b comparisons (RECOG-THM-A1A-RECIPROCAL-AMPLITUDE, RECOG-THM-A1A-LIFT-ALIGNMENT, RECOG-THM-A1A-PHASE-EXISTENCE-U with RECOG-RESULT-A1A-CD-AGREEMENT, RECOG-THM-A1B-SLIP-SCHEDULE-U) statement by statement as consumer-side confirmations in its acceptance matrix — independent agreement, nothing imported, custody of GAP-LOCK 1–3 and INF-1 unchanged; for GAP-LOCK 3 the agreement covers the ratio limit and the digamma schedule is not adopted; the matrix carries no consumer acceptance of the v0.3.25/v0.3.26 additions (sharpened R9 rows, decoder and fiber results, DRIFT, ENV) (15/2 typed as the per-block increment, not an L-BACKBONE constant — NUMGEN.N-B) and imports the explicit L-PHASE constant from DYAD-THM-LPHASE-ROWA-REMAINDER at §6.6 while its own L-PHASE keeps the existential tube (NUMGEN.N-A). C_D^ext is a candidate comparison source for φ*, not its owner or an established identification (NUMGEN.N-D, RECOG.R-L1b). GEN chrono-protection G₂=0 has an independent [ALG] route in GEN v2.10 §6.4 through NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE (a new proof, not a recovery of GEN-ART-G2-CHRONO, which stays [custody-A]) and a second route through RECOG-ALG-LEADING-RETURN-EQUIVARIANCE, noted only (RECOG.R-L2); explicit GAP-LOCK inequality is NUMGEN.N-E. These remaining cross-owner identifications are ~ and require their own scope checks.",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "INDEX_MENTION_NOT_HOME"
+        },
+        {
+          "line": 184,
+          "domain": "D1.L2",
+          "text": "*PROG:IF-register | IF01 METH→PROG normative · IF02 OFN→DYAD constraint (commitments, not derivation of T; DYAD pin v0.12, programme context) · IF03 OFN→TDRG constraint and declared import (RTG-OFN-ALG-STAR-TOKEN-SHIFT for SG-14; claim pin v0.10, v0.6/v0.7 historical) · IF04 DYAD→TRIAD (fracture state, local return, frame; v6.4.23 claim by claim) · IF05 DYAD→GEN (v6.4.13 historical proof pins; v6.4.22 §6.3c (C2); v6.4.23 DYAD-ALG-NU5-P5) · IF06 GEN→TRIAD (tetrahedral seed, metric conventions; v2.9 claim by claim, radial polynomial held at v2.8.7) · IF07 TRIAD→GEN (T-6 scoped exports; v1.7 claim by claim) · IF08 GEN→UVM (secular frame, norms, cascade test; GEN keeps verdict custody; v2.8.5) · IF09 UVM→GEN requested UV blocks (open; no cascade implied) · IF10 DYAD→UVM · IF11 TRIAD→UVM (chirality, seed comparison; OPEN M's own pin v1.6) · IF12 DYAD→NUMGEN continuous (v6.4.18; v6.4.22 for the L-PHASE row-A remainder) · IF13 TDRG→NUMGEN DISC · IF14 NUMGEN→RECOG by RID at v1.21 (N5AS1 DEFECT/INF1, L1, N1C, GAP-LOCK Lemma 3 by NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO; v1.15 producer pins retained where load-bearing) · IF15 GEN→RECOG (B, J_Q, pairings, phase memory) · IF16 DYAD→RECOG (map, return coefficients, normal form, chart laws, row-A bridge and C₇ rows; v6.4.23 by RID and section) · IF17 RECOG↔DYAD mutual citation (bridge-lemma statement RID Dyadic's, general-p proof RECOG's; retired as transfer-proposal; settled) · IF18 DYAD→DZT · IF19 DZT→DYAD feedback-proposal (open) · IF20 DYAD→AZ-A reference-only · IF21 TDRG→AZ-B/C · IF22 LEGACY→PREL historical · IF23 PREL→UVM historical-hypothesis (harmonic/log-frustration, ladder priors) · IF24 NUMGEN→OFN reference-only feedback (OFN §11.3: RF-O08-09, -10, RF-O09-04) · IF25 TDRG→GEN blocked-cross-branch (consumer pin v2.12.14; blocked until a named P1 bridge) · IF26 RECOG→DYAD (R9 memory as `[assuming:]` of OPEN 3/21; reciprocal amplitude; v0.3.22 claim-level) · IF27 NUMGEN records RECOG as consumer and RECOG's explicit-domain A1a/A1b theorems as independent agreement, not inputs (v0.3.24) · IF28 RECOG→OFN claim-level IMP-O08-17–19, IMP-O09-01–03 (further RECOG feedback reference-only) · IF29 RRF→DYAD/TRIAD/RECOG/OFN standard reference (all v0.8.4) · IF30 owners→RRF verbatim import with RID · IF31 OFN↔RRF class-C contract (OFN N-O10-3 / RRF §6.2a; RRF pins OFN v0.10, OFN pins RRF v0.8.4) · IF32 DYAD/GEN/TDRG→OFN claim-level imports (IMP-O08-01–16, -20; IMP-O10-01–07), TRIAD/UVM→OFN reference-only · IF33 RER, IF34 FMS, IF35 ER2B noncanonical records (RER RECOG pin v0.3.20 frozen) · IF36 owners→ATLAS derived map · IF37 GEN→NUMGEN (GEN-ART-SATURATION, NG-10 only; v2.9) · IF38 NUMGEN→GEN (NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE route row; v1.21); consumer pins per row @PROG§7.2",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 320,
+          "domain": "D2.L2",
+          "text": "DYAD-ALG-CUBIC-PARABOLIC ALG | F=T⁶ tangent to id, no quadratic return, μ≠0: cubic parabolic germ (raw quartic part nonzero) | ≡ NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE consequence [T⁶−id]₂=0 | >NUMGEN relay | @DYAD§6.3",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 587,
+          "domain": "D2.L5",
+          "text": "NUMGEN.N-R1 D-RID | registered in v1.21: NUMGEN-RESULT-N5AS1-GAPLOCK-ALPHABET, -GAPLOCK-COUNT, -GAPLOCK-SLIP-RATIO, NUMGEN-RESULT-N5AS1-INF2, NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE (RECOG can cite GAP-LOCK 3 by RID). Still no RID (owner tier 2, next edition): N-3C+ projector/support/reachable-charge/OPEN-9 boundary/Bessel; gates 1/3/4, section identity; N5-C1–C6, N5-PHYS-1, C7A, C7B-T1..T4, DISC-1/2, ten-label bound, C7C-0, M-1A, M-1B, M2-1, C7C-M FAILs, Census-1 (module RIDs only); P3 injectivity; ORD-1..4, T4; explicit-domain corollaries; q* witness; NG-7A abelian extension.",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1038,
+          "domain": "D4a.L2",
+          "text": "*GEN:chrono-protection THM | L=diag(A,A,A): G₂(Z)=Σ_{j=0}^5L^{5−j}F₂(L^jZ)=0; ΔQ_u=O(‖Z‖⁴), u∈{s,c,d}; G₃ survives parity filter (ALG; magnitude needs hexagonal-orbit evaluation) | art GEN-ART-G2-CHRONO [custody-A] | independent route (GEN v2.10 §6.4, ALG): application of NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE — first nonlinear degree quadratic, degree-2 vector charges a−b−1∈{1,−1,−3}≢0 mod 6 ⇒ resonant projection of F₂ vanishes ⇒ G₂=0, for every quadratic F₂:ℝ⁶→ℝ⁶, cross-component terms included; exact check [indep-INB] gate G1; a new proof, not a recovery of the original source; RECOG-ALG-LEADING-RETURN-EQUIVARIANCE a second route, noted only (RECOG.R-L2) | >TRIAD (T-6u premise G₂=0), GEN-ALG-P4-DRIFT-IDENTITY | @§6.4",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 320,
+          "text": "DYAD-ALG-CUBIC-PARABOLIC ALG | F=T⁶ tangent to id, no quadratic return, μ≠0: cubic parabolic germ (raw quartic part nonzero) | ≡ NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE consequence [T⁶−id]₂=0 | >NUMGEN relay | @DYAD§6.3",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT",
+      "ranges": [
+        [
+          2150,
+          2154
+        ]
+      ],
+      "home": 283,
+      "layer": "D2.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_TYPE_COMPARISONS",
+      "scope": "Primitive W=ρ+ωη_wrap, Θ=arg W, Q_true=|W|² on declared punctured tube; fix real initial representative and use principal increments Arg(W(Ty)/W(y)). Increments independent of representative; L-MONO yields monotone lift.",
+      "repair": "Keep one NUMGEN definition; type DYAD/RECOG comparison as compatible frame/branch/clock/start on declared domains only, not global equality of tubes or physical phase. Preserve no B-event anchor in defect convention.",
+      "findings": [
+        "A-NUMGEN-06",
+        "A-NUMGEN-15",
+        "A-NUMGEN-23"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2150,
+        "decl_text": "`[DEF]` [RID: NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT] `[v1.20.8]` **Primitive angular lift.** For a start `x` on the declared punctured tube, write `W_n = W(T^n x)` with `W = rho + omega eta_wrap` (so `Theta = arg W`, `Q_true = |W|^2`). Fix a real representative `phi_hat_0` of `arg W_0` and set",
+        "statement_ranges": [
+          [
+            2150,
+            2154
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L1",
+        "line": 283,
+        "id": "NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT",
+        "old_text": "NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT DEF | φ̂_{n+1}=φ̂_n+δ_T(T^nx), δ_T(y)=Arg(W(Ty)/W(y)) principal; increments representative-free | ≡ DYAD interface lift ≡ RECOG A1a lift",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          283,
+          "D2.L1",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          606,
+          "D3.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          718,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 606,
+          "domain": "D3.L1",
+          "text": "imports (edges only): T, DT, det DT=1+(e^ρ−1)cosη, P₁, P₂ <DYAD-DEF-PRIMITIVE-MAP; C₀ <DYAD-DEF-CRITICAL-CURVE; Q_c=(arcsin ln2)² <DYAD-ALG-QC-CRITICAL-AMPLITUDE; ISP <DYAD-ALG-ISP-MAPS (DYAD v6.4.22 §7 import counterparts; statement-level audit, not certificate replay) · A=DT(P₁), B, Q=rᵀBr=ρ²−ρη+η², J_Q, I_ab, ω_ab, 𝒪₀=0 <GEN-DEF-PRIMITIVE-METRIC, GEN-THM-PRIMITIVE-METRIC-INVARIANCE · W=ρ+ωη, ω=½(−1+i√3) ≡ DYAD/GEN 𝓛 · U={0<Q₀≤1/625}, U_T=⋃_{j<6}T^j(U) <DYAD-THM-PRIM-CTR · h, h₂, six-step jet J, F̂=h⁻¹F_Wh, q=|z|², Q_prim=|h(z)|² (q≠Q_prim) <DYAD-ALG-NF6 · μ≡μ₆=c₂₁=−½−i2√3/3, τ=2√3/3, λ_DSI=e^{π√3}, R*=e^{π/τ} <DYAD-THM-C21 · a₃₂=c₃₂^NF=−97/432+197i√3/324, a₀₅=c₀₅^NF=−49/8640−307i√3/25920=6λ̄ν₅^(1,6) <DYAD-ALG-NF6 · Δ₀,Δ₁,Δ₂,D_Θ,Ψ_W,Θ_W,M_W,𝒫₂,P_W2 <DYAD-ALG-OPEN3-PHASE-OFFSET · K_p family, Z-frame <DYAD p-resonance family · NG objects (RECOG pins NUMGEN v1.20.8; governing counterpart v1.21, whose GAP-LOCK/INF-2 RIDs RECOG may cite at its next edition; valid v1.15 producer pins retained where stated; GAP-LOCK v2): B-event predicate η_wrap(x)<0≤η_wrap(Tx), ρ>0 both sides, n_j index of Tx; o_j=φ̂_{n_j}−2π⌊φ̂_{n_j}/2π⌋; Δ_j=2π−Λ₆(x_j); G_n=(π/3)n−(φ̂_n−φ̂₀); n_j=n₀+6j+s_j; slips M_k,r_k with n_{j_k}=6M_k+r_k; lift φ̂_n=θ_n+2πc_n (c_n=B-event count) <NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT, NUMGEN GAP-LOCK",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 718,
+          "domain": "D3.L2",
+          "text": "RECOG-DEF-A1A-PHASE-INTERFACE DEF | x₀∈U, x_m=T^{6m}x₀: (i) D_M^U (NUMGEN formula on U; = D_M on U∩U_NUMGEN; extends a definition, not a NUMGEN theorem); (ii) Θ_W(m) from principal block increments Arg(W_{m+1}/W_m) with lift tie Θ_W(0)=Θ_z(0)+D_Θ(z₀); (iii) z_m=h⁻¹(W_m); Ψ_W=Θ_W−τlog Q, M_W=Ψ_{W,∞}−Ψ_W(0); RECOG owns the typed join, not the objects | <NUMGEN-DEF-N5AS1-DEFECT, NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT [NUMGEN v1.20.8 §6.6] | @§6.13b",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 285,
+          "text": "NUMGEN-DEF-N5AS1-DEFECT DEF | D_M=2πM−(φ̂_{6M}−φ̂₀), block counter from start, no B anchor | ≡ RECOG D_M^U on U∩U_NUMGEN",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 383,
+          "text": "NUMGEN-RESULT-N5AS1-L-MONO RES[ALG] | sc: small punctured tube | W(Tx)=e^{iπ/3}W+O(|W|²) ⇒ δ_T=π/3+O(Q^{1/2}) (preferred statement); after shrinking π/6<δ_T<π/2 (six-step total in (π,3π), window width exactly 2π, zero margin) ⇒ φ̂ strictly increasing; positive lap crossing of Θ=0 forces η⁻<0≤η⁺ and ρ⁻,ρ⁺>0 ⇒ lap crossings = canonical B predicate | NUM: |δ_T−π/3|/√Q=0.3979, 0.3948, 0.3934, 0.3927 over 64-fold Q range, /Q diverges 22.8→180.2 | ~≡ RECOG-THM-A1A-LIFT-ALIGNMENT (π/6<δ_T<π/2 on explicit U_T), DYAD row-A (B) | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-RESULT-N5AS1-L-BACKBONE",
+      "ranges": [
+        [
+          2156,
+          2177
+        ]
+      ],
+      "home": 351,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Block-sampled primitive q_m=Q_true(T^(6m)x) from same start, not normalized q=|z|². L1 recurrence yields reciprocal increment bounds, q_m=1/m+O(m^(−3/2)), sum q=log M+C_Q+o(1), square and 3/2-power summability.",
+      "repair": "Keep existential U_NG, constants and sufficient shrinking; RECOG explicit per-increment error type 1 is comparison-only, not imported L-BACKBONE constant or whole theorem equality. No unproved tube inclusion, time calibration or R9 dependency.",
+      "findings": [
+        "A-NUMGEN-06",
+        "A-NUMGEN-15"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2158,
+        "decl_text": "`[RESULT] [from: ALG]` [RID: NUMGEN-RESULT-N5AS1-L-BACKBONE] **L-BACKBONE CLOSED from L1.** From",
+        "statement_ranges": [
+          [
+            2156,
+            2177
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 351,
+        "id": "NUMGEN-RESULT-N5AS1-L-BACKBONE",
+        "old_text": "NUMGEN-RESULT-N5AS1-L-BACKBONE RES[ALG] | sc: existential tube | from q_{m+1}=q_m−q_m²+O(q_m^{5/2}): ½≤1/q_{m+1}−1/q_m≤3 ⇒ q_m=Θ(1/m); 1/q_{m+1}−1/q_m=1+O(√q_m), 1/q_M=M+O(√M), q_M=1/M+O(M^{−3/2}); Σq_m=∞, Σq_m²<∞, Σq_m^{3/2}<∞, Σ_{m<M}q_m=log M+C_Q+o(1) | <L1 | ~≡ RECOG-THM-A1A-RECIPROCAL-AMPLITUDE on explicit U (reciprocal-increment bound 15/2 (an ingredient, not the complete backbone error constant); L5 NUMGEN.N-B) | >INF-1, LOGSLIP | @NUMGEN§6.6",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          153,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          209,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          223,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          351,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          720,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 153,
+          "domain": "D1.L2",
+          "text": "links (edges only): <RECOG-ALG-SHEAR-COCYCLE-CLASSIFICATION (g(rs)=g(r)+r^kg(s), g′(1)=1 ⇒ g_k=(r^k−1)/k, log r at k=0) · <RECOG-ALG-SHEAR-WEIGHT-IDENTIFICATION (μ₆(k)=−k²/2−i(√3/3)(1+k²) = primitive μ iff |k|=1; inverse identification) · <RECOG-ALG-SELECTION-SIN (swap-odd radial + covariance + 2π-periodicity + endpoint stationarity + lowest harmonic ⇒ a₁ sinη; a₁=−1 and shear not selected) · <RECOG-ALG-SWAP-SPLIT (≡ RRF-DYAD-LIFT guard) · <RECOG-ALG-SHEAR-ORIENTATION-CONJUGACY (S∘T_k∘S=T_{−k} ∀k∈ℝ; ⇏ S T₁=T₁ S; family conjugacy, not S_h, not 𝒪_e; also RRF §4.2a) · <RECOG-THM-TWIN-RADIAL-ACCESS (RRF §4.2: T_s=(ρ−sinη, η+sinhρ−sinη): every 0<Q<7/200 reaches |ρ|≥arccosh 2; no exclusion of odd healing (tanh counterexample); Re μ₆=3b−4a² for g=ρ+aρ²+bρ³) · <GEN-THM-LIN-ORDER6 (λ=e^{±iπ/3}, A³=−I, A⁶=I; linear only, ≠ T⁶=id) · <DYAD-THM-PRIM-CTR (0<Q−3/2Q²≤Q(T⁶x)≤Q−½Q²<Q on 0<Q≤1/400; tube U_T=⋃_{j≤5}T^j{0<Q≤1/625}; Q_m≤Q₀/(1+½Q₀m); ¬ exact clock; ≠ q=|z|²; >OPEN-OFN-7; OFN pins dyad-v6.4.22 §6.14, IMP-O08-20) · <NUMGEN-RESULT-N5AS1-L-BACKBONE (RES[from ALG]; q_M=1/M+O(M^{−3/2}), Σ_{m<M}q_m=log M+C_Q+o(1); owner types q_m:=Q_true(T^{6m}x), the block-sampled primitive; REQ-O09-03 fulfilled; no domain inclusion inferred) · <RECOG-THM-R9-MEMORY (C_z track, fixed DYAD-ALG-NF6 chart: rows |z|≤1/20 (0<q₀≤1/400, C₂=517, window q₀<|G|/517) and |z|≤1/40 (q₀≤1/1600, C₂=163, q₀<|G|/163), G=−(43+5611i√3)/1270080; rows not mixable; C_z ≠ C_W^(h) at cubic order; Q_prim=|h(z)|² ≠ q=|z|²)",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 209,
+          "domain": "D1.L3",
+          "text": "RTG-OFN-OPEN-TIME-INDEX (7) | relational order + duration without external clock <DYAD-THM-PRIM-CTR (IMP-O08-20), NUMGEN history/order/slip, NUMGEN-RESULT-N5AS1-L-BACKBONE, RECOG event rule",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "SHARED_FRONTIER_MENTION"
+        },
+        {
+          "line": 223,
+          "domain": "D1.L3",
+          "text": "admin queue (OFN, v0.11 §12.3–§12.4) | XFER-O08-01 Finding A: statement accepted by TDR-G, custody deferred to TDR-G v2.13 as this OFN queue records it (TDR-G §7: open, a separate decision of both owners), RID stays OFN's · CUST-O09-01 answered, REQ-O09-04 fulfilled (DYAD-DEF-PRIMITIVE-MAP, Genesis alias) · REQ-O09-02 fulfilled (records/recog/RECOG_v0_3_20_FREEZE_DECISION_PROVENANCE.md, 5c00f66d…9b55, with its evidence qualification) · REQ-O09-03 fulfilled (NUMGEN-RESULT-N5AS1-L-BACKBONE) · REQ-O09-05 endpoint component fulfilled (TDRG-DEF-ORIENT, SG-14 on the canonical branch, largest_center exception), custody component deferred, six-constraint list not recovered (OPEN-OFN-2) · REQ-O09-06 primary FMS closeout record (open) · REQ-O08-01 OPA definition/proof task (open) · IMP-O08-01 zero-origin cited by Genesis section (no Genesis RID) · custody: v0.10 release record and builders placed unchanged under upload/ofn-records/ (20/20 hash-checked); transported_chiral_pq.py, the FMS ψ scripts, ER-2B v0.3.1 and the v0.9 records missing",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "SHARED_FRONTIER_MENTION"
+        },
+        {
+          "line": 720,
+          "domain": "D3.L2",
+          "text": "RECOG-THM-A1A-RECIPROCAL-AMPLITUDE THM | sc: x₀∈U | |Q_{m+1}⁻¹−Q_m⁻¹−1|<(15/2)√Q_m ⇒ Q_M⁻¹=Q₀⁻¹+M+O(√M), MQ_M→1 | <DYAD-THM-PRIM-CTR | ~ explicit-domain form of NUMGEN-RESULT-N5AS1-L-BACKBONE (increment bound 15/2 is one input to a consumer backbone estimate; NUMGEN.N-B) | written proof only (RECOG.R-D1) | 15/2 is the reciprocal-increment bound, not a complete L-BACKBONE error constant; estimates are orbitwise unless additional uniform bounds are supplied | @§6.13b",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 339,
+          "text": "NUMGEN-RESULT-L1-PRIMITIVE-CONTRACTION RES[ALG] | sc: small punctured p=6 primitive sector, |η|<π | quartic exact composition: no quadratic F term; Δρ₄=−(25η⁴−48η³ρ+48η²ρ²−32ηρ³+15ρ⁴)/24, Δη₄=−(10η⁴−20η³ρ+36η²ρ²−20ηρ³+25ρ⁴)/24; ΔQ₄=−Q², ΔQ₅=Q(5η³−43η²ρ+4ηρ²−5ρ³)/24 (≡ DYAD P₅); Q(Fx)−Q=−Q²+ΔQ₅+O(‖·‖⁶); in (U,V): ΔQ₅=Q^{5/2}A(φ), A(φ)=−sinφ/3−13sin3φ/24−11√3cosφ/18+√3cos3φ/8, |A|≤C5=7/8+53√3/72≈2.149981844460424; ∃C,ε: |Q(Fx)−Q+Q²|≤CQ^{5/2} on 0<Q<ε; with C√ε<½, ε+Cε^{3/2}<1: 0<Q(Fx)<Q(x), sector forward invariant | existential C, ε (explicit version = DYAD-THM-PRIM-CTR, L5 NUMGEN.N-L1) | cert ng_l1_primitive_contraction_cert_v1.py | >RECOG *RECOG:no-period6, NUMGEN N-1, N-2-ORD, L-BACKBONE | @NUMGEN§6.2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 383,
+          "text": "NUMGEN-RESULT-N5AS1-L-MONO RES[ALG] | sc: small punctured tube | W(Tx)=e^{iπ/3}W+O(|W|²) ⇒ δ_T=π/3+O(Q^{1/2}) (preferred statement); after shrinking π/6<δ_T<π/2 (six-step total in (π,3π), window width exactly 2π, zero margin) ⇒ φ̂ strictly increasing; positive lap crossing of Θ=0 forces η⁻<0≤η⁺ and ρ⁻,ρ⁺>0 ⇒ lap crossings = canonical B predicate | NUM: |δ_T−π/3|/√Q=0.3979, 0.3948, 0.3934, 0.3927 over 64-fold Q range, /Q diverges 22.8→180.2 | ~≡ RECOG-THM-A1A-LIFT-ALIGNMENT (π/6<δ_T<π/2 on explicit U_T), DYAD row-A (B) | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-RESULT-N5AS1-L-MONO",
+      "ranges": [
+        [
+          2179,
+          2193
+        ]
+      ],
+      "home": 383,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Exact primitive one-step W'=λW+O(|W|²), principal δ_T=π/3+O(√Q), strictly π/6<δ_T<π/2 after shrinking. Increasing lift and full canonical B crossing predicate coincide on stated tube.",
+      "repair": "Prefer asymptotic estimate; six-step (π,3π) interval width exactly 2π has zero margin. Retain source-reported sample data distinct from proof. RECOG explicit and DYAD row-A branch bound are typed counterparts, not radius promotion. Preserve primitive side/coorientation and sign conditions; no larger-domain conclusion.",
+      "findings": [
+        "A-NUMGEN-06",
+        "A-NUMGEN-15"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2179,
+        "decl_text": "`[RESULT] [from: ALG]` [RID: NUMGEN-RESULT-N5AS1-L-MONO] **L-MONO CLOSED, sharpened at v1.12.1.** In the primitive analytic coordinate `W`, the exact one-step map satisfies",
+        "statement_ranges": [
+          [
+            2179,
+            2193
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 383,
+        "id": "NUMGEN-RESULT-N5AS1-L-MONO",
+        "old_text": "NUMGEN-RESULT-N5AS1-L-MONO RES[ALG] | sc: small punctured tube | W(Tx)=e^{iπ/3}W+O(|W|²) ⇒ δ_T=π/3+O(Q^{1/2}) (preferred statement); after shrinking π/6<δ_T<π/2 (six-step total in (π,3π), window width exactly 2π, zero margin) ⇒ φ̂ strictly increasing; positive lap crossing of Θ=0 forces η⁻<0≤η⁺ and ρ⁻,ρ⁺>0 ⇒ lap crossings = canonical B predicate | NUM: |δ_T−π/3|/√Q=0.3979, 0.3948, 0.3934, 0.3927 over 64-fold Q range, /Q diverges 22.8→180.2 | ~≡ RECOG-THM-A1A-LIFT-ALIGNMENT (π/6<δ_T<π/2 on explicit U_T), DYAD row-A (B) | @NUMGEN§6.6",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          383,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 283,
+          "text": "NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT DEF | φ̂_{n+1}=φ̂_n+δ_T(T^nx), δ_T(y)=Arg(W(Ty)/W(y)) principal; increments representative-free | ≡ DYAD interface lift ≡ RECOG A1a lift",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 384,
+          "text": "NUMGEN-RESULT-N5AS1-L-PHASE RES[ALG] | sc: existential tube; exact primitive six-step iterate (not the cubic-vector truncation) | φ̂_{6(m+1)}−φ̂_{6m}=2π−τq_m+r_m, |r_m|≤Cq_m^{3/2}, C existential; lift increasing, defect is a lag (explains 7-gaps, never 5) | explicit row-A C = DYAD-THM-LPHASE-ROWA-REMAINDER, imported by NUMGEN v1.21 at §6.6 as a distinct [THM] block (pin dyad-v6.4.22 §6.14, producer v6.4.19; base points in U_D,base, branch on U_D,tube; the explicit-constant OPEN sub-item closed by the import; L5 NUMGEN.N-A) | ≡ *DYAD:six-step-cubic-jet | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-RESULT-N5AS1-L-PHASE",
+      "ranges": [
+        [
+          2195,
+          2215
+        ]
+      ],
+      "home": 384,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_SEPARATE_OWNER_IMPORT",
+      "scope": "Exact primitive six-step finite-iterate cubic jet gives lift advance 2π−τq_m+r_m with existential |r_m|≤Cq_m^(3/2); local lag, not continuous cubic-vector truncation.",
+      "repair": "Separate NUMGEN local result and DYAD-THM-LPHASE-ROWA-REMAINDER imported at dyad-v6.4.22 (producer v6.4.19), explicit (403/250) bound and branch on U_D,tube from U_D,base. Preserve typed interface and comparison domains; sampled ranges acceptance support not proof. Independent sample output at L389 remains UNVERIFIED per B8b.5. No blanket equality to jet or domain, no new run.",
+      "findings": [
+        "A-NUMGEN-06",
+        "A-NUMGEN-15",
+        "A-NUMGEN-23",
+        "A-NUMGEN-24"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2195,
+        "decl_text": "`[RESULT] [from: ALG]` [RID: NUMGEN-RESULT-N5AS1-L-PHASE] **L-PHASE CLOSED from the exact primitive six-step iterate.** Exact Taylor composition gives no quadratic `F=T^6` term and the cubic primitive-coordinate jet",
+        "statement_ranges": [
+          [
+            2195,
+            2215
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 384,
+        "id": "NUMGEN-RESULT-N5AS1-L-PHASE",
+        "old_text": "NUMGEN-RESULT-N5AS1-L-PHASE RES[ALG] | sc: existential tube; exact primitive six-step iterate (not the cubic-vector truncation) | φ̂_{6(m+1)}−φ̂_{6m}=2π−τq_m+r_m, |r_m|≤Cq_m^{3/2}, C existential; lift increasing, defect is a lag (explains 7-gaps, never 5) | explicit row-A C = DYAD-THM-LPHASE-ROWA-REMAINDER, imported by NUMGEN v1.21 at §6.6 as a distinct [THM] block (pin dyad-v6.4.22 §6.14, producer v6.4.19; base points in U_D,base, branch on U_D,tube; the explicit-constant OPEN sub-item closed by the import; L5 NUMGEN.N-A) | ≡ *DYAD:six-step-cubic-jet | @NUMGEN§6.6",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          384,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          575,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 575,
+          "domain": "D2.L5",
+          "text": "NUMGEN.N-A + DYAD.X10 ~ D-LINK | L-PHASE ↔ DYAD row A: NUMGEN v1.21 imports DYAD-THM-LPHASE-ROWA-REMAINDER at §6.6 as a distinct [THM] block (pin dyad-v6.4.22 §6.14, producer v6.4.19; typed interface I1–I5: W ≡ 𝓛, lift ≡ PRIMITIVE-LIFT, q_m ≡ Q_m, lag sign, base points in U_D,base) and keeps NUMGEN-RESULT-N5AS1-L-PHASE existential on U_NG; 403/250 appears only in the import block and the matrix row. Scope gap stated by both owners: (R) needs x∈U_D,base, so U_D,tube∖U_D,base is covered only once the orbit enters the base. atlas-checked: 403/250=1.612≥1.61115 (the v6.4.23 outward chain; certificate FIN 1.6111210…).",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 389,
+          "text": "*NUMGEN:LPHASE-indep-NUM NUM | NUMGEN-side sampling independent of Dyadic code: 1.4285 at Q=1/625, one-step ratio 0.0319 at |W|=0.047 | acceptance-gate support, not proof input | art ng_lphase_rm_indep_check_v0_1.py | @NUMGEN§9.2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 391,
+          "text": "NUMGEN-RESULT-N5AS1-INF1 RES[ALG] | sc: existential tube | D_M=τΣq_m−Σr_m=τ log M+C_D+o(1)→∞ | <L-BACKBONE, L-PHASE | >RECOG-RESULT-A1A-PHASE-EXISTENCE-NG, RECOG-RESULT-A1A-CD-AGREEMENT; separate explicit-U existence of C_D^ext by RECOG-THM-A1A-PHASE-EXISTENCE-U (not an extension of NUMGEN INF-1; recorded by NUMGEN v1.21 §9.1 as independent agreement, not imported; NUMGEN.N-B) | ¬ explicit radius | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-DEF-N5AS1-DEFECT",
+      "ranges": [
+        [
+          2217,
+          2217
+        ]
+      ],
+      "home": 285,
+      "layer": "D2.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Accumulated block defect D_M=2πM−(φ̂_(6M)−φ̂_0), block counter from start x, no B-event anchor, lift fixed as declared.",
+      "repair": "Preserve separate definition and INF-1; RECOG D_M^U extends same convention on its own domain, compare on overlap only. No φ* or C_D identity outside declared comparison.",
+      "findings": [
+        "A-NUMGEN-06",
+        "A-NUMGEN-15"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2217,
+        "decl_text": "`[DEF]` [RID: NUMGEN-DEF-N5AS1-DEFECT] `[v1.20.8]` **Accumulated block defect.** For `M >= 0`, `D_M := 2 pi M - (phi_hat_(6M) - phi_hat_0)`, with `phi_hat` as in NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT and the block counter taken from the start `x`; no B-event anchor enters. The INF-1 block below restates this definition verbatim.",
+        "statement_ranges": [
+          [
+            2217,
+            2217
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L1",
+        "line": 285,
+        "id": "NUMGEN-DEF-N5AS1-DEFECT",
+        "old_text": "NUMGEN-DEF-N5AS1-DEFECT DEF | D_M=2πM−(φ̂_{6M}−φ̂₀), block counter from start, no B anchor | ≡ RECOG D_M^U on U∩U_NUMGEN",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          285,
+          "D2.L1",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          620,
+          "D3.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          718,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 620,
+          "domain": "D3.L1",
+          "text": "RECOG-DEF-A1A-PHASE-INTERFACE (objects) | D_M^U=2πM−(φ̂_{6M}−φ̂₀) on U (≡ NUMGEN-DEF-N5AS1-DEFECT on U∩U_NUMGEN); δ_T primitive one-step angle increment; C_D^ext(x₀)=lim_M(D_M^U−τlog M); U_NUMGEN = NUMGEN existential tube (no explicit radius) ⊥ explicit U (D2 N-S1)",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 718,
+          "domain": "D3.L2",
+          "text": "RECOG-DEF-A1A-PHASE-INTERFACE DEF | x₀∈U, x_m=T^{6m}x₀: (i) D_M^U (NUMGEN formula on U; = D_M on U∩U_NUMGEN; extends a definition, not a NUMGEN theorem); (ii) Θ_W(m) from principal block increments Arg(W_{m+1}/W_m) with lift tie Θ_W(0)=Θ_z(0)+D_Θ(z₀); (iii) z_m=h⁻¹(W_m); Ψ_W=Θ_W−τlog Q, M_W=Ψ_{W,∞}−Ψ_W(0); RECOG owns the typed join, not the objects | <NUMGEN-DEF-N5AS1-DEFECT, NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT [NUMGEN v1.20.8 §6.6] | @§6.13b",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 283,
+          "text": "NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT DEF | φ̂_{n+1}=φ̂_n+δ_T(T^nx), δ_T(y)=Arg(W(Ty)/W(y)) principal; increments representative-free | ≡ DYAD interface lift ≡ RECOG A1a lift",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 391,
+          "text": "NUMGEN-RESULT-N5AS1-INF1 RES[ALG] | sc: existential tube | D_M=τΣq_m−Σr_m=τ log M+C_D+o(1)→∞ | <L-BACKBONE, L-PHASE | >RECOG-RESULT-A1A-PHASE-EXISTENCE-NG, RECOG-RESULT-A1A-CD-AGREEMENT; separate explicit-U existence of C_D^ext by RECOG-THM-A1A-PHASE-EXISTENCE-U (not an extension of NUMGEN INF-1; recorded by NUMGEN v1.21 §9.1 as independent agreement, not imported; NUMGEN.N-B) | ¬ explicit radius | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-RESULT-N5AS1-INF1",
+      "ranges": [
+        [
+          2219,
+          2228
+        ],
+        [
+          2230,
+          2230
+        ]
+      ],
+      "home": 391,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "On U_NG, D_M=τ∑q_m−∑r_m=τ log M+C_D+o(1) from L-BACKBONE and L-PHASE; divergence.",
+      "repair": "Keep distinct INF lifecycle, local result and consecutive-ratio result. RECOG explicit-domain existence independent of INF-1 and R9, comparison with C_D on overlap; no own explicit-domain INF-1 or φ* identification. Preserve per-increment/series-tail/convergence-error types and actual comparison pins.",
+      "findings": [
+        "A-NUMGEN-06",
+        "A-NUMGEN-15"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2219,
+        "decl_text": "`[RESULT] [from: ALG]` [RID: NUMGEN-RESULT-N5AS1-INF1] **INF-1.** With",
+        "statement_ranges": [
+          [
+            2219,
+            2228
+          ],
+          [
+            2230,
+            2230
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 391,
+        "id": "NUMGEN-RESULT-N5AS1-INF1",
+        "old_text": "NUMGEN-RESULT-N5AS1-INF1 RES[ALG] | sc: existential tube | D_M=τΣq_m−Σr_m=τ log M+C_D+o(1)→∞ | <L-BACKBONE, L-PHASE | >RECOG-RESULT-A1A-PHASE-EXISTENCE-NG, RECOG-RESULT-A1A-CD-AGREEMENT; separate explicit-U existence of C_D^ext by RECOG-THM-A1A-PHASE-EXISTENCE-U (not an extension of NUMGEN INF-1; recorded by NUMGEN v1.21 §9.1 as independent agreement, not imported; NUMGEN.N-B) | ¬ explicit radius | @NUMGEN§6.6",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          391,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          723,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          725,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 723,
+          "domain": "D3.L2",
+          "text": "RECOG-RESULT-A1A-PHASE-EXISTENCE-NG RES[from ALG] | sc: x₀∈U∩U_NUMGEN (no explicit radius) | (a) Ψ_{z,∞}=Ψ_{W,∞}=Θ_W(0)−C_D, C_D=τlog Q₀−M_W; existence only (no memory coefficients, no C₂, no remainder); R9 not used | <PHASE-EXISTENCE-ALT with H-NG discharged by NUMGEN-RESULT-N5AS1-INF1 used as true | ¬ explicit radius | separate explicit-U theorem: RECOG-THM-A1A-PHASE-EXISTENCE-U; this NUMGEN-route statement retains its overlap domain | @§1,§6.13b",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 725,
+          "domain": "D3.L2",
+          "text": "RECOG-RESULT-A1A-CD-AGREEMENT RES[from ALG] | sc: x₀∈U∩U_NUMGEN | (b′) C_D^ext(x₀)=C_D(x₀) (NUMGEN): limits of the same sequence on the overlap | <CD-IDENTIFICATION, NUMGEN-RESULT-N5AS1-INF1 used as true | @§6.13b",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 410,
+          "text": "NUMGEN-OPEN-N5AS1-INF lifecycle RID (CLOSED module) | not the identity of INF-1 | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 351,
+          "text": "NUMGEN-RESULT-N5AS1-L-BACKBONE RES[ALG] | sc: existential tube | from q_{m+1}=q_m−q_m²+O(q_m^{5/2}): ½≤1/q_{m+1}−1/q_m≤3 ⇒ q_m=Θ(1/m); 1/q_{m+1}−1/q_m=1+O(√q_m), 1/q_M=M+O(√M), q_M=1/M+O(M^{−3/2}); Σq_m=∞, Σq_m²<∞, Σq_m^{3/2}<∞, Σ_{m<M}q_m=log M+C_Q+o(1) | <L1 | ~≡ RECOG-THM-A1A-RECIPROCAL-AMPLITUDE on explicit U (reciprocal-increment bound 15/2 (an ingredient, not the complete backbone error constant); L5 NUMGEN.N-B) | >INF-1, LOGSLIP | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 384,
+          "text": "NUMGEN-RESULT-N5AS1-L-PHASE RES[ALG] | sc: existential tube; exact primitive six-step iterate (not the cubic-vector truncation) | φ̂_{6(m+1)}−φ̂_{6m}=2π−τq_m+r_m, |r_m|≤Cq_m^{3/2}, C existential; lift increasing, defect is a lag (explains 7-gaps, never 5) | explicit row-A C = DYAD-THM-LPHASE-ROWA-REMAINDER, imported by NUMGEN v1.21 at §6.6 as a distinct [THM] block (pin dyad-v6.4.22 §6.14, producer v6.4.19; base points in U_D,base, branch on U_D,tube; the explicit-constant OPEN sub-item closed by the import; L5 NUMGEN.N-A) | ≡ *DYAD:six-step-cubic-jet | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-RESULT-N5AS1-INF2",
+      "ranges": [
+        [
+          2232,
+          2238
+        ]
+      ],
+      "home": 401,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "B count equals lap count by L-MONO; N_B(M)=M−D_M/(2π)+O(1)=M−τ/(2π) log M+O(1), unbounded, logarithmic deficit excludes eventual fixed blocking T^m0.",
+      "repair": "Keep exact local canonical B predicate and start/partial-gap convention, use INF-1. Infinitely many non-6 gaps is not itself exact alphabet or physical count asymptotic; later GAP-LOCK premises separate. No general reblocking nonexistence or commensurability theorem.",
+      "findings": [
+        "A-NUMGEN-15",
+        "A-NUMGEN-22"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2232,
+        "decl_text": "`[RESULT] [from: ALG]` [RID: NUMGEN-RESULT-N5AS1-INF2] **INF-2 / crossing count.** L-MONO identifies the canonical B count with the lap count:",
+        "statement_ranges": [
+          [
+            2232,
+            2238
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 401,
+        "id": "NUMGEN-RESULT-N5AS1-INF2",
+        "old_text": "NUMGEN-RESULT-N5AS1-INF2 RES[ALG] | L-MONO ⇒ B count = lap count: N_B(M)=M−D_M/(2π)+O(1)=M−(τ/(2π))log M+O(1) ⇒ N_B→∞ (gate 2); finitely many non-6 gaps ⇒ M−N_B=O(1), contradiction; eventual fixed T^{m₀} ⇒ N_B=6M/m₀+O(1) forces m₀=6, contradicts log deficit ⇒ gate 5 | @NUMGEN§6.6",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          401,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          587,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 587,
+          "domain": "D2.L5",
+          "text": "NUMGEN.N-R1 D-RID | registered in v1.21: NUMGEN-RESULT-N5AS1-GAPLOCK-ALPHABET, -GAPLOCK-COUNT, -GAPLOCK-SLIP-RATIO, NUMGEN-RESULT-N5AS1-INF2, NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE (RECOG can cite GAP-LOCK 3 by RID). Still no RID (owner tier 2, next edition): N-3C+ projector/support/reachable-charge/OPEN-9 boundary/Bessel; gates 1/3/4, section identity; N5-C1–C6, N5-PHYS-1, C7A, C7B-T1..T4, DISC-1/2, ten-label bound, C7C-0, M-1A, M-1B, M2-1, C7C-M FAILs, Census-1 (module RIDs only); P3 injectivity; ORD-1..4, T4; explicit-domain corollaries; q* witness; NG-7A abelian extension.",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 402,
+          "text": "NUMGEN-RESULT-N5AS1-GAPLOCK-ALPHABET RES[ALG] | sc: sufficiently small basepoints | Λ_6(x)=2π−τQ(x)+O(Q^{3/2}) ⇒ Λ_6<2π after shrinking; δ_T=π/3+O(Q^{1/2})>0; gap ≤5 needs six-step sum >2π, gap ≥8 a seven-step sum <2π while Λ_7>2π ⇒ every complete local B-return gap ∈{6,7}; infinitely many non-6 gaps ⇒ infinitely many 7-gaps | NUM: Λ_6<2π at 3582 basepoints, min(Λ_7−2π)=1.0436; large-amplitude control yields an 11-gap (smallness load-bearing) | ~ explicit on U via row A: τQ−(403/250)Q^{3/2}>0 since √Q≤1/25<τ/1.612=0.716 (L5 NUMGEN.N-E) | cert ng_n5as1_gaplock12_cert_v1.py (7 families) | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 403,
+          "text": "NUMGEN-RESULT-N5AS1-GAPLOCK-COUNT RES[ALG] | 6M=6N_B(M)+s(M)+O(1), E_B(M)=s(M)+O(1); with E_B(M)=(3τ/π)log M+O(1): s(M)=(3τ/π)log M+O(1) (3τ/π=1.10266=6τ/(2π)); (1/k)log M_k^(phys)→π/(3τ) (mean exponential sense) | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 410,
+          "text": "NUMGEN-OPEN-N5AS1-INF lifecycle RID (CLOSED module) | not the identity of INF-1 | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-RESULT-N5AS1-GAPLOCK-ALPHABET",
+      "ranges": [
+        [
+          2256,
+          2270
+        ]
+      ],
+      "home": 402,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "For sufficiently small basepoints, Λ6=2π−τQ+O(Q^(3/2))<2π, Λ7>2π and positive one-step branch; complete local B returns 6 or 7, infinitely many 7s by INF-2.",
+      "repair": "Keep local domain and full event predicate; sampled 3582 controls/11-gap large-amplitude countercontrol distinct from proof. Explicit row-A counterpart only under its own domain conditions, no imported radius of NUMGEN result. Earlier premature count inference not restored.",
+      "findings": [
+        "A-NUMGEN-06",
+        "A-NUMGEN-15",
+        "A-NUMGEN-22"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2256,
+        "decl_text": "`[RESULT] [from: ALG]` [RID: NUMGEN-RESULT-N5AS1-GAPLOCK-ALPHABET] **GAP-LOCK Lemma 1 CLOSED — local return alphabet `{6,7}`.** L-PHASE is a local expansion at the fixed point and therefore applies at every sufficiently small basepoint:",
+        "statement_ranges": [
+          [
+            2256,
+            2270
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 402,
+        "id": "NUMGEN-RESULT-N5AS1-GAPLOCK-ALPHABET",
+        "old_text": "NUMGEN-RESULT-N5AS1-GAPLOCK-ALPHABET RES[ALG] | sc: sufficiently small basepoints | Λ_6(x)=2π−τQ(x)+O(Q^{3/2}) ⇒ Λ_6<2π after shrinking; δ_T=π/3+O(Q^{1/2})>0; gap ≤5 needs six-step sum >2π, gap ≥8 a seven-step sum <2π while Λ_7>2π ⇒ every complete local B-return gap ∈{6,7}; infinitely many non-6 gaps ⇒ infinitely many 7-gaps | NUM: Λ_6<2π at 3582 basepoints, min(Λ_7−2π)=1.0436; large-amplitude control yields an 11-gap (smallness load-bearing) | ~ explicit on U via row A: τQ−(403/250)Q^{3/2}>0 since √Q≤1/25<τ/1.612=0.716 (L5 NUMGEN.N-E) | cert ng_n5as1_gaplock12_cert_v1.py (7 families) | @NUMGEN§6.6",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          402,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          587,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 587,
+          "domain": "D2.L5",
+          "text": "NUMGEN.N-R1 D-RID | registered in v1.21: NUMGEN-RESULT-N5AS1-GAPLOCK-ALPHABET, -GAPLOCK-COUNT, -GAPLOCK-SLIP-RATIO, NUMGEN-RESULT-N5AS1-INF2, NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE (RECOG can cite GAP-LOCK 3 by RID). Still no RID (owner tier 2, next edition): N-3C+ projector/support/reachable-charge/OPEN-9 boundary/Bessel; gates 1/3/4, section identity; N5-C1–C6, N5-PHYS-1, C7A, C7B-T1..T4, DISC-1/2, ten-label bound, C7C-0, M-1A, M-1B, M2-1, C7C-M FAILs, Census-1 (module RIDs only); P3 injectivity; ORD-1..4, T4; explicit-domain corollaries; q* witness; NG-7A abelian extension.",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 384,
+          "text": "NUMGEN-RESULT-N5AS1-L-PHASE RES[ALG] | sc: existential tube; exact primitive six-step iterate (not the cubic-vector truncation) | φ̂_{6(m+1)}−φ̂_{6m}=2π−τq_m+r_m, |r_m|≤Cq_m^{3/2}, C existential; lift increasing, defect is a lag (explains 7-gaps, never 5) | explicit row-A C = DYAD-THM-LPHASE-ROWA-REMAINDER, imported by NUMGEN v1.21 at §6.6 as a distinct [THM] block (pin dyad-v6.4.22 §6.14, producer v6.4.19; base points in U_D,base, branch on U_D,tube; the explicit-constant OPEN sub-item closed by the import; L5 NUMGEN.N-A) | ≡ *DYAD:six-step-cubic-jet | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 401,
+          "text": "NUMGEN-RESULT-N5AS1-INF2 RES[ALG] | L-MONO ⇒ B count = lap count: N_B(M)=M−D_M/(2π)+O(1)=M−(τ/(2π))log M+O(1) ⇒ N_B→∞ (gate 2); finitely many non-6 gaps ⇒ M−N_B=O(1), contradiction; eventual fixed T^{m₀} ⇒ N_B=6M/m₀+O(1) forces m₀=6, contradicts log deficit ⇒ gate 5 | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 403,
+          "text": "NUMGEN-RESULT-N5AS1-GAPLOCK-COUNT RES[ALG] | 6M=6N_B(M)+s(M)+O(1), E_B(M)=s(M)+O(1); with E_B(M)=(3τ/π)log M+O(1): s(M)=(3τ/π)log M+O(1) (3τ/π=1.10266=6τ/(2π)); (1/k)log M_k^(phys)→π/(3τ) (mean exponential sense) | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-RESULT-N5AS1-GAPLOCK-COUNT",
+      "ranges": [
+        [
+          2272,
+          2292
+        ]
+      ],
+      "home": 403,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Exact local {6,7} alphabet yields 6M=6N_B+s(M)+O(1), physical number of 7-gaps s(M)=(3τ/π)log M+O(1); mean logarithmic exponential rate of slip times.",
+      "repair": "Retain partial-gap bookkeeping; mean exponent not consecutive ratio (Lemma 3 separate), defect thresholds distinct from physical gaps. No nontrivial rational-label admission, globality or physical clock calibration.",
+      "findings": [
+        "A-NUMGEN-15",
+        "A-NUMGEN-22"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2272,
+        "decl_text": "`[RESULT] [from: ALG]` [RID: NUMGEN-RESULT-N5AS1-GAPLOCK-COUNT] **GAP-LOCK Lemma 2 CLOSED — physical bookkeeping.** With the local alphabet `{6,7}`, telescoping complete return gaps over the first `6M` primitive steps gives",
+        "statement_ranges": [
+          [
+            2272,
+            2292
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 403,
+        "id": "NUMGEN-RESULT-N5AS1-GAPLOCK-COUNT",
+        "old_text": "NUMGEN-RESULT-N5AS1-GAPLOCK-COUNT RES[ALG] | 6M=6N_B(M)+s(M)+O(1), E_B(M)=s(M)+O(1); with E_B(M)=(3τ/π)log M+O(1): s(M)=(3τ/π)log M+O(1) (3τ/π=1.10266=6τ/(2π)); (1/k)log M_k^(phys)→π/(3τ) (mean exponential sense) | @NUMGEN§6.6",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          403,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 401,
+          "text": "NUMGEN-RESULT-N5AS1-INF2 RES[ALG] | L-MONO ⇒ B count = lap count: N_B(M)=M−D_M/(2π)+O(1)=M−(τ/(2π))log M+O(1) ⇒ N_B→∞ (gate 2); finitely many non-6 gaps ⇒ M−N_B=O(1), contradiction; eventual fixed T^{m₀} ⇒ N_B=6M/m₀+O(1) forces m₀=6, contradicts log deficit ⇒ gate 5 | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 402,
+          "text": "NUMGEN-RESULT-N5AS1-GAPLOCK-ALPHABET RES[ALG] | sc: sufficiently small basepoints | Λ_6(x)=2π−τQ(x)+O(Q^{3/2}) ⇒ Λ_6<2π after shrinking; δ_T=π/3+O(Q^{1/2})>0; gap ≤5 needs six-step sum >2π, gap ≥8 a seven-step sum <2π while Λ_7>2π ⇒ every complete local B-return gap ∈{6,7}; infinitely many non-6 gaps ⇒ infinitely many 7-gaps | NUM: Λ_6<2π at 3582 basepoints, min(Λ_7−2π)=1.0436; large-amplitude control yields an 11-gap (smallness load-bearing) | ~ explicit on U via row A: τQ−(403/250)Q^{3/2}>0 since √Q≤1/25<τ/1.612=0.716 (L5 NUMGEN.N-E) | cert ng_n5as1_gaplock12_cert_v1.py (7 families) | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 404,
+          "text": "NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO RES[ALG] | alphabet {6,7} ⇒ n_j=n₀+6j+s_j ⇒ G_{n_j}=C+(π/3)s_j−o_j; Δ_j→0 and g_{j+1}=7⇔0≤o_j<Δ_j ⇒ overshoot at k-th 7-gap →0 (no per-slip error summation); D_{M_k}=C+(k−1)π/3+o(1); with INF-1: M_{k+1}^(phys)/M_k^(phys)→e^{π/(3τ)}; n_k=6M_k+O(1), same limit for primitive slip steps | defect-threshold and physical sequences agree only in the limit; Fatou/C_D normalization optional | <GAPLOCK-1, INF-1, L-MONO | >RECOG-RESULT-BTOKEN-LOG-EQUIVALENCE (ALG), RECOG F2b1 | cert NG_GAPLOCK_LEMMA3_CLOSURE_v3, ng_gaplock_lemma3_cert_v2.py | RET: v1 bootstrap circular | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-THM-N5AS1-DEFECT-THRESHOLD-RATIO",
+      "ranges": [
+        [
+          2294,
+          2300
+        ],
+        [
+          2230,
+          2230
+        ]
+      ],
+      "home": 405,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_REGISTERED_GRADE_SCOPE",
+      "scope": "For first crossings of fixed π/3 increments of eventually monotone accumulated defect, M^(def)_(k+1)/M^(def)_k→exp(π/(3τ))=exp(√3π/6).",
+      "repair": "Keep historical THM string in RID but source grade RESULT from ALG; defect-threshold sequence is not physical B-slip sequence. Equal consecutive-ratio limit follows separately from Lemma 3, not termwise identity. Retain INF-1 dependency and local scope.",
+      "findings": [
+        "A-NUMGEN-15",
+        "A-NUMGEN-24"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2294,
+        "decl_text": "**RID:** `NUMGEN-THM-N5AS1-DEFECT-THRESHOLD-RATIO`  ",
+        "statement_ranges": [
+          [
+            2294,
+            2300
+          ],
+          [
+            2230,
+            2230
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 405,
+        "id": "NUMGEN-THM-N5AS1-DEFECT-THRESHOLD-RATIO",
+        "old_text": "NUMGEN-THM-N5AS1-DEFECT-THRESHOLD-RATIO RES[ALG] | first crossings of fixed π/3 increments of the eventually monotone accumulated defect: M_{k+1}^(def)/M_k^(def)→e^{π/(3τ)}=e^{√3π/6} | <INF-1 | >RECOG-ALG-LATTICE-CLOCK | @NUMGEN§6.6",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          405,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          707,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 707,
+          "domain": "D3.L2",
+          "text": "RECOG-ALG-LATTICE-CLOCK ALG(cons) | Ψ_lat invariant under linear W→cW (c̃₀₅=c c̄⁻⁵c₀₅, Θ̃=Θ+φ), not under nonlinear equivariant gauge W̃=e^{ia|W|²}W (shift −6aQ); along backbone Θ_m≈Θ₀−τlog m, thresholds Ψ_lat=ψ₀+2πk (accumulated defect π/3 each) at m_k=A(x₀,ψ₀)e^{kπ/(3τ)}(1+o(1)) ⇒ m_{k+1}/m_k→e^{π/(3τ)}=λ_DSI^{1/6}=(R*)^{1/3}=2.476632…; per-threshold modulation A_{lat,k}∼|c₀₅|/m_k² fades by λ_DSI^{−1/3} per threshold (λ_DSI^{−1/6} relative to leading residue); prefactor orbit/convention-dependent; ratio universal in local p=6 healing sector | <NUMGEN-THM-N5AS1-DEFECT-THRESHOLD-RATIO (rate), DYAD §6.3 constants | alternative direct R9/first-passage proof is not installed (D3.L3); scope reading differs from NUMGEN SG-NG-23 (D2 N-L7) | @§1,§6.13",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 391,
+          "text": "NUMGEN-RESULT-N5AS1-INF1 RES[ALG] | sc: existential tube | D_M=τΣq_m−Σr_m=τ log M+C_D+o(1)→∞ | <L-BACKBONE, L-PHASE | >RECOG-RESULT-A1A-PHASE-EXISTENCE-NG, RECOG-RESULT-A1A-CD-AGREEMENT; separate explicit-U existence of C_D^ext by RECOG-THM-A1A-PHASE-EXISTENCE-U (not an extension of NUMGEN INF-1; recorded by NUMGEN v1.21 §9.1 as independent agreement, not imported; NUMGEN.N-B) | ¬ explicit radius | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 404,
+          "text": "NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO RES[ALG] | alphabet {6,7} ⇒ n_j=n₀+6j+s_j ⇒ G_{n_j}=C+(π/3)s_j−o_j; Δ_j→0 and g_{j+1}=7⇔0≤o_j<Δ_j ⇒ overshoot at k-th 7-gap →0 (no per-slip error summation); D_{M_k}=C+(k−1)π/3+o(1); with INF-1: M_{k+1}^(phys)/M_k^(phys)→e^{π/(3τ)}; n_k=6M_k+O(1), same limit for primitive slip steps | defect-threshold and physical sequences agree only in the limit; Fatou/C_D normalization optional | <GAPLOCK-1, INF-1, L-MONO | >RECOG-RESULT-BTOKEN-LOG-EQUIVALENCE (ALG), RECOG F2b1 | cert NG_GAPLOCK_LEMMA3_CLOSURE_v3, ng_gaplock_lemma3_cert_v2.py | RET: v1 bootstrap circular | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "NUMGEN",
+      "id": "NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO",
+      "ranges": [
+        [
+          2302,
+          2337
+        ]
+      ],
+      "home": 404,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Exact event-time G_(n_j)=C+(π/3)s_j−o_j with shrinking overshoot at 7-gap, plus INF-1 yields physical consecutive slip ratio exp(π/(3τ)); primitive n_k=6M_k+O(1).",
+      "repair": "Preserve event-time identity, vanishing local overshoot, exact alphabet and distinction from defect-threshold sequence; no summation of per-slip errors or circular v1 bootstrap. Optional Fatou/C_D normalization not blocker; no termwise equality, Q-like commensurability or physical time adoption.",
+      "findings": [
+        "A-NUMGEN-15",
+        "A-NUMGEN-22",
+        "A-NUMGEN-24"
+      ],
+      "evidence": "Frozen source statement and attributed proof/evidence limits inspected; no fresh original artifact authentication, proof replay or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+        "tag": "numgen-v1.22",
+        "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+        "decl_line": 2302,
+        "decl_text": "`[RESULT] [from: ALG]` [RID: NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO] **GAP-LOCK Lemma 3 CLOSED — event-time physical-slip locking.** Let `n_j` be successive physical B-event steps, `o_j` their phase overshoots, `s_j` the number of 7-gaps among the first `j` returns, and",
+        "statement_ranges": [
+          [
+            2302,
+            2337
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 404,
+        "id": "NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO",
+        "old_text": "NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO RES[ALG] | alphabet {6,7} ⇒ n_j=n₀+6j+s_j ⇒ G_{n_j}=C+(π/3)s_j−o_j; Δ_j→0 and g_{j+1}=7⇔0≤o_j<Δ_j ⇒ overshoot at k-th 7-gap →0 (no per-slip error summation); D_{M_k}=C+(k−1)π/3+o(1); with INF-1: M_{k+1}^(phys)/M_k^(phys)→e^{π/(3τ)}; n_k=6M_k+O(1), same limit for primitive slip steps | defect-threshold and physical sequences agree only in the limit; Fatou/C_D normalization optional | <GAPLOCK-1, INF-1, L-MONO | >RECOG-RESULT-BTOKEN-LOG-EQUIVALENCE (ALG), RECOG F2b1 | cert NG_GAPLOCK_LEMMA3_CLOSURE_v3, ng_gaplock_lemma3_cert_v2.py | RET: v1 bootstrap circular | @NUMGEN§6.6",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          184,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          404,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          569,
+          "D2.L4",
+          "CONSTRAINT_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 184,
+          "domain": "D1.L2",
+          "text": "*PROG:IF-register | IF01 METH→PROG normative · IF02 OFN→DYAD constraint (commitments, not derivation of T; DYAD pin v0.12, programme context) · IF03 OFN→TDRG constraint and declared import (RTG-OFN-ALG-STAR-TOKEN-SHIFT for SG-14; claim pin v0.10, v0.6/v0.7 historical) · IF04 DYAD→TRIAD (fracture state, local return, frame; v6.4.23 claim by claim) · IF05 DYAD→GEN (v6.4.13 historical proof pins; v6.4.22 §6.3c (C2); v6.4.23 DYAD-ALG-NU5-P5) · IF06 GEN→TRIAD (tetrahedral seed, metric conventions; v2.9 claim by claim, radial polynomial held at v2.8.7) · IF07 TRIAD→GEN (T-6 scoped exports; v1.7 claim by claim) · IF08 GEN→UVM (secular frame, norms, cascade test; GEN keeps verdict custody; v2.8.5) · IF09 UVM→GEN requested UV blocks (open; no cascade implied) · IF10 DYAD→UVM · IF11 TRIAD→UVM (chirality, seed comparison; OPEN M's own pin v1.6) · IF12 DYAD→NUMGEN continuous (v6.4.18; v6.4.22 for the L-PHASE row-A remainder) · IF13 TDRG→NUMGEN DISC · IF14 NUMGEN→RECOG by RID at v1.21 (N5AS1 DEFECT/INF1, L1, N1C, GAP-LOCK Lemma 3 by NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO; v1.15 producer pins retained where load-bearing) · IF15 GEN→RECOG (B, J_Q, pairings, phase memory) · IF16 DYAD→RECOG (map, return coefficients, normal form, chart laws, row-A bridge and C₇ rows; v6.4.23 by RID and section) · IF17 RECOG↔DYAD mutual citation (bridge-lemma statement RID Dyadic's, general-p proof RECOG's; retired as transfer-proposal; settled) · IF18 DYAD→DZT · IF19 DZT→DYAD feedback-proposal (open) · IF20 DYAD→AZ-A reference-only · IF21 TDRG→AZ-B/C · IF22 LEGACY→PREL historical · IF23 PREL→UVM historical-hypothesis (harmonic/log-frustration, ladder priors) · IF24 NUMGEN→OFN reference-only feedback (OFN §11.3: RF-O08-09, -10, RF-O09-04) · IF25 TDRG→GEN blocked-cross-branch (consumer pin v2.12.14; blocked until a named P1 bridge) · IF26 RECOG→DYAD (R9 memory as `[assuming:]` of OPEN 3/21; reciprocal amplitude; v0.3.22 claim-level) · IF27 NUMGEN records RECOG as consumer and RECOG's explicit-domain A1a/A1b theorems as independent agreement, not inputs (v0.3.24) · IF28 RECOG→OFN claim-level IMP-O08-17–19, IMP-O09-01–03 (further RECOG feedback reference-only) · IF29 RRF→DYAD/TRIAD/RECOG/OFN standard reference (all v0.8.4) · IF30 owners→RRF verbatim import with RID · IF31 OFN↔RRF class-C contract (OFN N-O10-3 / RRF §6.2a; RRF pins OFN v0.10, OFN pins RRF v0.8.4) · IF32 DYAD/GEN/TDRG→OFN claim-level imports (IMP-O08-01–16, -20; IMP-O10-01–07), TRIAD/UVM→OFN reference-only · IF33 RER, IF34 FMS, IF35 ER2B noncanonical records (RER RECOG pin v0.3.20 frozen) · IF36 owners→ATLAS derived map · IF37 GEN→NUMGEN (GEN-ART-SATURATION, NG-10 only; v2.9) · IF38 NUMGEN→GEN (NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE route row; v1.21); consumer pins per row @PROG§7.2",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 569,
+          "domain": "D2.L4",
+          "text": "**exports** NUMGEN: N-3C+ reachability → DYAD OPEN-9; NG-7A operator half → OFN; INF-1, D_M, φ̂, L-BACKBONE, L-MONO, L-PHASE, defect-threshold ratio → RECOG (A1a, lattice clock, F2/B-token); GAP-LOCK Lemma 3 (NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO since v1.21) → RECOG; relay identities → DYAD (NG_TO_DYAD_RELAY_RIEMANN_LENS_v1; registered DYAD v6.4.11 as DYAD-ALG-Q-INVARIANT-FORM, -TAU-DETB, -CUBIC-PARABOLIC, cited by RID in NUMGEN v1.21 §9.2).",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "CONSTRAINT_MENTION"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 402,
+          "text": "NUMGEN-RESULT-N5AS1-GAPLOCK-ALPHABET RES[ALG] | sc: sufficiently small basepoints | Λ_6(x)=2π−τQ(x)+O(Q^{3/2}) ⇒ Λ_6<2π after shrinking; δ_T=π/3+O(Q^{1/2})>0; gap ≤5 needs six-step sum >2π, gap ≥8 a seven-step sum <2π while Λ_7>2π ⇒ every complete local B-return gap ∈{6,7}; infinitely many non-6 gaps ⇒ infinitely many 7-gaps | NUM: Λ_6<2π at 3582 basepoints, min(Λ_7−2π)=1.0436; large-amplitude control yields an 11-gap (smallness load-bearing) | ~ explicit on U via row A: τQ−(403/250)Q^{3/2}>0 since √Q≤1/25<τ/1.612=0.716 (L5 NUMGEN.N-E) | cert ng_n5as1_gaplock12_cert_v1.py (7 families) | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 403,
+          "text": "NUMGEN-RESULT-N5AS1-GAPLOCK-COUNT RES[ALG] | 6M=6N_B(M)+s(M)+O(1), E_B(M)=s(M)+O(1); with E_B(M)=(3τ/π)log M+O(1): s(M)=(3τ/π)log M+O(1) (3τ/π=1.10266=6τ/(2π)); (1/k)log M_k^(phys)→π/(3τ) (mean exponential sense) | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 405,
+          "text": "NUMGEN-THM-N5AS1-DEFECT-THRESHOLD-RATIO RES[ALG] | first crossings of fixed π/3 increments of the eventually monotone accumulated defect: M_{k+1}^(def)/M_k^(def)→e^{π/(3τ)}=e^{√3π/6} | <INF-1 | >RECOG-ALG-LATTICE-CLOCK | @NUMGEN§6.6",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_NUMGEN_lifecycle_ids": [
+    "NUMGEN-OPEN-NG0R-COV",
+    "NUMGEN-OPEN-N1",
+    "NUMGEN-OPEN-N1A0",
+    "NUMGEN-OPEN-N1A1",
+    "NUMGEN-OPEN-N1A2",
+    "NUMGEN-OPEN-N1B",
+    "NUMGEN-OPEN-N1C",
+    "NUMGEN-OPEN-N2",
+    "NUMGEN-OPEN-N2-ORDER",
+    "NUMGEN-OPEN-N4",
+    "NUMGEN-OPEN-N5A",
+    "NUMGEN-OPEN-N5",
+    "NUMGEN-OPEN-N5-COMM-BD",
+    "NUMGEN-OPEN-N5AS1-SECTION",
+    "NUMGEN-OPEN-N5AS1-INF",
+    "NUMGEN-OPEN-N6",
+    "NUMGEN-OPEN-REC-HOL",
+    "NUMGEN-OPEN-REC-HOL-OPERATOR",
+    "NUMGEN-OPEN-REC-HOL-SOURCE",
+    "NUMGEN-OPEN-TWO-FIVES",
+    "NUMGEN-OPEN-TWO-FIVES-ORBIT-CARDINAL",
+    "NUMGEN-OPEN-TWO-FIVES-REBLOCK",
+    "NUMGEN-OPEN-GENESIS-TRUNCATION",
+    "NUMGEN-OPEN-EXTERNAL"
+  ],
+  "related_shared_operations": [
+    {
+      "line": 492,
+      "old_text": "NUMGEN-OPEN-N1C RES[ALG] (≡ head NUMGEN-N1C-DYAD-RADIAL, L5 NUMGEN.N-R2) | sc: local primitive-dyad tube; deterministic transformation monoid | obligations 1–6 (quotient, congruence, associativity/identity, no collapse E^m vs E^n, universal property, ≅(ℕ,+,0)) discharged on M_T; extensional ≅op on powers is a two-sided congruence when U and continuations are composition-closed; one state/observable witness separates powers; radial memory closes N-1C locally (L1 + six-phase tube) | general branching/nondeterministic/topology-changing quotient OPEN | @NUMGEN§6.2",
+      "action": "SPLIT_REGISTERED_RESULT_AND_MODULE",
+      "reason": "Distinct N1C lifecycle and N1C-DYAD-RADIAL scoped result; preserve result proof and historical witness qualification; lifecycle action reserved B9.6b."
+    },
+    {
+      "line": 321,
+      "old_text": "NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE RES[ALG] | f=R+h_d+O(d+1), h_d lowest nonlinear degree ⇒ [f^p−id]_d=pR⁻¹Π₀h_d: non-resonant first-degree slots vanish kinematically | >GEN §6.4 independent route to G₂=0 (GEN v2.10 [ALG] application for L=diag(A,A,A); Programme IF38) | @NUMGEN§6.4",
+      "action": "ADD_EXACT_ORDER_AND_SCOPE",
+      "reason": "First nonlinear homogeneous vector-map term and ord(λ)=p; specific DYAD quadratic cancellation consequence does not establish equality of the whole owner results."
+    },
+    {
+      "line": 351,
+      "old_text": "NUMGEN-RESULT-N5AS1-L-BACKBONE RES[ALG] | sc: existential tube | from q_{m+1}=q_m−q_m²+O(q_m^{5/2}): ½≤1/q_{m+1}−1/q_m≤3 ⇒ q_m=Θ(1/m); 1/q_{m+1}−1/q_m=1+O(√q_m), 1/q_M=M+O(√M), q_M=1/M+O(M^{−3/2}); Σq_m=∞, Σq_m²<∞, Σq_m^{3/2}<∞, Σ_{m<M}q_m=log M+C_Q+o(1) | <L1 | ~≡ RECOG-THM-A1A-RECIPROCAL-AMPLITUDE on explicit U (reciprocal-increment bound 15/2 (an ingredient, not the complete backbone error constant); L5 NUMGEN.N-B) | >INF-1, LOGSLIP | @NUMGEN§6.6",
+      "action": "RETYPE_EXPLICIT_COUNTERPART_AS_SCOPED_COMPARISON",
+      "reason": "NUMGEN local L-BACKBONE and explicit RECOG per-increment bound are different error types and domains, not identical results."
+    },
+    {
+      "line": 384,
+      "old_text": "NUMGEN-RESULT-N5AS1-L-PHASE RES[ALG] | sc: existential tube; exact primitive six-step iterate (not the cubic-vector truncation) | φ̂_{6(m+1)}−φ̂_{6m}=2π−τq_m+r_m, |r_m|≤Cq_m^{3/2}, C existential; lift increasing, defect is a lag (explains 7-gaps, never 5) | explicit row-A C = DYAD-THM-LPHASE-ROWA-REMAINDER, imported by NUMGEN v1.21 at §6.6 as a distinct [THM] block (pin dyad-v6.4.22 §6.14, producer v6.4.19; base points in U_D,base, branch on U_D,tube; the explicit-constant OPEN sub-item closed by the import; L5 NUMGEN.N-A) | ≡ *DYAD:six-step-cubic-jet | @NUMGEN§6.6",
+      "action": "SEPARATE_LOCAL_RESULT_AND_OWNER_IMPORT",
+      "reason": "Existential L-PHASE versus actual imported DYAD explicit theorem; L389 sample numeric output remains UNVERIFIED; no new execution."
+    },
+    {
+      "line": 410,
+      "old_text": "NUMGEN-OPEN-N5AS1-INF lifecycle RID (CLOSED module) | not the identity of INF-1 | @NUMGEN§6.6",
+      "action": "PRESERVE_DISTINCT_MODULE_RESULT_KEYS",
+      "reason": "INF module and registered local results/defect-threshold theorem separate; B9.6b handles lifecycle."
+    }
+  ],
+  "assertions": [
+    "exact frozen NUMGEN and Atlas blobs",
+    "exact prior G3-A/D2/B8b/B9.5b/entry blobs",
+    "exact 43 owner rows partition 19 and 24",
+    "prior cumulative 112 and disjoint OFN batch",
+    "exact selected key set",
+    "all declaration anchors and nonempty source range endpoints",
+    "18 exact unique existing heads and one split context",
+    "all primary/reference/related anchors exist",
+    "two definitions and 17 result identities",
+    "source-specific exact order and scope guards",
+    "module/result distinction and historical RID grade",
+    "explicit domain and physical-slip boundaries",
+    "all D2 finding links resolve",
+    "entry insertion anchors"
+  ],
+  "limitations": [
+    "Draft coverage-map precursor; not edition-specific checker input or reviewed/applied semantic coverage.",
+    "19 of 43 prior NUMGEN identities, two definitions and 17 registered results, not new science; 24 lifecycle identities reserved. Unnumbered/local/retired and artifact populations not closed by this batch.",
+    "Preserve D2 A-NUMGEN-01–24 and B8b.5 scope and actual pins, local existential domains versus explicit comparison domains, L389 output UNVERIFIED. Earlier witness/certificate reports not newly authenticated.",
+    "No proof/evidence replay, native checker, independent review, new RID, source repin, governance amendment, owner adoption or applied change. Original 354 findings/725 identities unchanged; G3-B OPEN_PARTIAL, G8 NOT READY."
+  ]
+}

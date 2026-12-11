@@ -1,0 +1,158 @@
+D6 structural and identity checks — 2026-12-03
+Preparation parent: 3179ae598e80d19a2e05039c1fb00094c9522477
+Manual expected catalogues; no scientific proof or G0 source-census certification.
+Commands (from package root):
+python evidence/atlas/corpus_review_20261130/d6_key_check.py --self-test
+python evidence/atlas/corpus_review_20261130/d6_key_check.py --root . --source-dir /mnt/data --incoming-zip /mnt/data/ATLAS_consolidation_D5_3179ae59.zip
+
+test_bad_l5_line (__main__.Controls.test_bad_l5_line) ... ok
+test_bad_l5_proposal (__main__.Controls.test_bad_l5_proposal) ... ok
+test_changed_preserved (__main__.Controls.test_changed_preserved) ... ok
+test_duplicate_finding (__main__.Controls.test_duplicate_finding) ... ok
+test_duplicate_l5 (__main__.Controls.test_duplicate_l5) ... ok
+test_edge_proof_label (__main__.Controls.test_edge_proof_label) ... ok
+test_empty (__main__.Controls.test_empty) ... ok
+test_extra_cell (__main__.Controls.test_extra_cell) ... ok
+test_fenced_decoy (__main__.Controls.test_fenced_decoy) ... ok
+test_l5_conflict (__main__.Controls.test_l5_conflict) ... ok
+test_l5_joins (__main__.Controls.test_l5_joins) ... ok
+test_l5_missing_repeat (__main__.Controls.test_l5_missing_repeat) ... ok
+test_missing_edge (__main__.Controls.test_missing_edge) ... ok
+test_missing_finding (__main__.Controls.test_missing_finding) ... ok
+test_missing_l5 (__main__.Controls.test_missing_l5) ... ok
+test_padding_key (__main__.Controls.test_padding_key) ... ok
+test_preserved (__main__.Controls.test_preserved) ... ok
+test_status_promotion (__main__.Controls.test_status_promotion) ... ok
+test_unallocated_difference (__main__.Controls.test_unallocated_difference) ... ok
+test_unclosed_fence (__main__.Controls.test_unclosed_fence) ... ok
+test_union_duplicate (__main__.Controls.test_union_duplicate) ... ok
+test_union_missing (__main__.Controls.test_union_missing) ... ok
+test_unknown_edge (__main__.Controls.test_unknown_edge) ... ok
+test_unknown_key (__main__.Controls.test_unknown_key) ... ok
+test_unknown_route (__main__.Controls.test_unknown_route) ... ok
+test_unterminated (__main__.Controls.test_unterminated) ... ok
+test_valid (__main__.Controls.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.005s
+
+OK
+
+{
+  "all_distinct_literal_l5_keys": 104,
+  "all_l5_occurrences": 108,
+  "attached_source_identity_checks": [
+    {
+      "bytes": 70805,
+      "git_blob": "b8187f457becb0a5a6bdb591407986c1f8cc3ec3",
+      "name": "RTG_PRE_LEGACY_DSN_v0_8.md",
+      "sha256": "22ecf37869cd1192b7fc3a13efe364d6cc2644928f4ecf5afe38e0ad8b95a446"
+    },
+    {
+      "bytes": 138141,
+      "git_blob": "e3ada31d86d7a0a5d33b39f96f22ddb80b6b79d1",
+      "name": "RTG_L0_L1_L2_BRIDGE_LEGACY_DSN_v0_7.md",
+      "sha256": "3b707c90eb5e048717513c6ba161b738d0d1d4cd341eb0a125fb15779afd7e13"
+    }
+  ],
+  "catalogue_check": "PASS",
+  "checker_dependency": {
+    "bytes": 10339,
+    "git_blob": "a510d60aa36f28b1874538d22e06d0abb24942b0",
+    "sha256": "66ff1bd77ea5703ef6428b90c55fd6e2b9b154431c88ecb1888db0392594567f"
+  },
+  "complete_source_census": "NOT_ASSERTED",
+  "difference_status": "UNALLOCATED_PENDING_G0_NOT_AN_IDENTIFIED_FINDING",
+  "historically_declared_denominator": 354,
+  "incoming_package_identity_check": {
+    "commit": "3179ae598e80d19a2e05039c1fb00094c9522477",
+    "listed_files_verified": 23
+  },
+  "independent_acceptances": 0,
+  "inputs": [
+    {
+      "bytes": 26108,
+      "finding_count": 18,
+      "git_blob": "ce930f59ef365127630623f9478d2c1a17b94350",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_INITIAL_D1_D2_SNAPSHOT_20261203.md",
+      "sha256": "ad9b3d766e6ca3c127a6a8ec93208abf872c5cf582b99808c1fb41ac41db6f3f"
+    },
+    {
+      "bytes": 25730,
+      "finding_count": 55,
+      "git_blob": "3f089280811944d601b8b415da54d3cc3ca82798",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D1_20261203.md",
+      "sha256": "3442b6c2688456cef8dc8a9416ff720f90eeee1e94e44d74fe2b099acc5c0dfe"
+    },
+    {
+      "bytes": 28652,
+      "finding_count": 65,
+      "git_blob": "d37ccd3a01a387894818e16c70caeb107f9f550f",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md",
+      "sha256": "3dfd11caff1c836e6e0e3dbc271694a6434b6b981fd56787fb1b0103eb0c3db7"
+    },
+    {
+      "bytes": 19866,
+      "finding_count": 24,
+      "git_blob": "c1a2e0c844a8d4f46501174a43e5c00acf7f8ea5",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D3_20261203.md",
+      "sha256": "5b2e3a463bf617fff331d14e04f785f64badecd6d2283f6e6c843989f37752eb"
+    },
+    {
+      "bytes": 46197,
+      "finding_count": 98,
+      "git_blob": "824bf4fcb182d5900513cbbec4378db662f8f64f",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+      "sha256": "6c9b7662df8b9a2ff2ba5fef230331fab0126f45c667c371f99ba2a9765e61f6"
+    },
+    {
+      "bytes": 28115,
+      "finding_count": 20,
+      "git_blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+      "sha256": "89de4b126ef09bcf5a77122465decd4d130b66ecbf539cb3636a2e2652216b6f"
+    },
+    {
+      "bytes": 25736,
+      "finding_count": 35,
+      "git_blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+      "sha256": "75e200f0c9b65ae9f0bcdd034e64d10bc1c6873df7b97a8ebe665ddd91cc1328"
+    },
+    {
+      "bytes": 23492,
+      "finding_count": 38,
+      "git_blob": "bfa352a3611e21b7e0f34dde2161ced86221707f",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D6_20261203.md",
+      "sha256": "c4342e0cd3bc380a37565da741f742378dc9be7b3fae4b9e451560d9b92fb67b"
+    }
+  ],
+  "l5_occurrences": 17,
+  "l5_physical_loci": 12,
+  "l5_proposals": {
+    "KEEP": 7,
+    "RETIRE": 2,
+    "REWORD": 8
+  },
+  "new_original_key_treatments": 38,
+  "owner_certificate_replay": "NOT_RUN",
+  "package_treatment_union": 353,
+  "readiness": "NOT_READY",
+  "schema": "atlas-d6-keys/1",
+  "script": {
+    "bytes": 11217,
+    "git_blob": "3d5e82776134b0dd044251a0c3bbc00a120ac51e",
+    "sha256": "14f31de9381d0685b127288f0251ea614902851e891861e6b21dd1ffd1a7dbcb"
+  },
+  "selected_use_work_rows": 14,
+  "selected_use_work_rows_all_batches": 102,
+  "semantic_coverage": "NOT_TESTED",
+  "shared_cross_domain_keys": [
+    "AZ.A5",
+    "NUMGEN.N-R1",
+    "NUMGEN.N-S2",
+    "PROG.G6"
+  ],
+  "source_census_G0": "PENDING",
+  "unallocated_count_difference": 1
+}

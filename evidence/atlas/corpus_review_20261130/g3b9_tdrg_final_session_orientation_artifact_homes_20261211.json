@@ -1,0 +1,2177 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.10f.3",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN06",
+  "claim": "00189",
+  "parent": "31dbc7e11b8c740141e03d117f5c6740d02270ba",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "TDRG": {
+      "tag": "tdrg-v2.13",
+      "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+      "commit": "4e6bac05c2559716af8dde8d6cefafb6447447dd",
+      "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+      "bytes": 157863,
+      "lines_LF": 1199,
+      "manifest_sha256": "98b4cba5ecb30f23f9dd97be27a7896191aa514ddefc402fd129ea673f0357f6",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_discrete_historical.json",
+    "git_blob": "1562d515132d5d99a7d9a307f79dd338ed84bb86"
+  },
+  "D5": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+    "git_blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec"
+  },
+  "B7b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+    "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_missing_certificate_homes_20261210.json",
+    "git_blob": "926be0521d9bcf1964d6541304f3ef93113106bb"
+  },
+  "scope": {
+    "selected_prior_identities": 4,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 401,
+    "cumulative_B9_dispositions": 405,
+    "remaining_prior_identity_rows": 320,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 0,
+    "proposed_evidence_references": 2,
+    "proposed_cert_references": 1,
+    "proposed_provenance_references": 1,
+    "proposed_exclusions": 0,
+    "TDRG_prior_rows_with_B9_dispositions": 81,
+    "TDRG_remaining_definition_rows": 0,
+    "TDRG_remaining_claim_rows": 0,
+    "TDRG_remaining_lifecycle_rows": 0,
+    "TDRG_remaining_export_rows": 0,
+    "TDRG_remaining_artifact_rows": 0
+  },
+  "records": [
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ART-SESSION-SCRIPTS",
+      "home": 1391,
+      "layer": "D5.L5",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "FINAL_COPY_CUSTODY",
+      "action": "ATTACH_IMMUTABLE_UPLOAD_COPY_PROVENANCE",
+      "scope": "- [RID: TDRG-ART-SESSION-SCRIPTS] :: scripts of the TDR-24A/B/F, TDR-25/26, OPEN-POLICY-GEOMETRY and TDRG-RESPONSE-TENSOR entries of §2 (`tdr24a_decomposition.py`, `tdr24a_provenance.py`, `tdr24a_ratelaw.py`, `tdr24b_chi_refit.py`, `tdr24b_field_structure.py`, `tdr24f_consistency_audit.py`, `tdr24f_data_recompute.py`, `tdr24_observable_rank.py`, `tdr25_burst_bridge.py`, `tdr26_early_basin_classifier.py` with its two CSV outputs, `tdr24_policy_geometry/EXPERIMENT_DESIGN.md`, `tdr24_policy_geometry_classify.py`, `tdrg_response_tensor/BRANCH_CHARTER.md`, `response_tensor.py`, `dynamical_extractor.py`) :: `[ENG]` **held** by co-owner session claude01SKePJ as its final copies and uploaded unchanged to branch `upload/tdrg-session-scripts` (commit `386e9d4`, `SHA256SUMS.txt` there); placed on `main` after the atlas hash check. They are final copies, not shown to be the exact versions that produced each historical number.",
+      "repair": "Seventeen deposited final-copy members (including two TDR-26 CSVs, policy-geometry and response-tensor directories) and manifest, all 18 paths/blob IDs/sizes equal to immutable upload commit 386e9d44f1f819d89b5b0e0ce4f6cb18c6e08c8b at frozen tree. Fresh manifest SHA256 matches pinned checker/release hash; historical row check reports 17/17 member hash matches, not re-executed here. Preserve final-copy custody, not exact historical producer version, per-run inputs or causal/fitting authentication. The placed tree avoids reliance on the former temporary branch; no release-checker run this turn. Do not launch four policy-geometry runs or treat final-copy code and derived CSVs as new evidence of the held raw motifs. Retain earlier rank, conditional count, tail classifier and run-level filter guards. TDR-24A/B/F and TDR-25/26 source scopes, branch firewall and missing/held data unchanged.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-18",
+        "A-TDRG-19",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for source registry, selected code, output and historical receipts; exact path identity and selected fresh SHA256 as separately recorded; historical campaigns and release checks not rerun.",
+      "evidence_binding_state": "PENDING_G5; LOCATED_FILE_IDENTITY_AND_SELECTED_HASHES_NOT_HISTORICAL_EXECUTION_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 956,
+        "decl_text": "- [RID: TDRG-ART-SESSION-SCRIPTS] :: scripts of the TDR-24A/B/F, TDR-25/26, OPEN-POLICY-GEOMETRY and TDRG-RESPONSE-TENSOR entries of §2 (`tdr24a_decomposition.py`, `tdr24a_provenance.py`, `tdr24a_ratelaw.py`, `tdr24b_chi_refit.py`, `tdr24b_field_structure.py`, `tdr24f_consistency_audit.py`, `tdr24f_data_recompute.py`, `tdr24_observable_rank.py`, `tdr25_burst_bridge.py`, `tdr26_early_basin_classifier.py` with its two CSV outputs, `tdr24_policy_geometry/EXPERIMENT_DESIGN.md`, `tdr24_policy_geometry_classify.py`, `tdrg_response_tensor/BRANCH_CHARTER.md`, `response_tensor.py`, `dynamical_extractor.py`) :: `[ENG]` **held** by co-owner session claude01SKePJ as its final copies and uploaded unchanged to branch `upload/tdrg-session-scripts` (commit `386e9d4`, `SHA256SUMS.txt` there); placed on `main` after the atlas hash check. They are final copies, not shown to be the exact versions that produced each historical number.",
+        "statement_ranges": [
+          [
+            944,
+            944
+          ],
+          [
+            956,
+            956
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              944,
+              944
+            ],
+            "text": "Custody states (Methodology v1.4 §12): **placed** — in the repository, path and SHA-256; **replayed** — an output reproduced byte-for-byte from a placed input; **held** — outside the repository with SHA-256 recorded; **missing** — no original located. Held files are never reconstructed; a re-derivation is an independent contribution, not a recovery. *(hash check `records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md`.)*"
+          },
+          {
+            "range": [
+              956,
+              956
+            ],
+            "text": "- [RID: TDRG-ART-SESSION-SCRIPTS] :: scripts of the TDR-24A/B/F, TDR-25/26, OPEN-POLICY-GEOMETRY and TDRG-RESPONSE-TENSOR entries of §2 (`tdr24a_decomposition.py`, `tdr24a_provenance.py`, `tdr24a_ratelaw.py`, `tdr24b_chi_refit.py`, `tdr24b_field_structure.py`, `tdr24f_consistency_audit.py`, `tdr24f_data_recompute.py`, `tdr24_observable_rank.py`, `tdr25_burst_bridge.py`, `tdr26_early_basin_classifier.py` with its two CSV outputs, `tdr24_policy_geometry/EXPERIMENT_DESIGN.md`, `tdr24_policy_geometry_classify.py`, `tdrg_response_tensor/BRANCH_CHARTER.md`, `response_tensor.py`, `dynamical_extractor.py`) :: `[ENG]` **held** by co-owner session claude01SKePJ as its final copies and uploaded unchanged to branch `upload/tdrg-session-scripts` (commit `386e9d4`, `SHA256SUMS.txt` there); placed on `main` after the atlas hash check. They are final copies, not shown to be the exact versions that produced each historical number."
+          }
+        ],
+        "file_locators": [
+          {
+            "path": "upload/tdrg-session-scripts/SHA256SUMS.txt",
+            "git_blob": "26456dfd40d4e73a0a682ea3c7f06e0948ed7cd7",
+            "bytes": 1681,
+            "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+            "recomputed_sha256": "00ce64d9b9fc8039e81eb5cc2489248f3b71f5e0de33740f85bb0cb3696ac6e3",
+            "expected_sha256": "00ce64d9b9fc8039e81eb5cc2489248f3b71f5e0de33740f85bb0cb3696ac6e3"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdr24_observable_rank.py",
+            "git_blob": "b7e49b6ebc8af2dc82e33b20cc9b261eea70c398",
+            "bytes": 6879,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "b9712aa52716fc0a2485097cb5198be8eb2c6e0952143b902930b45c4babc524"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdr24_policy_geometry/EXPERIMENT_DESIGN.md",
+            "git_blob": "fdf80bb26b93e194f44372f299a63bd9b403b6f4",
+            "bytes": 9967,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "817a5e766e58aa5e779e2cefeb5e8b0010c9d4b09b650d74c176ca96503a812b"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdr24_policy_geometry/tdr24_policy_geometry_classify.py",
+            "git_blob": "1482dc47ca0fc1a73aee0dcd003869b91f7fcbf0",
+            "bytes": 9447,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "40797849fa0e084f8b9eefe810f9060ddbd567d38bc4eab062806802c9b9c7b2"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdr24a_decomposition.py",
+            "git_blob": "df13e8163256d3de947cc3b610f3d93d1964cede",
+            "bytes": 7109,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "b8aad619ff8bcc60a0ee6613a42cce88a218b2e2d909c514ebaa8b22030bc7fd"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdr24a_provenance.py",
+            "git_blob": "ea3550c5ffdcbf7fed7f08879ec93e5e4cfa47e4",
+            "bytes": 6623,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "7426c86e65358c34c959ac3b85c2d146954ab592db83b25f8631af3efb30827e"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdr24a_ratelaw.py",
+            "git_blob": "420084a912303d7129d00454c35f4b0f5e37b8c2",
+            "bytes": 8163,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "336e836d2d9ff0e58e97711be0ede04da95e2c21a47c06d8e94f1897f719dd13"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdr24b_chi_refit.py",
+            "git_blob": "df3e3ac692a3ac7d99cd15d5ee8b9c00bc27cf18",
+            "bytes": 6635,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "ca7eab0a921e174d05d4946090b4034003e84b04e87c4f3704f27460c13f9766"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdr24b_field_structure.py",
+            "git_blob": "45e94320e5674dc5a480f4133c8cd5a55a5a8f76",
+            "bytes": 5490,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "b9673b505e8e1dad4939646ea17f0e9054eb9f73396daa82852fbb78e9e0cabd"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdr24f_consistency_audit.py",
+            "git_blob": "c8f57d5928b3a5f62b486292d6c6117dadcc03da",
+            "bytes": 6442,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "e5e2e36b476e6ce222ecc39080ea3c98ccd89031f7b2859652f6e16d691bbc43"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdr24f_data_recompute.py",
+            "git_blob": "448a17ec80ad45d3e88713a6e6954e4ec2862a8d",
+            "bytes": 7675,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "7cd853e2c37e3c3f21a3573d423fae9db01c48411230ace7445d68053e89a150"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdr25_burst_bridge.py",
+            "git_blob": "679c7f787b5de39eba1c1fc2e6f622a2716429c3",
+            "bytes": 8320,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "a895bd1ad8f1755820aa7dc361ba4a59db6b7e718a4edec910670aa2985bac7a"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdr26_early_basin_N720_v17.csv",
+            "git_blob": "29d2617412043d9466cfaa97c32ac04a7768ea62",
+            "bytes": 38960,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "8291b2d4d8cfed08ab9a06ab8f1b814cba7ac03f5243f05a260c3bc7cca5d48a"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdr26_early_basin_N722_v17.csv",
+            "git_blob": "963a7deb6367b8ed66f060ca4437dd24920c5eec",
+            "bytes": 39246,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "d0ef9f14848beb6168952ba54f184f83e10a2e0382e1f0257f8e0b3a0b065945"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdr26_early_basin_classifier.py",
+            "git_blob": "8022451423b7cfd60942777f40028292f57b8340",
+            "bytes": 10574,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "17e634bfd8267038d9732a0f7f3dc7171b57319f857edd53557c83ca520dce1c"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdrg_response_tensor/BRANCH_CHARTER.md",
+            "git_blob": "37eacc460a4c258334be79c2936e263982006e10",
+            "bytes": 10597,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "69ef54a474dbd77ad2b82bd253340a321c1b041fe62efdeaf46d7829626539a6"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdrg_response_tensor/dynamical_extractor.py",
+            "git_blob": "804ef5354cfb14d53e8ef417beaad7a05760ab7d",
+            "bytes": 6969,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "05dabf56f26119168a232298340b714785d2d8693e00ae40669e4fc37e658a59"
+          },
+          {
+            "path": "upload/tdrg-session-scripts/tdrg_response_tensor/response_tensor.py",
+            "git_blob": "71ced7457a781c24ff6109a006a8c0e0644b44d1",
+            "bytes": 9574,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "3476b909d8b8c67291f0f2307ec5dfb80939a8c72355e46a89ac07cbfd682783"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L5",
+        "line": 1391,
+        "id": "TDRG-ART-SESSION-SCRIPTS",
+        "old_text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; LOCATED_FILE_IDENTITY_AND_SELECTED_HASHES_NOT_HISTORICAL_EXECUTION_AUTHENTICATION",
+        "attachment_note": "Separate RID-keyed evidence/provenance attachment; no new scientific node."
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+        "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee",
+        "row_index": 130,
+        "record": {
+          "owner": "TDRG",
+          "artifact_id": "TDRG-ART-SESSION-SCRIPTS",
+          "prior_source_line": 956,
+          "prior_plan": "— | Typed evidence link/custody in D5.G11; link filename readouts L1326",
+          "source_registration": [
+            {
+              "line": 956,
+              "text": "- [RID: TDRG-ART-SESSION-SCRIPTS] :: scripts of the TDR-24A/B/F, TDR-25/26, OPEN-POLICY-GEOMETRY and TDRG-RESPONSE-TENSOR entries of §2 (`tdr24a_decomposition.py`, `tdr24a_provenance.py`, `tdr24a_ratelaw.py`, `tdr24b_chi_refit.py`, `tdr24b_field_structure.py`, `tdr24f_consistency_audit.py`, `tdr24f_data_recompute.py`, `tdr24_observable_rank.py`, `tdr25_burst_bridge.py`, `tdr26_early_basin_classifier.py` with its two CSV outputs, `tdr24_policy_geometry/EXPERIMENT_DESIGN.md`, `tdr24_policy_geometry_classify.py`, `tdrg_response_tensor/BRANCH_CHARTER.md`, `response_tensor.py`, `dynamical_extractor.py`) :: `[ENG]` **held** by co-owner session claude01SKePJ as its final copies and uploaded unchanged to branch `upload/tdrg-session-scripts` (commit `386e9d4`, `SHA256SUMS.txt` there); placed on `main` after the atlas hash check. They are final copies, not shown to be the exact versions that produced each historical number."
+            }
+          ],
+          "source_other_id_occurrences": [
+            {
+              "line": 922,
+              "text": "| TDRG-ART-SESSION-SCRIPTS, TDRG-ART-ORIENT-V2-12-14, TDRG-ART-ORIENT-COVARIANCE-CHECKS | artifacts | §8 | — |",
+              "role": "LITERAL_REFERENCE_CONTEXT_NOT_VERIFIED_BINDING"
+            }
+          ],
+          "source_printed_filenames": [
+            {
+              "printed_filename": "tdr24a_decomposition.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-session-scripts/tdr24a_decomposition.py",
+                  "git_blob": "df13e8163256d3de947cc3b610f3d93d1964cede",
+                  "size": 7109
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "tdr24a_provenance.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-session-scripts/tdr24a_provenance.py",
+                  "git_blob": "ea3550c5ffdcbf7fed7f08879ec93e5e4cfa47e4",
+                  "size": 6623
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "tdr24a_ratelaw.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-session-scripts/tdr24a_ratelaw.py",
+                  "git_blob": "420084a912303d7129d00454c35f4b0f5e37b8c2",
+                  "size": 8163
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "tdr24b_chi_refit.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-session-scripts/tdr24b_chi_refit.py",
+                  "git_blob": "df3e3ac692a3ac7d99cd15d5ee8b9c00bc27cf18",
+                  "size": 6635
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "tdr24b_field_structure.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-session-scripts/tdr24b_field_structure.py",
+                  "git_blob": "45e94320e5674dc5a480f4133c8cd5a55a5a8f76",
+                  "size": 5490
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "tdr24f_consistency_audit.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-session-scripts/tdr24f_consistency_audit.py",
+                  "git_blob": "c8f57d5928b3a5f62b486292d6c6117dadcc03da",
+                  "size": 6442
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "tdr24f_data_recompute.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-session-scripts/tdr24f_data_recompute.py",
+                  "git_blob": "448a17ec80ad45d3e88713a6e6954e4ec2862a8d",
+                  "size": 7675
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "tdr24_observable_rank.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-session-scripts/tdr24_observable_rank.py",
+                  "git_blob": "b7e49b6ebc8af2dc82e33b20cc9b261eea70c398",
+                  "size": 6879
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "tdr25_burst_bridge.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-session-scripts/tdr25_burst_bridge.py",
+                  "git_blob": "679c7f787b5de39eba1c1fc2e6f622a2716429c3",
+                  "size": 8320
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "tdr26_early_basin_classifier.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-session-scripts/tdr26_early_basin_classifier.py",
+                  "git_blob": "8022451423b7cfd60942777f40028292f57b8340",
+                  "size": 10574
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "tdr24_policy_geometry/EXPERIMENT_DESIGN.md",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-session-scripts/tdr24_policy_geometry/EXPERIMENT_DESIGN.md",
+                  "git_blob": "fdf80bb26b93e194f44372f299a63bd9b403b6f4",
+                  "size": 9967
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "tdr24_policy_geometry_classify.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-session-scripts/tdr24_policy_geometry/tdr24_policy_geometry_classify.py",
+                  "git_blob": "1482dc47ca0fc1a73aee0dcd003869b91f7fcbf0",
+                  "size": 9447
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "tdrg_response_tensor/BRANCH_CHARTER.md",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-session-scripts/tdrg_response_tensor/BRANCH_CHARTER.md",
+                  "git_blob": "37eacc460a4c258334be79c2936e263982006e10",
+                  "size": 10597
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "response_tensor.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-session-scripts/tdrg_response_tensor/response_tensor.py",
+                  "git_blob": "71ced7457a781c24ff6109a006a8c0e0644b44d1",
+                  "size": 9574
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "dynamical_extractor.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-session-scripts/tdrg_response_tensor/dynamical_extractor.py",
+                  "git_blob": "804ef5354cfb14d53e8ef417beaad7a05760ab7d",
+                  "size": 6969
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "SHA256SUMS.txt",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "evidence/atlas/dyad_inbox_20261030/cert_runs/SHA256SUMS.txt",
+                  "git_blob": "c91d4d2a28cc2c816937f6f9075e3350b6c4bd5a",
+                  "size": 736
+                },
+                {
+                  "path": "evidence/dyad/bridge-note-v1-1/SHA256SUMS.txt",
+                  "git_blob": "10c9adc1fcf9eb0d8f682acf6c61b2b690e1c2b3",
+                  "size": 1135
+                },
+                {
+                  "path": "evidence/dyad/inbox-20261030/SHA256SUMS.txt",
+                  "git_blob": "ac42865119d8b863026ab9116399868957c434f8",
+                  "size": 1214
+                },
+                {
+                  "path": "evidence/dyad/inbox-20261112/SHA256SUMS.txt",
+                  "git_blob": "a81efd6ec9814c030311bd512dee8897f6444f4a",
+                  "size": 290
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/SHA256SUMS.txt",
+                  "git_blob": "507ea0ffcea42ebc284d1d99f6c482f88e238946",
+                  "size": 1126
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/adaptive-k4/SHA256SUMS.txt",
+                  "git_blob": "521f11b9c32a885ca96fc352d365567603dcf78c",
+                  "size": 3866
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/adaptive-k4/run-local/driver/SHA256SUMS.txt",
+                  "git_blob": "66882bf723a90cdf9d302c36c29c25b0429be479",
+                  "size": 567
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/f1-tube/SHA256SUMS.txt",
+                  "git_blob": "6c26eca0c02ca51c9de6d3a86ebacdf6ce26b389",
+                  "size": 2142
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/f2-selective/SHA256SUMS.txt",
+                  "git_blob": "252d99e74135474b1cd7960666dc8e777015ed66",
+                  "size": 4041
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/f2-tube/SHA256SUMS.txt",
+                  "git_blob": "6201d893bd565d2b7d3124809c07add136a37aa4",
+                  "size": 2321
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/f3-horizon/SHA256SUMS.txt",
+                  "git_blob": "42da3037d43a0beac5c23e76f12970440068862c",
+                  "size": 3416
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/f3-horizon/run-local/h3/SHA256SUMS.txt",
+                  "git_blob": "2fa4c870e44b32a59159c06e8293d371c238dc69",
+                  "size": 319
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/f3-horizon/run-local/refine2/SHA256SUMS.txt",
+                  "git_blob": "b02a5f635f57b8ced92b2fc1a2a2c63993ddfe49",
+                  "size": 319
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/h3-refined/SHA256SUMS.txt",
+                  "git_blob": "cc7e07b0d0948342eb2d8cc4bf77e6a7c8c52cf5",
+                  "size": 3455
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/h3-refined/run-local/h3_324/SHA256SUMS.txt",
+                  "git_blob": "04ba978052928a978df7056864150b535e57bfbf",
+                  "size": 319
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/h3-refined/run-local/h3_split2/SHA256SUMS.txt",
+                  "git_blob": "0ed92a44a2b2aa54f40b9c6bddcb8f952d2b95eb",
+                  "size": 319
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/k5/SHA256SUMS.txt",
+                  "git_blob": "8e665dd52d7d9ad46b25c0425846ba9d6014cd22",
+                  "size": 1274
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/mv-pilot/SHA256SUMS.txt",
+                  "git_blob": "93a3a094fb0936681259a83b7eb383a849a73a64",
+                  "size": 3874
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/mv-pilot/run-local/driver/SHA256SUMS.txt",
+                  "git_blob": "23207a6e14d7fcdf6fb976d4f27d7bf735ef50ae",
+                  "size": 322
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/mv-resume-k4/SHA256SUMS.txt",
+                  "git_blob": "6f167e68c0a365f0e624c4eef64213d8ede1ed1f",
+                  "size": 4182
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/mv-resume-k4/run-local/driver/SHA256SUMS.txt",
+                  "git_blob": "8bcdf2c92c0f0e6fe77cad07c2886bdb95e8ad38",
+                  "size": 567
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/package-rerun/SHA256SUMS.txt",
+                  "git_blob": "53edd0d7447430616d3cbd68accb686882812f84",
+                  "size": 1518
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/realleg-scale/SHA256SUMS.txt",
+                  "git_blob": "9cd872ccc3057a964539de4bf28c05ddc85d8822",
+                  "size": 181
+                },
+                {
+                  "path": "evidence/dyad/open20-an/lit-inf014-inf015/SHA256SUMS.txt",
+                  "git_blob": "29b8e1bd86fc4c6a38899cde72a8f8a8a8beeb51",
+                  "size": 607
+                },
+                {
+                  "path": "evidence/dyad/open20-an/lit-subpetal-reply/SHA256SUMS.txt",
+                  "git_blob": "eedde7a06d6d554f21739a35fba9d434cb9545a8",
+                  "size": 595
+                },
+                {
+                  "path": "evidence/dyad/open20-an/seed/SHA256SUMS.txt",
+                  "git_blob": "64f03765a8c09de2c4d2dc515364390715f2e322",
+                  "size": 748
+                },
+                {
+                  "path": "evidence/dyad/open20-an/stage2/SHA256SUMS.txt",
+                  "git_blob": "77fe33b43d75db72c7541c04cf7ad97210fd61b5",
+                  "size": 1818
+                },
+                {
+                  "path": "evidence/dyad/open20-an/stage2b/SHA256SUMS.txt",
+                  "git_blob": "a597d79603df5e058e0ff42da80c07e6388b613f",
+                  "size": 775
+                },
+                {
+                  "path": "evidence/dyad/open20-an/stage3-route/SHA256SUMS.txt",
+                  "git_blob": "127ce3897f0ac8f0fbbe2d75fbe2b85717cf74fb",
+                  "size": 773
+                },
+                {
+                  "path": "evidence/dyad/open20-an/stage3b-design/SHA256SUMS.txt",
+                  "git_blob": "27d1e9713416c37bca8fffdd580868f2deff56a1",
+                  "size": 607
+                },
+                {
+                  "path": "evidence/dyad/open20-an/stage3c-b/selftest-server-r3/SHA256SUMS.txt",
+                  "git_blob": "159336a0132ce983442084ef4b7888c327521866",
+                  "size": 6234
+                },
+                {
+                  "path": "evidence/dyad/open20-an/stage3c-b/selftest/SHA256SUMS.txt",
+                  "git_blob": "a50d8060526c1bd2775fa371e426d6aa8b979a4a",
+                  "size": 6234
+                },
+                {
+                  "path": "evidence/dyad/open20-an/wall-constants/SHA256SUMS.txt",
+                  "git_blob": "1c73f560a04752a30fe616b99d062903a0eed921",
+                  "size": 211
+                },
+                {
+                  "path": "evidence/dyad/s1-open21-sharp/SHA256SUMS.txt",
+                  "git_blob": "641982ef8481db6a7e7f76ee6b02b00f6d2f6e05",
+                  "size": 1107
+                },
+                {
+                  "path": "evidence/dyad/v6.4.20/SHA256SUMS.txt",
+                  "git_blob": "25ff7eb52f0e110f57ae222c8b9cdfaa8a4957ca",
+                  "size": 1135
+                },
+                {
+                  "path": "evidence/dyad/v6.4.23/SHA256SUMS.txt",
+                  "git_blob": "b6f2873773ca95a0ee1022e9e018676529d20a6c",
+                  "size": 690
+                },
+                {
+                  "path": "evidence/dyad/v6.4.24/SHA256SUMS.txt",
+                  "git_blob": "c0bbcb5aae811488118c0624cf9793cf2105db0b",
+                  "size": 690
+                },
+                {
+                  "path": "evidence/rer/r1/SHA256SUMS.txt",
+                  "git_blob": "256db16741e33f19b9f7fdb5c7776a9f36292dff",
+                  "size": 555
+                },
+                {
+                  "path": "evidence/rer/r1/preparer/SHA256SUMS.txt",
+                  "git_blob": "8cb2dfe4c99d59cfed7fc5b32ab65bd6417edc3a",
+                  "size": 386
+                },
+                {
+                  "path": "evidence/tdrg/disposition/SHA256SUMS.txt",
+                  "git_blob": "54d3b97568007716047e6db7abc41546e05bba4a",
+                  "size": 846
+                },
+                {
+                  "path": "evidence/tdrg/inbox_20261112/SHA256SUMS.txt",
+                  "git_blob": "281c6cf5abf446e84077ee43378263eeaa255d9d",
+                  "size": 611
+                },
+                {
+                  "path": "evidence/uvm/i4-t100-packs/SHA256SUMS.txt",
+                  "git_blob": "dc64abcd52fd8438d9f58d2a693e7df61c6c5fe6",
+                  "size": 755
+                },
+                {
+                  "path": "evidence/uvm/open-m-3g-mini-repro/SHA256SUMS.txt",
+                  "git_blob": "3b457d75b9406b6435de3da46c95e60ae79aea6d",
+                  "size": 159
+                },
+                {
+                  "path": "evidence/uvm/open-m6-stage1/SHA256SUMS.txt",
+                  "git_blob": "858364f961db893c216a99732d57b7c31c887338",
+                  "size": 514
+                },
+                {
+                  "path": "records/recog/handover_20261023/SHA256SUMS.txt",
+                  "git_blob": "c28c09c650047d42b3600e7bc8aa238059cbf5a7",
+                  "size": 20565
+                },
+                {
+                  "path": "upload/corpus-originals-20261123/SHA256SUMS.txt",
+                  "git_blob": "bf3ae102e2a316b2f2410053af5f08048c441cb3",
+                  "size": 55194
+                },
+                {
+                  "path": "upload/dyad-sources/rtg-engine/SHA256SUMS.txt",
+                  "git_blob": "9b4e571c09fa64544b9a5926725430deedba1573",
+                  "size": 1559
+                },
+                {
+                  "path": "upload/gen-records/SHA256SUMS.txt",
+                  "git_blob": "1e92ecc3e3d6753da5456fe2b212143ecfebf59d",
+                  "size": 3793
+                },
+                {
+                  "path": "upload/numgen-records/SHA256SUMS.txt",
+                  "git_blob": "c372323294ab0fa6c08407593172b6088d16a736",
+                  "size": 27784
+                },
+                {
+                  "path": "upload/ofn-gaussian-cascade-20261126/SHA256SUMS.txt",
+                  "git_blob": "601dc6814880f4937fca3758193542a198a22ea0",
+                  "size": 426
+                },
+                {
+                  "path": "upload/ofn-gaussian-review-20261126/SHA256SUMS.txt",
+                  "git_blob": "0425b5d4206b7f44c0c4f1416d811bdbed0812b1",
+                  "size": 112
+                },
+                {
+                  "path": "upload/ofn-records/SHA256SUMS.txt",
+                  "git_blob": "bf42bf58480c2b3a9c19edea862ed9fe3c00e818",
+                  "size": 1954
+                },
+                {
+                  "path": "upload/ofn-strobe-boundary-stage1-20261126/SHA256SUMS.txt",
+                  "git_blob": "f44da2800beb80f016e1e279e2e5ff39d486376c",
+                  "size": 198
+                },
+                {
+                  "path": "upload/ofn-strobe-boundary-stage2a-20261126/SHA256SUMS.txt",
+                  "git_blob": "62544d050d27245f6dfbdb705b3ff158ca37e02b",
+                  "size": 222
+                },
+                {
+                  "path": "upload/ofn-strobe-boundary-stage2b-20261126/SHA256SUMS.txt",
+                  "git_blob": "85e42d6a3b386748ae1b2ce9839aa2e735e87d0f",
+                  "size": 200
+                },
+                {
+                  "path": "upload/ofn-strobe-boundary-stage2c-20261127/SHA256SUMS.txt",
+                  "git_blob": "04d60e27ed4867d0a9c40703362f894e6d6b802a",
+                  "size": 200
+                },
+                {
+                  "path": "upload/ofn-strobe-boundary-stage2d-20261127/SHA256SUMS.txt",
+                  "git_blob": "b0d7e29a86d04fef83f93bdb58a2c65bd8521f34",
+                  "size": 200
+                },
+                {
+                  "path": "upload/tdrg-session-scripts/SHA256SUMS.txt",
+                  "git_blob": "26456dfd40d4e73a0a682ea3c7f06e0948ed7cd7",
+                  "size": 1681
+                },
+                {
+                  "path": "upload/uvm-i4-microstates/SHA256SUMS.txt",
+                  "git_blob": "69922cf5fb25076921189ec626c0181719c0078f",
+                  "size": 3047
+                },
+                {
+                  "path": "upload/uvm-open-m6-independent-check/SHA256SUMS.txt",
+                  "git_blob": "f4d3b367a6f19465221a822cab05d61356bd57a6",
+                  "size": 212
+                },
+                {
+                  "path": "upload/uvm-originals/SHA256SUMS.txt",
+                  "git_blob": "5e117d4717a681d99297063db00e93ca3591c445",
+                  "size": 2978
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            }
+          ],
+          "tree_locator_state": "ALL_EXTRACTED_NAMES_HAVE_CANDIDATES",
+          "atlas_filename_mentions": [
+            1326
+          ],
+          "proposed_atlas_loci": [
+            {
+              "line": 1326,
+              "excerpt": "*TDRG:OPEN-POLICY-GEOMETRY DEF (compute-gated, not run) | test 𝒪(N,k/N,π)=?f(N,k/N)g(π); Exp-0 = existing scan (0 runs); Exp-1 policy slice N=840, k/N=1/15 × 3 policies; Exp-2 k/N sweep {1/30…1/8} at N=480, 840; 4 new runs; outcome cases 1 smooth (k/N exponents ±0.05), 2 bending (>0.10), 3 piecewise; scripts EXPERIMENT_DESIGN.md, tdr24_policy_geometry_classify.py, tdr24_observable_rank.py; no more fitting on the sat"
+            },
+            {
+              "line": 1391,
+              "excerpt": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKE"
+            }
+          ],
+          "evidence_route": "PROVENANCE_SUPPORT",
+          "scope_note": "Placed final copies not established exact historical producer versions; no reproduction claim.",
+          "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+        }
+      },
+      "reference_only_loci": [
+        {
+          "line": 1326,
+          "text": "*TDRG:OPEN-POLICY-GEOMETRY DEF (compute-gated, not run) | test 𝒪(N,k/N,π)=?f(N,k/N)g(π); Exp-0 = existing scan (0 runs); Exp-1 policy slice N=840, k/N=1/15 × 3 policies; Exp-2 k/N sweep {1/30…1/8} at N=480, 840; 4 new runs; outcome cases 1 smooth (k/N exponents ±0.05), 2 bending (>0.10), 3 piecewise; scripts EXPERIMENT_DESIGN.md, tdr24_policy_geometry_classify.py, tdr24_observable_rank.py; no more fitting on the saturated corpus @TDRG",
+          "role": "EVIDENCE_OR_CUSTODY_NAVIGATION_NOT_SECOND_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ART-ORIENT-V2-12-14",
+      "home": 1267,
+      "layer": "D5.L1",
+      "type": "PROPOSED_EVIDENCE_REFERENCE",
+      "grade": "ENG",
+      "route": "REFERENCE_IMPLEMENTATION",
+      "action": "RETAIN_HASH_BOUND_REFERENCE_IMPLEMENTATION_AND_ALTERNATIVE_FIREWALL",
+      "scope": "- [RID: TDRG-ART-ORIENT-V2-12-14] :: `evidence/tdrg/scripts/tdrg_orient_v2_12_14.py` :: reference implementation of TDRG-DEF-ORIENT (drop-in `orient_path`) and of the recorded G-alternative :: `[ENG]` **placed**; exercised by the v2.12.14 checker.",
+      "repair": "Reference implementation read; fresh SHA256 matches token-law manifest dependency. make_orient preserves path length two, uses signed defect-error sum S, then E=signed_centered(delta[end]-delta[start]); S=0 with E=0 or N/2 returns None and records tie. make_orient_g_alternative is separately recorded, not adopted; G used only on the antipodal P3 stratum, tie elsewhere as specified. Dependence on pinned engine signed_centered/signed_defect_error and counters remains explicit. This library is a drop-in selector, not a patched engine release, not proof of all policies or recomputation of historical v18 BIND3/motif campaigns. Retain prior A-TDRG-05 abstract and finite covariance boundaries, largest_center label tie-break exception, historical release checker and NUMGEN receiving update; no new semantic use or repin.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-03",
+        "A-TDRG-05",
+        "A-TDRG-20",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for source registry, selected code, output and historical receipts; exact path identity and selected fresh SHA256 as separately recorded; historical campaigns and release checks not rerun.",
+      "evidence_binding_state": "PENDING_G5; LOCATED_FILE_IDENTITY_AND_SELECTED_HASHES_NOT_HISTORICAL_EXECUTION_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 957,
+        "decl_text": "- [RID: TDRG-ART-ORIENT-V2-12-14] :: `evidence/tdrg/scripts/tdrg_orient_v2_12_14.py` :: reference implementation of TDRG-DEF-ORIENT (drop-in `orient_path`) and of the recorded G-alternative :: `[ENG]` **placed**; exercised by the v2.12.14 checker.",
+        "statement_ranges": [
+          [
+            944,
+            944
+          ],
+          [
+            957,
+            957
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              944,
+              944
+            ],
+            "text": "Custody states (Methodology v1.4 §12): **placed** — in the repository, path and SHA-256; **replayed** — an output reproduced byte-for-byte from a placed input; **held** — outside the repository with SHA-256 recorded; **missing** — no original located. Held files are never reconstructed; a re-derivation is an independent contribution, not a recovery. *(hash check `records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md`.)*"
+          },
+          {
+            "range": [
+              957,
+              957
+            ],
+            "text": "- [RID: TDRG-ART-ORIENT-V2-12-14] :: `evidence/tdrg/scripts/tdrg_orient_v2_12_14.py` :: reference implementation of TDRG-DEF-ORIENT (drop-in `orient_path`) and of the recorded G-alternative :: `[ENG]` **placed**; exercised by the v2.12.14 checker."
+          }
+        ],
+        "file_locators": [
+          {
+            "path": "evidence/tdrg/scripts/tdrg_orient_v2_12_14.py",
+            "git_blob": "422b80bb3791d0c91e9fa2e63811e32d8d76e9e9",
+            "bytes": 3098,
+            "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+            "recomputed_sha256": "ca59e9b9a1bb260a6600f3f793adea488ba40c416879673219dc30f21f77d59c",
+            "expected_sha256": "ca59e9b9a1bb260a6600f3f793adea488ba40c416879673219dc30f21f77d59c"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L1",
+        "line": 1267,
+        "id": "TDRG-ART-ORIENT-V2-12-14",
+        "old_text": "TDRG-DEF-ORIENT DEF (alias TDRG-ORIENT) | P_n listed [v₁..v_n]: S=Σ signed_defect_error(θ_{v_i},θ_{v_{i+1}},N) (TDRG-DEF-SIGNED-DEFECT-ERROR; reversal-odd on defect edges since |·|≤k<N/6); S>0 forward, S<0 reversed; S=0 ⇒ E=signed_centered(δ_{v_n}−δ_{v_1},N) (TDRG-DEF-SIGNED-CENTERED, representative in (−N/2,N/2] — the half-open choice makes signed_centered(±N/2)=+N/2): 0<E<N/2 forward, −N/2<E<0 reversed; S=0 ∧ 2E≡0 (E∈{0,N/2}) ⇒ balanced path-tie (no orientation from the declared invariants; policies treat it as before: bound_path_tie/bound_symmetric inert, trap/bound_multistar ambiguous) | superseded completion: v2.12.13 declared the tie only at S=E=0, and at S=0 ∧ E≡N/2 the v17/v18 engine oriented \"forward\" relative to the node-ID listing (raw_ordered_path) — the arbitrary-label fallback Appendix B rejects; every motif-log and BIND3 result stems from it and is kept [conv: v18 path orientation] EV-NOT-RERUN | reference implementation evidence/tdrg/scripts/tdrg_orient_v2_12_14.py (TDRG-ART-ORIENT-V2-12-14) | >NUMGEN DISC-1/DISC-2 (re-annotation NUMGEN's), OFN REQ-O09-05 (answered), AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 (engine convention of their scopes) @TDRG§6.3",
+        "type": "PROPOSED_EVIDENCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; LOCATED_FILE_IDENTITY_AND_SELECTED_HASHES_NOT_HISTORICAL_EXECUTION_AUTHENTICATION",
+        "attachment_note": "Separate RID-keyed evidence/provenance attachment; no new scientific node."
+      },
+      "prior_candidates": [
+        [
+          1267,
+          "D5.L1",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [
+        {
+          "line": 1391,
+          "text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+          "role": "EVIDENCE_OR_CUSTODY_NAVIGATION_NOT_SECOND_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ART-ORIENT-COVARIANCE-CHECKS",
+      "home": 1391,
+      "layer": "D5.L5",
+      "type": "PROPOSED_EVIDENCE_REFERENCE",
+      "grade": "ENG",
+      "route": "PLACED_FINITE_CHECKS",
+      "action": "ATTACH_ORIENTATION_RECEIPTS_SEPARATE_FROM_LEGACY_CAMPAIGNS",
+      "scope": "- [RID: TDRG-ART-ORIENT-COVARIANCE-CHECKS] :: `evidence/tdrg/disposition/` (equivariance check, antipodal and multistar fixtures, mirror probe, engine replay log; `SHA256SUMS.txt`) and the v2.12.14 builder and checker (`evidence/tdrg/scripts/build_tdrg_v2_12_14.py`, `check_tdrg_v2_12_14.py`) :: evidence for the v2.12.14 entries of §6.3, §6.6 and §6.12 :: `[ENG]` **placed**.",
+      "repair": "Nine disposition manifest entries located, manifest and equivariance JSON freshly SHA256 matched, release checker hash freshly matched. Builder and remaining named files located; historical gate/row-check evidence attributed, not rerun. Historical owner JSON: N24 three-node 331776 reduced states for k1,k3 per generator (01),(12); v18 failures 72/72 and168/168, both reference tie and unadopted G alternative zero. Four-node 100000 samples per variant/policy, v18 112, amended variants zero; this is finite N24 narrow-band evidence, cannot clear largest_center equal-degree multistar exception (four-node graph limitation retained). Sampled phase shift zero, not exhaustive shift proof. Antipodal fixture, multistar negative control and mirror probe separate; mirror inventory not mirror step symmetry. Two historical engine replays under superseded v18, no fresh replay. Whole reduced-universe orientation census separate Atlas evidence and owner rerun; no original BIND3 exposure measurement or proof of current-rule historical numbers. Keep separate reference navigation at L1267 and relevant result readouts, no duplicate scientific node or owner grade change.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-20",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for source registry, selected code, output and historical receipts; exact path identity and selected fresh SHA256 as separately recorded; historical campaigns and release checks not rerun.",
+      "evidence_binding_state": "PENDING_G5; LOCATED_FILE_IDENTITY_AND_SELECTED_HASHES_NOT_HISTORICAL_EXECUTION_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 958,
+        "decl_text": "- [RID: TDRG-ART-ORIENT-COVARIANCE-CHECKS] :: `evidence/tdrg/disposition/` (equivariance check, antipodal and multistar fixtures, mirror probe, engine replay log; `SHA256SUMS.txt`) and the v2.12.14 builder and checker (`evidence/tdrg/scripts/build_tdrg_v2_12_14.py`, `check_tdrg_v2_12_14.py`) :: evidence for the v2.12.14 entries of §6.3, §6.6 and §6.12 :: `[ENG]` **placed**.",
+        "statement_ranges": [
+          [
+            944,
+            944
+          ],
+          [
+            958,
+            958
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              944,
+              944
+            ],
+            "text": "Custody states (Methodology v1.4 §12): **placed** — in the repository, path and SHA-256; **replayed** — an output reproduced byte-for-byte from a placed input; **held** — outside the repository with SHA-256 recorded; **missing** — no original located. Held files are never reconstructed; a re-derivation is an independent contribution, not a recovery. *(hash check `records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md`.)*"
+          },
+          {
+            "range": [
+              958,
+              958
+            ],
+            "text": "- [RID: TDRG-ART-ORIENT-COVARIANCE-CHECKS] :: `evidence/tdrg/disposition/` (equivariance check, antipodal and multistar fixtures, mirror probe, engine replay log; `SHA256SUMS.txt`) and the v2.12.14 builder and checker (`evidence/tdrg/scripts/build_tdrg_v2_12_14.py`, `check_tdrg_v2_12_14.py`) :: evidence for the v2.12.14 entries of §6.3, §6.6 and §6.12 :: `[ENG]` **placed**."
+          }
+        ],
+        "file_locators": [
+          {
+            "path": "evidence/tdrg/disposition/SHA256SUMS.txt",
+            "git_blob": "54d3b97568007716047e6db7abc41546e05bba4a",
+            "bytes": 846,
+            "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+            "recomputed_sha256": "dc0661ea922cefad1cd66c6f5ab73528613831332be2f07849ff90fcc774d385",
+            "expected_sha256": "dc0661ea922cefad1cd66c6f5ab73528613831332be2f07849ff90fcc774d385"
+          },
+          {
+            "path": "evidence/tdrg/disposition/mirror_probe.py",
+            "git_blob": "6d9f4287b2170cbdc9831921e56a961708ca5f03",
+            "bytes": 1167,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "1018558d3928e6491dca570d1ccc6b935b46eda26b7a63a468198314688c0fe0"
+          },
+          {
+            "path": "evidence/tdrg/disposition/multistar_fixture.py",
+            "git_blob": "3a079053c5a900857aea55e66c8d9e218c2902a7",
+            "bytes": 759,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "62082c2ba237704c1278fc2e16eaf1e4f3f99d911fc00144dcee530b3d8ee731"
+          },
+          {
+            "path": "evidence/tdrg/disposition/owner_relabel_equivariance_check.py",
+            "git_blob": "f3f805f5d1f980f543210477c030e1b909e62d41",
+            "bytes": 5755,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "2f54e0fc8efe55f4f0887358040ba471d3949701ef288f9b6369134a46382b4c"
+          },
+          {
+            "path": "evidence/tdrg/disposition/antipodal_fixture.txt",
+            "git_blob": "92fd6010476f19f66e70ea97237424e80add83a2",
+            "bytes": 435,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "c47d78b9774fbb90a74a53345584ef23ce8896188ab07db6e5e6d2fa90647b49"
+          },
+          {
+            "path": "evidence/tdrg/disposition/engine_replay_log.txt",
+            "git_blob": "ef064390eceee7c062aa3976b120c0e09ed9b38f",
+            "bytes": 1896,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "d76ffc188bdd96dba367247aeb86e9f7539c23fa12da1ea91a5159956e95bf5c"
+          },
+          {
+            "path": "evidence/tdrg/disposition/mirror_probe_output.txt",
+            "git_blob": "741337d547bd62a0590b9d9a35071d6506678574",
+            "bytes": 166,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "9f8bdf595ad509c7839d86b945675995ea4cb6d5bb5b05b73d4ac7292771f057"
+          },
+          {
+            "path": "evidence/tdrg/disposition/multistar_fixture_output.txt",
+            "git_blob": "cafad727801949cb4be7254ab4c0026315f9f852",
+            "bytes": 263,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "fe3928a40dc154d9a415defdc9adb6c1a6c85bfb75cfea2b4eba375051be38b9"
+          },
+          {
+            "path": "evidence/tdrg/disposition/owner_relabel_equivariance_check_output.txt",
+            "git_blob": "16e97ce64e08909db4c6cca011fb34f094c41d0e",
+            "bytes": 1240,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "a0b33690b9acd65e6c5fbcd5cc03ad87cb5302a5330cc564adcd1434f502411c"
+          },
+          {
+            "path": "evidence/tdrg/disposition/owner_relabel_equivariance_check.json",
+            "git_blob": "6dd78cb3c294caf1950556a43b5dd93c849edf6a",
+            "bytes": 1073,
+            "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+            "manifest_sha256": "9ded81273355ef693376f724861a6e1ae17296fd80a7ee92b5269a622fdb7c90",
+            "recomputed_sha256": "9ded81273355ef693376f724861a6e1ae17296fd80a7ee92b5269a622fdb7c90",
+            "expected_sha256": "9ded81273355ef693376f724861a6e1ae17296fd80a7ee92b5269a622fdb7c90"
+          },
+          {
+            "path": "evidence/tdrg/scripts/build_tdrg_v2_12_14.py",
+            "git_blob": "1e98c735f78290ff23c23970fd59e7270afdce5b",
+            "bytes": 78734,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "path": "evidence/tdrg/scripts/check_tdrg_v2_12_14.py",
+            "git_blob": "ef240d4d54ebf78eed264eb01e0d3b988d3bedcf",
+            "bytes": 27725,
+            "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+            "recomputed_sha256": "d27b946bd1e0ed2a40edf26da2c83d35401dae7f7e887eb4cdd9f53c762af847",
+            "expected_sha256": "d27b946bd1e0ed2a40edf26da2c83d35401dae7f7e887eb4cdd9f53c762af847"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L5",
+        "line": 1391,
+        "id": "TDRG-ART-ORIENT-COVARIANCE-CHECKS",
+        "old_text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+        "type": "PROPOSED_EVIDENCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; LOCATED_FILE_IDENTITY_AND_SELECTED_HASHES_NOT_HISTORICAL_EXECUTION_AUTHENTICATION",
+        "attachment_note": "Separate RID-keyed evidence/provenance attachment; no new scientific node."
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+        "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee",
+        "row_index": 131,
+        "record": {
+          "owner": "TDRG",
+          "artifact_id": "TDRG-ART-ORIENT-COVARIANCE-CHECKS",
+          "prior_source_line": 958,
+          "prior_plan": "— | Typed evidence link/custody in D5.G11; add exact identity at custody entry; preserve held/missing status",
+          "source_registration": [
+            {
+              "line": 958,
+              "text": "- [RID: TDRG-ART-ORIENT-COVARIANCE-CHECKS] :: `evidence/tdrg/disposition/` (equivariance check, antipodal and multistar fixtures, mirror probe, engine replay log; `SHA256SUMS.txt`) and the v2.12.14 builder and checker (`evidence/tdrg/scripts/build_tdrg_v2_12_14.py`, `check_tdrg_v2_12_14.py`) :: evidence for the v2.12.14 entries of §6.3, §6.6 and §6.12 :: `[ENG]` **placed**."
+            }
+          ],
+          "source_other_id_occurrences": [
+            {
+              "line": 922,
+              "text": "| TDRG-ART-SESSION-SCRIPTS, TDRG-ART-ORIENT-V2-12-14, TDRG-ART-ORIENT-COVARIANCE-CHECKS | artifacts | §8 | — |",
+              "role": "LITERAL_REFERENCE_CONTEXT_NOT_VERIFIED_BINDING"
+            }
+          ],
+          "source_printed_filenames": [
+            {
+              "printed_filename": "SHA256SUMS.txt",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "evidence/atlas/dyad_inbox_20261030/cert_runs/SHA256SUMS.txt",
+                  "git_blob": "c91d4d2a28cc2c816937f6f9075e3350b6c4bd5a",
+                  "size": 736
+                },
+                {
+                  "path": "evidence/dyad/bridge-note-v1-1/SHA256SUMS.txt",
+                  "git_blob": "10c9adc1fcf9eb0d8f682acf6c61b2b690e1c2b3",
+                  "size": 1135
+                },
+                {
+                  "path": "evidence/dyad/inbox-20261030/SHA256SUMS.txt",
+                  "git_blob": "ac42865119d8b863026ab9116399868957c434f8",
+                  "size": 1214
+                },
+                {
+                  "path": "evidence/dyad/inbox-20261112/SHA256SUMS.txt",
+                  "git_blob": "a81efd6ec9814c030311bd512dee8897f6444f4a",
+                  "size": 290
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/SHA256SUMS.txt",
+                  "git_blob": "507ea0ffcea42ebc284d1d99f6c482f88e238946",
+                  "size": 1126
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/adaptive-k4/SHA256SUMS.txt",
+                  "git_blob": "521f11b9c32a885ca96fc352d365567603dcf78c",
+                  "size": 3866
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/adaptive-k4/run-local/driver/SHA256SUMS.txt",
+                  "git_blob": "66882bf723a90cdf9d302c36c29c25b0429be479",
+                  "size": 567
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/f1-tube/SHA256SUMS.txt",
+                  "git_blob": "6c26eca0c02ca51c9de6d3a86ebacdf6ce26b389",
+                  "size": 2142
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/f2-selective/SHA256SUMS.txt",
+                  "git_blob": "252d99e74135474b1cd7960666dc8e777015ed66",
+                  "size": 4041
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/f2-tube/SHA256SUMS.txt",
+                  "git_blob": "6201d893bd565d2b7d3124809c07add136a37aa4",
+                  "size": 2321
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/f3-horizon/SHA256SUMS.txt",
+                  "git_blob": "42da3037d43a0beac5c23e76f12970440068862c",
+                  "size": 3416
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/f3-horizon/run-local/h3/SHA256SUMS.txt",
+                  "git_blob": "2fa4c870e44b32a59159c06e8293d371c238dc69",
+                  "size": 319
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/f3-horizon/run-local/refine2/SHA256SUMS.txt",
+                  "git_blob": "b02a5f635f57b8ced92b2fc1a2a2c63993ddfe49",
+                  "size": 319
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/h3-refined/SHA256SUMS.txt",
+                  "git_blob": "cc7e07b0d0948342eb2d8cc4bf77e6a7c8c52cf5",
+                  "size": 3455
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/h3-refined/run-local/h3_324/SHA256SUMS.txt",
+                  "git_blob": "04ba978052928a978df7056864150b535e57bfbf",
+                  "size": 319
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/h3-refined/run-local/h3_split2/SHA256SUMS.txt",
+                  "git_blob": "0ed92a44a2b2aa54f40b9c6bddcb8f952d2b95eb",
+                  "size": 319
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/k5/SHA256SUMS.txt",
+                  "git_blob": "8e665dd52d7d9ad46b25c0425846ba9d6014cd22",
+                  "size": 1274
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/mv-pilot/SHA256SUMS.txt",
+                  "git_blob": "93a3a094fb0936681259a83b7eb383a849a73a64",
+                  "size": 3874
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/mv-pilot/run-local/driver/SHA256SUMS.txt",
+                  "git_blob": "23207a6e14d7fcdf6fb976d4f27d7bf735ef50ae",
+                  "size": 322
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/mv-resume-k4/SHA256SUMS.txt",
+                  "git_blob": "6f167e68c0a365f0e624c4eef64213d8ede1ed1f",
+                  "size": 4182
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/mv-resume-k4/run-local/driver/SHA256SUMS.txt",
+                  "git_blob": "8bcdf2c92c0f0e6fe77cad07c2886bdb95e8ad38",
+                  "size": 567
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/package-rerun/SHA256SUMS.txt",
+                  "git_blob": "53edd0d7447430616d3cbd68accb686882812f84",
+                  "size": 1518
+                },
+                {
+                  "path": "evidence/dyad/open20-an/cpp-review/realleg-scale/SHA256SUMS.txt",
+                  "git_blob": "9cd872ccc3057a964539de4bf28c05ddc85d8822",
+                  "size": 181
+                },
+                {
+                  "path": "evidence/dyad/open20-an/lit-inf014-inf015/SHA256SUMS.txt",
+                  "git_blob": "29b8e1bd86fc4c6a38899cde72a8f8a8a8beeb51",
+                  "size": 607
+                },
+                {
+                  "path": "evidence/dyad/open20-an/lit-subpetal-reply/SHA256SUMS.txt",
+                  "git_blob": "eedde7a06d6d554f21739a35fba9d434cb9545a8",
+                  "size": 595
+                },
+                {
+                  "path": "evidence/dyad/open20-an/seed/SHA256SUMS.txt",
+                  "git_blob": "64f03765a8c09de2c4d2dc515364390715f2e322",
+                  "size": 748
+                },
+                {
+                  "path": "evidence/dyad/open20-an/stage2/SHA256SUMS.txt",
+                  "git_blob": "77fe33b43d75db72c7541c04cf7ad97210fd61b5",
+                  "size": 1818
+                },
+                {
+                  "path": "evidence/dyad/open20-an/stage2b/SHA256SUMS.txt",
+                  "git_blob": "a597d79603df5e058e0ff42da80c07e6388b613f",
+                  "size": 775
+                },
+                {
+                  "path": "evidence/dyad/open20-an/stage3-route/SHA256SUMS.txt",
+                  "git_blob": "127ce3897f0ac8f0fbbe2d75fbe2b85717cf74fb",
+                  "size": 773
+                },
+                {
+                  "path": "evidence/dyad/open20-an/stage3b-design/SHA256SUMS.txt",
+                  "git_blob": "27d1e9713416c37bca8fffdd580868f2deff56a1",
+                  "size": 607
+                },
+                {
+                  "path": "evidence/dyad/open20-an/stage3c-b/selftest-server-r3/SHA256SUMS.txt",
+                  "git_blob": "159336a0132ce983442084ef4b7888c327521866",
+                  "size": 6234
+                },
+                {
+                  "path": "evidence/dyad/open20-an/stage3c-b/selftest/SHA256SUMS.txt",
+                  "git_blob": "a50d8060526c1bd2775fa371e426d6aa8b979a4a",
+                  "size": 6234
+                },
+                {
+                  "path": "evidence/dyad/open20-an/wall-constants/SHA256SUMS.txt",
+                  "git_blob": "1c73f560a04752a30fe616b99d062903a0eed921",
+                  "size": 211
+                },
+                {
+                  "path": "evidence/dyad/s1-open21-sharp/SHA256SUMS.txt",
+                  "git_blob": "641982ef8481db6a7e7f76ee6b02b00f6d2f6e05",
+                  "size": 1107
+                },
+                {
+                  "path": "evidence/dyad/v6.4.20/SHA256SUMS.txt",
+                  "git_blob": "25ff7eb52f0e110f57ae222c8b9cdfaa8a4957ca",
+                  "size": 1135
+                },
+                {
+                  "path": "evidence/dyad/v6.4.23/SHA256SUMS.txt",
+                  "git_blob": "b6f2873773ca95a0ee1022e9e018676529d20a6c",
+                  "size": 690
+                },
+                {
+                  "path": "evidence/dyad/v6.4.24/SHA256SUMS.txt",
+                  "git_blob": "c0bbcb5aae811488118c0624cf9793cf2105db0b",
+                  "size": 690
+                },
+                {
+                  "path": "evidence/rer/r1/SHA256SUMS.txt",
+                  "git_blob": "256db16741e33f19b9f7fdb5c7776a9f36292dff",
+                  "size": 555
+                },
+                {
+                  "path": "evidence/rer/r1/preparer/SHA256SUMS.txt",
+                  "git_blob": "8cb2dfe4c99d59cfed7fc5b32ab65bd6417edc3a",
+                  "size": 386
+                },
+                {
+                  "path": "evidence/tdrg/disposition/SHA256SUMS.txt",
+                  "git_blob": "54d3b97568007716047e6db7abc41546e05bba4a",
+                  "size": 846
+                },
+                {
+                  "path": "evidence/tdrg/inbox_20261112/SHA256SUMS.txt",
+                  "git_blob": "281c6cf5abf446e84077ee43378263eeaa255d9d",
+                  "size": 611
+                },
+                {
+                  "path": "evidence/uvm/i4-t100-packs/SHA256SUMS.txt",
+                  "git_blob": "dc64abcd52fd8438d9f58d2a693e7df61c6c5fe6",
+                  "size": 755
+                },
+                {
+                  "path": "evidence/uvm/open-m-3g-mini-repro/SHA256SUMS.txt",
+                  "git_blob": "3b457d75b9406b6435de3da46c95e60ae79aea6d",
+                  "size": 159
+                },
+                {
+                  "path": "evidence/uvm/open-m6-stage1/SHA256SUMS.txt",
+                  "git_blob": "858364f961db893c216a99732d57b7c31c887338",
+                  "size": 514
+                },
+                {
+                  "path": "records/recog/handover_20261023/SHA256SUMS.txt",
+                  "git_blob": "c28c09c650047d42b3600e7bc8aa238059cbf5a7",
+                  "size": 20565
+                },
+                {
+                  "path": "upload/corpus-originals-20261123/SHA256SUMS.txt",
+                  "git_blob": "bf3ae102e2a316b2f2410053af5f08048c441cb3",
+                  "size": 55194
+                },
+                {
+                  "path": "upload/dyad-sources/rtg-engine/SHA256SUMS.txt",
+                  "git_blob": "9b4e571c09fa64544b9a5926725430deedba1573",
+                  "size": 1559
+                },
+                {
+                  "path": "upload/gen-records/SHA256SUMS.txt",
+                  "git_blob": "1e92ecc3e3d6753da5456fe2b212143ecfebf59d",
+                  "size": 3793
+                },
+                {
+                  "path": "upload/numgen-records/SHA256SUMS.txt",
+                  "git_blob": "c372323294ab0fa6c08407593172b6088d16a736",
+                  "size": 27784
+                },
+                {
+                  "path": "upload/ofn-gaussian-cascade-20261126/SHA256SUMS.txt",
+                  "git_blob": "601dc6814880f4937fca3758193542a198a22ea0",
+                  "size": 426
+                },
+                {
+                  "path": "upload/ofn-gaussian-review-20261126/SHA256SUMS.txt",
+                  "git_blob": "0425b5d4206b7f44c0c4f1416d811bdbed0812b1",
+                  "size": 112
+                },
+                {
+                  "path": "upload/ofn-records/SHA256SUMS.txt",
+                  "git_blob": "bf42bf58480c2b3a9c19edea862ed9fe3c00e818",
+                  "size": 1954
+                },
+                {
+                  "path": "upload/ofn-strobe-boundary-stage1-20261126/SHA256SUMS.txt",
+                  "git_blob": "f44da2800beb80f016e1e279e2e5ff39d486376c",
+                  "size": 198
+                },
+                {
+                  "path": "upload/ofn-strobe-boundary-stage2a-20261126/SHA256SUMS.txt",
+                  "git_blob": "62544d050d27245f6dfbdb705b3ff158ca37e02b",
+                  "size": 222
+                },
+                {
+                  "path": "upload/ofn-strobe-boundary-stage2b-20261126/SHA256SUMS.txt",
+                  "git_blob": "85e42d6a3b386748ae1b2ce9839aa2e735e87d0f",
+                  "size": 200
+                },
+                {
+                  "path": "upload/ofn-strobe-boundary-stage2c-20261127/SHA256SUMS.txt",
+                  "git_blob": "04d60e27ed4867d0a9c40703362f894e6d6b802a",
+                  "size": 200
+                },
+                {
+                  "path": "upload/ofn-strobe-boundary-stage2d-20261127/SHA256SUMS.txt",
+                  "git_blob": "b0d7e29a86d04fef83f93bdb58a2c65bd8521f34",
+                  "size": 200
+                },
+                {
+                  "path": "upload/tdrg-session-scripts/SHA256SUMS.txt",
+                  "git_blob": "26456dfd40d4e73a0a682ea3c7f06e0948ed7cd7",
+                  "size": 1681
+                },
+                {
+                  "path": "upload/uvm-i4-microstates/SHA256SUMS.txt",
+                  "git_blob": "69922cf5fb25076921189ec626c0181719c0078f",
+                  "size": 3047
+                },
+                {
+                  "path": "upload/uvm-open-m6-independent-check/SHA256SUMS.txt",
+                  "git_blob": "f4d3b367a6f19465221a822cab05d61356bd57a6",
+                  "size": 212
+                },
+                {
+                  "path": "upload/uvm-originals/SHA256SUMS.txt",
+                  "git_blob": "5e117d4717a681d99297063db00e93ca3591c445",
+                  "size": 2978
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "evidence/tdrg/scripts/build_tdrg_v2_12_14.py",
+              "match_mode": "EXACT_PATH",
+              "candidates": [
+                {
+                  "path": "evidence/tdrg/scripts/build_tdrg_v2_12_14.py",
+                  "git_blob": "1e98c735f78290ff23c23970fd59e7270afdce5b",
+                  "size": 78734
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "check_tdrg_v2_12_14.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "evidence/tdrg/scripts/check_tdrg_v2_12_14.py",
+                  "git_blob": "ef240d4d54ebf78eed264eb01e0d3b988d3bedcf",
+                  "size": 27725
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            }
+          ],
+          "tree_locator_state": "ALL_EXTRACTED_NAMES_HAVE_CANDIDATES",
+          "atlas_filename_mentions": [],
+          "proposed_atlas_loci": [
+            {
+              "line": 1267,
+              "excerpt": "TDRG-DEF-ORIENT DEF (alias TDRG-ORIENT) | P_n listed [v₁..v_n]: S=Σ signed_defect_error(θ_{v_i},θ_{v_{i+1}},N) (TDRG-DEF-SIGNED-DEFECT-ERROR; reversal-odd on defect edges since |·|≤k<N/6); S>0 forward, S<0 reversed; S=0 ⇒ E=signed_centered(δ_{v_n}−δ_{v_1},N) (TDRG-DEF-SIGNED-CENTERED, representative in (−N/2,N/2] — the half-open choice makes signed_centered(±N/2)=+N/2): 0<E<N/2 forward, −N/2<E<0 reversed; S=0 ∧ 2E≡0 "
+            },
+            {
+              "line": 1391,
+              "excerpt": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKE"
+            }
+          ],
+          "evidence_route": "ENGINEERING_SUPPORT",
+          "scope_note": "Placed amended-rule checks, fixtures, logs and builder/checker; not rerun; amended reference vs old engine distinct.",
+          "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+        }
+      },
+      "reference_only_loci": [
+        {
+          "line": 1267,
+          "text": "TDRG-DEF-ORIENT DEF (alias TDRG-ORIENT) | P_n listed [v₁..v_n]: S=Σ signed_defect_error(θ_{v_i},θ_{v_{i+1}},N) (TDRG-DEF-SIGNED-DEFECT-ERROR; reversal-odd on defect edges since |·|≤k<N/6); S>0 forward, S<0 reversed; S=0 ⇒ E=signed_centered(δ_{v_n}−δ_{v_1},N) (TDRG-DEF-SIGNED-CENTERED, representative in (−N/2,N/2] — the half-open choice makes signed_centered(±N/2)=+N/2): 0<E<N/2 forward, −N/2<E<0 reversed; S=0 ∧ 2E≡0 (E∈{0,N/2}) ⇒ balanced path-tie (no orientation from the declared invariants; policies treat it as before: bound_path_tie/bound_symmetric inert, trap/bound_multistar ambiguous) | superseded completion: v2.12.13 declared the tie only at S=E=0, and at S=0 ∧ E≡N/2 the v17/v18 engine oriented \"forward\" relative to the node-ID listing (raw_ordered_path) — the arbitrary-label fallback Appendix B rejects; every motif-log and BIND3 result stems from it and is kept [conv: v18 path orientation] EV-NOT-RERUN | reference implementation evidence/tdrg/scripts/tdrg_orient_v2_12_14.py (TDRG-ART-ORIENT-V2-12-14) | >NUMGEN DISC-1/DISC-2 (re-annotation NUMGEN's), OFN REQ-O09-05 (answered), AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 (engine convention of their scopes) @TDRG§6.3",
+          "role": "EVIDENCE_OR_CUSTODY_NAVIGATION_NOT_SECOND_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ART-TOKEN-LAW-CHECKS",
+      "home": 1306,
+      "layer": "D5.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ENG",
+      "route": "PLACED_SCOPED_NUM_CERTIFICATE",
+      "action": "RETAIN_V2_HASH_BOUND_CERTIFICATE_WITH_V1_CORRECTION_AND_FINITE_SCOPE",
+      "scope": "- [RID: TDRG-ART-TOKEN-LAW-CHECKS] :: `evidence/tdrg/inbox_20261112/` (owner token-law checks v1 and v2 with fixtures F1–F2; `SHA256SUMS.txt`) and the v2.12.15 builder and checker (`evidence/tdrg/scripts/build_tdrg_v2_12_15.py`, `check_tdrg_v2_12_15.py`) :: evidence for §6.3 (N4) and §6.13 :: `[ENG]` **placed**.",
+      "repair": "Four local evidence files (v1/v2 code/output) plus two external manifest dependencies located. Fresh SHA256 matches v2 code/output and reference selector; v18 hash verified in B9.10f.1, not freshly rechecked here. Release checker hash freshly matched; builder locator only. Owner record §7.3 supersedes v1 skipped post-cap birth injections and candidate-based parent matching. V2 same engine/scope/seeds/run plan: six policies × four cells ×30 four-node starts, at most400 ticks or pre-step cap70; reported223651 ticks =21838 birth +201813 birth-free,33121 births, max M_post136,765224 provenance-exact parent-child advances plus j=0 at births, zero recorded violations. F1/F2 true in read output; shape census17466 single-star components,3773 nonpure,154661 multistars separate, not canonical-scan shares. No separate signed-class counter inferred from v2 campaign; release checker C10 independent bounded sample is not campaign repetition. Token persistence, count/census, signed-class vs actual support, injection and spectrum nonclosure boundaries retained. AZ credit distinct from adoption of AZ diagnostic numbers; TDR-6 PARTIAL and SPECCONS-STAR ACTIVE, A-TDRG-09 SESSION not adoption. No new engine execution or authentication of historical run identity.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-07",
+        "A-TDRG-08",
+        "A-TDRG-09",
+        "A-TDRG-11",
+        "A-TDRG-22",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for source registry, selected code, output and historical receipts; exact path identity and selected fresh SHA256 as separately recorded; historical campaigns and release checks not rerun.",
+      "evidence_binding_state": "PENDING_G5; LOCATED_FILE_IDENTITY_AND_SELECTED_HASHES_NOT_HISTORICAL_EXECUTION_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 959,
+        "decl_text": "- [RID: TDRG-ART-TOKEN-LAW-CHECKS] :: `evidence/tdrg/inbox_20261112/` (owner token-law checks v1 and v2 with fixtures F1–F2; `SHA256SUMS.txt`) and the v2.12.15 builder and checker (`evidence/tdrg/scripts/build_tdrg_v2_12_15.py`, `check_tdrg_v2_12_15.py`) :: evidence for §6.3 (N4) and §6.13 :: `[ENG]` **placed**.",
+        "statement_ranges": [
+          [
+            944,
+            944
+          ],
+          [
+            959,
+            959
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              944,
+              944
+            ],
+            "text": "Custody states (Methodology v1.4 §12): **placed** — in the repository, path and SHA-256; **replayed** — an output reproduced byte-for-byte from a placed input; **held** — outside the repository with SHA-256 recorded; **missing** — no original located. Held files are never reconstructed; a re-derivation is an independent contribution, not a recovery. *(hash check `records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md`.)*"
+          },
+          {
+            "range": [
+              959,
+              959
+            ],
+            "text": "- [RID: TDRG-ART-TOKEN-LAW-CHECKS] :: `evidence/tdrg/inbox_20261112/` (owner token-law checks v1 and v2 with fixtures F1–F2; `SHA256SUMS.txt`) and the v2.12.15 builder and checker (`evidence/tdrg/scripts/build_tdrg_v2_12_15.py`, `check_tdrg_v2_12_15.py`) :: evidence for §6.3 (N4) and §6.13 :: `[ENG]` **placed**."
+          }
+        ],
+        "file_locators": [
+          {
+            "path": "evidence/tdrg/inbox_20261112/SHA256SUMS.txt",
+            "git_blob": "281c6cf5abf446e84077ee43378263eeaa255d9d",
+            "bytes": 611,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "path": "evidence/tdrg/inbox_20261112/owner_token_law_check.py",
+            "git_blob": "d949654e183887dfe5ae65a247c3e93989e7686e",
+            "bytes": 5056,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "246edd6560c91562517e491425283cd422d8b4b1ecb2ac6a96bf728a6426201b"
+          },
+          {
+            "path": "evidence/tdrg/inbox_20261112/owner_token_law_check_output.json",
+            "git_blob": "61264f0f1fbb7365a8eca1f88157fba3dbcbf3c3",
+            "bytes": 328,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "96ddf1ef312ab9e60fef321380e9392657982d5fea8c36db335e273ff99b37c5"
+          },
+          {
+            "path": "evidence/tdrg/inbox_20261112/owner_token_law_check_v2.py",
+            "git_blob": "a9a4358add6b2fcb24469e3379c90956aeeda298",
+            "bytes": 6911,
+            "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+            "manifest_sha256": "491cee3b30d9020899d1028b89ff5a67fb79fded6eead292005d2d7ac9b91151",
+            "recomputed_sha256": "491cee3b30d9020899d1028b89ff5a67fb79fded6eead292005d2d7ac9b91151",
+            "expected_sha256": "491cee3b30d9020899d1028b89ff5a67fb79fded6eead292005d2d7ac9b91151"
+          },
+          {
+            "path": "evidence/tdrg/inbox_20261112/owner_token_law_check_v2_output.json",
+            "git_blob": "1ddeb540b27681c0fa94c1c0c7cbbd96621d0f0f",
+            "bytes": 1020,
+            "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+            "manifest_sha256": "acbc55dbcb17b769e7ec7db822e2a7b08521ec4850cbf90ab8ad5a8e9329dd84",
+            "recomputed_sha256": "acbc55dbcb17b769e7ec7db822e2a7b08521ec4850cbf90ab8ad5a8e9329dd84",
+            "expected_sha256": "acbc55dbcb17b769e7ec7db822e2a7b08521ec4850cbf90ab8ad5a8e9329dd84"
+          },
+          {
+            "path": "upload/tdrg-records/genesis_mode_b_mc_v18.py",
+            "git_blob": "a7446779e83a0d7822ef01abd969acfa551a43e4",
+            "bytes": 46462,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+            "manifest_sha256": "9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e"
+          },
+          {
+            "path": "evidence/tdrg/scripts/tdrg_orient_v2_12_14.py",
+            "git_blob": "422b80bb3791d0c91e9fa2e63811e32d8d76e9e9",
+            "bytes": 3098,
+            "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+            "manifest_sha256": "ca59e9b9a1bb260a6600f3f793adea488ba40c416879673219dc30f21f77d59c",
+            "recomputed_sha256": "ca59e9b9a1bb260a6600f3f793adea488ba40c416879673219dc30f21f77d59c",
+            "expected_sha256": "ca59e9b9a1bb260a6600f3f793adea488ba40c416879673219dc30f21f77d59c"
+          },
+          {
+            "path": "evidence/tdrg/scripts/build_tdrg_v2_12_15.py",
+            "git_blob": "593b3cabf22eef4b80623a7801e0a9144e94223c",
+            "bytes": 34579,
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "path": "evidence/tdrg/scripts/check_tdrg_v2_12_15.py",
+            "git_blob": "e48147b3397fc971a1a232adce6b872db974d61c",
+            "bytes": 20038,
+            "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+            "recomputed_sha256": "df9b0195afdbf9d0f57639e8dc5fd0b42e3e85ba4140ebc103fb48ef4326d414",
+            "expected_sha256": "df9b0195afdbf9d0f57639e8dc5fd0b42e3e85ba4140ebc103fb48ef4326d414"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1306,
+        "id": "TDRG-ART-TOKEN-LAW-CHECKS",
+        "old_text": "TDRG-NUM-TOKEN-LAW-CHECK NUM | sc: pinned v18 engine with TDRG-DEF-ORIENT; six policies × (N,k)∈{(24,1),(30,2),(60,4),(120,8)} × 30 random four-node starts, up to 400 ticks or 70 nodes | owner check of the token laws on the engine: census law and alphabet on every tick, birth injection on every birth tick, birth-free conservation on every birth-free tick, phase law on every parent–child advance — 0 violations; in the same mixed-policy sample 3,773 of 17,466 single-star events are not pure stars (the shares in the canonical scans are not measured) | a finite check, not a proof; AZ's own machine checks are source-reported (EV-SRC-REPORTED) | cert TDRG-ART-TOKEN-LAW-CHECKS (placed) @TDRG§6.13",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; LOCATED_FILE_IDENTITY_AND_SELECTED_HASHES_NOT_HISTORICAL_EXECUTION_AUTHENTICATION",
+        "attachment_note": "Separate RID-keyed evidence/provenance attachment; no new scientific node."
+      },
+      "prior_candidates": [
+        [
+          1306,
+          "D5.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ],
+        [
+          1391,
+          "D5.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [
+        {
+          "line": 1391,
+          "text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+          "role": "EVIDENCE_OR_CUSTODY_NAVIGATION_NOT_SECOND_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_TDRG_ids": [],
+  "manifest_inventories": [
+    {
+      "manifest": {
+        "path": "upload/tdrg-session-scripts/SHA256SUMS.txt",
+        "git_blob": "26456dfd40d4e73a0a682ea3c7f06e0948ed7cd7",
+        "bytes": 1681,
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+        "recomputed_sha256": "00ce64d9b9fc8039e81eb5cc2489248f3b71f5e0de33740f85bb0cb3696ac6e3",
+        "expected_sha256": "00ce64d9b9fc8039e81eb5cc2489248f3b71f5e0de33740f85bb0cb3696ac6e3"
+      },
+      "entries": [
+        {
+          "path": "upload/tdrg-session-scripts/tdr24_observable_rank.py",
+          "git_blob": "b7e49b6ebc8af2dc82e33b20cc9b261eea70c398",
+          "bytes": 6879,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "b9712aa52716fc0a2485097cb5198be8eb2c6e0952143b902930b45c4babc524"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdr24_policy_geometry/EXPERIMENT_DESIGN.md",
+          "git_blob": "fdf80bb26b93e194f44372f299a63bd9b403b6f4",
+          "bytes": 9967,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "817a5e766e58aa5e779e2cefeb5e8b0010c9d4b09b650d74c176ca96503a812b"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdr24_policy_geometry/tdr24_policy_geometry_classify.py",
+          "git_blob": "1482dc47ca0fc1a73aee0dcd003869b91f7fcbf0",
+          "bytes": 9447,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "40797849fa0e084f8b9eefe810f9060ddbd567d38bc4eab062806802c9b9c7b2"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdr24a_decomposition.py",
+          "git_blob": "df13e8163256d3de947cc3b610f3d93d1964cede",
+          "bytes": 7109,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "b8aad619ff8bcc60a0ee6613a42cce88a218b2e2d909c514ebaa8b22030bc7fd"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdr24a_provenance.py",
+          "git_blob": "ea3550c5ffdcbf7fed7f08879ec93e5e4cfa47e4",
+          "bytes": 6623,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "7426c86e65358c34c959ac3b85c2d146954ab592db83b25f8631af3efb30827e"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdr24a_ratelaw.py",
+          "git_blob": "420084a912303d7129d00454c35f4b0f5e37b8c2",
+          "bytes": 8163,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "336e836d2d9ff0e58e97711be0ede04da95e2c21a47c06d8e94f1897f719dd13"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdr24b_chi_refit.py",
+          "git_blob": "df3e3ac692a3ac7d99cd15d5ee8b9c00bc27cf18",
+          "bytes": 6635,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "ca7eab0a921e174d05d4946090b4034003e84b04e87c4f3704f27460c13f9766"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdr24b_field_structure.py",
+          "git_blob": "45e94320e5674dc5a480f4133c8cd5a55a5a8f76",
+          "bytes": 5490,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "b9673b505e8e1dad4939646ea17f0e9054eb9f73396daa82852fbb78e9e0cabd"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdr24f_consistency_audit.py",
+          "git_blob": "c8f57d5928b3a5f62b486292d6c6117dadcc03da",
+          "bytes": 6442,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "e5e2e36b476e6ce222ecc39080ea3c98ccd89031f7b2859652f6e16d691bbc43"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdr24f_data_recompute.py",
+          "git_blob": "448a17ec80ad45d3e88713a6e6954e4ec2862a8d",
+          "bytes": 7675,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "7cd853e2c37e3c3f21a3573d423fae9db01c48411230ace7445d68053e89a150"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdr25_burst_bridge.py",
+          "git_blob": "679c7f787b5de39eba1c1fc2e6f622a2716429c3",
+          "bytes": 8320,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "a895bd1ad8f1755820aa7dc361ba4a59db6b7e718a4edec910670aa2985bac7a"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdr26_early_basin_N720_v17.csv",
+          "git_blob": "29d2617412043d9466cfaa97c32ac04a7768ea62",
+          "bytes": 38960,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "8291b2d4d8cfed08ab9a06ab8f1b814cba7ac03f5243f05a260c3bc7cca5d48a"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdr26_early_basin_N722_v17.csv",
+          "git_blob": "963a7deb6367b8ed66f060ca4437dd24920c5eec",
+          "bytes": 39246,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "d0ef9f14848beb6168952ba54f184f83e10a2e0382e1f0257f8e0b3a0b065945"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdr26_early_basin_classifier.py",
+          "git_blob": "8022451423b7cfd60942777f40028292f57b8340",
+          "bytes": 10574,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "17e634bfd8267038d9732a0f7f3dc7171b57319f857edd53557c83ca520dce1c"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdrg_response_tensor/BRANCH_CHARTER.md",
+          "git_blob": "37eacc460a4c258334be79c2936e263982006e10",
+          "bytes": 10597,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "69ef54a474dbd77ad2b82bd253340a321c1b041fe62efdeaf46d7829626539a6"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdrg_response_tensor/dynamical_extractor.py",
+          "git_blob": "804ef5354cfb14d53e8ef417beaad7a05760ab7d",
+          "bytes": 6969,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "05dabf56f26119168a232298340b714785d2d8693e00ae40669e4fc37e658a59"
+        },
+        {
+          "path": "upload/tdrg-session-scripts/tdrg_response_tensor/response_tensor.py",
+          "git_blob": "71ced7457a781c24ff6109a006a8c0e0644b44d1",
+          "bytes": 9574,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "3476b909d8b8c67291f0f2307ec5dfb80939a8c72355e46a89ac07cbfd682783"
+        }
+      ],
+      "verification": "All listed paths located at frozen tree; selected SHA256 checks separately recorded."
+    },
+    {
+      "manifest": {
+        "path": "evidence/tdrg/disposition/SHA256SUMS.txt",
+        "git_blob": "54d3b97568007716047e6db7abc41546e05bba4a",
+        "bytes": 846,
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+        "recomputed_sha256": "dc0661ea922cefad1cd66c6f5ab73528613831332be2f07849ff90fcc774d385",
+        "expected_sha256": "dc0661ea922cefad1cd66c6f5ab73528613831332be2f07849ff90fcc774d385"
+      },
+      "entries": [
+        {
+          "path": "evidence/tdrg/disposition/mirror_probe.py",
+          "git_blob": "6d9f4287b2170cbdc9831921e56a961708ca5f03",
+          "bytes": 1167,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "1018558d3928e6491dca570d1ccc6b935b46eda26b7a63a468198314688c0fe0"
+        },
+        {
+          "path": "evidence/tdrg/disposition/multistar_fixture.py",
+          "git_blob": "3a079053c5a900857aea55e66c8d9e218c2902a7",
+          "bytes": 759,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "62082c2ba237704c1278fc2e16eaf1e4f3f99d911fc00144dcee530b3d8ee731"
+        },
+        {
+          "path": "evidence/tdrg/disposition/owner_relabel_equivariance_check.py",
+          "git_blob": "f3f805f5d1f980f543210477c030e1b909e62d41",
+          "bytes": 5755,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "2f54e0fc8efe55f4f0887358040ba471d3949701ef288f9b6369134a46382b4c"
+        },
+        {
+          "path": "evidence/tdrg/disposition/antipodal_fixture.txt",
+          "git_blob": "92fd6010476f19f66e70ea97237424e80add83a2",
+          "bytes": 435,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "c47d78b9774fbb90a74a53345584ef23ce8896188ab07db6e5e6d2fa90647b49"
+        },
+        {
+          "path": "evidence/tdrg/disposition/engine_replay_log.txt",
+          "git_blob": "ef064390eceee7c062aa3976b120c0e09ed9b38f",
+          "bytes": 1896,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "d76ffc188bdd96dba367247aeb86e9f7539c23fa12da1ea91a5159956e95bf5c"
+        },
+        {
+          "path": "evidence/tdrg/disposition/mirror_probe_output.txt",
+          "git_blob": "741337d547bd62a0590b9d9a35071d6506678574",
+          "bytes": 166,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "9f8bdf595ad509c7839d86b945675995ea4cb6d5bb5b05b73d4ac7292771f057"
+        },
+        {
+          "path": "evidence/tdrg/disposition/multistar_fixture_output.txt",
+          "git_blob": "cafad727801949cb4be7254ab4c0026315f9f852",
+          "bytes": 263,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "fe3928a40dc154d9a415defdc9adb6c1a6c85bfb75cfea2b4eba375051be38b9"
+        },
+        {
+          "path": "evidence/tdrg/disposition/owner_relabel_equivariance_check_output.txt",
+          "git_blob": "16e97ce64e08909db4c6cca011fb34f094c41d0e",
+          "bytes": 1240,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "a0b33690b9acd65e6c5fbcd5cc03ad87cb5302a5330cc564adcd1434f502411c"
+        },
+        {
+          "path": "evidence/tdrg/disposition/owner_relabel_equivariance_check.json",
+          "git_blob": "6dd78cb3c294caf1950556a43b5dd93c849edf6a",
+          "bytes": 1073,
+          "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+          "manifest_sha256": "9ded81273355ef693376f724861a6e1ae17296fd80a7ee92b5269a622fdb7c90",
+          "recomputed_sha256": "9ded81273355ef693376f724861a6e1ae17296fd80a7ee92b5269a622fdb7c90",
+          "expected_sha256": "9ded81273355ef693376f724861a6e1ae17296fd80a7ee92b5269a622fdb7c90"
+        }
+      ],
+      "verification": "All listed paths located at frozen tree; selected SHA256 checks separately recorded."
+    },
+    {
+      "manifest": {
+        "path": "evidence/tdrg/inbox_20261112/SHA256SUMS.txt",
+        "git_blob": "281c6cf5abf446e84077ee43378263eeaa255d9d",
+        "bytes": 611,
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      "entries": [
+        {
+          "path": "evidence/tdrg/inbox_20261112/owner_token_law_check.py",
+          "git_blob": "d949654e183887dfe5ae65a247c3e93989e7686e",
+          "bytes": 5056,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "246edd6560c91562517e491425283cd422d8b4b1ecb2ac6a96bf728a6426201b"
+        },
+        {
+          "path": "evidence/tdrg/inbox_20261112/owner_token_law_check_output.json",
+          "git_blob": "61264f0f1fbb7365a8eca1f88157fba3dbcbf3c3",
+          "bytes": 328,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "96ddf1ef312ab9e60fef321380e9392657982d5fea8c36db335e273ff99b37c5"
+        },
+        {
+          "path": "evidence/tdrg/inbox_20261112/owner_token_law_check_v2.py",
+          "git_blob": "a9a4358add6b2fcb24469e3379c90956aeeda298",
+          "bytes": 6911,
+          "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+          "manifest_sha256": "491cee3b30d9020899d1028b89ff5a67fb79fded6eead292005d2d7ac9b91151",
+          "recomputed_sha256": "491cee3b30d9020899d1028b89ff5a67fb79fded6eead292005d2d7ac9b91151",
+          "expected_sha256": "491cee3b30d9020899d1028b89ff5a67fb79fded6eead292005d2d7ac9b91151"
+        },
+        {
+          "path": "evidence/tdrg/inbox_20261112/owner_token_law_check_v2_output.json",
+          "git_blob": "1ddeb540b27681c0fa94c1c0c7cbbd96621d0f0f",
+          "bytes": 1020,
+          "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+          "manifest_sha256": "acbc55dbcb17b769e7ec7db822e2a7b08521ec4850cbf90ab8ad5a8e9329dd84",
+          "recomputed_sha256": "acbc55dbcb17b769e7ec7db822e2a7b08521ec4850cbf90ab8ad5a8e9329dd84",
+          "expected_sha256": "acbc55dbcb17b769e7ec7db822e2a7b08521ec4850cbf90ab8ad5a8e9329dd84"
+        },
+        {
+          "path": "upload/tdrg-records/genesis_mode_b_mc_v18.py",
+          "git_blob": "a7446779e83a0d7822ef01abd969acfa551a43e4",
+          "bytes": 46462,
+          "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+          "manifest_sha256": "9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e"
+        },
+        {
+          "path": "evidence/tdrg/scripts/tdrg_orient_v2_12_14.py",
+          "git_blob": "422b80bb3791d0c91e9fa2e63811e32d8d76e9e9",
+          "bytes": 3098,
+          "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+          "manifest_sha256": "ca59e9b9a1bb260a6600f3f793adea488ba40c416879673219dc30f21f77d59c",
+          "recomputed_sha256": "ca59e9b9a1bb260a6600f3f793adea488ba40c416879673219dc30f21f77d59c",
+          "expected_sha256": "ca59e9b9a1bb260a6600f3f793adea488ba40c416879673219dc30f21f77d59c"
+        }
+      ],
+      "verification": "All listed paths located at frozen tree; selected SHA256 checks separately recorded."
+    }
+  ],
+  "session_upload_comparison": {
+    "status": "EXECUTED",
+    "source_commit": "386e9d44f1f819d89b5b0e0ce4f6cb18c6e08c8b",
+    "source_tree": "180241d04e9c7d2458d14b439280035f2030b97d",
+    "frozen_tree": "485bba647ee80f66ae0494f212ef726fadff34d7",
+    "paths_including_manifest": 18,
+    "exact_path_blob_size_equality": true,
+    "limit": "Final-copy placement identity only, not exact original historical producer versions."
+  },
+  "fresh_sha256_check": {
+    "status": "EXECUTED",
+    "method": "SHA256 of exact fetched UTF-8 text preserving line endings, byte lengths checked; empty, abc and long standard vectors matched",
+    "files": [
+      {
+        "path": "upload/tdrg-session-scripts/SHA256SUMS.txt",
+        "git_blob": "26456dfd40d4e73a0a682ea3c7f06e0948ed7cd7",
+        "bytes": 1681,
+        "recomputed_sha256": "00ce64d9b9fc8039e81eb5cc2489248f3b71f5e0de33740f85bb0cb3696ac6e3",
+        "expected_sha256": "00ce64d9b9fc8039e81eb5cc2489248f3b71f5e0de33740f85bb0cb3696ac6e3",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED"
+      },
+      {
+        "path": "evidence/tdrg/disposition/SHA256SUMS.txt",
+        "git_blob": "54d3b97568007716047e6db7abc41546e05bba4a",
+        "bytes": 846,
+        "recomputed_sha256": "dc0661ea922cefad1cd66c6f5ab73528613831332be2f07849ff90fcc774d385",
+        "expected_sha256": "dc0661ea922cefad1cd66c6f5ab73528613831332be2f07849ff90fcc774d385",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED"
+      },
+      {
+        "path": "evidence/tdrg/scripts/tdrg_orient_v2_12_14.py",
+        "git_blob": "422b80bb3791d0c91e9fa2e63811e32d8d76e9e9",
+        "bytes": 3098,
+        "recomputed_sha256": "ca59e9b9a1bb260a6600f3f793adea488ba40c416879673219dc30f21f77d59c",
+        "expected_sha256": "ca59e9b9a1bb260a6600f3f793adea488ba40c416879673219dc30f21f77d59c",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED"
+      },
+      {
+        "path": "evidence/tdrg/disposition/owner_relabel_equivariance_check.json",
+        "git_blob": "6dd78cb3c294caf1950556a43b5dd93c849edf6a",
+        "bytes": 1073,
+        "recomputed_sha256": "9ded81273355ef693376f724861a6e1ae17296fd80a7ee92b5269a622fdb7c90",
+        "expected_sha256": "9ded81273355ef693376f724861a6e1ae17296fd80a7ee92b5269a622fdb7c90",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED"
+      },
+      {
+        "path": "evidence/tdrg/inbox_20261112/owner_token_law_check_v2.py",
+        "git_blob": "a9a4358add6b2fcb24469e3379c90956aeeda298",
+        "bytes": 6911,
+        "recomputed_sha256": "491cee3b30d9020899d1028b89ff5a67fb79fded6eead292005d2d7ac9b91151",
+        "expected_sha256": "491cee3b30d9020899d1028b89ff5a67fb79fded6eead292005d2d7ac9b91151",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED"
+      },
+      {
+        "path": "evidence/tdrg/inbox_20261112/owner_token_law_check_v2_output.json",
+        "git_blob": "1ddeb540b27681c0fa94c1c0c7cbbd96621d0f0f",
+        "bytes": 1020,
+        "recomputed_sha256": "acbc55dbcb17b769e7ec7db822e2a7b08521ec4850cbf90ab8ad5a8e9329dd84",
+        "expected_sha256": "acbc55dbcb17b769e7ec7db822e2a7b08521ec4850cbf90ab8ad5a8e9329dd84",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED"
+      },
+      {
+        "path": "evidence/tdrg/scripts/check_tdrg_v2_12_14.py",
+        "git_blob": "ef240d4d54ebf78eed264eb01e0d3b988d3bedcf",
+        "bytes": 27725,
+        "recomputed_sha256": "d27b946bd1e0ed2a40edf26da2c83d35401dae7f7e887eb4cdd9f53c762af847",
+        "expected_sha256": "d27b946bd1e0ed2a40edf26da2c83d35401dae7f7e887eb4cdd9f53c762af847",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED"
+      },
+      {
+        "path": "evidence/tdrg/scripts/check_tdrg_v2_12_15.py",
+        "git_blob": "e48147b3397fc971a1a232adce6b872db974d61c",
+        "bytes": 20038,
+        "recomputed_sha256": "df9b0195afdbf9d0f57639e8dc5fd0b42e3e85ba4140ebc103fb48ef4326d414",
+        "expected_sha256": "df9b0195afdbf9d0f57639e8dc5fd0b42e3e85ba4140ebc103fb48ef4326d414",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED"
+      }
+    ],
+    "paths": 8,
+    "matches": 8,
+    "mismatches": 0,
+    "limit": "Eight selected file identities only; not a fresh all-member hash sweep or code execution."
+  },
+  "historical_receipts": {
+    "orientation_release": {
+      "path": "records/tdrg/TDRG_v2_12_14_RELEASE_RECORD.md",
+      "git_blob": "3c720567f38405f5a68870d1a7ee681cac02a4f2",
+      "bytes": 22475,
+      "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+      "read_lines": [
+        20,
+        28,
+        31,
+        34,
+        35,
+        36,
+        37,
+        39,
+        40,
+        76,
+        77,
+        81,
+        93
+      ],
+      "scope": "Historical 11/11 gates, K1–K8 caught and 17/17 session member hash checks reported; no fresh checker run."
+    },
+    "token_release": {
+      "path": "records/tdrg/TDRG_v2_12_15_RELEASE_RECORD.md",
+      "git_blob": "e6e5d53c859179a7df5498685cacd8aacb609942",
+      "bytes": 17124,
+      "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+      "read_lines": [
+        20,
+        21,
+        32,
+        34,
+        35,
+        36,
+        70,
+        74,
+        87,
+        92
+      ],
+      "scope": "Historical release check and bounded C10 independent sample distinct from full owner token-law campaign."
+    },
+    "orientation_review": {
+      "path": "records/tdrg/TDRG_v2_12_14_CHATGPT_CHANGE_FOCUSED_REVIEW_20261028.md",
+      "git_blob": "97aa63d19611da8b83b38b028ad05da5499b09fd",
+      "bytes": 12632,
+      "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+    },
+    "token_review": {
+      "path": "records/tdrg/TDRG_v2_12_15_CHATGPT_CHANGE_FOCUSED_REVIEW_20261112.md",
+      "git_blob": "c3618c9c82e8d12b24d413c9e84ba8c08b110035",
+      "bytes": 17801,
+      "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+    },
+    "token_disposition": {
+      "path": "records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md",
+      "git_blob": "ee0bc99cd7c9e60712a38b4dabcdc6783f67cc9d",
+      "bytes": 16067,
+      "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED",
+      "scope": "§7.3 corrects v1 skipped birth injections and nonexact parent provenance; v2 counts and persistence condition."
+    },
+    "owner_orientation_output": {
+      "path": "evidence/tdrg/disposition/owner_relabel_equivariance_check.json",
+      "git_blob": "6dd78cb3c294caf1950556a43b5dd93c849edf6a",
+      "bytes": 1073,
+      "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+      "recomputed_sha256": "9ded81273355ef693376f724861a6e1ae17296fd80a7ee92b5269a622fdb7c90",
+      "expected_sha256": "9ded81273355ef693376f724861a6e1ae17296fd80a7ee92b5269a622fdb7c90",
+      "scope": "JSON read; N24 three-node 331776 states per k, two generators, and four-node100000 samples per variant/policy; historical output not newly generated."
+    },
+    "owner_token_output": {
+      "path": "evidence/tdrg/inbox_20261112/owner_token_law_check_v2_output.json",
+      "git_blob": "1ddeb540b27681c0fa94c1c0c7cbbd96621d0f0f",
+      "bytes": 1020,
+      "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NOT_EXECUTED",
+      "recomputed_sha256": "acbc55dbcb17b769e7ec7db822e2a7b08521ec4850cbf90ab8ad5a8e9329dd84",
+      "expected_sha256": "acbc55dbcb17b769e7ec7db822e2a7b08521ec4850cbf90ab8ad5a8e9329dd84",
+      "reported_counts": {
+        "ticks": 223651,
+        "birth_ticks": 21838,
+        "birth_free_ticks": 201813,
+        "births": 33121,
+        "max_M_post": 136,
+        "parent_child_advances": 765224,
+        "single_star_components": 17466,
+        "nonpure_single_star_components": 3773,
+        "multistars": 154661,
+        "recorded_violations": {}
+      },
+      "scope": "JSON read, hashes matched, no historical run repeated; source-reported owner execution."
+    }
+  },
+  "inventory_union": {
+    "status": "CHECKED_DRAFT_IDENTITY_PARTITION",
+    "previous_shards": [
+      {
+        "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_core_definition_homes_20261209.json",
+        "git_blob": "8dff2d9bc032179858b357a65d6a1117266be042",
+        "count": 10
+      },
+      {
+        "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_remaining_definition_homes_20261209.json",
+        "git_blob": "52f3f7d9797e1fd5a34820d706a0eb165a9adbb6",
+        "count": 7
+      },
+      {
+        "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_foundational_result_homes_20261209.json",
+        "git_blob": "bdcd337b1603b5e83b280f7e0a24125a53574bae",
+        "count": 7
+      },
+      {
+        "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_orientation_result_homes_20261209.json",
+        "git_blob": "9ea35b5e923d918434ae0391d50b4a4539020b30",
+        "count": 5
+      },
+      {
+        "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_bind3_spectrum_homes_20261209.json",
+        "git_blob": "34078bc2c2539bcddb324c54dd04b8ee1f521771",
+        "count": 7
+      },
+      {
+        "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_event_token_spectrum_homes_20261209.json",
+        "git_blob": "4625378a903840b75dee10fa87b917391d2b9e18",
+        "count": 8
+      },
+      {
+        "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_frontier_asymptotic_homes_20261210.json",
+        "git_blob": "9464e487e9212c703055e1219613a0e463531c44",
+        "count": 9
+      },
+      {
+        "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_growth_tail_lifecycle_homes_20261210.json",
+        "git_blob": "fba367280781d9813b3ae090f704697e0bf10799",
+        "count": 7
+      },
+      {
+        "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_bind3_spectrum_lifecycle_homes_20261210.json",
+        "git_blob": "66f3d81fa2d1598264173d302d19a24b34dbcddd",
+        "count": 5
+      },
+      {
+        "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_export_contract_homes_20261210.json",
+        "git_blob": "609b1dd4773913bb3f7114e28ab6d99771f7e794",
+        "count": 2
+      },
+      {
+        "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_engine_motif_artifact_homes_20261210.json",
+        "git_blob": "e5caac1b51563d10bbba674dc1a2299209882808",
+        "count": 6
+      },
+      {
+        "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_missing_certificate_homes_20261210.json",
+        "git_blob": "926be0521d9bcf1964d6541304f3ef93113106bb",
+        "count": 4
+      }
+    ],
+    "previous_count": 77,
+    "selected_ids": [
+      "TDRG-ART-SESSION-SCRIPTS",
+      "TDRG-ART-ORIENT-V2-12-14",
+      "TDRG-ART-ORIENT-COVARIANCE-CHECKS",
+      "TDRG-ART-TOKEN-LAW-CHECKS"
+    ],
+    "selected_count": 4,
+    "union_count": 81,
+    "kind_counts": {
+      "LIFECYCLE_ID": 21,
+      "DEFINITION_ID": 17,
+      "CLAIM_OR_LOCAL_RESULT_ID": 27,
+      "EXPORT_CONTRACT_ID": 2,
+      "ARTIFACT_ID": 14
+    },
+    "duplicate_ids": 0,
+    "missing_ids": [],
+    "extra_ids": [],
+    "remaining": [],
+    "method": "First nine shards actual row-key union65 checked at parent in this turn; later three actual row-key union12 checked disjoint against exact residual; selected four exact final residual. Post-publication readback verifies the final four records. No semantic coverage or scientific acceptance inferred."
+  },
+  "related_shared_operations": [
+    {
+      "line": 1267,
+      "old_text": "TDRG-DEF-ORIENT DEF (alias TDRG-ORIENT) | P_n listed [v₁..v_n]: S=Σ signed_defect_error(θ_{v_i},θ_{v_{i+1}},N) (TDRG-DEF-SIGNED-DEFECT-ERROR; reversal-odd on defect edges since |·|≤k<N/6); S>0 forward, S<0 reversed; S=0 ⇒ E=signed_centered(δ_{v_n}−δ_{v_1},N) (TDRG-DEF-SIGNED-CENTERED, representative in (−N/2,N/2] — the half-open choice makes signed_centered(±N/2)=+N/2): 0<E<N/2 forward, −N/2<E<0 reversed; S=0 ∧ 2E≡0 (E∈{0,N/2}) ⇒ balanced path-tie (no orientation from the declared invariants; policies treat it as before: bound_path_tie/bound_symmetric inert, trap/bound_multistar ambiguous) | superseded completion: v2.12.13 declared the tie only at S=E=0, and at S=0 ∧ E≡N/2 the v17/v18 engine oriented \"forward\" relative to the node-ID listing (raw_ordered_path) — the arbitrary-label fallback Appendix B rejects; every motif-log and BIND3 result stems from it and is kept [conv: v18 path orientation] EV-NOT-RERUN | reference implementation evidence/tdrg/scripts/tdrg_orient_v2_12_14.py (TDRG-ART-ORIENT-V2-12-14) | >NUMGEN DISC-1/DISC-2 (re-annotation NUMGEN's), OFN REQ-O09-05 (answered), AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 (engine convention of their scopes) @TDRG§6.3",
+      "action": "REFERENCE_IMPLEMENTATION_EVIDENCE_KEY"
+    },
+    {
+      "line": 1306,
+      "old_text": "TDRG-NUM-TOKEN-LAW-CHECK NUM | sc: pinned v18 engine with TDRG-DEF-ORIENT; six policies × (N,k)∈{(24,1),(30,2),(60,4),(120,8)} × 30 random four-node starts, up to 400 ticks or 70 nodes | owner check of the token laws on the engine: census law and alphabet on every tick, birth injection on every birth tick, birth-free conservation on every birth-free tick, phase law on every parent–child advance — 0 violations; in the same mixed-policy sample 3,773 of 17,466 single-star events are not pure stars (the shares in the canonical scans are not measured) | a finite check, not a proof; AZ's own machine checks are source-reported (EV-SRC-REPORTED) | cert TDRG-ART-TOKEN-LAW-CHECKS (placed) @TDRG§6.13",
+      "action": "SCOPED_V2_CERTIFICATE_KEY"
+    },
+    {
+      "line": 1326,
+      "old_text": "*TDRG:OPEN-POLICY-GEOMETRY DEF (compute-gated, not run) | test 𝒪(N,k/N,π)=?f(N,k/N)g(π); Exp-0 = existing scan (0 runs); Exp-1 policy slice N=840, k/N=1/15 × 3 policies; Exp-2 k/N sweep {1/30…1/8} at N=480, 840; 4 new runs; outcome cases 1 smooth (k/N exponents ±0.05), 2 bending (>0.10), 3 piecewise; scripts EXPERIMENT_DESIGN.md, tdr24_policy_geometry_classify.py, tdr24_observable_rank.py; no more fitting on the saturated corpus @TDRG",
+      "action": "REFERENCE_NAVIGATION_ONLY"
+    },
+    {
+      "line": 1347,
+      "old_text": "*NUMGEN:DISC-1 ALG | sc: registered finite DISC-1 panel, frozen C7B protocol; conv: pinned TDR-G v18 signed_centered∈(−N/2,N/2], declared SWAP/P3 | N=24 retrigger-entry panel (≡ BIND3-CYCLE-N24K1 3456 seeds), k∈{0,1,2,3}; core one-step identical to genesis_mode_b_mc_v18.py on all 24⁴=331776 reduced states per k (0 mismatches); k=1: 3253/3456 dual-active, all non-1 classes; 64 survive k=1→2 fence, 22 pass by interior k=3 contingency, 0 by boundary-only k=0; all 22 DISC-1D-PASS-INT: 2:1×12, 3:1×10; archetypes 2:1 (18,9)→(16,8)→(84,120), 3:1 (18,6)→(12,4)→(120,72); T4 coefficients 84−2·120=−156, 120−3·72=−96 (raw −1404=9·(−156), −576=6·(−96)) ⇒ deformation-invariant SG-NG-26 factorization excluded ⇒ DISC-1B PASS (breadth beyond 1:1), DISC-1D PASS-INT: {2,3}⊆Q_RTG^dyn | NUM·dx: P2 exposure 0/22; projection {2:1,3:1} unchanged under reverse/inert policies; TDR-G ruled the stratum a tie (TDRG-DEF-ORIENT, v2.12.14), NUMGEN's DISC-1 re-annotation is its own @NUMGEN§6.6",
+      "action": "REFERENCE_NAVIGATION_ONLY"
+    },
+    {
+      "line": 1391,
+      "old_text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+      "action": "RETAIN_SEPARATE_CUSTODY_ATTACHMENTS_ALL_PRIOR_MISSING_HELD_STATES"
+    }
+  ],
+  "assertions": [
+    "Nine exact source, preparation and manifest input blobs",
+    "Complete frozen tree identity",
+    "All 32 manifest entries locate distinct paths within each manifest: 17 session files, nine disposition files, six token-law entries including two external dependencies; directory counts 18/10/5 including manifests",
+    "Eight fresh SHA256 receipts from the preceding executed call bind to frozen paths, sizes and manifest/release hashes",
+    "Four registered final artifact declarations and exact existing/B7b custody routes",
+    "Final residual equals selected four; complete 81-key typed inventory, 17+27+21+2+14, global count 405/725 remains draft",
+    "Final-copy and orientation/token-law evidence boundaries and exact Atlas loci retained",
+    "Exact consolidation entry anchors",
+    "Exact preceding shard counts reconcile with earlier executed disjoint-key checks",
+    "Separate preceding query verified all 18 session paths including manifest byte-identity by equal Git blob and size at immutable upload commit and frozen tree; historical 17/17 member checks read, not repeated.",
+    "Separate preceding executed SHA256 call matched eight file digests and sizes to pinned manifest/release values; all three standard test vectors passed.",
+    "Separate preceding reads verified source tag/freeze equality, D5, release/review/disposition records, reference code, orientation and v2 output JSON, and absence of output paths at parent.",
+    "Separate preceding queries verified exact nine-shard row union65, later three disjoint shards12, and exact four-ID residual. This package assigns only those four."
+  ],
+  "limitations": [
+    "No native engine, numerical campaign, release checker, fresh full-manifest-member sweep, raw-data fit, historical certificate recovery, new proof, adoption, independent review or applied change. Eight fresh SHA256 checks are file identity checks only.",
+    "All81 TDR-G registered keys now have draft dispositions, not accepted source coverage. All prior missing/held and owner/G5 referrals (including v6 outputs, N720 rate provenance, four missing originals, UVM/GEN discrepancies) remain open. Original354 findings unchanged. Global405/725 preparation; DYAD155 and RECOG165 remain."
+  ]
+}

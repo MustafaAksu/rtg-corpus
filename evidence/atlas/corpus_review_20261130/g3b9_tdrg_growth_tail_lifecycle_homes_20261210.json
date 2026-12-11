@@ -1,0 +1,1155 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.10d.2",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN06",
+  "claim": "00176",
+  "parent": "697215861db895aeca8ab8eeb4f18d26b92ccbcb",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "TDRG": {
+      "tag": "tdrg-v2.13",
+      "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+      "commit": "4e6bac05c2559716af8dde8d6cefafb6447447dd",
+      "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+      "bytes": 157863,
+      "lines_LF": 1199,
+      "manifest_sha256": "98b4cba5ecb30f23f9dd97be27a7896191aa514ddefc402fd129ea673f0357f6",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_discrete_historical.json",
+    "git_blob": "1562d515132d5d99a7d9a307f79dd338ed84bb86"
+  },
+  "D5": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+    "git_blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_tdrg_local_routing_20261207.json",
+    "git_blob": "60173942dcbd3017240f15d98f4e54adbbddb83c"
+  },
+  "prior_audit": {
+    "path": "records/atlas/ATLAS_CORPUS_REVIEW_20261130.md",
+    "git_blob": "76d88a7ff987bd94018acecc03cef7434e7d1866"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_frontier_asymptotic_homes_20261210.json",
+    "git_blob": "9464e487e9212c703055e1219613a0e463531c44"
+  },
+  "scope": {
+    "selected_prior_identities": 7,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 377,
+    "cumulative_B9_dispositions": 384,
+    "remaining_prior_identity_rows": 341,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 6,
+    "proposed_shared_subrecords": 1,
+    "proposed_exclusions": 0,
+    "selected_ACTIVE": 6,
+    "selected_RESOLVED_MECHANISM": 1,
+    "TDRG_prior_rows_with_B9_dispositions": 60,
+    "TDRG_remaining_definition_rows": 0,
+    "TDRG_remaining_claim_rows": 0,
+    "TDRG_remaining_lifecycle_rows": 5,
+    "TDRG_remaining_export_rows": 2,
+    "TDRG_remaining_artifact_rows": 14
+  },
+  "records": [
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-STRUCT-SLOT-PROJECTION",
+      "home": 1315,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "RESOLVED (mechanism)",
+      "action": "RETAIN_MECHANISM_CLOSURE_AND_OPEN_ANALYTIC_CONSTANTS",
+      "scope": "**TDR-24F — Structural-to-slot projection** [RID: TDRG-OPEN-STRUCT-SLOT-PROJECTION]",
+      "repair": "TDR-24F resolved at empirical mechanism level only, NUM strong, exponent inconsistency closed; first-principles constants remain OPEN. q_proj defined as c_slot/c_struct under a specified aggregation, ψ_slot=c_slot/(2k+1), requiring nonzero denominators and consistent pool. Per-run v6 output N120–1080 versus pool-level ratio-of-sums N480,840,1200,1440 are different methods, not independent samples or universally equivalent estimators. Preserve high-N reservoir table 4.5–5.0 and guard L202 4.5–5.8 as distinct reported bounds; low-N 12.6/7.5 excluded from asymptotic fits. Full limiting boundedness HEUR. q_proj slopes 1.065/1.066 and canonical near-linear scaling; 1.371 revised ratio-of-aggregates artifact. Log-slope sum needs same rows/weights, not proof of exact scaling or mechanism constants. Run-level final_M≤threshold first; row-level M_pre restriction leaks early rows of tail runs. TDR-24D mechanism closure separate, not authorization for A/B/C or TDR-T. V6 per-run outputs owner-declared missing; raw logs partly held, session scripts final copies not established historical executable versions. No refit.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-12",
+        "A-TDRG-14",
+        "A-TDRG-15",
+        "A-TDRG-23",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; historical empirical results and scripts retain owner attribution/custody limits; EV-NOT-RERUN this turn. Static prior-witness check separately recorded.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 180,
+        "decl_text": "**TDR-24F — Structural-to-slot projection** [RID: TDRG-OPEN-STRUCT-SLOT-PROJECTION]",
+        "status_line": 182,
+        "status_text": "Status: **RESOLVED (mechanism)** `[NUM strong]` | exponent inconsistency closed  ",
+        "statement_ranges": [
+          [
+            180,
+            207
+          ],
+          [
+            165,
+            176
+          ],
+          [
+            948,
+            951
+          ],
+          [
+            956,
+            956
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              180,
+              207
+            ],
+            "text": "**TDR-24F — Structural-to-slot projection** [RID: TDRG-OPEN-STRUCT-SLOT-PROJECTION]\n\nStatus: **RESOLVED (mechanism)** `[NUM strong]` | exponent inconsistency closed  \nQuestion: Why does $\\psi_{\\rm slot}^{\\rm bulk}$ remain intensive (N-independent) across the scan?\n\nMean-field relation (v6 extractor; $q_{\\rm proj} \\equiv \\bar{c}_{\\rm slot}/\\bar{c}_{\\rm struct}$ by definition):\n$$\\psi_{\\rm slot}^{\\rm bulk} = q_{\\rm proj} \\cdot \\frac{\\bar{c}_{\\rm struct}}{2k+1}, \\qquad \\bar{c}_{\\rm slot} = \\frac{\\sum_t \\texttt{occ\\_clean\\_pairs}}{\\sum_t M_{\\rm pre}} = (2k+1)\\,\\psi_{\\rm slot}.$$\n\n**Resolution `[NUM strong]` (two independent methods — v6 per-run output N=120–1080, and pool-level ratio-of-sums on raw v17 logs N=480,840,1200,1440):**\n\n| Quantity | Scaling | Reading |\n|---|---|---|\n| $\\psi_{\\rm slot}^{\\rm bulk}$ | $\\sim N^{+0.01}$ ($R^2\\approx0$), value $\\in[0.0019,0.0033]$ | **intensive** ✓ |\n| $\\bar{c}_{\\rm struct}$ (unique leaves / component) | $\\sim N^{-0.07}$ for $N\\ge480$; value $4.5$–$5.0$ | **bounded (N≥480)** ✓ |\n| $\\bar{c}_{\\rm slot}$ | $\\sim N^{+1.00}$ ($R^2=0.97$) | $\\sim$ band $\\sim N$ |\n| $q_{\\rm proj}$ | $\\sim N^{+1.06}$ (both methods: $1.065$, $1.066$) | $\\sim N^{1}$ (linear) |\n\n**The reported $q_{\\rm proj}\\sim N^{+1.371}$ is `[REVISED]` — a convention artifact, not the canonical projection law.** It is reproducible, but only under a *ratio-of-aggregates* convention (dividing pooled $\\bar{c}_{\\rm slot}$ by the run-mean $\\bar{c}_{\\rm struct}$) over the full scan including the low-N transient cells. The canonical *run-level* convention (mean of per-run $q$) gives $q_{\\rm proj}\\sim N^{+1.04}$–$N^{+1.07}$ ($R^2\\approx0.99$); the pool-level ratio-of-sums on raw v17 logs gives $N^{+1.066}$. The slot-identity constraint $\\exp(q_{\\rm proj})+\\exp(\\bar{c}_{\\rm struct})=\\exp(\\bar{c}_{\\rm slot})$ closes with the canonical value: $1.066+(-0.066)=1.000$. **Canonical TDR-24F projection law: $q_{\\rm proj}\\sim N^{1.0}$.**\n\n**Mechanism (now self-consistent):** the multistar vacuum holds a *bounded* structural leaf reservoir ($\\bar{c}_{\\rm struct}\\approx 4.5$–$5.0$ leaves per component, independent of $N$) while the projection efficiency $q_{\\rm proj}\\sim(2k+1)\\sim N$ scales linearly to exactly offset the widening defect band. The two cancel, leaving $\\psi_{\\rm slot}^{\\rm bulk}=q_{\\rm proj}\\bar{c}_{\\rm struct}/(2k+1)\\sim N^{0}$ — the intensive slot density that closes TDR-24D. This is the anatomy of the crystallized vacuum: a fixed-size structural motif tiled at a density that the band-expansion cannot dilute.\n\n**Scope guards (load-bearing):**\n- `[NUM]` (finite-N values; boundedness as $N\\to\\infty$ is `[HEUR]`) $\\bar{c}_{\\rm struct}$ is bounded **only at high N**: $\\approx4.5$–$5.8$ for $N\\ge480$. The low-N cells N=120 ($\\bar{c}_{\\rm struct}\\approx12.6$) and N=240 ($\\approx7.5$) are finite-size transients and **must not** be used to infer the asymptotic reservoir or to fit projection exponents. Including them is what inflates the ratio-of-aggregates $q_{\\rm proj}$ toward 1.3–1.4.\n- `[ADMIN]` Raw-motif TDR-24F recomputation must use **run-level** bulk filtering (bulk run $\\Leftrightarrow$ final\\_M $\\le$ tail\\_threshold), then aggregate rows. Row-level $M_{\\rm pre}\\le$ threshold filtering is **not** equivalent: a tail run's early low-$M$ rows leak into the bulk pool. (At clean cells with zero tail runs the two agree; they diverge precisely at N=720-type cells where a locking-failure run exists.)\n\nRemaining `[OPEN]`: an *analytic* derivation of the bound $\\bar{c}_{\\rm struct}\\approx 5$ from $\\mathbb{Z}_N$ defect combinatorics (why ~5 and not another constant), and of $q_{\\rm proj}\\sim(2k+1)$ exactly. The empirical mechanism is settled `[NUM strong]`; the first-principles constants are not.\n\nAudit artifacts: `tdr24f_consistency_audit.py` (exponent algebra), `tdr24f_data_recompute.py` (pool-level recompute from raw v17 logs; run-level bulk filtering)."
+          },
+          {
+            "range": [
+              165,
+              176
+            ],
+            "text": "### TDR-24 Dependency Chain\n\n$$\\boxed{\\text{TDR-24D (closed)} \\;\\to\\; \\text{TDR-24F (closed)} \\;\\to\\; \\text{TDR-24A} \\;\\to\\; \\text{TDR-24B} \\;\\to\\; \\text{TDR-24C} \\;\\to\\; \\text{TDR-T}}$$\n\nTDR-24D and TDR-24F are closed at the mechanism level. TDR-24A current residual: the clean-star supply cap has been decomposed into an N-independent shedding-burst hazard and an N-dependent clean-exposure conditional. The remaining analytic target is to derive $P(\\text{clean exposure}\\,|\\,\\text{other-channel burst})\\sim N^{-0.6}$ from debris-recapture competition against the multistar absorption zone in the stationary locked measure.\n\n| OPEN | Closure criterion |\n|---|---|\n| TDR-24D | $\\epsilon_{\\rm slot}$ machine-small and $\\psi_{\\rm slot}^{\\rm bulk}$ approximately N-independent across the N-scan |\n| TDR-24A | Derived or certified scaling law for $C_{\\rm component}^{\\rm bulk}$ from multistar embedding statistics |\n| TDR-24B | Derived or certified scaling law for the clean-star-count collapse $\\texttt{clean\\_star\\_components}/\\text{row}\\sim N^{-0.73}$ (the $\\chi$ denominator; the composite $\\chi$ exponent is not a power law — v2.12.1) |\n| TDR-24C | Combine A/B/D to show $C_{\\rm birth}(N)\\to0$ or identify the obstruction |"
+          },
+          {
+            "range": [
+              948,
+              951
+            ],
+            "text": "- [RID: TDRG-ART-MOTIF-V6] :: `tdr_motif_bootstrap_v6.py` :: current canonical motif analysis script (bulk/tail split, multi-threshold $p_{\\rm tail}$, slot-volume and structural metrics, per-run CSV, DSN patch output) :: `[ENG]` **placed** `upload/tdrg-records/tdr_motif_bootstrap_v6.py`, `3ebf064d…`; its per-run CSV and DSN-patch outputs are **missing** (not identified in any upload).\n- [RID: TDRG-ART-MOTIF-V4] :: `tdr_motif_bootstrap_v4.py` :: superseded by v6; produced the 6-point $N^{-0.876}$ fit :: `[ENG]` archived; **placed** `upload/tdrg-records/tdr_motif_bootstrap_v4.py`, `86e77511…` (v1–v3, v5 and `tdr_motif_analysis*.py` are placed beside it).\n- [RID: TDRG-ART-MOTIF-V17-DATA] :: v17 motif log corpus :: current canonical source data for TDR-24D/F, the extended N-scaling ($N=120$–$1440$) and the N=720/722 tail diagnosis :: `[ENG]` partly **placed** (`upload/tdrg-records/`: N=120, 240, 480, 1080 at b20; N=718 and N=840 `bound_symmetric` as zip archives; TESTGRID and TEST files), partly **held** with SHA-256 in `upload/tdrg-records/SHA256SUMS_tdrg_held.txt`: N=1200 and 1440 (b50); N=720, 722, 840 and 960 (b100, T5000).\n- [RID: TDRG-ART-MOTIF-V16-DATA] :: v16 motif log corpus :: archive-valid for the TDR-24 factorization and the earlier v4 scaling; superseded for v17/v6 scaling :: `[ENG]` archived; partly **placed** (`upload/tdrg-records/*_v16.csv`), partly **held** (N=720 b100, two seeds; N=960 b100; hashes in the same manifest)."
+          },
+          {
+            "range": [
+              956,
+              956
+            ],
+            "text": "- [RID: TDRG-ART-SESSION-SCRIPTS] :: scripts of the TDR-24A/B/F, TDR-25/26, OPEN-POLICY-GEOMETRY and TDRG-RESPONSE-TENSOR entries of §2 (`tdr24a_decomposition.py`, `tdr24a_provenance.py`, `tdr24a_ratelaw.py`, `tdr24b_chi_refit.py`, `tdr24b_field_structure.py`, `tdr24f_consistency_audit.py`, `tdr24f_data_recompute.py`, `tdr24_observable_rank.py`, `tdr25_burst_bridge.py`, `tdr26_early_basin_classifier.py` with its two CSV outputs, `tdr24_policy_geometry/EXPERIMENT_DESIGN.md`, `tdr24_policy_geometry_classify.py`, `tdrg_response_tensor/BRANCH_CHARTER.md`, `response_tensor.py`, `dynamical_extractor.py`) :: `[ENG]` **held** by co-owner session claude01SKePJ as its final copies and uploaded unchanged to branch `upload/tdrg-session-scripts` (commit `386e9d4`, `SHA256SUMS.txt` there); placed on `main` after the atlas hash check. They are final copies, not shown to be the exact versions that produced each historical number."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1315,
+        "id": "TDRG-OPEN-STRUCT-SLOT-PROJECTION",
+        "old_text": "TDRG-OPEN-STRUCT-SLOT-PROJECTION (TDR-24F) RESOLVED mechanism NUM strong | ψ_slot~N^{+0.01}∈[0.0019,0.0033]; c̄_struct~N^{−0.07} (4.5–5.0 for N≥480; transients 12.6 at N=120, 7.5 at N=240 excluded); c̄_slot~N^{+1.00}; q_proj~N^{+1.06} (1.065, 1.066 two methods) ⇒ canonical q_proj~N^{1.0}; ψ=q_proj c̄_struct/(2k+1)~N⁰; closure 1.066−0.066=1.000; N^{1.371} REVISED = ratio-of-aggregates artifact | ADMIN: run-level bulk filtering (final_M≤threshold) | OPEN analytic: why c̄_struct≈5, q_proj~(2k+1) @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1315,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 180,
+        "id": "TDRG-OPEN-STRUCT-SLOT-PROJECTION",
+        "status_line": 182,
+        "status": "Status: **RESOLVED (mechanism)** `[NUM strong]` | exponent inconsistency closed",
+        "atlas_literal_lines": [
+          1315
+        ]
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-TOPO-FILTER",
+      "home": 1324,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "ACTIVE / mechanism-resolved / analytic residual sharp",
+      "action": "RETAIN_ACTIVE_ANALYTIC_RESIDUAL_AND_MULTIPLICITY_GUARDS",
+      "scope": "**OPEN TDR-24A — Topological filtering derivation** [RID: TDRG-OPEN-TOPO-FILTER]",
+      "repair": "TDR-24A ACTIVE, mechanism-resolved, blocks TDR-T; D/F mechanism closures only. On v17 run-filtered N480,840,1200,1440 retain source +0.10/+0.945 ratio and window-dependent apparent -0.85; full-range -0.757 not structural constant. N/2 antipodal axes is exact count, per-axis clean-candidate probability N-independent remains ALG candidate plus reported p=.028–.034; mean λ=M(2k+1)/N does not prove probability or bounded reservoir. Structural event, actual count and occurrence probability differ; let C count clean components and E={C>0}, O_cs associated load, B other-burst. E[C]=P(E)E[C|E], E[O_cs]=P(E)E[O_cs|E] if zero off E. Exact P(E)=P(B)P(E|B)+P(B^c)P(E|B^c); if coverage P(B|E)>0 then divide the first term by coverage. Reported .85–1 coverage does not justify omission of nonburst term or universal one-component/tick. Prior A-TDRG-08/12–14 and audit §10.2E witness preserved, not a new owner result. Retain fitted numerator decomposition (-.669+.766≈+.096) only on its actual per-row/event denominators and windows. Center-deficit rejected, other-burst empirically accepted threshold-stable, conditional -0.58…-0.61, finite one-step shedding/relock HEUR strong; no rational identification, no full-band projection identity. Analytic debris-recapture in specified stationary locked measure remains OPEN; no new run or causal proof.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-08",
+        "A-TDRG-12",
+        "A-TDRG-13",
+        "A-TDRG-14",
+        "A-TDRG-15",
+        "A-TDRG-16",
+        "A-TDRG-22",
+        "A-TDRG-23",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; historical empirical results and scripts retain owner attribution/custody limits; EV-NOT-RERUN this turn. Static prior-witness check separately recorded.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 209,
+        "decl_text": "**OPEN TDR-24A — Topological filtering derivation** [RID: TDRG-OPEN-TOPO-FILTER]",
+        "status_line": 211,
+        "status_text": "Status: **ACTIVE / mechanism-resolved / analytic residual sharp** | **BLOCKS TDR-T** | Builds on TDR-24D (closed), TDR-24F (closed)  ",
+        "statement_ranges": [
+          [
+            209,
+            251
+          ],
+          [
+            165,
+            176
+          ],
+          [
+            607,
+            615
+          ],
+          [
+            956,
+            956
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              209,
+              251
+            ],
+            "text": "**OPEN TDR-24A — Topological filtering derivation** [RID: TDRG-OPEN-TOPO-FILTER]\n\nStatus: **ACTIVE / mechanism-resolved / analytic residual sharp** | **BLOCKS TDR-T** | Builds on TDR-24D (closed), TDR-24F (closed)  \nQuestion: Derive $C_{\\rm component}^{\\rm bulk}$ from defect-graph combinatorics and multistar locking.\n\n**`[NUM strong]` Decomposition (v17 bulk, run-level filtered, N=480,840,1200,1440):**\n$$C_{\\rm component} = \\frac{\\texttt{occ\\_in\\_clean\\_star}/\\text{row}}{\\texttt{occ\\_clean}/\\text{row}} \\sim \\frac{N^{+0.10}\\ (R^2=0.25,\\ \\text{near-flat})}{N^{+0.945}\\ (R^2=0.98)} \\sim N^{-0.85}.$$\n\n**Mechanism — geometric dilution:**\n- *Denominator* `[ALG candidate]`: the candidate pool is (number of antipodal axes $=N/2$) × (per-axis clean-candidate probability). The per-axis probability is N-independent because window occupancy $\\lambda = M(2k+1)/N$ is fixed at fixed $k/N$ with $M$ bounded — verified: per-axis $p \\in [0.028, 0.034]$ across $3\\times$ in $N$. The pool grows $\\sim N$ simply because there are more antipodal axes to scan. This is a clean counting argument.\n- *Numerator* `[HEUR strong]`: the supply of birth-producing (genuinely clean, single-center) stars saturates: multistar locking ($f_{\\rm ms}\\approx1$, ms\\_components/row $\\sim N^{-0.01}$ flat, cs/(cs+ms) $\\approx 0.002$–$0.004$) absorbs hub structure, capping the clean-star count per step at an N-independent level. Mechanism identified; the first-principles N-independence of the cap is **not yet derived** from $\\mathbb{Z}_N$ combinatorics.\n\n**`[COR]` The composite exponent is not a true power law.** $C_{\\rm component}$ is a ratio of two different N-behaviours, so its apparent exponent drifts with the fitting window: $-0.72$ over $N=120$–$1080$, $-0.85$ over $N=480$–$1440$ ($R^2$ only $0.86$–$0.93$). The canonical \"$N^{-0.757}$\" is a fitted convenience over a specific range, not a structural constant. Downstream uses (e.g. the dual-suppressor split in §6.8) should treat it as range-tagged.\n\n**`[NUM strong]` Level-1 provenance (clean-star exposure signature; N=480–1440, N-stable):**\n- Clean-star rows carry a 7–10× elevated candidate load, almost entirely in the **other** channel (non-star fragments: paths/dyads/irregular, elevated 22–33×), while `multistar_centers_total` is **depleted ~30%** with `multistar_components` unchanged (~1). The locked cluster persists but transiently sheds center mass.\n- **Single-step events:** the event-centered ±5-step profile (N=1440) shows the anomaly exists *only at offset 0* (other ×31, centers ×0.71) and vanishes at ±1. Exposure is an instantaneous reorganize-and-snap-back, not an extended episode. (The motif snapshot is pre-birth, so offset 0 is the state that *produced* the star.)\n- **Burstiness grows with N:** gap\\_mean/(1/rate) falls 0.79→0.41 from N=480 to N=1440 — events increasingly time-clustered.\n\n**`[NUM strong]` Numerator decomposition (closes exactly):**\n$$\\frac{\\texttt{occ\\_in\\_clean\\_star}}{\\text{row}} = \\underbrace{\\text{cs\\_rate}}_{\\sim N^{-0.669}\\ (R^2=0.94)} \\times \\underbrace{\\mathbb{E}[\\texttt{occ\\_in\\_cs}\\,|\\,\\text{event}]}_{\\sim N^{+0.766}\\ (R^2=0.98)} \\sim N^{+0.096}\\ \\ (\\text{measured } {+0.095}\\ \\checkmark).$$\nThe \"flat numerator\" is itself a **compensation**: exposure events become rarer ($\\sim N^{-0.67}$) while per-event candidate attachment grows ($\\sim N^{+0.77}$, the exposed hub pairing with a band $\\sim N$ wide). Structurally analogous to the $q_{\\rm proj}\\sim(2k+1)$ cancellation in TDR-24F — the locked phase repeatedly exhibits exact band-compensation.\n\n**Mechanism statement `[HEUR strong]`:** clean stars are the fingerprint of single-step partial-unlocking events of the multistar cluster: the cluster sheds ~30% of its center mass into non-star debris for exactly one step, an isolated hub is exposed within the debris, fires (births\\_step = 1.000), and the cluster re-locks.\n\n**`[NUM strong]` Rate-law decomposition (TDR-24A-R1/R2):** two conditioning variables tested for cs\\_rate $= \\Pr(\\text{hazard})\\times\\Pr(\\text{cs}\\,|\\,\\text{hazard})$:\n- *Center-deficit* $D=\\{C_t \\le \\rho_c\\bar{C}_N\\}$: **rejected** as the event variable — the exponent split between $P(D)$ and $P(\\text{cs}|D)$ is threshold-dependent (slides from $-0.48/-0.19$ at $\\rho_c{=}0.70$ to $+0.14/-0.78$ at $0.85$; only the sum $\\approx-0.67$ is stable). A decomposition that depends on an arbitrary threshold is not structural.\n- *Other-burst* $B=\\{O^{\\rm other}_t \\ge \\lambda\\bar{O}^{\\rm other}_N\\}$: **accepted** — threshold-stable across $\\lambda\\in\\{2,5,10\\}$:\n$$P(B)\\sim N^{0}\\quad\\text{(flat: bursts at }\\sim4\\text{–}9\\%\\text{ of steps, all }N,\\ \\lambda\\in\\{2,5,10\\}\\text{)}$$\n$$P(B\\,|\\,\\text{clean-star event}) = 0.85\\text{–}1.00\\quad\\text{(coverage, across }\\lambda\\text{ and }N\\text{)}$$\n$$P(\\text{clean-star event}\\,|\\,B)\\sim N^{-0.58\\ldots-0.61}\\quad\\text{(carries the entire exponent)}$$\n\n**R1 result `[NUM strong]`:** the unlock/shedding hazard is **N-independent**. The locked cluster sheds at a fixed per-step rate at every N. **R2 result `[NUM strong]`:** the N-dependence of clean-star supply lives entirely in the *conditional exposure probability* — whether the shed debris contains a hub that escapes recapture.\n\n**`[NUM]` Successful vs sterile bursts** ($\\lambda{=}5$): cs-producing bursts have larger floods ($1.6$–$2.2\\times$), stronger center depletion ($0.83\\times$), and **3–4× lower multistar candidate absorption** (occ\\_in\\_multistar ratio $0.26$–$0.31$). The bottleneck is *debris-recapture competition*: a hub is classified clean only if no fragment lands within its defect band.\n\n**R3 `[NUM]`:** per-event attachment $\\sim N^{+0.766}$ is **sublinear** vs the band $(2k+1)\\sim N$ — *not* the full-band closure of TDR-24F's $q_{\\rm proj}\\sim N^1$; consistent with partial band exposure during a one-step event. Recorded as a distinct compensation, not assumed identical.\n\n**`[SCOPE — exponent caution]`** $-0.669$ is *near* $-2/3$ (candidate rational, unproven); the conditional's $-0.58\\ldots-0.61$ differs from $-2/3$ by more than fit scatter. No rational identification is claimed.\n\nRemaining for full closure `[OPEN]` (final form): derive $P(\\text{clean exposure}\\,|\\,\\text{burst})\\sim N^{-0.6}$ from the recapture competition between shed debris and the $\\sim N$-wide multistar absorption zone in the stationary measure. Level-2 instrumentation (event-local logging) remains optional, needed only for microscopic origin attribution (new-node vs rearrangement), not for the rate law itself.\n\nArtifacts: `tdr24a_decomposition.py`, `tdr24a_provenance.py`, `tdr24a_ratelaw.py`."
+          },
+          {
+            "range": [
+              165,
+              176
+            ],
+            "text": "### TDR-24 Dependency Chain\n\n$$\\boxed{\\text{TDR-24D (closed)} \\;\\to\\; \\text{TDR-24F (closed)} \\;\\to\\; \\text{TDR-24A} \\;\\to\\; \\text{TDR-24B} \\;\\to\\; \\text{TDR-24C} \\;\\to\\; \\text{TDR-T}}$$\n\nTDR-24D and TDR-24F are closed at the mechanism level. TDR-24A current residual: the clean-star supply cap has been decomposed into an N-independent shedding-burst hazard and an N-dependent clean-exposure conditional. The remaining analytic target is to derive $P(\\text{clean exposure}\\,|\\,\\text{other-channel burst})\\sim N^{-0.6}$ from debris-recapture competition against the multistar absorption zone in the stationary locked measure.\n\n| OPEN | Closure criterion |\n|---|---|\n| TDR-24D | $\\epsilon_{\\rm slot}$ machine-small and $\\psi_{\\rm slot}^{\\rm bulk}$ approximately N-independent across the N-scan |\n| TDR-24A | Derived or certified scaling law for $C_{\\rm component}^{\\rm bulk}$ from multistar embedding statistics |\n| TDR-24B | Derived or certified scaling law for the clean-star-count collapse $\\texttt{clean\\_star\\_components}/\\text{row}\\sim N^{-0.73}$ (the $\\chi$ denominator; the composite $\\chi$ exponent is not a power law — v2.12.1) |\n| TDR-24C | Combine A/B/D to show $C_{\\rm birth}(N)\\to0$ or identify the obstruction |"
+          },
+          {
+            "range": [
+              607,
+              615
+            ],
+            "text": "`[ALG]` [assuming: the microscopic birth law (`[NUM]`, below) for the first identity] **TDR-24 pool-level factorization:**\n$$\\boxed{C_{\\rm birth} = \\frac{C_{\\rm component}}{\\chi}}, \\qquad \\boxed{B/\\text{step} = O/\\text{step} \\cdot C_{\\rm birth}}$$\nwhere:\n$$C_{\\rm birth} = \\frac{\\sum_t \\texttt{births\\_step}}{\\sum_t \\texttt{occ\\_clean\\_pairs}}, \\quad C_{\\rm component} = \\frac{\\sum_t \\texttt{occ\\_clean\\_pairs\\_in\\_clean\\_star}}{\\sum_t \\texttt{occ\\_clean\\_pairs}}, \\quad \\chi = \\frac{\\sum_t \\texttt{occ\\_clean\\_pairs\\_in\\_clean\\_star}}{\\sum_t \\texttt{clean\\_star\\_components}}.$$\nVerified to $< 10^{-18}$ in all valid v16 motif logs.\n\n`[NUM]` **Microscopic birth law** (under `bound_symmetric`):\n$$\\boxed{\\texttt{births\\_step} = \\texttt{clean\\_star\\_components}}$$\nfor all steps with nonzero births. Verified 100% in all valid v16 motif logs. Under `bound_symmetric`, every birth is generated by exactly one clean single-center star component."
+          },
+          {
+            "range": [
+              956,
+              956
+            ],
+            "text": "- [RID: TDRG-ART-SESSION-SCRIPTS] :: scripts of the TDR-24A/B/F, TDR-25/26, OPEN-POLICY-GEOMETRY and TDRG-RESPONSE-TENSOR entries of §2 (`tdr24a_decomposition.py`, `tdr24a_provenance.py`, `tdr24a_ratelaw.py`, `tdr24b_chi_refit.py`, `tdr24b_field_structure.py`, `tdr24f_consistency_audit.py`, `tdr24f_data_recompute.py`, `tdr24_observable_rank.py`, `tdr25_burst_bridge.py`, `tdr26_early_basin_classifier.py` with its two CSV outputs, `tdr24_policy_geometry/EXPERIMENT_DESIGN.md`, `tdr24_policy_geometry_classify.py`, `tdrg_response_tensor/BRANCH_CHARTER.md`, `response_tensor.py`, `dynamical_extractor.py`) :: `[ENG]` **held** by co-owner session claude01SKePJ as its final copies and uploaded unchanged to branch `upload/tdrg-session-scripts` (commit `386e9d4`, `SHA256SUMS.txt` there); placed on `main` after the atlas hash check. They are final copies, not shown to be the exact versions that produced each historical number."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1324,
+        "id": "TDRG-OPEN-TOPO-FILTER",
+        "old_text": "TDRG-OPEN-TOPO-FILTER (TDR-24A) ACTIVE, mechanism-resolved, BLOCKS TDR-T | C_component=(occ_in_cs/row ~N^{+0.10})/(occ_clean/row ~N^{+0.945}) ~N^{−0.85}; denominator ALG CAND (N/2 antipodal axes × N-independent per-axis probability p∈[0.028,0.034], λ=M(2k+1)/N fixed); numerator saturates (f_ms≈1, ms_components/row ~N^{−0.01}, cs/(cs+ms)≈0.002–0.004); provenance: clean-star rows carry 7–10× load (other channel 22–33×), multistar centers −30% for exactly one step (event-centred ±5 at N=1440), burstiness gap ratio 0.79→0.41 (N=480→1440); numerator = cs_rate N^{−0.669} × E[occ_in_cs|event] N^{+0.766} = N^{+0.096} (measured +0.095); rate law: center-deficit conditioning REJECTED (threshold-dependent), other-burst conditioning ACCEPTED: P(B)~N⁰ (4–9% steps), P(B|cs)=0.85–1.00, P(cs|B)~N^{−0.58…−0.61}; successful bursts 1.6–2.2× floods, 0.83× centers, multistar absorption ratio 0.26–0.31; R3 attachment sublinear vs band | HEUR strong mechanism: clean star = single-step partial unlocking (shed → expose hub → fire → re-lock) | ¬ −0.669≈−2/3 | OPEN: derive P(clean exposure|burst)~N^{−0.6} from debris-recapture competition @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1324,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1369,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 209,
+        "id": "TDRG-OPEN-TOPO-FILTER",
+        "status_line": 211,
+        "status": "Status: **ACTIVE / mechanism-resolved / analytic residual sharp** | **BLOCKS TDR-T** | Builds on TDR-24D (closed), TDR-24F (closed)",
+        "atlas_literal_lines": [
+          1324,
+          1364,
+          1369
+        ]
+      },
+      "reference_only_loci": [
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1369,
+          "text": "TDR-T launch chain (blocking, in order): TDR-24D CLOSED → TDR-24F CLOSED (mechanism) → TDRG-OPEN-TOPO-FILTER (24A) → TDRG-OPEN-CHI-SCALING (24B) → TDRG-OPEN-THERMO-SUPPRESS (24C: does C_birth→0 at fixed k/N, hence B_bulk/step→0?) → TDR-T | the owner's §1, Appendix C and §7 export row state this one gate (*PROG:TDRG-launch-gate, D1); no launch authorized",
+          "role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-CHI-SCALING",
+      "home": 1325,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_COMPOSITE_RATIO_AND_IDENTIFIABILITY_BOUNDARIES",
+      "scope": "**OPEN TDR-24B — Pair-to-component compression derivation** [RID: TDRG-OPEN-CHI-SCALING]",
+      "repair": "TDR-24B ACTIVE, blocks TDR-T, depends on D and A. Target clean component count per row ~N^-0.73 on 480–1440, not independent χ scaling. Preserve χ exponents +.697,+.512,+.866 at respective windows, old +.836 withdrawn; source numerator -.03 and denominator -.73 are fitted values. Exact ratio identity on positive same-pool denominators given microscopic birth law; same-row/weight log-regression identity, not subtraction of observables. Count per row not event probability except binary case; source ≤1/step is not a universal model law (prior static witness). Preserve tested ρσκ FAIL and circular κ diagnostic on its scope, not rejection of every possible representation. One varied control caps smooth local response tangent at one under appropriate regularity; finite rational control cells and SVD scatter do not prove one latent generator or one-dimensional state manifold; rank≤1 not sufficient for scalar factorization. Preserve seven-observable 88.7%, apparent singular values and feature-map caveats, no inferential upgrade. k/N is rational/discrete at fixed N; reported gradual crossover not proof of smooth rank-two manifold; categorical policy not a derivative. Four new runs remain compute-gated in adopted source; post-edition telemetry not automatic claim evidence; do not start runs or refit saturated slice. Exploratory response tensor and F3 excitation insufficiency, CV +.39 finite-scope only; no ontology, physical field count, or bridge. Historical AZ pin unchanged.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-08",
+        "A-TDRG-12",
+        "A-TDRG-13",
+        "A-TDRG-15",
+        "A-TDRG-17",
+        "A-TDRG-18",
+        "A-TDRG-22",
+        "A-TDRG-23",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; historical empirical results and scripts retain owner attribution/custody limits; EV-NOT-RERUN this turn. Static prior-witness check separately recorded.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 255,
+        "decl_text": "**OPEN TDR-24B — Pair-to-component compression derivation** [RID: TDRG-OPEN-CHI-SCALING]",
+        "status_line": 257,
+        "status_text": "Status: ACTIVE | **BLOCKS TDR-T** | Builds on TDR-24D (closed), TDR-24A  ",
+        "statement_ranges": [
+          [
+            255,
+            283
+          ],
+          [
+            165,
+            176
+          ],
+          [
+            607,
+            615
+          ],
+          [
+            709,
+            724
+          ],
+          [
+            956,
+            960
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              255,
+              283
+            ],
+            "text": "**OPEN TDR-24B — Pair-to-component compression derivation** [RID: TDRG-OPEN-CHI-SCALING]\n\nStatus: ACTIVE | **BLOCKS TDR-T** | Builds on TDR-24D (closed), TDR-24A  \nQuestion: derive the clean-star-count collapse $\\texttt{clean\\_star\\_components}/\\text{row}\\sim N^{-0.73}$ — *not* the composite $\\chi$ exponent, which is not a power law (see below).\n\n**Current status:** the derivation target is the clean-star-count collapse $\\texttt{clean\\_star\\_components}/\\text{row}\\sim N^{-0.73}$ ($480$–$1440$ window), which is the per-row form of TDR-24A's clean-star supply cap; $\\chi$ is a composite ratio, not an independent scaling field; field count and policy separability are not identifiable on the single-lever corpus and are compute-gated on OPEN-POLICY-GEOMETRY (four new runs). The paragraphs below are the supporting record.\n\n**`[COR]` $\\chi$ re-fit on v17 corpus (run-level bulk filtering), superseding the v4-era $\\chi^{\\rm bulk}\\sim N^{+0.836}$:**\n- $\\chi := \\texttt{occ\\_in\\_clean\\_star}/\\texttt{clean\\_star\\_components}$ is **not a clean power law** — its apparent exponent is window-dependent: $+0.697$ ($R^2\\,0.86$) over $480$–$1440$, $+0.512$ over $720$–$1440$, $+0.866$ over $840$–$1440$. The v4 $+0.836$ is one window's reading of a composite ratio (same failure class as $C_{\\rm component}$ and $q_{\\rm proj}$).\n- **Decomposition `[NUM strong]`:** numerator $\\texttt{occ\\_in\\_clean\\_star}/\\text{row}\\sim N^{-0.03}$ (FLAT, $R^2\\,0.00$); denominator $\\texttt{clean\\_star\\_components}/\\text{row}\\sim N^{-0.73}$ ($R^2\\,0.86$). The entire $\\chi$ rise comes from the **collapse of the clean-star count per step**, not from per-star occupancy growth (which is flat).\n- **Internal consistency — `[ALG]` value-wise identity (given the microscopic birth law) and `[NUM strong]` log-exponent agreement:** the certified factorization $C_{\\rm birth}=C_{\\rm component}/\\chi$ holds **value-wise to machine precision at every $N$** (not as a fit): $C_{\\rm component}/\\chi = (\\texttt{occ\\_in\\_cs}/\\texttt{occ\\_clean})\\div(\\texttt{occ\\_in\\_cs}/\\texttt{clean\\_stars}) = \\texttt{clean\\_stars}/\\texttt{occ\\_clean}$, which equals $\\texttt{births}/\\texttt{occ\\_clean}=C_{\\rm birth}$ exactly because the microscopic birth law $\\texttt{births\\_step}\\!=\\!\\texttt{clean\\_star\\_components}$ is certified `[NUM]`. Taking logs, the exponents satisfy $\\exp(C_{\\rm birth})=\\exp(C_{\\rm component})-\\exp(\\chi)=-0.936-(+0.697)=-1.633$, matching the directly-measured $C_{\\rm birth}\\sim N^{-1.633}$ ($R^2\\,0.976$). *(This is a log-space exponent relation of a ratio; it is not a subtraction of the observables themselves.)*\n- **Consequence (structural reduction):** $\\chi$ is **not an independent scaling field**. With a flat numerator, $\\chi$ inherits all scaling from $1/\\texttt{clean\\_star\\_components}$ — it is an amplified inverse of the clean-star-count collapse that TDR-24A already governs. TDR-24B therefore introduces **no new scaling degree of freedom**; its derivation target reduces to the clean-star-count collapse $\\texttt{clean\\_star\\_components}/\\text{row}\\sim N^{-0.73}$, the per-row form of TDR-24A's clean-star supply cap. The flat numerator is a range-dependent diagnostic, not promoted.\n\n- **`[NUM]` Field-structure test (proposed 3-field basis ρ·σ·κ, tested and rejected):** a review proposed factoring the system into node-availability $\\rho\\sim N^{-\\alpha}$, binding-suppression $\\sigma\\sim N^{-\\beta}$, and geometric fan-out $\\kappa\\sim N^{+1}$, with the separability test $\\chi\\cdot\\sigma\\approx\\kappa\\sim N^{+1}$. **Tested on v17 bulk: the test fails** — the implied $\\kappa=\\chi\\cdot\\sigma$ scales as $N^{-1.03}$, off from $+1$ by two powers. The posited suppression field is also absent: the multistar absorption fraction is **flat** ($N^{-0.02}$), and all three occupancy channels (clean-star, multistar, other) scale identically at $N^{+0.90}$, so the channel split is $N$-independent. **The review's intuition that the clean-star collapse is composite is correct, but the mechanism is the *existing* TDR-24A decomposition, not a new latent:** $\\texttt{clean\\_star\\_components}/\\text{row}\\equiv$ cs\\_rate (clean stars are births, $\\le 1$/step), already decomposed in TDR-24A as flat burst-hazard $\\times\\,P(\\text{cs}\\,|\\,\\text{burst})\\sim N^{-0.6}$. On this corpus, $\\chi$, $C_{\\rm component}$, $C_{\\rm birth}$ are all quotients of occupancy/row ($\\sim N^{+0.90}$) and the clean-star birth rate ($\\sim N^{-0.73}$, = TDR-24A residual). Artifact: `tdr24b_field_structure.py`.\n\n- **`[SCOPE — decidability]` Field count is not resolvable on a $k/N$-fixed family.** Every motif cell in the v17 corpus is at $k/N=1/15$ (single lever $N$). On a one-parameter monotonic family, *every* monotonic observable is trivially a function of one latent ($N$ itself), so \"a single latent generator\" is unfalsifiable here and carries no physical content; equally, the v2.12.3 phrase \"two **independent** inputs\" overclaims — occupancy/row and cs\\_rate are two *projections* of the single resolvable scaling axis, distinguished only **dynamically** (TDR-24A gives cs\\_rate an independent hazard$\\times$conditional mechanism), not as separable scaling axes. The reviewer's circular-$\\kappa$ diagnosis is confirmed exactly ($\\chi\\cdot\\sigma\\equiv(O_{cs}/\\text{row})/N$, an identity), and $\\sigma$ is flat, so there is **one resolvable scaling axis** on this corpus. **Decisive experiment:** a $k/N$ sweep (e.g. $\\{1/30,1/15,1/8\\}$). If occupancy/row and cs\\_rate share one latent their exponents move together (locked ratio) as $k/N$ varies; if independent they decouple. Not runnable on the current $k/N$-fixed corpus.\n- **`[NUM]` Formal rank test (review-directed, executed).** The observable map's resolvable scaling directions $=\\min(\\text{obs\\_rank},\\text{control\\_rank})$. On the v17 corpus: control manifold **rank 1** (only $\\log N$ varies; $\\log(k/N)$ constant), so resolvable directions $=1$ **regardless of the true field count** — the design is *rank-deficient*, not merely the inference uncertain (the reviewer's sharper framing, adopted). The centered log-observable matrix itself has apparent rank 3 (singular values $2.18, 0.67, 0.17, \\approx0$), but this reflects finite-$N$ scatter and one near-pure-noise channel (occ\\_in\\_cs/row, residual/total $0.998$), **not** physical structure: with control rank 1 the tool correctly caps resolvable directions at 1 and refuses to read observable scatter as fields. Artifact: `tdr24_observable_rank.py` (returns rank-1 here; ready to report rank $\\ge2$ the moment a multi-$k/N$ corpus exists). **Restated frontier:** the meaningful question is not \"how many fields\" but \"does adding the $k/N$ lever raise the observable-Jacobian rank above 1?\".\n- **`[NUM]` Intrinsic vs apparent dimensionality (review-directed quantification).** Regressing all seven centered log-observables jointly on the single $\\log N$ axis explains **88.7%** of total centered variance; the residual $11.3\\%$ is finite-$N$ scatter (dominated by $N=840$ and the near-noise occ\\_in\\_cs/row channel). So the observable cloud is an **overcomplete embedding of a rank-1 ($\\log N$) flow**: apparent SVD dimensionality (3) exceeds intrinsic dimensionality (1). This is the precise structural cause of the thread's recurring symptoms — sliding exponents, \"composite ratios\", and the $\\kappa$ sign-flip are all **chart-dependent slopes / non-invariant rescalings of one 1-D trajectory**, not separate fields. **Framing discipline `[SCOPE]`:** these are *identifiability/geometric* statements (one resolvable scaling direction under the current design), **not ontological** ones — \"one latent generator\" remains unjustified as physics; observable rank $\\neq$ latent field count. The $\\chi$, $C_{\\rm component}$, $C_{\\rm birth}$ family is best read as coordinate charts of one flow tangent, i.e. **overparameterized**, not multi-field.\n- **`[ADMIN]` Note:** the \"thermodynamic crystallization\" `[HEUR strong]` claim (§2 TDR-22b, status summary) is a separate, pre-existing $B_{\\rm bulk}/\\text{step}\\to0$ extrapolation and is *not* affected by this rank analysis; the rank-1 finding concerns the scaling-layer observable geometry, not the crystallization limit. The two are independent and neither is upgraded here.\n- **`[COR]` (`[NUM]` support from §6.7) k/N is a continuous control, not a phase boundary (review claim tested against §6.7, rejected).** A review proposed that k/N is a *regime-switch / phase-boundary* parameter, making the full design \"a foliation of rank-1 manifolds\" rather than a smooth rank-2 manifold. The DSN data contradicts this: §6.7 shows $rN_T(k/N)$ is **non-monotone with a smooth peak near $k/N\\approx0.05$–$0.0667$**, and the sparse→transition→dense structure is a *continuous* crossover ($p_{\\rm frz}\\to0$, $p_{\\rm strong}\\to1$ gradually across the band), not a discontinuity. The genuinely *discrete* selector in TDR-G is the **multistar interaction policy** (`bound_symmetric` / `largest_center` / `all_centers` — crystallization / continuous-inflation / avalanche), which is categorical and which the DSN already separates from k/N: *\"k/N selects entry into the growth branch; the multistar interaction axiom selects growth rate and character.\"* So the correct two-axis picture is **(smooth k/N) × (discrete policy)**, and a k/N sweep at fixed `bound_symmetric` policy *does* probe a smooth rank-2 manifold — exactly the rank-test extension already specified. The review's foliation framing mislocates the discreteness onto the wrong axis; adopted only in the corrected form here.\n- **`[SCOPE]` Two-layer reading (adopted, corrected):** Layer A (intra-(N,policy)-slice) — the rank-1 observable geometry of this thread, valid as established. Layer B (across control) — *two* further axes, smooth k/N and discrete policy, neither sampled in the k/N=1/15, `bound_symmetric` corpus. Field-count and regime-classification are Layer-B questions, both blocked on the same unsampled controls.\n\n- **`[DEF]` OPEN-POLICY-GEOMETRY — minimal experimental design specified.** A 10-run matrix separates Layer A (continuous N, k/N) from Layer B (discrete policy): (1) policy-slice at fixed (N=840, k/N=1/15) across `bound_symmetric`/`largest_center`/`all_centers` (amplitude-gap test → DISCRETE-CLEAN vs ENTANGLED); (2) k/N sweep {1/30…1/8} at fixed `bound_symmetric`, repeated at two N (480, 840), giving a 2-D (N,k/N) control so the observable-Jacobian rank becomes meaningful. Pre-registered decision thresholds: Case 1 pure-smooth (k/N-exponents constant ±0.05), Case 2 structural-bending (drift >0.10), Case 3 regime-crossover (piecewise beats power-law). Rank readout: control_rank=2 ⇒ resolvable directions 1 (single latent) or 2 (independent fields) — this is the experiment that finally makes field-count identifiable. Artifacts: `EXPERIMENT_DESIGN.md`, `tdr24_policy_geometry_classify.py` (auto-classifier), reusing `tdr24_observable_rank.py`. **Refinements (review):** (i) goal reframed as a *factorization* test $\\mathcal{O}(N,k/N,\\pi)\\stackrel{?}{=}f(N,k/N)g(\\pi)$ under an operator formulation (permits policy↔geometry coupling) rather than a presupposed Layer-A/B independence; Experiment 1 now tests multiplicativity (Case A separable / B partial / C full entanglement), not \"independence\". (ii) Cross-N normalization anchor (Experiment 0) added — and it is the **existing canonical scan** (N=480–1440 at k/N=1/15, bound\\_symmetric), so it adds **zero** new runs; the classifier reports its N-exponents live (C\\_birth $N^{-1.633}$, χ $N^{+0.697}$, B/step $N^{-0.730}$, O/step $N^{+0.903}$). **New runs reduced 10→4** (2 policy + 2 k/N-sweep). **Compute-gated** on those 4. Scope guard: no further fitting/basis-reduction/rank-tests on the existing single-slice corpus (information-saturated).\n\n- **`[BRANCH — TDRG-RESPONSE-TENSOR]` Response-tensor formalism (exploratory, firewalled).** Per PI directive, an isolated branch tests whether TDR-G observables are projections of one response tensor whose intrinsic dimension is *read from data*, never imposed. **Governing axiom:** intrinsic dimension = rank of the *unnormalized* response tensor over the full control manifold; normalizations/factorizations/quotients are post-hoc diagnostics only, never the primary rank test (the premature-quotienting guard — a baseline division assumes reducibility and forces rank collapse). **Two-sided discipline:** do not impose dimensions, but do not suppress dimensions the math requires; a rising count is allowed *if* it clears a null-model ceiling (so genuine structure is distinguished from finite-sample noise), and merges are tracked as consolidations, not deletions. **Build status:** module `response_tensor.py` with a null-gated SVD dimension reader, validated on synthetic data. **Calibration (honest limitation):** reliable for dim ≤ 1 at any cell count; dim ≥ 2 is *under-counted* (returns a lower bound) below ~40 control cells; pure noise is not inflated (conservative failure direction). On the current single-lever corpus it reports **intrinsic dimension = 1, HIGH confidence, upper-bounded by control rank** — consistent with the v2.12.5–.7 rank-1 finding (charter consistency criterion (b) met). Resolving dimension > 1, if present, requires the multi-cell (N × k/N × policy) grid. **Firewall:** all outputs `[NUM]` `[scope: branch diagnostic]`; nothing promotes to canonical TDR-G without PI approval against the charter success criteria. Artifacts: `tdrg_response_tensor/BRANCH_CHARTER.md`, `response_tensor.py`.\n- **`[NUM]` `[scope: exploratory branch TDRG-RESPONSE-TENSOR; diagnostic]` Dynamical signal layer added (Zeta geometry-saturation response).** Motivated by the Zeta finding that the static angular spectrum is geometry-saturated, `dynamical_extractor.py` adds a SEPARATE trajectory-level layer (autocorrelation times, Fano burstiness, inter-birth-interval CV, birth↔occupancy lagged cross-correlation), kept strictly out of the static exponent pipeline (no recompression). **Key test — does dynamical rank exceed static rank?** On the single-lever corpus: static dim = 1, dynamical dim = 1 — **no extra temporal degree of freedom surfaces.** Caveats keeping this from being a resolution: (i) both control-rank-capped at 1 lever (lower-bound check, not resolution; F3 observable-collapse neither confirmed nor refuted); (ii) the dynamical leading direction is weak and nearly single-feature — dominated by inter-birth-interval CV (slope +0.39, R²0.81), other features flat-to-weak, leading singular value (0.449) barely above null ceiling (0.432). **`[COR]` Inference corrected (review):** the earlier \"dynamical summaries also near-saturated / weakly argues against F3\" was an inference error and is retracted. On a rank-1 control manifold BOTH layers are forced to rank ≤ 1 *regardless of true dimension*, so static-dim = dynamical-dim = 1 is guaranteed by the geometry and concludes nothing about F3 or about hidden structure. Correct statement: both layers collapse to a rank-1 response under a rank-1 control manifold — an **excitation-insufficiency** result, not a structural one. Second limitation: these features (CV, Fano, autocorr) are compressed many-to-one statistics of path space, not trajectory embeddings, so the layer tests rank(feature_summary), not rank(trajectory_manifold); feature-map injectivity is unverified. The one finding that **does** survive (not a dimension claim): inter-birth-interval CV carries genuine N-dependence (slope +0.39, R²0.81) while autocorrelation times are flat — a statement about which trajectory features respond to N under the applied excitation. CV is the highest-value dynamical observable for the grid.\n- **`[NUM]` `[scope: exploratory branch TDRG-RESPONSE-TENSOR; diagnostic]` Feature-map injectivity tested on existing data (review-directed; no grid).** The review held that scalar summaries are compressive and a richer trajectory embedding might extract lost structure — an intra-run question, testable now. Tested three embeddings (N=840): cross-channel increment covariance = rank 1 (all runs); cross-channel level covariance = rank 1 (all runs); single-channel delay embedding gave a spurious \"rank 8\" on births that was a sparse-series artifact (births rare: median 11 events/4000 steps), **caught by a shuffle null**. Proper null-tested memory on the occupancy channel: real effective rank 7.63 vs shuffled 7.99, gap 0.37 (below 0.5 threshold) — only marginal memory beyond marginals. **Conclusion:** feature non-injectivity is real in principle but hides no extractable structure here; richer embeddings recover no temporal DOF the scalar summaries miss. This removes \"improve feature injectivity\" from the no-grid lever list — tried, corpus does not reward it. The trajectory process is genuinely low-complexity on this slice (one shared cross-channel mode, near-white residual memory). Artifact: `dynamical_extractor.py`.\n- **`[METHOD]` Standing note (adopted from review):** recurring exponent drift (χ, $C_{\\rm component}$, $q_{\\rm proj}$) arises because most reported exponents are quotients of a few underlying fields; before promoting any exponent, test whether it is a primitive or a ratio of primitives.\n- Artifact: `tdr24b_chi_refit.py`. N=840 (7-divisible control) is mildly off-trend but not the source of the window dependence (excluding it: $+0.693$ vs $+0.697$)."
+          },
+          {
+            "range": [
+              165,
+              176
+            ],
+            "text": "### TDR-24 Dependency Chain\n\n$$\\boxed{\\text{TDR-24D (closed)} \\;\\to\\; \\text{TDR-24F (closed)} \\;\\to\\; \\text{TDR-24A} \\;\\to\\; \\text{TDR-24B} \\;\\to\\; \\text{TDR-24C} \\;\\to\\; \\text{TDR-T}}$$\n\nTDR-24D and TDR-24F are closed at the mechanism level. TDR-24A current residual: the clean-star supply cap has been decomposed into an N-independent shedding-burst hazard and an N-dependent clean-exposure conditional. The remaining analytic target is to derive $P(\\text{clean exposure}\\,|\\,\\text{other-channel burst})\\sim N^{-0.6}$ from debris-recapture competition against the multistar absorption zone in the stationary locked measure.\n\n| OPEN | Closure criterion |\n|---|---|\n| TDR-24D | $\\epsilon_{\\rm slot}$ machine-small and $\\psi_{\\rm slot}^{\\rm bulk}$ approximately N-independent across the N-scan |\n| TDR-24A | Derived or certified scaling law for $C_{\\rm component}^{\\rm bulk}$ from multistar embedding statistics |\n| TDR-24B | Derived or certified scaling law for the clean-star-count collapse $\\texttt{clean\\_star\\_components}/\\text{row}\\sim N^{-0.73}$ (the $\\chi$ denominator; the composite $\\chi$ exponent is not a power law — v2.12.1) |\n| TDR-24C | Combine A/B/D to show $C_{\\rm birth}(N)\\to0$ or identify the obstruction |"
+          },
+          {
+            "range": [
+              607,
+              615
+            ],
+            "text": "`[ALG]` [assuming: the microscopic birth law (`[NUM]`, below) for the first identity] **TDR-24 pool-level factorization:**\n$$\\boxed{C_{\\rm birth} = \\frac{C_{\\rm component}}{\\chi}}, \\qquad \\boxed{B/\\text{step} = O/\\text{step} \\cdot C_{\\rm birth}}$$\nwhere:\n$$C_{\\rm birth} = \\frac{\\sum_t \\texttt{births\\_step}}{\\sum_t \\texttt{occ\\_clean\\_pairs}}, \\quad C_{\\rm component} = \\frac{\\sum_t \\texttt{occ\\_clean\\_pairs\\_in\\_clean\\_star}}{\\sum_t \\texttt{occ\\_clean\\_pairs}}, \\quad \\chi = \\frac{\\sum_t \\texttt{occ\\_clean\\_pairs\\_in\\_clean\\_star}}{\\sum_t \\texttt{clean\\_star\\_components}}.$$\nVerified to $< 10^{-18}$ in all valid v16 motif logs.\n\n`[NUM]` **Microscopic birth law** (under `bound_symmetric`):\n$$\\boxed{\\texttt{births\\_step} = \\texttt{clean\\_star\\_components}}$$\nfor all steps with nonzero births. Verified 100% in all valid v16 motif logs. Under `bound_symmetric`, every birth is generated by exactly one clean single-center star component."
+          },
+          {
+            "range": [
+              709,
+              724
+            ],
+            "text": "`[NUM]` `[scope: full-range fits; composite exponents are window-dependent — §1, §2 TDR-24A/B]` **Bulk-conditioned N-scaling** (v4 motif analysis, $k/N=1/15$, $T=5000$, $t \\geq 4001$, $M \\leq 500$):\n\n| Observable | Fit (v17/v6 canonical) | $R^2$ |\n|---|---|---:|\n| $C_{\\rm birth}^{\\rm bulk}$ | $9.514 \\cdot N^{-1.593}$ | 0.993 |\n| $C_{\\rm component}^{\\rm bulk}$ | $0.7366 \\cdot N^{-0.757}$ | 0.939 |\n| $\\chi^{\\rm bulk}$ | composite ratio — not a power law; $\\texttt{cs}/\\text{row}\\sim N^{-0.73}$ | 0.86 |\n| $B_{\\rm bulk}/\\text{step}$ | $1.041 \\cdot N^{-0.869}$ | 0.973 |\n| $O_{\\rm bulk}/\\text{step}$ | $0.1094 \\cdot N^{+0.723}$ | 0.972 |\n| $M_{\\rm bulk}$ | $419.5 \\cdot N^{-0.295}$ | 0.881 |\n| $O_{\\rm slot}^{\\rm bulk}/\\text{step}$ | $53.69 \\cdot N^{+0.709}$ | 0.976 |\n| $\\psi_{\\rm slot}^{\\rm bulk}$ | $0.00204 \\cdot N^{+0.014}$ | 0.015 |\n\n(Supersedes the v4 6-point fit, $N=120$–$1080$. The v17/v6 scan spans $N=120$–$1440$. The low $R^2$ on $\\psi_{\\rm slot}^{\\rm bulk}$ reflects that it is nearly N-flat — there is little variance for the power law to explain, which is the point: $\\psi$ is intensive.)\n\n`[NUM]` [scope: full-range fits] $0.869 \\approx 1.593 - 0.723$ reflects the exact factorization $B/\\text{step}=O/\\text{step}\\cdot C_{\\rm birth}$ (§6.4) read on fitted exponents; it does not confirm a power-law form, and the composite exponents drift with the fit window. `[COR]` The former companion check $1.593\\approx0.757+0.836$ used the $\\chi$ exponent $+0.836$ superseded in v2.12.1 (§2 TDR-24B) and is withdrawn; no replacement sum is promoted."
+          },
+          {
+            "range": [
+              956,
+              960
+            ],
+            "text": "- [RID: TDRG-ART-SESSION-SCRIPTS] :: scripts of the TDR-24A/B/F, TDR-25/26, OPEN-POLICY-GEOMETRY and TDRG-RESPONSE-TENSOR entries of §2 (`tdr24a_decomposition.py`, `tdr24a_provenance.py`, `tdr24a_ratelaw.py`, `tdr24b_chi_refit.py`, `tdr24b_field_structure.py`, `tdr24f_consistency_audit.py`, `tdr24f_data_recompute.py`, `tdr24_observable_rank.py`, `tdr25_burst_bridge.py`, `tdr26_early_basin_classifier.py` with its two CSV outputs, `tdr24_policy_geometry/EXPERIMENT_DESIGN.md`, `tdr24_policy_geometry_classify.py`, `tdrg_response_tensor/BRANCH_CHARTER.md`, `response_tensor.py`, `dynamical_extractor.py`) :: `[ENG]` **held** by co-owner session claude01SKePJ as its final copies and uploaded unchanged to branch `upload/tdrg-session-scripts` (commit `386e9d4`, `SHA256SUMS.txt` there); placed on `main` after the atlas hash check. They are final copies, not shown to be the exact versions that produced each historical number.\n- [RID: TDRG-ART-ORIENT-V2-12-14] :: `evidence/tdrg/scripts/tdrg_orient_v2_12_14.py` :: reference implementation of TDRG-DEF-ORIENT (drop-in `orient_path`) and of the recorded G-alternative :: `[ENG]` **placed**; exercised by the v2.12.14 checker.\n- [RID: TDRG-ART-ORIENT-COVARIANCE-CHECKS] :: `evidence/tdrg/disposition/` (equivariance check, antipodal and multistar fixtures, mirror probe, engine replay log; `SHA256SUMS.txt`) and the v2.12.14 builder and checker (`evidence/tdrg/scripts/build_tdrg_v2_12_14.py`, `check_tdrg_v2_12_14.py`) :: evidence for the v2.12.14 entries of §6.3, §6.6 and §6.12 :: `[ENG]` **placed**.\n- [RID: TDRG-ART-TOKEN-LAW-CHECKS] :: `evidence/tdrg/inbox_20261112/` (owner token-law checks v1 and v2 with fixtures F1–F2; `SHA256SUMS.txt`) and the v2.12.15 builder and checker (`evidence/tdrg/scripts/build_tdrg_v2_12_15.py`, `check_tdrg_v2_12_15.py`) :: evidence for §6.3 (N4) and §6.13 :: `[ENG]` **placed**.\n- Post-edition data, not cited by any claim here: `motif_N720_k48_T5000_b500_v18.csv` (held), `motif_N840_k56_largest_center_b100_v17.csv`, `motif_N840_sweep_b100_v17.csv`, `motif_PG_N840_k56_largest_center_b100_telemetry1.csv` with its manifest, `genesis_mode_b_mc_telemetry.py` (`ba99e307…`) — placed or held as received, for the OPEN-POLICY-GEOMETRY record that will use them."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1325,
+        "id": "TDRG-OPEN-CHI-SCALING",
+        "old_text": "TDRG-OPEN-CHI-SCALING (TDR-24B) ACTIVE, BLOCKS TDR-T | χ not a power law (+0.697 on 480–1440, +0.512 on 720–1440, +0.866 on 840–1440); numerator occ_in_cs/row N^{−0.03} flat, denominator clean_star_components/row N^{−0.73} ⇒ χ adds no scaling DOF; target = cs/row collapse ~N^{−0.73} | FAIL ρ·σ·κ three-field basis (κ=χσ~N^{−1.03}; absorption fraction N^{−0.02}; all occupancy channels N^{+0.90}) | rank: control manifold rank 1 (only log N varies) ⇒ ≤1 resolvable direction regardless of true field count; single log N explains 88.7% of centred log-observable variance; apparent SVD rank 3 (singular values 2.18, 0.67, 0.17, ≈0) = scatter; identifiability, not ontology @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1325,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1369,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 255,
+        "id": "TDRG-OPEN-CHI-SCALING",
+        "status_line": 257,
+        "status": "Status: ACTIVE | **BLOCKS TDR-T** | Builds on TDR-24D (closed), TDR-24A",
+        "atlas_literal_lines": [
+          1325,
+          1364,
+          1369
+        ]
+      },
+      "reference_only_loci": [
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1369,
+          "text": "TDR-T launch chain (blocking, in order): TDR-24D CLOSED → TDR-24F CLOSED (mechanism) → TDRG-OPEN-TOPO-FILTER (24A) → TDRG-OPEN-CHI-SCALING (24B) → TDRG-OPEN-THERMO-SUPPRESS (24C: does C_birth→0 at fixed k/N, hence B_bulk/step→0?) → TDR-T | the owner's §1, Appendix C and §7 export row state this one gate (*PROG:TDRG-launch-gate, D1); no launch authorized",
+          "role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-THERMO-SUPPRESS",
+      "home": 1369,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_DISTINCT_LIMITS_AND_LAUNCH_GATE",
+      "scope": "**OPEN TDR-24C — Thermodynamic suppression via factorization** [RID: TDRG-OPEN-THERMO-SUPPRESS]",
+      "repair": "TDR-24C ACTIVE; requires F/A/B, and extension via D. First question C_birth=C_component/χ→0 at fixed k/N, then whether product (O_bulk/step)C_birth→0. First limit alone does not imply product limit for growing O; require relative rates or bounds, same-pool positive denominators, actual ensemble, conditioning and order of N,T limits. Do not extrapolate fitted exponents or convert finite conditioned result into unconditional rN_late. D/F mechanism closure distinct from analytic closure; A→B→C before TDR-T, and export also requires TDR-T0. Preserve reserved R3–R10, no launch, no added prerequisites or export clearance. L1364 AZ branch context historical pin only; separate RID from crystallization and lower-bound questions.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-12",
+        "A-TDRG-15",
+        "A-TDRG-16",
+        "A-TDRG-22",
+        "A-TDRG-23"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; historical empirical results and scripts retain owner attribution/custody limits; EV-NOT-RERUN this turn. Static prior-witness check separately recorded.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 287,
+        "decl_text": "**OPEN TDR-24C — Thermodynamic suppression via factorization** [RID: TDRG-OPEN-THERMO-SUPPRESS]",
+        "status_line": 289,
+        "status_text": "Status: ACTIVE | Requires TDR-24F, TDR-24A, TDR-24B  ",
+        "statement_ranges": [
+          [
+            287,
+            291
+          ],
+          [
+            165,
+            176
+          ],
+          [
+            607,
+            615
+          ],
+          [
+            42,
+            48
+          ],
+          [
+            938,
+            938
+          ],
+          [
+            1160,
+            1183
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              287,
+              291
+            ],
+            "text": "**OPEN TDR-24C — Thermodynamic suppression via factorization** [RID: TDRG-OPEN-THERMO-SUPPRESS]\n\nStatus: ACTIVE | Requires TDR-24F, TDR-24A, TDR-24B  \nQuestion: Does $C_{\\rm birth}(N) \\to 0$ as $N \\to \\infty$ at fixed $k/N$, using $C_{\\rm birth} = C_{\\rm component}/\\chi$?  \nExtension: Combine with TDR-24D to determine whether $B_{\\rm bulk}/\\text{step} = O_{\\rm bulk}/\\text{step} \\cdot C_{\\rm birth} \\to 0$."
+          },
+          {
+            "range": [
+              165,
+              176
+            ],
+            "text": "### TDR-24 Dependency Chain\n\n$$\\boxed{\\text{TDR-24D (closed)} \\;\\to\\; \\text{TDR-24F (closed)} \\;\\to\\; \\text{TDR-24A} \\;\\to\\; \\text{TDR-24B} \\;\\to\\; \\text{TDR-24C} \\;\\to\\; \\text{TDR-T}}$$\n\nTDR-24D and TDR-24F are closed at the mechanism level. TDR-24A current residual: the clean-star supply cap has been decomposed into an N-independent shedding-burst hazard and an N-dependent clean-exposure conditional. The remaining analytic target is to derive $P(\\text{clean exposure}\\,|\\,\\text{other-channel burst})\\sim N^{-0.6}$ from debris-recapture competition against the multistar absorption zone in the stationary locked measure.\n\n| OPEN | Closure criterion |\n|---|---|\n| TDR-24D | $\\epsilon_{\\rm slot}$ machine-small and $\\psi_{\\rm slot}^{\\rm bulk}$ approximately N-independent across the N-scan |\n| TDR-24A | Derived or certified scaling law for $C_{\\rm component}^{\\rm bulk}$ from multistar embedding statistics |\n| TDR-24B | Derived or certified scaling law for the clean-star-count collapse $\\texttt{clean\\_star\\_components}/\\text{row}\\sim N^{-0.73}$ (the $\\chi$ denominator; the composite $\\chi$ exponent is not a power law — v2.12.1) |\n| TDR-24C | Combine A/B/D to show $C_{\\rm birth}(N)\\to0$ or identify the obstruction |"
+          },
+          {
+            "range": [
+              607,
+              615
+            ],
+            "text": "`[ALG]` [assuming: the microscopic birth law (`[NUM]`, below) for the first identity] **TDR-24 pool-level factorization:**\n$$\\boxed{C_{\\rm birth} = \\frac{C_{\\rm component}}{\\chi}}, \\qquad \\boxed{B/\\text{step} = O/\\text{step} \\cdot C_{\\rm birth}}$$\nwhere:\n$$C_{\\rm birth} = \\frac{\\sum_t \\texttt{births\\_step}}{\\sum_t \\texttt{occ\\_clean\\_pairs}}, \\quad C_{\\rm component} = \\frac{\\sum_t \\texttt{occ\\_clean\\_pairs\\_in\\_clean\\_star}}{\\sum_t \\texttt{occ\\_clean\\_pairs}}, \\quad \\chi = \\frac{\\sum_t \\texttt{occ\\_clean\\_pairs\\_in\\_clean\\_star}}{\\sum_t \\texttt{clean\\_star\\_components}}.$$\nVerified to $< 10^{-18}$ in all valid v16 motif logs.\n\n`[NUM]` **Microscopic birth law** (under `bound_symmetric`):\n$$\\boxed{\\texttt{births\\_step} = \\texttt{clean\\_star\\_components}}$$\nfor all steps with nonzero births. Verified 100% in all valid v16 motif logs. Under `bound_symmetric`, every birth is generated by exactly one clean single-center star component."
+          },
+          {
+            "range": [
+              42,
+              48
+            ],
+            "text": "`[NUM]` `[scope: full-range fit, N=120–1440]` `[conv: v18 path orientation]` On the canonical branch `bound_symmetric` at $k/N=1/15$, $T=5000$, $B_{\\rm bulk}/\\text{step}\\sim N^{-0.869}$; the exponent is window-dependent ($N^{-0.730}$ on $480$–$1440$) and not a structural constant (§6.8, TDR-23). `[HEUR]` Thermodynamic crystallization, $B_{\\rm bulk}/\\text{step}\\to0$ as $N\\to\\infty$, is an extrapolation (TDR-22b).\n\nPolicies (§6.6): `bound_symmetric` crystallizes `[NUM]`; `largest_center` inflates continuously `[NUM]`; `all_centers` inflates in avalanches, often cap-limited `[HEUR strong]`. Policy choice is physically real, not an implementation detail. `[ALG]` `trap`, `bound_multistar` and `bound_path_tie` are dynamically equivalent whenever multistars and path ties generate no births and no momentum transfer (§6.3). `[HEUR strong]` Large multistar bound states suppress clean single-centre births (§6.10).\n\n`[ALG]` identity, `[NUM strong]` intensiveness: $O_t=(2k+1)M_t\\psi_t$ with $\\psi_{\\rm slot}^{\\rm bulk}$ effectively N-independent, explained by a bounded structural reservoir and $q_{\\rm proj}\\sim(2k+1)$ (TDR-24D and TDR-24F, closed at the mechanism level; their analytic constants are OPEN; §6.8, §2).\n\n`[DEF]` **Frontier gate:** before discrete triadic dynamics (TDR-T), TDR-24A → TDR-24B → TDR-24C (§2)."
+          },
+          {
+            "range": [
+              938,
+              938
+            ],
+            "text": "- [RID: TDRG-EXPORT-DISCRETE-TRIAD] :: Native discrete triad orientation / survival statistics for TDR-T :: blocked by TDR-24A → TDR-24B → TDR-24C and TDR-T0 (TDR-24D and TDR-24F are closed at the mechanism level, §1)."
+          },
+          {
+            "range": [
+              1160,
+              1183
+            ],
+            "text": "> **Gate condition:** Do not begin full discrete triadic dynamics until TDR-24A → TDR-24B → TDR-24C close (TDR-24D and TDR-24F are closed at the mechanism level, §1). *(v2.12.14 `[COR]`; aligned with §1 and §2.)*\n\n### Module Ladder\n\n| ID | Module | Purpose | Prerequisite |\n|---|---|---|---|\n| TDR-24D | Slot-volume identity | Derive candidate-pool scaling | closed (mechanism level) |\n| TDR-24A | Topological filtering | Derive multistar suppression | Immediate |\n| TDR-24B | Geometric compression | Derive component compression | Immediate |\n| TDR-T0 | Discrete triad definition | Classify clean/embedded/degenerate | TDR-24 closed |\n| TDR-T1 | Discrete chirality | Derive $\\theta_{\\rm disc}$ analog | TDR-T0 |\n| TDR-T2 | Birth-policy orientation | Compute $\\theta_{\\rm birth}^{\\rm TDR}$ | TDR-T1 |\n| TDR-T3 | Safe-wedge reachability *(historical continuous reference: the sector/wedge imports were withdrawn by TRIAD v1.6.1 CN-05; to be restated natively before use)* | Determine if safe orientation reachable | TDR-T2 |\n| TDR-T4 | Triad survival scaling | Large-N survival laws | TDR-T3 |\n\n### Structural Requirements\n\n**R0** `[ALG structure]` Continuous tensors and coefficients ($1/3$, $3/4$, $x_*$, $-32r^4$, Plücker constants) cannot be used in TDR-G unless reproduced by a native $\\mathbb{Z}_N$ derivation. *(v2.12.14: $x_*$ is a historical root of the continuous T-6 chain, and TRIAD v1.6.1 withdraws its safe-wedge reading (CN-05); it is listed here only as a historical example.)*\n\n**R1** `[DEF]` Native state space: $\\mathbb{Z}_N$, $k$, $\\mathcal{D}_k$, $E_{\\rm def}$, component map. Discrete closure: $\\Delta_{AB}+\\Delta_{BC}+\\Delta_{CA}\\equiv0\\pmod{N}$ already certified `[THM]`.\n\n**R2** `[OPEN]` Multistar vacuum prerequisite: TDR-24A → TDR-24B → TDR-24C must close before discrete triadic dynamics (TDR-24D and TDR-24F are closed at the mechanism level).\n\n**R3–R10** `[OPEN reserved]` Reserved for the future `RTG_DISCRETE_BIRTH_DSN` / TDR-T document. Do not cite as active OPEN Registry entries until TDR-T0 is opened."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1369,
+        "id": "TDRG-OPEN-THERMO-SUPPRESS",
+        "old_text": "TDR-T launch chain (blocking, in order): TDR-24D CLOSED → TDR-24F CLOSED (mechanism) → TDRG-OPEN-TOPO-FILTER (24A) → TDRG-OPEN-CHI-SCALING (24B) → TDRG-OPEN-THERMO-SUPPRESS (24C: does C_birth→0 at fixed k/N, hence B_bulk/step→0?) → TDR-T | the owner's §1, Appendix C and §7 export row state this one gate (*PROG:TDRG-launch-gate, D1); no launch authorized",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct keyed lifecycle subrecord; launch chain retained."
+      },
+      "prior_candidates": [
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1369,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 287,
+        "id": "TDRG-OPEN-THERMO-SUPPRESS",
+        "status_line": 289,
+        "status": "Status: ACTIVE | Requires TDR-24F, TDR-24A, TDR-24B",
+        "atlas_literal_lines": [
+          1364,
+          1369
+        ]
+      },
+      "reference_only_loci": [
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-FINITESIZE-AUDIT",
+      "home": 1330,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "ACTIVE",
+      "action": "RESTORE_ACTIVE_STATUS_AND_FINITE_CELL_DENOMINATORS",
+      "scope": "**OPEN TDR-24N — Finite-size neighborhood anomaly audit** [RID: TDRG-OPEN-FINITESIZE-AUDIT]",
+      "repair": "Restore explicit ACTIVE lifecycle at Atlas L1330 (currently NUM only), completed required grid is a finite reported result, not task closure. N718 and 840/960 zero >500 tails in batch100; N720 1/100 v17 and pooled/legacy ~1/200, N722 1/100; N1200/1440 zero in batch50. Preserve different historical N718/722 batch20 controls and actual k=48 near-ratio cells, no pooling without run identities. Reject the specific tested deterministic arithmetic explanations in scope (divisor count, 3-power, 15-commensurability and cited comparisons), not all possible arithmetic/IC mechanisms. Zero observations not zero population probability; deterministic trajectories conditional on IC versus sampling variability; no proof of neighborhood law. Prior N720 .0028 vs pooled .0105 rate-origin discrepancy remains UNVERIFIED. Raw logs partly held; no replay, resampling, or closure.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-15",
+        "A-TDRG-16",
+        "A-TDRG-19",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; historical empirical results and scripts retain owner attribution/custody limits; EV-NOT-RERUN this turn. Static prior-witness check separately recorded.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 295,
+        "decl_text": "**OPEN TDR-24N — Finite-size neighborhood anomaly audit** [RID: TDRG-OPEN-FINITESIZE-AUDIT]",
+        "status_line": 297,
+        "status_text": "Status: ACTIVE  ",
+        "statement_ranges": [
+          [
+            295,
+            312
+          ],
+          [
+            689,
+            707
+          ],
+          [
+            950,
+            951
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              295,
+              312
+            ],
+            "text": "**OPEN TDR-24N — Finite-size neighborhood anomaly audit** [RID: TDRG-OPEN-FINITESIZE-AUDIT]\n\nStatus: ACTIVE  \nQuestion: Systematic audit of $N = 718$–$1440$ neighborhood for arithmetic-driven anomalies. Current arithmetic controls (divisor count, $3$-power, 15-commensurability) are all `[FAIL]` as explanations for the $N=720$ tail.\n\nRequired cells:\n\n| $N$ | $k$ | Status | Result |\n|---:|---:|---|---|\n| 718 | 48 | batch=100 done ✓ | $p_{>500}=0$ |\n| 720 | 48 | batch=100 (v17) / batch=200 (legacy) ✓ | $p_{>500}\\approx0.005$–$0.01$; locking-failure run |\n| 722 | 48 | batch=100 done ✓ | $p_{>500}=0.01$; matching locking-failure run |\n| 840 | 56 | batch=100 done ✓ | $p_{>500}=0$; 7-divisible control clean |\n| 960 | 64 | batch=100 done ✓ | $p_{>500}=0$ |\n| 1200 | 80 | batch=50 done ✓ | $p_{>500}=0$ |\n| 1440 | 96 | batch=50 done ✓ | $p_{>500}=0$ |\n\n`[NUM]` **Result:** The required N=718–1440 grid is complete. A matching rare locking-failure tail appears at **both** N=720 and N=722, confirming the tail is a stochastic local-neighborhood phenomenon, not an N=720-only or deterministic-arithmetic effect. The 7-divisible control N=840 is clean, driving the final stake through the deterministic arithmetic-factor hypothesis."
+          },
+          {
+            "range": [
+              689,
+              707
+            ],
+            "text": "`[NUM strong]` **Full N-scaling table** (fixed $k/N = 0.0667$, $T=5000$):\n\n| $N$ | $k$ | bulk $mf$ | $rN_{\\rm late}$ | $p_{>100}$ | $p_{>500}$ | batch | notes |\n|---:|---:|---:|---:|---:|---:|---:|---|\n| 120 | 8 | 117 | 0.0201 | 0.440 | 0.040 | 50 | tail-inflated raw mf=129.5 |\n| 180 | 12 | — | 0.0078 | 0.133 | 0.000 | 30 | |\n| 240 | 16 | 76 | 0.0076 | 0.160 | 0.000 | 50 | |\n| 360 | 24 | — | 0.0044 | 0.000 | 0.000 | 30 | |\n| 480 | 32 | 59 | 0.0054 | 0.060 | 0.000 | 100 | non-monotone; see TDR-23a |\n| 718 | 48 | — | 0.0023 | 0.000 | 0.000 | 20 | arithmetic control |\n| 720 | 48 | 61 | 0.0105 | 0.035 | 0.005 | 200 | pooled; tail from 1 run (r43) |\n| 722 | 48 | — | 0.0038 | 0.050 | 0.000 | 20 | arithmetic control |\n| 960 | 64 | 55 | 0.0028 | 0.010 | 0.000 | 100 | |\n| 1080 | 72 | 53 | 0.0023 | 0.000 | 0.000 | 20 | factor-rich control |\n| 840 | 56 | 54 | 0.0025 | 0.000 | 0.000 | 100 | factor-rich 7-divisible control ($2^3\\cdot3\\cdot5\\cdot7$) |\n| 1200 | 80 | 54 | 0.0024 | 0.000 | 0.000 | 50 | asymptotic extension |\n| 1440 | 96 | 55 | 0.0019 | 0.000 | 0.000 | 50 | asymptotic extension |\n\n`[NUM strong]` **Tail suppression with rare locking failure.** High-growth tails are strongly suppressed with increasing $N$. The pooled $N=720$ campaign (batch=200) shows $p_{>100}=0.035$ and $p_{>500}=0.005$ driven by one locking-failure run (r43). The correct reading is bulk suppression plus rare locking-failure events; $N=720$ does not have zero tail probability. Legacy batch-20 controls at N=718 and N=722 showed no >500 tails but were weakly constrained (binomial CI upper 0.168). The v17 batch-100 campaign supersedes this: N=722 has one matching locking-failure tail (1/100), while N=718 remains clean (0/100). N=722 is therefore no longer a clean arithmetic control; it is a stochastic-neighborhood tail witness. N=718 and N=840 remain the clean controls."
+          },
+          {
+            "range": [
+              950,
+              951
+            ],
+            "text": "- [RID: TDRG-ART-MOTIF-V17-DATA] :: v17 motif log corpus :: current canonical source data for TDR-24D/F, the extended N-scaling ($N=120$–$1440$) and the N=720/722 tail diagnosis :: `[ENG]` partly **placed** (`upload/tdrg-records/`: N=120, 240, 480, 1080 at b20; N=718 and N=840 `bound_symmetric` as zip archives; TESTGRID and TEST files), partly **held** with SHA-256 in `upload/tdrg-records/SHA256SUMS_tdrg_held.txt`: N=1200 and 1440 (b50); N=720, 722, 840 and 960 (b100, T5000).\n- [RID: TDRG-ART-MOTIF-V16-DATA] :: v16 motif log corpus :: archive-valid for the TDR-24 factorization and the earlier v4 scaling; superseded for v17/v6 scaling :: `[ENG]` archived; partly **placed** (`upload/tdrg-records/*_v16.csv`), partly **held** (N=720 b100, two seeds; N=960 b100; hashes in the same manifest)."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1330,
+        "id": "TDRG-OPEN-FINITESIZE-AUDIT",
+        "old_text": "TDRG-OPEN-FINITESIZE-AUDIT (TDR-24N) NUM | >500 tails: N=718 0/100, 720 ≈0.005–0.01 (r43), 722 1/100 (r31), 840 0, 960, 1200, 1440 0; tails = stochastic local neighbourhood; FAIL deterministic-arithmetic explanations (840=2³·3·5·7 clean; τ(720)=30 vs τ(840)=τ(1080)=32 clean; 3²|N; 15-commensurability P₁₅(1080)=0.770>0.711; 7|N; deterministic instability) @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1330,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 295,
+        "id": "TDRG-OPEN-FINITESIZE-AUDIT",
+        "status_line": 297,
+        "status": "Status: ACTIVE",
+        "atlas_literal_lines": [
+          1330
+        ]
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-TAIL-LAW",
+      "home": 1331,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_TAIL_LAW_AND_FINITE_FALSIFIER_SCOPE",
+      "scope": "**OPEN TDR-25 — Tail probability law** [RID: TDRG-OPEN-TAIL-LAW]",
+      "repair": "TDR-25 ACTIVE, bridge to TDR-24A established within branch; burst-quantile model rejected, basin-selection hypothesis posed. p_tail(N,k) law open. r43 N720 and r31 N722 one/100 each, final M≈3187/2904, C_component .782/.812 vs bulk .007; do not equate aggregate ratio and per-event frac_cs without denominator. Clean-cell finite observed max 42–55×, reported P(≥50×)~6e-5, no heavy-tail support claim from finite truncation; extrapolated ~300× would be outside observed window. r43 maximum 26.95× versus bulk 43.8×, negative mega-burst test for this observed runaway; not general proof burst size irrelevant. Revised early lock-nonengagement HEUR strong; finite 5000-step persistence not proof of attractor, absorbing basin or identical asymptotic mode. Preserve guarded onset thresholds and 122/812 as tool-specific diagnostics. No new tail law, probability estimate, experiment, or discrete-continuous bridge.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-13",
+        "A-TDRG-15",
+        "A-TDRG-19",
+        "A-TDRG-22",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; historical empirical results and scripts retain owner attribution/custody limits; EV-NOT-RERUN this turn. Static prior-witness check separately recorded.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 316,
+        "decl_text": "**OPEN TDR-25 — Tail probability law** [RID: TDRG-OPEN-TAIL-LAW]",
+        "status_line": 318,
+        "status_text": "Status: ACTIVE (**bridge to TDR-24A established; burst-quantile model rejected; basin-selection hypothesis posed**)  ",
+        "statement_ranges": [
+          [
+            316,
+            335
+          ],
+          [
+            295,
+            312
+          ],
+          [
+            950,
+            951
+          ],
+          [
+            956,
+            956
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              316,
+              335
+            ],
+            "text": "**OPEN TDR-25 — Tail probability law** [RID: TDRG-OPEN-TAIL-LAW]\n\nStatus: ACTIVE (**bridge to TDR-24A established; burst-quantile model rejected; basin-selection hypothesis posed**)  \nQuestion: Derive or characterize $p_{\\rm tail}(N, k)$ — the probability of a runaway high-growth event.  \nCurrent state: Rare locking-failure tails observed at $N=720$ ($1/100$ v17, final_M$\\approx$3187, $C_{\\rm component}\\approx0.782$) **and** $N=722$ ($1/100$, final_M$\\approx$2904, $C_{\\rm component}\\approx0.812$). N=718 and N=840 clean ($0/100$). The tail is a stochastic neighborhood phenomenon, not N=720-singular. Mechanism: topological filtering failure ($C_{\\rm component}$ jumps ~100×).\n\n**`[NUM strong]` Burst-quantile bridge, part 1 (clean cells N=480–1440):** tested whether runaways are extreme quantiles of the TDR-24A shedding distribution.\n- *One N-stable shedding family:* normalized burst-size survival curves collapse across N (e.g. $P(O^{\\rm other}\\!\\ge\\!10\\bar{O})=4.3$–$4.5\\%$ at every N). The distribution **truncates sharply**: max observed burst $42$–$55\\times\\bar{O}$, $P(\\ge 50\\times)\\sim6\\times10^{-5}$ — no heavy tail in clean cells.\n- *Monotone unlock gradient:* with burst size, births/row rises $0\\to0.39$–$0.41$, centers fall $53\\to29$–$35$, and frac\\_cs rises $0\\to0.042$–$0.045$ across bands up to $[30,100)\\times\\bar{O}$. Extreme bursts are genuinely \"more unlocked\".\n- *But the gradient does not reach the runaway:* top-band frac\\_cs $\\le0.05$ vs runaway $C_{\\rm component}\\approx0.78$–$0.81$ — a $\\sim$16–20× compositional gap. Within-range extrapolation (frac\\_cs $\\sim$ size$^{1.7}$) would require bursts $\\sim300\\times\\bar{O}$, $\\sim6\\times$ beyond the observed truncation.\n\n**`[NUM strong]` Bridge part 2 — N=720 onset test (executed; prediction outcome mixed):**\n- *Mega-burst falsifier NEGATIVE (as predicted):* r43's maximum burst is $26.95\\times\\bar{O}$ — **smaller than the bulk's own maximum** ($43.8\\times$). Zero r43 rows $\\ge30\\times$, $\\ge50\\times$, or $\\ge100\\times$. The N=720 bulk itself sits exactly in the clean-cell shedding family ($P(\\ge10\\times)=0.0435$, max $43.8\\times$). `[REJ]` single-step burst-size quantile explanation of the runaway: **burst size is not the control variable.**\n- *The failed-relock framing (Appendix B) is too late-stage* `[REVISED]`: r43 does not behave like a mature locked run suffering one failed snap-back. Window-resolved trajectories show r43 in the clean-star-producing mode **from the first window** (cs-frac $0.72$ at steps 1–100 vs bulk $0.19$) and *never converging*: ms-absorption stays pinned at $\\approx0.10$ for all 5000 steps while bulk climbs to $0.734$. Late r43 oscillates (birth rows: centers$=0$, one clean star, one birth; non-birth rows briefly re-form multistars — center count even grows to $\\sim113$/row) but multistar absorption never dominates.\n\n**`[HEUR strong]` Revised mechanism — early lock-nonengagement / relock-defective attractor:** the bifurcation is whether a run *enters and maintains* the multistar-locked absorbing basin during early growth, not the magnitude of any later burst. r43 entered the clean-star-producing basin in the pre-lock transient and persisted there.\n\n**`[ADMIN — tooling]`** the unguarded onset detector (frac\\_cs$>0.2$) fires on the pre-lock transient (r43: step 9, $M{=}4$). Guards added: `--onset-min-M`, `--onset-min-step`. Guarded onsets: step 122 ($M\\ge50$, max nearby burst $13\\times$), step 812 ($M\\ge500$, max nearby burst $\\approx10$–$12\\times$) — already in high-clean-star mode at both, no preceding mega-burst.\n\n---"
+          },
+          {
+            "range": [
+              295,
+              312
+            ],
+            "text": "**OPEN TDR-24N — Finite-size neighborhood anomaly audit** [RID: TDRG-OPEN-FINITESIZE-AUDIT]\n\nStatus: ACTIVE  \nQuestion: Systematic audit of $N = 718$–$1440$ neighborhood for arithmetic-driven anomalies. Current arithmetic controls (divisor count, $3$-power, 15-commensurability) are all `[FAIL]` as explanations for the $N=720$ tail.\n\nRequired cells:\n\n| $N$ | $k$ | Status | Result |\n|---:|---:|---|---|\n| 718 | 48 | batch=100 done ✓ | $p_{>500}=0$ |\n| 720 | 48 | batch=100 (v17) / batch=200 (legacy) ✓ | $p_{>500}\\approx0.005$–$0.01$; locking-failure run |\n| 722 | 48 | batch=100 done ✓ | $p_{>500}=0.01$; matching locking-failure run |\n| 840 | 56 | batch=100 done ✓ | $p_{>500}=0$; 7-divisible control clean |\n| 960 | 64 | batch=100 done ✓ | $p_{>500}=0$ |\n| 1200 | 80 | batch=50 done ✓ | $p_{>500}=0$ |\n| 1440 | 96 | batch=50 done ✓ | $p_{>500}=0$ |\n\n`[NUM]` **Result:** The required N=718–1440 grid is complete. A matching rare locking-failure tail appears at **both** N=720 and N=722, confirming the tail is a stochastic local-neighborhood phenomenon, not an N=720-only or deterministic-arithmetic effect. The 7-divisible control N=840 is clean, driving the final stake through the deterministic arithmetic-factor hypothesis."
+          },
+          {
+            "range": [
+              950,
+              951
+            ],
+            "text": "- [RID: TDRG-ART-MOTIF-V17-DATA] :: v17 motif log corpus :: current canonical source data for TDR-24D/F, the extended N-scaling ($N=120$–$1440$) and the N=720/722 tail diagnosis :: `[ENG]` partly **placed** (`upload/tdrg-records/`: N=120, 240, 480, 1080 at b20; N=718 and N=840 `bound_symmetric` as zip archives; TESTGRID and TEST files), partly **held** with SHA-256 in `upload/tdrg-records/SHA256SUMS_tdrg_held.txt`: N=1200 and 1440 (b50); N=720, 722, 840 and 960 (b100, T5000).\n- [RID: TDRG-ART-MOTIF-V16-DATA] :: v16 motif log corpus :: archive-valid for the TDR-24 factorization and the earlier v4 scaling; superseded for v17/v6 scaling :: `[ENG]` archived; partly **placed** (`upload/tdrg-records/*_v16.csv`), partly **held** (N=720 b100, two seeds; N=960 b100; hashes in the same manifest)."
+          },
+          {
+            "range": [
+              956,
+              956
+            ],
+            "text": "- [RID: TDRG-ART-SESSION-SCRIPTS] :: scripts of the TDR-24A/B/F, TDR-25/26, OPEN-POLICY-GEOMETRY and TDRG-RESPONSE-TENSOR entries of §2 (`tdr24a_decomposition.py`, `tdr24a_provenance.py`, `tdr24a_ratelaw.py`, `tdr24b_chi_refit.py`, `tdr24b_field_structure.py`, `tdr24f_consistency_audit.py`, `tdr24f_data_recompute.py`, `tdr24_observable_rank.py`, `tdr25_burst_bridge.py`, `tdr26_early_basin_classifier.py` with its two CSV outputs, `tdr24_policy_geometry/EXPERIMENT_DESIGN.md`, `tdr24_policy_geometry_classify.py`, `tdrg_response_tensor/BRANCH_CHARTER.md`, `response_tensor.py`, `dynamical_extractor.py`) :: `[ENG]` **held** by co-owner session claude01SKePJ as its final copies and uploaded unchanged to branch `upload/tdrg-session-scripts` (commit `386e9d4`, `SHA256SUMS.txt` there); placed on `main` after the atlas hash check. They are final copies, not shown to be the exact versions that produced each historical number."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1331,
+        "id": "TDRG-OPEN-TAIL-LAW",
+        "old_text": "TDRG-OPEN-TAIL-LAW (TDR-25) ACTIVE | runaways r43 (N=720, final_M≈3187, C_component≈0.782 vs bulk 0.007), r31 (N=722, final_M≈2904, 0.812); clean-cell burst survival collapses across N (P(O_other≥10Ō)=4.3–4.5%), truncates at 42–55Ō (P(≥50×)~6×10⁻⁵); unlock gradient births/row 0→0.39–0.41, centers 53→29–35, frac_cs 0→0.042–0.045; runaway frac_cs 0.78–0.81 (16–20× gap, would need ~300Ō bursts) ⇒ REJ burst-quantile; r43 max burst 26.95Ō < bulk max 43.8Ō; failed-relock REVISED ⇒ HEUR strong early lock-nonengagement / relock-defective attractor (r43 cs-frac 0.72 steps 1–100 vs 0.19; ms-absorption ~0.10 vs bulk 0.734; centers up to ~113/row) | onset guards --onset-min-M, --onset-min-step (guarded onsets steps 122, 812) @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1331,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 316,
+        "id": "TDRG-OPEN-TAIL-LAW",
+        "status_line": 318,
+        "status": "Status: ACTIVE (**bridge to TDR-24A established; burst-quantile model rejected; basin-selection hypothesis posed**)",
+        "atlas_literal_lines": [
+          1331
+        ]
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-OPEN-LOCKING-FAIL",
+      "home": 1332,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_FINITE_CLASSIFIER_FACT_AND_OPEN_VALIDATION",
+      "scope": "**OPEN TDR-26 — Basin-selection / lock-engagement problem** [RID: TDRG-OPEN-LOCKING-FAIL]",
+      "repair": "TDR-26 ACTIVE, reframed pre-lock transient probability; no proof of asymptotic basin identity. Keep r43 50/100/200/300-step diagnostic progression; cs_frac alone COR, absolute-step rule FAIL on r31 dormant 433 steps. Similar finite late signatures are not proof of identical attractors; dormancy and birth-before-first-multistar rejected as discriminators on observed sample. Birth-anchored [fb,fb+200) b/step≥.30 and ms_abs≤.25; NUM dataset fact TP2 FP0 FN0 TN198, thresholds fitted on n=1 positive and survived second, not independent validation or guaranteed accuracy. For no-birth/short-window or capped runs classifier definition needs explicit eligible window before use. Source ~200-step decision mechanism not theorem; finite-time decision and neighborhood bias open. Campaign N720/722 batch≥500 each, dense to fb+300, ~5 expected not measured, held/post-edition data not inspected or accepted for that gate; no run requested or launched. Parent-child persistence/order result not locking mechanism; AZ context not ownership or causal proof.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-11",
+        "A-TDRG-13",
+        "A-TDRG-18",
+        "A-TDRG-19",
+        "A-TDRG-22",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and scoped navigation; historical empirical results and scripts retain owner attribution/custody limits; EV-NOT-RERUN this turn. Static prior-witness check separately recorded.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 337,
+        "decl_text": "**OPEN TDR-26 — Basin-selection / lock-engagement problem** [RID: TDRG-OPEN-LOCKING-FAIL]",
+        "status_line": 339,
+        "status_text": "Status: ACTIVE (**reframed by the N=720 part-2 result**)  ",
+        "statement_ranges": [
+          [
+            337,
+            359
+          ],
+          [
+            316,
+            335
+          ],
+          [
+            950,
+            951
+          ],
+          [
+            956,
+            960
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              337,
+              359
+            ],
+            "text": "**OPEN TDR-26 — Basin-selection / lock-engagement problem** [RID: TDRG-OPEN-LOCKING-FAIL]\n\nStatus: ACTIVE (**reframed by the N=720 part-2 result**)  \nQuestion (revised): Derive or bound the probability that a run **fails to enter the stable multistar-locked absorbing basin during early growth** — i.e. characterize basin selection in the pre-lock transient, replacing the \"extreme burst tail\" model for r43-type runaways.\n\n`[NUM]` Established constraints: r43 was in the clean-star-producing basin from steps 1–100 (cs-frac 0.72 vs bulk 0.19) and never converged over 5000 steps (ms-absorption pinned at ~0.110 vs bulk 0.734), despite multistar components forming and the center count growing to ~113/row. The defective basin is *persistent and oscillatory*, not centerless: multistars exist but never capture absorption dominance.\n\n**`[NUM strong]` Early-basin discriminator study (sub-question (a), executed on N=720 v17; r43 vs 99 bulk runs):**\n- *Timeline of separability:* at $w{\\le}50$ r43 is **not** separable (cs\\_frac $z{=}1.4$, rank 12/99). At $w{\\le}100$ r43 is already an extreme outlier by z-score ($z{\\approx}3.1$–$3.2$ on cs\\_frac and b/step) but **still not separated — rank-2 in both raw metrics**: r48 exceeds it on cs\\_frac ($0.867$ vs $0.715$) and r3 exceeds it on b/step ($0.420$ vs $0.350$). Clean separation appears only at $w{\\le}200$. At $w{\\le}200$: **clean gap** on b/step (r43 $=0.490$ vs bulk max $0.250$, $1.96\\times$ margin), widening to $2.75\\times$ at $w{\\le}300$.\n- *cs\\_frac alone is NOT the discriminator* `[COR — important]`: several bulk runs show high early cs\\_frac on few candidates (idle pre-lock noise; r48/r90/r92 at $0.70$–$0.87$) and all engage the lock by $w{=}200$ (ms\\_abs $\\to0.41$–$0.47$). The defective run differs in **sustained production**: its b/step *rises* ($0.35\\to0.49\\to0.55$) while every contender's collapses.\n- *Absolute-step candidate rule* `[FAIL — cross-cell]`: at $w{=}200$ (absolute), b/step $\\ge0.30$ ∧ ms\\_abs $\\le0.25$ gave TP=1/FP=0 on N=720 but **failed on N=722** (TP=0, FN=1): the N=722 tail run r31 was **dormant for 433 steps** ($M{=}4$, zero occupancy — four mutually non-interacting initial nodes), so absolute windows read zeros.\n\n**`[NUM strong]` N=722 cross-cell test — second entry route, same attractor:** r31 woke at step 434 with its *first interaction being a clean-star birth* and entered the **identical defective attractor** (late cs $0.812$, ms-abs $0.090$, b/row $0.652$ vs r43's $0.782/0.110/0.633$) with no locked phase ever forming. Two defective runs sit at *opposite extremes* of first-birth timing (r43: step 9, earlier than 92/99 bulk; r31: step 434, later than 97/99) — `[REJ]` dormancy duration as a discriminator. Also `[REJ]` birth-before-first-multistar (universal: all 198 bulk runs birth first too).\n\n- **Birth-anchored rule (canonical clock):** over $[\\mathrm{fb}, \\mathrm{fb}{+}200)$ where fb $=$ first-birth step: b/step $\\ge0.30$ ∧ ms\\_abs $\\le0.25$. Tag split: the **dataset fact** is `[NUM cross-cell, n=2]` (both known defective runs satisfy the rule; all 198 known bulk runs fail it); the **classifier claim** (out-of-sample validity) remains `[HEUR]` pending batch-scale validation.\n  - N=720: TP=1/FP=0/TN=99 (tail $0.520/0.120$; bulk max b/step $0.265$)\n  - N=722: TP=1/FP=0/TN=99 (tail $0.660/0.092$; bulk max b/step $0.240$)\n  - **Combined: TP=2, FP=0, FN=0, TN=198** — $\\ge2\\times$ clean margin at both cells. `[scope: thresholds chosen on n=1, survived n=2; still requires batch-scale validation]`\n- *Mechanism refinement:* basin selection is decided within $\\sim$200 steps **of first birth**, not of absolute time — dormancy shifts the clock but not the bifurcation. The defective attractor is reachable both from a hyperactive start (r43) and from prolonged dormancy (r31); the common signature is *sustained post-birth production with multistar absorption never establishing*.\n\n`[DEF]` **Next campaign spec (validated-classifier path):** N=720 and 722, batch $\\ge500$, motif logging dense up to first-birth$+300$ (normal stride after), expected $\\sim5$ defective runs per cell; validate the birth-anchored rule out-of-sample and measure the basin-entry probability directly.\n\n`[OPEN]` Remaining sub-questions: (b) is the basin choice a finite-time decision (suggesting $p_{\\rm tail}$ ~ constant per run, consistent with ~1/100 at N=720/722); (c) why the N≈720 neighborhood biases the pre-lock transient without deterministic forcing (all deterministic arithmetic explanations remain `[FAIL]`, §6.9)."
+          },
+          {
+            "range": [
+              316,
+              335
+            ],
+            "text": "**OPEN TDR-25 — Tail probability law** [RID: TDRG-OPEN-TAIL-LAW]\n\nStatus: ACTIVE (**bridge to TDR-24A established; burst-quantile model rejected; basin-selection hypothesis posed**)  \nQuestion: Derive or characterize $p_{\\rm tail}(N, k)$ — the probability of a runaway high-growth event.  \nCurrent state: Rare locking-failure tails observed at $N=720$ ($1/100$ v17, final_M$\\approx$3187, $C_{\\rm component}\\approx0.782$) **and** $N=722$ ($1/100$, final_M$\\approx$2904, $C_{\\rm component}\\approx0.812$). N=718 and N=840 clean ($0/100$). The tail is a stochastic neighborhood phenomenon, not N=720-singular. Mechanism: topological filtering failure ($C_{\\rm component}$ jumps ~100×).\n\n**`[NUM strong]` Burst-quantile bridge, part 1 (clean cells N=480–1440):** tested whether runaways are extreme quantiles of the TDR-24A shedding distribution.\n- *One N-stable shedding family:* normalized burst-size survival curves collapse across N (e.g. $P(O^{\\rm other}\\!\\ge\\!10\\bar{O})=4.3$–$4.5\\%$ at every N). The distribution **truncates sharply**: max observed burst $42$–$55\\times\\bar{O}$, $P(\\ge 50\\times)\\sim6\\times10^{-5}$ — no heavy tail in clean cells.\n- *Monotone unlock gradient:* with burst size, births/row rises $0\\to0.39$–$0.41$, centers fall $53\\to29$–$35$, and frac\\_cs rises $0\\to0.042$–$0.045$ across bands up to $[30,100)\\times\\bar{O}$. Extreme bursts are genuinely \"more unlocked\".\n- *But the gradient does not reach the runaway:* top-band frac\\_cs $\\le0.05$ vs runaway $C_{\\rm component}\\approx0.78$–$0.81$ — a $\\sim$16–20× compositional gap. Within-range extrapolation (frac\\_cs $\\sim$ size$^{1.7}$) would require bursts $\\sim300\\times\\bar{O}$, $\\sim6\\times$ beyond the observed truncation.\n\n**`[NUM strong]` Bridge part 2 — N=720 onset test (executed; prediction outcome mixed):**\n- *Mega-burst falsifier NEGATIVE (as predicted):* r43's maximum burst is $26.95\\times\\bar{O}$ — **smaller than the bulk's own maximum** ($43.8\\times$). Zero r43 rows $\\ge30\\times$, $\\ge50\\times$, or $\\ge100\\times$. The N=720 bulk itself sits exactly in the clean-cell shedding family ($P(\\ge10\\times)=0.0435$, max $43.8\\times$). `[REJ]` single-step burst-size quantile explanation of the runaway: **burst size is not the control variable.**\n- *The failed-relock framing (Appendix B) is too late-stage* `[REVISED]`: r43 does not behave like a mature locked run suffering one failed snap-back. Window-resolved trajectories show r43 in the clean-star-producing mode **from the first window** (cs-frac $0.72$ at steps 1–100 vs bulk $0.19$) and *never converging*: ms-absorption stays pinned at $\\approx0.10$ for all 5000 steps while bulk climbs to $0.734$. Late r43 oscillates (birth rows: centers$=0$, one clean star, one birth; non-birth rows briefly re-form multistars — center count even grows to $\\sim113$/row) but multistar absorption never dominates.\n\n**`[HEUR strong]` Revised mechanism — early lock-nonengagement / relock-defective attractor:** the bifurcation is whether a run *enters and maintains* the multistar-locked absorbing basin during early growth, not the magnitude of any later burst. r43 entered the clean-star-producing basin in the pre-lock transient and persisted there.\n\n**`[ADMIN — tooling]`** the unguarded onset detector (frac\\_cs$>0.2$) fires on the pre-lock transient (r43: step 9, $M{=}4$). Guards added: `--onset-min-M`, `--onset-min-step`. Guarded onsets: step 122 ($M\\ge50$, max nearby burst $13\\times$), step 812 ($M\\ge500$, max nearby burst $\\approx10$–$12\\times$) — already in high-clean-star mode at both, no preceding mega-burst.\n\n---"
+          },
+          {
+            "range": [
+              950,
+              951
+            ],
+            "text": "- [RID: TDRG-ART-MOTIF-V17-DATA] :: v17 motif log corpus :: current canonical source data for TDR-24D/F, the extended N-scaling ($N=120$–$1440$) and the N=720/722 tail diagnosis :: `[ENG]` partly **placed** (`upload/tdrg-records/`: N=120, 240, 480, 1080 at b20; N=718 and N=840 `bound_symmetric` as zip archives; TESTGRID and TEST files), partly **held** with SHA-256 in `upload/tdrg-records/SHA256SUMS_tdrg_held.txt`: N=1200 and 1440 (b50); N=720, 722, 840 and 960 (b100, T5000).\n- [RID: TDRG-ART-MOTIF-V16-DATA] :: v16 motif log corpus :: archive-valid for the TDR-24 factorization and the earlier v4 scaling; superseded for v17/v6 scaling :: `[ENG]` archived; partly **placed** (`upload/tdrg-records/*_v16.csv`), partly **held** (N=720 b100, two seeds; N=960 b100; hashes in the same manifest)."
+          },
+          {
+            "range": [
+              956,
+              960
+            ],
+            "text": "- [RID: TDRG-ART-SESSION-SCRIPTS] :: scripts of the TDR-24A/B/F, TDR-25/26, OPEN-POLICY-GEOMETRY and TDRG-RESPONSE-TENSOR entries of §2 (`tdr24a_decomposition.py`, `tdr24a_provenance.py`, `tdr24a_ratelaw.py`, `tdr24b_chi_refit.py`, `tdr24b_field_structure.py`, `tdr24f_consistency_audit.py`, `tdr24f_data_recompute.py`, `tdr24_observable_rank.py`, `tdr25_burst_bridge.py`, `tdr26_early_basin_classifier.py` with its two CSV outputs, `tdr24_policy_geometry/EXPERIMENT_DESIGN.md`, `tdr24_policy_geometry_classify.py`, `tdrg_response_tensor/BRANCH_CHARTER.md`, `response_tensor.py`, `dynamical_extractor.py`) :: `[ENG]` **held** by co-owner session claude01SKePJ as its final copies and uploaded unchanged to branch `upload/tdrg-session-scripts` (commit `386e9d4`, `SHA256SUMS.txt` there); placed on `main` after the atlas hash check. They are final copies, not shown to be the exact versions that produced each historical number.\n- [RID: TDRG-ART-ORIENT-V2-12-14] :: `evidence/tdrg/scripts/tdrg_orient_v2_12_14.py` :: reference implementation of TDRG-DEF-ORIENT (drop-in `orient_path`) and of the recorded G-alternative :: `[ENG]` **placed**; exercised by the v2.12.14 checker.\n- [RID: TDRG-ART-ORIENT-COVARIANCE-CHECKS] :: `evidence/tdrg/disposition/` (equivariance check, antipodal and multistar fixtures, mirror probe, engine replay log; `SHA256SUMS.txt`) and the v2.12.14 builder and checker (`evidence/tdrg/scripts/build_tdrg_v2_12_14.py`, `check_tdrg_v2_12_14.py`) :: evidence for the v2.12.14 entries of §6.3, §6.6 and §6.12 :: `[ENG]` **placed**.\n- [RID: TDRG-ART-TOKEN-LAW-CHECKS] :: `evidence/tdrg/inbox_20261112/` (owner token-law checks v1 and v2 with fixtures F1–F2; `SHA256SUMS.txt`) and the v2.12.15 builder and checker (`evidence/tdrg/scripts/build_tdrg_v2_12_15.py`, `check_tdrg_v2_12_15.py`) :: evidence for §6.3 (N4) and §6.13 :: `[ENG]` **placed**.\n- Post-edition data, not cited by any claim here: `motif_N720_k48_T5000_b500_v18.csv` (held), `motif_N840_k56_largest_center_b100_v17.csv`, `motif_N840_sweep_b100_v17.csv`, `motif_PG_N840_k56_largest_center_b100_telemetry1.csv` with its manifest, `genesis_mode_b_mc_telemetry.py` (`ba99e307…`) — placed or held as received, for the OPEN-POLICY-GEOMETRY record that will use them."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1332,
+        "id": "TDRG-OPEN-LOCKING-FAIL",
+        "old_text": "TDRG-OPEN-LOCKING-FAIL (TDR-26) ACTIVE | separability: w≤50 none (z=1.4, rank 12/99); w≤100 z≈3.1–3.2 but rank 2 (r48 cs_frac 0.867>0.715; r3 b/step 0.420>0.350); w≤200 clean gap b/step 0.490 vs bulk max 0.250 (1.96×), w≤300 2.75×; cs_frac alone not discriminator (r48/r90/r92 0.70–0.87, lock by w=200); FAIL absolute-step rule cross-cell (r31 dormant 433 steps, M=4); r31 entered identical attractor (0.812/0.090/0.652 vs r43 0.782/0.110/0.633) from first interaction (a clean-star birth); REJ dormancy, REJ birth-before-first-multistar (universal) | birth-anchored rule over [fb,fb+200): b/step≥0.30 ∧ ms_abs≤0.25 → N=720 TP1/FP0/TN99 (tail 0.520/0.120, bulk max 0.265), N=722 TP1/FP0/TN99 (0.660/0.092, 0.240), combined TP=2, FP=0, FN=0, TN=198 (dataset NUM cross-cell n=2; classifier HEUR) | campaign spec: N=720/722 batch≥500, dense logging to fb+300, ~5 defective runs/cell (v18 --motif-dense-birth-window) | OPEN (b) finite-time decision, (c) why N≈720 neighbourhood biases transient | AZ-B restates (edge only) @TDRG",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1305,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1332,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 337,
+        "id": "TDRG-OPEN-LOCKING-FAIL",
+        "status_line": 339,
+        "status": "Status: ACTIVE (**reframed by the N=720 part-2 result**)",
+        "atlas_literal_lines": [
+          1305,
+          1332,
+          1364
+        ]
+      },
+      "reference_only_loci": [
+        {
+          "line": 1305,
+          "text": "TDRG-ALG-PARENT-CHILD-PHASE ALG | sc: two-body kinematics under a token-persistence hypothesis | star event at tick t₀, centre A with snapshot token x, newborn E; if the next j advances use δ_A=−x and δ_E=x, then θ_E−θ_A≡N/2+2jx (mod N); along the free orbit the separation stays in {N/2,0} for all j iff 4x≡0 (mod N), equivalently ord(2x)≤2: ord 1 iff x∈{0,N/2}, ord 2 iff 4|N and x∈{N/4,3N/4}; for N≡2 (mod 4) no token has order 2 | ¬ bond-persistence or growth mechanism (in a many-node universe further events usually break the hypothesis); no bearing on TDRG-OPEN-LOCKING-FAIL / TDR-26 | proposed by AZ, owned by TDR-G | <TDRG-DEF-STAR | context for: AZ-NUM-TOKRES-S1, AZ-NUM-TOKRES-S2 (names the arithmetic condition of AZ's interventions; not shown to be the mechanism of its effect; AZ's numbers are not part of this result) @TDRG§6.13",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_TDRG_ids": [
+    {
+      "id": "TDRG-OPEN-BIND3-PARITY",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-MEMORY",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-REGEN",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-NKSCAN",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-SPECCONS-STAR",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-EXPORT-POLICY-PHASE",
+      "kind": "EXPORT_CONTRACT_ID"
+    },
+    {
+      "id": "TDRG-EXPORT-DISCRETE-TRIAD",
+      "kind": "EXPORT_CONTRACT_ID"
+    },
+    {
+      "id": "TDRG-ART-GENESIS-MC",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-GENESIS-MC-V18",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V6",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V4",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V17-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V16-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-KINEMATIC-CERTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SPECCONS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-N24K1",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-SUITE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SESSION-SCRIPTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-V2-12-14",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-COVARIANCE-CHECKS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-TOKEN-LAW-CHECKS",
+      "kind": "ARTIFACT_ID"
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 1314,
+      "old_text": "*TDRG:slot-volume ALG/NUM strong (TDR-24D CLOSED) | O_t=(2k+1)M_tψ_t by construction; ψ intensive ⇒ O growth = slot-volume growth; M² pair model FAIL @TDRG",
+      "action": "RETAIN_TDR24D_MECHANISM_ONLY"
+    },
+    {
+      "line": 1320,
+      "old_text": "*TDRG:long-horizon NUM | N=120,k=8: no freeze through T=10000; rN_late=0.0201 (T=5000), 0.0202 (T=10000); rN_late/rN_T=0.473, 0.600, 0.801, 0.894 at T=1000, 2000, 5000, 10000 (steady accretion); N=240,T=5000: rN_late(k=12)≈rN_late(k=16)≈0.0075; defect density ρ≈0.12≈2k/N at k/N=0.0667 @TDRG",
+      "action": "FINITE_HORIZON_REFERENCE_ONLY"
+    },
+    {
+      "line": 1321,
+      "old_text": "*TDRG:N-scaling-table NUM strong | k/N=1/15, T=5000; (N,k,bulk mf,rN_late,p>100,p>500,batch): (120,8,117,0.0201,0.440,0.040,50) (180,12,—,0.0078,0.133,0,30) (240,16,76,0.0076,0.160,0,50) (360,24,—,0.0044,0,0,30) (480,32,59,0.0054,0.060,0,100) (718,48,—,0.0023,0,0,20) (720,48,61,0.0105,0.035,0.005,200 pooled, tail r43) (722,48,—,0.0038,0.050,0,20) (840,56,54,0.0025,0,0,100) (960,64,55,0.0028,0.010,0,100) (1080,72,53,0.0023,0,0,20) (1200,80,54,0.0024,0,0,50) (1440,96,55,0.0019,0,0,50) @TDRG",
+      "action": "KEEP_HISTORICAL_CELL_DENOMINATORS"
+    },
+    {
+      "line": 1322,
+      "old_text": "*TDRG:bulk-fits NUM (fits; one grade) / HEUR (exponent reading beyond the scan) | range-tagged by the owner (§1, §5, §6.8). FULL range N=120–1440, t≥4001, M≤500, k/N=1/15, T=5000, bound_symmetric: C_birth 9.514N^{−1.593} (R² 0.993); C_component 0.7366N^{−0.757} (0.939); χ composite (cs/row ~N^{−0.73}); B_bulk/step 1.041N^{−0.869} (0.973) [headline α=0.869 = full-range composite, window-dependent]; O_bulk/step 0.1094N^{+0.723} (0.972); M_bulk 419.5N^{−0.295} (0.881); O_slot/step 53.69N^{+0.709} (0.976); ψ_slot 0.00204N^{+0.014} (0.015, intensive); consistency 0.709+0.014=0.723, 0.869≈1.593−0.723. HIGH-N window 480–1440 (owner §2 OPEN-POLICY-GEOMETRY Exp-0 line): C_component N^{−0.936}, χ N^{+0.697}, C_birth N^{−1.633} (R² 0.976), O/step N^{+0.903}, B/step N^{−0.730}. The former §1 check \"1.593≈0.757+0.836\" (superseded χ exponent) is withdrawn as [COR] in v2.12.14 | >AZ-B (quotes 0.869) @TDRG§1,§5",
+      "action": "KEEP_RANGE_TAGS_AND_FILTER_REFERRAL"
+    },
+    {
+      "line": 1364,
+      "old_text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+      "action": "AZ_CONTEXT_NO_REPIN"
+    },
+    {
+      "line": 1369,
+      "old_text": "TDR-T launch chain (blocking, in order): TDR-24D CLOSED → TDR-24F CLOSED (mechanism) → TDRG-OPEN-TOPO-FILTER (24A) → TDRG-OPEN-CHI-SCALING (24B) → TDRG-OPEN-THERMO-SUPPRESS (24C: does C_birth→0 at fixed k/N, hence B_bulk/step→0?) → TDR-T | the owner's §1, Appendix C and §7 export row state this one gate (*PROG:TDRG-launch-gate, D1); no launch authorized",
+      "action": "KEEP_A_B_C_GATE_AND_TDR_T0_EXPORT_CONDITION"
+    },
+    {
+      "line": 1372,
+      "old_text": "asymptotics: TDR-22a TDRG-OPEN-FIXED-N-ASYMP · TDR-22b TDRG-OPEN-CRYSTALLIZATION · TDR-22c TDRG-OPEN-STEADY-STATE · TDR-23 TDRG-OPEN-NSCALING (α stable beyond N=1440? α range-dependent, see bulk-fits) · TDR-23a TDRG-OPEN-N480-NONMONO (rN_late(480)=0.0054>rN_late(360)=0.0044; N=720 gives 0.0028) · TDR-24 TDRG-OPEN-BIRTH-LOWER-BOUND (rN_late(N)>0 ∀ finite N?)",
+      "action": "PRIOR_N720_RATE_ORIGIN_UNVERIFIED"
+    }
+  ],
+  "static_guard": {
+    "status": "EXECUTED",
+    "scope": "Prior audit §10.2E abstract static witness; all tokens zero",
+    "N": 24,
+    "k": 1,
+    "theta": [
+      0,
+      11,
+      12,
+      13,
+      6,
+      17,
+      18,
+      19
+    ],
+    "pairs_checked": 28,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "valid_centres": [
+      0,
+      4
+    ],
+    "components": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "limit": "Two clean components under declared classification; by abstract bound_symmetric rule both fire. No native engine execution, no historical multiplicity or ensemble assertion."
+  },
+  "evidence_boundaries": {
+    "source_artifact_lines": [
+      {
+        "line": 948,
+        "text": "- [RID: TDRG-ART-MOTIF-V6] :: `tdr_motif_bootstrap_v6.py` :: current canonical motif analysis script (bulk/tail split, multi-threshold $p_{\\rm tail}$, slot-volume and structural metrics, per-run CSV, DSN patch output) :: `[ENG]` **placed** `upload/tdrg-records/tdr_motif_bootstrap_v6.py`, `3ebf064d…`; its per-run CSV and DSN-patch outputs are **missing** (not identified in any upload)."
+      },
+      {
+        "line": 950,
+        "text": "- [RID: TDRG-ART-MOTIF-V17-DATA] :: v17 motif log corpus :: current canonical source data for TDR-24D/F, the extended N-scaling ($N=120$–$1440$) and the N=720/722 tail diagnosis :: `[ENG]` partly **placed** (`upload/tdrg-records/`: N=120, 240, 480, 1080 at b20; N=718 and N=840 `bound_symmetric` as zip archives; TESTGRID and TEST files), partly **held** with SHA-256 in `upload/tdrg-records/SHA256SUMS_tdrg_held.txt`: N=1200 and 1440 (b50); N=720, 722, 840 and 960 (b100, T5000)."
+      },
+      {
+        "line": 951,
+        "text": "- [RID: TDRG-ART-MOTIF-V16-DATA] :: v16 motif log corpus :: archive-valid for the TDR-24 factorization and the earlier v4 scaling; superseded for v17/v6 scaling :: `[ENG]` archived; partly **placed** (`upload/tdrg-records/*_v16.csv`), partly **held** (N=720 b100, two seeds; N=960 b100; hashes in the same manifest)."
+      },
+      {
+        "line": 956,
+        "text": "- [RID: TDRG-ART-SESSION-SCRIPTS] :: scripts of the TDR-24A/B/F, TDR-25/26, OPEN-POLICY-GEOMETRY and TDRG-RESPONSE-TENSOR entries of §2 (`tdr24a_decomposition.py`, `tdr24a_provenance.py`, `tdr24a_ratelaw.py`, `tdr24b_chi_refit.py`, `tdr24b_field_structure.py`, `tdr24f_consistency_audit.py`, `tdr24f_data_recompute.py`, `tdr24_observable_rank.py`, `tdr25_burst_bridge.py`, `tdr26_early_basin_classifier.py` with its two CSV outputs, `tdr24_policy_geometry/EXPERIMENT_DESIGN.md`, `tdr24_policy_geometry_classify.py`, `tdrg_response_tensor/BRANCH_CHARTER.md`, `response_tensor.py`, `dynamical_extractor.py`) :: `[ENG]` **held** by co-owner session claude01SKePJ as its final copies and uploaded unchanged to branch `upload/tdrg-session-scripts` (commit `386e9d4`, `SHA256SUMS.txt` there); placed on `main` after the atlas hash check. They are final copies, not shown to be the exact versions that produced each historical number."
+      },
+      {
+        "line": 960,
+        "text": "- Post-edition data, not cited by any claim here: `motif_N720_k48_T5000_b500_v18.csv` (held), `motif_N840_k56_largest_center_b100_v17.csv`, `motif_N840_sweep_b100_v17.csv`, `motif_PG_N840_k56_largest_center_b100_telemetry1.csv` with its manifest, `genesis_mode_b_mc_telemetry.py` (`ba99e307…`) — placed or held as received, for the OPEN-POLICY-GEOMETRY record that will use them."
+      }
+    ],
+    "verification": "Owner custody declarations read; script/run authentication and artifact dispositions reserved. No historical run or fit executed."
+  },
+  "assertions": [
+    "Six exact publication input blobs",
+    "Seven exact registered lifecycle declarations/statuses and candidate locators",
+    "Exact remaining partition and inherited global counts",
+    "Mechanism-only closure, six active obligations, six node homes plus one shared, export gate preserved",
+    "Exact projection ranges, filtering, incomplete coverage, multiplicity and compute-gate locators",
+    "Finite-size status omission, sampled denominators and classifier scope",
+    "Executed static prior eight-node witness: six defect edges, two disjoint valid single-star centres",
+    "Exact consolidation entry anchors",
+    "Separate preceding query in this turn verified 81 unique TDR-G IDs and exact disjoint seven-shard prior union of 53, residual 28, selected 7.",
+    "Separate preceding reads verified TDR-G tagged/frozen equality, D5, original audit and absent output paths at parent."
+  ],
+  "limitations": [
+    "No new scientific identity, proof adoption, native engine/campaign replay, re-fit, historical certificate authentication, applied coverage or independent review. Static witness check only.",
+    "Prior 377 global count inherited from exact preceding package; exact TDR-G partition rechecked. Original 354 findings unchanged. A-TDRG-08/12–19/23/24 referrals retained. Prior N720 rate-provenance ambiguity, BIND3 missing originals and UVM/GEN discrepancies retained."
+  ]
+}

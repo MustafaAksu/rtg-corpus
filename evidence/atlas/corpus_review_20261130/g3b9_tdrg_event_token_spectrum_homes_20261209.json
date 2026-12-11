@@ -1,0 +1,1277 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.10c.4",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN06",
+  "claim": "00172",
+  "parent": "635e4e3c838dca339d1354e0cdc64a715b656bf0",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "TDRG": {
+      "tag": "tdrg-v2.13",
+      "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+      "commit": "4e6bac05c2559716af8dde8d6cefafb6447447dd",
+      "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+      "bytes": 157863,
+      "lines_LF": 1199,
+      "manifest_sha256": "98b4cba5ecb30f23f9dd97be27a7896191aa514ddefc402fd129ea673f0357f6",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_discrete_historical.json",
+    "git_blob": "1562d515132d5d99a7d9a307f79dd338ed84bb86"
+  },
+  "D5": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+    "git_blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_tdrg_local_routing_20261207.json",
+    "git_blob": "60173942dcbd3017240f15d98f4e54adbbddb83c"
+  },
+  "prior_audit": {
+    "path": "records/atlas/ATLAS_CORPUS_REVIEW_20261130.md",
+    "git_blob": "76d88a7ff987bd94018acecc03cef7434e7d1866"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_bind3_spectrum_homes_20261209.json",
+    "git_blob": "34078bc2c2539bcddb324c54dd04b8ee1f521771"
+  },
+  "scope": {
+    "selected_prior_identities": 8,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 360,
+    "cumulative_B9_dispositions": 368,
+    "remaining_prior_identity_rows": 357,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 8,
+    "proposed_shared_subrecords": 0,
+    "proposed_exclusions": 0,
+    "TDRG_prior_rows_with_B9_dispositions": 44,
+    "TDRG_remaining_definition_rows": 0,
+    "TDRG_remaining_claim_rows": 0,
+    "TDRG_remaining_lifecycle_rows": 21,
+    "TDRG_remaining_export_rows": 2,
+    "TDRG_remaining_artifact_rows": 14
+  },
+  "records": [
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ALG-EVENT-INVENTORY",
+      "home": 1299,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_SNAPSHOT_AND_EVENT_ACTION_DISTINCTION",
+      "scope": "`[ALG]` [RID: TDRG-ALG-EVENT-INVENTORY] `[scope: the six policies of §6.3, either orientation rule]` **Token-changing events (E).** In one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under `trap` and the `bound_*` policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token $x$: centre $x\\mapsto-x$, newborn $x$. Snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick (several single-star components, or `all_centers`) are distinct nodes read from the snapshot. *Proof:* the DEFs of §6.3 under CONV-TICK. ∎ `[ENG]` conformance: the pinned engines write tokens in exactly three places — `apply_single_edge_swap`, `apply_path_cycle`, `blow_up_star_with_snapshot` — and the node cap ends a run before a step instead of suppressing a birth inside one (`EV-CODE`, `records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §3.1).",
+      "repair": "All six declared policies, either orientation rule: token permutations, identity, or selected-centre map x→−x with newborn x. Distinct pre-policy components and selected centres; no newborn re-enters the same tick. Multiple centres may fire under all_centers and several disjoint single-stars may fire in one tick. Structural SWAP/P3 events are not necessarily nonidentity token actions (equal tokens); ties and trapped/bound multistars inert in token state, despite different bookkeeping. Inspected v18 classify/step and three token-writing functions; owner conformance report covers pinned engines, not fresh execution here. Termination cap stops before the next tick, not inside it; last tick can exceed cap. No event-count or NUMGEN admission predicate, recurrence extension or new covariance claim.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-03",
+        "A-TDRG-07",
+        "A-TDRG-22"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and exact located source/code/output; historical owner execution attributed only, EV-NOT-RERUN this turn. Static arithmetic checks separately recorded.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 851,
+        "decl_text": "`[ALG]` [RID: TDRG-ALG-EVENT-INVENTORY] `[scope: the six policies of §6.3, either orientation rule]` **Token-changing events (E).** In one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under `trap` and the `bound_*` policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token $x$: centre $x\\mapsto-x$, newborn $x$. Snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick (several single-star components, or `all_centers`) are distinct nodes read from the snapshot. *Proof:* the DEFs of §6.3 under CONV-TICK. ∎ `[ENG]` conformance: the pinned engines write tokens in exactly three places — `apply_single_edge_swap`, `apply_path_cycle`, `blow_up_star_with_snapshot` — and the node cap ends a run before a step instead of suppressing a birth inside one (`EV-CODE`, `records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §3.1).",
+        "statement_ranges": [
+          [
+            849,
+            851
+          ],
+          [
+            546,
+            555
+          ],
+          [
+            575,
+            590
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              849,
+              851
+            ],
+            "text": "> **[SG-12 applies.]** These are statements about tokens and the unlabelled advance spectrum under the event rules of §6.3. They describe the token and spectrum updates exactly; none closes TDR-6 or OPEN-SPECCONS-STAR, and none is a growth mechanism or a bridge (SG-10). Sources: proposed by the AZ co-owner, `records/az/AZ_TOKEN_RESONANCE_PREREGISTRATION.md` §2 (SHA-256 `198d2f4a…fb829`; Propositions 1–3, Corollaries 1.1–1.2), offered as `pipes/TDRG/20261112-AZ-token-alphabet-law-offer.md`; verified by the TDR-G owner sessions (`records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md`, §3 and §7) and registered here as TDR-G results, credited to AZ. AZ's registered Stage 1 campaign and its numbers are not part of them.\n\n`[ALG]` [RID: TDRG-ALG-EVENT-INVENTORY] `[scope: the six policies of §6.3, either orientation rule]` **Token-changing events (E).** In one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under `trap` and the `bound_*` policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token $x$: centre $x\\mapsto-x$, newborn $x$. Snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick (several single-star components, or `all_centers`) are distinct nodes read from the snapshot. *Proof:* the DEFs of §6.3 under CONV-TICK. ∎ `[ENG]` conformance: the pinned engines write tokens in exactly three places — `apply_single_edge_swap`, `apply_path_cycle`, `blow_up_star_with_snapshot` — and the node cap ends a run before a step instead of suppressing a birth inside one (`EV-CODE`, `records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §3.1)."
+          },
+          {
+            "range": [
+              546,
+              555
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-CONV-TICK] **Canonical step semantics (CONV-TICK).** Each simulation step executes in this order:\n1. Advance phases by current velocity tokens: $\\theta_i \\mapsto (\\theta_i + \\delta_i) \\bmod N$.\n2. Construct $E_{\\rm def}$ from the post-advance relational phases $\\Delta_{ij}$.\n3. Decompose $E_{\\rm def}$ into connected components.\n4. Classify each component, in this order: no edge (isolated node); single edge; single-star component (exactly one valid centre, TDRG-DEF-STAR); multistar (two or more valid centres); path; cycle. *(ties are outcomes of the path rule, not a class; under the narrow band no other class occurs, TDRG-ALG-NARROW-BAND-CLASSES.)*\n5. Apply the selected policy to the pre-update component classification.\n6. Apply all resulting swaps, cycles, bound-state decisions, and births synchronously.\n7. Record observables and motif-log counters from the declared pre/post convention.\n\nThis convention is named **CONV-TICK** and is `[ENG audit: PASS]` against `genesis_mode_b_mc.py` v18: advance → snapshot ($\\theta_{\\rm pre}, \\delta_{\\rm pre}$) → classify on snapshot → apply all events against snapshot; no same-tick re-advance; post-event tokens act at the next tick. The convention was previously declared but unnamed; naming it makes it citable as a foundational commitment (it is imported by `RTG_ONTOLOGICAL_FOUNDATIONS` v0.12, IMP-O08-14)."
+          },
+          {
+            "range": [
+              575,
+              590
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-STAR] **Star blow-up**. A **valid centre** of a defect component is a node with at least three defect neighbours that are pairwise non-adjacent; under the narrow band every node of defect degree $\\ge3$ is one (TDRG-ALG-NARROW-BAND-CLASSES). A **single-star component** is a component with exactly one valid centre $A$: the pure stars $K_{1,m}$ ($m\\ge3$, $K_{1,3}$ the minimal case) and every other shape with one such node — trees with longer branches, and components containing a cycle. Blow-up: a new node $E$ is created at $\\theta_E = (\\theta_A + N/2) \\bmod N$ with $\\delta_E = \\delta_A$, and the centre inverts, $\\delta_A \\mapsto -\\delta_A \\bmod N$, both read from the CONV-TICK snapshot; every other node of the component is inert for that tick. **Superseded wording:** v2.12.14 and earlier stated the event on $K_{1,3}$ only. The pinned engines (`star_centers`, `classify_component`, `blow_up_star_with_snapshot`) and every TDR-G result — the microscopic birth law included, whose counter `clean_star_components` counts every single-star component — used the domain stated here. The correction widens the declared event domain of the model to the rule the dynamics always applied; no result changes (`EV-CODE`; in a mixed-policy owner sample 3,773 of 17,466 single-star events were not pure stars, TDRG-NUM-TOKEN-LAW-CHECK).\n\n> **[Local guard SG-10 applies]** Star blow-up births a node. \"Relational accounting preserved\" means the birth event is exact and accountable — it does not mean node count is conserved.\n\n`[DEF]` [RID: TDRG-DEF-MULTISTAR] **Multistar** (two or more valid centres, any shape): a component with several equally valid blow-up centres. Policy fork required (table below): `trap` and the `bound_*` policies leave it inert; `largest_center` fires one centre (TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK); `all_centers` fires every centre, each against the snapshot.\n\n| Policy | Multistar treatment | Path tie ($S=0$, $2E\\equiv0$) | Character |\n|---|---|---|---|\n| `trap` | ambiguous (no birth) | ambiguous | strict unresolved |\n| `bound_multistar` | inert bound state | ambiguous | semantic crystallization |\n| `bound_path_tie` | inert bound state | inert | clean crystallization |\n| `bound_symmetric` | inert bound state | inert | canonical clean crystallization |\n| `largest_center` | one center fires | as configured | continuous inflation |\n| `all_centers` | all centers fire | as configured | avalanche inflation |\n\n`[ALG]` **Dynamic equivalence.** On state evolution, `trap`, `bound_multistar`, and `bound_path_tie` are dynamically equivalent whenever multistars/path-ties generate no births and no momentum transfer. They may differ in bookkeeping, ambiguity counters, and run-status semantics."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1299,
+        "id": "TDRG-ALG-EVENT-INVENTORY",
+        "old_text": "TDRG-ALG-EVENT-INVENTORY ALG | sc: the six policies, either orientation rule | in one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under trap and the bound_* policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token x: centre x↦−x, newborn x; snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick are distinct nodes read from the snapshot | ENG conformance (EV-CODE): the pinned engines write tokens in exactly three places; the node cap ends a run before a step instead of suppressing a birth inside one | proposed by AZ, verified and owned by TDR-G | <TDRG-DEF-CONV-TICK, TDRG-DEF-STAR @TDRG§6.13",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1299,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1301,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1303,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1301,
+          "text": "TDRG-ALG-TOKEN-CENSUS-LAW ALG | A₀ = set of initial tokens, S₀=A₀∪(−A₀), c_t(y) = number of nodes with token y at tick t | (i) δ_i(t)∈S₀ for every node and tick (at most |S₀|≤2|A₀| distinct tokens ever occur); (ii) a tick whose births have centre snapshot tokens x₁..x_m changes the census by c_{t+1}(y)−c_t(y)=#{a: y≡−x_a}: c_t is coordinatewise non-decreasing, Σ_y c_t(y)=M_t; (iii) the set of signed classes present, I(X_t)={[δ_i]_±}, [x]_±={x,−x}, is invariant at every tick, births included: I(X_t)={[a]_±: a∈A₀} | the object is the global multiset, not node identity (the centre's own token is not conserved); (iii) is a token-state quantity, unchanged by the declared phase gauge and by relabelling; whether it is purely relational is undecided, so it does not close TDR-6 | ¬ growth mechanism, ¬ bridge (SG-10, SG-12) | proposed by AZ, accepted with change, proved and owned by TDR-G | <TDRG-ALG-EVENT-INVENTORY | checked by: AZ-NUM-TOKRES-S1, AZ-NUM-TOKRES-S2 (its registration formulation is the object of the per-tick checks of AZ's registered runs; no AZ number depends on it, none is part of this result) @TDRG§6.13",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1303,
+          "text": "TDRG-ALG-SPECCONS-N ALG | on any tick without a star event, for any number of nodes, the token multiset and hence {|d_ij|_c}_{i<j} are exactly conserved | ¬ across births | proves the n-node generalization of TDRG-ALG-LEM-SPECCONS (three nodes: that lemma) | proposed by AZ, owned by TDR-G | <TDRG-ALG-EVENT-INVENTORY @TDRG§6.13",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ALG-NARROW-BAND-CLASSES",
+      "home": 1300,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_CLASSIFICATION_AND_POLICY_OUTCOME_DISTINCTION",
+      "scope": "`[ALG]` [RID: TDRG-ALG-NARROW-BAND-CLASSES] **Under the narrow band every component with an edge has a class.** If $k<N/6$, a node of defect degree $\\ge3$ is a valid centre (two adjacent neighbours would close a fully defective $K_3$, excluded by TDRG-THM-NARROW-BAND-EXCLUSION); a connected graph of maximum degree $\\le2$ is a path or a cycle, and $C_3$ is excluded. ∎ So the engine's residual classes (`triangle_forbidden_or_wideband`, `ambiguous_*`) are empty under the narrow band, and the precedence of CONV-TICK step 4 is a complete classification.",
+      "repair": "Under strict k<N/6, triangle exclusion implies pairwise nonadjacent neighbours; every defect degree≥3 gives a valid centre. With no valid centre, connected nontrivial components have maximum degree≤2 and are paths or cycles; C3 excluded. Preserve precedence isolated/single edge/one centre/multiple centres/path/cycle. One centre is not restricted to pure K1,3. Residual classifier labels triangle_forbidden_or_wideband and ambiguous_n... are excluded, not all policy-level ambiguity: path ties and trapped multistars can increment ambiguity counters. Frozen v18 classify_component L197–225 and step L780–821 inspected; classification is static, not evidence that every event fires or every policy is covariant.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-07",
+        "A-TDRG-08"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and exact located source/code/output; historical owner execution attributed only, EV-NOT-RERUN this turn. Static arithmetic checks separately recorded.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 853,
+        "decl_text": "`[ALG]` [RID: TDRG-ALG-NARROW-BAND-CLASSES] **Under the narrow band every component with an edge has a class.** If $k<N/6$, a node of defect degree $\\ge3$ is a valid centre (two adjacent neighbours would close a fully defective $K_3$, excluded by TDRG-THM-NARROW-BAND-EXCLUSION); a connected graph of maximum degree $\\le2$ is a path or a cycle, and $C_3$ is excluded. ∎ So the engine's residual classes (`triangle_forbidden_or_wideband`, `ambiguous_*`) are empty under the narrow band, and the precedence of CONV-TICK step 4 is a complete classification.",
+        "statement_ranges": [
+          [
+            849,
+            853
+          ],
+          [
+            546,
+            555
+          ],
+          [
+            575,
+            590
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              849,
+              853
+            ],
+            "text": "> **[SG-12 applies.]** These are statements about tokens and the unlabelled advance spectrum under the event rules of §6.3. They describe the token and spectrum updates exactly; none closes TDR-6 or OPEN-SPECCONS-STAR, and none is a growth mechanism or a bridge (SG-10). Sources: proposed by the AZ co-owner, `records/az/AZ_TOKEN_RESONANCE_PREREGISTRATION.md` §2 (SHA-256 `198d2f4a…fb829`; Propositions 1–3, Corollaries 1.1–1.2), offered as `pipes/TDRG/20261112-AZ-token-alphabet-law-offer.md`; verified by the TDR-G owner sessions (`records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md`, §3 and §7) and registered here as TDR-G results, credited to AZ. AZ's registered Stage 1 campaign and its numbers are not part of them.\n\n`[ALG]` [RID: TDRG-ALG-EVENT-INVENTORY] `[scope: the six policies of §6.3, either orientation rule]` **Token-changing events (E).** In one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under `trap` and the `bound_*` policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token $x$: centre $x\\mapsto-x$, newborn $x$. Snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick (several single-star components, or `all_centers`) are distinct nodes read from the snapshot. *Proof:* the DEFs of §6.3 under CONV-TICK. ∎ `[ENG]` conformance: the pinned engines write tokens in exactly three places — `apply_single_edge_swap`, `apply_path_cycle`, `blow_up_star_with_snapshot` — and the node cap ends a run before a step instead of suppressing a birth inside one (`EV-CODE`, `records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §3.1).\n\n`[ALG]` [RID: TDRG-ALG-NARROW-BAND-CLASSES] **Under the narrow band every component with an edge has a class.** If $k<N/6$, a node of defect degree $\\ge3$ is a valid centre (two adjacent neighbours would close a fully defective $K_3$, excluded by TDRG-THM-NARROW-BAND-EXCLUSION); a connected graph of maximum degree $\\le2$ is a path or a cycle, and $C_3$ is excluded. ∎ So the engine's residual classes (`triangle_forbidden_or_wideband`, `ambiguous_*`) are empty under the narrow band, and the precedence of CONV-TICK step 4 is a complete classification."
+          },
+          {
+            "range": [
+              546,
+              555
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-CONV-TICK] **Canonical step semantics (CONV-TICK).** Each simulation step executes in this order:\n1. Advance phases by current velocity tokens: $\\theta_i \\mapsto (\\theta_i + \\delta_i) \\bmod N$.\n2. Construct $E_{\\rm def}$ from the post-advance relational phases $\\Delta_{ij}$.\n3. Decompose $E_{\\rm def}$ into connected components.\n4. Classify each component, in this order: no edge (isolated node); single edge; single-star component (exactly one valid centre, TDRG-DEF-STAR); multistar (two or more valid centres); path; cycle. *(ties are outcomes of the path rule, not a class; under the narrow band no other class occurs, TDRG-ALG-NARROW-BAND-CLASSES.)*\n5. Apply the selected policy to the pre-update component classification.\n6. Apply all resulting swaps, cycles, bound-state decisions, and births synchronously.\n7. Record observables and motif-log counters from the declared pre/post convention.\n\nThis convention is named **CONV-TICK** and is `[ENG audit: PASS]` against `genesis_mode_b_mc.py` v18: advance → snapshot ($\\theta_{\\rm pre}, \\delta_{\\rm pre}$) → classify on snapshot → apply all events against snapshot; no same-tick re-advance; post-event tokens act at the next tick. The convention was previously declared but unnamed; naming it makes it citable as a foundational commitment (it is imported by `RTG_ONTOLOGICAL_FOUNDATIONS` v0.12, IMP-O08-14)."
+          },
+          {
+            "range": [
+              575,
+              590
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-STAR] **Star blow-up**. A **valid centre** of a defect component is a node with at least three defect neighbours that are pairwise non-adjacent; under the narrow band every node of defect degree $\\ge3$ is one (TDRG-ALG-NARROW-BAND-CLASSES). A **single-star component** is a component with exactly one valid centre $A$: the pure stars $K_{1,m}$ ($m\\ge3$, $K_{1,3}$ the minimal case) and every other shape with one such node — trees with longer branches, and components containing a cycle. Blow-up: a new node $E$ is created at $\\theta_E = (\\theta_A + N/2) \\bmod N$ with $\\delta_E = \\delta_A$, and the centre inverts, $\\delta_A \\mapsto -\\delta_A \\bmod N$, both read from the CONV-TICK snapshot; every other node of the component is inert for that tick. **Superseded wording:** v2.12.14 and earlier stated the event on $K_{1,3}$ only. The pinned engines (`star_centers`, `classify_component`, `blow_up_star_with_snapshot`) and every TDR-G result — the microscopic birth law included, whose counter `clean_star_components` counts every single-star component — used the domain stated here. The correction widens the declared event domain of the model to the rule the dynamics always applied; no result changes (`EV-CODE`; in a mixed-policy owner sample 3,773 of 17,466 single-star events were not pure stars, TDRG-NUM-TOKEN-LAW-CHECK).\n\n> **[Local guard SG-10 applies]** Star blow-up births a node. \"Relational accounting preserved\" means the birth event is exact and accountable — it does not mean node count is conserved.\n\n`[DEF]` [RID: TDRG-DEF-MULTISTAR] **Multistar** (two or more valid centres, any shape): a component with several equally valid blow-up centres. Policy fork required (table below): `trap` and the `bound_*` policies leave it inert; `largest_center` fires one centre (TDRG-ALG-LARGEST-CENTER-ID-TIEBREAK); `all_centers` fires every centre, each against the snapshot.\n\n| Policy | Multistar treatment | Path tie ($S=0$, $2E\\equiv0$) | Character |\n|---|---|---|---|\n| `trap` | ambiguous (no birth) | ambiguous | strict unresolved |\n| `bound_multistar` | inert bound state | ambiguous | semantic crystallization |\n| `bound_path_tie` | inert bound state | inert | clean crystallization |\n| `bound_symmetric` | inert bound state | inert | canonical clean crystallization |\n| `largest_center` | one center fires | as configured | continuous inflation |\n| `all_centers` | all centers fire | as configured | avalanche inflation |\n\n`[ALG]` **Dynamic equivalence.** On state evolution, `trap`, `bound_multistar`, and `bound_path_tie` are dynamically equivalent whenever multistars/path-ties generate no births and no momentum transfer. They may differ in bookkeeping, ambiguity counters, and run-status semantics."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1300,
+        "id": "TDRG-ALG-NARROW-BAND-CLASSES",
+        "old_text": "TDRG-ALG-NARROW-BAND-CLASSES ALG | k<N/6 ⇒ every node of defect degree ≥3 is a valid centre (two adjacent neighbours would close a fully defective K₃); a connected graph of maximum degree ≤2 is a path or a cycle, C₃ excluded ⇒ every component with an edge has a class, the CONV-TICK step-4 precedence is a complete classification and the engine's residual classes are empty under the narrow band | <TDRG-THM-NARROW-BAND-EXCLUSION @TDRG§6.13",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1264,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1274,
+          "D5.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1300,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1264,
+          "text": "TDRG-DEF-CONV-TICK DEF·ENG PASS v18 (alias CONV-TICK) | (1) θ_i+=δ_i; (2) build E_def post-advance; (3) components; (4) classify each component in this order: isolated node, single edge, single-star (exactly one valid centre, TDRG-DEF-STAR), multistar (two or more valid centres), path, cycle — ties are outcomes of the path rule, not a class; the classification is complete under the narrow band (TDRG-ALG-NARROW-BAND-CLASSES); (5) policy on pre-update classification; (6) apply swaps/cycles/bound decisions/births synchronously against snapshot, no same-tick re-advance; (7) record observables (motif quantities pre-birth, pre-policy) | ≡ OFN IMP-O08-14 @TDRG",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1274,
+          "text": "TDRG-DEF-STAR DEF | valid centre = node with ≥3 pairwise non-adjacent defect neighbours (under the narrow band every node of defect degree ≥3, TDRG-ALG-NARROW-BAND-CLASSES); single-star component = exactly one valid centre A, any shape (pure stars K_{1,m}, m≥3, K_{1,3} minimal; trees with longer branches; components containing a cycle); blow-up: new node E, θ_E=θ_A+N/2, δ_E=δ_A; centre δ_A↦−δ_A, both read from the CONV-TICK snapshot; every other node of the component inert for that tick; node count not conserved | the K_{1,3}-only statement of the editions through v2.12.14 is superseded: the pinned engines and every TDR-G result used the domain stated here, no result changes (EV-CODE); the share of non-pure single-star events in the canonical scans is not measured | ≡ OFN IMP-O08-09 | < RTG-OFN-ALG-STAR-TOKEN-SHIFT (equivariant under common token shift c iff 2c≡0; statement accepted by TDR-G §7 at pin ofn-v0.12, custody transfer XFER-O08-01 open, a separate decision of both owners) @TDRG§6.3",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ALG-TOKEN-CENSUS-LAW",
+      "home": 1301,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_CENSUS_SIGNED_CLASS_AND_RELATIONAL_FIREWALL",
+      "scope": "`[ALG]` [RID: TDRG-ALG-TOKEN-CENSUS-LAW] **Signed token alphabet and census law.** Let $A_0$ be the set of initial tokens, $S_0=A_0\\cup(-A_0)$, and $c_t(y)$ the number of nodes with token $y$ at tick $t$. Under TDRG-ALG-EVENT-INVENTORY: (i) $\\delta_i(t)\\in S_0$ for every node and tick, so at most $|S_0|\\le2|A_0|$ distinct tokens ever occur; (ii) a tick whose births have centre snapshot tokens $x_1,\\dots,x_m$ changes the census by $c_{t+1}(y)-c_t(y)=\\#\\{a: y\\equiv-x_a\\}$, so $c_t$ is coordinatewise non-decreasing and $\\sum_y c_t(y)=M_t$; (iii) the set of signed classes present, $\\mathcal I(X_t)=\\{[\\delta_i]_\\pm\\}$ with $[x]_\\pm=\\{x,-x\\}$, is invariant at every tick, births included: $\\mathcal I(X_t)=\\{[a]_\\pm: a\\in A_0\\}$. *Proof.* (a) and (b) leave the multiset of tokens unchanged; in (c) the centre's $x$ becomes $-x$ and the newborn adds $x$, a net gain of one $-x$; distinct centres compose; (i) follows by induction because $S_0=-S_0$. (iii): by (ii) no token count decreases, so no class disappears, and a birth adds only $-x$, whose class $[x]_\\pm$ is already present at the centre. ∎ The object is the global multiset, not node identity: the centre's own token is not conserved. Item (iii) was pointed out by the ChatGPT co-owner change-focused review (PR #250).",
+      "repair": "For snapshot birth centre tokens x_a, C_next=C⊎{−x_a}; original x retained in multiset via child, not at same node. Coordinatewise count monotonicity and initial signed alphabet containment imply invariant set of signed classes, including self-inverse tokens; signed-class multiplicities can grow. Preserve exact initial A0 and symmetric closure S0, not assertion all its elements present at every tick. Item (iii) credited to ChatGPT review PR250. Distinguish signed class set (token-state quantity) from purely relational unlabelled pair-difference spectrum; TDR-6 PARTIAL and full-dynamics relational invariant undecided. AZ offer attribution, TDR-G ownership, AZ diagnostic runs separate. Historical v2 checker tests census/alphabet, not a separately counted signed-class-set predicate.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-07",
+        "A-TDRG-09",
+        "A-TDRG-22"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and exact located source/code/output; historical owner execution attributed only, EV-NOT-RERUN this turn. Static arithmetic checks separately recorded.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 855,
+        "decl_text": "`[ALG]` [RID: TDRG-ALG-TOKEN-CENSUS-LAW] **Signed token alphabet and census law.** Let $A_0$ be the set of initial tokens, $S_0=A_0\\cup(-A_0)$, and $c_t(y)$ the number of nodes with token $y$ at tick $t$. Under TDRG-ALG-EVENT-INVENTORY: (i) $\\delta_i(t)\\in S_0$ for every node and tick, so at most $|S_0|\\le2|A_0|$ distinct tokens ever occur; (ii) a tick whose births have centre snapshot tokens $x_1,\\dots,x_m$ changes the census by $c_{t+1}(y)-c_t(y)=\\#\\{a: y\\equiv-x_a\\}$, so $c_t$ is coordinatewise non-decreasing and $\\sum_y c_t(y)=M_t$; (iii) the set of signed classes present, $\\mathcal I(X_t)=\\{[\\delta_i]_\\pm\\}$ with $[x]_\\pm=\\{x,-x\\}$, is invariant at every tick, births included: $\\mathcal I(X_t)=\\{[a]_\\pm: a\\in A_0\\}$. *Proof.* (a) and (b) leave the multiset of tokens unchanged; in (c) the centre's $x$ becomes $-x$ and the newborn adds $x$, a net gain of one $-x$; distinct centres compose; (i) follows by induction because $S_0=-S_0$. (iii): by (ii) no token count decreases, so no class disappears, and a birth adds only $-x$, whose class $[x]_\\pm$ is already present at the centre. ∎ The object is the global multiset, not node identity: the centre's own token is not conserved. Item (iii) was pointed out by the ChatGPT co-owner change-focused review (PR #250).",
+        "statement_ranges": [
+          [
+            849,
+            855
+          ],
+          [
+            97,
+            103
+          ],
+          [
+            428,
+            429
+          ],
+          [
+            455,
+            456
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              849,
+              855
+            ],
+            "text": "> **[SG-12 applies.]** These are statements about tokens and the unlabelled advance spectrum under the event rules of §6.3. They describe the token and spectrum updates exactly; none closes TDR-6 or OPEN-SPECCONS-STAR, and none is a growth mechanism or a bridge (SG-10). Sources: proposed by the AZ co-owner, `records/az/AZ_TOKEN_RESONANCE_PREREGISTRATION.md` §2 (SHA-256 `198d2f4a…fb829`; Propositions 1–3, Corollaries 1.1–1.2), offered as `pipes/TDRG/20261112-AZ-token-alphabet-law-offer.md`; verified by the TDR-G owner sessions (`records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md`, §3 and §7) and registered here as TDR-G results, credited to AZ. AZ's registered Stage 1 campaign and its numbers are not part of them.\n\n`[ALG]` [RID: TDRG-ALG-EVENT-INVENTORY] `[scope: the six policies of §6.3, either orientation rule]` **Token-changing events (E).** In one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under `trap` and the `bound_*` policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token $x$: centre $x\\mapsto-x$, newborn $x$. Snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick (several single-star components, or `all_centers`) are distinct nodes read from the snapshot. *Proof:* the DEFs of §6.3 under CONV-TICK. ∎ `[ENG]` conformance: the pinned engines write tokens in exactly three places — `apply_single_edge_swap`, `apply_path_cycle`, `blow_up_star_with_snapshot` — and the node cap ends a run before a step instead of suppressing a birth inside one (`EV-CODE`, `records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §3.1).\n\n`[ALG]` [RID: TDRG-ALG-NARROW-BAND-CLASSES] **Under the narrow band every component with an edge has a class.** If $k<N/6$, a node of defect degree $\\ge3$ is a valid centre (two adjacent neighbours would close a fully defective $K_3$, excluded by TDRG-THM-NARROW-BAND-EXCLUSION); a connected graph of maximum degree $\\le2$ is a path or a cycle, and $C_3$ is excluded. ∎ So the engine's residual classes (`triangle_forbidden_or_wideband`, `ambiguous_*`) are empty under the narrow band, and the precedence of CONV-TICK step 4 is a complete classification.\n\n`[ALG]` [RID: TDRG-ALG-TOKEN-CENSUS-LAW] **Signed token alphabet and census law.** Let $A_0$ be the set of initial tokens, $S_0=A_0\\cup(-A_0)$, and $c_t(y)$ the number of nodes with token $y$ at tick $t$. Under TDRG-ALG-EVENT-INVENTORY: (i) $\\delta_i(t)\\in S_0$ for every node and tick, so at most $|S_0|\\le2|A_0|$ distinct tokens ever occur; (ii) a tick whose births have centre snapshot tokens $x_1,\\dots,x_m$ changes the census by $c_{t+1}(y)-c_t(y)=\\#\\{a: y\\equiv-x_a\\}$, so $c_t$ is coordinatewise non-decreasing and $\\sum_y c_t(y)=M_t$; (iii) the set of signed classes present, $\\mathcal I(X_t)=\\{[\\delta_i]_\\pm\\}$ with $[x]_\\pm=\\{x,-x\\}$, is invariant at every tick, births included: $\\mathcal I(X_t)=\\{[a]_\\pm: a\\in A_0\\}$. *Proof.* (a) and (b) leave the multiset of tokens unchanged; in (c) the centre's $x$ becomes $-x$ and the newborn adds $x$, a net gain of one $-x$; distinct centres compose; (i) follows by induction because $S_0=-S_0$. (iii): by (ii) no token count decreases, so no class disappears, and a birth adds only $-x$, whose class $[x]_\\pm$ is already present at the centre. ∎ The object is the global multiset, not node identity: the centre's own token is not conserved. Item (iii) was pointed out by the ChatGPT co-owner change-focused review (PR #250)."
+          },
+          {
+            "range": [
+              97,
+              103
+            ],
+            "text": "- $\\sum \\delta_i^2$: `[FAIL]` — increases by $\\delta_A^2$.\n- Token census and pairwise difference multiset: **predictable-change law** `[ALG]` — TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-BIRTH-SPECTRUM-INJECTION (§6.13): exact, given the centre token(s) and the token census; the multiset alone does not determine its update (TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED). The sub-item is resolved in that form: the full pairwise-advance spectrum is not preserved at births, and $D_{t+1}$ is not a function of $D_t$ alone, so no closed update law computable from $D_t$ exists.\n- Signed-class set $\\mathcal I(X_t)=\\{[\\delta_i]_\\pm: i\\in V_t\\}$, $[x]_\\pm=\\{x,-x\\}$: **exactly invariant** `[ALG]` — TDRG-ALG-TOKEN-CENSUS-LAW (iii): preserved at every tick, births included, for all six policies; a token-state quantity, unchanged by the declared phase gauge and by relabelling (SG-14). Whether it meets the purely relational condition of this question is undecided, so it does not close TDR-6. Pointed out by the ChatGPT co-owner change-focused review (PR #250).\n- Holonomy closure of new triangles: structurally automatic; dynamical invariant status `[OPEN]`\n\n---\n"
+          },
+          {
+            "range": [
+              428,
+              429
+            ],
+            "text": "**[SG-3]** Total additive momentum $P = \\sum \\delta_i$ is not adopted as a physical observable. $P$ is not conserved across star births — a birth at centre token $x$ changes it by $-x \\pmod N$ (TDRG-ALG-BIRTH-SPECTRUM-INJECTION) — and it is invariant under the declared phase gauge (SG-2) and under relabelling (SG-14), so it is not a gauge quantity; the earlier labels \"gauge-like\" and \"gauge artifact\" gave a wrong reason.  \nViolation: Using $P$-conservation as a constraint on interaction rules; calling $P$ a gauge quantity."
+          },
+          {
+            "range": [
+              455,
+              456
+            ],
+            "text": "**[SG-12]** **Spectrum-conservation star firewall.** LEM-SPECCONS is certified for three-node, no-birth dynamics under canonical swap and $P_3$ events. Its $n$-node birth-free form is TDRG-ALG-SPECCONS-N; across a birth the update is exact but needs the centre token and the census (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED). Spectrum conservation across births, or a spectrum-level invariant of the full dynamics, is `[OPEN]` and must not be assumed.  \nViolation: Extrapolating advance-spectrum conservation across birth events without a separate certificate."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1301,
+        "id": "TDRG-ALG-TOKEN-CENSUS-LAW",
+        "old_text": "TDRG-ALG-TOKEN-CENSUS-LAW ALG | A₀ = set of initial tokens, S₀=A₀∪(−A₀), c_t(y) = number of nodes with token y at tick t | (i) δ_i(t)∈S₀ for every node and tick (at most |S₀|≤2|A₀| distinct tokens ever occur); (ii) a tick whose births have centre snapshot tokens x₁..x_m changes the census by c_{t+1}(y)−c_t(y)=#{a: y≡−x_a}: c_t is coordinatewise non-decreasing, Σ_y c_t(y)=M_t; (iii) the set of signed classes present, I(X_t)={[δ_i]_±}, [x]_±={x,−x}, is invariant at every tick, births included: I(X_t)={[a]_±: a∈A₀} | the object is the global multiset, not node identity (the centre's own token is not conserved); (iii) is a token-state quantity, unchanged by the declared phase gauge and by relabelling; whether it is purely relational is undecided, so it does not close TDR-6 | ¬ growth mechanism, ¬ bridge (SG-10, SG-12) | proposed by AZ, accepted with change, proved and owned by TDR-G | <TDRG-ALG-EVENT-INVENTORY | checked by: AZ-NUM-TOKRES-S1, AZ-NUM-TOKRES-S2 (its registration formulation is the object of the per-tick checks of AZ's registered runs; no AZ number depends on it, none is part of this result) @TDRG§6.13",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1301,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1302,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1362,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1363,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1371,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1302,
+          "text": "TDRG-ALG-BIRTH-SPECTRUM-INJECTION ALG | C_t = token multiset before the tick, D(C) = multiset of |y−y′|_c over unordered pairs; births at centre snapshot tokens x₁..x_m: C_{t+1}=C_t⊎{−x₁..−x_m}, D(C_{t+1})=D(C_t)⊎{|x_a+y|_c: 1≤a≤m, y∈C_t}⊎{|x_a−x_b|_c: a<b} (mM_t+C(m,2) new entries); the token sum changes by −Σ_a x_a (mod N) | an identity of unlabelled multisets, not a list of edges at the newborn; the one-birth form applied m times against the pre-tick multiset misses the newborn–newborn pairs | proposed by AZ, owned by TDR-G | <TDRG-ALG-TOKEN-CENSUS-LAW @TDRG§6.13",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1362,
+          "text": "AZ-NUM-TOKRES-S1 NUM·dx | sc: pinned TDR-G engine with TDRG-DEF-ORIENT; policy bound_symmetric; N∈{120,122}, k=8; four initial nodes; 800 ticks; node cap 300; endpoint M≥100; conv: orientation reference of TDR-G v2.12.14 (profile P1; TDRG-DEF-ORIENT unchanged at tdrg-v2.12.15) | registered paired intervention on the engine's own initial draw (one of the four initial tokens replaced; the same base draw under every arm; 1,500 base draws per contrast; exact McNemar tests): replacing the token by x with 4x≡0 (mod N) raises the probability that the run ends with M≥100 against a neighbour x±1 — risk difference with 97.5 % paired-proportion interval: PC1 (2x≡0, N=120) +0.2427 [+0.2166, +0.2681]; PC2 (2x≡N/2, N=120) +0.1613 [+0.1381, +0.1841] (PC1, PC2 confirmatory, Holm); PC3 (2x≡0, N=122) +0.2193 [+0.1944, +0.2436] (supportive only); PC4, an equivalence control at N=122 where 2x≡N/2 has no solution (values nearest N/4 against the native state): −0.0073 [−0.0158, +0.0011], equivalent within ±0.05 (supportive only); the registered controls read as required | what it is: the total causal effect of the token replacement on the registered endpoint, for the engine, profile, cells, horizon, cap and threshold of the scope | ¬ mechanism (the parent–child phase law names the arithmetic condition and does not explain the effect; its role in the tail is untested); ¬ other N, k/N, policies, horizons or thresholds; ¬ the TDR-26 birth-anchored discriminator, nothing about TDR-26 or any open module of TDR-G; ¬ relation to the 4|q rule, to DYAD cyclic-subgroup selection or to any DZT object (the shared numeral is not evidence; SG-AZ-3, SG-AZ-7); OPEN-P1 untouched; not a TDR-G result, not a bridge, no bridge-candidate promoted; does not by itself close AZ-OPEN-PROMO or change the maturity level | <TDRG-DEF-ORIENT (the engine and its orientation convention, as pinned in the scope: reference of TDR-G v2.12.14, unchanged at tdrg-v2.12.15; owned by TDR-G) | context (not a dependency): TDRG-ALG-PARENT-CHILD-PHASE (names the arithmetic condition 4x≡0 of the intervention; not shown to be the mechanism of the effect) | checked law (not a dependency): TDRG-ALG-TOKEN-CENSUS-LAW (its registration formulation is the object of the per-tick check of the registered run; no AZ number depends on it) | cert AZ-ART-TOKRES-S1 (in the repository; the registered analysis re-derived byte-identically from the stored records, EV-CODE, EV-RUN; the engine runs were made once and are not rerun; EV-INDEP for the aggregation only) @AZ§4.2.1",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1363,
+          "text": "AZ-NUM-TOKRES-S2 NUM·dx | sc: pinned TDR-G engine with TDRG-DEF-ORIENT; policy bound_symmetric; cells (N,k)∈{(240,16),(242,16),(480,32)}; four initial nodes; node cap 300; endpoint E_θ: M≥θ(N) at the horizon T(N), (T,θ)=(1460,106),(1460,84),(2670,114); endpoint E_100: M≥100 at tick 800; the 2x≡N/2 intervention only at N=240,480; conv: orientation reference of TDR-G v2.12.14 (profile P1; TDRG-DEF-ORIENT unchanged at tdrg-v2.12.15) | the registered paired intervention of AZ-NUM-TOKRES-S1, run in three further cells (1,500 base draws per cell; every arm on the same base draw): replacing one initial token by x with 2x≡0 (mod N) rather than by x±1 raises the probability of the endpoint in all three cells, and by x with 2x≡N/2 in the two cells where such values exist, on both endpoints; all ten contrasts of the single confirmatory family meet the registered support criterion for a risk difference above 0.05 (Holm-adjusted exact McNemar p<0.05 and the lower limit of the 99.5 % simultaneous Agresti–Min interval above 0.05) — E_θ: N=240 +0.2353 [+0.2035, +0.2666] (2x≡0), +0.1507 [+0.1233, +0.1776] (2x≡N/2); N=242 +0.2780 [+0.2435, +0.3118]; N=480 +0.2393 [+0.2065, +0.2715], +0.1580 [+0.1297, +0.1859]; E_100: N=240 +0.2060 [+0.1755, +0.2360], +0.1347 [+0.1083, +0.1606]; N=242 +0.2220 [+0.1913, +0.2521]; N=480 +0.2093 [+0.1787, +0.2394], +0.1427 [+0.1163, +0.1687]; the ten intervals are Bonferroni intervals with nominal 95 % joint coverage under the normal approximation, no exact finite-sample familywise coverage claimed; near-quarter control at N=242, separate from the family (one mixture arm over the four values nearest N/4, 3N/4): E_θ −0.0040 [−0.0144, +0.0064], E_100 −0.0020 [−0.0095, +0.0055], equivalent to the native state within ±0.05; the registered controls read as required | what it is: the total causal effect of the token replacement on each registered endpoint, for the engine, profile, policy, cells, horizons, cap and thresholds of the scope; a separate registration from AZ-NUM-TOKRES-S1, whose scope it does not widen; with it the contrast is observed at N=120,122,240,242,480 | ¬ mechanism (action through the parent–child phase law untested); ¬ dependence or independence of the effect on N, ¬ the endpoints as the same event at different N (θ(N) calibrated on non-resonant native pilot draws; equality of population rates not shown); ¬ other k/N, policies, profiles, horizons or thresholds; ¬ the TDR-26 birth-anchored discriminator, nothing about TDR-26 or any open module of TDR-G; ¬ relation to the 4|q rule, to DYAD cyclic-subgroup selection or to any DZT object (SG-AZ-3, SG-AZ-7); OPEN-P1 untouched; not a TDR-G result (TDR-G receives no separate item for it, PI 16 Nov 2026), not a bridge, no bridge-candidate promoted; does not by itself close AZ-OPEN-PROMO or change the maturity level | <TDRG-DEF-ORIENT (the engine and its orientation convention, as pinned in the scope; owned by TDR-G) | context (not a dependency): TDRG-ALG-PARENT-CHILD-PHASE (names the arithmetic condition of the intervention; not shown to be the mechanism of the effect) | checked law (not a dependency): TDRG-ALG-TOKEN-CENSUS-LAW (its registration formulation is the object of the per-tick check; no violation in the 26,300 campaign runs; no AZ number depends on it) | cert AZ-ART-TOKRES-S2 (in the repository: calibration pilot, registration with its package fixed by hash, authorisation, the 26,300 campaign records, report; the registered analysis re-derived byte-identically from the stored records, EV-CODE, EV-RUN; the engine runs were made once, on the PI's server, and are not rerun; EV-INDEP for the ten statistics from the published discordant counts only) @AZ§4.2.2",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1371,
+          "text": "invariants: TDR-6 TDRG-OPEN-BIRTH-INVARIANT ACTIVE — PARTIAL (a purely relational invariant preserved or predictably changed across star blow-up): total P FAIL as a birth invariant (ΔP≡−x at a birth with centre token x; P is invariant under the declared gauge, so not a gauge artifact; SG-3); Σδ² FAIL (+δ_A²); new-triangle holonomy structural (dynamical status OPEN); token census and pairwise-difference multiset resolved as a predictable-change law (TDRG-ALG-TOKEN-CENSUS-LAW, TDRG-ALG-BIRTH-SPECTRUM-INJECTION): the spectrum is not preserved at births and no update law computable from D_t alone exists (TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED); signed-class set I(X_t) exactly invariant (TDRG-ALG-TOKEN-CENSUS-LAW (iii)), its purely relational status undecided, so TDR-6 is not closed by it · TDRG-OPEN-SPECCONS-STAR ACTIVE: a spectrum-level quantity preserved across births, or updated by a law closed on the spectrum, and which centre tokens fire (a dynamical question); cited by OFN OPEN-OFN-SECTOR (SPECCONS-STAR only)",
+          "role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ALG-BIRTH-SPECTRUM-INJECTION",
+      "home": 1302,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_MULTI_BIRTH_MULTISET_AND_SUM",
+      "scope": "`[ALG]` [RID: TDRG-ALG-BIRTH-SPECTRUM-INJECTION] **Birth update of the advance spectrum.** Let $C_t$ be the token multiset before the tick and $D(C)$ the multiset of $|y-y'|_c$ over unordered pairs of $C$. With births at centre snapshot tokens $x_1,\\dots,x_m$: $C_{t+1}=C_t\\uplus\\{-x_1,\\dots,-x_m\\}$ and $$D(C_{t+1})=D(C_t)\\uplus\\{|x_a+y|_c: 1\\le a\\le m,\\ y\\in C_t\\}\\uplus\\{|x_a-x_b|_c: a<b\\},$$ which adds $mM_t+\\binom m2$ entries; the token sum changes by $-\\sum_a x_a \\pmod N$. *Proof:* census law (ii) and $|{-x_a}-y|_c=|x_a+y|_c$. ∎ This is an identity of unlabelled multisets, not a list of edges at the newborn: the centre's own differences change ($|x-y|_c\\to|x+y|_c$) and the identity holds only after the centre's and the newborn's contributions are combined. Applying the one-birth form $m$ times against the pre-tick multiset would miss the newborn–newborn pairs.",
+      "repair": "C_next=C⊎{−x_a}. D is an unlabelled unordered-pair multiset with multiplicities, including zero spacings. Injection terms old/new |x_a+y|_c and new/new |x_a−x_b|_c add mM+binom(m,2); preserve repeated equal tokens and distinct selected centres. Applying each single-birth increment against the same pre-tick census would omit cross terms. This multiset identity is not a map of labelled newborn edges: centre's individual differences also change. Token sum shifts −Σx_a mod N; not physical momentum conservation or a gauge artifact. Monotone multiset inclusion is not fixed normalized distribution, and first-birth gcd law remains prior SESSION A-TDRG-09, not a new owner theorem.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-07",
+        "A-TDRG-09",
+        "A-TDRG-22"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and exact located source/code/output; historical owner execution attributed only, EV-NOT-RERUN this turn. Static arithmetic checks separately recorded.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 857,
+        "decl_text": "`[ALG]` [RID: TDRG-ALG-BIRTH-SPECTRUM-INJECTION] **Birth update of the advance spectrum.** Let $C_t$ be the token multiset before the tick and $D(C)$ the multiset of $|y-y'|_c$ over unordered pairs of $C$. With births at centre snapshot tokens $x_1,\\dots,x_m$: $C_{t+1}=C_t\\uplus\\{-x_1,\\dots,-x_m\\}$ and $$D(C_{t+1})=D(C_t)\\uplus\\{|x_a+y|_c: 1\\le a\\le m,\\ y\\in C_t\\}\\uplus\\{|x_a-x_b|_c: a<b\\},$$ which adds $mM_t+\\binom m2$ entries; the token sum changes by $-\\sum_a x_a \\pmod N$. *Proof:* census law (ii) and $|{-x_a}-y|_c=|x_a+y|_c$. ∎ This is an identity of unlabelled multisets, not a list of edges at the newborn: the centre's own differences change ($|x-y|_c\\to|x+y|_c$) and the identity holds only after the centre's and the newborn's contributions are combined. Applying the one-birth form $m$ times against the pre-tick multiset would miss the newborn–newborn pairs.",
+        "statement_ranges": [
+          [
+            849,
+            857
+          ],
+          [
+            428,
+            429
+          ],
+          [
+            455,
+            456
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              849,
+              857
+            ],
+            "text": "> **[SG-12 applies.]** These are statements about tokens and the unlabelled advance spectrum under the event rules of §6.3. They describe the token and spectrum updates exactly; none closes TDR-6 or OPEN-SPECCONS-STAR, and none is a growth mechanism or a bridge (SG-10). Sources: proposed by the AZ co-owner, `records/az/AZ_TOKEN_RESONANCE_PREREGISTRATION.md` §2 (SHA-256 `198d2f4a…fb829`; Propositions 1–3, Corollaries 1.1–1.2), offered as `pipes/TDRG/20261112-AZ-token-alphabet-law-offer.md`; verified by the TDR-G owner sessions (`records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md`, §3 and §7) and registered here as TDR-G results, credited to AZ. AZ's registered Stage 1 campaign and its numbers are not part of them.\n\n`[ALG]` [RID: TDRG-ALG-EVENT-INVENTORY] `[scope: the six policies of §6.3, either orientation rule]` **Token-changing events (E).** In one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under `trap` and the `bound_*` policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token $x$: centre $x\\mapsto-x$, newborn $x$. Snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick (several single-star components, or `all_centers`) are distinct nodes read from the snapshot. *Proof:* the DEFs of §6.3 under CONV-TICK. ∎ `[ENG]` conformance: the pinned engines write tokens in exactly three places — `apply_single_edge_swap`, `apply_path_cycle`, `blow_up_star_with_snapshot` — and the node cap ends a run before a step instead of suppressing a birth inside one (`EV-CODE`, `records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §3.1).\n\n`[ALG]` [RID: TDRG-ALG-NARROW-BAND-CLASSES] **Under the narrow band every component with an edge has a class.** If $k<N/6$, a node of defect degree $\\ge3$ is a valid centre (two adjacent neighbours would close a fully defective $K_3$, excluded by TDRG-THM-NARROW-BAND-EXCLUSION); a connected graph of maximum degree $\\le2$ is a path or a cycle, and $C_3$ is excluded. ∎ So the engine's residual classes (`triangle_forbidden_or_wideband`, `ambiguous_*`) are empty under the narrow band, and the precedence of CONV-TICK step 4 is a complete classification.\n\n`[ALG]` [RID: TDRG-ALG-TOKEN-CENSUS-LAW] **Signed token alphabet and census law.** Let $A_0$ be the set of initial tokens, $S_0=A_0\\cup(-A_0)$, and $c_t(y)$ the number of nodes with token $y$ at tick $t$. Under TDRG-ALG-EVENT-INVENTORY: (i) $\\delta_i(t)\\in S_0$ for every node and tick, so at most $|S_0|\\le2|A_0|$ distinct tokens ever occur; (ii) a tick whose births have centre snapshot tokens $x_1,\\dots,x_m$ changes the census by $c_{t+1}(y)-c_t(y)=\\#\\{a: y\\equiv-x_a\\}$, so $c_t$ is coordinatewise non-decreasing and $\\sum_y c_t(y)=M_t$; (iii) the set of signed classes present, $\\mathcal I(X_t)=\\{[\\delta_i]_\\pm\\}$ with $[x]_\\pm=\\{x,-x\\}$, is invariant at every tick, births included: $\\mathcal I(X_t)=\\{[a]_\\pm: a\\in A_0\\}$. *Proof.* (a) and (b) leave the multiset of tokens unchanged; in (c) the centre's $x$ becomes $-x$ and the newborn adds $x$, a net gain of one $-x$; distinct centres compose; (i) follows by induction because $S_0=-S_0$. (iii): by (ii) no token count decreases, so no class disappears, and a birth adds only $-x$, whose class $[x]_\\pm$ is already present at the centre. ∎ The object is the global multiset, not node identity: the centre's own token is not conserved. Item (iii) was pointed out by the ChatGPT co-owner change-focused review (PR #250).\n\n`[ALG]` [RID: TDRG-ALG-BIRTH-SPECTRUM-INJECTION] **Birth update of the advance spectrum.** Let $C_t$ be the token multiset before the tick and $D(C)$ the multiset of $|y-y'|_c$ over unordered pairs of $C$. With births at centre snapshot tokens $x_1,\\dots,x_m$: $C_{t+1}=C_t\\uplus\\{-x_1,\\dots,-x_m\\}$ and $$D(C_{t+1})=D(C_t)\\uplus\\{|x_a+y|_c: 1\\le a\\le m,\\ y\\in C_t\\}\\uplus\\{|x_a-x_b|_c: a<b\\},$$ which adds $mM_t+\\binom m2$ entries; the token sum changes by $-\\sum_a x_a \\pmod N$. *Proof:* census law (ii) and $|{-x_a}-y|_c=|x_a+y|_c$. ∎ This is an identity of unlabelled multisets, not a list of edges at the newborn: the centre's own differences change ($|x-y|_c\\to|x+y|_c$) and the identity holds only after the centre's and the newborn's contributions are combined. Applying the one-birth form $m$ times against the pre-tick multiset would miss the newborn–newborn pairs."
+          },
+          {
+            "range": [
+              428,
+              429
+            ],
+            "text": "**[SG-3]** Total additive momentum $P = \\sum \\delta_i$ is not adopted as a physical observable. $P$ is not conserved across star births — a birth at centre token $x$ changes it by $-x \\pmod N$ (TDRG-ALG-BIRTH-SPECTRUM-INJECTION) — and it is invariant under the declared phase gauge (SG-2) and under relabelling (SG-14), so it is not a gauge quantity; the earlier labels \"gauge-like\" and \"gauge artifact\" gave a wrong reason.  \nViolation: Using $P$-conservation as a constraint on interaction rules; calling $P$ a gauge quantity."
+          },
+          {
+            "range": [
+              455,
+              456
+            ],
+            "text": "**[SG-12]** **Spectrum-conservation star firewall.** LEM-SPECCONS is certified for three-node, no-birth dynamics under canonical swap and $P_3$ events. Its $n$-node birth-free form is TDRG-ALG-SPECCONS-N; across a birth the update is exact but needs the centre token and the census (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED). Spectrum conservation across births, or a spectrum-level invariant of the full dynamics, is `[OPEN]` and must not be assumed.  \nViolation: Extrapolating advance-spectrum conservation across birth events without a separate certificate."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1302,
+        "id": "TDRG-ALG-BIRTH-SPECTRUM-INJECTION",
+        "old_text": "TDRG-ALG-BIRTH-SPECTRUM-INJECTION ALG | C_t = token multiset before the tick, D(C) = multiset of |y−y′|_c over unordered pairs; births at centre snapshot tokens x₁..x_m: C_{t+1}=C_t⊎{−x₁..−x_m}, D(C_{t+1})=D(C_t)⊎{|x_a+y|_c: 1≤a≤m, y∈C_t}⊎{|x_a−x_b|_c: a<b} (mM_t+C(m,2) new entries); the token sum changes by −Σ_a x_a (mod N) | an identity of unlabelled multisets, not a list of edges at the newborn; the one-birth form applied m times against the pre-tick multiset misses the newborn–newborn pairs | proposed by AZ, owned by TDR-G | <TDRG-ALG-TOKEN-CENSUS-LAW @TDRG§6.13",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1298,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1302,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1371,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1298,
+          "text": "TDRG-ALG-LEM-SPECCONS ALG (alias LEM-SPECCONS; NUM 3000 ICs × 500 steps, 0 violations) | sc: 3 nodes, no star | free advance fixes δ; swap = signed transposition of (d_AB,d_BC,d_CA) (Σ≡0); P₃ shift = cyclic permutation; ties = identity ⇒ multiset {|d_AB|_c,|d_BC|_c,|d_CA|_c} exactly conserved; therefore, in particular, the gcd-spacing multiset is conserved (converse fails: N=24, |d|_c=1 and 5 share gcd 1); the extended balanced tie of TDRG-DEF-ORIENT is identity too, so the lemma is unchanged by the ruling | n-node birth-free form proved (TDRG-ALG-SPECCONS-N); across a birth the update is exact but not determined by the spectrum (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED); a spectrum-level invariant of the full dynamics OPEN (SG-12) | >OFN IMP-O08-16, AZ-B, NUMGEN DISC @TDRG",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1371,
+          "text": "invariants: TDR-6 TDRG-OPEN-BIRTH-INVARIANT ACTIVE — PARTIAL (a purely relational invariant preserved or predictably changed across star blow-up): total P FAIL as a birth invariant (ΔP≡−x at a birth with centre token x; P is invariant under the declared gauge, so not a gauge artifact; SG-3); Σδ² FAIL (+δ_A²); new-triangle holonomy structural (dynamical status OPEN); token census and pairwise-difference multiset resolved as a predictable-change law (TDRG-ALG-TOKEN-CENSUS-LAW, TDRG-ALG-BIRTH-SPECTRUM-INJECTION): the spectrum is not preserved at births and no update law computable from D_t alone exists (TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED); signed-class set I(X_t) exactly invariant (TDRG-ALG-TOKEN-CENSUS-LAW (iii)), its purely relational status undecided, so TDR-6 is not closed by it · TDRG-OPEN-SPECCONS-STAR ACTIVE: a spectrum-level quantity preserved across births, or updated by a law closed on the spectrum, and which centre tokens fire (a dynamical question); cited by OFN OPEN-OFN-SECTOR (SPECCONS-STAR only)",
+          "role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ALG-SPECCONS-N",
+      "home": 1303,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_ANY_NODE_COUNT_BIRTH_FREE_TICK",
+      "scope": "`[ALG]` [RID: TDRG-ALG-SPECCONS-N] **$n$-node birth-free conservation.** On any tick without a star event, for any number of nodes, the token multiset and hence $\\{|d_{ij}|_c\\}_{i<j}$ are exactly conserved. *Proof:* only events (a) and (b) occur. ∎ This proves the $n$-node generalization that LEM-SPECCONS recorded as conjectured (§6.12); for three nodes it is LEM-SPECCONS.",
+      "repair": "On any tick without a firing star event the event inventory contains only permutations/identity, so token multiset and pair-spacing multiset conserved for arbitrary node count. A classified but inert multistar does not invalidate this condition. Whole birth-free interval follows tickwise; birth injection elsewhere does not preserve the same multiset cardinality. Three-node LEM-SPECCONS remains its own scoped registered result and old sampled evidence remains distinct. No inference of full-dynamics invariance, no physical continuous bridge.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-07",
+        "A-TDRG-09",
+        "A-TDRG-22"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and exact located source/code/output; historical owner execution attributed only, EV-NOT-RERUN this turn. Static arithmetic checks separately recorded.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 859,
+        "decl_text": "`[ALG]` [RID: TDRG-ALG-SPECCONS-N] **$n$-node birth-free conservation.** On any tick without a star event, for any number of nodes, the token multiset and hence $\\{|d_{ij}|_c\\}_{i<j}$ are exactly conserved. *Proof:* only events (a) and (b) occur. ∎ This proves the $n$-node generalization that LEM-SPECCONS recorded as conjectured (§6.12); for three nodes it is LEM-SPECCONS.",
+        "statement_ranges": [
+          [
+            849,
+            851
+          ],
+          [
+            859,
+            859
+          ],
+          [
+            455,
+            456
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              849,
+              851
+            ],
+            "text": "> **[SG-12 applies.]** These are statements about tokens and the unlabelled advance spectrum under the event rules of §6.3. They describe the token and spectrum updates exactly; none closes TDR-6 or OPEN-SPECCONS-STAR, and none is a growth mechanism or a bridge (SG-10). Sources: proposed by the AZ co-owner, `records/az/AZ_TOKEN_RESONANCE_PREREGISTRATION.md` §2 (SHA-256 `198d2f4a…fb829`; Propositions 1–3, Corollaries 1.1–1.2), offered as `pipes/TDRG/20261112-AZ-token-alphabet-law-offer.md`; verified by the TDR-G owner sessions (`records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md`, §3 and §7) and registered here as TDR-G results, credited to AZ. AZ's registered Stage 1 campaign and its numbers are not part of them.\n\n`[ALG]` [RID: TDRG-ALG-EVENT-INVENTORY] `[scope: the six policies of §6.3, either orientation rule]` **Token-changing events (E).** In one tick the tokens change only by (a) a permutation of the tokens of one component (antipodal swap; path successor shift), (b) identity (isolated nodes, balanced path ties, cycle bound states, multistars under `trap` and the `bound_*` policies, every non-centre node of a star component), or (c) the star map at a valid centre with snapshot token $x$: centre $x\\mapsto-x$, newborn $x$. Snapshot components are disjoint, so no node is written by two events in one tick, and the several centres of one tick (several single-star components, or `all_centers`) are distinct nodes read from the snapshot. *Proof:* the DEFs of §6.3 under CONV-TICK. ∎ `[ENG]` conformance: the pinned engines write tokens in exactly three places — `apply_single_edge_swap`, `apply_path_cycle`, `blow_up_star_with_snapshot` — and the node cap ends a run before a step instead of suppressing a birth inside one (`EV-CODE`, `records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §3.1)."
+          },
+          {
+            "range": [
+              859,
+              859
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-SPECCONS-N] **$n$-node birth-free conservation.** On any tick without a star event, for any number of nodes, the token multiset and hence $\\{|d_{ij}|_c\\}_{i<j}$ are exactly conserved. *Proof:* only events (a) and (b) occur. ∎ This proves the $n$-node generalization that LEM-SPECCONS recorded as conjectured (§6.12); for three nodes it is LEM-SPECCONS."
+          },
+          {
+            "range": [
+              455,
+              456
+            ],
+            "text": "**[SG-12]** **Spectrum-conservation star firewall.** LEM-SPECCONS is certified for three-node, no-birth dynamics under canonical swap and $P_3$ events. Its $n$-node birth-free form is TDRG-ALG-SPECCONS-N; across a birth the update is exact but needs the centre token and the census (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED). Spectrum conservation across births, or a spectrum-level invariant of the full dynamics, is `[OPEN]` and must not be assumed.  \nViolation: Extrapolating advance-spectrum conservation across birth events without a separate certificate."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1303,
+        "id": "TDRG-ALG-SPECCONS-N",
+        "old_text": "TDRG-ALG-SPECCONS-N ALG | on any tick without a star event, for any number of nodes, the token multiset and hence {|d_ij|_c}_{i<j} are exactly conserved | ¬ across births | proves the n-node generalization of TDRG-ALG-LEM-SPECCONS (three nodes: that lemma) | proposed by AZ, owned by TDR-G | <TDRG-ALG-EVENT-INVENTORY @TDRG§6.13",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1298,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1303,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1382,
+          "D5.L4",
+          "CONSTRAINT_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1298,
+          "text": "TDRG-ALG-LEM-SPECCONS ALG (alias LEM-SPECCONS; NUM 3000 ICs × 500 steps, 0 violations) | sc: 3 nodes, no star | free advance fixes δ; swap = signed transposition of (d_AB,d_BC,d_CA) (Σ≡0); P₃ shift = cyclic permutation; ties = identity ⇒ multiset {|d_AB|_c,|d_BC|_c,|d_CA|_c} exactly conserved; therefore, in particular, the gcd-spacing multiset is conserved (converse fails: N=24, |d|_c=1 and 5 share gcd 1); the extended balanced tie of TDRG-DEF-ORIENT is identity too, so the lemma is unchanged by the ruling | n-node birth-free form proved (TDRG-ALG-SPECCONS-N); across a birth the update is exact but not determined by the spectrum (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED); a spectrum-level invariant of the full dynamics OPEN (SG-12) | >OFN IMP-O08-16, AZ-B, NUMGEN DISC @TDRG",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1382,
+          "text": "TDRG SG-14 relabelling covariance: on bound_symmetric (and on other branches only once separately established) the step commutes with Sym(V)×ℤ_N^phase, equality modulo relabelling of newborn nodes; ties declared on invariant data only; the common token shift and the mirror are outside the group; largest_center's ID tie-break is a recorded exception · SG-1 no continuous space/time · SG-2 absolute phase gauge · SG-3 total P not adopted as a physical observable: not conserved across star births (ΔP≡−x), invariant under the declared phase gauge and under relabelling, so not a gauge quantity; P-conservation is not a constraint on interaction rules · SG-4 N even · SG-5 k<N/6 canonical · SG-6 finite-horizon claims only · SG-7 policy is physically real (distinct universes) · SG-8 bound_symmetric canonical by convention, not derivation · SG-9 pre-v13 CLI runs invalid for N-scaling · SG-10 cross-branch firewall both directions (sine coupling, continuous coordinates, P_floor, fixed K₃/K₄ motifs FAIL as primitives) ≡ SG-PROG-1 · SG-11 pairwise bound-state scope (two-node only) · SG-12 spectrum conservation is certified for three-node, no-birth dynamics (n-node birth-free form: TDRG-ALG-SPECCONS-N); across a birth the update is exact but needs the centre token and the census; conservation across births, or a spectrum-level invariant of the full dynamics, is OPEN and must not be assumed · SG-13 spectral gate ≠ ban on band entry",
+          "role": "CONSTRAINT_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED",
+      "home": 1304,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_FIXED_GEOMETRY_NONCLOSURE_AND_PARTIAL_STATUS",
+      "scope": "`[ALG]` [RID: TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED] **The spectrum alone does not determine its birth update.** At $N=24$, $C=(1,3,4,5)$ and $C'=(2,4,5,6)$ have $D(C)=D(C')=\\{1,1,2,2,3,4\\}$; a birth at the centre with token $1$, respectively $2$, adds $\\{2,4,5,6\\}$, respectively $\\{4,6,7,8\\}$. Both are realised on the pinned engine with one geometry ($k=1$, post-advance $\\theta=(0,11,12,13)$, a $K_{1,3}$ at centre 0; fixture F2 of TDRG-NUM-TOKEN-LAW-CHECK). So $D_{t+1}$ is not a function of $D_t$: the update needs the centre token(s) and the census. $C'=C+1$ is a common token shift: $D$ is shift-invariant and the star map is not (imported Finding A, §7). Counterexample from the ChatGPT co-owner review (`records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §7.2).",
+      "repair": "Retain N=24,k=1, common post-advance geometry (0,11,12,13), centre 0, C=(1,3,4,5), C'=C+1=(2,4,5,6), identical D={1,1,2,2,3,4}, increments {2,4,5,6} versus {4,6,7,8}. Explicit counterexample to D_next being a function of D alone, not to the full token-census injection identity or existence of a coarser invariant. Same phase snapshot is achieved using separate pre-advance phases; common token shift is not full-dynamics gauge. Owner fixture F2 recorded true, original script/output inspected not rerun. OFN source pin v0.12 and statement acceptance distinct from XFER-O08-01 custody. TDR-6 PARTIAL / OPEN-SPECCONS-STAR active; A-TDRG-09 signed alphabet/gcd proposal remains SESSION.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-09",
+        "A-TDRG-22",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and exact located source/code/output; historical owner execution attributed only, EV-NOT-RERUN this turn. Static arithmetic checks separately recorded.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 861,
+        "decl_text": "`[ALG]` [RID: TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED] **The spectrum alone does not determine its birth update.** At $N=24$, $C=(1,3,4,5)$ and $C'=(2,4,5,6)$ have $D(C)=D(C')=\\{1,1,2,2,3,4\\}$; a birth at the centre with token $1$, respectively $2$, adds $\\{2,4,5,6\\}$, respectively $\\{4,6,7,8\\}$. Both are realised on the pinned engine with one geometry ($k=1$, post-advance $\\theta=(0,11,12,13)$, a $K_{1,3}$ at centre 0; fixture F2 of TDRG-NUM-TOKEN-LAW-CHECK). So $D_{t+1}$ is not a function of $D_t$: the update needs the centre token(s) and the census. $C'=C+1$ is a common token shift: $D$ is shift-invariant and the star map is not (imported Finding A, §7). Counterexample from the ChatGPT co-owner review (`records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §7.2).",
+        "statement_ranges": [
+          [
+            849,
+            849
+          ],
+          [
+            857,
+            861
+          ],
+          [
+            455,
+            456
+          ],
+          [
+            875,
+            875
+          ],
+          [
+            865,
+            865
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              849,
+              849
+            ],
+            "text": "> **[SG-12 applies.]** These are statements about tokens and the unlabelled advance spectrum under the event rules of §6.3. They describe the token and spectrum updates exactly; none closes TDR-6 or OPEN-SPECCONS-STAR, and none is a growth mechanism or a bridge (SG-10). Sources: proposed by the AZ co-owner, `records/az/AZ_TOKEN_RESONANCE_PREREGISTRATION.md` §2 (SHA-256 `198d2f4a…fb829`; Propositions 1–3, Corollaries 1.1–1.2), offered as `pipes/TDRG/20261112-AZ-token-alphabet-law-offer.md`; verified by the TDR-G owner sessions (`records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md`, §3 and §7) and registered here as TDR-G results, credited to AZ. AZ's registered Stage 1 campaign and its numbers are not part of them."
+          },
+          {
+            "range": [
+              857,
+              861
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-BIRTH-SPECTRUM-INJECTION] **Birth update of the advance spectrum.** Let $C_t$ be the token multiset before the tick and $D(C)$ the multiset of $|y-y'|_c$ over unordered pairs of $C$. With births at centre snapshot tokens $x_1,\\dots,x_m$: $C_{t+1}=C_t\\uplus\\{-x_1,\\dots,-x_m\\}$ and $$D(C_{t+1})=D(C_t)\\uplus\\{|x_a+y|_c: 1\\le a\\le m,\\ y\\in C_t\\}\\uplus\\{|x_a-x_b|_c: a<b\\},$$ which adds $mM_t+\\binom m2$ entries; the token sum changes by $-\\sum_a x_a \\pmod N$. *Proof:* census law (ii) and $|{-x_a}-y|_c=|x_a+y|_c$. ∎ This is an identity of unlabelled multisets, not a list of edges at the newborn: the centre's own differences change ($|x-y|_c\\to|x+y|_c$) and the identity holds only after the centre's and the newborn's contributions are combined. Applying the one-birth form $m$ times against the pre-tick multiset would miss the newborn–newborn pairs.\n\n`[ALG]` [RID: TDRG-ALG-SPECCONS-N] **$n$-node birth-free conservation.** On any tick without a star event, for any number of nodes, the token multiset and hence $\\{|d_{ij}|_c\\}_{i<j}$ are exactly conserved. *Proof:* only events (a) and (b) occur. ∎ This proves the $n$-node generalization that LEM-SPECCONS recorded as conjectured (§6.12); for three nodes it is LEM-SPECCONS.\n\n`[ALG]` [RID: TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED] **The spectrum alone does not determine its birth update.** At $N=24$, $C=(1,3,4,5)$ and $C'=(2,4,5,6)$ have $D(C)=D(C')=\\{1,1,2,2,3,4\\}$; a birth at the centre with token $1$, respectively $2$, adds $\\{2,4,5,6\\}$, respectively $\\{4,6,7,8\\}$. Both are realised on the pinned engine with one geometry ($k=1$, post-advance $\\theta=(0,11,12,13)$, a $K_{1,3}$ at centre 0; fixture F2 of TDRG-NUM-TOKEN-LAW-CHECK). So $D_{t+1}$ is not a function of $D_t$: the update needs the centre token(s) and the census. $C'=C+1$ is a common token shift: $D$ is shift-invariant and the star map is not (imported Finding A, §7). Counterexample from the ChatGPT co-owner review (`records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §7.2)."
+          },
+          {
+            "range": [
+              455,
+              456
+            ],
+            "text": "**[SG-12]** **Spectrum-conservation star firewall.** LEM-SPECCONS is certified for three-node, no-birth dynamics under canonical swap and $P_3$ events. Its $n$-node birth-free form is TDRG-ALG-SPECCONS-N; across a birth the update is exact but needs the centre token and the census (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED). Spectrum conservation across births, or a spectrum-level invariant of the full dynamics, is `[OPEN]` and must not be assumed.  \nViolation: Extrapolating advance-spectrum conservation across birth events without a separate certificate."
+          },
+          {
+            "range": [
+              875,
+              875
+            ],
+            "text": "- `[ALG]` [import: RTG_ONTOLOGICAL_FOUNDATIONS_v0.12 §4.1 | RTG-OFN-ALG-STAR-TOKEN-SHIFT] **Common token shift and the star rule.** Under $B_c:\\delta_i\\mapsto\\delta_i+c$, antipodal swaps, path successor shifts and ties commute with $B_c$ (they permute tokens); star blow-up (TDRG-DEF-STAR) commutes with $B_c$ iff $2c\\equiv0 \\pmod N$, because the centre goes to $-\\delta_A-c$ instead of $-\\delta_A+c$. State: **statement accepted** (owner dispositions, 27 Oct 2026; checked as one-line algebra on TDRG-DEF-STAR and against the engine function `blow_up_star_with_snapshot`, `EV-CODE`). Use: SG-14 (the token shift lies outside $G_{\\rm cov}$). Custody transfer XFER-O08-01: **open**, a separate decision of both owners (the RID stays OFN's). OFN REQ-O09-05 is answered by TDRG-DEF-ORIENT (endpoint policy) and this entry. *(Also cited by TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED.)*"
+          },
+          {
+            "range": [
+              865,
+              865
+            ],
+            "text": "`[NUM]` [RID: TDRG-NUM-TOKEN-LAW-CHECK] `[scope: pinned v18 engine with TDRG-DEF-ORIENT; six policies × (N,k) ∈ {(24,1),(30,2),(60,4),(120,8)} × 30 random four-node starts, up to 400 ticks or 70 nodes]` **Owner check of the token laws on the engine.** 223,651 ticks (21,838 with births; 33,121 births): census law and alphabet on every tick, birth injection on every birth tick ($M_{\\rm post}$ up to 136), birth-free conservation on all 201,813 birth-free ticks, and the phase law on 765,224 parent–child advances with the parent taken from the engine's own birth call — 0 violations. Single-star events in the same sample: 17,466, of which pure $K_{1,3}$ 4,648, pure $K_{1,m}$ with $m\\ge4$ 9,045, and not pure 3,773 (trees 1,944; containing a cycle 1,829); the shares in the canonical scans are not measured. Fixtures: F1 (a five-node tailed tree blown up as a single star) and F2 (above). Evidence: `evidence/tdrg/inbox_20261112/owner_token_law_check_v2.py` (`491cee3b…`), output `owner_token_law_check_v2_output.json` (`acbc55db…`). AZ's own machine checks (exhaustive at $N=6,k=0$ and $N=8,k=1$, 16 ticks) are `EV-SRC-REPORTED`. A finite check, not a proof."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1304,
+        "id": "TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED",
+        "old_text": "TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED ALG | N=24: C=(1,3,4,5) and C′=(2,4,5,6) have D(C)=D(C′)={1,1,2,2,3,4}; a birth at the centre with token 1, respectively 2, adds {2,4,5,6}, respectively {4,6,7,8}; both realised on the pinned engine with one geometry (k=1, post-advance θ=(0,11,12,13), a K_{1,3} at centre 0) ⇒ D_{t+1} is not a function of D_t: the update needs the centre token(s) and the census | C′=C+1 is a common token shift: D is shift-invariant, the star map is not (<RTG-OFN-ALG-STAR-TOKEN-SHIFT) @TDRG§6.13",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1298,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1304,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1371,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1298,
+          "text": "TDRG-ALG-LEM-SPECCONS ALG (alias LEM-SPECCONS; NUM 3000 ICs × 500 steps, 0 violations) | sc: 3 nodes, no star | free advance fixes δ; swap = signed transposition of (d_AB,d_BC,d_CA) (Σ≡0); P₃ shift = cyclic permutation; ties = identity ⇒ multiset {|d_AB|_c,|d_BC|_c,|d_CA|_c} exactly conserved; therefore, in particular, the gcd-spacing multiset is conserved (converse fails: N=24, |d|_c=1 and 5 share gcd 1); the extended balanced tie of TDRG-DEF-ORIENT is identity too, so the lemma is unchanged by the ruling | n-node birth-free form proved (TDRG-ALG-SPECCONS-N); across a birth the update is exact but not determined by the spectrum (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED); a spectrum-level invariant of the full dynamics OPEN (SG-12) | >OFN IMP-O08-16, AZ-B, NUMGEN DISC @TDRG",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1371,
+          "text": "invariants: TDR-6 TDRG-OPEN-BIRTH-INVARIANT ACTIVE — PARTIAL (a purely relational invariant preserved or predictably changed across star blow-up): total P FAIL as a birth invariant (ΔP≡−x at a birth with centre token x; P is invariant under the declared gauge, so not a gauge artifact; SG-3); Σδ² FAIL (+δ_A²); new-triangle holonomy structural (dynamical status OPEN); token census and pairwise-difference multiset resolved as a predictable-change law (TDRG-ALG-TOKEN-CENSUS-LAW, TDRG-ALG-BIRTH-SPECTRUM-INJECTION): the spectrum is not preserved at births and no update law computable from D_t alone exists (TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED); signed-class set I(X_t) exactly invariant (TDRG-ALG-TOKEN-CENSUS-LAW (iii)), its purely relational status undecided, so TDR-6 is not closed by it · TDRG-OPEN-SPECCONS-STAR ACTIVE: a spectrum-level quantity preserved across births, or updated by a law closed on the spectrum, and which centre tokens fire (a dynamical question); cited by OFN OPEN-OFN-SECTOR (SPECCONS-STAR only)",
+          "role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ALG-PARENT-CHILD-PHASE",
+      "home": 1305,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "REFER_ORDER_NOTATION_AND_PRESERVE_PERSISTENCE_CONDITION",
+      "scope": "`[ALG]` [RID: TDRG-ALG-PARENT-CHILD-PHASE] `[scope: two-body kinematics under a token-persistence hypothesis]` **Free parent–child phase law and order classification.** If a star event at tick $t_0$ has centre $A$ with snapshot token $x$ and newborn $E$, and the next $j$ advances use $\\delta_A=-x$ and $\\delta_E=x$, then after the advance of tick $t_0+j$, $\\theta_E-\\theta_A\\equiv N/2+2jx \\pmod N$. *Proof:* the separation is $N/2$ at birth (TDRG-DEF-STAR) and each advance adds $2x$. ∎ Along the free orbit — the hypothesis holding for every $j\\ge0$ — the separation stays in $\\{N/2,0\\}$ for all $j$ iff $4x\\equiv0 \\pmod N$; already $j=1$ forces $2x\\in\\{0,N/2\\}$, so the same holds on any window with at least one advance, while a window with no advance imposes no condition. Equivalently $\\operatorname{ord}(2x)\\le2$: $\\operatorname{ord}(2x)=1$ iff $x\\in\\{0,N/2\\}$, and $\\operatorname{ord}(2x)=2$ iff $4\\mid N$ and $x\\in\\{N/4,3N/4\\}$; for $N\\equiv2 \\pmod 4$ no token has order 2. This is a kinematic identity, not a bond-persistence or growth mechanism: in a many-node universe further events usually break the hypothesis, and it has no bearing on TDRG-OPEN-LOCKING-FAIL or TDR-26.",
+      "repair": "Conditional kinematics only: for j advances using parent −x and child x, separation N/2+2jx. For any window including j=1, all separations stay in {N/2,0} iff 4x≡0; a zero-advance window imposes no condition. The relevant order is ord(2x), equal 1 for x∈{0,N/2}, equal 2 only when 4|N and x∈{N/4,3N/4}. Frozen source and Atlas say 'for N≡2 mod4 no token has order 2'; qualify explicitly as no token with ord(2x)=2, since x=N/2 itself has ord(x)=2 for every even N≥2. Existing A-TDRG-11 owner referral, not owner edit or new result. Opposite-token persistence may fail after further events; not a bond-persistence law, TDR-26 mechanism or AZ intervention-effect proof.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-11",
+        "A-TDRG-22"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and exact located source/code/output; historical owner execution attributed only, EV-NOT-RERUN this turn. Static arithmetic checks separately recorded.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 863,
+        "decl_text": "`[ALG]` [RID: TDRG-ALG-PARENT-CHILD-PHASE] `[scope: two-body kinematics under a token-persistence hypothesis]` **Free parent–child phase law and order classification.** If a star event at tick $t_0$ has centre $A$ with snapshot token $x$ and newborn $E$, and the next $j$ advances use $\\delta_A=-x$ and $\\delta_E=x$, then after the advance of tick $t_0+j$, $\\theta_E-\\theta_A\\equiv N/2+2jx \\pmod N$. *Proof:* the separation is $N/2$ at birth (TDRG-DEF-STAR) and each advance adds $2x$. ∎ Along the free orbit — the hypothesis holding for every $j\\ge0$ — the separation stays in $\\{N/2,0\\}$ for all $j$ iff $4x\\equiv0 \\pmod N$; already $j=1$ forces $2x\\in\\{0,N/2\\}$, so the same holds on any window with at least one advance, while a window with no advance imposes no condition. Equivalently $\\operatorname{ord}(2x)\\le2$: $\\operatorname{ord}(2x)=1$ iff $x\\in\\{0,N/2\\}$, and $\\operatorname{ord}(2x)=2$ iff $4\\mid N$ and $x\\in\\{N/4,3N/4\\}$; for $N\\equiv2 \\pmod 4$ no token has order 2. This is a kinematic identity, not a bond-persistence or growth mechanism: in a many-node universe further events usually break the hypothesis, and it has no bearing on TDRG-OPEN-LOCKING-FAIL or TDR-26.",
+        "statement_ranges": [
+          [
+            849,
+            849
+          ],
+          [
+            575,
+            575
+          ],
+          [
+            863,
+            863
+          ],
+          [
+            865,
+            865
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              849,
+              849
+            ],
+            "text": "> **[SG-12 applies.]** These are statements about tokens and the unlabelled advance spectrum under the event rules of §6.3. They describe the token and spectrum updates exactly; none closes TDR-6 or OPEN-SPECCONS-STAR, and none is a growth mechanism or a bridge (SG-10). Sources: proposed by the AZ co-owner, `records/az/AZ_TOKEN_RESONANCE_PREREGISTRATION.md` §2 (SHA-256 `198d2f4a…fb829`; Propositions 1–3, Corollaries 1.1–1.2), offered as `pipes/TDRG/20261112-AZ-token-alphabet-law-offer.md`; verified by the TDR-G owner sessions (`records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md`, §3 and §7) and registered here as TDR-G results, credited to AZ. AZ's registered Stage 1 campaign and its numbers are not part of them."
+          },
+          {
+            "range": [
+              575,
+              575
+            ],
+            "text": "`[DEF]` [RID: TDRG-DEF-STAR] **Star blow-up**. A **valid centre** of a defect component is a node with at least three defect neighbours that are pairwise non-adjacent; under the narrow band every node of defect degree $\\ge3$ is one (TDRG-ALG-NARROW-BAND-CLASSES). A **single-star component** is a component with exactly one valid centre $A$: the pure stars $K_{1,m}$ ($m\\ge3$, $K_{1,3}$ the minimal case) and every other shape with one such node — trees with longer branches, and components containing a cycle. Blow-up: a new node $E$ is created at $\\theta_E = (\\theta_A + N/2) \\bmod N$ with $\\delta_E = \\delta_A$, and the centre inverts, $\\delta_A \\mapsto -\\delta_A \\bmod N$, both read from the CONV-TICK snapshot; every other node of the component is inert for that tick. **Superseded wording:** v2.12.14 and earlier stated the event on $K_{1,3}$ only. The pinned engines (`star_centers`, `classify_component`, `blow_up_star_with_snapshot`) and every TDR-G result — the microscopic birth law included, whose counter `clean_star_components` counts every single-star component — used the domain stated here. The correction widens the declared event domain of the model to the rule the dynamics always applied; no result changes (`EV-CODE`; in a mixed-policy owner sample 3,773 of 17,466 single-star events were not pure stars, TDRG-NUM-TOKEN-LAW-CHECK)."
+          },
+          {
+            "range": [
+              863,
+              863
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-PARENT-CHILD-PHASE] `[scope: two-body kinematics under a token-persistence hypothesis]` **Free parent–child phase law and order classification.** If a star event at tick $t_0$ has centre $A$ with snapshot token $x$ and newborn $E$, and the next $j$ advances use $\\delta_A=-x$ and $\\delta_E=x$, then after the advance of tick $t_0+j$, $\\theta_E-\\theta_A\\equiv N/2+2jx \\pmod N$. *Proof:* the separation is $N/2$ at birth (TDRG-DEF-STAR) and each advance adds $2x$. ∎ Along the free orbit — the hypothesis holding for every $j\\ge0$ — the separation stays in $\\{N/2,0\\}$ for all $j$ iff $4x\\equiv0 \\pmod N$; already $j=1$ forces $2x\\in\\{0,N/2\\}$, so the same holds on any window with at least one advance, while a window with no advance imposes no condition. Equivalently $\\operatorname{ord}(2x)\\le2$: $\\operatorname{ord}(2x)=1$ iff $x\\in\\{0,N/2\\}$, and $\\operatorname{ord}(2x)=2$ iff $4\\mid N$ and $x\\in\\{N/4,3N/4\\}$; for $N\\equiv2 \\pmod 4$ no token has order 2. This is a kinematic identity, not a bond-persistence or growth mechanism: in a many-node universe further events usually break the hypothesis, and it has no bearing on TDRG-OPEN-LOCKING-FAIL or TDR-26."
+          },
+          {
+            "range": [
+              865,
+              865
+            ],
+            "text": "`[NUM]` [RID: TDRG-NUM-TOKEN-LAW-CHECK] `[scope: pinned v18 engine with TDRG-DEF-ORIENT; six policies × (N,k) ∈ {(24,1),(30,2),(60,4),(120,8)} × 30 random four-node starts, up to 400 ticks or 70 nodes]` **Owner check of the token laws on the engine.** 223,651 ticks (21,838 with births; 33,121 births): census law and alphabet on every tick, birth injection on every birth tick ($M_{\\rm post}$ up to 136), birth-free conservation on all 201,813 birth-free ticks, and the phase law on 765,224 parent–child advances with the parent taken from the engine's own birth call — 0 violations. Single-star events in the same sample: 17,466, of which pure $K_{1,3}$ 4,648, pure $K_{1,m}$ with $m\\ge4$ 9,045, and not pure 3,773 (trees 1,944; containing a cycle 1,829); the shares in the canonical scans are not measured. Fixtures: F1 (a five-node tailed tree blown up as a single star) and F2 (above). Evidence: `evidence/tdrg/inbox_20261112/owner_token_law_check_v2.py` (`491cee3b…`), output `owner_token_law_check_v2_output.json` (`acbc55db…`). AZ's own machine checks (exhaustive at $N=6,k=0$ and $N=8,k=1$, 16 ticks) are `EV-SRC-REPORTED`. A finite check, not a proof."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1305,
+        "id": "TDRG-ALG-PARENT-CHILD-PHASE",
+        "old_text": "TDRG-ALG-PARENT-CHILD-PHASE ALG | sc: two-body kinematics under a token-persistence hypothesis | star event at tick t₀, centre A with snapshot token x, newborn E; if the next j advances use δ_A=−x and δ_E=x, then θ_E−θ_A≡N/2+2jx (mod N); along the free orbit the separation stays in {N/2,0} for all j iff 4x≡0 (mod N), equivalently ord(2x)≤2: ord 1 iff x∈{0,N/2}, ord 2 iff 4|N and x∈{N/4,3N/4}; for N≡2 (mod 4) no token has order 2 | ¬ bond-persistence or growth mechanism (in a many-node universe further events usually break the hypothesis); no bearing on TDRG-OPEN-LOCKING-FAIL / TDR-26 | proposed by AZ, owned by TDR-G | <TDRG-DEF-STAR | context for: AZ-NUM-TOKRES-S1, AZ-NUM-TOKRES-S2 (names the arithmetic condition of AZ's interventions; not shown to be the mechanism of its effect; AZ's numbers are not part of this result) @TDRG§6.13",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1305,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1362,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1363,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1364,
+          "D5.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1362,
+          "text": "AZ-NUM-TOKRES-S1 NUM·dx | sc: pinned TDR-G engine with TDRG-DEF-ORIENT; policy bound_symmetric; N∈{120,122}, k=8; four initial nodes; 800 ticks; node cap 300; endpoint M≥100; conv: orientation reference of TDR-G v2.12.14 (profile P1; TDRG-DEF-ORIENT unchanged at tdrg-v2.12.15) | registered paired intervention on the engine's own initial draw (one of the four initial tokens replaced; the same base draw under every arm; 1,500 base draws per contrast; exact McNemar tests): replacing the token by x with 4x≡0 (mod N) raises the probability that the run ends with M≥100 against a neighbour x±1 — risk difference with 97.5 % paired-proportion interval: PC1 (2x≡0, N=120) +0.2427 [+0.2166, +0.2681]; PC2 (2x≡N/2, N=120) +0.1613 [+0.1381, +0.1841] (PC1, PC2 confirmatory, Holm); PC3 (2x≡0, N=122) +0.2193 [+0.1944, +0.2436] (supportive only); PC4, an equivalence control at N=122 where 2x≡N/2 has no solution (values nearest N/4 against the native state): −0.0073 [−0.0158, +0.0011], equivalent within ±0.05 (supportive only); the registered controls read as required | what it is: the total causal effect of the token replacement on the registered endpoint, for the engine, profile, cells, horizon, cap and threshold of the scope | ¬ mechanism (the parent–child phase law names the arithmetic condition and does not explain the effect; its role in the tail is untested); ¬ other N, k/N, policies, horizons or thresholds; ¬ the TDR-26 birth-anchored discriminator, nothing about TDR-26 or any open module of TDR-G; ¬ relation to the 4|q rule, to DYAD cyclic-subgroup selection or to any DZT object (the shared numeral is not evidence; SG-AZ-3, SG-AZ-7); OPEN-P1 untouched; not a TDR-G result, not a bridge, no bridge-candidate promoted; does not by itself close AZ-OPEN-PROMO or change the maturity level | <TDRG-DEF-ORIENT (the engine and its orientation convention, as pinned in the scope: reference of TDR-G v2.12.14, unchanged at tdrg-v2.12.15; owned by TDR-G) | context (not a dependency): TDRG-ALG-PARENT-CHILD-PHASE (names the arithmetic condition 4x≡0 of the intervention; not shown to be the mechanism of the effect) | checked law (not a dependency): TDRG-ALG-TOKEN-CENSUS-LAW (its registration formulation is the object of the per-tick check of the registered run; no AZ number depends on it) | cert AZ-ART-TOKRES-S1 (in the repository; the registered analysis re-derived byte-identically from the stored records, EV-CODE, EV-RUN; the engine runs were made once and are not rerun; EV-INDEP for the aggregation only) @AZ§4.2.1",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1363,
+          "text": "AZ-NUM-TOKRES-S2 NUM·dx | sc: pinned TDR-G engine with TDRG-DEF-ORIENT; policy bound_symmetric; cells (N,k)∈{(240,16),(242,16),(480,32)}; four initial nodes; node cap 300; endpoint E_θ: M≥θ(N) at the horizon T(N), (T,θ)=(1460,106),(1460,84),(2670,114); endpoint E_100: M≥100 at tick 800; the 2x≡N/2 intervention only at N=240,480; conv: orientation reference of TDR-G v2.12.14 (profile P1; TDRG-DEF-ORIENT unchanged at tdrg-v2.12.15) | the registered paired intervention of AZ-NUM-TOKRES-S1, run in three further cells (1,500 base draws per cell; every arm on the same base draw): replacing one initial token by x with 2x≡0 (mod N) rather than by x±1 raises the probability of the endpoint in all three cells, and by x with 2x≡N/2 in the two cells where such values exist, on both endpoints; all ten contrasts of the single confirmatory family meet the registered support criterion for a risk difference above 0.05 (Holm-adjusted exact McNemar p<0.05 and the lower limit of the 99.5 % simultaneous Agresti–Min interval above 0.05) — E_θ: N=240 +0.2353 [+0.2035, +0.2666] (2x≡0), +0.1507 [+0.1233, +0.1776] (2x≡N/2); N=242 +0.2780 [+0.2435, +0.3118]; N=480 +0.2393 [+0.2065, +0.2715], +0.1580 [+0.1297, +0.1859]; E_100: N=240 +0.2060 [+0.1755, +0.2360], +0.1347 [+0.1083, +0.1606]; N=242 +0.2220 [+0.1913, +0.2521]; N=480 +0.2093 [+0.1787, +0.2394], +0.1427 [+0.1163, +0.1687]; the ten intervals are Bonferroni intervals with nominal 95 % joint coverage under the normal approximation, no exact finite-sample familywise coverage claimed; near-quarter control at N=242, separate from the family (one mixture arm over the four values nearest N/4, 3N/4): E_θ −0.0040 [−0.0144, +0.0064], E_100 −0.0020 [−0.0095, +0.0055], equivalent to the native state within ±0.05; the registered controls read as required | what it is: the total causal effect of the token replacement on each registered endpoint, for the engine, profile, policy, cells, horizons, cap and thresholds of the scope; a separate registration from AZ-NUM-TOKRES-S1, whose scope it does not widen; with it the contrast is observed at N=120,122,240,242,480 | ¬ mechanism (action through the parent–child phase law untested); ¬ dependence or independence of the effect on N, ¬ the endpoints as the same event at different N (θ(N) calibrated on non-resonant native pilot draws; equality of population rates not shown); ¬ other k/N, policies, profiles, horizons or thresholds; ¬ the TDR-26 birth-anchored discriminator, nothing about TDR-26 or any open module of TDR-G; ¬ relation to the 4|q rule, to DYAD cyclic-subgroup selection or to any DZT object (SG-AZ-3, SG-AZ-7); OPEN-P1 untouched; not a TDR-G result (TDR-G receives no separate item for it, PI 16 Nov 2026), not a bridge, no bridge-candidate promoted; does not by itself close AZ-OPEN-PROMO or change the maturity level | <TDRG-DEF-ORIENT (the engine and its orientation convention, as pinned in the scope; owned by TDR-G) | context (not a dependency): TDRG-ALG-PARENT-CHILD-PHASE (names the arithmetic condition of the intervention; not shown to be the mechanism of the effect) | checked law (not a dependency): TDRG-ALG-TOKEN-CENSUS-LAW (its registration formulation is the object of the per-tick check; no violation in the 26,300 campaign runs; no AZ number depends on it) | cert AZ-ART-TOKRES-S2 (in the repository: calibration pilot, registration with its package fixed by hash, authorisation, the 26,300 campaign records, report; the registered analysis re-derived byte-identically from the stored records, EV-CODE, EV-RUN; the engine runs were made once, on the PI's server, and are not rerun; EV-INDEP for the ten statistics from the published discordant counts only) @AZ§4.2.2",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1364,
+          "text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-NUM-TOKEN-LAW-CHECK",
+      "home": 1306,
+      "layer": "D5.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "NUM",
+      "action": "ADD_EXACT_DENOMINATORS_AND_V2_EVIDENCE_SCOPE",
+      "scope": "`[NUM]` [RID: TDRG-NUM-TOKEN-LAW-CHECK] `[scope: pinned v18 engine with TDRG-DEF-ORIENT; six policies × (N,k) ∈ {(24,1),(30,2),(60,4),(120,8)} × 30 random four-node starts, up to 400 ticks or 70 nodes]` **Owner check of the token laws on the engine.** 223,651 ticks (21,838 with births; 33,121 births): census law and alphabet on every tick, birth injection on every birth tick ($M_{\\rm post}$ up to 136), birth-free conservation on all 201,813 birth-free ticks, and the phase law on 765,224 parent–child advances with the parent taken from the engine's own birth call — 0 violations. Single-star events in the same sample: 17,466, of which pure $K_{1,3}$ 4,648, pure $K_{1,m}$ with $m\\ge4$ 9,045, and not pure 3,773 (trees 1,944; containing a cycle 1,829); the shares in the canonical scans are not measured. Fixtures: F1 (a five-node tailed tree blown up as a single star) and F2 (above). Evidence: `evidence/tdrg/inbox_20261112/owner_token_law_check_v2.py` (`491cee3b…`), output `owner_token_law_check_v2_output.json` (`acbc55db…`). AZ's own machine checks (exhaustive at $N=6,k=0$ and $N=8,k=1$, 16 ticks) are `EV-SRC-REPORTED`. A finite check, not a proof.",
+      "repair": "Restore explicit denominators: v18 with reference TDRG-DEF-ORIENT (distinct from unchanged v18 BIND3), six policies × four (N,k) cells ×30 four-node starts, 400 ticks or pre-step cap70, 223651 total ticks =21838 birth +201813 birth-free; 33121 births, max M_post136; 765224 provenance-exact parent-child advances and j=0 at births separately. Zero recorded violations. v2 corrects v1 skipped M_post>70 injection checks and candidate-parent matching. Script wraps engine birth call, tracks successive advances using prescribed tokens and stops on change; no all-time persistence inference. 17466 single-star components in mixed sample, 4648 pure K1,3 +9045 larger pure +1944 nonpure trees +1829 nonpure cyclic =17466; nonpure3773, campaign excludes fixtures. Multistar counts separate, not canonical-scan shares or per-tick birth count. F1/F2 recorded pass; code/output/manifest read, no fresh SHA256 authentication or engine execution. AZ external check reports separate; finite panel not proof or engine-wide certificate.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-07",
+        "A-TDRG-08",
+        "A-TDRG-11",
+        "A-TDRG-22",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen statements and exact located source/code/output; historical owner execution attributed only, EV-NOT-RERUN this turn. Static arithmetic checks separately recorded.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 865,
+        "decl_text": "`[NUM]` [RID: TDRG-NUM-TOKEN-LAW-CHECK] `[scope: pinned v18 engine with TDRG-DEF-ORIENT; six policies × (N,k) ∈ {(24,1),(30,2),(60,4),(120,8)} × 30 random four-node starts, up to 400 ticks or 70 nodes]` **Owner check of the token laws on the engine.** 223,651 ticks (21,838 with births; 33,121 births): census law and alphabet on every tick, birth injection on every birth tick ($M_{\\rm post}$ up to 136), birth-free conservation on all 201,813 birth-free ticks, and the phase law on 765,224 parent–child advances with the parent taken from the engine's own birth call — 0 violations. Single-star events in the same sample: 17,466, of which pure $K_{1,3}$ 4,648, pure $K_{1,m}$ with $m\\ge4$ 9,045, and not pure 3,773 (trees 1,944; containing a cycle 1,829); the shares in the canonical scans are not measured. Fixtures: F1 (a five-node tailed tree blown up as a single star) and F2 (above). Evidence: `evidence/tdrg/inbox_20261112/owner_token_law_check_v2.py` (`491cee3b…`), output `owner_token_law_check_v2_output.json` (`acbc55db…`). AZ's own machine checks (exhaustive at $N=6,k=0$ and $N=8,k=1$, 16 ticks) are `EV-SRC-REPORTED`. A finite check, not a proof.",
+        "statement_ranges": [
+          [
+            849,
+            849
+          ],
+          [
+            865,
+            865
+          ],
+          [
+            959,
+            959
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              849,
+              849
+            ],
+            "text": "> **[SG-12 applies.]** These are statements about tokens and the unlabelled advance spectrum under the event rules of §6.3. They describe the token and spectrum updates exactly; none closes TDR-6 or OPEN-SPECCONS-STAR, and none is a growth mechanism or a bridge (SG-10). Sources: proposed by the AZ co-owner, `records/az/AZ_TOKEN_RESONANCE_PREREGISTRATION.md` §2 (SHA-256 `198d2f4a…fb829`; Propositions 1–3, Corollaries 1.1–1.2), offered as `pipes/TDRG/20261112-AZ-token-alphabet-law-offer.md`; verified by the TDR-G owner sessions (`records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md`, §3 and §7) and registered here as TDR-G results, credited to AZ. AZ's registered Stage 1 campaign and its numbers are not part of them."
+          },
+          {
+            "range": [
+              865,
+              865
+            ],
+            "text": "`[NUM]` [RID: TDRG-NUM-TOKEN-LAW-CHECK] `[scope: pinned v18 engine with TDRG-DEF-ORIENT; six policies × (N,k) ∈ {(24,1),(30,2),(60,4),(120,8)} × 30 random four-node starts, up to 400 ticks or 70 nodes]` **Owner check of the token laws on the engine.** 223,651 ticks (21,838 with births; 33,121 births): census law and alphabet on every tick, birth injection on every birth tick ($M_{\\rm post}$ up to 136), birth-free conservation on all 201,813 birth-free ticks, and the phase law on 765,224 parent–child advances with the parent taken from the engine's own birth call — 0 violations. Single-star events in the same sample: 17,466, of which pure $K_{1,3}$ 4,648, pure $K_{1,m}$ with $m\\ge4$ 9,045, and not pure 3,773 (trees 1,944; containing a cycle 1,829); the shares in the canonical scans are not measured. Fixtures: F1 (a five-node tailed tree blown up as a single star) and F2 (above). Evidence: `evidence/tdrg/inbox_20261112/owner_token_law_check_v2.py` (`491cee3b…`), output `owner_token_law_check_v2_output.json` (`acbc55db…`). AZ's own machine checks (exhaustive at $N=6,k=0$ and $N=8,k=1$, 16 ticks) are `EV-SRC-REPORTED`. A finite check, not a proof."
+          },
+          {
+            "range": [
+              959,
+              959
+            ],
+            "text": "- [RID: TDRG-ART-TOKEN-LAW-CHECKS] :: `evidence/tdrg/inbox_20261112/` (owner token-law checks v1 and v2 with fixtures F1–F2; `SHA256SUMS.txt`) and the v2.12.15 builder and checker (`evidence/tdrg/scripts/build_tdrg_v2_12_15.py`, `check_tdrg_v2_12_15.py`) :: evidence for §6.3 (N4) and §6.13 :: `[ENG]` **placed**."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L2",
+        "line": 1306,
+        "id": "TDRG-NUM-TOKEN-LAW-CHECK",
+        "old_text": "TDRG-NUM-TOKEN-LAW-CHECK NUM | sc: pinned v18 engine with TDRG-DEF-ORIENT; six policies × (N,k)∈{(24,1),(30,2),(60,4),(120,8)} × 30 random four-node starts, up to 400 ticks or 70 nodes | owner check of the token laws on the engine: census law and alphabet on every tick, birth injection on every birth tick, birth-free conservation on every birth-free tick, phase law on every parent–child advance — 0 violations; in the same mixed-policy sample 3,773 of 17,466 single-star events are not pure stars (the shares in the canonical scans are not measured) | a finite check, not a proof; AZ's own machine checks are source-reported (EV-SRC-REPORTED) | cert TDRG-ART-TOKEN-LAW-CHECKS (placed) @TDRG§6.13",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1306,
+          "D5.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_TDRG_ids": [
+    {
+      "id": "TDRG-OPEN-INTERACTION-ONSET",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIRTH-INVARIANT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-MULTISTAR-AXIOM",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-FIXED-N-ASYMP",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-CRYSTALLIZATION",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-STEADY-STATE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-NSCALING",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-N480-NONMONO",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIRTH-LOWER-BOUND",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-STRUCT-SLOT-PROJECTION",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-TOPO-FILTER",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-CHI-SCALING",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-THERMO-SUPPRESS",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-FINITESIZE-AUDIT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-TAIL-LAW",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-LOCKING-FAIL",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-PARITY",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-MEMORY",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-REGEN",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-BIND3-NKSCAN",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-OPEN-SPECCONS-STAR",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "TDRG-EXPORT-POLICY-PHASE",
+      "kind": "EXPORT_CONTRACT_ID"
+    },
+    {
+      "id": "TDRG-EXPORT-DISCRETE-TRIAD",
+      "kind": "EXPORT_CONTRACT_ID"
+    },
+    {
+      "id": "TDRG-ART-GENESIS-MC",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-GENESIS-MC-V18",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V6",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V4",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V17-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V16-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-KINEMATIC-CERTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SPECCONS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-N24K1",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-SUITE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SESSION-SCRIPTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-V2-12-14",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-COVARIANCE-CHECKS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-TOKEN-LAW-CHECKS",
+      "kind": "ARTIFACT_ID"
+    }
+  ],
+  "inspected_evidence": {
+    "verification": "Frozen code, output, manifest and owner disposition inspected; no fresh SHA256 recomputation or execution of historical script; owner EV-RUN attribution not this session's run.",
+    "script": {
+      "path": "evidence/tdrg/inbox_20261112/owner_token_law_check_v2.py",
+      "git_blob": "a9a4358add6b2fcb24469e3379c90956aeeda298",
+      "manifest_sha256": "491cee3b30d9020899d1028b89ff5a67fb79fded6eead292005d2d7ac9b91151"
+    },
+    "output": {
+      "path": "evidence/tdrg/inbox_20261112/owner_token_law_check_v2_output.json",
+      "git_blob": "1ddeb540b27681c0fa94c1c0c7cbbd96621d0f0f",
+      "manifest_sha256": "acbc55dbcb17b769e7ec7db822e2a7b08521ec4850cbf90ab8ad5a8e9329dd84",
+      "counts": {
+        "Cor1.1 injection checked (birth ticks)": 21838,
+        "Cor1.2 conservation checked (birth-free ticks)": 201813,
+        "P1 census checked": 223651,
+        "P1a alphabet checked": 223651,
+        "P2 phase checked (provenance-exact)": 765224,
+        "birth_free_ticks": 201813,
+        "birth_ticks": 21838,
+        "births": 33121,
+        "max M_post on a checked birth tick": 136,
+        "ticks": 223651
+      },
+      "shapes": {
+        "multistar": 154661,
+        "star pure K_1,3": 4648,
+        "star pure K_1,>=4": 9045,
+        "star with extra nodes, contains a cycle": 1829,
+        "star with extra nodes, tree": 1944
+      },
+      "fixtures": {
+        "F1 classified as star with extra nodes, tree": true,
+        "F1 tailed tree blown up as single star (centre 0)": true,
+        "F2 D(C)": [
+          1,
+          1,
+          2,
+          2,
+          3,
+          4
+        ],
+        "F2 D(C) == D(C')": true,
+        "F2 birth increment C": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "F2 birth increment C'": [
+          4,
+          6,
+          7,
+          8
+        ],
+        "F2 both birth at centre 0": true,
+        "F2 increments differ": true
+      },
+      "recorded_violations": {}
+    },
+    "manifest": {
+      "path": "evidence/tdrg/inbox_20261112/SHA256SUMS.txt",
+      "git_blob": "281c6cf5abf446e84077ee43378263eeaa255d9d"
+    },
+    "owner_record": {
+      "path": "records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md",
+      "git_blob": "ee0bc99cd7c9e60712a38b4dabcdc6783f67cc9d",
+      "sections": [
+        "3.1",
+        "7.1",
+        "7.2",
+        "7.3"
+      ]
+    },
+    "engine": {
+      "path": "upload/tdrg-records/genesis_mode_b_mc_v18.py",
+      "git_blob": "a7446779e83a0d7822ef01abd969acfa551a43e4",
+      "inspected_ranges": [
+        [
+          197,
+          225
+        ],
+        [
+          634,
+          830
+        ]
+      ],
+      "cap_loci": [
+        890,
+        923
+      ]
+    },
+    "artifact": "TDRG-ART-TOKEN-LAW-CHECKS reserved for later artifact batch; no separate disposition counted here."
+  },
+  "arithmetic_guard": {
+    "status": "EXECUTED",
+    "scope": "Static modular and abstract multiset arithmetic only; no native engine/campaign replay",
+    "order_pairs": 3660,
+    "order_errors": 0,
+    "antipodal_order_contrast_cases": 30,
+    "F2": {
+      "spectrum": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4
+      ],
+      "increment_C": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "increment_Cprime": [
+        4,
+        6,
+        7,
+        8
+      ],
+      "static_only": true
+    },
+    "abstract_two_centre_injection_cases": 14552,
+    "injection_errors": 0,
+    "limits": "No realizability claim for abstract injections; no new scientific identity, proof adoption, native engine replay or historical evidence authentication."
+  },
+  "related_shared_operations": [
+    {
+      "line": 1298,
+      "old_text": "TDRG-ALG-LEM-SPECCONS ALG (alias LEM-SPECCONS; NUM 3000 ICs × 500 steps, 0 violations) | sc: 3 nodes, no star | free advance fixes δ; swap = signed transposition of (d_AB,d_BC,d_CA) (Σ≡0); P₃ shift = cyclic permutation; ties = identity ⇒ multiset {|d_AB|_c,|d_BC|_c,|d_CA|_c} exactly conserved; therefore, in particular, the gcd-spacing multiset is conserved (converse fails: N=24, |d|_c=1 and 5 share gcd 1); the extended balanced tie of TDRG-DEF-ORIENT is identity too, so the lemma is unchanged by the ruling | n-node birth-free form proved (TDRG-ALG-SPECCONS-N); across a birth the update is exact but not determined by the spectrum (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED); a spectrum-level invariant of the full dynamics OPEN (SG-12) | >OFN IMP-O08-16, AZ-B, NUMGEN DISC @TDRG",
+      "action": "PRIOR_B9_10c_3_SPECTRUM_SCOPE_RETAINED_NOT_RECOUNTED"
+    },
+    {
+      "line": 1364,
+      "old_text": "*AZ:B-ledger (edges only; each owner result is cited once, in AZ §8; pin tdrg-v2.12.15) | AZ Thread B cites, as branch-local context and bridge-candidate observable family: TDRG-DEF-ZN-STATE, TDRG-DEF-PHYSICAL-STATE, TDRG-DEF-BAND, TDRG-THM-REACHABILITY-K0, TDRG-ALG-LEM-REACH, TDRG-ALG-LEM-RETRIG (bound state of period dividing 2), TDRG-ALG-LEM-SPECCONS (gcd multiset a consequence only; converse fails; the n-node birth-free form and the open spectrum-level question followed as the owner states them), TDRG-ALG-EVENT-INVENTORY with TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE (local use: AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 only; no AZ number depends on them), BIND3 (TDRG-ALG-BIND3-CYCLE-N24K1, TDRG-NUM-BIND3-PARITY, TDRG-NUM-BIND3-SPECTRAL-GATE, TDRG-NUM-BIND3-MEMORY-PARITY, TDRG-NUM-BIND3-XFER, TDRG-NUM-BIND3-REGEN: isolated period-2 not persistent, multi-pair scattering, even-parity survival, KNIFE FAIL, odd-memory COR; conv v18 path orientation, not rerun by the owner), k/N growth control with TDRG-OPEN-NSCALING and TDRG-OPEN-CRYSTALLIZATION (*TDRG:bulk-fits: full-range 0.869; window-dependent, N^{−0.730} on N=480–1440; not a structural constant), TDR-26 rule (TDRG-OPEN-LOCKING-FAIL), TDR-24 frontier (TDRG-OPEN-TOPO-FILTER → TDRG-OPEN-CHI-SCALING → TDRG-OPEN-THERMO-SUPPRESS); no row is a bridge and none is used outside its branch; owner statements read, no owner artifact rerun (EV-SRC-READ, EV-NOT-RERUN) @AZ§8",
+      "action": "KEEP_AZ_CONTEXT_ONLY_HISTORICAL_PIN_NO_REPIN"
+    },
+    {
+      "line": 1371,
+      "old_text": "invariants: TDR-6 TDRG-OPEN-BIRTH-INVARIANT ACTIVE — PARTIAL (a purely relational invariant preserved or predictably changed across star blow-up): total P FAIL as a birth invariant (ΔP≡−x at a birth with centre token x; P is invariant under the declared gauge, so not a gauge artifact; SG-3); Σδ² FAIL (+δ_A²); new-triangle holonomy structural (dynamical status OPEN); token census and pairwise-difference multiset resolved as a predictable-change law (TDRG-ALG-TOKEN-CENSUS-LAW, TDRG-ALG-BIRTH-SPECTRUM-INJECTION): the spectrum is not preserved at births and no update law computable from D_t alone exists (TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED); signed-class set I(X_t) exactly invariant (TDRG-ALG-TOKEN-CENSUS-LAW (iii)), its purely relational status undecided, so TDR-6 is not closed by it · TDRG-OPEN-SPECCONS-STAR ACTIVE: a spectrum-level quantity preserved across births, or updated by a law closed on the spectrum, and which centre tokens fire (a dynamical question); cited by OFN OPEN-OFN-SECTOR (SPECCONS-STAR only)",
+      "action": "PRESERVE_OPEN_FULL_DYNAMICS_AND_RECEIVING_GUARDS"
+    }
+  ],
+  "assertions": [
+    "Six exact publication input blobs",
+    "Eight exact source declarations and existing exact-key Atlas node candidates",
+    "Exact remaining partition and inherited global counts",
+    "Exact source/Atlas order wording referral and census/nonclosure/evidence boundaries",
+    "Historical v2 output parses with exact scope denominators and recorded zero violations (not executed)",
+    "Printed shape counts reconcile separately from multistar count",
+    "Executed finite modular-order guard over all x, even 2≤N≤120; ord(x) versus ord(2x) distinguished",
+    "Executed static F2 multiset arithmetic; compared historical recorded fixture output, no engine replay",
+    "Executed abstract two-centre multiset injection guard, 14552 ordered triples at N=6,8,24; no geometric realizability assertion",
+    "Exact consolidation entry anchors",
+    "Separate preceding query in this turn verified 81 unique TDR-G identities and exact disjoint five-shard union of 36; exact residual 45, now 17 DEF +27 claim/local result covered, 37 remaining.",
+    "Separate preceding reads verified TDR-G tag/frozen equality, D5, B8b.10, original audit, frozen engine/checker/manifest/owner record and absent output paths at parent."
+  ],
+  "limitations": [
+    "No new scientific identity, adoption, native engine/campaign replay, historical certificate authentication, applied coverage or independent review. Static arithmetic checks only; preserved owner evidence attribution.",
+    "Prior 360 global count inherited from exact preceding package; exact TDR-G shard partition rechecked. Original 354 findings unchanged. A-TDRG-09 prior SESSION not adopted; A-TDRG-11 notation correction retained as owner referral. Prior BIND3 missing originals, UVM/GEN discrepancies and all earlier gates remain."
+  ]
+}

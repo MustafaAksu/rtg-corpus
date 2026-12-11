@@ -1,0 +1,57 @@
+{
+  "status": "SESSION_NONCANONICAL",
+  "date": "2026-12-04",
+  "preparer": "GPTATLASOWN01",
+  "prior_head": "71d246e5fc5e77f3da7a8cac77363e61aba003e4",
+  "server_upload": "0463ccbbb67de2f5fee9327242a75c1c99e816a3",
+  "server_report_blob": "06d2958c385e09cebefe471f2250efd4ea44fa58",
+  "archive_blob": "09a03c915ee430667857c4cd5e6ea2f345b6c9a8",
+  "server_native_exit_code": 3,
+  "server_input_identities_verified": 5,
+  "server_input_errors": [],
+  "server_observed": {
+    "audit": 348,
+    "self_review": 6
+  },
+  "server_anchor_cardinalities": {
+    "A-ATLAS-01": 1,
+    "A-ATLAS-02": 1,
+    "A-ATLAS-03": 1
+  },
+  "server_headline_locations_match": true,
+  "source_only_before": [
+    "A-DZT-18"
+  ],
+  "treatment_only_before": [],
+  "preparer_connector_set_comparison": {
+    "old_treatment_home_identity_matches": 8,
+    "source_keys": 354,
+    "prior_treatment_keys": 353,
+    "add": [
+      "A-DZT-18"
+    ],
+    "corrected_treatment_keys": 354,
+    "source_only_after": [],
+    "treatment_only_after": [],
+    "duplicate_keys": 0
+  },
+  "local_corrected_package": {
+    "supplement_blob": "b4efeb4d6fa76be48bdb80487f1cb80d5c72e9c9",
+    "script_blob": "546f1968298c8d2ca60096d58a7ac989347646db",
+    "treatments": 354,
+    "DZT": 18,
+    "L5_distinct": 104,
+    "base_selftests_passed": 36,
+    "supplement_positive": 1,
+    "supplement_negative": 4,
+    "all_controls_passed": true,
+    "full_probe_exit": 2,
+    "local_missing_inputs": 5
+  },
+  "result": "EXACT_SOURCE_CENSUS_AND_KEY_RECONCILIATION_COMPLETE_FROM_PINNED_PI_RECEIPT",
+  "corrected_native_five_input_replay": "NOT_RUN",
+  "semantic_coverage": "NOT_ASSESSED",
+  "independent_acceptances": 0,
+  "G8": "NOT_READY",
+  "scope": "Server run attributed to PI; local and connector checks by the same preparer; no independent scientific review. Binary archive metadata and PI-reported SHA-256 checked, not independently downloaded."
+}

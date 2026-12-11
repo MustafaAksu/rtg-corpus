@@ -1,0 +1,832 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.9d",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN05",
+  "claim": "00151",
+  "parent": "0770db969094488976432fd8a77743277767642a",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "GEN": {
+      "tag": "gen-v2.10",
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "commit": "12bb2b399a742fd08a97b7de8e121d9f817d9b72",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+      "bytes": 169200,
+      "lines_LF": 1420,
+      "manifest_sha256": "63c3b020d9c63a43a2e5e9a43c411fad2d07dfcab33995bd928683435bb13d62",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+    "git_blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+  },
+  "D4A": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+    "git_blob": "824bf4fcb182d5900513cbbec4378db662f8f64f"
+  },
+  "D4B": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+    "git_blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_gen_local_routing_20261207.json",
+    "git_blob": "57beb92b012291ed1c33e02c4abf5f8f95f57751"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_gen_lifecycle_uv_homes_20261208.json",
+    "git_blob": "c595815ed8aa7cb3612c4927857042303bc04aff"
+  },
+  "scope": {
+    "selected_prior_identities": 8,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 300,
+    "cumulative_B9_dispositions": 308,
+    "remaining_prior_identity_rows": 417,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_shared_subrecords": 7,
+    "proposed_node_homes": 1,
+    "proposed_exclusions": 0,
+    "GEN_prior_rows_with_B9_dispositions": 50,
+    "GEN_remaining_lifecycle_rows": 0,
+    "GEN_remaining_import_rows": 0,
+    "GEN_remaining_artifact_rows": 16,
+    "GEN_remaining_negative_rows": 0,
+    "selected_conditional_import": 1,
+    "selected_negative": 7
+  },
+  "records": [
+    {
+      "owner": "GEN",
+      "id": "GEN-IMPORT-P0-DYADIC",
+      "home": 1177,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "CAND",
+      "action": "RETAIN_CONDITIONAL_IMPORT_AND_CALIBRATION",
+      "scope": "**RESULT-P0-DYADIC — SU(2) representation lift of the $p=6$ resonance** [RID: GEN-IMPORT-P0-DYADIC]",
+      "repair": "Retain CAND for representation lift, RESULT only for conditional calibration and typed norm refinement. Actual DYAD v6.4.13 pin, earlier v6.4.11/v6.4.10 retained as history; exact producer identity λ=e^{iF_f/2}, F_f=2π/3 and energy ratio 4 do not certify a ×4 amplitude rescue. Only with BOTH source/HINDEX pipeline bridge and explicit E proportional to amplitude² constitutive law is amplitude factor 2 admissible. Norm homogeneity alone is insufficient; conditional ‘~2× short’ is not a certified physical deficit. Covariant gI:V→V* norm 2|g|, raised gB⁻¹ same norm, numerical endomorphism gI is distinct with norm |g|; 9C extra premise where invoked. T6s/T6t context does not close source/energy bridges. Preserve exact historical pin, no fresh use-edge acceptance.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-07",
+        "A-GEN-13",
+        "A-GEN-18",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "IMPORT_OR_CANDIDATE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 221,
+        "decl_text": "**RESULT-P0-DYADIC — SU(2) representation lift of the $p=6$ resonance** [RID: GEN-IMPORT-P0-DYADIC]",
+        "statement_ranges": [
+          [
+            221,
+            230
+          ],
+          [
+            1272,
+            1272
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              221,
+              230
+            ],
+            "text": "**RESULT-P0-DYADIC — SU(2) representation lift of the $p=6$ resonance** [RID: GEN-IMPORT-P0-DYADIC]\n\nStatus: `[CAND]` `[scope: conditional]` (repinned to Dyadic DSN v6.4.13 [v2.8.8; previous pins: v6.4.11 from v2.8.6, v6.4.10 before that]; scientific import scope corrected in v2.8.5 release) | historical integration v2.8.1  \nImport (under SG-15 / no-unaudited-import guard — recorded, not certified by Genesis): the dyadic $p=6$ NF identifies $\\lambda=e^{iF_f/2}$, $F_f=2\\pi/3$ `[ALG, exact]`, with an SU(2) half/full energy ratio $E_{\\rm full}/E_{\\rm half}=4$. The proposal that this supplies a legal $\\times4$ cascade rescue is `[CAND]` with one exact leg ($\\lambda=e^{iF_f/2}$) and one open leg (the $h$-source bridge). **Genesis does not certify the $\\times4$ rescue**; SG-15 forbids importing the dyadic factor as a certified gate factor.\n\n`[RESULT]` `[scope: conditional calibration]` **×2 cross-stream amplitude verdict (AUDIT-1-DIMENSIONAL, corrected GCL-08).** The Genesis cascade test is linear in the admitted source amplitude \\(\\|H\\|_B\\). If **both** of the following are supplied: (1) the assembler/source bridge identifying the representation-theory source variable with the certified \\(\\|H\\|_B\\) pipeline, and (2) a constitutive relation in which the SU(2) energy ratio maps to source amplitude by a square root (\\(E\\propto\\) amplitude²), then \\(E_{\\rm full}/E_{\\rm half}=4\\) corresponds to an amplitude factor \\(2\\), not \\(4\\). Norm homogeneity alone does not establish premise (2). Therefore the numerical “OPEN-M is \\(\\sim2\\times\\) short” reading remains **conditional on both bridges**; the \\(\\times4\\) energy factor is not directly admissible in an amplitude-linear inequality.\n\n`[RESULT]` `[from: ALG]` **Object-typed norm refinement.** For the symmetric covariant block \\(M=gI:V\\to V^*\\), the \\(B\\)-generalized norm is \\(2|g|\\). Raising correctly gives \\(A=B^{-1}M=gB^{-1}\\) with the same induced \\(B\\)-norm \\(2|g|\\). An endomorphism whose numerical array is \\(gI\\) is a different object (corresponding covariant block \\(gB\\)) and has induced norm \\(|g|\\). The same array may not be reused across index placement without changing the object. The final OPEN-M calibration remains conditional on GCL-04's 9C premise where that family is invoked.\n\nCross-reference: OPEN 5/2B-a and the adopted-scope T-6s/T-6t candidate notes constrain the same interface without selecting a physical source. T-6s supplies a conditional coherent-family norm identity; T-6t supplies mode-label/sign information only. Neither establishes apex source independence or supplies the missing energy→amplitude constitutive bridge."
+          },
+          {
+            "range": [
+              1272,
+              1272
+            ],
+            "text": "- [RID: GEN-IMPORT-P0-DYADIC] :: RESULT-P0-DYADIC import + conditional ×2 amplitude verdict — requires both the source/HINDEX bridge and an explicit \\(E\\propto\\) amplitude² constitutive relation; the numerical “~2× short” conclusion is not unconditional :: `[CAND]` `[scope: conditional representation lift]` / `[RESULT]` `[scope: conditional calibration]` — imported from Dyadic DSN v6.4.13 (`DYAD-CAND-P0-DYADIC`, conditional only; previous pins: v6.4.11 from v2.8.6, v6.4.10 before that)"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1177,
+        "id": "GEN-IMPORT-P0-DYADIC",
+        "old_text": "GEN-IMPORT-P0-DYADIC CAND | λ=e^{iF_f/2}, F_f=2π/3 (ALG exact, DYAD); E_full/E_half=4; the ×4 rescue is not certified (SG-15); RES·c: a ×2 amplitude verdict needs (1) an h↔‖H‖_B bridge ∧ (2) an energy∝amplitude² constitutive relation | <DYAD-CAND-P0-DYADIC | ≡ UVM-RESULT-AUDIT1 | @GEN§2",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1177,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 221,
+        "label": "RESULT-P0-DYADIC",
+        "role": "PRIOR_CONDITIONAL_IMPORT_ID",
+        "id": "GEN-IMPORT-P0-DYADIC",
+        "scope": "Conditional CAND at DYAD v6.4.13; not new independent theorem."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-FAIL-HYP-A",
+      "home": 1201,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "FAIL",
+      "action": "RETAIN_SCOPED_FAIL_WITH_OWNER_REFERRAL",
+      "scope": "**[FAIL | RID: GEN-FAIL-HYP-A]** HYP-A cascade mechanism (plateau/relaxed neighbor as sustained injector). Reason: a neighbor at its own $\\mathcal{P}_4$ fixed point has $G_{3,d}=0$ as a vector, hence zero projection onto the shared apex; below the fixed point it gives only a decaying transient (≈13% of the gap). Not a sustained mechanism.",
+      "repair": "Retain exact owner FAIL key and reported ≈13% decaying transient within plateau/relaxed-neighbor reduced model; distinguish scalar P4 zero from vector G3,d zero. A-GEN-04 counterexample/referral remains: do not use scalar fixed-point equality alone to infer zero vector projection; require actual vector/phase equilibrium or independent no-injection proof in specified model. No claim that HYP-A is viable or that a different fixed-point theorem is refuted. Historical rationale preserved verbatim as owner text, unsupported inference not exported as established. No universal exclusion of physical neighbors.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-04",
+        "A-GEN-05",
+        "A-GEN-07",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1382,
+        "decl_text": "**[FAIL | RID: GEN-FAIL-HYP-A]** HYP-A cascade mechanism (plateau/relaxed neighbor as sustained injector). Reason: a neighbor at its own $\\mathcal{P}_4$ fixed point has $G_{3,d}=0$ as a vector, hence zero projection onto the shared apex; below the fixed point it gives only a decaying transient (≈13% of the gap). Not a sustained mechanism.",
+        "statement_ranges": [
+          [
+            1380,
+            1382
+          ],
+          [
+            1003,
+            1003
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1380,
+              1382
+            ],
+            "text": "`[DEF]` Entries below were recovered from the May 22 Genesis II audit and certified in v2.2 via `genesis_k4_route_census.py` (all PASS) and `genesis_birth_race_model.py`. Corrected forms are live in §6.5–§6.6. SG-14 no longer gates these.\n\n**[FAIL | RID: GEN-FAIL-HYP-A]** HYP-A cascade mechanism (plateau/relaxed neighbor as sustained injector). Reason: a neighbor at its own $\\mathcal{P}_4$ fixed point has $G_{3,d}=0$ as a vector, hence zero projection onto the shared apex; below the fixed point it gives only a decaying transient (≈13% of the gap). Not a sustained mechanism."
+          },
+          {
+            "range": [
+              1003,
+              1003
+            ],
+            "text": ""
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1201,
+        "id": "GEN-FAIL-HYP-A",
+        "old_text": "rejected cascade routes FAIL | GEN-FAIL-HYP-A: a neighbour at its 𝒫₄ fixed point has G_{3,d}=0 ⇒ zero apex projection; below it ≈13% transient · GEN-FAIL-HYP-C: uniform φ_ds spread gives ⟨𝒫₄⟩≈−4.58e−5<0, ≈1.7× worse than an isolated cell · GEN-FAIL-INCOHERENT-SEEDING: λ_eff=mλ₀², λ₀=λ_min/m ⇒ λ_eff→0; RTG edge sharing is coherent (zero-sum holonomy) · GEN-FAIL-SMOOTH-CHI-PARAM: coherence is a phase transition (mλ₀ vs mλ₀²), not a tunable χ∈[0,1] · GEN-FAIL-SINGLE-NEIGHBOR-CASCADE: a barrier-free injector ε=λQ_d ≠ a physical K4 neighbour (full 𝒫₄ with barriers) · no-RID FAIL: dyad alone fixes κ_phys/α_f/w (SG-5, SG-M-1); α_f=c₀|w| without single-jet; foam neutrality as theorem; κ_RTG as free parameter; 120° pattern | @GEN",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Exact keyed negative/nonuse subrecord, not positive result, live scientific proof or new task; retain original owner FAIL and qualify its domain."
+      },
+      "prior_candidates": [
+        [
+          1201,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 1382,
+        "id": "GEN-FAIL-HYP-A",
+        "marker": "FAIL",
+        "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+        "atlas_route": "L1201",
+        "kind": "SCOPED_FAIL_OWNER_REFERRAL",
+        "scope": "HYP-A: A-GEN-04 questions radial-zero to vector-zero inference; require vector/phase equilibrium or no-injection proof. Do not decide cascade."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-FAIL-HYP-C",
+      "home": 1201,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "FAIL",
+      "action": "RETAIN_DISTRIBUTION_SCOPED_FAIL",
+      "scope": "**[FAIL | RID: GEN-FAIL-HYP-C]** HYP-C cascade mechanism (heterochronous uniform-phase spread). Reason: source terms average to zero over uniform $\\phi_{ds}$; barrier terms average negative. $\\langle\\mathcal{P}_4\\rangle_{\\rm uniform}\\approx-4.58\\times10^{-5}<0$ — phase-spread neighbors are ≈1.7× worse than the isolated cell.",
+      "repair": "Retain source-reported negative uniform-phase reduced-neighbor result (−4.58×10⁻⁵, ≈1.7× comparison) for its actual distribution and model. Not a theorem for every compatible joint phase/amplitude distribution, correlated measure or arbitrary physical network. Preserve source/averaging premises and fixed/conditioned amplitudes or weighted moments where needed. No rerun or new threshold.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-05",
+        "A-GEN-06",
+        "A-GEN-07",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1384,
+        "decl_text": "**[FAIL | RID: GEN-FAIL-HYP-C]** HYP-C cascade mechanism (heterochronous uniform-phase spread). Reason: source terms average to zero over uniform $\\phi_{ds}$; barrier terms average negative. $\\langle\\mathcal{P}_4\\rangle_{\\rm uniform}\\approx-4.58\\times10^{-5}<0$ — phase-spread neighbors are ≈1.7× worse than the isolated cell.",
+        "statement_ranges": [
+          [
+            1384,
+            1384
+          ],
+          [
+            120,
+            134
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1384,
+              1384
+            ],
+            "text": "**[FAIL | RID: GEN-FAIL-HYP-C]** HYP-C cascade mechanism (heterochronous uniform-phase spread). Reason: source terms average to zero over uniform $\\phi_{ds}$; barrier terms average negative. $\\langle\\mathcal{P}_4\\rangle_{\\rm uniform}\\approx-4.58\\times10^{-5}<0$ — phase-spread neighbors are ≈1.7× worse than the isolated cell."
+          },
+          {
+            "range": [
+              120,
+              134
+            ],
+            "text": "**OPEN 1 — Phase distribution / cascade criterion** [RID: GEN-OPEN-PHASE-DIST]\n\nStatus: ACTIVE  \nQuestion: What is the physically relevant phase moment set $\\mathcal{M}_{\\rm phase}$?\n\nActive sub-items:\n- Plateau attractor phase moments: `[OPEN]`\n- Dyadic Lie-gauge projected moments: `[OPEN]`\n- Network-gluing induced moments: `[OPEN]` — constrained by the v2.2 saturation result: identical-cell network aggregation $m\\mathcal{P}_4$ cannot break the $\\mathcal{P}_4=0$ ceiling ($Q_d^* \\approx 1.13\\times10^{-2}$, ≈23% of threshold). Plateau-neighbor (HYP-A) gives zero injection; heterochronous uniform-phase spread (HYP-C) is net negative. Net cascade requires a non-$\\mathcal{P}_4$ source (routed to OPEN-GEN-II-7B).\n- TDR-G policy-induced moments: `[OPEN]` — requires OPEN TDR-19, TDR-24D/A/B, native TDR-T discrete triadic dynamics, and an explicit discrete-continuous bridge theorem. The historical Triadic wedge/phase-steering chain is not a current premise; the retained T-6m reference quarter-turn does not by itself authorize TDR-G import.\n\nClosed sub-item:\n- Uniform independent phase average: `[ALG]` ✓ — always a sink, $\\langle\\mathcal{P}_4\\rangle_{\\rm ind.phase} \\leq 0$.\n- $\\mathcal{P}_4$-only cascade within the reduced birth-race model: `[RESULT]` `[scope: reduced birth-race model]` ✓ — **impossible**. Checksum-certified (`checksum_v272.py`): the full-$\\mathcal{P}_4$ scalar race saturates at $Q_d^* \\approx 1.13\\times10^{-2}$ (shear $1.133\\times10^{-2}$, recoil $1.166\\times10^{-2}$), with control-loss value $Q_d(n_{\\rm ctrl}) \\approx 5.6\\times10^{-3}$ across the lower window $Q_{s,0}\\in[10^{-3},10^{-2}]$ (declining to $2.3\\times10^{-3}$ at $Q_{s,0}=5\\times10^{-2}$), and $\\max_{\\rm scanned}Q_d = 5.67\\times10^{-3} < Q_{d,\\rm thresh}=0.05$ over both $\\kappa$ policies. This is scoped to the reduced model, **not** a theorem over arbitrary $\\mathcal{M}_{\\rm phase}$: the question of the physically selected distribution remains open (sub-items above). Cascade requires a non-$\\mathcal{P}_4$ source (OPEN-GEN-II-7B).\n"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1201,
+        "id": "GEN-FAIL-HYP-C",
+        "old_text": "rejected cascade routes FAIL | GEN-FAIL-HYP-A: a neighbour at its 𝒫₄ fixed point has G_{3,d}=0 ⇒ zero apex projection; below it ≈13% transient · GEN-FAIL-HYP-C: uniform φ_ds spread gives ⟨𝒫₄⟩≈−4.58e−5<0, ≈1.7× worse than an isolated cell · GEN-FAIL-INCOHERENT-SEEDING: λ_eff=mλ₀², λ₀=λ_min/m ⇒ λ_eff→0; RTG edge sharing is coherent (zero-sum holonomy) · GEN-FAIL-SMOOTH-CHI-PARAM: coherence is a phase transition (mλ₀ vs mλ₀²), not a tunable χ∈[0,1] · GEN-FAIL-SINGLE-NEIGHBOR-CASCADE: a barrier-free injector ε=λQ_d ≠ a physical K4 neighbour (full 𝒫₄ with barriers) · no-RID FAIL: dyad alone fixes κ_phys/α_f/w (SG-5, SG-M-1); α_f=c₀|w| without single-jet; foam neutrality as theorem; κ_RTG as free parameter; 120° pattern | @GEN",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Exact keyed negative/nonuse subrecord, not positive result, live scientific proof or new task; retain original owner FAIL and qualify its domain."
+      },
+      "prior_candidates": [
+        [
+          1201,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 1384,
+        "id": "GEN-FAIL-HYP-C",
+        "marker": "FAIL",
+        "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+        "atlas_route": "L1201",
+        "kind": "SCOPED_FAIL",
+        "scope": "HYP-C uniform spread, reduced model; no arbitrary distribution conclusion."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-FAIL-INCOHERENT-SEEDING",
+      "home": 1201,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "FAIL",
+      "action": "RETAIN_STOCHASTIC_SCALING_NONUSE",
+      "scope": "**[FAIL | RID: GEN-FAIL-INCOHERENT-SEEDING]** Incoherent seeding cascade, 2D random-walk scaling $\\lambda_{\\rm eff}=m\\lambda_0^2$. Reason: with $\\lambda_0=\\lambda_{\\min}/m$, $\\lambda_{\\rm eff}=\\lambda_{\\min}^2/m\\to0$; adding incoherent neighbors never recovers cascade. RTG edge-sharing is fully coherent by zero-sum holonomy, so the incoherent scenario is a counterfactual diagnostic only.",
+      "repair": "For specified incoherent random-walk scaling λ_eff=mλ₀² and λ₀=λ_min/m, λ_eff=λ_min²/m tends to zero as m grows. This conditional diagnostic does not establish a general impossibility for incoherent or correlated networks under other scaling. A-GEN-08: zero-sum holonomy does not alone identify full coherence; need actual dynamics and metric. Keep historical owner rationale, no universal coherence theorem or physical endpoint selection.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-05",
+        "A-GEN-07",
+        "A-GEN-08"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1386,
+        "decl_text": "**[FAIL | RID: GEN-FAIL-INCOHERENT-SEEDING]** Incoherent seeding cascade, 2D random-walk scaling $\\lambda_{\\rm eff}=m\\lambda_0^2$. Reason: with $\\lambda_0=\\lambda_{\\min}/m$, $\\lambda_{\\rm eff}=\\lambda_{\\min}^2/m\\to0$; adding incoherent neighbors never recovers cascade. RTG edge-sharing is fully coherent by zero-sum holonomy, so the incoherent scenario is a counterfactual diagnostic only.",
+        "statement_ranges": [
+          [
+            1386,
+            1386
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1386,
+              1386
+            ],
+            "text": "**[FAIL | RID: GEN-FAIL-INCOHERENT-SEEDING]** Incoherent seeding cascade, 2D random-walk scaling $\\lambda_{\\rm eff}=m\\lambda_0^2$. Reason: with $\\lambda_0=\\lambda_{\\min}/m$, $\\lambda_{\\rm eff}=\\lambda_{\\min}^2/m\\to0$; adding incoherent neighbors never recovers cascade. RTG edge-sharing is fully coherent by zero-sum holonomy, so the incoherent scenario is a counterfactual diagnostic only."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1201,
+        "id": "GEN-FAIL-INCOHERENT-SEEDING",
+        "old_text": "rejected cascade routes FAIL | GEN-FAIL-HYP-A: a neighbour at its 𝒫₄ fixed point has G_{3,d}=0 ⇒ zero apex projection; below it ≈13% transient · GEN-FAIL-HYP-C: uniform φ_ds spread gives ⟨𝒫₄⟩≈−4.58e−5<0, ≈1.7× worse than an isolated cell · GEN-FAIL-INCOHERENT-SEEDING: λ_eff=mλ₀², λ₀=λ_min/m ⇒ λ_eff→0; RTG edge sharing is coherent (zero-sum holonomy) · GEN-FAIL-SMOOTH-CHI-PARAM: coherence is a phase transition (mλ₀ vs mλ₀²), not a tunable χ∈[0,1] · GEN-FAIL-SINGLE-NEIGHBOR-CASCADE: a barrier-free injector ε=λQ_d ≠ a physical K4 neighbour (full 𝒫₄ with barriers) · no-RID FAIL: dyad alone fixes κ_phys/α_f/w (SG-5, SG-M-1); α_f=c₀|w| without single-jet; foam neutrality as theorem; κ_RTG as free parameter; 120° pattern | @GEN",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Exact keyed negative/nonuse subrecord, not positive result, live scientific proof or new task; retain original owner FAIL and qualify its domain."
+      },
+      "prior_candidates": [
+        [
+          1201,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 1386,
+        "id": "GEN-FAIL-INCOHERENT-SEEDING",
+        "marker": "FAIL",
+        "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+        "atlas_route": "L1201",
+        "kind": "SCOPED_FAIL_OWNER_REFERRAL",
+        "scope": "Incoherent endpoint scaling; A-GEN-08 does not allow full coherence inferred from zero holonomy."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-FAIL-OLD-JQ",
+      "home": 1052,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "FAIL",
+      "action": "RETAIN_OPERATIVE_B_METRIC_NONUSE",
+      "scope": "**[FAIL | RID: GEN-FAIL-OLD-JQ]** Prior $J_Q$ operator form $(\\sqrt{3}/2)\\begin{psmallmatrix}0&1\\\\-1&0\\end{psmallmatrix}$ for the B-metric. Reason: does not satisfy $a^\\top BJ_Q b=\\tfrac{\\sqrt{3}}{2}\\omega_{ab}$. Corrected form $J_Q=\\tfrac{1}{\\sqrt{3}}\\begin{psmallmatrix}1&-2\\\\2&-1\\end{psmallmatrix}$ is live in §6.6. This $J_Q$ is the birth-direction/phase-drift rotation operator, distinct from all other uses of $J$.",
+      "repair": "Old scaled Euclidean quarter-turn fails declared B-metric pairing. Keep corrected J_Q=(1/√3)[[1,−2],[2,−1]], declared omega index order and paired orientation convention; branch ±J_Q must be transported consistently. Retain distinction (J_Qu)ᵀBG3,u vs wrong-sign uᵀBJ_QG3,u, not general rejection of Euclidean rotations or every use of J. Exact FAIL key separate from GEN-ART-JQ-PHASEDRIFT artifact identity (reserved); L1197 duplicate context only.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-11",
+        "A-GEN-23",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1388,
+        "decl_text": "**[FAIL | RID: GEN-FAIL-OLD-JQ]** Prior $J_Q$ operator form $(\\sqrt{3}/2)\\begin{psmallmatrix}0&1\\\\-1&0\\end{psmallmatrix}$ for the B-metric. Reason: does not satisfy $a^\\top BJ_Q b=\\tfrac{\\sqrt{3}}{2}\\omega_{ab}$. Corrected form $J_Q=\\tfrac{1}{\\sqrt{3}}\\begin{psmallmatrix}1&-2\\\\2&-1\\end{psmallmatrix}$ is live in §6.6. This $J_Q$ is the birth-direction/phase-drift rotation operator, distinct from all other uses of $J$.",
+        "statement_ranges": [
+          [
+            1388,
+            1388
+          ],
+          [
+            989,
+            993
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1388,
+              1388
+            ],
+            "text": "**[FAIL | RID: GEN-FAIL-OLD-JQ]** Prior $J_Q$ operator form $(\\sqrt{3}/2)\\begin{psmallmatrix}0&1\\\\-1&0\\end{psmallmatrix}$ for the B-metric. Reason: does not satisfy $a^\\top BJ_Q b=\\tfrac{\\sqrt{3}}{2}\\omega_{ab}$. Corrected form $J_Q=\\tfrac{1}{\\sqrt{3}}\\begin{psmallmatrix}1&-2\\\\2&-1\\end{psmallmatrix}$ is live in §6.6. This $J_Q$ is the birth-direction/phase-drift rotation operator, distinct from all other uses of $J$."
+          },
+          {
+            "range": [
+              989,
+              993
+            ],
+            "text": "`[ALG]` **Symplectic phase-drift operator (corrected v2.2).** The B-metric quarter-turn is\n$$J_Q = \\tfrac{1}{\\sqrt{3}}\\begin{pmatrix}1 & -2 \\\\ 2 & -1\\end{pmatrix}, \\qquad a^\\top B J_Q b = \\tfrac{\\sqrt{3}}{2}\\omega_{ab}, \\qquad J_Q^2 = -I.$$\nThis $J_Q$ is the birth-direction/phase-drift rotation operator. The Euclidean form $\\tfrac{\\sqrt{3}}{2}\\begin{psmallmatrix}0&1\\\\-1&0\\end{psmallmatrix}$ is `[FAIL]` for the B-metric (see Appendix B). Phase drift: $\\Delta\\theta_u = (J_Q u)^\\top B G_{3,u}/Q_u$ (note: $u^\\top B J_Q G_{3,u}$ has the wrong sign).\n\n`[CONVENTION]` (v2.7.3) The identity \\(a^\\top B J_Q b=\\tfrac{\\sqrt3}{2}\\omega_{ab}\\) uses the index order \\(\\omega_{ab}=a_2b_1-a_1b_2\\) for the stated \\(J_Q\\). The independent re-derivation confirmed that \\(\\{J_Q^\\top BJ_Q=B,\\ J_Q^2=-I\\}\\) has exactly two solutions \\(\\pm J_Q\\); the documented \\(+\\tfrac{\\sqrt3}{2}\\) sign fixes the branch/index-order pairing. **For calculations in which the orientation convention is transported consistently**, the metric identities are branch-independent and the 9-series amplitude \\(Q_c=c_f^\\top Bc_f\\) is unchanged. This does **not** erase sign-sensitive fixed-policy statements such as GCL-01's leading child/face phase, which must retain their declared orientation and \\(\\kappa\\)-sign conventions. The separate GEN-ART-REDERIV certificate scope is recorded in §8."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1052,
+        "id": "GEN-FAIL-OLD-JQ",
+        "old_text": "GEN-ART-JQ-PHASEDRIFT ALG | Δθ_u=(J_Qu)ᵀBG_{3,u}/Q_u (uᵀBJ_QG has wrong sign); Euclidean (√3/2)[[0,1],[−1,0]] FAIL for B | GEN-FAIL-OLD-JQ | @§6.6",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Exact keyed negative/nonuse subrecord, not positive result, live scientific proof or new task; retain original owner FAIL and qualify its domain."
+      },
+      "prior_candidates": [
+        [
+          1052,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1197,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 1388,
+        "id": "GEN-FAIL-OLD-JQ",
+        "marker": "FAIL",
+        "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+        "atlas_route": "L1052,1197",
+        "kind": "OPERATIVE_FAIL",
+        "scope": "Old J_Q does not satisfy B pairing; corrected J_Q convention remains."
+      },
+      "reference_only_loci": [
+        {
+          "line": 1197,
+          "text": "GEN-ART-JQ-PHASEDRIFT ALG | Δθ_u=(J_Qu)ᵀBG_{3,u}/Q_u (uᵀBJ_QG has the wrong sign); Euclidean (√3/2)[[0,1],[−1,0]] FAIL for B | GEN-FAIL-OLD-JQ | @GEN§6.6",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-FAIL-SMOOTH-CHI-PARAM",
+      "home": 1201,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "FAIL",
+      "action": "RETAIN_MODEL_SPECIFIC_REJECTION",
+      "scope": "**[FAIL | RID: GEN-FAIL-SMOOTH-CHI-PARAM]** Smooth coherence parametrization $\\chi\\in[0,1]$ via $\\lambda_{\\rm eff}=\\chi m\\lambda_0$. Reason: coherence is a phase transition (coherent $\\lambda_{\\rm eff}=m\\lambda_0$ vs incoherent $m\\lambda_0^2$), not a continuously tunable parameter. Notation guard: this $\\chi$ is not the susceptibility $\\chi(\\omega)$ in OPEN-GEN-II-9.",
+      "repair": "Retain rejection of historical λ_eff=χmλ₀, χ∈[0,1] interpolation in the declared model and distinction of endpoint scalings mλ₀ vs mλ₀². A-GEN-08: endpoints alone do not rule out intermediate coherence or prove a universal discontinuous phase transition; require dynamics and metric. χ is not susceptibility χ(ω). No invented interpolation or alternative mechanism.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-07",
+        "A-GEN-08",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1390,
+        "decl_text": "**[FAIL | RID: GEN-FAIL-SMOOTH-CHI-PARAM]** Smooth coherence parametrization $\\chi\\in[0,1]$ via $\\lambda_{\\rm eff}=\\chi m\\lambda_0$. Reason: coherence is a phase transition (coherent $\\lambda_{\\rm eff}=m\\lambda_0$ vs incoherent $m\\lambda_0^2$), not a continuously tunable parameter. Notation guard: this $\\chi$ is not the susceptibility $\\chi(\\omega)$ in OPEN-GEN-II-9.",
+        "statement_ranges": [
+          [
+            1390,
+            1390
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1390,
+              1390
+            ],
+            "text": "**[FAIL | RID: GEN-FAIL-SMOOTH-CHI-PARAM]** Smooth coherence parametrization $\\chi\\in[0,1]$ via $\\lambda_{\\rm eff}=\\chi m\\lambda_0$. Reason: coherence is a phase transition (coherent $\\lambda_{\\rm eff}=m\\lambda_0$ vs incoherent $m\\lambda_0^2$), not a continuously tunable parameter. Notation guard: this $\\chi$ is not the susceptibility $\\chi(\\omega)$ in OPEN-GEN-II-9."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1201,
+        "id": "GEN-FAIL-SMOOTH-CHI-PARAM",
+        "old_text": "rejected cascade routes FAIL | GEN-FAIL-HYP-A: a neighbour at its 𝒫₄ fixed point has G_{3,d}=0 ⇒ zero apex projection; below it ≈13% transient · GEN-FAIL-HYP-C: uniform φ_ds spread gives ⟨𝒫₄⟩≈−4.58e−5<0, ≈1.7× worse than an isolated cell · GEN-FAIL-INCOHERENT-SEEDING: λ_eff=mλ₀², λ₀=λ_min/m ⇒ λ_eff→0; RTG edge sharing is coherent (zero-sum holonomy) · GEN-FAIL-SMOOTH-CHI-PARAM: coherence is a phase transition (mλ₀ vs mλ₀²), not a tunable χ∈[0,1] · GEN-FAIL-SINGLE-NEIGHBOR-CASCADE: a barrier-free injector ε=λQ_d ≠ a physical K4 neighbour (full 𝒫₄ with barriers) · no-RID FAIL: dyad alone fixes κ_phys/α_f/w (SG-5, SG-M-1); α_f=c₀|w| without single-jet; foam neutrality as theorem; κ_RTG as free parameter; 120° pattern | @GEN",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Exact keyed negative/nonuse subrecord, not positive result, live scientific proof or new task; retain original owner FAIL and qualify its domain."
+      },
+      "prior_candidates": [
+        [
+          1201,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 1390,
+        "id": "GEN-FAIL-SMOOTH-CHI-PARAM",
+        "marker": "FAIL",
+        "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+        "atlas_route": "L1201",
+        "kind": "SCOPED_FAIL_OWNER_REFERRAL",
+        "scope": "Old smooth chi parametrization rejected; A-GEN-08 requires dynamics before excluding intermediate coherence."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT",
+      "home": 1053,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "FAIL",
+      "action": "RETAIN_CORRECTED_SIGN_AND_LAW_NONUSE",
+      "scope": "**[FAIL | RID: GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT]** Prior birth-symmetry sign $\\omega_{ds}^{(1)}=-I_{ds}^{(1)}$ (second-quadrant $\\phi_{ds}^{(1)}\\approx2.43$) and old $\\Delta\\phi_{ds}$ law evaluated at $Q_s=1$ (175× scale error, wrong sign). Reason: corrected to $\\omega_{ds}^{(1)}=+I_{ds}^{(1)}<0$, $\\phi_{ds}^{(1)}=\\pi+\\arctan(\\sqrt{3}/2)\\approx3.8553$, and $\\Delta\\phi_{ds}=-(\\sqrt{3}/18144)Q_s(1264Q_s^2-459)$ with sign flip at $Q_s^*\\approx0.603$. Corrected forms live in §6.6.",
+      "repair": "Retain combined historical negative key: old ω_ds=−I_ds, second-quadrant branch and old Q_s=1 evaluation/wrong-sign drift withdrawn. Corrected ALG seed at d₀=0 has I_ds=ω_ds=−Q_s²/16, φ=π+atan(√3/2); corrected leading birth-gauge Δφ_ds=−√3 Q_s(1264Q_s²−459)/18144. Reported 175× scale error and flip at √(459/1264) attributed, not independently recomputed. Keep L1045 seed and L1053 law as separate positive results; L1199 duplicate context, no global phase-lock, bottleneck or physical cascade conclusion. Preserve sign/representation/leading-order scope.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-05",
+        "A-GEN-07",
+        "A-GEN-11",
+        "A-GEN-23",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1392,
+        "decl_text": "**[FAIL | RID: GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT]** Prior birth-symmetry sign $\\omega_{ds}^{(1)}=-I_{ds}^{(1)}$ (second-quadrant $\\phi_{ds}^{(1)}\\approx2.43$) and old $\\Delta\\phi_{ds}$ law evaluated at $Q_s=1$ (175× scale error, wrong sign). Reason: corrected to $\\omega_{ds}^{(1)}=+I_{ds}^{(1)}<0$, $\\phi_{ds}^{(1)}=\\pi+\\arctan(\\sqrt{3}/2)\\approx3.8553$, and $\\Delta\\phi_{ds}=-(\\sqrt{3}/18144)Q_s(1264Q_s^2-459)$ with sign flip at $Q_s^*\\approx0.603$. Corrected forms live in §6.6.",
+        "statement_ranges": [
+          [
+            1392,
+            1392
+          ],
+          [
+            991,
+            1001
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1392,
+              1392
+            ],
+            "text": "**[FAIL | RID: GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT]** Prior birth-symmetry sign $\\omega_{ds}^{(1)}=-I_{ds}^{(1)}$ (second-quadrant $\\phi_{ds}^{(1)}\\approx2.43$) and old $\\Delta\\phi_{ds}$ law evaluated at $Q_s=1$ (175× scale error, wrong sign). Reason: corrected to $\\omega_{ds}^{(1)}=+I_{ds}^{(1)}<0$, $\\phi_{ds}^{(1)}=\\pi+\\arctan(\\sqrt{3}/2)\\approx3.8553$, and $\\Delta\\phi_{ds}=-(\\sqrt{3}/18144)Q_s(1264Q_s^2-459)$ with sign flip at $Q_s^*\\approx0.603$. Corrected forms live in §6.6."
+          },
+          {
+            "range": [
+              991,
+              1001
+            ],
+            "text": "This $J_Q$ is the birth-direction/phase-drift rotation operator. The Euclidean form $\\tfrac{\\sqrt{3}}{2}\\begin{psmallmatrix}0&1\\\\-1&0\\end{psmallmatrix}$ is `[FAIL]` for the B-metric (see Appendix B). Phase drift: $\\Delta\\theta_u = (J_Q u)^\\top B G_{3,u}/Q_u$ (note: $u^\\top B J_Q G_{3,u}$ has the wrong sign).\n\n`[CONVENTION]` (v2.7.3) The identity \\(a^\\top B J_Q b=\\tfrac{\\sqrt3}{2}\\omega_{ab}\\) uses the index order \\(\\omega_{ab}=a_2b_1-a_1b_2\\) for the stated \\(J_Q\\). The independent re-derivation confirmed that \\(\\{J_Q^\\top BJ_Q=B,\\ J_Q^2=-I\\}\\) has exactly two solutions \\(\\pm J_Q\\); the documented \\(+\\tfrac{\\sqrt3}{2}\\) sign fixes the branch/index-order pairing. **For calculations in which the orientation convention is transported consistently**, the metric identities are branch-independent and the 9-series amplitude \\(Q_c=c_f^\\top Bc_f\\) is unchanged. This does **not** erase sign-sensitive fixed-policy statements such as GCL-01's leading child/face phase, which must retain their declared orientation and \\(\\kappa\\)-sign conventions. The separate GEN-ART-REDERIV certificate scope is recorded in §8.\n\n`[ALG]` [RID: GEN-ALG-BIRTH-SYMMETRY-SEED] **Birth-symmetry (corrected v2.2).** Exact evaluation, for the certified $s^3$-seeded apex at $d_0=0$: $I_{ds}^{(1)} = \\omega_{ds}^{(1)} = -Q_s^2/16$, hence $\\omega_{ds}^{(1)} = +I_{ds}^{(1)} < 0$ and $\\phi_{ds}^{(1)} = \\pi + \\arctan(\\sqrt{3}/2) \\approx 3.8553$ rad (3rd quadrant). The selected seeded-vector radial channel evaluates to $D_{\\rm birth}^{[s^3]}=\\tfrac{7}{512}Q_s^3=2Q(V_s)$. This is distinct from the seeded-state squared amplitude $Q(V_s)=Q_{d,1}^{[s^3]}=\\tfrac{7}{1024}Q_s^3$ and is not by itself a demonstrated complete next-block increment. The prior $\\omega_{ds}^{(1)}=-I_{ds}^{(1)}$ and second-quadrant branch are `[FAIL]` (Appendix B).\n\n`[ALG]` **Phase-drift law (corrected v2.2).** At birth gauge, to leading order in $Q_s$:\n$$\\Delta\\theta_s = -\\tfrac{19\\sqrt{3}}{2592}Q_s(16Q_s^2+27), \\quad \\Delta\\theta_d = -\\tfrac{\\sqrt{3}}{4536}Q_s(848Q_s^2+783),$$\n$$\\Delta\\phi_{ds} = -\\tfrac{\\sqrt{3}}{18144}Q_s(1264Q_s^2-459).$$\nSign flip at $Q_s^* = \\sqrt{459/1264}\\approx0.603$. The entire primitive window $Q_s \\in (0, 0.1]$ is cascade-favorable ($\\Delta\\phi_{ds}>0$); total drift over a race window is $\\approx 23°$. **Phase coherence is not the cascade bottleneck.** The prior $\\Delta\\phi_{ds}$ law (evaluated at $Q_s=1$; 175× scale error, wrong sign) is `[FAIL]` (Appendix B).\n"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1053,
+        "id": "GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT",
+        "old_text": "*GEN:phase-drift-law ALG | birth gauge, leading in Q_s: Δθ_s=−(19√3/2592)Q_s(16Q_s²+27); Δθ_d=−(√3/4536)Q_s(848Q_s²+783); Δφ_ds=−(√3/18144)Q_s(1264Q_s²−459); flip Q_s*=√(459/1264)≈0.603; Q_s∈(0,0.1] cascade-favorable; race drift ≈23°; RES phase coherence not the bottleneck | old law (Q_s=1, 175× error, wrong sign) FAIL (GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT) | @§6.6",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Exact keyed negative/nonuse subrecord, not positive result, live scientific proof or new task; retain original owner FAIL and qualify its domain."
+      },
+      "prior_candidates": [
+        [
+          1045,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1053,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 1392,
+        "id": "GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT",
+        "marker": "FAIL",
+        "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+        "atlas_route": "L1045,1053,1199",
+        "kind": "OPERATIVE_FAIL",
+        "scope": "Wrong birth sign and old phase-drift law; corrected seed values/leading law live."
+      },
+      "reference_only_loci": [
+        {
+          "line": 1045,
+          "text": "GEN-ALG-BIRTH-SYMMETRY-SEED ALG | s³-seeded apex, d₀=0: I_ds^(1)=ω_ds^(1)=−Q_s²/16 ⇒ φ_ds^(1)=π+arctan(√3/2)≈3.8553 (3rd quadrant); D_birth^[s³]=7/512Q_s³=2Q(V_s), the selected seeded-vector radial channel — distinct from the seeded-state amplitude Q(V_s)=Q_{d,1}^[s³]=7/1024Q_s³ and not by itself a demonstrated complete next-block increment | old ω=−I and second-quadrant branch FAIL (GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT) | the former §6.6 [THM] grade is a corrected claim (GEN App. B), values unchanged | ≡ TRIAD T6U I_{V_s,s} (TRIAD v1.7 imports it as [THM]; F30) | exact evaluation at seed GEN-ART-G3D-SEED; also from the printed 𝒫₄ through GEN-ALG-P4-DRIFT-IDENTITY ([indep-INB] gate G8) | >D4b phase-bridge harness (cross-reference there) | @§6.6",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-FAIL-SINGLE-NEIGHBOR-CASCADE",
+      "home": 1201,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "FAIL",
+      "action": "RETAIN_SCALAR_CLOSURE_NONUSE",
+      "scope": "**[FAIL | RID: GEN-FAIL-SINGLE-NEIGHBOR-CASCADE]** \"Single coherent $K_4$ neighbor suffices for cascade\" / \"$\\lambda_{\\min}\\Rightarrow\\lambda_0=\\lambda_{\\min}/m$ from gluing identical cells\". Reason: object mismatch — the abstract injector $\\varepsilon=\\lambda Q_d$ is barrier-free, whereas a physical $K_4$ neighbor contributes the full $\\mathcal{P}_4$ with its own barriers; the $\\mathcal{P}_4=0$ ceiling cannot be broken by identical-cell aggregation. Cascade requires a non-$\\mathcal{P}_4$ source (OPEN-GEN-II-7B).",
+      "repair": "Barrier-free abstract injector ε=λQ_d is not a full physical K4 neighbor with P4 barriers; preserve rejection of deriving λ₀=λ_min/m from that identification. Multiplying identical scalar P4 terms preserves their zeros, not an arbitrary network vector field, invariant basin or general no-cascade theorem. Reduced-wrapper non-P4 source requirement remains scoped; full UV dynamics and other physical channels OPEN. No blanket refutation of single-neighbor or coherent network behavior.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-04",
+        "A-GEN-07",
+        "A-GEN-08",
+        "A-GEN-13"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1394,
+        "decl_text": "**[FAIL | RID: GEN-FAIL-SINGLE-NEIGHBOR-CASCADE]** \"Single coherent $K_4$ neighbor suffices for cascade\" / \"$\\lambda_{\\min}\\Rightarrow\\lambda_0=\\lambda_{\\min}/m$ from gluing identical cells\". Reason: object mismatch — the abstract injector $\\varepsilon=\\lambda Q_d$ is barrier-free, whereas a physical $K_4$ neighbor contributes the full $\\mathcal{P}_4$ with its own barriers; the $\\mathcal{P}_4=0$ ceiling cannot be broken by identical-cell aggregation. Cascade requires a non-$\\mathcal{P}_4$ source (OPEN-GEN-II-7B).",
+        "statement_ranges": [
+          [
+            1394,
+            1394
+          ],
+          [
+            1003,
+            1003
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1394,
+              1394
+            ],
+            "text": "**[FAIL | RID: GEN-FAIL-SINGLE-NEIGHBOR-CASCADE]** \"Single coherent $K_4$ neighbor suffices for cascade\" / \"$\\lambda_{\\min}\\Rightarrow\\lambda_0=\\lambda_{\\min}/m$ from gluing identical cells\". Reason: object mismatch — the abstract injector $\\varepsilon=\\lambda Q_d$ is barrier-free, whereas a physical $K_4$ neighbor contributes the full $\\mathcal{P}_4$ with its own barriers; the $\\mathcal{P}_4=0$ ceiling cannot be broken by identical-cell aggregation. Cascade requires a non-$\\mathcal{P}_4$ source (OPEN-GEN-II-7B)."
+          },
+          {
+            "range": [
+              1003,
+              1003
+            ],
+            "text": ""
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1201,
+        "id": "GEN-FAIL-SINGLE-NEIGHBOR-CASCADE",
+        "old_text": "rejected cascade routes FAIL | GEN-FAIL-HYP-A: a neighbour at its 𝒫₄ fixed point has G_{3,d}=0 ⇒ zero apex projection; below it ≈13% transient · GEN-FAIL-HYP-C: uniform φ_ds spread gives ⟨𝒫₄⟩≈−4.58e−5<0, ≈1.7× worse than an isolated cell · GEN-FAIL-INCOHERENT-SEEDING: λ_eff=mλ₀², λ₀=λ_min/m ⇒ λ_eff→0; RTG edge sharing is coherent (zero-sum holonomy) · GEN-FAIL-SMOOTH-CHI-PARAM: coherence is a phase transition (mλ₀ vs mλ₀²), not a tunable χ∈[0,1] · GEN-FAIL-SINGLE-NEIGHBOR-CASCADE: a barrier-free injector ε=λQ_d ≠ a physical K4 neighbour (full 𝒫₄ with barriers) · no-RID FAIL: dyad alone fixes κ_phys/α_f/w (SG-5, SG-M-1); α_f=c₀|w| without single-jet; foam neutrality as theorem; κ_RTG as free parameter; 120° pattern | @GEN",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Exact keyed negative/nonuse subrecord, not positive result, live scientific proof or new task; retain original owner FAIL and qualify its domain."
+      },
+      "prior_candidates": [
+        [
+          1201,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B8b": {
+        "source_line": 1394,
+        "id": "GEN-FAIL-SINGLE-NEIGHBOR-CASCADE",
+        "marker": "FAIL",
+        "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+        "atlas_route": "L1201",
+        "kind": "SCOPED_FAIL",
+        "scope": "Barrier-free injector is not physical neighbor; identical-cell scalar wrapper, A-GEN-07."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_GEN_ids": [
+    {
+      "id": "GEN-ART-SATURATION",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-G3D-SEED",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-DELTA-QS-SHADOW",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-JQ-PHASEDRIFT",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-REDERIV",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PURE-CHIRAL",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHI-2TO3",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-G2-CHRONO",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-P4-PRIMITIVE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHASE-AVG",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHASE-CLOSURE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-QH-NOGO",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-FACE-LIFT",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-SOURCED-JUNCTION",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-WPHASE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-REGGE-BRIDGE",
+      "kind": "ARTIFACT_ID"
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 1177,
+      "old_text": "GEN-IMPORT-P0-DYADIC CAND | λ=e^{iF_f/2}, F_f=2π/3 (ALG exact, DYAD); E_full/E_half=4; the ×4 rescue is not certified (SG-15); RES·c: a ×2 amplitude verdict needs (1) an h↔‖H‖_B bridge ∧ (2) an energy∝amplitude² constitutive relation | <DYAD-CAND-P0-DYADIC | ≡ UVM-RESULT-AUDIT1 | @GEN§2",
+      "action": "RETAIN_CONDITIONAL_IMPORT_AND_BOTH_BRIDGES",
+      "reason": "Retain CAND for representation lift, RESULT only for conditional calibration and typed norm refinement. Actual DYAD v6.4.13 pin, earlier v6.4.11/v6.4.10 retained as history; exact producer identity λ=e^{iF_f/2}, F_f=2π/3 and energy ratio 4 do not certify a ×4 amplitude rescue. Only with BOTH source/HINDEX pipeline bridge and explicit E proportional to amplitude² constitutive law is amplitude factor 2 admissible. Norm homogeneity alone is insufficient; conditional ‘~2× short’ is not a certified physical deficit. Covariant gI:V→V* norm 2|g|, raised gB⁻¹ same norm, numerical endomorphism gI is distinct with norm |g|; 9C extra premise where invoked. T6s/T6t context does not close source/energy bridges. Preserve exact historical pin, no fresh use-edge acceptance."
+    },
+    {
+      "line": 1201,
+      "old_text": "rejected cascade routes FAIL | GEN-FAIL-HYP-A: a neighbour at its 𝒫₄ fixed point has G_{3,d}=0 ⇒ zero apex projection; below it ≈13% transient · GEN-FAIL-HYP-C: uniform φ_ds spread gives ⟨𝒫₄⟩≈−4.58e−5<0, ≈1.7× worse than an isolated cell · GEN-FAIL-INCOHERENT-SEEDING: λ_eff=mλ₀², λ₀=λ_min/m ⇒ λ_eff→0; RTG edge sharing is coherent (zero-sum holonomy) · GEN-FAIL-SMOOTH-CHI-PARAM: coherence is a phase transition (mλ₀ vs mλ₀²), not a tunable χ∈[0,1] · GEN-FAIL-SINGLE-NEIGHBOR-CASCADE: a barrier-free injector ε=λQ_d ≠ a physical K4 neighbour (full 𝒫₄ with barriers) · no-RID FAIL: dyad alone fixes κ_phys/α_f/w (SG-5, SG-M-1); α_f=c₀|w| without single-jet; foam neutrality as theorem; κ_RTG as free parameter; 120° pattern | @GEN",
+      "action": "ADD_FIVE_DISTINCT_NEGATIVE_KEYED_SUBRECORDS_WITH_SCOPE",
+      "reason": "Keep exact FAIL keys, original owner text and A-GEN-04/07/08 referrals. Retain separate no-RID negatives, no recount or positive exclusion beyond model scope."
+    },
+    {
+      "line": 1052,
+      "old_text": "GEN-ART-JQ-PHASEDRIFT ALG | Δθ_u=(J_Qu)ᵀBG_{3,u}/Q_u (uᵀBJ_QG has wrong sign); Euclidean (√3/2)[[0,1],[−1,0]] FAIL for B | GEN-FAIL-OLD-JQ | @§6.6",
+      "action": "KEEP_NEGATIVE_KEY_SEPARATE_FROM_ARTIFACT_ID",
+      "reason": "Old scaled Euclidean quarter-turn fails declared B-metric pairing. Keep corrected J_Q=(1/√3)[[1,−2],[2,−1]], declared omega index order and paired orientation convention; branch ±J_Q must be transported consistently. Retain distinction (J_Qu)ᵀBG3,u vs wrong-sign uᵀBJ_QG3,u, not general rejection of Euclidean rotations or every use of J. Exact FAIL key separate from GEN-ART-JQ-PHASEDRIFT artifact identity (reserved); L1197 duplicate context only."
+    },
+    {
+      "line": 1053,
+      "old_text": "*GEN:phase-drift-law ALG | birth gauge, leading in Q_s: Δθ_s=−(19√3/2592)Q_s(16Q_s²+27); Δθ_d=−(√3/4536)Q_s(848Q_s²+783); Δφ_ds=−(√3/18144)Q_s(1264Q_s²−459); flip Q_s*=√(459/1264)≈0.603; Q_s∈(0,0.1] cascade-favorable; race drift ≈23°; RES phase coherence not the bottleneck | old law (Q_s=1, 175× error, wrong sign) FAIL (GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT) | @§6.6",
+      "action": "KEEP_NEGATIVE_KEY_SEPARATE_FROM_CORRECTED_RESULT",
+      "reason": "Retain combined historical negative key: old ω_ds=−I_ds, second-quadrant branch and old Q_s=1 evaluation/wrong-sign drift withdrawn. Corrected ALG seed at d₀=0 has I_ds=ω_ds=−Q_s²/16, φ=π+atan(√3/2); corrected leading birth-gauge Δφ_ds=−√3 Q_s(1264Q_s²−459)/18144. Reported 175× scale error and flip at √(459/1264) attributed, not independently recomputed. Keep L1045 seed and L1053 law as separate positive results; L1199 duplicate context, no global phase-lock, bottleneck or physical cascade conclusion. Preserve sign/representation/leading-order scope."
+    }
+  ],
+  "assertions": [
+    "Eight exact pinned input blobs",
+    "Eight exact source declarations in inventory order",
+    "Exact disjoint 1+7 partition; 16 artifact identities reserved",
+    "Exact selected Atlas locators",
+    "B8b prior import and all seven negative routes matched",
+    "Global previous counts and nonapplication",
+    "Historical pin and both bridge guards",
+    "Prior owner referrals preserved rather than treated as established claims",
+    "Exact operative negative/sign and convention locators",
+    "Five shared negative keys at L1201, two separate negative contexts, one import node",
+    "All cited D4A finding keys present"
+  ],
+  "limitations": [
+    "No scientific proof, native checker, evidence authentication, applied coverage or independent review.",
+    "Negative records remain typed nonuse guards with exact historical keys; no positive result, new exclusion of entire identity, general physical refutation or new task is inferred.",
+    "Historical actual pins retained; no source repin, new G4 edge acceptance, physical selection or numerical deficit.",
+    "Original 354 findings and 725 identities unchanged; prior UVM unresolved cases and manifest discrepancy survive; GEN remaining 16 artifact identities, G3-B OPEN_PARTIAL, G8 NOT READY."
+  ]
+}

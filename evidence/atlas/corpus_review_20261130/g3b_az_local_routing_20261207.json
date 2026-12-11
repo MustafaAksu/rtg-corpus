@@ -1,0 +1,515 @@
+{
+  "schema": "atlas-g3-b8b-az-local-routing/1",
+  "status": "DRAFT_UNAPPLIED",
+  "date": "2026-12-07",
+  "preparer": "GPTATLASOWN03",
+  "claim": "00091",
+  "draft_parent": "3b4e0ecf84028f70d312a8ffae02ad99d212e5c1",
+  "freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "inputs": {
+    "source": {
+      "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+      "blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+      "tag": "az-v0.10",
+      "tag_commit": "062a1728d8b98aa026c751ecc77d45026538a8ca"
+    },
+    "atlas": {
+      "path": "atlas/RTG_STATE_ATLAS.md",
+      "blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+    },
+    "inventory": {
+      "path": "evidence/atlas/corpus_review_20261130/g3a_discrete_historical.json",
+      "blob": "1562d515132d5d99a7d9a307f79dd338ed84bb86"
+    },
+    "d5": {
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+      "blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec"
+    }
+  },
+  "checks": {
+    "description": "Exact frozen blobs and bounded structural/locator assertions, no native checker or scientific replay.",
+    "assertions": 13
+  },
+  "counts": {
+    "provisional_rows": 4,
+    "repeated_inline_reference": 1,
+    "prior_ids": 25,
+    "lifecycle_rows": 4,
+    "engineering_id": 1,
+    "prior_results": 5,
+    "prior_export_contracts": 3,
+    "local_guards": 7,
+    "programme_guard_uses": 3,
+    "risk_rows": 15,
+    "history_rows": 17,
+    "fail_markers": 4,
+    "retracted_markers": 6,
+    "cor_markers": 7,
+    "selected_local_exceptions": 11
+  },
+  "heads": [
+    {
+      "atlas_line": 464,
+      "slug": "*AZ:A-heur",
+      "source_loci": "253–263",
+      "role": "KEEP_HEUR",
+      "scope": "Explicit arithmetic mechanisms rather than primality; not a new DYAD theorem, nor a cross-branch equivalence. Thread A remains reference-only."
+    },
+    {
+      "atlas_line": 1360,
+      "slug": "*AZ:retractions",
+      "source_loci": "398–432,644–649",
+      "role": "HISTORY_AND_SCOPED_NONUSE",
+      "scope": "Keep six Thread C retractions distinct from surviving low-order ALG and scoped NUM. Odd closed-walk witness distinct from source-reported trace 4212 whose graph locator needs recovery; A-AZ-04. Do not generalize to every angular diagnostic."
+    },
+    {
+      "atlas_line": 1364,
+      "slug": "*AZ:B-ledger",
+      "source_loci": "511,530–543",
+      "role": "REFERENCE_LEDGER_ONLY",
+      "scope": "Actual tdrg-v2.12.15 context pin; no science migration. Parent-child kinematics conditional, census law and result grade distinct; S1/S2 diagnostics do not depend on these formulae as proof. Do not repin to v2.13."
+    },
+    {
+      "atlas_line": 1365,
+      "slug": "*AZ:A-ledger",
+      "source_loci": "510,513–528",
+      "role": "REFERENCE_LEDGER_ONLY",
+      "scope": "Actual dyad-v6.4.24 pin, earlier v6.4.23 source reading; no local proof claim. Preserve imported subclause scopes and missing-slot evidence limits; A-heur reference is not another HEUR identity."
+    }
+  ],
+  "lifecycle": [
+    {
+      "source_line": 149,
+      "id": "AZ-OPEN-SCOPE-ZETA",
+      "kind": "LIFECYCLE_ID",
+      "status": "PARTIAL",
+      "scope": "Static candidate excluded at registered scope, dynamical observable open.",
+      "atlas_literal_lines": [
+        1379
+      ]
+    },
+    {
+      "source_line": 164,
+      "id": "AZ-OPEN-SCOPE-ARITH",
+      "kind": "LIFECYCLE_ID",
+      "status": "ACTIVE",
+      "scope": "Bridge-candidate definition requires OPEN-P1 and SG-AZ-7.",
+      "atlas_literal_lines": [
+        1379
+      ]
+    },
+    {
+      "source_line": 174,
+      "id": "AZ-OPEN-PROMO",
+      "kind": "LIFECYCLE_ID",
+      "status": "ACTIVE",
+      "scope": "Level B promotion conditions not yet complete; provenance must be declared.",
+      "atlas_literal_lines": [
+        1362,
+        1363,
+        1379
+      ]
+    },
+    {
+      "source_line": 186,
+      "id": "AZ-OPEN-ENG-BLOCKERS",
+      "kind": "ENGINEERING_ID",
+      "status": "CLOSED_ENGINEERING",
+      "scope": "Five blockers and three engineering-open items; actual evidence availability separate.",
+      "atlas_literal_lines": []
+    },
+    {
+      "source_line": 187,
+      "id": "AZ-OPEN-EDGE-EXPORT",
+      "kind": "LIFECYCLE_ID",
+      "status": "CLOSED_EXPORT_CONVENTION",
+      "scope": "Both orientations of each symmetric pair. Source-reported malformed export/routine issue not a theorem that arbitrary directed Hashimoto operators are undefined.",
+      "atlas_literal_lines": [
+        1281
+      ]
+    }
+  ],
+  "results": [
+    {
+      "source_line": 157,
+      "id": "TDRG-AZ-STATIC-ZN-4Q",
+      "role": "NUM_DIAGNOSTIC",
+      "atlas_candidate_line": 1358,
+      "scope": "AZ-owned despite prefix. Chain1 N120 Null0/1 statistical comparison and Chain2 per-q geometry control N120/180/240 separate. Replace odd-prime-factor generalization by q=3,5,15; A-AZ-02."
+    },
+    {
+      "source_line": 282,
+      "id": "AZ-NUM-TOKRES-S1",
+      "role": "NUM_DIAGNOSTIC",
+      "atlas_candidate_line": 1362,
+      "scope": "Paired intervention, finite endpoint, PC1/2 confirmatory vs PC3/4 supportive; PC4 mixture, equivalence margin; both-slot sham subset prior referral A-AZ-03/05. No mechanism."
+    },
+    {
+      "source_line": 303,
+      "id": "AZ-NUM-TOKRES-S2",
+      "role": "NUM_DIAGNOSTIC",
+      "atlas_candidate_line": 1363,
+      "scope": "Separate calibrated and fixed endpoints; 10 contrasts, nominal simultaneous coverage; no N-scaling or mechanism inference."
+    },
+    {
+      "source_line": 361,
+      "id": "PROP-AZ-CORE-EQUIV",
+      "role": "THM_OWNER_SCOPE",
+      "atlas_candidate_line": 1357,
+      "scope": "Finite simple undirected bidirected graph; nonbacktracking at closing step; proof basis distinct from finite corroboration and missing original enumeration. Not strong connectivity."
+    },
+    {
+      "source_line": 382,
+      "id": "AZ-ALG-ANTIPODAL-LOWORDER",
+      "role": "ALG_OWNER_SCOPE",
+      "atlas_candidate_line": 1360,
+      "scope": "Retain low-order result separately from retired spectral claim. Four-cycle construction scope even N, integer 1<=k<N/6 (A-AZ-01 referral); odd Lk>=N/2 removes obstruction only, not existence. Proposed dedicated result home; no assertion existing retraction row covers it."
+    }
+  ],
+  "guards": [
+    {
+      "source_line": 195,
+      "key": "SG-PROG-1",
+      "role": "PROGRAMME_USE_GUARD",
+      "text": "**[SG-PROG-1]** (cross-branch physical use). No physical law, coefficient, observable identification or evidential strengthening passes between the discrete and continuous branches of this study without a named, proved bridge. This is the primary firewall governing Thread B (§4) of this study. `[import: RTG_PROGRAMME_OVERVIEW v1.4 §8 | SG-PROG-1]`",
+      "detail": null
+    },
+    {
+      "source_line": 197,
+      "key": "SG-PROG-2",
+      "role": "PROGRAMME_USE_GUARD",
+      "text": "**[SG-PROG-2]** (model selection is not local proof status). All Thread A results (§4.1) are conditional on the selected continuous generator and are not described as physically primitive while OPEN-P0 is open. `[import: RTG_PROGRAMME_OVERVIEW v1.4 §8 | SG-PROG-2]`",
+      "detail": null
+    },
+    {
+      "source_line": 199,
+      "key": "SG-PROG-4",
+      "role": "PROGRAMME_USE_GUARD",
+      "text": "**[SG-PROG-4]** (document location does not create transfer authority). This study's Tier 5 hub placement is not a bridge: Thread B/C items are not injected into Thread A or vice versa. `[import: RTG_PROGRAMME_OVERVIEW v1.4 §8 | SG-PROG-4]`",
+      "detail": null
+    },
+    {
+      "source_line": 201,
+      "key": "SG-AZ-1",
+      "role": "LOCAL_GUARD",
+      "text": "**[SG-AZ-1] — No RH claim.**  ",
+      "detail": "No statement in this study may be interpreted as a proof, disproof, reformulation, or physical derivation of the Riemann Hypothesis. The RH appears here as historical motivation only (§1.2).  "
+    },
+    {
+      "source_line": 205,
+      "key": "SG-AZ-2",
+      "role": "LOCAL_GUARD",
+      "text": "**[SG-AZ-2] — Arithmetic resonance is not prime mysticism.**  ",
+      "detail": "Prime and composite distinctions are relevant in this study only through explicitly defined mechanisms: resonance closure, divisibility obstruction, memory length, cyclic return period, spectral gap, transfer determinant, or graph-zeta diagnostics. Vague appeals to \"primes appearing\" or \"prime structure underlying RTG\" are not permissible.  "
+    },
+    {
+      "source_line": 209,
+      "key": "SG-AZ-3",
+      "role": "LOCAL_GUARD",
+      "text": "**[SG-AZ-3] — Cross-branch firewall.**  ",
+      "detail": "Dyadic $p$-resonance results (Thread A) and TDR-G graph-zeta results (Thread C) remain in separate threads under SG-PROG-1 and SG-PROG-4 until a named bridge theorem connects them. Thread B items are bridge-candidates only; they are not active imports.  "
+    },
+    {
+      "source_line": 213,
+      "key": "SG-AZ-4",
+      "role": "LOCAL_GUARD",
+      "text": "**[SG-AZ-4] — Zeta diagnostics are observables, not ontology.**  ",
+      "detail": "A zeta or transfer determinant computed from a graph or operator is a diagnostic object unless explicitly proved to select dynamics, bridge layers, or observables in a named derivation.  "
+    },
+    {
+      "source_line": 217,
+      "key": "SG-AZ-5",
+      "role": "LOCAL_GUARD",
+      "text": "**[SG-AZ-5] — Provenance guard for imported graph-zeta results.**  ",
+      "detail": "No graph-zeta result may be registered here, or imported elsewhere from here, unless it declares: (i) the graph object (G_T / Core(G_T) / G_birth(w) / G_cumulative), (ii) the spectrum mode (full-spectrum / leading-K / trace-moment), (iii) the null model used, (iv) the eps-angle convention for zero-eigenvalue handling, (v) the script version, (vi) the artifact paths, and (vii) a hash/provenance record.  "
+    },
+    {
+      "source_line": 221,
+      "key": "SG-AZ-6",
+      "role": "LOCAL_GUARD",
+      "text": "**[SG-AZ-6] — Ownership stays in source DSNs.**  ",
+      "detail": "This document does not migrate ownership of any physics result from the Dyadic DSN or TDR-G DSN. Dyadic OPEN 9 sub-items remain owned by `RTG_DYADIC_OSCILLATOR_DSN`. TDR-G OPEN items remain owned by `RTG_DISCRETE_GENESIS_DSN`. This document may cite them as `[import-ref]` but may not retag or restate them as its own results. *(PROP-AZ-CORE-EQUIV and the antipodal-band low-order obstruction are graph-theoretic facts about this study's own Thread C diagnostic objects, owned by this DSN; they are not Dyadic/TDR-G physics results and do not fall under this guard.)*  "
+    },
+    {
+      "source_line": 225,
+      "key": "SG-AZ-7",
+      "role": "LOCAL_GUARD",
+      "text": "**[SG-AZ-7] — Vocabulary similarity is not a bridge theorem.**  ",
+      "detail": "The presence of shared vocabulary between Thread A (cyclic charge $\\chi_p$, divisor structure, subgroup orbits, $p$-resonance) and Thread B/C ($\\mathbb{Z}_N$ cyclic memory, orbit-lattice spacings, $\\gcd$-divisibility, advance spectrum, and now the `4|q` divisor-graded angular rule) does not constitute a bridge theorem. Any claim that Dyadic OPEN 9 arithmetic structures and TDR-G $\\mathbb{Z}_N$ arithmetic are related requires a named bridge theorem registered under OPEN-P1 with explicit derivation.  "
+    }
+  ],
+  "risk": [
+    {
+      "source_line": 455,
+      "text": "| RH motivation | Historical `[HEUR]` only (§1.2) | Any proof, disproof, reformulation, or physical derivation of the Riemann Hypothesis | SG-AZ-1 |",
+      "role": "HIGH_RISK_SCOPE_ROW"
+    },
+    {
+      "source_line": 456,
+      "text": "| Prime relevance | Only through explicit mechanisms | Vague appeal to \"primes appearing\" | SG-AZ-2 |",
+      "role": "HIGH_RISK_SCOPE_ROW"
+    },
+    {
+      "source_line": 457,
+      "text": "| Dyadic OPEN 9 results | `[import-ref]` — ownership stays in Dyadic DSN | Retagging as this study's own `[ALG]`/`[THM]`/`[OPEN]` | SG-AZ-6, SG-AZ-0.4 |",
+      "role": "HIGH_RISK_SCOPE_ROW"
+    },
+    {
+      "source_line": 458,
+      "text": "| Low-degree anti-holomorphic boundary | Dyadic-map-specific `[import-ref]`: $b\\le4$ vanishing, $b=5$ all-$p$ failure | General-coefficient or all-$b\\ge5$ theorem; cross-branch theorem | SG-AZ-6 |",
+      "role": "HIGH_RISK_SCOPE_ROW"
+    },
+    {
+      "source_line": 459,
+      "text": "| TDR-G arithmetic structure | Branch-local / `[bridge-candidate]` from Discrete Genesis v2.12.15 | Active cross-branch import; evidence for Dyadic/bridge claim | SG-PROG-1, SG-AZ-3 |",
+      "role": "HIGH_RISK_SCOPE_ROW"
+    },
+    {
+      "source_line": 460,
+      "text": "| TDR-G BIND3 / advance-spectrum | Three-node/no-birth or specified source scope only | Full TDR-G theorem through star blow-up or continuum bridge | SG-PROG-1, SG-AZ-3 |",
+      "role": "HIGH_RISK_SCOPE_ROW"
+    },
+    {
+      "source_line": 461,
+      "text": "| **Seed-token resonance diagnostic** (`AZ-NUM-TOKRES-S1`) | **`[NUM diagnostic]`: registered paired contrast at $N\\in\\{120,122\\}$, $k=8$, 800 ticks, endpoint $M\\ge100$** | A mechanism; persistence at other $N$, $k/N$, policies, horizons or thresholds; an explanation of TDR-26; a relation to the `4\\|q` rule or to Dyadic/DZT $q=4$; a TDR-G result; grounds for promotion | SG-PROG-1, SG-AZ-3, SG-AZ-7 |",
+      "role": "HIGH_RISK_SCOPE_ROW"
+    },
+    {
+      "source_line": 462,
+      "text": "| **Seed-token resonance diagnostic, Stage 2** (`AZ-NUM-TOKRES-S2`) | **`[NUM diagnostic]`: registered paired contrasts in the cells $(N,k)=(240,16),(242,16),(480,32)$, endpoints $M\\ge\\theta(N)$ at the calibrated horizon and $M\\ge100$ at tick 800, support criterion for $RD>0.05$ with nominal simultaneous coverage** | A mechanism; an $N$-scaling law or $N$-independence; the endpoints as the same event at different $N$; other $k/N$, policies, horizons or thresholds; the order hierarchy below 2; an explanation of TDR-26; a relation to the `4\\|q` rule or to Dyadic/DZT $q=4$; a TDR-G result; grounds for promotion | SG-PROG-1, SG-AZ-3, SG-AZ-7 |",
+      "role": "HIGH_RISK_SCOPE_ROW"
+    },
+    {
+      "source_line": 463,
+      "text": "| TDR-26 discriminator | Branch-local dataset separation `[NUM cross-cell, n=2]`; classifier `[HEUR]` | Theorem-grade, universal, or cross-branch evidence | SG-PROG-1, SG-AZ-3, SG-AZ-7 |",
+      "role": "HIGH_RISK_SCOPE_ROW"
+    },
+    {
+      "source_line": 464,
+      "text": "| **Thread C engineering** | **`[ENG PASS]` — certified, exit-code-gated (§4.3.1); availability of the artifacts per entry in §9** | Treating any single run as certified without its manifest/hash/null provenance | SG-AZ-5 |",
+      "role": "HIGH_RISK_SCOPE_ROW"
+    },
+    {
+      "source_line": 465,
+      "text": "| **PROP-AZ-CORE-EQUIV** | **`[THM]` (proof in §4.3.2), scope: finite simple undirected, both-orientations, no multiedges/self-loops; closed walks non-backtracking at every step including the closing one** | Applying it to arbitrary directed exports or multigraphs; claiming strong connectivity of the transition graph; reading the enumeration certificate as the proof | SG-AZ-6 (Thread-C-owned) |",
+      "role": "HIGH_RISK_SCOPE_ROW"
+    },
+    {
+      "source_line": 466,
+      "text": "| **Antipodal-band low-order obstruction** | **`[ALG]`: no $L=2,3$ closure under $k<N/6$; $L=4$ first constructible closure; odd closure impossible when $Lk<N/2$ (necessary obstruction bound)** | \"$\\operatorname{Tr}(B^L)=0$ for all odd $L$\"; exact 4th-root spectrum; treating $Lk\\ge N/2$ as a sufficiency/existence theorem; promoting the full `4|q` rule to `[ALG]` | §4.3.4 retraction |",
+      "role": "HIGH_RISK_SCOPE_ROW"
+    },
+    {
+      "source_line": 467,
+      "text": "| **`4|q` angular rule** | **`[NUM diagnostic]`: static $\\mathbb{Z}_N$ antipodal-band geometry; the link to the low-order obstruction is `[HEUR]`** | TDR-G dynamical signal; bridge-candidate; analogue of Dyadic subgroup charge | SG-AZ-4, SG-AZ-7 |",
+      "role": "HIGH_RISK_SCOPE_ROW"
+    },
+    {
+      "source_line": 468,
+      "text": "| Graph-zeta diagnostics generally | Certified engine; results require full provenance | Reporting a spectral value without graph object/spectrum mode/null/eps-angle/version/hash | SG-AZ-5 |",
+      "role": "HIGH_RISK_SCOPE_ROW"
+    },
+    {
+      "source_line": 469,
+      "text": "| Continuous $p$-resonance results | Reference-only from Dyadic DSN; conditionally physical under OPEN-P0 | Physically primitive or generator-independent | SG-PROG-2 |",
+      "role": "HIGH_RISK_SCOPE_ROW"
+    }
+  ],
+  "history": [
+    {
+      "source_line": 638,
+      "marker": "FAIL",
+      "text": "`[FAIL]` \"Transfer-Zeta / TDR-G Ensemble\" as complete scope description.  ",
+      "scope": "Historical document framing, not a result."
+    },
+    {
+      "source_line": 639,
+      "marker": "FAIL",
+      "text": "`[FAIL]` $\\mathbb{Z}_N$ arithmetic as an internal Thread B topic (violates SG-PROG-1/4; demoted to bridge-candidate).  ",
+      "scope": "Branch-local topic becomes bridge candidate; no physical migration."
+    },
+    {
+      "source_line": 640,
+      "marker": "FAIL",
+      "text": "`[FAIL]` Prime-horizon transparency as a live conjecture (Dyadic `[FAIL]`, exact $p=7$ counterexample).  ",
+      "scope": "DYAD owner rejection only, AZ reference."
+    },
+    {
+      "source_line": 641,
+      "marker": "FAIL",
+      "text": "`[FAIL]` Any RH-related claim (SG-AZ-1).",
+      "scope": "Constitutional nonclaim, not proof about RH."
+    },
+    {
+      "source_line": 644,
+      "marker": "RETRACTED",
+      "text": "`[RETRACTED]` G_cumulative as the lead spectral signal — degree-only Null0 signal that did not survive the reciprocal-pair/topology-matched Null1 control (ratio ~1.00). The spectral-radius bug primarily affected the Core(G_T) \"generic\" claim, not this retraction.  ",
+      "scope": "Null0 effect does not survive Null1; radius bug distinct."
+    },
+    {
+      "source_line": 645,
+      "marker": "RETRACTED",
+      "text": "`[RETRACTED]` \"Core(G_T)/G_T spectrally generic\" (original README headline) — artifact of the spectral-radius bug (2.879 vs true 3.306).  ",
+      "scope": "Withdraw erroneous radius-based generic headline; not every spectrum genericity question."
+    },
+    {
+      "source_line": 646,
+      "marker": "RETRACTED",
+      "text": "`[RETRACTED]` `4|q` rule as a TDR-G dynamical arithmetic law — reproduced by core-matched random-theta antipodal-band null; reclassified static $\\mathbb{Z}_N$ geometry (TDRG-AZ-STATIC-ZN-4Q).  ",
+      "scope": "Tested angular statistic disqualified as dynamical candidate, not all graph statistics."
+    },
+    {
+      "source_line": 647,
+      "marker": "RETRACTED",
+      "text": "`[RETRACTED]` exact `[ALG]` THM-AZ-ANTIPODAL-4Q v1 (\"$\\operatorname{Tr}(B^L)=0$ all odd $L$\"; \"exact 4th-root eigenphases\") — explicit $N=120,k=8$ length-9 odd closed non-backtracking walk, $\\operatorname{Tr}(B^9)=4212\\ne0$. Salvageable low-order facts retained as `[ALG]` (§4.3.2).  ",
+      "scope": "Odd walk witness rejects all-odd-zero assertion; graph provenance of trace 4212 open; low-order ALG retained."
+    },
+    {
+      "source_line": 648,
+      "marker": "RETRACTED",
+      "text": "`[RETRACTED]` even-non-$4\\mid q$ suppression ($q\\in\\{2,6,10\\}$) as a TDR-G dynamical residue — not stable across $N$ under the core-matched theta null (present $N=120$, gone $N=180$, reversed $N=240$).  ",
+      "scope": "Finite cross-N instability of the tested even-non4 suppression."
+    },
+    {
+      "source_line": 649,
+      "marker": "RETRACTED",
+      "text": "`[RETRACTED]` predicted weakening of the `4|q` rule with larger $k/N$ — falsified ($R_4$ rises 0.75→0.97 with $k$).",
+      "scope": "Finite falsified k/N prediction, not a universal monotonicity theorem."
+    },
+    {
+      "source_line": 652,
+      "marker": "COR",
+      "text": "`[COR]` §6 \"To OPEN M\" (as printed in v0.6): \"the legal correction is $\\times2$, not $\\times4$; applying $\\times4$ is a certified dimensional type error under AUDIT-1-DIMENSIONAL in the OPEN-M ledger.\" Withdrawn as a current statement. Reason: OPEN-M v0.7.1 R16 (`UVM-RESULT-AUDIT1`) withdrew the \"legal $2\\times$\" verdict as a physical conclusion and records that no certified numerical deficit factor exists. Replacement: §6 \"To OPEN M\". The sentence reported an owner reading; it was never an AZ result, and no AZ grade depended on it.",
+      "scope": "Withdraw historical UVM 2x physical verdict, not AZ result."
+    },
+    {
+      "source_line": 655,
+      "marker": "COR",
+      "text": "`[COR]` §4.3.2 / §5 / §0.1, tag of PROP-AZ-CORE-EQUIV (as printed through v0.7): `[THM-ALG]`. Reason: the bare spelling is not a Methodology v1.4 tag, and the printed basis mixed a proof sketch with a finite enumeration whose files are not in the repository. Replacement: `[THM]` on the written proof now in §4.3.2 (PI decision of 12 November 2026); the enumeration is recorded as source-reported corroboration, and a separate finite check is registered (`AZ-ART-CORE-EQUIV-CHECK`). The statement and its scope are unchanged; the reading of \"closed non-backtracking walk\" on which it depends is now explicit.  ",
+      "scope": "Owner THM on written proof; historical machine corroboration distinct; no grade adopted by this audit."
+    },
+    {
+      "source_line": 656,
+      "marker": "COR",
+      "text": "`[COR]` §4.3.2 / §4.3.3 / §5, tag of the link from the low-order obstruction to the `4|q` angular rule (as printed through v0.7): `[HEUR/NUM strong]`. Reason: a mixed tag (Methodology v1.4 §8.4). Replacement: `[HEUR]` for the link, with the numerical observations named as the `[NUM diagnostic]` chains of §4.3.3. No claim is strengthened; the falsified $k/N$ prediction stays recorded. The retraction block of §4.3.4 keeps its registered spelling.  ",
+      "scope": "Separate heuristic link and diagnostic observations."
+    },
+    {
+      "source_line": 657,
+      "marker": "COR",
+      "text": "`[COR]` §3 SG-AZ-7 worked example and §4.3.5 (as printed through v0.7): the `4|q` rule \"is proven static $\\mathbb{Z}_N$ substrate geometry that would appear for *any* antipodal-band graph on *any* $\\mathbb{Z}_N$\", and is \"substrate geometry that any antipodal-band $\\mathbb{Z}_N$ graph would exhibit\". Reason: the universal statement follows neither from the low-order obstruction of §4.3.2 nor from Chain 2 of §4.3.3, which is a `[NUM diagnostic]` at $N\\in\\{120,180,240\\}$ with one null family; taken literally it is false (the full antipodal graph at $k=0$ is a perfect matching, its 2-core is empty and it carries no angular signal). Found in the change-focused review of this edition. Replacement: the rule is reproduced without TDR-G dynamics in the tested null protocol and is therefore not specific to the dynamics; nothing is asserted for every antipodal-band graph or every $N$. The `[NUM diagnostic]` result, the reclassification within its stated scope and the `[bridge-disqualified]` verdict are unchanged.  ",
+      "scope": "Universal static-geometry assertion withdrawn; tested null scope only."
+    },
+    {
+      "source_line": 658,
+      "marker": "COR",
+      "text": "`[COR]` §9, availability (as printed in v0.7): \"none of these files, including the hash registry `AZ-ART-AZV5-REGISTRY`, is in the repository as of this edition\". Reason: a partial recovery was deposited and hash-checked on 11 November 2026. Replacement: the per-entry availability of §9. Three findings of that intake are registered with it: the received registry is the AZ-1A/AZ-1B state of ten files and does not cover `phase2_harness`, which the entry `AZ-ART-AZV5-REGISTRY` listed; the deposited conventions file does not contain CONV-AZ-ANGLE-ZERO; and the deposited files define `G_birth(w)` in two different ways.  ",
+      "scope": "Partial deposit: registry coverage and epsilon-angle state missing; birth-window mismatch."
+    },
+    {
+      "source_line": 659,
+      "marker": "COR",
+      "text": "`[COR]` §4.3.1, scope of the AZ-1B certification as it can be checked: the deposited certification suite reads no TDR-G export, so the \"real TDR-G defect-graph exports\" part of AZ-1B is source-reported (§9). The `[ENG PASS]` record is kept with that limit.  ",
+      "scope": "Synthetic replay does not validate real-export receipt."
+    },
+    {
+      "source_line": 660,
+      "marker": "COR",
+      "text": "`[COR]` Local Tag Aliases: `[ENG-planned]` and `[ENG-historical]` removed, `[import-ref]`, `[ENG-blocker]` and `[ENG-open]` declared as labels and not as aliases of `[ENG]` or `[DEF]`; `[bridge-disqualified]` and `[RESULT diagnostic]` paired with `[from: NUM]` (Methodology v1.4 §3.4, §8.4). No claim changes status by this.",
+      "scope": "Local label/grade normalization, no scientific verdict."
+    }
+  ],
+  "local": [
+    {
+      "source_line": 37,
+      "label": "TDRG-AZ-STATIC-ZN-4Q / TDRG-AZ-EXPORT-BASELINE",
+      "role": "OWNERSHIP_MAP",
+      "scope": "AZ ownership despite TDRG prefix; exporter self-ID is not a scientific RID."
+    },
+    {
+      "source_line": 339,
+      "label": "AZ-1A",
+      "role": "ENGINEERING_RECEIPT",
+      "scope": "Benchmark ladder only; no rerun here."
+    },
+    {
+      "source_line": 344,
+      "label": "AZ-1B",
+      "role": "ENGINEERING_RECEIPT",
+      "scope": "Source-reported real-export scope; synthetic suite separate."
+    },
+    {
+      "source_line": 348,
+      "label": "AZ-1C",
+      "role": "ENGINEERING_RECEIPT",
+      "scope": "Null/statistic/manifest hardening; partial custody."
+    },
+    {
+      "source_line": 436,
+      "label": "AZ-2",
+      "role": "RESULT_FROM_NUM",
+      "scope": "Disqualified tested angular candidate, no Level B; dynamical target still OPEN."
+    },
+    {
+      "source_line": 443,
+      "label": "dynamical graph observable",
+      "role": "UNNUMBERED_OPEN",
+      "scope": "Both degree/reciprocal and geometry null gates; G_birth definition unresolved; inter-birth CV contextual only."
+    },
+    {
+      "source_line": 445,
+      "label": "analytic completion of 4|q",
+      "role": "UNNUMBERED_OPEN",
+      "scope": "Geometry target only, low-order necessary obstruction does not yield full angular rule."
+    },
+    {
+      "source_line": 447,
+      "label": "transfer determinant/poles",
+      "role": "UNNUMBERED_OPEN",
+      "scope": "Untested; no RH claim."
+    },
+    {
+      "source_line": 562,
+      "label": "DEF-AZ-CORE / CONV-AZ-*",
+      "role": "LOCAL_CONVENTION_CUSTODY",
+      "scope": "Partial deposit, missing CONV-AZ-ANGLE-ZERO and frozen manifest convention."
+    },
+    {
+      "source_line": 579,
+      "label": "TDRG-AZ-EXPORT-BASELINE",
+      "role": "LOCAL_ARTIFACT_SELF_ID",
+      "scope": "No AZ-ART RID assigned; adapter and producer linkage unresolved."
+    },
+    {
+      "source_line": 586,
+      "label": "G_birth(w)",
+      "role": "UNRESOLVED_OBJECT_DEFINITION",
+      "scope": "Tick-window vs w-th-birth snapshot; neither is source of registered Phase2 results."
+    }
+  ],
+  "exports": [
+    {
+      "source_line": 547,
+      "id": "AZ-EXPORT-ZETA-SPECTRUM",
+      "text": "- [RID: AZ-EXPORT-ZETA-SPECTRUM] :: Hashimoto/transfer-zeta spectral statistics :: engine `[ENG PASS]`; cross-branch use still blocked by OPEN-P1",
+      "role": "BRIDGE_REQUIRED_CONTRACT"
+    },
+    {
+      "source_line": 549,
+      "id": "AZ-EXPORT-ADVANCE-SPECTRUM",
+      "text": "- [RID: AZ-EXPORT-ADVANCE-SPECTRUM] :: TDR-G advance-spectrum statistics as candidate OPEN-P1 observable :: branch-local until OPEN-P1 defines a bridge observable",
+      "role": "BRIDGE_REQUIRED_CONTRACT"
+    },
+    {
+      "source_line": 550,
+      "id": "AZ-EXPORT-TDR26-BIRTH-WINDOW",
+      "text": "- [RID: AZ-EXPORT-TDR26-BIRTH-WINDOW] :: TDR-26 birth-anchored memory-window discriminator :: branch-local until OPEN-P1 + source batch-scale validation",
+      "role": "BRIDGE_REQUIRED_CONTRACT"
+    }
+  ],
+  "limits": [
+    "Overlapping locator populations, original 354 findings/725 identities unchanged. Four printed FAIL markers include remit/history, not four new theorem failures.",
+    "Governing source is AZ, distinct from DZT. TDRG-AZ prefix does not indicate TDR-G ownership. Selected local/unnumbered scan not exhaustive.",
+    "Actual artifact custody, proof review, typed use and semantic homes remain open. No campaign, native replay, independent review, canonical change, source repin, merge or adoption."
+  ]
+}

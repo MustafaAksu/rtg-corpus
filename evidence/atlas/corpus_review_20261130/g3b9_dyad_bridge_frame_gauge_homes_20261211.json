@@ -1,0 +1,1011 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.7",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN07",
+  "claim": "00210",
+  "parent": "b24cf3c6d4757ce4b021d412b0775d6c62c4eb3d",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "tag": "atlas-v0.15",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+  },
+  "sources": {
+    "DYAD": {
+      "tag": "dyad-v6.4.24",
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "commit": "f0af6392ed560b55aedc640bc166f0b87f612f7c",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+      "bytes": 285321,
+      "lines_LF": 1638,
+      "manifest_sha256": "10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    },
+    "RECOG": {
+      "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846"
+    },
+    "TRIAD": {
+      "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957"
+    },
+    "GEN": {
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 3,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 428,
+    "cumulative_B9_dispositions": 431,
+    "remaining_prior_identity_rows": 294,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 3,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 26,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 38,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 1,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-A1A2-LIEGAUGE",
+      "home": 370,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_CONVENTION_FIXED_A1A2_LIMIT_EVIDENCE",
+      "scope": "OPEN17 closed through a2 only, convention-specific intrinsic projection coefficients in Lie strict-kernel gauge.",
+      "repair": "Retain L370 with exact owner ALG grade and explicit SG-10/SG-19 archival convention. a1=559 sqrt(15)/4860, a2=86775991 sqrt(15)/755827200. Neither is the final conjugacy-chart phase/memory coefficient or gauge-universal projection. Distinguish OPEN17 coefficient closure from OPEN16 full observable/history dependence and R11 chart closure. Prior B7b basename candidate open17_a2.py is now read at frozen path upload/corpus-originals-20261123/open17_a2.py, blob 333890a4cbdfd4a1468ca96381720938e507b8bf; source's artifact row has no original hash. Header describes exact derivation chain and a 400-dps confirmation; inspected executable uses fixed raw c32/c43 inputs, mpmath 400 dps and tolerance comparison, not degree-7 exact composition or full symbolic proof. Exact rational arithmetic of its printed final a2 expression checked only; no numerical script execution or original artifact authentication. Preserve separate later artifact custody disposition and owner grade; no inference that full proof is recovered. GEN v2.10 §7 historical dyad-v6.4.13 import for programme continuity only, not a local GEN dependency. No export to physical observable.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-08",
+        "A-DYAD-18",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; located code inspected; exact final rational-expression arithmetic only; historical execution and full proof binding not verified. EV-NOT-RERUN.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 631,
+        "decl_text": "`[ALG]` `[conv: Lie strict-kernel gauge]` **OPEN 17 closed:** $a_1=559\\sqrt{15}/4860$, $a_2=86775991\\sqrt{15}/755827200$. `[RID: DYAD-ALG-A1A2-LIEGAUGE]`",
+        "statement_ranges": [
+          [
+            81,
+            85
+          ],
+          [
+            308,
+            308
+          ],
+          [
+            347,
+            347
+          ],
+          [
+            369,
+            369
+          ],
+          [
+            631,
+            631
+          ],
+          [
+            642,
+            642
+          ],
+          [
+            1113,
+            1113
+          ],
+          [
+            1234,
+            1234
+          ],
+          [
+            1459,
+            1459
+          ],
+          [
+            1529,
+            1529
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              81,
+              85
+            ],
+            "text": "`[ALG]` `[conv: Lie strict-kernel gauge]` **OPEN 13 archived.** Archival Lie-gauge 6-step object: $h_4$ exact with coefficients in $\\mathbb{Q}(i\\sqrt3)$ (real parts in $\\mathbb Q$, imaginary parts in $\\mathbb Q\\sqrt3$; exact recomputation `dyad_h4_archival_exact_check.py`, v6.4.21; second route `dyad_h4_real_route_check.py`, exact rational $T^6$ in the real chart, v6.4.22), $c_\\theta^{(6)} = -119\\sqrt{3}/648$. `[COR]` `[v6.4.10]` The historical statement \"$h_3=0$\" refers to the **non-resonant cubic part of the return logarithm** in the archival coordinate change $\\Phi_{\\rm archive}=\\mathrm{id}+h_4+h_{5,\\rm nr}$ (which preserves every raw coefficient through degree 5); it is **not** a statement about the one-step polynomial conjugacy, whose $h_3\\ne0$ (three channels, §6.14, DYAD-ALG-NF6). $c_\\theta^{(6)}$ is retained under its own convention and is not transferred to the conjugacy chart (SG-19; permanent non-transfer guard). The chart quintic phase coefficient is $+\\tfrac{89\\sqrt3}{324}$ (RECOG-ALG-CHART-LAWS); RECOG R11 is CLOSED (RECOG v0.3.2). Gauge-universal formulations remain `[OPEN]`. `DYAD-ALG-LIEGAUGE-NORM`\n\n`[ALG]` `[conv: Lie strict-kernel gauge]` **OPEN 17 closed through $a_2$.** Intrinsic projection coefficients: $a_1 = 559\\sqrt{15}/4860$, $a_2 = 86775991\\sqrt{15}/755827200$. Gauge-universal projection remains `[OPEN]`. `DYAD-ALG-A1A2-LIEGAUGE`\n\n`[ALG]` **OPEN 16 partial.** Alias phase at $U=\\pi/\\tau$: $G_-(\\pi/\\tau) = 1/(1-i\\tau) = 3/7 + (2\\sqrt{3}/7)i$, $\\arg G_- = \\arctan(2\\sqrt{3}/3)$. Full $\\Pi(Q_0,U,\\mathcal{O})$ remains `[OPEN]`. `DYAD-ALG-ALIAS-PHASE`"
+          },
+          {
+            "range": [
+              308,
+              308
+            ],
+            "text": "- **OPEN 17** `DYAD-ALG-A1A2-LIEGAUGE` :: `[ALG]` `[conv: Lie strict-kernel gauge]` ✓ CLOSED through $a_2$ — $a_1=559\\sqrt{15}/4860$, $a_2=86775991\\sqrt{15}/755827200$."
+          },
+          {
+            "range": [
+              347,
+              347
+            ],
+            "text": "**[SG-10]** $\\Im(\\nu_5)$ is not invariant under general real-analytic residual gauge transforms `[FAIL]`. Gauge derivative $d\\Im(u_{32})/d\\lambda = -4\\sqrt{3}/3 \\ne 0$ computed exactly in the implemented diagnostic family. All $c_\\theta$ and $\\Pi(Q_0)$ results carry the Lie strict-kernel gauge convention scope.  "
+          },
+          {
+            "range": [
+              369,
+              369
+            ],
+            "text": "**[SG-19]** Normalization-object guard (v6.4.10). Three distinct operations have historically all been called \"normalization\": (i) the **archival coordinate change** $\\Phi_{\\rm archive}=\\mathrm{id}+h_4+h_{5,\\rm nr}$ (`normalize_p6_liegauge_exact.py`; preserves every raw coefficient through degree 5, $F_4\\ne0$ survives); (ii) the **log-channel projection** $G_{\\rm proj}=\\exp(\\mathscr P_{\\rm keep}\\log F_W)$, $\\mathscr P_{\\rm keep}$ the channel projector onto the retained channels (`normalize_pstep_lie.py`; a defined reduced model, not a solved conjugacy); (iii) the **polynomial conjugacy** $\\mathcal J_{\\le6}(f\\circ h-h\\circ n)=0$ with additive $h$ and the resonant monomial coefficients of each $h_n$ zero (§6.14). A \"normalized coefficient\" claim must name which operation it refers to. $G_{\\rm proj}$ is never called the normalized return. Coefficients are not transferred between operations: the standing example is the obstruction $c^{({\\rm raw},6)}_{05}-a_{05}=\\tfrac{-13+3i\\sqrt3}{576}\\ne0$ (DYAD-ALG-NF6-OBS). Finite jets ($n$, $J$) are stated as finite-order identities, never as all-orders polynomial identities; the actual maps $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact only on their proved domains.  "
+          },
+          {
+            "range": [
+              631,
+              631
+            ],
+            "text": "`[ALG]` `[conv: Lie strict-kernel gauge]` **OPEN 17 closed:** $a_1=559\\sqrt{15}/4860$, $a_2=86775991\\sqrt{15}/755827200$. `[RID: DYAD-ALG-A1A2-LIEGAUGE]`"
+          },
+          {
+            "range": [
+              642,
+              642
+            ],
+            "text": "`[DEF]` `[v6.4.10]` **Operation-labelled objects (SG-19).** The raw values above are six-step raw coefficients (operation-independent). $c_\\theta^{(6)}$, $a_1$, $a_2$ are `[conv: Lie strict-kernel gauge]` quantities of the archival object and are **not** identified with quantities in the conjugacy chart $W=h(z,\\bar z)$ (§6.14). `[v6.4.20]` Permanent transfer guard (SG-19): RECOG R11 is CLOSED and its final-chart ledger confirms the non-transfer (chart quintic phase coefficient $+89\\sqrt3/324$ against the archival $-119\\sqrt3/648$; $245/216\\ne47/54$). The three-channel log-projected model is a reduced model, not the normalized return. The four-object ontology (a)–(d) above is retained. `[ALG]` `[conv: additive degree-six polynomial normalizer of DYAD-ALG-NF6]` The chart resolves the finite-order conjugacy relation $\\mathcal J_{\\le6}(F_W\\circ h-h\\circ J)=0$. This is **not** a zero raw-to-normalized coefficient gap: $[J-F_W]_{(0,5)}=\\tfrac{13-3i\\sqrt3}{576}\\ne0$, $[J-F_W]_{(3,2)}=\\tfrac{19}{144}+\\tfrac{11i\\sqrt3}{24}\\ne0$, and the quartic difference is $-F_4$. With $P=\\mathcal J_{\\le6}F_W$, the polynomial defect $D_{\\rm poly}=P\\circ h-h\\circ J$ starts at degree seven; its bound is part of DYAD-THM-NF-REM (§6.14). The raw coefficient difference, the finite conjugacy residual, and the analytic remainder are distinct objects."
+          },
+          {
+            "range": [
+              1113,
+              1113
+            ],
+            "text": "- `RTG_GENESIS_GEOMETRY_DSN` (v2.10, adopted 3 Nov 2026) — imports $\\mu_6$, $\\tau$, the bridge frame and protection matrix, `DYAD-ALG-NF6`, the OPEN 9 finite ledger, `DYAD-ALG-NU5-P5`, `DYAD-ALG-GLATTICE5`, `DYAD-ALG-ALIAS-PHASE`, `DYAD-ALG-A1A2-LIEGAUGE` and the conditional `DYAD-CAND-P0-DYADIC`. Genesis pins Dyadic v6.4.13 for these rows (historical proof pins; no bulk repin), except `DYAD-ALG-NU5-P5`, which it pins at `dyad-v6.4.23` (§6.11, field label). It also has a scoped import of `DYAD-THM-SMOOTH-EMBEDDING` and `DYAD-THM-SMOOTH-EQUIVARIANT-CHART` at `dyad-v6.4.22` for its §6.3c G-20 note only."
+          },
+          {
+            "range": [
+              1234,
+              1234
+            ],
+            "text": "- [RID: DYAD-ART-OPEN17] :: `open17_a2.py` :: Exact $a_2=86775991\\sqrt{15}/755827200$ :: `[ALG]` `[conv: Lie gauge]`"
+          },
+          {
+            "range": [
+              1459,
+              1459
+            ],
+            "text": "| `DYAD-ALG-A1A2-LIEGAUGE` | ALG | conv: Lie strict-kernel gauge | §6.9 | `open17_a2.py` (DYAD-ART-OPEN17) | not recorded | not recorded | Lie gauge |"
+          },
+          {
+            "range": [
+              1529,
+              1529
+            ],
+            "text": "| `DYAD-ALG-A1A2-LIEGAUGE` | historical | not recorded | not recorded | not recorded | gauge-universal projection OPEN |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 370,
+        "id": "DYAD-ALG-A1A2-LIEGAUGE",
+        "old_text": "DYAD-ALG-A1A2-LIEGAUGE ALG·conv(Lie) | a₁=559√15/4860, a₂=86775991√15/755827200; gauge-universal OPEN | @DYAD§1,§6.9",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          370,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1150,
+            1154
+          ],
+          "text": "### From `RTG_DYADIC_OSCILLATOR_DSN_v6.4.13`\n\nAll imports carry `[scope: conditional on postulated continuous generator T]` and `[scope: local p=6, K=1 dyadic module]`.\n\n- [RID: DYAD-THM-C21] :: $\\mu_6 = -\\frac{1}{2}-i\\tau$, $\\tau=2\\sqrt{3}/3$; $\\lambda=e^{i\\pi/3}$; $A^3=-I$ :: §6.2 six-step healing module",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1164,
+            1164
+          ],
+          "text": "- [RID: DYAD-ALG-A1A2-LIEGAUGE] :: $a_1=559\\sqrt{15}/4860$, $a_2=86775991\\sqrt{15}/755827200$ `[conv: Lie gauge]` :: §2 OPEN 17 (programme continuity only)",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1211,
+            1211
+          ],
+          "text": "- **OPEN 17 — Dyadic $a_2$ computation:** closed under its declared convention in `RTG_DYADIC_OSCILLATOR_DSN_v6.4.13` `[RID: DYAD-ALG-A1A2-LIEGAUGE]`; representation/observable transport remains separately scoped; not a direct Genesis dependency.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null,
+      "inspected_code": {
+        "path": "upload/corpus-originals-20261123/open17_a2.py",
+        "git_blob": "333890a4cbdfd4a1468ca96381720938e507b8bf",
+        "status": "EV-CODE_NOT_EXECUTED",
+        "original_identity": "UNVERIFIED_NO_SOURCE_RECORDED_HASH",
+        "prior_B7b_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee",
+        "lines": [
+          {
+            "range": [
+              5,
+              39
+            ],
+            "text": "RTG OPEN 17 — Second-order projection coefficient a₂  [ALG by convention (Lie gauge)]\r\n\r\nRESULT:\r\n  a₂ = 86775991·√15 / 755827200  ≈  0.44465450303143985\r\n\r\nCORRECTION NOTE:\r\n  Earlier session used factor 5 for A₂[0,0].\r\n  Corrected factor = 7 = 2k+1 for k=3 (monomial degree 2k+1=7).\r\n  Derivation: for c·Z^{k+1}Z̄^k = c·Q^k·Z, the perturbation\r\n    δZ = Z(ξ+iψ) gives δ(c·Q^k·Z) = c·Q^k·Z·((2k+1)ξ + iψ)\r\n  → A_k = [[(2k+1)R, -S], [(2k+1)S, R]]   where c = R+iS.\r\n  k=2 → factor=5 for A₁ ✓; k=3 → factor=7 for A₂ (corrected).\r\n\r\nDERIVATION CHAIN:\r\n  1. F^6 through degree 7 (exact fraction arithmetic, Python/fractions module)\r\n  2. Lie log: V = log(F^6) through degree 7 (BCH inversion)\r\n  3. Extract raw MAP resonant channels in W = (ρ+ωη) coordinates:\r\n       c₃₂^raw = -77/216 + (97√3/648)i    [degree 5, m-n=1, k=2]\r\n       c₄₃^raw = -31/864 + (307√3/864)i   [degree 7, m-n=1, k=3]\r\n  4. Build A-matrices with (2k+1) factors:\r\n       A₁ = [[-385/216, -97√3/648], [485√3/648, -77/216]]   (factor 5)\r\n       A₂ = [[-217/864, -307√3/864], [2149√3/864, -31/864]] (factor 7)\r\n  5. Second-order eigenvector perturbation theory:\r\n       a₂ = Im(x₂/x₀ − (x₁/x₀)²/2)\r\n  6. Closed formula with c₄₃ = R+is√3, R=-31/864, s=307/864:\r\n       a₂ = √15·(31167871/755827200 − (2/5)R + s/6)\r\n          = √15·(86775991/755827200)\r\n  7. PSLQ-confirmed at 400 dps (error < 5×10⁻⁴⁰²).\r\n\r\nSTRUCTURAL NOTES:\r\n  - Denominator: 755827200 = 2⁹·3¹⁰·5² = 32·4860²\r\n  - Numerator: 86775991 = 1097×79103 (both prime, no pattern with 559=13×43)\r\n  - Both a₁ and a₂ ∈ Q(√15)\r\n  - c₁₆^raw and c₇₀^raw do NOT enter a₂; they feed O(Q₀²) alias corrections\r\n  - Convention: Lie strict-kernel gauge. Not gauge-universal.\r"
+          },
+          {
+            "range": [
+              41,
+              82
+            ],
+            "text": "\r\nimport mpmath as mp\r\nmp.mp.dps = 400\r\nfrom mpmath import mpf, mpc, sqrt, pi, atan, nstr, im, re, fabs, pslq\r\n\r\ndef run():\r\n    s3 = sqrt(mpf(3)); s5 = sqrt(mpf(5)); s15 = sqrt(mpf(15))\r\n    tau = 2*s3/3\r\n\r\n    x0 = s3/12 - mpc(0,1)*s5/4\r\n    v0 = mp.matrix([x0, mpc(1)])\r\n    w  = mp.matrix([mpc(1), mpc(-1,s15)/(4*s3)])\r\n    def inner(a,b): return mp.conj(a[0])*b[0] + mp.conj(a[1])*b[1]\r\n\r\n    # Raw MAP resonant channels from degree-7 F^6\r\n    Re_c32 = mpf(-77)/216;  Im_c32 = mpf(97)*s3/648   # k=2, factor=5\r\n    Re_c43 = mpf(-31)/864;  Im_c43 = mpf(307)*s3/864  # k=3, factor=7\r\n\r\n    A1 = mp.matrix([[5*Re_c32, -Im_c32], [5*Im_c32, Re_c32]])\r\n    A2 = mp.matrix([[7*Re_c43, -Im_c43], [7*Im_c43, Re_c43]])  # corrected\r\n\r\n    # First-order\r\n    lam1 = inner(w, A1*v0) / inner(w, v0)\r\n    rhs1 = mp.matrix([lam1*x0 - A1[0,0]*x0 - A1[0,1],\r\n                      lam1    - A1[1,0]*x0 - A1[1,1]])\r\n    x1 = -rhs1[1] / (3*tau)\r\n\r\n    # Second-order\r\n    v1 = mp.matrix([x1, mpc(0)])\r\n    rhs2_nl = mp.matrix([-A1[0,0]*x1 - A2[0,0]*x0 - A2[0,1],\r\n                         -A1[1,0]*x1 - A2[1,0]*x0 - A2[1,1]])\r\n    lam2 = -(lam1*inner(w,v1) + inner(w,rhs2_nl)) / inner(w,v0)\r\n    rhs2 = mp.matrix([lam1*x1 + lam2*x0 + rhs2_nl[0],\r\n                             lam2   + rhs2_nl[1]])\r\n    x2 = -rhs2[1] / (3*tau)\r\n\r\n    r1 = x1/x0; r2 = x2/x0\r\n    a2_pipeline = im(r2 - mpc('0.5')*r1**2)\r\n    a2_exact = mpf(86775991)*s15/mpf(755827200)\r\n\r\n    a1_check = im(r1)\r\n    a1_exact = mpf(559)*s15/mpf(4860)\r"
+          },
+          {
+            "range": [
+              89,
+              102
+            ],
+            "text": "    print(f\"\\nA₁ = [[-385/216, -97√3/648], [485√3/648, -77/216]]\")\r\n    print(f\"A₂ = [[-217/864, -307√3/864], [2149√3/864, -31/864]]\")\r\n    print(f\"\\nFirst-order:\")\r\n    print(f\"  a₁ = {nstr(a1_check,18)}  == 559√15/4860? {abs(a1_check-a1_exact)<mpf('1e-380')}\")\r\n    print(f\"\\nSecond-order:\")\r\n    print(f\"  λ₂ = {nstr(lam2,18)}\")\r\n    print(f\"  x₂/x₀ = {nstr(r2,18)}\")\r\n    print(f\"\\n  a₂ (pipeline) = {nstr(a2_pipeline,30)}\")\r\n    print(f\"  a₂ (formula)  = {nstr(a2_exact,30)}\")\r\n    print(f\"  error         = {nstr(abs(a2_pipeline-a2_exact),10)}\")\r\n    print(f\"  [ALG] confirmed: {abs(a2_pipeline-a2_exact)<mpf('1e-380')}\")\r\n    print(f\"\\n  Closed formula:\")\r\n    print(f\"    a₂ = √15·(31167871/755827200 − (2/5)·(−31/864) + (307/864)/6)\")\r\n    print(f\"       = √15·(86775991/755827200)\")\r"
+          }
+        ]
+      }
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-BRIDGE-LEMMA",
+      "home": 362,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_BRIDGE_PROOF_CUSTODY_SAME_FRAME_CUBIC_SCOPE",
+      "scope": "Normalized one-step cubic to leading p-return coefficient, declared K_p family p>=5, same linear eigenframe; finite p=6 chart identities separately scoped.",
+      "repair": "Retain L362, mu_p=p lambda_bar nu3^(1,p), where nu3 is the normalized one-step resonant cubic coefficient, not raw one-step cubic. For fixed p>=5 and primitive lambda, quadratic resonance support is empty and the only cubic resonant channel is (2,1). With near-identity normalization, the leading cubic return is preserved; the normalized cubic accumulates p times with lambda_bar factor. Source references RECOG v0.3.20 §6.12 proof provenance; attempted historical tag read returned 404 (UNVERIFIED at that tag), frozen RECOG v0.3.27 L604–605 and L560/L1162 explicitly give leading-defect equivariance, application and mutual-citation guard. Proof custody RECOG; statement RID DYAD; citations add no independent evidence. General equivariance alone is not a nonzero-coefficient theorem; preserve separate RECOG NU3 nonvanishing/closed-form and range. p=6 only: mu=6 lambda_bar n21, a05=6 lambda_bar n05, a32=6 lambda_bar n32+15(2A²+|A|²) with A=lambda_bar n21. Exact rational Q(i sqrt(3)) arithmetic reproduces these printed values and nonlinear correction, not the full normalizer or a universal quintic bridge. Keep same-frame condition, SG-5/6/19, no identification with archival or log-projected objects. TRIAD v1.7 §7.1 dyad-v6.4.23 bridge import at local birth-kinematics/reference-policy scope; KP-FRAME-SCALE explicitly not imported. GEN own normalized coefficient reference not a new bridge proof. No physical policy choice or source repin.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-04",
+        "A-DYAD-08",
+        "A-DYAD-16",
+        "A-DYAD-20",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ of current frozen proof and prior pinned-reference statement; exact finite p=6 coefficient arithmetic executed. Historical recog-v0.3.20 tag UNVERIFIED (404); no historical certificate replay or independent acceptance.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 633,
+        "decl_text": "`[ALG]` **One-step to $p$-step bridge lemma:** $\\mu_p = p\\bar\\lambda\\nu_3^{(1,p)}$. `[RID: DYAD-ALG-BRIDGE-LEMMA]`  ",
+        "statement_ranges": [
+          [
+            330,
+            333
+          ],
+          [
+            357,
+            360
+          ],
+          [
+            369,
+            369
+          ],
+          [
+            613,
+            624
+          ],
+          [
+            633,
+            642
+          ],
+          [
+            716,
+            725
+          ],
+          [
+            777,
+            785
+          ],
+          [
+            1112,
+            1112
+          ],
+          [
+            1462,
+            1462
+          ],
+          [
+            1532,
+            1532
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              330,
+              333
+            ],
+            "text": "**[SG-5]** Raw $p$-step coefficients, $F_1^p$ coefficients, and normalized $p$-step coefficients are distinct objects unless a specific bridge theorem or normalization convention identifies them.  \nViolation: Equating any two of these without citing the identifying theorem.\n\n**[SG-6]** In tangent-to-identity $p$-step problems, vanishing linear homological denominators do not prove $\\Phi_p = \\text{Id}$. Gauge freedom remains until a convention or theorem is fixed.  "
+          },
+          {
+            "range": [
+              357,
+              360
+            ],
+            "text": "The separately defined odd-projected residual $E_{\\rm odd}$ of §6.12 is a mathematical diagnostic export, not a DYAD-selected physical birth rule; its identification with a consumer's fracture variable is pending. The established local cubic module remains unchanged.  \nViolation: Importing $\\beta$ or UV parameters from the dyadic study without an explicit external lift; treating $E_{\\rm odd}$ as an accepted consumer birth residual. `[v6.4.11]` Genesis v2.8.5 (GCL-06) now uses the typed residuals $E_{\\rm raw}^W$, $E_{\\rm odd}^W$, $E_{\\rm NF}$ as definitions; physical residual selection remains OPEN there.\n\n**[SG-14]** Programme guards SG-PROG-1 (cross-branch firewall) and SG-PROG-2 (`RTG_PROGRAMME_OVERVIEW_v1.2`) apply. `[v6.4.20]` Every dyadic result is conditional on the selected generator $T$: it is not physically primitive, inevitable or universal beyond the support of an explicit selection/universality result (`RTG-OPEN-GENERATOR-SELECTION`). Exact local mathematics stays established while physical selection is open.  "
+          },
+          {
+            "range": [
+              369,
+              369
+            ],
+            "text": "**[SG-19]** Normalization-object guard (v6.4.10). Three distinct operations have historically all been called \"normalization\": (i) the **archival coordinate change** $\\Phi_{\\rm archive}=\\mathrm{id}+h_4+h_{5,\\rm nr}$ (`normalize_p6_liegauge_exact.py`; preserves every raw coefficient through degree 5, $F_4\\ne0$ survives); (ii) the **log-channel projection** $G_{\\rm proj}=\\exp(\\mathscr P_{\\rm keep}\\log F_W)$, $\\mathscr P_{\\rm keep}$ the channel projector onto the retained channels (`normalize_pstep_lie.py`; a defined reduced model, not a solved conjugacy); (iii) the **polynomial conjugacy** $\\mathcal J_{\\le6}(f\\circ h-h\\circ n)=0$ with additive $h$ and the resonant monomial coefficients of each $h_n$ zero (§6.14). A \"normalized coefficient\" claim must name which operation it refers to. $G_{\\rm proj}$ is never called the normalized return. Coefficients are not transferred between operations: the standing example is the obstruction $c^{({\\rm raw},6)}_{05}-a_{05}=\\tfrac{-13+3i\\sqrt3}{576}\\ne0$ (DYAD-ALG-NF6-OBS). Finite jets ($n$, $J$) are stated as finite-order identities, never as all-orders polynomial identities; the actual maps $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact only on their proved domains.  "
+          },
+          {
+            "range": [
+              613,
+              624
+            ],
+            "text": "`[ALG]` `[scope: structure]` **Four-object ontology for $p$-step normalization:**\n\n| Label | Object |\n|---|---|\n| (a) | $\\nu_5^{(1\\text{-step,norm})}$ — quintic coefficient of normalized 1-step map |\n| (b) | $c_{32}^{({\\rm raw},p\\text{-step})}$ — raw $(3,2)$ coefficient of exact discrete $p$-step jet $f^p$ |\n| (c) | $\\nu_5^{(p\\text{-step,norm})}$ — $(3,2)$ coefficient of canonically normalized $p$-step map |\n| (d) | $F_1^p=(\\Phi_1^{-1}\\circ f\\circ\\Phi_1)^p$ — exact conjugation identity; bridge gap $\\Delta_p$ measures failure of $\\Phi_1$ to commute with $f^p$ |\n\nObjects (a)–(d) are distinct unless an explicit bridge theorem or normalization convention identifies them.\n\n`[FAIL]` $\\Im(\\nu_5)$ is not invariant under general real-analytic residual gauge transforms. Gauge derivative $d\\Im(u_{32})/d\\lambda = -4\\sqrt{3}/3 \\ne 0$ computed exactly."
+          },
+          {
+            "range": [
+              633,
+              642
+            ],
+            "text": "`[ALG]` **One-step to $p$-step bridge lemma:** $\\mu_p = p\\bar\\lambda\\nu_3^{(1,p)}$. `[RID: DYAD-ALG-BRIDGE-LEMMA]`  \n`[v6.4.11]` General-$p$ proof (all $p\\ge5$, via leading-defect equivariance $LG_k=G_k\\circ L$): RECOG v0.3.20 §6.12 (RECOG-ALG-LEADING-RETURN-EQUIVARIANCE), cross-referenced as provenance. The Dyadic RID and statement are retained; ownership of RECOG's proof is not transferred by this cross-reference.  \n`[ALG]` [RID: DYAD-ALG-KP-FRAME-SCALE] `[v6.4.20; RID registered at adoption, 21 Oct 2026]` `[proof: exact algebra; `dyad_p1_math_checks.py` P1-1]` **Frame qualifier for the bridge lemma.** The lemma holds in each linear eigenframe for that frame's one-step coefficient. For the declared $K_p$ family the two frames in use are $Z$ ($\\eta=Z+\\bar Z$, $\\rho=uZ+\\bar u\\bar Z$, $u=1/(1-\\lambda)$; RECOG) and $W_p=\\rho+\\tfrac{\\lambda-1}{K_p}\\eta$ (Dyadic; the §1 frame at $p=6$). Since $\\bar u+\\tfrac{\\lambda-1}{K_p}=0$ and $u=\\tfrac12+\\tfrac i2\\cot(\\pi/p)$,\n$$W_p=i\\cot(\\pi/p)\\,Z .$$\nUnder $w=sz$ the coefficient of $z^a\\bar z^b$ scales by $s^{1-a}\\bar s^{-b}$, for $(a,b)=(2,1)$ by $|s|^{-2}$, and the convention \"resonant normalizer coefficients zero\" is preserved. Hence $\\nu_3^{Z}=\\cot^2(\\pi/p)\\,\\nu_3^{W_p}$ and $\\mu_p^{Z}=\\cot^2(\\pi/p)\\,\\mu_p^{W_p}$; arguments are frame-independent. At $p=6$: $W=i\\sqrt3\\,Z$, $\\mu_6^Z=3\\mu_6^W$, $\\nu_3^Z(\\zeta_6)=3n_{21}$. `[NUM]` One-step normal form computed in $W_p$, $p=5,\\dots,50$: deviation from the rule $\\le5\\cdot10^{-13}$ (disposition check E5). **Interface rule:** an exported $\\mu_p$ or $\\nu_3$ names its frame.  \n`[ALG]` `[v6.4.10]` Confirmed exactly at $p=6$ in the conjugacy chart: $\\mu=6\\bar\\lambda n_{21}$ with $n_{21}=\\tfrac18-\\tfrac{7i\\sqrt3}{72}$; the lattice slot transports the same way, $a_{05}=6\\bar\\lambda n_{05}$ with $n_{05}=\\tfrac{43}{17280}-\\tfrac{227i\\sqrt3}{155520}$ (this $n_{05}$ equals the existing one-step ledger value $c^{(1,6)}_{05}$). **The $(3,2)$ slot does not transport linearly:** with $A=\\bar\\lambda n_{21}$, $B=\\bar\\lambda n_{32}$, iteration of the tangent-to-identity jet gives $[g^{\\circ m}]_{32}=mB+\\binom m2\\,(2A^2+A\\bar A)$, hence\n$$a_{32}=6\\bar\\lambda n_{32}+15\\bigl(2(\\bar\\lambda n_{21})^2+|n_{21}|^2\\bigr)=-\\tfrac{97}{432}+\\tfrac{197i\\sqrt3}{324},\\qquad 15(2A^2+|A|^2)=-\\tfrac{35}{144}+\\tfrac{5i\\sqrt3}{9}.$$\nThis is a $p=6$ finite-jet identity in the stated convention, not a universal quintic bridge for arbitrary $p$. It is consistent with SG-10 ($\\Im\\nu_5$ convention-dependent).\n\n`[DEF]` `[v6.4.10]` **Operation-labelled objects (SG-19).** The raw values above are six-step raw coefficients (operation-independent). $c_\\theta^{(6)}$, $a_1$, $a_2$ are `[conv: Lie strict-kernel gauge]` quantities of the archival object and are **not** identified with quantities in the conjugacy chart $W=h(z,\\bar z)$ (§6.14). `[v6.4.20]` Permanent transfer guard (SG-19): RECOG R11 is CLOSED and its final-chart ledger confirms the non-transfer (chart quintic phase coefficient $+89\\sqrt3/324$ against the archival $-119\\sqrt3/648$; $245/216\\ne47/54$). The three-channel log-projected model is a reduced model, not the normalized return. The four-object ontology (a)–(d) above is retained. `[ALG]` `[conv: additive degree-six polynomial normalizer of DYAD-ALG-NF6]` The chart resolves the finite-order conjugacy relation $\\mathcal J_{\\le6}(F_W\\circ h-h\\circ J)=0$. This is **not** a zero raw-to-normalized coefficient gap: $[J-F_W]_{(0,5)}=\\tfrac{13-3i\\sqrt3}{576}\\ne0$, $[J-F_W]_{(3,2)}=\\tfrac{19}{144}+\\tfrac{11i\\sqrt3}{24}\\ne0$, and the quartic difference is $-F_4$. With $P=\\mathcal J_{\\le6}F_W$, the polynomial defect $D_{\\rm poly}=P\\circ h-h\\circ J$ starts at degree seven; its bound is part of DYAD-THM-NF-REM (§6.14). The raw coefficient difference, the finite conjugacy residual, and the analytic remainder are distinct objects."
+          },
+          {
+            "range": [
+              716,
+              725
+            ],
+            "text": "| Item | Source RID / location | Grade | Frame / scope |\n|---|---|---|---|\n| primitive linear frame $W=\\mathcal L(\\rho,\\eta)=\\rho+\\omega\\eta$, $v_\\perp$ | §1, §6.14 definition of $\\mathcal L$ | `[DEF]` | lifted local; no gauge choice |\n| $\\mu=-\\tfrac12-i\\tau$ | DYAD-THM-C21 | `[THM]` | raw six-step, $p=6$, $K=1$ |\n| $\\tau=2\\sqrt3/3$ | §6.3 | `[ALG]` | constant |\n| shear/healing ratio $4\\sqrt3/3=\\vert \\Im\\mu\\vert /\\vert \\Re\\mu\\vert $ | derived from DYAD-THM-C21 | `[ALG]` | ratio of cubic coefficients; bookkeeping cross-reference (FC-DYAD-34): $(4\\sqrt3/3)^2=16/3$ equals Genesis v2.8.9 §6.3's leading homogeneous-graph ratio $Q(c_{0,\\rm shear}^{[3]})/Q(c_{0,\\rm recoil}^{[3]})$ ($\\kappa_{\\rm shear}=-2\\sqrt3/3$, $\\kappa_{\\rm recoil}=-\\tfrac12$); arithmetic identity only, selects no birth policy |\n| $\\mathcal P_{\\rm dyad}(R^2)$ | DYAD-ALG-PROTECTION-MATRIX | `[ALG]` | linear eigenframe, cubic order |\n| $\\mu_p=p\\bar\\lambda\\nu_3^{(1,p)}$ | DYAD-ALG-BRIDGE-LEMMA | `[ALG]` | normalized one-step frame |\n\nNone of these items depends on the Lie strict-kernel gauge. Consumers currently routing them through `DYAD-ALG-LIEGAUGE-NORM` (Genesis v2.8.5 §7; Triadic v1.6 §7.1) are notified to repin (§7 notices); `DYAD-ALG-LIEGAUGE-NORM` remains the RID of the archival Lie-gauge normalization only."
+          },
+          {
+            "range": [
+              777,
+              785
+            ],
+            "text": "$$\\mathcal J_{\\le6}(f\\circ h-h\\circ n)=0,\\qquad \\mathcal J_{\\le6}(F_W\\circ h-h\\circ J)=0,$$\n$$h_2=-\\tfrac{1+i\\sqrt3}{12}z^2-\\tfrac13z\\bar z+\\tfrac{1-i\\sqrt3}{24}\\bar z^2\\ \\ (\\text{unique quadratic change removing }F_4\\text{; cancellation system rank 6}),\\qquad h_3\\ne0\\ (\\text{channels }(3,0),(1,2),(0,3)),$$\n$$n=\\lambda z+n_{21}z^2\\bar z+n_{32}z^3\\bar z^2+n_{05}\\bar z^5,\\quad n_{21}=\\tfrac18-\\tfrac{7i\\sqrt3}{72},\\ n_{32}=-\\tfrac5{432}+\\tfrac{23i\\sqrt3}{3888},\\ n_{05}=\\tfrac{43}{17280}-\\tfrac{227i\\sqrt3}{155520},$$\n$$J(z)=z+\\mu z^2\\bar z+a_{32}z^3\\bar z^2+a_{05}\\bar z^5,\\quad \\mu=-\\tfrac12-\\tfrac{2i\\sqrt3}{3},\\ a_{32}=-\\tfrac{97}{432}+\\tfrac{197i\\sqrt3}{324},\\ a_{05}=-\\tfrac{49}{8640}-\\tfrac{307i\\sqrt3}{25920}.$$\n$J=\\mathcal J_{\\le5}\\,n^{\\circ6}$; $\\mu=6\\bar\\lambda n_{21}$, $a_{05}=6\\bar\\lambda n_{05}$, and the $(3,2)$ relation with its second-order term is recorded at DYAD-ALG-BRIDGE-LEMMA (§6.9). Transport constraint $3\\Re n_{32}+3\\sqrt3\\,\\Im n_{32}=\\tfrac1{54}$ holds exactly. The regenerated `phi1_p6_deg5.json` from the recovered solver agrees with the independent solve on all 18 nonzero exported coefficients (to $\\sim5\\times10^{-81}$); historical byte identity of the original output file is `[OPEN]` (convention identity is established by the ledger identities above, not by the file).\n\n`[ALG]` `[RID: DYAD-ALG-NF6-OBS]` **Normalization obstruction (raw $c_{05}$ is not a conjugacy-chart coefficient).** After the unique $h_2$, no cubic correction $h_3$ can change the $(0,5)$ coefficient of $h^{-1}F_Wh$ (all eight real directions verified), and\n$$c^{({\\rm raw},6)}_{05}-a_{05}=\\tfrac{-13+3i\\sqrt3}{576}\\ne0.$$\nHence the three-channel model that deletes $F_4$ but keeps raw $c_{05}$ is **not** conjugate through degree 5 to the primitive return by any identity-linear polynomial change. This does not affect the raw coefficients, $\\mu$, local contraction, or the existence of a nonzero lattice harmonic; it excludes *transferring* raw $c_{05}$ into that model (SG-19)."
+          },
+          {
+            "range": [
+              1112,
+              1112
+            ],
+            "text": "- `RTG_TRIADIC_BIRTH_LIFT_DSN` (v1.7, adopted 3 Nov 2026) — §7.1 imports `DYAD-THM-C21`, `DYAD-ALG-BRIDGE-LEMMA`, `DYAD-DEF-BRIDGE-EXPORT-CONTRACT` item 1, `DYAD-ALG-PROTECTION-MATRIX` and `DYAD-DEF-PRIMITIVE-MAP`, repinned to Dyadic v6.4.23 after a claim-level re-read (N2 answered at v1.6.1). `DYAD-ALG-KP-FRAME-SCALE` and the isolated-dyad results are not imported. The odd-projected residual $E_{\\rm odd}$ (§6.12) is offered as a diagnostic export only."
+          },
+          {
+            "range": [
+              1462,
+              1462
+            ],
+            "text": "| `DYAD-ALG-BRIDGE-LEMMA` | ALG | as stated at the entry | §6.9 | §6.9; general proof cross-referenced to `RECOG-ALG-LEADING-RETURN-EQUIVARIANCE` | — | — | stated in §6.9 |"
+          },
+          {
+            "range": [
+              1532,
+              1532
+            ],
+            "text": "| `DYAD-ALG-BRIDGE-LEMMA` | — | not recorded | not recorded | RECOG proof (separate owner) | — |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 362,
+        "id": "DYAD-ALG-BRIDGE-LEMMA",
+        "old_text": "DYAD-ALG-BRIDGE-LEMMA ALG | μ_p=pλ̄ν₃^(1,p), in each linear eigenframe for that frame's one-step coefficient (DYAD-ALG-KP-FRAME-SCALE; general-p proof in RECOG-ALG-LEADING-RETURN-EQUIVARIANCE); p=6 chart: μ=6λ̄n₂₁; a₀₅=6λ̄n₀₅; (3,2) not linear: [g^{∘m}]₃₂=mB+C(m,2)(2A²+AĀ), A=λ̄n₂₁, B=λ̄n₃₂ ⇒ a₃₂=6λ̄n₃₂+15(2(λ̄n₂₁)²+|n₂₁|²), 15(2A²+|A|²)=−35/144+5i√3/9 | ≡ GEN ν^NF_{3;6}=n₂₁ | @DYAD§6.9",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          64,
+          "L0_INDEX",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          362,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          590,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          691,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 64,
+          "layer": "L0_INDEX",
+          "role": "INDEX_MENTION_NOT_HOME",
+          "text": "frame scale across p · DYAD-ALG-KP-FRAME-SCALE (D2): W_p=i cot(π/p)·Z ⇒ RECOG Z-frame and DYAD W_p coefficients differ by cot²(π/p) (factor 3 at p=6) > RECOG ν₃/μ_p (D3), DYAD-ALG-BRIDGE-LEMMA, NUMGEN"
+        },
+        {
+          "line": 590,
+          "layer": "D2.L5",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME",
+          "text": "DYAD.X6 D-LINK (custody) | DYAD-ALG-BRIDGE-LEMMA general-p proof lives in RECOG (RECOG-ALG-LEADING-RETURN-EQUIVARIANCE) while DYAD holds the RID; proof custody and RID custody differ."
+        },
+        {
+          "line": 691,
+          "layer": "D3.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "RECOG-ALG-LEADING-RETURN-EQUIVARIANCE ALG | F=L+F₂+…, L^p=I, F^p=id+G_k+O(k+1), G_k≠0 ⇒ LG_k(x)=G_k(Lx); method: degree-k part of F∘F^p=F^p∘F; gauge-independent; any number of modes, L=diag(A,…,A); consequence p≥5: [F_p^p−id]₂=0, [F_p^p−id]₃=pλ̄ν₃^(1,p)Z²Z̄ (raw composition = normalized-then-bridged) | custody: general-p proof RECOG-ALG-LEADING-RETURN-EQUIVARIANCE; Dyadic export identity DYAD-ALG-BRIDGE-LEMMA | >DYAD-ALG-BRIDGE-LEMMA (general-p proof provenance; mutual-citation guard: neither citation adds evidence) | ~ RECOG.R-L2 | @§1,§6.10,§6.12"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            558,
+            560
+          ],
+          "text": "`[DEF]` **Family.** $\\rho'=\\rho-\\sin\\eta$, $\\eta'=\\eta+K_p(e^\\rho-1)-K_p\\sin\\eta$, $K_p=2-\\lambda-\\bar\\lambda$, $\\lambda=e^{2\\pi i/p}$; eigenframe $\\rho=uZ+\\bar u\\bar Z$, $\\eta=Z+\\bar Z$, $u=1/(1-\\lambda)$ (as in the archived Dyadic normalisers). The $p=6$ member in this $Z$-frame relates to the $W$-frame by the exact scale $6\\bar\\lambda\\nu_3(\\zeta_6)=3\\mu_6^{W}$, the $p=6$ case of $W_p=i\\cot(\\pi/p)Z$, $\\nu_3^Z=\\cot^2(\\pi/p)\\nu_3^{W_p}$ (DYAD-ALG-KP-FRAME-SCALE, Dyadic v6.4.23 §6.9). $\\nu_3$, $\\mu_p$ and the $\\Re\\mu_p$ law of this section are exported as $Z$-frame quantities; their arguments are frame-independent.\n\n`[ALG]` [RID: RECOG-ALG-LEADING-RETURN-EQUIVARIANCE] Leading-defect equivariance $LG_k=G_k\\circ L$ (proof in §6.12). Consequence for $p\\ge5$ [import: DYAD-ALG-BRIDGE-LEMMA, general form]: $[F_p^p-\\mathrm{id}]_2=0$ and $[F_p^p-\\mathrm{id}]_3=p\\bar\\lambda\\,\\nu_3^{(1,p)}Z^2\\bar Z$, so raw $p$-fold composition and normalised-then-bridged routes give the same coefficient. Custody: the statement RID DYAD-ALG-BRIDGE-LEMMA is Dyadic's; RECOG-ALG-LEADING-RETURN-EQUIVARIANCE (§6.12) supplies the general-$p$ proof; no ownership transfer (§7 mutual-citation guard).",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            604,
+            605
+          ],
+          "text": "`[ALG]` [RID: RECOG-ALG-LEADING-RETURN-EQUIVARIANCE] **Theorem.** Let $F=L+F_2+\\cdots$ with $L^p=I$ and $F^p=\\mathrm{id}+G_k+O(k+1)$, $G_k\\ne0$. Then $LG_k(x)=G_k(Lx)$.\n*Proof.* Expand $F\\circ F^p=F^p\\circ F$ at degree $k$: the left side gives $LG_k(x)+F_k(x)$, the right side $F_k(x)+G_k(Lx)$ (all other contributions have degree $\\ge k+1$). $\\square$ Gauge-independent; valid for any number of modes with $L=\\operatorname{diag}(A,\\ldots,A)$.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            1153,
+            1153
+          ],
+          "text": "- [RID: DYAD-ALG-BRIDGE-LEMMA] :: $\\mu_p=p\\bar\\lambda\\nu_3^{(1,p)}$ :: Dyadic §6.9 (location corrected) :: CELL-A target :: normalised one-step frame",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            1162,
+            1162
+          ],
+          "text": "- [RID: DYAD-ALG-BRIDGE-LEMMA] (general form) :: $\\mu_p=p\\bar\\lambda\\nu_3^{(1,p)}$ for all $p\\ge5$ :: Dyadic §6.9; general proof supplied in §6.12 (custody: the statement RID is Dyadic's, the general-$p$ proof is RECOG's) :: §6.10 :: $K_p$ family :: *mutual-citation guard (v0.3.21):* the statement is the Dyadic RID; the general-$p$ proof is RECOG §6.12 (RECOG-ALG-LEADING-RETURN-EQUIVARIANCE), which Dyadic v6.4.11 cross-references as provenance; neither citation adds evidence to the other",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+          "range": [
+            786,
+            789
+          ],
+          "text": "These import records were pinned in v1.5/v1.6 to `RTG_DYADIC_OSCILLATOR_DSN_v6.4.8.1` via `dyad_triad_antisymmetric_bridge_v1_1.md`, and in v1.6.1 to v6.4.13 (SHA-256 `5958f7fe8a3e0ec94546cb7e915c5f690d09827a3d680d13a17c9d880b968542`). **v1.7 claim-level re-read (`EV-SRC-READ`, 30 Oct 2026):** each RID below is present at `dyad-v6.4.23` with the same statement, value and grade, and is repinned to Dyadic v6.4.23. `DYAD-DEF-PRIMITIVE-MAP` is still provisional there; `DYAD-DEF-BRIDGE-EXPORT-CONTRACT` item 1 and the six-item export contract are unchanged; the frame qualifier `DYAD-ALG-KP-FRAME-SCALE` (v6.4.20) is a separate RID and is not imported. Dyadic additions that concern the isolated dyad (for example `DYAD-THM-FORMAL-Z6-GENERATOR`, Lemma F and F1–F3, the OPEN 20 restructuring) are not imported. The frame/protection-matrix row no longer carries the Lie-gauge RID: Dyadic v6.4.11 `DYAD-DEF-BRIDGE-EXPORT-CONTRACT` states that none of the bridge exports depends on the Lie strict-kernel gauge. The intermediary bridge note is still not in this package. Current Dyadic SG-19 is a source of normalization discipline, not permission to identify raw, archival, projected and conjugate objects.\n\n- [RID: DYAD-THM-C21] (Dyadic v6.4.23 §6.2) :: $\\mu_6 = -\\frac{1}{2}-i\\tau$, $\\tau=2\\sqrt{3}/3$ :: birth kinematics source condition\n- [RID: DYAD-ALG-BRIDGE-LEMMA] (Dyadic v6.4.23 §6.9; general-$p$ proof cross-referenced there to RECOG-ALG-LEADING-RETURN-EQUIVARIANCE) :: one-step to $p$-step bridge lemma :: $\\kappa_{\\rm shear} = -2\\sqrt{3}/3$ reference policy",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-KP-FRAME-SCALE",
+      "home": 363,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_DIRECTIONAL_LINEAR_FRAME_SCALE",
+      "scope": "Declared K_p family and linear eigenframes, non-real primitive root (frame algebra p>=3); cubic bridge/export scope p>=5.",
+      "repair": "Retain L363. With K_p=(1-lambda)(1-lambda_bar)>0 and u=1/(1-lambda), gamma=(lambda-1)/K_p=-u_bar, W_p=(u-u_bar)Z=i cot(pi/p)Z. Non-real root and invertible linear frames required; p=2 degenerate scale not included. For w=sz, coefficient in w-frame is c_w=c_z s^(1-a) s_bar^(-b); cubic c_w=c_z/|s|², hence mu_Z=cot²(pi/p) mu_Wp, nu3_Z=cot²(pi/p)nu3_Wp. Direction explicit, argument preserved for nonzero coefficients; no magnitude equality or normalization-independent across-p rate. Resonant-zero normalizer convention transported under complex linear scaling. p=6 |s|²=3 verified exactly; separate finite p=5..50 numerical regression source-reported (not rerun), no universal numerical tolerance or all-gauge invariance. Raw one-step coefficients, normalized one-step, leading p-return and general higher-degree terms retain typing. RECOG L558 pins dyad-v6.4.23 for frame scale, exports Z quantities; TRIAD explicitly does not import it. NUMGEN index/navigation reference is not an authenticated actual-use edge; G4 pending. Preserve source-reported P1 and reviewer check without claiming a fresh historical replay.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-16",
+        "A-DYAD-20",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; direct algebra and exact p=6 scale norm check; P1/reviewer and finite regression source-reported, not rerun.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 635,
+        "decl_text": "`[ALG]` [RID: DYAD-ALG-KP-FRAME-SCALE] `[v6.4.20; RID registered at adoption, 21 Oct 2026]` `[proof: exact algebra; `dyad_p1_math_checks.py` P1-1]` **Frame qualifier for the bridge lemma.** The lemma holds in each linear eigenframe for that frame's one-step coefficient. For the declared $K_p$ family the two frames in use are $Z$ ($\\eta=Z+\\bar Z$, $\\rho=uZ+\\bar u\\bar Z$, $u=1/(1-\\lambda)$; RECOG) and $W_p=\\rho+\\tfrac{\\lambda-1}{K_p}\\eta$ (Dyadic; the §1 frame at $p=6$). Since $\\bar u+\\tfrac{\\lambda-1}{K_p}=0$ and $u=\\tfrac12+\\tfrac i2\\cot(\\pi/p)$,",
+        "statement_ranges": [
+          [
+            324,
+            324
+          ],
+          [
+            551,
+            551
+          ],
+          [
+            635,
+            637
+          ],
+          [
+            701,
+            701
+          ],
+          [
+            1097,
+            1097
+          ],
+          [
+            1390,
+            1390
+          ],
+          [
+            1432,
+            1432
+          ],
+          [
+            1469,
+            1469
+          ],
+          [
+            1540,
+            1540
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              324,
+              324
+            ],
+            "text": "**[SG-3]** $W_{\\rm DSN}=u+iv$ is the $p=6$ primitive master analytic coordinate, derived from $(\\rho,\\eta)$. It does not replace the primitive ontology. For general $p$-resonance work use $Z_{\\rm eng}/W_{\\rm new}$ (§6.11).  "
+          },
+          {
+            "range": [
+              551,
+              551
+            ],
+            "text": "`[ALG]` `[v6.4.20]` `[import: RECOG v0.3.22 §6.10 | RECOG-ALG-NU3-CLOSED-FORM]` `[scope: $p\\ge5$; declared $K_p$ family; $Z$ frame; local cubic order]` **Cubic radial rate across $p$.** $\\Re\\mu_p^Z=-p\\sin^2(\\pi/p)$: $-1.7275$, $-1.5$, $-1.3178$, $-1.1716$ for $p=5,6,7,8$, tending to $-\\pi^2/p$. In the $W_p$ frame these values are multiplied by $\\tan^2(\\pi/p)$ (DYAD-ALG-KP-FRAME-SCALE, §6.9), so any comparison of decay across $p$ names its frame. The RECOG closed form has a pole at $p=3$ ($\\lambda^2+\\lambda+1=0$); $p=3,4$ are outside this import."
+          },
+          {
+            "range": [
+              635,
+              637
+            ],
+            "text": "`[ALG]` [RID: DYAD-ALG-KP-FRAME-SCALE] `[v6.4.20; RID registered at adoption, 21 Oct 2026]` `[proof: exact algebra; `dyad_p1_math_checks.py` P1-1]` **Frame qualifier for the bridge lemma.** The lemma holds in each linear eigenframe for that frame's one-step coefficient. For the declared $K_p$ family the two frames in use are $Z$ ($\\eta=Z+\\bar Z$, $\\rho=uZ+\\bar u\\bar Z$, $u=1/(1-\\lambda)$; RECOG) and $W_p=\\rho+\\tfrac{\\lambda-1}{K_p}\\eta$ (Dyadic; the §1 frame at $p=6$). Since $\\bar u+\\tfrac{\\lambda-1}{K_p}=0$ and $u=\\tfrac12+\\tfrac i2\\cot(\\pi/p)$,\n$$W_p=i\\cot(\\pi/p)\\,Z .$$\nUnder $w=sz$ the coefficient of $z^a\\bar z^b$ scales by $s^{1-a}\\bar s^{-b}$, for $(a,b)=(2,1)$ by $|s|^{-2}$, and the convention \"resonant normalizer coefficients zero\" is preserved. Hence $\\nu_3^{Z}=\\cot^2(\\pi/p)\\,\\nu_3^{W_p}$ and $\\mu_p^{Z}=\\cot^2(\\pi/p)\\,\\mu_p^{W_p}$; arguments are frame-independent. At $p=6$: $W=i\\sqrt3\\,Z$, $\\mu_6^Z=3\\mu_6^W$, $\\nu_3^Z(\\zeta_6)=3n_{21}$. `[NUM]` One-step normal form computed in $W_p$, $p=5,\\dots,50$: deviation from the rule $\\le5\\cdot10^{-13}$ (disposition check E5). **Interface rule:** an exported $\\mu_p$ or $\\nu_3$ names its frame.  "
+          },
+          {
+            "range": [
+              701,
+              701
+            ],
+            "text": "hence $\\Re\\mu_p^{Z}=-p\\sin^2(\\pi/p)<0$ and $k_{\\rm ret}(p)=3$ for every $p\\ge5$ (numerator has no root on $|\\lambda|=1$ and is coprime to $\\Phi_p$ for $\\varphi(p)\\le5$). Frame scale at $p=6$: $6\\bar\\lambda\\nu_3(\\zeta_6)=3\\mu^{W}$; general $p$: DYAD-ALG-KP-FRAME-SCALE (§6.9, `[v6.4.20]`). `[NUM]` Dyadic-side spot check (16 Oct 2026, double precision): $\\Re\\mu_p^{Z}$ matches $-p\\sin^2(\\pi/p)$ (`[v6.4.20]` typo corrected; v6.4.19 read \"$p\\mu_p$ real parts\") at $p=5,6,7,12,50$; $\\arg\\mu_p=-120.96^\\circ,-113.41^\\circ,-108.33^\\circ,-96.74^\\circ,-90.16^\\circ$. Owner and certificate: RECOG (`recog_cell_a2_nu3_closed_form_cert.py`); not rerun here. **Scope:** local cubic radial contraction in the declared family only — not universal healing across generators, finite amplitudes, or physical birth mechanisms. Consequence for OPEN 9: the cubic layer is closed for all $p$; remaining OPEN 9 questions (missing slots, $b\\ge5$ persistence, general coefficients) are higher-degree."
+          },
+          {
+            "range": [
+              1097,
+              1097
+            ],
+            "text": "| Triadic Birth-Lift | v1.7 | ADOPTED 3 Nov 2026 | `506f3403628ca01d5a904f885df055d9bfbdf1ef5e474e24e83d4797c122e64a` | tag `triad-v1.7`; Triadic release record | consumer; §7.1 repins its five Dyadic imports to `dyad-v6.4.23` after a claim-level re-read; `DYAD-ALG-KP-FRAME-SCALE` and the isolated-dyad results (ℤ₆ generator, Lemma F, OPEN 20) are not imported |"
+          },
+          {
+            "range": [
+              1390,
+              1390
+            ],
+            "text": "| $\\mu$, $\\mu_p$ | six-step cubic coefficient $-\\tfrac12-i\\tau$; frame-dependent $\\mu_p^Z$, $\\mu_p^{W_p}$ | §6.2, §6.7, §6.9, §6.11 | compare across frames only with DYAD-ALG-KP-FRAME-SCALE |"
+          },
+          {
+            "range": [
+              1432,
+              1432
+            ],
+            "text": "| Frame theorem | $W_{\\rm new}=D\\,Z_{\\rm eng}$, $D=(1+\\lambda)/(1-\\lambda)=i\\cot(\\pi/p)$ `[ALG]` (same scale as DYAD-ALG-KP-FRAME-SCALE) | OPEN9 definitions §1 |"
+          },
+          {
+            "range": [
+              1469,
+              1469
+            ],
+            "text": "| `DYAD-ALG-KP-FRAME-SCALE` | ALG — new in v6.4.20 | as stated at the entry | §6.9 | P1 math checks | `dyad_p1_math_checks.py` | SymPy | declared $K_p$ family |"
+          },
+          {
+            "range": [
+              1540,
+              1540
+            ],
+            "text": "| `DYAD-ALG-LIEGAUGE-NORM` | historical; $h_4$ closed forms recomputed exactly (v6.4.21; second route v6.4.22) | not recorded | not recorded | second route: different composition engine and chart, same definitions | gauge-universal form OPEN |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 363,
+        "id": "DYAD-ALG-KP-FRAME-SCALE",
+        "old_text": "DYAD-ALG-KP-FRAME-SCALE ALG | declared K_p family: W_p=i cot(π/p)·Z (ū+(λ−1)/K_p=0, u=½+(i/2)cot(π/p)); under w=sz the z^az̄^b coefficient scales by s^{1−a}s̄^{−b} ((2,1): |s|⁻²) and the 'resonant normalizer coefficients zero' convention is kept ⇒ ν₃^Z=cot²(π/p)ν₃^{W_p}, μ_p^Z=cot²(π/p)μ_p^{W_p}; arguments frame-independent; p=6: W=i√3Z, μ₆^Z=3μ₆^W, ν₃^Z(ζ₆)=3n₂₁ | NUM: one-step NF in W_p, p=5..50, deviation ≤5·10⁻¹³ | interface rule: an exported μ_p or ν₃ names its frame | cert dyad_p1_math_checks.py P1-1 | @DYAD§6.9",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          64,
+          "L0_INDEX",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          289,
+          "D2.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          362,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          363,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          617,
+          "D3.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          644,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          695,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 64,
+          "layer": "L0_INDEX",
+          "role": "INDEX_MENTION_NOT_HOME",
+          "text": "frame scale across p · DYAD-ALG-KP-FRAME-SCALE (D2): W_p=i cot(π/p)·Z ⇒ RECOG Z-frame and DYAD W_p coefficients differ by cot²(π/p) (factor 3 at p=6) > RECOG ν₃/μ_p (D3), DYAD-ALG-BRIDGE-LEMMA, NUMGEN"
+        },
+        {
+          "line": 289,
+          "layer": "D2.L1",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "λ=ζ_p=e^{2πi/p}; K_p=2−λ−λ̄=2−2cos(2π/p); declared family ρ′=ρ−sinη, η′=η+K_p(e^ρ−1)−K_p sinη; frames: RECOG Z (η=Z+Z̄, ρ=uZ+ūZ̄, u=1/(1−λ)=½+(i/2)cot(π/p)) and DYAD W_p=W_new=ρ+γη, γ=(λ−1)/K_p; W_p=i cot(π/p)·Z (DYAD-ALG-KP-FRAME-SCALE; App D frame theorem W_new=D·Z_eng, D=(1+λ)/(1−λ)); N_p=Φ₁⁻¹f_pΦ₁, F₁^p=N_p^p, F_raw^p=f_p^p; subgroup strobe s=p/q, χ_p(a,b)=a−b−1 mod p (≡ NUMGEN vector charge), K^extra_{p,q}={q,2q,…,p−q} (|K^extra|=s−1); source (0,b) admissible iff q|(b+1) (b+1<p; generally χ_p(0,b)∈K^extra iff q|(b+1), p∤(b+1)); R^raw_{p,q}=λ^{−s}f_p^s−Id; Π^extra, J^{extra,raw}_{p,q,D}, ℬ^extra, Z^miss_{p,q,D}, C^mult_sub, C^uniq_sub, Δ_overlap, 𝒬(p) named without recovered definitions (L5 DYAD.X12)"
+        },
+        {
+          "line": 362,
+          "layer": "D2.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "DYAD-ALG-BRIDGE-LEMMA ALG | μ_p=pλ̄ν₃^(1,p), in each linear eigenframe for that frame's one-step coefficient (DYAD-ALG-KP-FRAME-SCALE; general-p proof in RECOG-ALG-LEADING-RETURN-EQUIVARIANCE); p=6 chart: μ=6λ̄n₂₁; a₀₅=6λ̄n₀₅; (3,2) not linear: [g^{∘m}]₃₂=mB+C(m,2)(2A²+AĀ), A=λ̄n₂₁, B=λ̄n₃₂ ⇒ a₃₂=6λ̄n₃₂+15(2(λ̄n₂₁)²+|n₂₁|²), 15(2A²+|A|²)=−35/144+5i√3/9 | ≡ GEN ν^NF_{3;6}=n₂₁ | @DYAD§6.9"
+        },
+        {
+          "line": 617,
+          "layer": "D3.L1",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "K_p family (RECOG frame) | ρ′=ρ−sinη, η′=η+K_p(e^ρ−1)−K_p sinη, K_p=2−λ−λ̄, λ=e^{2πi/p}; Z-frame ρ=uZ+ūZ̄, η=Z+Z̄, u=1/(1−λ); ν₃(λ) closed form; μ_p=pλ̄ν₃ (Z-frame; μ₆^Z=3μ₆^W) ≡ DYAD-ALG-KP-FRAME-SCALE (W_p=i cot(π/p)·Z; ν₃^Z=cot²(π/p)ν₃^{W_p})"
+        },
+        {
+          "line": 644,
+          "layer": "D3.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*RECOG:remainder-by-frame ALG | raw quartic six-step jet nonzero (channels (4,0),(3,1),(2,2),(1,3)); on (t,0): W(T⁶(t,0))=t+μ₆t³−(5+25i√3)/48·t⁴+O(t⁵); raw χ₆=1+μ₆Q+O(Q^{3/2}), |χ₆|=1−½Q+O(Q^{3/2}), arg χ₆=−τQ+O(Q^{3/2}); post-H₂ remainders O(Q²); leading coefficient preserved by tangent-to-identity conjugacy; linear rescaling changes its magnitude (DYAD-ALG-KP-FRAME-SCALE); k_ret and local strict contraction retain their stated invariant scope | ≡ DYAD raw complex form | FAIL \"O(|W|⁵) in linear eigenframe\" (RECOG-DEF-RAW-REMAINDER-O5) | @§6.2"
+        },
+        {
+          "line": 695,
+          "layer": "D3.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*RECOG:Kp-frame DEF | p=6 member relates Z-frame to W-frame by exact scale 6λ̄ν₃(ζ₆)=3μ₆^W | ≡ DYAD-ALG-KP-FRAME-SCALE at p=6 (cot²(π/6)=3) | @§6.10"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            391,
+            391
+          ],
+          "text": "`[ALG]` **Remainder order by frame** [`[COR]` after external audit]. In the raw eigenframe the quartic six-step jet is nonzero (channels $(4,0),(3,1),(2,2),(1,3)$; on $(\\rho,\\eta)=(t,0)$: $W(T^6(t,0))=t+\\mu_6t^3-\\tfrac{5+25i\\sqrt3}{48}t^4+O(t^5)$), so $T^6(W)=W+\\mu_6QW+O(|W|^4)$ and $\\chi_6=1+\\mu_6Q+O(Q^{3/2})$, $|\\chi_6|=1-\\tfrac12Q+O(Q^{3/2})$, $\\arg\\chi_6=-\\tau Q+O(Q^{3/2})$. The $O(|W|^5)$ / $O(Q^2)$ remainder holds in the post-$H_2$ frame, which is *not* the linear $W$ of the exact comparator identity. Within the tangent-to-identity frame changes compared here, the leading coefficient, return order and local strict contraction are frame-independent; under a complex linear rescaling the return order, local strict contraction, the sign of $\\Re\\mu$ and $\\arg\\mu$ are kept and $|\\mu|$ scales (frame rule, DYAD-ALG-KP-FRAME-SCALE).",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            558,
+            560
+          ],
+          "text": "`[DEF]` **Family.** $\\rho'=\\rho-\\sin\\eta$, $\\eta'=\\eta+K_p(e^\\rho-1)-K_p\\sin\\eta$, $K_p=2-\\lambda-\\bar\\lambda$, $\\lambda=e^{2\\pi i/p}$; eigenframe $\\rho=uZ+\\bar u\\bar Z$, $\\eta=Z+\\bar Z$, $u=1/(1-\\lambda)$ (as in the archived Dyadic normalisers). The $p=6$ member in this $Z$-frame relates to the $W$-frame by the exact scale $6\\bar\\lambda\\nu_3(\\zeta_6)=3\\mu_6^{W}$, the $p=6$ case of $W_p=i\\cot(\\pi/p)Z$, $\\nu_3^Z=\\cot^2(\\pi/p)\\nu_3^{W_p}$ (DYAD-ALG-KP-FRAME-SCALE, Dyadic v6.4.23 §6.9). $\\nu_3$, $\\mu_p$ and the $\\Re\\mu_p$ law of this section are exported as $Z$-frame quantities; their arguments are frame-independent.\n\n`[ALG]` [RID: RECOG-ALG-LEADING-RETURN-EQUIVARIANCE] Leading-defect equivariance $LG_k=G_k\\circ L$ (proof in §6.12). Consequence for $p\\ge5$ [import: DYAD-ALG-BRIDGE-LEMMA, general form]: $[F_p^p-\\mathrm{id}]_2=0$ and $[F_p^p-\\mathrm{id}]_3=p\\bar\\lambda\\,\\nu_3^{(1,p)}Z^2\\bar Z$, so raw $p$-fold composition and normalised-then-bridged routes give the same coefficient. Custody: the statement RID DYAD-ALG-BRIDGE-LEMMA is Dyadic's; RECOG-ALG-LEADING-RETURN-EQUIVARIANCE (§6.12) supplies the general-$p$ proof; no ownership transfer (§7 mutual-citation guard).",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+          "range": [
+            786,
+            786
+          ],
+          "text": "These import records were pinned in v1.5/v1.6 to `RTG_DYADIC_OSCILLATOR_DSN_v6.4.8.1` via `dyad_triad_antisymmetric_bridge_v1_1.md`, and in v1.6.1 to v6.4.13 (SHA-256 `5958f7fe8a3e0ec94546cb7e915c5f690d09827a3d680d13a17c9d880b968542`). **v1.7 claim-level re-read (`EV-SRC-READ`, 30 Oct 2026):** each RID below is present at `dyad-v6.4.23` with the same statement, value and grade, and is repinned to Dyadic v6.4.23. `DYAD-DEF-PRIMITIVE-MAP` is still provisional there; `DYAD-DEF-BRIDGE-EXPORT-CONTRACT` item 1 and the six-item export contract are unchanged; the frame qualifier `DYAD-ALG-KP-FRAME-SCALE` (v6.4.20) is a separate RID and is not imported. Dyadic additions that concern the isolated dyad (for example `DYAD-THM-FORMAL-Z6-GENERATOR`, Lemma F and F1–F3, the OPEN 20 restructuring) are not imported. The frame/protection-matrix row no longer carries the Lie-gauge RID: Dyadic v6.4.11 `DYAD-DEF-BRIDGE-EXPORT-CONTRACT` states that none of the bridge exports depends on the Lie strict-kernel gauge. The intermediary bridge note is still not in this package. Current Dyadic SG-19 is a source of normalization discipline, not permission to identify raw, archival, projected and conjugate objects.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-THM-OPEN11",
+    "DYAD-ALG-NU5-P5",
+    "DYAD-ALG-GLATTICE5",
+    "DYAD-ALG-VANISH-B2",
+    "DYAD-ALG-VANISH-B3",
+    "DYAD-ALG-VANISH-B4",
+    "DYAD-ALG-B5-ALLP-NONVANISHING",
+    "DYAD-CAND-P0-DYADIC",
+    "DYAD-ALG-Q3-DEG2-CANCEL",
+    "DYAD-THM-Q403-PHASELAW",
+    "DYAD-ALG-PROTECTION-MATRIX",
+    "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+    "DYAD-ALG-NF6",
+    "DYAD-ALG-NF6-OBS",
+    "DYAD-ALG-P5-RADIAL",
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "arithmetic_crosscheck": {
+    "state": "EXECUTED_BOUNDED_EXACT_SESSION_CHECK_NOT_HISTORICAL_REPLAY",
+    "reproduction": "function arithmeticCheck(){\nconst abs=x=>x<0n?-x:x,gcd=(x,y)=>{x=abs(x);y=abs(y);while(y){[x,y]=[y,x%y]}return x||1n},q=(x,y=1n)=>{if(y<0n){x=-x;y=-y}let g=gcd(x,y);return[x/g,y/g]},add=(a,b)=>q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),neg=a=>q(-a[0],a[1]),mul=(a,b)=>q(a[0]*b[0],a[1]*b[1]),scale=(a,n)=>mul(a,q(n)),c=(x,y=0n,xd=1n,yd=1n)=>[q(x,xd),q(y,yd)],ca=(a,b)=>[add(a[0],b[0]),add(a[1],b[1])],cm=(a,b)=>[add(mul(a[0],b[0]),neg(scale(mul(a[1],b[1]),3n))),add(mul(a[0],b[1]),mul(a[1],b[0]))],cs=(a,n)=>a.map(v=>scale(v,n)),conj=a=>[a[0],neg(a[1])],show=a=>`${a[0]}/${a[1]}`,sc=a=>a.map(show),eq=(a,b)=>JSON.stringify(sc(a))===JSON.stringify(sc(b));\nconst l=c(1n,-1n,2n,2n),n21=c(1n,-7n,8n,72n),n05=c(43n,-227n,17280n,155520n),n32=c(-5n,23n,432n,3888n),A=cm(l,n21),mu=cs(A,6n),a05=cs(cm(l,n05),6n),nonlin=cs(ca(cs(cm(A,A),2n),cm(A,conj(A))),15n),a32=ca(cs(cm(l,n32),6n),nonlin),a2=add(add(q(31167871n,755827200n),q(31n,2160n)),q(307n,5184n)),s6=c(0n,1n),norm=cm(s6,conj(s6));\nreturn {basis:\"a+b*i*sqrt(3)\",a2BracketRational:show(a2),mu:sc(mu),a05:sc(a05),a32:sc(a32),nonlinearCorrection:sc(nonlin),p6ScaleNormSquared:sc(norm),checks:{a2FormulaArithmetic:show(a2)===\"86775991/755827200\",mu:eq(mu,c(-1n,-2n,2n,3n)),a05:eq(a05,c(-49n,-307n,8640n,25920n)),a32:eq(a32,c(-97n,197n,432n,324n)),nonlinearCorrection:eq(nonlin,c(-35n,5n,144n,9n)),p6Scale:eq(norm,c(3n))}};\n}\nconsole.log(JSON.stringify(arithmeticCheck(),null,2));",
+    "outputs": {
+      "basis": "a+b*i*sqrt(3)",
+      "a2BracketRational": "86775991/755827200",
+      "mu": [
+        "-1/2",
+        "-2/3"
+      ],
+      "a05": [
+        "-49/8640",
+        "-307/25920"
+      ],
+      "a32": [
+        "-97/432",
+        "197/324"
+      ],
+      "nonlinearCorrection": [
+        "-35/144",
+        "5/9"
+      ],
+      "p6ScaleNormSquared": [
+        "3/1",
+        "0/1"
+      ],
+      "checks": {
+        "a2FormulaArithmetic": true,
+        "mu": true,
+        "a05": true,
+        "a32": true,
+        "nonlinearCorrection": true,
+        "p6Scale": true
+      }
+    }
+  },
+  "assertions": [
+    "Pinned source, inventory, last shard, Atlas, receivers, selected artifact and entry blob identities",
+    "155-key inventory, exact earlier seven-shard twenty-three-key union (read before claim), residual132",
+    "Three disjoint registered keys and unique source/home locators",
+    "A1A2 convention, historical evidence and GEN non-dependency guard",
+    "Located A1A2 candidate code uses fixed raw coefficients and high-precision tolerance comparison",
+    "Bridge general-p proof custody, mutual-citation guard and TRIAD pin/non-import",
+    "Declared-family frame conversion, finite NUM cross-check and actual RECOG frame pin",
+    "Cubic, finite p=6 quintic and analytic remainder boundaries",
+    "Executed exact arithmetic 6/6 PASS: printed a2 rational formula, p=6 mu/a05/a32, nonlinear correction and scale norm",
+    "Residual129 exact partition 38+15+1+75",
+    "Unique entry anchors and no existing batch links"
+  ],
+  "limitations": [
+    "Frozen document and selected code inspection plus bounded exact coefficient arithmetic only; no owner/Atlas edit or source repin.",
+    "Global 428/725 inherited plus three disjoint IDs; not a fresh global recount.",
+    "A1A2 candidate file read, not executed; no original hash in source row or complete exact degree-seven derivation verified. Artifact disposition and G5 binding pending.",
+    "Historical recog-v0.3.20 tag fetch returned 404; current frozen RECOG proof read, historical tag UNVERIFIED. P1 and finite regression not replayed.",
+    "No historical certificate replay, fresh SHA256, independent receiving acceptance, new RID or physical transfer. Earlier AZ and OPEN18 O2 referrals remain unsent; no pipe, adoption, publication, merge or tag."
+  ]
+}

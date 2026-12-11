@@ -1,0 +1,402 @@
+{
+  "G8": "NOT_READY",
+  "execution_exit_code": 2,
+  "g0": {
+    "input_errors": [
+      {
+        "error": "No full-input source selected",
+        "input": "audit"
+      },
+      {
+        "error": "No full-input source selected",
+        "input": "self_review"
+      },
+      {
+        "error": "No full-input source selected",
+        "input": "manifest"
+      },
+      {
+        "error": "No full-input source selected",
+        "input": "atlas"
+      },
+      {
+        "error": "No full-input source selected",
+        "input": "method"
+      }
+    ],
+    "state": "EXECUTION_BLOCKED_MISSING_OR_INVALID_INPUTS",
+    "verified_inputs": {}
+  },
+  "headline_ledger": [
+    {
+      "annex_line": 33,
+      "atlas_line": 44,
+      "finding_keys": [
+        "A-FMS-03",
+        "A-ER2B-04"
+      ],
+      "key": "H1",
+      "l5": [
+        "DYAD.X1",
+        "F5"
+      ],
+      "proposal": "REWORD",
+      "row_sha256": "ca9bb87a037d8445c62888aed8978b69b03c55579405dc453a4233c365b36b04"
+    },
+    {
+      "annex_line": 34,
+      "atlas_line": 45,
+      "finding_keys": [
+        "A-UVM-17",
+        "A-GEN-18"
+      ],
+      "key": "H2",
+      "l5": [
+        "OPENM.U2",
+        "OPENM.U11",
+        "DYAD.X8"
+      ],
+      "proposal": "KEEP",
+      "row_sha256": "dc023e6f7505459acf87527ab4abe59cba74b36aa6e99334abe13fc9e2f83f1c"
+    },
+    {
+      "annex_line": 35,
+      "atlas_line": 46,
+      "finding_keys": [
+        "A-METH-04",
+        "A-TDRG-01",
+        "A-PREL-21",
+        "A-FMS-08"
+      ],
+      "key": "H4",
+      "l5": [
+        "METH.M2",
+        "PREL.P5",
+        "NUMGEN.N-R1",
+        "F6"
+      ],
+      "proposal": "REWORD",
+      "row_sha256": "ff174d11c706f7ecf49cf382cd76eb8f1b38fae4b39de76426df4336c584dda8"
+    },
+    {
+      "annex_line": 36,
+      "atlas_line": 47,
+      "finding_keys": [
+        "A-NUMGEN-15",
+        "A-RECOG-02",
+        "A-RECOG-04",
+        "A-RECOG-24"
+      ],
+      "key": "H5",
+      "l5": [
+        "NUMGEN.N-A",
+        "NUMGEN.N-B",
+        "NUMGEN.N-D",
+        "RECOG.R-L1b",
+        "RECOG.R-L2",
+        "RECOG.R-D1"
+      ],
+      "proposal": "REWORD",
+      "row_sha256": "6ab85774ded6ce2691369eb270334daa3121c6f6e21c457c018db8918ffd368e"
+    },
+    {
+      "annex_line": 37,
+      "atlas_line": 48,
+      "finding_keys": [
+        "A-GEN-14",
+        "A-GEN-16",
+        "A-GEN-18",
+        "A-GEN-23"
+      ],
+      "key": "H6",
+      "l5": [
+        "GEN.D3",
+        "GEN.D5",
+        "GEN.D6",
+        "RECOG.R-L6"
+      ],
+      "proposal": "REWORD",
+      "row_sha256": "f2a146703aa01d4a46cf542432eaf0e1fe84b56103271950a5a45745887c7b30"
+    },
+    {
+      "annex_line": 38,
+      "atlas_line": 49,
+      "finding_keys": [
+        "A-ATLAS-02",
+        "A-ATLAS-03",
+        "A-ER2B-06",
+        "A-RER-04"
+      ],
+      "key": "H7",
+      "l5": [
+        "F2",
+        "F3",
+        "F4",
+        "F8"
+      ],
+      "proposal": "REWORD",
+      "row_sha256": "5607a6e56c720e28e8b0a593081ead60bd77be059f41143b7278231ff119a63f"
+    },
+    {
+      "annex_line": 39,
+      "atlas_line": 50,
+      "finding_keys": [
+        "A-ATLAS-01",
+        "A-GEN-14",
+        "A-GEN-26",
+        "A-RRF-08",
+        "A-LEG-15"
+      ],
+      "key": "H8",
+      "l5": [
+        "F1",
+        "OFN.O14",
+        "GEN.D5",
+        "NUMGEN.N-S2",
+        "PREL.P6",
+        "LEGACY.Y4"
+      ],
+      "proposal": "REWORD",
+      "row_sha256": "d52508207a0fb84a4a14f1e93e68a131f80ae09001ef9c5c7b1ff41c4e62b589"
+    },
+    {
+      "annex_line": 40,
+      "atlas_line": 51,
+      "finding_keys": [
+        "A-TDRG-05",
+        "A-TDRG-15",
+        "A-TDRG-20"
+      ],
+      "key": "H9",
+      "l5": [
+        "D5.X1",
+        "TDRG.G10",
+        "TDRG.G11"
+      ],
+      "proposal": "REWORD",
+      "row_sha256": "bcc338312cab3a63c366105bdc96a46aee0f59615732203dfbf54c528b76ceb2"
+    },
+    {
+      "annex_line": 41,
+      "atlas_line": 52,
+      "finding_keys": [
+        "A-UVM-01",
+        "A-UVM-15",
+        "A-UVM-18",
+        "A-PREL-18",
+        "A-PROG-01"
+      ],
+      "key": "H10",
+      "l5": [
+        "OPENM.U1",
+        "PREL.P1",
+        "LEGACY.Y1",
+        "PROG.G6"
+      ],
+      "proposal": "REWORD",
+      "row_sha256": "0f2a5bc91c437d4a37c3289636aebb90301c360e8b0fbe264a7b902ac6f7eb6d"
+    },
+    {
+      "annex_line": 42,
+      "atlas_line": 53,
+      "finding_keys": [
+        "A-PREL-19",
+        "A-LEG-04",
+        "A-LEG-05",
+        "A-LEG-15"
+      ],
+      "key": "H11",
+      "l5": [
+        "LEGACY.Y2",
+        "PREL.P2",
+        "OPENM.U9",
+        "LEGACY.Y3",
+        "PREL.P3",
+        "PREL.P4"
+      ],
+      "proposal": "REWORD",
+      "row_sha256": "93c9b045d70359a62f149eb01c7595d63cb3c443637be4159e6501f47c926fd5"
+    },
+    {
+      "annex_line": 43,
+      "atlas_line": 54,
+      "finding_keys": [
+        "A-RRF-09",
+        "A-RER-11",
+        "A-FMS-05"
+      ],
+      "key": "H12",
+      "l5": [
+        "RECOG.R-L5",
+        "RRF.F7",
+        "F23"
+      ],
+      "proposal": "KEEP",
+      "row_sha256": "1cbe63d7900489373de8061da42b4c91f90f2ff2490a928c16e6e5943d7eabc6"
+    }
+  ],
+  "independent_acceptances": 0,
+  "owner_decisions": "NOT_ASSERTED",
+  "package_check": "IDENTITY_AND_STRUCTURE_PASS",
+  "package_counts": {
+    "distinct_l5_proposals": {
+      "KEEP": 35,
+      "RETIRE": 13,
+      "REWORD": 56
+    },
+    "headlines": 11,
+    "l5_distinct_keys": 104,
+    "l5_occurrences": 108,
+    "treatments": 353,
+    "use_work_rows": 102
+  },
+  "package_inputs": [
+    {
+      "bytes": 26108,
+      "git_blob": "ce930f59ef365127630623f9478d2c1a17b94350",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_INITIAL_D1_D2_SNAPSHOT_20261203.md",
+      "sha256": "ad9b3d766e6ca3c127a6a8ec93208abf872c5cf582b99808c1fb41ac41db6f3f"
+    },
+    {
+      "bytes": 25730,
+      "git_blob": "3f089280811944d601b8b415da54d3cc3ca82798",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D1_20261203.md",
+      "sha256": "3442b6c2688456cef8dc8a9416ff720f90eeee1e94e44d74fe2b099acc5c0dfe"
+    },
+    {
+      "bytes": 28652,
+      "git_blob": "d37ccd3a01a387894818e16c70caeb107f9f550f",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md",
+      "sha256": "3dfd11caff1c836e6e0e3dbc271694a6434b6b981fd56787fb1b0103eb0c3db7"
+    },
+    {
+      "bytes": 19866,
+      "git_blob": "c1a2e0c844a8d4f46501174a43e5c00acf7f8ea5",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D3_20261203.md",
+      "sha256": "5b2e3a463bf617fff331d14e04f785f64badecd6d2283f6e6c843989f37752eb"
+    },
+    {
+      "bytes": 46197,
+      "git_blob": "824bf4fcb182d5900513cbbec4378db662f8f64f",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+      "sha256": "6c9b7662df8b9a2ff2ba5fef230331fab0126f45c667c371f99ba2a9765e61f6"
+    },
+    {
+      "bytes": 28115,
+      "git_blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+      "sha256": "89de4b126ef09bcf5a77122465decd4d130b66ecbf539cb3636a2e2652216b6f"
+    },
+    {
+      "bytes": 25736,
+      "git_blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+      "sha256": "75e200f0c9b65ae9f0bcdd034e64d10bc1c6873df7b97a8ebe665ddd91cc1328"
+    },
+    {
+      "bytes": 23492,
+      "git_blob": "bfa352a3611e21b7e0f34dde2161ced86221707f",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D6_20261203.md",
+      "sha256": "c4342e0cd3bc380a37565da741f742378dc9be7b3fae4b9e451560d9b92fb67b"
+    }
+  ],
+  "schema": "atlas-cross-domain/1",
+  "semantic_edge_coverage": "NOT_ASSESSED",
+  "shared_l5": {
+    "AZ.A5": [
+      {
+        "atlas_line": 597,
+        "key": "AZ.A5",
+        "line": 122,
+        "path": "records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md",
+        "proposal": "KEEP",
+        "row_sha256": "94a21e186e5b5b9d00299d1f5d06699ad1331e71fe2f13a1ba6ca132b823c806"
+      },
+      {
+        "atlas_line": 1392,
+        "key": "AZ.A5",
+        "line": 72,
+        "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+        "proposal": "KEEP",
+        "row_sha256": "335fe814a5916f688fb3667e77ef5a248274212356fac6cf68337c04954fbd8e"
+      }
+    ],
+    "NUMGEN.N-R1": [
+      {
+        "atlas_line": 587,
+        "key": "NUMGEN.N-R1",
+        "line": 113,
+        "path": "records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md",
+        "proposal": "REWORD",
+        "row_sha256": "18ee4597bbfe6e7a776b545495665d1ac72ebb41343cb362dd9905269a636c1a"
+      },
+      {
+        "atlas_line": 1395,
+        "key": "NUMGEN.N-R1",
+        "line": 75,
+        "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+        "proposal": "REWORD",
+        "row_sha256": "533831bdc6e8c16d794e15291bddf4387f2e14ee3b4d8ff01635da2b67a0139d"
+      }
+    ],
+    "NUMGEN.N-S2": [
+      {
+        "atlas_line": 582,
+        "key": "NUMGEN.N-S2",
+        "line": 108,
+        "path": "records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md",
+        "proposal": "KEEP",
+        "row_sha256": "ff44716878e8948898ab49f2d31af15f88b94de1697f443bd1c22f4aca87c202"
+      },
+      {
+        "atlas_line": 1396,
+        "key": "NUMGEN.N-S2",
+        "line": 76,
+        "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+        "proposal": "KEEP",
+        "row_sha256": "6f7b4e655cc745a2415fc073d38f2dcab6a8a03f8a44b8dcf27d90af8db5788a"
+      }
+    ],
+    "PROG.G6": [
+      {
+        "atlas_line": 249,
+        "key": "PROG.G6",
+        "line": 114,
+        "path": "records/atlas/ATLAS_CONSOLIDATION_D1_20261203.md",
+        "proposal": "REWORD",
+        "row_sha256": "25e7706758fd9ecfd6cee081692a06a3a7efc040ae08c0411f8ae3e126bf901c"
+      },
+      {
+        "atlas_line": 1527,
+        "key": "PROG.G6",
+        "line": 75,
+        "path": "records/atlas/ATLAS_CONSOLIDATION_D6_20261203.md",
+        "proposal": "REWORD",
+        "row_sha256": "cd624036d647d14b7d3a5d56587bf438398adebb9621faa43fdc53f0915ce4f4"
+      }
+    ]
+  },
+  "source_coverage": "NOT_ASSESSED",
+  "status": "SESSION_NONCANONICAL",
+  "treatment_groups": {
+    "ATLAS": 6,
+    "AZ": 11,
+    "DYAD": 24,
+    "DZT": 17,
+    "ER2B": 14,
+    "FMS": 16,
+    "GEN": 26,
+    "LEG": 17,
+    "METH": 12,
+    "NUMGEN": 24,
+    "OFN": 27,
+    "PREL": 21,
+    "PROG": 16,
+    "RECOG": 24,
+    "RER": 18,
+    "RRF": 12,
+    "TDRG": 24,
+    "TRIAD": 24,
+    "UVM": 20
+  }
+}

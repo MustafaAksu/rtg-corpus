@@ -1,0 +1,167 @@
+PASS complete_fixture
+PASS missing_finding
+PASS duplicate_finding
+PASS unknown_finding
+PASS unknown_route
+PASS wrong_l5_disposition
+PASS wrong_l5_line
+PASS missing_edge
+PASS duplicate_edge
+PASS missing_boundary
+PASS utf8_rejected
+PASS unclosed_fence
+PASS fenced_rows_ignored
+PASS repeated_section
+SELF_TESTS 14/14 PASS (synthetic only)
+{
+  "schema": "atlas-d1-annex-key-check/1",
+  "status": "SESSION_STRUCTURAL_ONLY",
+  "annex_sha256": "3442b6c2688456cef8dc8a9416ff720f90eeee1e94e44d74fe2b099acc5c0dfe",
+  "counts": {
+    "draft_treatment_rows": 55,
+    "l5_proposal_rows": 14,
+    "selected_edge_rows": 14,
+    "l5_proposals": {
+      "KEEP": 2,
+      "RETIRE": 5,
+      "REWORD": 7
+    }
+  },
+  "row_locators": {
+    "findings": {
+      "A-PROG-01": 41,
+      "A-PROG-02": 42,
+      "A-PROG-03": 43,
+      "A-PROG-04": 44,
+      "A-PROG-05": 45,
+      "A-PROG-06": 46,
+      "A-PROG-07": 47,
+      "A-PROG-08": 48,
+      "A-PROG-09": 49,
+      "A-PROG-10": 50,
+      "A-PROG-11": 51,
+      "A-PROG-12": 52,
+      "A-PROG-13": 53,
+      "A-PROG-14": 54,
+      "A-PROG-15": 55,
+      "A-PROG-16": 56,
+      "A-OFN-01": 57,
+      "A-OFN-02": 58,
+      "A-OFN-03": 59,
+      "A-OFN-04": 60,
+      "A-OFN-05": 61,
+      "A-OFN-06": 62,
+      "A-OFN-07": 63,
+      "A-OFN-08": 64,
+      "A-OFN-09": 65,
+      "A-OFN-10": 66,
+      "A-OFN-11": 67,
+      "A-OFN-12": 68,
+      "A-OFN-13": 69,
+      "A-OFN-14": 70,
+      "A-OFN-15": 71,
+      "A-OFN-16": 72,
+      "A-OFN-17": 73,
+      "A-OFN-18": 74,
+      "A-OFN-19": 75,
+      "A-OFN-20": 76,
+      "A-OFN-21": 77,
+      "A-OFN-22": 78,
+      "A-OFN-23": 79,
+      "A-OFN-24": 80,
+      "A-OFN-25": 81,
+      "A-OFN-26": 82,
+      "A-OFN-27": 83,
+      "A-RRF-01": 84,
+      "A-RRF-02": 85,
+      "A-RRF-03": 86,
+      "A-RRF-04": 87,
+      "A-RRF-05": 88,
+      "A-RRF-06": 89,
+      "A-RRF-07": 90,
+      "A-RRF-08": 91,
+      "A-RRF-09": 92,
+      "A-RRF-10": 93,
+      "A-RRF-11": 94,
+      "A-RRF-12": 95
+    },
+    "l5": {
+      "OFN.O6": {
+        "line": 103,
+        "proposal": "REWORD"
+      },
+      "OFN.O9": {
+        "line": 104,
+        "proposal": "RETIRE"
+      },
+      "OFN.O10": {
+        "line": 105,
+        "proposal": "REWORD"
+      },
+      "OFN.O11": {
+        "line": 106,
+        "proposal": "KEEP"
+      },
+      "OFN.O14": {
+        "line": 107,
+        "proposal": "RETIRE"
+      },
+      "RRF.F2": {
+        "line": 108,
+        "proposal": "RETIRE"
+      },
+      "RRF.F3": {
+        "line": 109,
+        "proposal": "RETIRE"
+      },
+      "RRF.F4": {
+        "line": 110,
+        "proposal": "RETIRE"
+      },
+      "RRF.F5": {
+        "line": 111,
+        "proposal": "REWORD"
+      },
+      "RRF.F7": {
+        "line": 112,
+        "proposal": "KEEP"
+      },
+      "PROG.G5": {
+        "line": 113,
+        "proposal": "REWORD"
+      },
+      "PROG.G6": {
+        "line": 114,
+        "proposal": "REWORD"
+      },
+      "METH.M1": {
+        "line": 115,
+        "proposal": "REWORD"
+      },
+      "METH.M2": {
+        "line": 116,
+        "proposal": "REWORD"
+      }
+    },
+    "edges": {
+      "E01": 126,
+      "E02": 127,
+      "E03": 128,
+      "E04": 129,
+      "E05": 130,
+      "E06": 131,
+      "E07": 132,
+      "E08": 133,
+      "E09": 134,
+      "E10": 135,
+      "E11": 136,
+      "E12": 137,
+      "E13": 138,
+      "E14": 139
+    }
+  },
+  "source_identity_and_semantic_coverage": "NOT_TESTED",
+  "g0_full_corpus_inventory": "NOT_EXECUTED_BY_THIS_TOOL",
+  "independent_acceptances": 0,
+  "ready_for_receiving_review": false
+}

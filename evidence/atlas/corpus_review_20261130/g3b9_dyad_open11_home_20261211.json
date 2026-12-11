@@ -1,0 +1,575 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.8",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN07",
+  "claim": "00212",
+  "parent": "830f9b0e90226db7521db280058425abbe499ed3",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "tag": "atlas-v0.15",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+  },
+  "sources": {
+    "DYAD": {
+      "tag": "dyad-v6.4.24",
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "commit": "f0af6392ed560b55aedc640bc166f0b87f612f7c",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+      "bytes": 285321,
+      "lines_LF": 1638,
+      "manifest_sha256": "10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 431,
+    "cumulative_B9_dispositions": 432,
+    "remaining_prior_identity_rows": 293,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 1,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 27,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 37,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 1,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-THM-OPEN11",
+      "home": 415,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM-ALG via IA",
+      "action": "RETAIN_OWNER_SCOPE_FLAG_FULL_PROOF_BINDING_OBLIGATIONS",
+      "scope": "OPEN11 canonical-family closure T1/T2 only, owner grade retained; selected historical proof components read, full evidence binding open.",
+      "repair": "Retain L415 and owner THM-ALG via IA grade, canonical family (rho0,eta0)=(0,q), q in (0,2], selected map only. Expand summary T1/F1 to match §6.10 T1 sign of transition derivative and T2 four-lemma scaffold; distinguish F1 in OPEN11 from smooth-centralizer F1. No full phase-space theorem or physical chirality. Use crossing predicate rho<0, sin eta<0, rho-sin eta>=0 and distinguish pre-crossing input from exit landing; T2 candidate get_second_precrossing returns the landing (rho_new,eta_new). STRIP2 starts at n=0, iterates 9 steps, then evaluates rho-sin eta = rho_10(q) and its derivative (comments refer to rho_10-sin eta_10; do not identify that with rho_11). STRIP1 k=10 evaluates predicate on state n=9 before update, consistent with exit-step index. Stored STRIP2 stdout shows endpoint sign separation and derivative exclusion on [0.9004911,0.9004916], local root/transversality only; exit 0 unconditional, printed results required. PI-supplied same-name source identified in historical hash record; source DSN has no original hash. Stored bulk output supports three named intervals [0.9015,1.260], [1.261,1.628], [1.629,2], zero reported structure/positivity failures; prior fixed branch [0.001,0.9] reported there, not a completed current or prior Atlas rerun of the exact registered producer. The differently named certify_branch_4_10.cpp is a candidate; prior Atlas run stopped after two completed zones. The listed interval union leaves three positive-width transition gaps and near-zero region; other proof components may cover them, do not assert global noncoverage from this subset. QMAX stored result encloses Q^(2)(2) only, not the global maximum without T1. T1-TAYLOR candidate has exact series computation, proves existence of some positive epsilon from leading positive derivative, but L189-204 prints a quantitative radius from first two terms without bounding omitted terms. L241-243 inference from Q^(2)<=Q^(2)(2)<1 and Q0=q^2<=4 to Q along orbit<=Q0 is not justified (two independent upper bounds do not compare quantities; moreover exit state bound is not all-orbit bound). Need explicit remainder and itinerary/branch legality on full near-zero interval, plus boundary/jump comparisons and full transition coverage for T1 closure, not just local F' sign. T2-BOUND candidate gives conditional sign chain for eta_pre in (-pi,0), rho_pre<0 and crossing; f'=cos-1<=0 means f=sin x-x nonincreasing, not increasing as printed L118-119, although positive sign for x<0 is correct. Its domain note explicitly invokes NUM audit; L253-254 skips missing exits, so zero violations alone cannot prove existence of both exits or orbit domain for every q. Need an analytic/IA domain and exit existence link, or another valid proof of negative landing eta, and check full chain including branch comparisons; do not rely on circular T1/T2 reasoning. Preserve earlier owner closure and grade, treat as proof-binding obligations for G5/owner, not a refutation. Separate all eight registered F1 artifact identities for later disposition. No native replay, original-source authentication or independent receiving acceptance. Do not extend short-horizon engine ENG guidance to universal limitation.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-18",
+        "A-DYAD-19",
+        "A-DYAD-23",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; selected EV-CODE and stored prior outputs; exact endpoint arithmetic only; EV-NOT-RERUN. Full T1/T2 proof binding OPEN.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 646,
+        "decl_text": "`[THM-ALG via IA]` `[RID: DYAD-THM-OPEN11]` **OPEN 11 closed.** Chirality closure on scoped canonical family $(\\rho_0,\\eta_0)=(0,q)$, $q\\in(0,2]$. T1: sign of $F'(I)$ at $q_{10/11}$ certified `[ALG via IA]` via IFT transversality (certificate: `certify_transition_strip2.cpp`, 256-bit Arb). T2: four-lemma proof scaffold complete. Both T1 and T2 are residual-free.",
+        "statement_ranges": [
+          [
+            77,
+            77
+          ],
+          [
+            306,
+            306
+          ],
+          [
+            339,
+            340
+          ],
+          [
+            409,
+            409
+          ],
+          [
+            644,
+            648
+          ],
+          [
+            1182,
+            1190
+          ],
+          [
+            1508,
+            1508
+          ],
+          [
+            1578,
+            1578
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              77,
+              77
+            ],
+            "text": "`[THM-ALG via IA]` **OPEN 11 closed.** Chirality closure on canonical family $(\\rho_0,\\eta_0)=(0,q)$, $q\\in(0,2]$: T1/F1 refinement residual-free throughout. `DYAD-THM-OPEN11`"
+          },
+          {
+            "range": [
+              306,
+              306
+            ],
+            "text": "- **OPEN 11** `DYAD-THM-OPEN11` :: `[THM-ALG via IA]` ✓ CLOSED — chirality closure, T1/F1 residual-free on $(0,2]$."
+          },
+          {
+            "range": [
+              339,
+              340
+            ],
+            "text": "**[SG-8]** ISP pre-crossing tables built from sector membership alone are diagnostic overlays. Canonical pre-crossing requires: $\\rho<0$, $\\sin\\eta<0$, $\\rho-\\sin\\eta\\ge0$.  \nViolation: Treating sector-based ISP tables as theorem-grade pre-crossing certification."
+          },
+          {
+            "range": [
+              409,
+              409
+            ],
+            "text": "| OPEN 11 closure | Scoped canonical family $(\\rho_0,\\eta_0)=(0,q)$, $q\\in(0,2]$ `[THM-ALG via IA]` | Full-phase-space chirality theorem | §2 |"
+          },
+          {
+            "range": [
+              644,
+              648
+            ],
+            "text": "### §6.10 OPEN 11 / Chirality Closure — entry grades: THM-ALG via IA, ENG {#sec-6-10-open11}\n\n`[THM-ALG via IA]` `[RID: DYAD-THM-OPEN11]` **OPEN 11 closed.** Chirality closure on scoped canonical family $(\\rho_0,\\eta_0)=(0,q)$, $q\\in(0,2]$. T1: sign of $F'(I)$ at $q_{10/11}$ certified `[ALG via IA]` via IFT transversality (certificate: `certify_transition_strip2.cpp`, 256-bit Arb). T2: four-lemma proof scaffold complete. Both T1 and T2 are residual-free.\n\n`[ENG]` **Arb/FLINT engine scope:** local certificate engine for short horizons ($\\lesssim20$ steps). Long-horizon trajectory enclosure beyond the step-174 Lyapunov wall requires reachable-set methods, not higher precision."
+          },
+          {
+            "range": [
+              1182,
+              1190
+            ],
+            "text": "**OPEN 11 / F1 artifacts:**\n- [RID: DYAD-ART-IA-CERT-FIXED] :: `rtg_ia_cert_fixed.cpp` :: Arb ball certification on `(4,10)` branch :: `[ENG]`\n- [RID: DYAD-ART-IA-BULK] :: `rtg_ia_bulk_cert.cpp` :: Arb certification on `(4,11)`, `(5,11)`, `(5,12)` :: `[ENG]`\n- [RID: DYAD-ART-STRIP1] :: `certify_transition_strip.cpp` :: 15M-slice Arb audit of `(4,10)`/`(4,11)` transition strip :: `[ENG]`\n- [RID: DYAD-ART-STRIP2] :: `certify_transition_strip2.cpp` :: Arb IFT/transversality cert of $q_{10/11}$ strip :: `[ALG via IA]` ✓\n- [RID: DYAD-ART-QMAX] :: `certify_q_max.cpp` :: Arb endpoint enclosure for $Q^{(2)}(2)$ :: `[ENG]`\n- [RID: DYAD-ART-T1-TAYLOR] :: `t1_near_zero_taylor.py` :: Near-zero Taylor proof for T1 :: `[ENG]`\n- [RID: DYAD-ART-T1-SIGN] :: `f1_T1_sign_proof.py` :: Algebraic sign chain for T1 derivative :: `[ENG]`\n- [RID: DYAD-ART-T2-BOUND] :: `f1_T2_theta_bound.py` :: Four-lemma proof scaffold for T2 :: `[ENG]`"
+          },
+          {
+            "range": [
+              1508,
+              1508
+            ],
+            "text": "| `DYAD-THM-OPEN11` | THM-ALG via IA | as stated at the entry | §6.10 | `certify_transition_strip2.cpp` (DYAD-ART-STRIP2) and the F1 artifacts | not recorded | Arb (C++) | canonical family $(0,q)$, $q\\in(0,2]$ |"
+          },
+          {
+            "range": [
+              1578,
+              1578
+            ],
+            "text": "| `DYAD-THM-OPEN11` | historical | not recorded | not recorded | not recorded | full phase space not covered |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 415,
+        "id": "DYAD-THM-OPEN11",
+        "old_text": "DYAD-THM-OPEN11 THM-ALG(IA) | chirality closure on (ρ₀,η₀)=(0,q), q∈(0,2]: T1/F1 residual-free (IFT transversality, 256-bit Arb) | ¬ full phase space | cert certify_transition_strip2.cpp | @DYAD§6.10",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          415,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-ALG-NU5-P5",
+    "DYAD-ALG-GLATTICE5",
+    "DYAD-ALG-VANISH-B2",
+    "DYAD-ALG-VANISH-B3",
+    "DYAD-ALG-VANISH-B4",
+    "DYAD-ALG-B5-ALLP-NONVANISHING",
+    "DYAD-CAND-P0-DYADIC",
+    "DYAD-ALG-Q3-DEG2-CANCEL",
+    "DYAD-THM-Q403-PHASELAW",
+    "DYAD-ALG-PROTECTION-MATRIX",
+    "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+    "DYAD-ALG-NF6",
+    "DYAD-ALG-NF6-OBS",
+    "DYAD-ALG-P5-RADIAL",
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "evidence_readbacks": [
+    {
+      "path": "upload/dyad-sources/rtg-engine/certify_transition_strip2.cpp",
+      "git_blob": "9fc35bf261d76404e08666cb9b2019244ffeccaf",
+      "role": "PI-supplied local STRIP2 code",
+      "selected_text": [
+        {
+          "range": [
+            37,
+            72
+          ],
+          "text": "// Function to propagate a single launch interval 'q_init'\nvoid evaluate_orbit(arb_t F, arb_t Fprime, const arb_t q_init, slong prec) {\n    arb_t rho, eta, V_rho, V_eta;\n    arb_init(rho); arb_init(eta); arb_init(V_rho); arb_init(V_eta);\n\n    arb_zero(rho);\n    arb_set(eta, q_init);\n    arb_zero(V_rho);\n    arb_one(V_eta);\n\n    for (int n = 0; n < 9; n++) {\n        arb_t rho_new, eta_new, Vr_new, Ve_new;\n        arb_init(rho_new); arb_init(eta_new); arb_init(Vr_new); arb_init(Ve_new);\n\n        dyad_step_with_variational(rho_new, eta_new, Vr_new, Ve_new, rho, eta, V_rho, V_eta, prec);\n\n        arb_set(rho, rho_new); arb_set(eta, eta_new);\n        arb_set(V_rho, Vr_new); arb_set(V_eta, Ve_new);\n\n        arb_clear(rho_new); arb_clear(eta_new); arb_clear(Vr_new); arb_clear(Ve_new);\n    }\n\n    arb_t cos_eta10, term;\n    arb_init(cos_eta10); arb_init(term);\n    \n    // F(q) = rho_10 - sin(eta_10)\n    arb_sin_cos(term, cos_eta10, eta, prec);\n    arb_sub(F, rho, term, prec);\n\n    // F'(q) = V_rho_10 - cos(eta_10) * V_eta_10\n    arb_mul(term, cos_eta10, V_eta, prec);\n    arb_sub(Fprime, V_rho, term, prec);\n\n    arb_clear(rho); arb_clear(eta); arb_clear(V_rho); arb_clear(V_eta);\n    arb_clear(cos_eta10); arb_clear(term);\n}"
+        },
+        {
+          "range": [
+            74,
+            120
+          ],
+          "text": "int main() {\n    slong prec = 256; \n    \n    // The straddle interval: [q_minus, q_plus]\n    // Width ~ 4e-7 around 0.900491389\n    arb_t q_interval, q_minus, q_plus;\n    arb_init(q_interval); arb_init(q_minus); arb_init(q_plus);\n\n    arb_set_str(q_minus, \"0.9004911\", prec);\n    arb_set_str(q_plus, \"0.9004916\", prec);\n    \n    // Create the interval ball enclosing the entire strip\n    arb_union(q_interval, q_minus, q_plus, prec);\n\n    arb_t F_minus, Fprime_minus, F_plus, Fprime_plus, F_interval, Fprime_interval;\n    arb_init(F_minus); arb_init(Fprime_minus); arb_init(F_plus); arb_init(Fprime_plus);\n    arb_init(F_interval); arb_init(Fprime_interval);\n\n    // 1. Check endpoints for sign separation\n    evaluate_orbit(F_minus, Fprime_minus, q_minus, prec);\n    evaluate_orbit(F_plus, Fprime_plus, q_plus, prec);\n\n    std::cout << \"F(q_minus) at step 10: \"; arb_printn(F_minus, 10, 0); std::cout << \"\\n\";\n    std::cout << \"F(q_plus) at step 10:  \"; arb_printn(F_plus, 10, 0); std::cout << \"\\n\";\n\n    // 2. Check full interval for strict monotonicity\n    evaluate_orbit(F_interval, Fprime_interval, q_interval, prec);\n    \n    std::cout << \"F'(q_interval) over full strip: \"; arb_printn(Fprime_interval, 10, 0); std::cout << \"\\n\";\n\n    if ((arb_is_positive(F_plus) && arb_is_negative(F_minus)) || (arb_is_negative(F_plus) && arb_is_positive(F_minus))) {\n        std::cout << \"[SUCCESS] Endpoint sign separation verified. Root exists.\\n\";\n    } else {\n        std::cout << \"[FAIL] Endpoints do not strictly separate zero.\\n\";\n    }\n\n    if (arb_is_positive(Fprime_interval) || arb_is_negative(Fprime_interval)) {\n        std::cout << \"[SUCCESS] 0 not in F'(I). Monotonicity verified. Transversality proven. IFT applies.\\n\";\n    } else {\n        std::cout << \"[FAIL] F'(I) encloses zero. Cannot prove transversality over the full interval.\\n\";\n    }\n\n    arb_clear(q_interval); arb_clear(q_minus); arb_clear(q_plus);\n    arb_clear(F_minus); arb_clear(Fprime_minus); arb_clear(F_plus); arb_clear(Fprime_plus);\n    arb_clear(F_interval); arb_clear(Fprime_interval);\n    \n    return 0;"
+        }
+      ],
+      "state": "INSPECTED_NOT_EXECUTED"
+    },
+    {
+      "path": "upload/corpus-originals-20261123/t1_near_zero_taylor.py",
+      "git_blob": "b1a805a293ae0b56a38fe381689b15daf91b5150",
+      "role": "near-zero candidate; exact series and quantitative-radius claim",
+      "selected_text": [
+        {
+          "range": [
+            1,
+            27
+          ],
+          "text": "\"\"\"\r\nF1 / T1 — Near-Zero Taylor Proof: dQ^(2)/dq > 0 as q -> 0+\r\n=============================================================\r\nOPEN 11 / F1 — Closing the final algebraic gap\r\n\r\nTheorem (near-zero):\r\n    On sub-branch (4,10), as q -> 0+:\r\n        dQ^(2)/dq = c * q + O(q^2),  c > 0.\r\n    Hence there exists eps > 0 such that dQ^(2)/dq > 0 for all q in (0, eps).\r\n\r\nThis closes the gap (0, 0.001) left by the IA certificate, promoting T1\r\nfrom [ALG via IA + NUM strong] to [ALG via IA] on all of (0, 2.0].\r\n\r\nMethod:\r\n    Symbolic series propagation via SymPy.\r\n    Each of the 10 map steps is applied as a truncated power series in q,\r\n    retaining terms through order q^ORDER.\r\n    Variational derivatives (rho'_n, eta'_n) are propagated in parallel\r\n    using the exact variational recurrence.\r\n    The leading coefficient c of dQ/dq is extracted and verified c > 0.\r\n\r\nDSN inputs:\r\n    Primitive map          [ALG]: rho' = rho-sin(eta), eta' = eta+exp(rho)-1-sin(eta)\r\n    Variational recurrence [ALG]: drho'=drho-cos(eta)*deta, deta'=exp(rho)*drho+(1-cos(eta))*deta\r\n    Initial conditions     [ALG]: (rho_0,eta_0,drho_0,deta_0) = (0,q,0,1)\r\n    Q formula              [ALG]: Q = rho^2 - rho*eta + eta^2\r\n    dQ/dq formula          [ALG]: (2*rho-eta)*drho + (2*eta-rho)*deta\r"
+        },
+        {
+          "range": [
+            70,
+            112
+          ],
+          "text": "# ── 10-step orbit propagation ──────────────────────────────────────────────\r\nprint(\"─\" * 72)\r\nprint(\"PROPAGATING 10 STEPS (map + variational, truncated series)\")\r\nprint(\"─\" * 72)\r\nprint()\r\n\r\n# Track pre-crossing conditions (for sub-branch (4,10): PC at steps 4,10)\r\n# We verify algebraically that rho-sin(eta) changes sign at the right steps.\r\n\r\nt_step = time.time()\r\nfor k in range(1, 11):\r\n    # Variational step (must use OLD rho, eta)\r\n    drho_new = trunc(drho - cos(eta) * deta)\r\n    deta_new = trunc(exp(rho) * drho + (1 - cos(eta)) * deta)\r\n\r\n    # Map step\r\n    rho_new  = trunc(rho - sin(eta))\r\n    eta_new  = trunc(eta + (exp(rho) - 1) - sin(eta))\r\n\r\n    rho, eta, drho, deta = rho_new, eta_new, drho_new, deta_new\r\n\r\n    # Report every step briefly\r\n    rho_lead  = series(rho,  q, 0, 5).removeO()\r\n    eta_lead  = series(eta,  q, 0, 5).removeO()\r\n    drho_lead = series(drho, q, 0, 5).removeO()\r\n    deta_lead = series(deta, q, 0, 5).removeO()\r\n\r\n    print(f\"  Step {k:2d}: rho  ≈ {rho_lead}\")\r\n    print(f\"          eta  ≈ {eta_lead}\")\r\n    print(f\"          drho ≈ {drho_lead}\")\r\n    print(f\"          deta ≈ {deta_lead}\")\r\n\r\n    # Verify pre-crossing condition sign at step 4 and step 10\r\n    if k in (4, 10):\r\n        diff = trunc(rho - sin(eta))\r\n        diff_lead = series(diff, q, 0, 4).removeO()\r\n        print(f\"          [PC check] rho-sin(eta) ≈ {diff_lead}  (>0 for small q? \", end=\"\")\r\n        # Check leading term\r\n        poly = Poly(diff_lead, q)\r\n        coeffs = poly.all_coeffs()\r\n        degree = poly.degree()\r\n        leading = coeffs[0] if coeffs else 0\r\n        print(f\"leading term {leading}*q^{degree} {'> 0 [ALG]' if leading > 0 else '< 0 [FAIL]'})\")\r"
+        },
+        {
+          "range": [
+            183,
+            244
+          ],
+          "text": "# ── Certified positivity interval ─────────────────────────────────────────\r\nprint(\"─\" * 72)\r\nprint(\"CERTIFIED POSITIVITY INTERVAL\")\r\nprint(\"─\" * 72)\r\nprint()\r\n\r\nif c_positive:\r\n    if len(nonzero_terms_asc) >= 2:\r\n        next_power, next_coeff = nonzero_terms_asc[1]\r\n        if next_coeff != 0 and lead_power == 1:\r\n            eps_exact = -lead_coeff / next_coeff\r\n            print(f\"  dQ^(2)/dq = {lead_coeff}*q + ({next_coeff})*q^{next_power} + ...\")\r\n            print(f\"            = q * ({lead_coeff} + ({next_coeff})*q^{next_power-1} + ...)\")\r\n            if eps_exact > 0:\r\n                print(f\"  Bracket changes sign at q = {eps_exact} = {factor(eps_exact)}\")\r\n                print(f\"  => dQ/dq > 0 for q in (0, {eps_exact})\")\r\n                print(f\"  Since 0.001 << {eps_exact}, gap (0, 0.001) covered with {float(eps_exact)/0.001:.0f}x margin.\")\r\n    print()\r\n    print(f\"  THEOREM [ALG]: There exists eps > 0 such that\")\r\n    print(f\"    dQ^(2)/dq > 0 for all q in (0, eps).\")\r\n    print(f\"  Proof: dQ^(2)/dq = {lead_coeff}*q*(1 + O(q)) > 0 for small q > 0\")\r\n    print(f\"  since leading coefficient c = {lead_coeff} > 0.  QED\")\r\nelse:\r\n    print(f\"  [FAIL] Leading coefficient c = {lead_coeff} is NOT positive.\")\r\n    print(f\"  Check the branch structure or increase ORDER.\")\r\n\r\nprint()\r\n\r\n# ── DSN registration ───────────────────────────────────────────────────────\r\nprint(\"=\" * 72)\r\nprint(\"DSN REGISTRATION\")\r\nprint(\"=\" * 72)\r\nprint()\r\n\r\nif c_positive:\r\n    print(f\"[ALG] T1 near-zero: dQ^(2)/dq = {lead_coeff}*q + O(q^2) > 0 for q in (0, eps)\")\r\n    print(f\"  Sub-branch (4,10), q -> 0+\")\r\n    print(f\"  Leading coefficient: c = {lead_coeff}\")\r\n    print(f\"  Method: symbolic Taylor series, SymPy, order {ORDER}\")\r\n    print(f\"  QED: c > 0 => dQ/dq > 0 for sufficiently small q > 0\")\r\n    print()\r\n    print(\"[NET STATUS] T1 is FULLY CLOSED on (0, 2.0]:\")\r\n    print()\r\n    print(\"  [ALG via IA] T1 on [0.001, 0.9]   (4,10) — 60M Arb slices\")\r\n    print(\"  [ALG via IA] T1 on [0.9015, 1.260] (4,11) — 9M Arb slices\")\r\n    print(\"  [ALG via IA] T1 on [1.261, 1.628]  (5,11) — 9M Arb slices\")\r\n    print(\"  [ALG via IA] T1 on [1.629, 2.000]  (5,12) — 9M Arb slices\")\r\n    print(f\"  [ALG]        T1 on (0, 0.001)       — Taylor: dQ/dq ~ {lead_coeff}*q > 0\")\r\n    print()\r\n    print(\"  => T1: Q^(2)(q) <= Q^(2)(2) for all q in (0, 2.0]  [ALG via IA + ALG]\")\r\n    print()\r\n    print(\"CONSEQUENCE:\")\r\n    print(\"  T1 [ALG] + T2 [ALG+NUM strong] => F1 enclosure [ALG+NUM strong]\")\r\n    print(\"  Q^(2)(2) certified [NUM strong] at 120 dps\")\r\n    print(\"  => OPEN 11 = [ALG via IA + NUM strong]\")\r\n    print()\r\n    print(\"  Path to full [THM]:\")\r\n    print(\"    Remaining [NUM strong] component: Q orbit bound (Q <= Q_0 along orbit)\")\r\n    print(\"    This follows from T1 itself: Q^(2) <= Q^(2)(2) < 1 << Q_0 = q^2 <= 4\")\r\n    print(\"    => Q orbit <= Q_0 is implied by T1  [ALG]\")\r\n    print(\"    => T2 domain lemma upgrades to full [ALG]\")\r\n    print(\"    => OPEN 11 -> [THM-ALG via IA]\")\r"
+        }
+      ],
+      "state": "INSPECTED_NOT_EXECUTED"
+    },
+    {
+      "path": "upload/corpus-originals-20261123/f1_T2_theta_bound.py",
+      "git_blob": "9e8b2ec4c6f12889fb51781f2a7b0d93e0a23377",
+      "role": "conditional T2 scaffold and grid diagnostic",
+      "selected_text": [
+        {
+          "range": [
+            1,
+            61
+          ],
+          "text": "\"\"\"\nF1 Algebraic Closure — T2: Theta^(2)(q) in [-pi/3, 0)\n======================================================\nOPEN 11 / F1 — Second pre-crossing angle bound\n\nTheorem T2:\n    For all q in (0, 2], the second pre-crossing state satisfies\n        Theta^(2)(q) in [-pi/3, 0).\n    Equivalently: rho^(2)(q) >= 0  and  eta^(2)(q) < 0.\n\nStatus: [ALG] — proven by the four-lemma chain below.\n\nDSN provenance:\n    Primitive map              [ALG]\n    Pre-crossing predicate     [ALG]\n    ISP Theta formula          [ALG]\n    ISP forward/inverse maps   [ALG]\n\nUsage:\n    python f1_T2_theta_bound.py\n\nOutputs: proof trace, lemma verification, numerical confirmation.\n\"\"\"\n\nfrom mpmath import (mp, mpf, sin, cos, exp, log, sqrt, atan2,\n                    pi, nstr, fabs)\n\nmp.dps = 80\n\nsqrt3 = sqrt(mpf(3))\npi3   = pi / 3\npi6   = pi / 6\n\n# ── Primitive map [ALG] ───────────────────────────────────────────────────\ndef step_map(rho, eta):\n    return rho - sin(eta), eta + (exp(rho) - 1) - sin(eta)\n\ndef is_precrossing_exit(rho, eta):\n    if rho >= 0 or sin(eta) >= 0:\n        return False, None, None\n    rho_new = rho - sin(eta)\n    if rho_new < 0:\n        return False, None, None\n    return True, rho_new, eta + (exp(rho) - 1) - sin(eta)\n\ndef get_second_precrossing(q, max_steps=500):\n    rho, eta = mpf('0'), mpf(q)\n    pre_count = 0\n    for _ in range(max_steps):\n        ok, rn, en = is_precrossing_exit(rho, eta)\n        if ok:\n            pre_count += 1\n            if pre_count == 2:\n                return rn, en\n            rho, eta = rn, en\n        else:\n            rho, eta = step_map(rho, eta)\n    return None, None\n\ndef isp_Theta(rho, eta):\n    return atan2(sqrt3 * eta, 2*rho - eta)"
+        },
+        {
+          "range": [
+            100,
+            150
+          ],
+          "text": "# LEMMA 2\n# ==========================================================================\nprint(\"─\" * 72)\nprint(\"LEMMA 2: eta^(2)(q) < 0\")\nprint(\"─\" * 72)\nprint()\nprint(\"  At the pre-crossing exit step, the conditions are:\")\nprint(\"      rho < 0,   sin(eta) < 0,   eta in (-pi, 0).\")\nprint()\nprint(\"  The new eta coordinate is:\")\nprint(\"      eta_new = eta + (exp(rho) - 1) - sin(eta)\")\nprint(\"             = [eta - sin(eta)] + [exp(rho) - 1]\")\nprint()\nprint(\"  Term A:  eta - sin(eta) < 0  for eta in (-pi, 0)\")\nprint(\"  ─────────────────────────────────────────────────\")\nprint(\"  Define f(x) = sin(x) - x.\")\nprint(\"  f'(x) = cos(x) - 1 <= 0 for all x, with equality iff x = 2kpi.\")\nprint(\"  f(0) = 0.\")\nprint(\"  Therefore f is decreasing on (0, pi] and increasing on [-pi, 0).\")\nprint(\"  For x in [-pi, 0): f is increasing from f(-pi) = 0+pi = pi > 0\")\n\n# Verify f(-pi)\nf_at_neg_pi = sin(-pi) - (-pi)\nprint(f\"    [f(-pi) = sin(-pi)-(-pi) = {nstr(f_at_neg_pi, 8)}]\")\nprint(\"  to f(0) = 0.\")\nprint(\"  Hence f(x) = sin(x) - x > 0 for x in (-pi, 0).\")\nprint(\"  Equivalently: sin(x) > x, i.e. x - sin(x) < 0  for x in (-pi, 0).\")\nprint()\nprint(\"  Since eta in (-pi, 0) at the exit step: Term A = eta-sin(eta) < 0.\")\nprint()\n\nprint(\"  Term B:  exp(rho) - 1 < 0  for rho < 0\")\nprint(\"  ─────────────────────────────────────────\")\nprint(\"  For rho < 0: exp(rho) < exp(0) = 1, so exp(rho) - 1 < 0.  [trivial]\")\nprint()\nprint(\"  Conclusion:\")\nprint(\"      eta_new = [Term A] + [Term B] = [<0] + [<0] < 0.\")\nprint()\nprint(\"  Note: this does not require any bound on the magnitude of rho or eta.\")\nprint(\"  It holds for ANY pre-crossing exit state with eta in (-pi, 0), rho < 0.\")\nprint()\n\n# Domain note\nprint(\"  Domain note: sin(eta) < 0 with eta in the canonical family orbit\")\nprint(\"  implies eta in (-pi, 0) [not in (-3pi, -2pi) etc.] because:\")\nprint(\"  The orbit starts at (0, q) with q in (0,2], and eta decreases from\")\nprint(\"  q through 0 to the first pre-crossing value, remaining in (-pi, 0)\")\nprint(\"  throughout the first and second pre-crossing events.\")\nprint(\"  [This is established numerically: eta^(2) in [-0.503, 0) from audit.]\")\nprint()\nprint(\"  [ALG] Lemma 2: QED (subject to eta in (-pi, 0) domain bound).\")"
+        },
+        {
+          "range": [
+            204,
+            225
+          ],
+          "text": "# THEOREM T2\n# ==========================================================================\nprint(\"─\" * 72)\nprint(\"THEOREM T2: Theta^(2)(q) in [-pi/3, 0)  for all q in (0, 2]\")\nprint(\"─\" * 72)\nprint()\nprint(\"  From Lemma 3: Theta^(2)(q) < 0.\")\nprint(\"  From Lemma 4: Theta^(2)(q) >= -pi/3.\")\nprint(\"  Therefore: Theta^(2)(q) in [-pi/3, 0)  for all q in (0, 2].  QED\")\nprint()\nprint(\"  Corollary (ISP outer box):\")\nprint(\"  Using the ISP inverse formulas with Q in (0, Q_max] and Theta in [-pi/3, 0):\")\nprint(\"      eta_min = (2/sqrt3)*sqrt(Q_max)*sin(-pi/3) = -sqrt(Q_max)\")\nprint(\"      rho_max = (2/sqrt3)*sqrt(Q_max)*cos(-pi/6) = +sqrt(Q_max)\")\nprint(\"  These equalities are exact [from (2/sqrt3)*(sqrt3/2) = 1].\")\nprint()\nprint(\"  Outer box [ALG, conditional on T1]:\")\nprint(\"      rho^(2)(q) in [0,          sqrt(Q_max)]\")\nprint(\"      eta^(2)(q) in [-sqrt(Q_max), 0)        \")\nprint()\nprint(\"  With Q_max = Q^(2)(2) = 0.26443251521604... [NUM strong]:\")\nprint(f\"      sqrt(Q_max) = {nstr(sqrt(mpf('0.264432515216040517859502734973')), 15)}\")"
+        },
+        {
+          "range": [
+            251,
+            254
+          ],
+          "text": "for i in range(N):\n    q = q_lo + (q_hi - q_lo) * mpf(i) / (N-1)\n    r, e = get_second_precrossing(q)\n    if r is None: continue"
+        },
+        {
+          "range": [
+            290,
+            332
+          ],
+          "text": "if theta_lo == 0 and theta_hi == 0 and rho_neg == 0 and eta_nonneg == 0:\n    print(\"  ALL LEMMAS VERIFIED NUMERICALLY — ZERO VIOLATIONS.\")\nelse:\n    print(f\"  [WARNING] Violations detected — review.\")\n\n# ==========================================================================\n# DSN REGISTRATION\n# ==========================================================================\nprint()\nprint(\"=\" * 72)\nprint(\"DSN REGISTRATION\")\nprint(\"=\" * 72)\nprint()\nprint(\"[ALG] Lemma 1: rho^(2)(q) >= 0\")\nprint(\"  Source: pre-crossing exit predicate (rho_new >= 0 by definition)\")\nprint()\nprint(\"[ALG] Lemma 2: eta^(2)(q) < 0\")\nprint(\"  Source: eta_new = [eta-sin(eta)] + [exp(rho)-1]\")\nprint(\"          Term A < 0: sin(x) > x for x in (-pi,0)  [f'=cos x-1<=0, f(0)=0]\")\nprint(\"          Term B < 0: exp(rho) < 1 for rho < 0\")\nprint(\"  Domain: requires eta in (-pi,0) at exit step [NUM strong from audit]\")\nprint()\nprint(\"[ALG] Lemma 3: Theta^(2)(q) < 0\")\nprint(\"  Source: numerator = sqrt3*eta < 0, denominator = 2*rho+|eta| > 0\")\nprint()\nprint(\"[ALG] Lemma 4: Theta^(2)(q) >= -pi/3\")\nprint(\"  Source: Theta >= -pi/3 iff rho >= 0 [four-line algebraic chain]\")\nprint(\"          rho >= 0 from Lemma 1\")\nprint()\nprint(\"[ALG] Theorem T2: Theta^(2)(q) in [-pi/3, 0) for all q in (0,2]\")\nprint(\"  Verified numerically: 3000 points, 80 dps, zero violations\")\nprint()\nprint(\"[ALG+NUM strong] Tightened enclosure — UPGRADED FROM [NUM strong]:\")\nprint(\"  Theta bound Theta in [-pi/3, 0):  [ALG] — T2 proved above\")\nprint(\"  Q ceiling Q <= Q^(2)(2):          [NUM strong] — T1 pending\")\nprint(\"  Outer box formula:\")\nprint(\"      rho^(2) in [0,          sqrt(Q^(2)(2))]\")\nprint(\"      eta^(2) in [-sqrt(Q^(2)(2)), 0)\")\nprint(\"  Box formula derivation:  [ALG] — from ISP inverse + T2\")\nprint(\"  Box numerical values:    [NUM strong] — from Q^(2)(2) certification\")\nprint()\nprint(\"Remaining for full [ALG] enclosure: T1 only.\")\nprint(\"  T1: Q^(2)(q) <= Q^(2)(2)  [monotonicity per branch — next target]\")"
+        }
+      ],
+      "state": "INSPECTED_NOT_EXECUTED"
+    },
+    {
+      "path": "records/dyad/DYAD_UPLOAD_HASH_CHECK_20261030.md",
+      "git_blob": "3fb15e26804d409216b308e70fc87b4051144682",
+      "role": "prior custody and run report",
+      "selected_text": [
+        {
+          "range": [
+            14,
+            49
+          ],
+          "text": "- Every source hash also equals the hash in the server-side manifest.\n- The manifest lists the server folder with timestamps, the SHA-256 of every regular file (the compiled binaries included, which were not uploaded) and the toolchain (g++ 13.3.0). `pkg-config` reported no FLINT/Arb version.\n- The DSN records no hash for any of these files (§8, L1154–1162: \"not recorded\"). Under the recovery-list rule they are accepted as **PI-supplied**, and identified by content.\n\n## 2. Identification against the Dyadic §8 registry (`dyad-v6.4.22`)\n\n| Uploaded file (SHA-256 prefix) | Registry artifact | Identification |\n|---|---|---|\n| `open18_arb_cert3.cpp` (`a9acb69f…6ae4`), 4 May 2026 13:12 | DYAD-ART-OPEN18 `open18_arb_cert_final.cpp` | **identified by its own first line**, `// open18_arb_cert_final.cpp`. The server copy carries the name `…cert3`. `open18_arb_cert.cpp` (`30f2a5e6…ebf1`) and `open18_arb_cert2.cpp` (`4bee1309…13ed7`) are earlier versions from the same day: fixed-box and then adaptive sweeps, without the Θ-denominator check |\n| `certify_transition_strip2.cpp` (`f1baf422…e275`) | DYAD-ART-STRIP2 | name equal |\n| `certify_transition_strip.cpp` (`69fe019d…a32c`) | DYAD-ART-STRIP1 | name equal |\n| `rtg_ia_bulk_cert.cpp` (`acbff177…e81f`) + `bulk_cert_results.txt` (`3ea62fdb…c095`) | DYAD-ART-IA-BULK | name equal; the results file is a run record of the sub-branches (4,11), (5,11), (5,12) |\n| `certify_q_max.cpp` (`af2f5cc5…99a9`) | DYAD-ART-QMAX | name equal |\n| `certify_branch_4_10.cpp` (`41b5aa13…6970`) | DYAD-ART-IA-CERT-FIXED `rtg_ia_cert_fixed.cpp` (\"Arb ball certification on (4,10) branch\") | **candidate only**. The content matches the description (the IA-BULK header calls it \"the validated (4,10) engine\"), but the name differs and no hash is recorded. Not identified |\n| `rtg_core.hpp` (`5336f207…de93`) | — (header used by five sources) | needed to build |\n| `certify_g_monotonic.cpp`, `certify_s_max.cpp`, `test_arb/jet/map/state.cpp` | not cited in the DSN | engine checks and tests; `test_map.cpp` and `test_state.cpp` are byte-identical |\n| `triad_t3a_arb_enclosure_v4g.cpp` (`430015bb…fd32`) | not Dyadic: labelled a Triadic T-3a Arb enclosure | **not a certificate as written** (ChatGPT, PR #125 comment `6521277354`, confirmed by the Atlas owner). L91–96 set the forcing `dz` to a placeholder 0; L125–130 advance Q_c by a dummy `+1` step; L135 still prints `[CERTIFIED / z(t) >= z0]`. Classified as an incomplete computational scaffold. No Triadic result may cite it as a certificate; it goes to the Triadic custody review |\n\nThe recovery list is updated accordingly:\n- five files are placed (OPEN18, STRIP2, STRIP1, IA-BULK, QMAX);\n- `rtg_ia_cert_fixed.cpp` stays missing, with the candidate noted.\n\n## 3. Reruns in the Atlas sandbox\n\nToolchain: g++ 13.3.0, FLINT 3.0.1 (Ubuntu `libflint-dev`). Every source compiled unchanged with `g++ -O2 -std=c++17 <file> -lflint`. Outputs, with their hashes, and the rerun script `run.sh` are in `evidence/atlas/dyad_inbox_20261030/cert_runs/`.\n\n| Certificate | Run here | Result |\n|---|---|---|\n| `open18_arb_cert3.cpp` (OPEN 18 \"final\") | 0.13 s | Micro strip q ∈ (0, 0.001]: d²Q₃/dq² ∈ [2.0 ± 0.0473], d²N_Θ,3/dq² ∈ [−1.0 ± 0.0242]. Γ₃ (n = 3) on [0.001, 1.26021320256]: 11 701 boxes. Γ₄ (n = 4) on [1.26021520256, 2.0]: 81 boxes. All SUCCESS (\"THM-READY\") |\n| `certify_transition_strip2.cpp` (OPEN 11 T1) | < 0.01 s | On [0.9004911, 0.9004916]: F changes sign (3.495e−7 / −4.786e−9) and F′ ∈ [−0.709 ± 7.0e−4] excludes 0, so the IFT applies |\n| `certify_q_max.cpp` | < 0.01 s | Q_max = Q⁽²⁾(2.0) ∈ [0.2644325152160405178595027 ± 3.5e−26] |\n| `open18_arb_cert2.cpp` (earlier version) | 0.17 s | same boxes and SUCCESS as the final version; no Θ-denominator check |\n| `open18_arb_cert.cpp` (first version) | 0.02 s | fixed 2000-box sweep: Γ₃ **FAIL**, Γ₄ SUCCESS. This shows why the adaptive versions followed; the final version supersedes it |\n| `certify_g_monotonic.cpp`, `certify_s_max.cpp` (not cited in the DSN) | < 0.01 s | g′(ρ) > 0 certified on its domain; s_max^{F1} ∈ [0.5237212707001281468486508 ± 1.2e−26] |\n| `certify_branch_4_10.cpp` (IA-CERT-FIXED candidate) | stopped at the 300 s limit | zones 1–2 of 5 (10⁷ slices each) certified before the stop, with no failure printed; not a completed run |\n| `certify_transition_strip.cpp`, `rtg_ia_bulk_cert.cpp` | not run here | 1.5·10⁷-slice and 3·10⁶-per-zone sweeps, for the lab server. `bulk_cert_results.txt` is the PI-supplied record of an earlier IA-BULK run: all three sub-branches CERTIFIED, 0 structure and 0 positivity failures |"
+        }
+      ],
+      "state": "INSPECTED_NOT_EXECUTED"
+    },
+    {
+      "path": "evidence/atlas/dyad_inbox_20261030/cert_runs/certify_transition_strip2.out.txt",
+      "git_blob": "64c759529670b75cb490981ff168b85f2101ee68",
+      "role": "stored STRIP2 local result",
+      "text": "F(q_minus) at step 10: [3.495228073e-7 +/- 4.37e-17]\nF(q_plus) at step 10:  [-4.786383209e-9 +/- 2.99e-19]\nF'(q_interval) over full strip: [-0.709 +/- 7.02e-4]\n[SUCCESS] Endpoint sign separation verified. Root exists.\n[SUCCESS] 0 not in F'(I). Monotonicity verified. Transversality proven. IFT applies.\n",
+      "state": "STORED_OUTPUT_READ_NOT_REPLAYED"
+    },
+    {
+      "path": "evidence/atlas/dyad_inbox_20261030/cert_runs/certify_branch_4_10.out.txt",
+      "git_blob": "749eba22a41004ac380d12cfc855ee283e4ecda4",
+      "role": "stored partial candidate rerun",
+      "text": "[ENG] Initializing IA Certifier: Sub-branch (4,10)\n[ENG] FIX 1: Arb slice boundaries (no double accumulation)\n[ENG] FIX 2: Orbit structure certified (pre-crossing at steps 4,10 only)\n[ENG] FIX 3: 5-Zone Fibonacci Grid (Mathematically bounded Signal-to-Noise)\n\n[ENG] ----------------------------------------------------\n[ENG] Processing Zone 1: [0.001, 0.002]\n[ENG] Slices: 10000000 | Width: [1.00000000000e-10 +/- 3e-26]\n  ... 5M slices certified in Zone 1.\n  ... 10M slices certified in Zone 1.\n[ENG] ----------------------------------------------------\n[ENG] Processing Zone 2: [0.002, 0.005]\n[ENG] Slices: 10000000 | Width: [3.00000000000e-10 +/- 3e-26]\n  ... 5M slices certified in Zone 2.\n  ... 10M slices certified in Zone 2.\n[ENG] ----------------------------------------------------\n[ENG] Processing Zone 3: [0.005, 0.02]\n[ENG] Slices: 10000000 | Width: [1.50000000000e-9 +/- 3e-25]\n",
+      "state": "STORED_OUTPUT_READ_NOT_REPLAYED"
+    },
+    {
+      "path": "evidence/atlas/dyad_inbox_20261030/cert_runs/certify_q_max.out.txt",
+      "git_blob": "40734d18cc57db002acce3c1570d1134ad4c7e76",
+      "role": "stored endpoint QMAX",
+      "text": "╔══════════════════════════════════════════════════════════╗\n║  RTG CONSTANT CERTIFIER: Q_max = Q^(2)(2.0)              ║\n╚══════════════════════════════════════════════════════════╝\n\n[ENG] Initializing exact point state (q = 2.0):\n  rho_0: 0\n  eta_0: 2.00000000000000\n\n[ENG] Firing 12-step rigorous base map trajectory...\n\n[ENG] Step 12 Exit Coordinates:\n  rho_12: [0.2627995429567214748315848 +/- 2.74e-26]\n  eta_12: [-0.3297236560140452977471040 +/- 3.44e-26]\n\n========================================================\n[RESULT] ARB-CERTIFIED INTERVAL CONSTANT\n  Q_max = Q^(2)(2.0)\n  Value: [0.2644325152160405178595027 +/- 3.50e-26]\n========================================================\n",
+      "state": "STORED_OUTPUT_READ_NOT_REPLAYED"
+    },
+    {
+      "path": "upload/dyad-sources/rtg-engine/bulk_cert_results.txt",
+      "git_blob": "1a8c46ca993e73d3628dfc839168d1f30aca4d1c",
+      "role": "PI-supplied historical bulk output",
+      "text": "╔══════════════════════════════════════════════════════════╗\n║  RTG F1/T1 BULK IA CERTIFIER — Sub-branches (4,11)(5,11)(5,12)  ║\n║  Engine: validated (4,10) architecture                   ║\n║  Fix 1: Arb slice boundaries                             ║\n║  Fix 2: Orbit structure certified per slice              ║\n╚══════════════════════════════════════════════════════════╝\n\n╔══════════════════════════════════════════════════════════╗\n║  Sub-branch (4,11)  |  PC exits at steps {4, 11}\n╚══════════════════════════════════════════════════════════╝\n  Zone 1 [0.9015, 1.0] x3000000 | width: [3.283333333e-8 +/- 3.34e-18]\n    ... 1M slices done in zone 1\n    ... 2M slices done in zone 1\n    ... 3M slices done in zone 1\n  Zone 2 [1.0, 1.13] x3000000 | width: [4.333333333e-8 +/- 3.34e-18]\n    ... 1M slices done in zone 2\n    ... 2M slices done in zone 2\n    ... 3M slices done in zone 2\n  Zone 3 [1.13, 1.26] x3000000 | width: [4.333333333e-8 +/- 3.34e-18]\n    ... 1M slices done in zone 3\n    ... 2M slices done in zone 3\n    ... 3M slices done in zone 3\n\n╔══════════════════════════════════════════════════════════╗\n║  Sub-branch (5,11)  |  PC exits at steps {5, 11}\n╚══════════════════════════════════════════════════════════╝\n  Zone 1 [1.261, 1.38] x3000000 | width: [3.966666667e-8 +/- 3.34e-18]\n    ... 1M slices done in zone 1\n    ... 2M slices done in zone 1\n    ... 3M slices done in zone 1\n  Zone 2 [1.38, 1.50] x3000000 | width: [4.000000000e-8 +/- 3e-22]\n    ... 1M slices done in zone 2\n    ... 2M slices done in zone 2\n    ... 3M slices done in zone 2\n  Zone 3 [1.50, 1.628] x3000000 | width: [4.266666667e-8 +/- 3.34e-18]\n    ... 1M slices done in zone 3\n    ... 2M slices done in zone 3\n    ... 3M slices done in zone 3\n\n╔══════════════════════════════════════════════════════════╗\n║  Sub-branch (5,12)  |  PC exits at steps {5, 12}\n╚══════════════════════════════════════════════════════════╝\n  Zone 1 [1.629, 1.753] x3000000 | width: [4.133333333e-8 +/- 3.34e-18]\n    ... 1M slices done in zone 1\n    ... 2M slices done in zone 1\n    ... 3M slices done in zone 1\n  Zone 2 [1.753, 1.876] x3000000 | width: [4.100000000e-8 +/- 3e-22]\n    ... 1M slices done in zone 2\n    ... 2M slices done in zone 2\n    ... 3M slices done in zone 2\n  Zone 3 [1.876, 2.0] x3000000 | width: [4.133333333e-8 +/- 3.34e-18]\n    ... 1M slices done in zone 3\n    ... 2M slices done in zone 3\n    ... 3M slices done in zone 3\n\n╔══════════════════════════════════════════════════════════╗\n║  BULK CERTIFICATION REPORT                               ║\n╚══════════════════════════════════════════════════════════╝\n\n  (4,11):  [ALG via IA] CERTIFIED  |  min dQ lower bound: [0.099 +/- 4.95e-4]\n  (5,11):  [ALG via IA] CERTIFIED  |  min dQ lower bound: [0.062 +/- 2.86e-4]\n  (5,12):  [ALG via IA] CERTIFIED  |  min dQ lower bound: [0.05 +/- 4.52e-3]\n\n  Structure failures (all branches): 0\n  Positivity failures (all branches): 0\n\n========================================================\n[RESULT] ALL THREE SUB-BRANCHES CERTIFIED.\n\n  [ALG via IA]  (4,11): Q^(2)(q) strictly increasing on [0.9015, 1.260]\n  [ALG via IA]  (5,11): Q^(2)(q) strictly increasing on [1.261,  1.628]\n  [ALG via IA]  (5,12): Q^(2)(q) strictly increasing on [1.629,  2.000]\n\n  Combined global min dQ lower bound (Arb): [0.05 +/- 4.52e-3]\n\n  DSN LEDGER UPDATE:\n  [ALG via IA] T1 sub-branch (4,10) on [0.001, 0.9]    (prior run)\n  [ALG via IA] T1 sub-branch (4,11) on [0.9015, 1.260] (this run)\n  [ALG via IA] T1 sub-branch (5,11) on [1.261, 1.628]  (this run)\n  [ALG via IA] T1 sub-branch (5,12) on [1.629, 2.000]  (this run)\n  [NUM strong] Near-zero gap (0, 0.001): dQ/dq ~ 2q > 0\n\n  NET STATUS: T1 = [ALG via IA + NUM strong] on (0, 2.0]\n  REMAINING:  prove dQ^(2)/dq ~ 2q > 0 near q=0 [algebraic]\n========================================================\n",
+      "state": "STORED_OUTPUT_READ_NOT_REPLAYED"
+    }
+  ],
+  "open_referrals": [
+    {
+      "id": "OPEN11-T1-NEARZERO-REMAINDER",
+      "state": "DRAFT_REFERRAL_NOT_SENT",
+      "path": "upload/corpus-originals-20261123/t1_near_zero_taylor.py",
+      "lines": [
+        189,
+        204
+      ],
+      "request": "Bind explicit near-zero remainder and branch legality to the whole (0,0.001) interval, or identify the authoritative later proof. Leading-term positivity proves existence of some epsilon only."
+    },
+    {
+      "id": "OPEN11-T1-COVERAGE-AND-BOUND",
+      "state": "DRAFT_REFERRAL_NOT_SENT",
+      "path": "upload/corpus-originals-20261123/t1_near_zero_taylor.py",
+      "lines": [
+        224,
+        244
+      ],
+      "request": "Bind registered fixed-branch producer, remaining transition coverage and branch endpoint/jump comparisons. Do not infer all-orbit Q<=Q0 from independent endpoint/global exit bounds."
+    },
+    {
+      "id": "OPEN11-T2-DOMAIN",
+      "state": "DRAFT_REFERRAL_NOT_SENT",
+      "path": "upload/corpus-originals-20261123/f1_T2_theta_bound.py",
+      "lines": [
+        142,
+        150
+      ],
+      "request": "Bind canonical-family exit existence and pre-crossing domain proof, or a valid replacement sign proof, rather than finite-grid output. Correct nonincreasing derivative wording."
+    }
+  ],
+  "arithmetic_crosscheck": {
+    "state": "EXECUTED_EXACT_DECIMAL_ENDPOINT_CHECK_NOT_IA",
+    "reproduction": "function endpointCheck(){const D=s=>{const [w,r=\"\"]=s.split(\".\");return BigInt(w)*10000000n+BigInt(r.padEnd(7,\"0\"))};const gaps=[[\"0.9\",\"0.9015\"],[\"1.260\",\"1.261\"],[\"1.628\",\"1.629\"]];return {scale:7,gaps:gaps.map(([lo,hi])=>({lo,hi,widthScaled:(D(hi)-D(lo)).toString()})),checks:{threePositiveListedGaps:gaps.every(([lo,hi])=>D(lo)<D(hi)),strip2StrictlyInsideFirstGap:D(\"0.9\")<D(\"0.9004911\")&&D(\"0.9004911\")<D(\"0.9004916\")&&D(\"0.9004916\")<D(\"0.9015\"),endpointBoundDoesNotImplyOrbitBound:D(\"0.01\")<D(\"0.1\")&&D(\"0.1\")<D(\"0.2644325\")}};}\nconsole.log(JSON.stringify(endpointCheck(),null,2));",
+    "outputs": {
+      "scale": 7,
+      "gaps": [
+        {
+          "lo": "0.9",
+          "hi": "0.9015",
+          "widthScaled": "15000"
+        },
+        {
+          "lo": "1.260",
+          "hi": "1.261",
+          "widthScaled": "10000"
+        },
+        {
+          "lo": "1.628",
+          "hi": "1.629",
+          "widthScaled": "10000"
+        }
+      ],
+      "checks": {
+        "threePositiveListedGaps": true,
+        "strip2StrictlyInsideFirstGap": true,
+        "endpointBoundDoesNotImplyOrbitBound": true
+      }
+    },
+    "nonimplication_example": "At q=0.1, q²=0.01, a hypothetical Q^(2)=0.1 satisfies Q^(2)<0.2644325 but not Q^(2)<=q²; this is a logical counterexample to the inference, not an actual trajectory."
+  },
+  "assertions": [
+    "Pinned source, inventory, last shard, Atlas, selected code/output and entry blobs",
+    "Exact 155-key inventory, earlier eight-shard 26-key union checked before claim and residual129",
+    "One disjoint registered key and exact owner/Atlas locators",
+    "Owner closure and grade preserved; scope boundary and multi-component evidence",
+    "STRIP2 code evaluates rho10 from n=9, matching step-10 exit convention; stored local signs, unconditional exit",
+    "Fixed-branch candidate identity unresolved and prior rerun incomplete",
+    "Stored bulk intervals and endpoint QMAX read, distinct from full T1 proof",
+    "T1 candidate prints finite gap claim from two coefficients and unproved all-orbit bound inference",
+    "T2 candidate returns exit landing, domain premise is source-reported NUM and numerical loop skips missing exits",
+    "Exact endpoint/nonimplication arithmetic 3/3 PASS; listed bulk gap bookkeeping, not a proof of missing global coverage",
+    "Residual128 exact partition 37+15+1+75",
+    "Unique entry anchors and no existing batch links"
+  ],
+  "limitations": [
+    "Frozen document and selected code/output inspection only; no owner/Atlas edit or source repin.",
+    "Global 431/725 inherited plus one disjoint ID; not a fresh global recount.",
+    "Exact decimal endpoint/nonimplication arithmetic only; no IA execution, historical SHA256 authentication or new proof. Stored outputs do not establish complete T1/T2 binding.",
+    "Earlier owner grade/closure preserved; G5/owner obligations are draft referrals, not scientific refutation. No pipe sent. Earlier AZ and OPEN18 O2 referrals remain unsent.",
+    "No independent acceptance, applied edit, new RID, adoption, publication, merge or tag."
+  ]
+}

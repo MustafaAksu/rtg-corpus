@@ -1,0 +1,1830 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.3",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN04",
+  "claim": "00112",
+  "parent": "dbab27ac6311630ae20f2af60a73eb8c76b7ae61",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "DZT": {
+      "tag": "dzt-v0.19",
+      "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+      "commit": "5f3b2055e60957d98ad5e306872993ec92f96cb1",
+      "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+      "bytes": 46757,
+      "lines_LF": 356,
+      "manifest_sha256": "2b959f46b8e23363beac087183caf4946d63d1e8d5ac597bdb7d9230143bf6ce",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "D2": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md",
+    "git_blob": "d37ccd3a01a387894818e16c70caeb107f9f550f"
+  },
+  "G0_correction": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_G0_CORRECTION_20261204.md",
+    "git_blob": "b4efeb4d6fa76be48bdb80487f1cb80d5c72e9c9"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_dzt_local_routing_20261207.json",
+    "git_blob": "31f34c75d38f4dbf03305569101883a96b9ccd2c"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_az_homes_20261208.json",
+    "git_blob": "c0dbcb171d7c405cf78ce46b8de63f0e3843b036"
+  },
+  "scope": {
+    "selected_prior_identities": 24,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 34,
+    "cumulative_B9_dispositions": 58,
+    "remaining_prior_identity_rows": 667,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 10,
+    "proposed_shared_subrecords": 2,
+    "proposed_closed_records": 2,
+    "proposed_negative_records": 2,
+    "proposed_cert_references": 7,
+    "proposed_exclusions": 1
+  },
+  "records": [
+    {
+      "owner": "DZT",
+      "id": "DZT-DEF-CHANNEL-TRANSFORM",
+      "ranges": [
+        [
+          39,
+          41
+        ],
+        [
+          188,
+          190
+        ]
+      ],
+      "home": 296,
+      "layer": "D2.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE_REPAIR",
+      "scope": "Fixed channel C; monic cyclotomic polynomial resultant/product. Rational-polynomial zero/divisibility equivalence and integer resultant only at stated coefficient-ring hypotheses.",
+      "repair": "Retain Q[x] scope at L296; refer broader §6.1 wording for owner correction (A-DZT-03), distinguish coefficient-field resultant from relative norm and Case V per-p algebraic value. No classical-zeta implication.",
+      "findings": [
+        "A-DZT-03",
+        "A-DZT-04"
+      ],
+      "evidence": "Source definition/status or historical record inspected; no new execution, adoption or closure.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 41,
+        "decl_text": "the product taken over primitive $p$-th roots of unity ($\\Phi_p$ monic, so the resultant equals the bare product). `[ALG]` $R_C(p)=0 \\iff \\Phi_p \\mid P_C \\iff P_C(\\zeta_p)=0$ for $P_C\\in\\mathbb{Q}[x]$. The transform is **channel-fixed**: the science lives in how the family $\\{R^{(b)}\\}$ / $\\{R^{(q,D)}\\}$ varies with the channel, not in a mixed $p$-table. `[RID: DZT-DEF-CHANNEL-TRANSFORM]`",
+        "statement_ranges": [
+          [
+            39,
+            41
+          ],
+          [
+            188,
+            190
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L1",
+        "line": 296,
+        "id": "DZT-DEF-CHANNEL-TRANSFORM",
+        "old_text": "DZT-DEF-CHANNEL-TRANSFORM DEF | Track A primary: fixed channel C (raw (0,b) or cascade (q,D)), DYAD channel polynomial P_C: R_C(p)=Res(Φ_p,P_C)=∏_{ζ primitive}P_C(ζ) | ALG: R_C(p)=0 ⟺ Φ_p|P_C ⟺ P_C(ζ_p)=0 for P_C∈ℚ[x]; integer for P_C∈ℤ[x]; channel-indexed (science = variation across channels)",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          296,
+          "D2.L1",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-DEF-CHANNEL-STATE",
+      "ranges": [
+        [
+          45,
+          52
+        ]
+      ],
+      "home": 297,
+      "layer": "D2.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Structural absence E_C=0 means no channel polynomial/resultant defined; distinguish cancellation E_C=1,R=0 and survival E_C=1,R≠0; b=2,3,4 at p≥b+2 in named family.",
+      "repair": "Retain three cases and declared domain; p=8 Case V zero degeneracy not a structural-absence/resultant-zero identification. Log/valuation weights need a zero policy.",
+      "findings": [
+        "A-DZT-04",
+        "A-DZT-14"
+      ],
+      "evidence": "Source definition/status or historical record inspected; no new execution, adoption or closure.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 52,
+        "decl_text": "The transform never encodes structural vanishing as a resultant zero. `[RID: DZT-DEF-CHANNEL-STATE]`",
+        "statement_ranges": [
+          [
+            45,
+            52
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L1",
+        "line": 297,
+        "id": "DZT-DEF-CHANNEL-STATE",
+        "old_text": "DZT-DEF-CHANNEL-STATE DEF | E_C(p)∈{0,1}: E_C=0 structural/secular absence (b≤4 at p≥b+2; no P_C, no resultant); E_C=1, R_C=0 cyclotomic cancellation; E_C=1, R_C≠0 cyclotomic survival (b=5); structural vanishing never encoded as resultant zero",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          297,
+          "D2.L1",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-DEF-AMBIENT-FIELD",
+      "ranges": [
+        [
+          54,
+          56
+        ]
+      ],
+      "home": 298,
+      "layer": "D2.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Coefficient field F_C compositum with Q(zeta_p); distinguish rational polynomial Case P and per-p Case V; Q_p phase removal M_p=Q_p/(i zeta_p^3) in maximal real subfield under DYAD premise.",
+      "repair": "Preserve p=12 Q(sqrt3) special case, p=8 Q_8=0 and distinct Q(sqrt2) real field; no family-wide quadratic-field assumption, no sign claim.",
+      "findings": [
+        "A-DZT-03",
+        "A-DZT-04",
+        "A-DZT-06"
+      ],
+      "evidence": "Source definition/status or historical record inspected; no new execution, adoption or closure.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 56,
+        "decl_text": "where $F_C$ is the Dyadic coefficient field fixed by the source convention and $\\mathbb{Q}(\\zeta_p)$ is the $p$-step cyclotomic field. **Cascade correction:** for the $q=4,(0,3)$ cascade family the channel value is generically complex and lives in the full $\\mathbb{Q}(\\zeta_p)$; the natural real invariant is taken in the **maximal real subfield $\\mathbb{Q}(\\zeta_p)^+$** (degree $\\varphi(p)/2$ over $\\mathbb{Q}$), via $M_p=Q_p/(i\\zeta_p^3)\\in\\mathbb{Q}(\\zeta_p)^+$ and the norm $N_{\\mathbb{Q}(\\zeta_p)^+/\\mathbb{Q}}(M_p)$. The earlier \"coefficients in $\\mathbb{Q}(\\sqrt3)$\" reading is a **$p=12$-only** artifact: $\\mathbb{Q}(\\zeta_{12})^+=\\mathbb{Q}(\\sqrt3)$, whereas $p=8$ is the zero degeneracy ($Q_8=0$, and $\\mathbb{Q}(\\zeta_8)^+=\\mathbb{Q}(\\sqrt2)\\ne\\mathbb{Q}(\\sqrt3)$). It is not the family law. `[RID: DZT-DEF-AMBIENT-FIELD]`",
+        "statement_ranges": [
+          [
+            54,
+            56
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L1",
+        "line": 298,
+        "id": "DZT-DEF-AMBIENT-FIELD",
+        "old_text": "DZT-DEF-AMBIENT-FIELD DEF | default K_{C,p}=F_C·ℚ(ζ_p); routes: Case P (polynomial in ζ_p, e.g. b=5) resultant; Case V (cascade (4,(0,3)), per-p algebraic, complex for p≥16): Q_p → phase removal M_p=Q_p/(iζ_p³) → N_{ℚ(ζ_p)⁺/ℚ}(M_p) (degree φ(p)/2); ℚ(√3) reading p=12 only; p=8 Q₈=0, ℚ(ζ₈)⁺=ℚ(√2)",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          298,
+          "D2.L1",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-OPEN-REPRODUCTION-AUDIT",
+      "ranges": [
+        [
+          80,
+          98
+        ]
+      ],
+      "home": 452,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CLOSED_RECORD",
+      "grade": "CLOSED finite horizon",
+      "action": "ATTACH_DISTINCT_CLOSED_RECORD",
+      "scope": "Finite reproduction audit of three rows: b5 resultant nonzero, b234 structural encoding, Case V cascade row. Separate from DYAD all-p theorem and norm-law closure.",
+      "repair": "Keep exact lifecycle ID as distinct closed keyed record at L452, with references to L446/L448/L452; retire active-frontier appearance at L555 in later G6 edit, retain closure navigation as typed reference only if needed. No new result or broader reproduction.",
+      "findings": [
+        "A-DZT-02",
+        "A-DZT-05"
+      ],
+      "evidence": "Source definition/status or historical record inspected; no new execution, adoption or closure.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 80,
+        "decl_text": "**DZT-OPEN-0A — Cyclotomic reproduction audit** [RID: DZT-OPEN-REPRODUCTION-AUDIT]",
+        "statement_ranges": [
+          [
+            80,
+            98
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 452,
+        "id": "DZT-OPEN-REPRODUCTION-AUDIT",
+        "old_text": "DZT-ALG-CASCADE-ROW ALG·finite horizon | cascade (4,(0,3)) via DYAD Case-V values reproduces p=8 cancellation and p=12 value; transform = real-subfield norm (not a Φ_p resultant) | @DZT",
+        "type": "PROPOSED_CLOSED_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          555,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 555,
+          "text": "**arithmetic transforms** DZT-OPEN-REPRODUCTION-AUDIT (0A) CLOSED finite horizon · DZT-OPEN-NORM-LAW (0B-R) CLOSED by DZT-THM-CASCADE-NORM-LAW (all p=4s≥12, assuming DYAD-THM-Q403-PHASELAW; D2.L2) · DZT-OPEN-LOCAL-FORMAL-ZETA (B1): ζ_loc(z)=exp(Σ_mW_mz^m/m), W_m from Q_true contraction or certified p-step channel data (weights unspecified), local only · DZT-OPEN-ANALYTIC-ZETA (B2, deferred): needs operator type (Perron–Frobenius/Koopman/weighted Ruelle), domain, function space, weight, periodic-point finiteness; elliptic P₁, hyperbolic P₂, nonconstant det; branch accounting for det(I−DT^m) on resonant orbits.",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 446,
+          "text": "DZT-ALG-B234-STRUCTURAL ALG | b∈{2,3,4}, p≥b+2: E_{(0,b)}=0 (structural absence), distinct from b=5 E_C=1 survival | <VANISH-B2/B3/B4 | cert dzt_channel_audit.py (DZT-ART-CHANNEL-AUDIT) | @DZT",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 448,
+          "text": "DZT-ALG-B5-RESULTANT RES[ALG]·finite horizon | R_{(0,5)}(p)=Res(Φ_p,N): 147 (p=6), 30808 (7), 4132 (8), 101 (10), 3589 (12), 1004078323 (13), 155968 (14), 3232051 (30) — nonzero throughout, reproduces DYAD survival with magnitude | all-p statement DYAD-owned | cert dzt_open_0a_verify.py (DZT-ART-VERIFY-0A) | @DZT",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-ALG-B5-RESULTANT",
+      "ranges": [
+        [
+          87,
+          87
+        ],
+        [
+          194,
+          209
+        ]
+      ],
+      "home": 448,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "RESULT from ALG; finite horizon",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Finite exact resultant sweep p=6,7,8,10,12,13,14,30 for fixed degree-6 numerator N; all nonzero, arithmetic sizes.",
+      "repair": "Retain eight values and one paired source grade; DYAD owns all-p survival. Numerator nondivision does not independently reproduce every raw/NF channel coefficient. Keep actual source pin and recovered variant provenance.",
+      "findings": [
+        "A-DZT-05",
+        "A-DZT-16"
+      ],
+      "evidence": "Source-reported recovered finite sweep; no new run or proof of owner all-p survival.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 87,
+        "decl_text": "- $b=5$ channel ($P_C=N=2x^6+x^5-5x^4-3x^3-4x^2+2x+1$): $R_{(0,5)}(p)\\ne0$ for all $p\\in\\{6,7,8,10,12,13,14,30\\}$, reproducing imported all-$p$ survival on the tested horizon; carries arithmetic size. `[RESULT]` `[from: ALG]` `[scope: finite horizon sweep]` ✓ [RID: DZT-ALG-B5-RESULTANT]",
+        "statement_ranges": [
+          [
+            87,
+            87
+          ],
+          [
+            194,
+            209
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 448,
+        "id": "DZT-ALG-B5-RESULTANT",
+        "old_text": "DZT-ALG-B5-RESULTANT RES[ALG]·finite horizon | R_{(0,5)}(p)=Res(Φ_p,N): 147 (p=6), 30808 (7), 4132 (8), 101 (10), 3589 (12), 1004078323 (13), 155968 (14), 3232051 (30) — nonzero throughout, reproduces DYAD survival with magnitude | all-p statement DYAD-owned | cert dzt_open_0a_verify.py (DZT-ART-VERIFY-0A) | @DZT",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          448,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-ALG-B234-STRUCTURAL",
+      "ranges": [
+        [
+          88,
+          88
+        ],
+        [
+          45,
+          52
+        ]
+      ],
+      "home": 446,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "DZT channel-state encoding test; b=2,3,4 and p≥b+2 structural absence, no P_C or resultant; b5 E_C=1 contrast.",
+      "repair": "Reference three DYAD-owned absence results, not a second proof or generic all-b theorem. Preserve channel audit, which intentionally does not compute cascade row.",
+      "findings": [
+        "A-DZT-04",
+        "A-DZT-05",
+        "A-DZT-16"
+      ],
+      "evidence": "Owner result/encoding audit source read; no replay.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 88,
+        "decl_text": "- $b\\le4$ structural-absence encoding: for $b\\in\\{2,3,4\\}$ at $p\\ge b+2$, the transform reports $E_{(0,b)}(p)=0$ (structural/secular absence) with no $P_C$ and no resultant defined — distinct from a cyclotomic cancellation $R_C=0$. Certified against the $b=5$ $E_C=1$ contrast class by `dzt_channel_audit.py` (exit 0). `[ALG]` `[scope: DZT channel-state encoding test]` ✓ [RID: DZT-ALG-B234-STRUCTURAL]",
+        "statement_ranges": [
+          [
+            88,
+            88
+          ],
+          [
+            45,
+            52
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 446,
+        "id": "DZT-ALG-B234-STRUCTURAL",
+        "old_text": "DZT-ALG-B234-STRUCTURAL ALG | b∈{2,3,4}, p≥b+2: E_{(0,b)}=0 (structural absence), distinct from b=5 E_C=1 survival | <VANISH-B2/B3/B4 | cert dzt_channel_audit.py (DZT-ART-CHANNEL-AUDIT) | @DZT",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          446,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-ALG-CASCADE-ROW",
+      "ranges": [
+        [
+          89,
+          89
+        ],
+        [
+          213,
+          213
+        ],
+        [
+          221,
+          223
+        ]
+      ],
+      "home": 452,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG; finite horizon",
+      "action": "RETAIN_HEAD_SCOPE_EVIDENCE",
+      "scope": "Case V extraction reproduces p=8 zero and p=12 exact value; real-subfield norm, not a single-polynomial resultant; finite row distinct from norm law.",
+      "repair": "Keep finite audit scope and separate norm table/theorem identities. Link DZT-ART-CASCADE-AUDIT with missing upstream engine and source-reported run, not full extraction replay. Distinguish signed Q_p from M_p and absolute norm.",
+      "findings": [
+        "A-DZT-03",
+        "A-DZT-04",
+        "A-DZT-15",
+        "A-DZT-16"
+      ],
+      "evidence": "Source-reported finite extraction; upstream engine and exact producer binding open.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 89,
+        "decl_text": "- Cascade $(q,D)=(4,(0,3))$ (finite horizon): using the Dyadic-emitted Case-V values (Dyadic extractor DYAD-ART-Q403-EXTRACT; §7), DZT reproduces $p=8$ cancellation and the $p=12$ value $-13+\\tfrac{15\\sqrt3}{2}$, and registers the transform as the real-subfield norm in $\\mathbb{Q}(\\zeta_p)^+$ (not a $\\Phi_p$-resultant: the channel is Case V, a per-$p$ algebraic value, not a single polynomial). The amplitude norm $N_{\\mathbb{Q}(\\zeta_p)^+/\\mathbb{Q}}(M_p)$ is rational at all points; its absolute value is a 2-power on $p=12$–$36$ and $p=44,48,52$ but $5^2\\cdot2^{-4}$ at $p=40$ (DZT-ALG-CASCADE-NORM, §6.3). `[ALG]` `[scope: finite horizon]` ✓ [RID: DZT-ALG-CASCADE-ROW]",
+        "statement_ranges": [
+          [
+            89,
+            89
+          ],
+          [
+            213,
+            213
+          ],
+          [
+            221,
+            223
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 452,
+        "id": "DZT-ALG-CASCADE-ROW",
+        "old_text": "DZT-ALG-CASCADE-ROW ALG·finite horizon | cascade (4,(0,3)) via DYAD Case-V values reproduces p=8 cancellation and p=12 value; transform = real-subfield norm (not a Φ_p resultant) | @DZT",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          452,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 450,
+          "text": "*DZT:imports-dyad (import record; no DZT claim; grades are the owner's) | DZT §7 imports from DYAD v6.4.24 by owner RID only: DYAD-THM-Q403-PHASELAW, with its parts named without separate RIDs as DYAD App F classifies them (universal direction λ^{−s}=ζ_p^{−p/4}=−i ∀4|p; reality relation f^{W̄}_{(b,a)}=conj f^W_{(a,b)}, J(f^s)=(Jf)^s, J realized by σ₋₁; leading (0,3) accumulation Σ_{k=0}^{s−1}ζ_p^{−4k}=0 (s≥2), so Q_p is the subleading remainder and Q₈=0; remainder relation σ₋₁(A_p)=ζ_p^{−6}A_p; the closed form, DZT-checked against the extractor at p=12,16,20,24,40,44,60, source-reported) · DYAD-ART-Q403-EXTRACT (Case-V values p=8–64; correspondence by content only: DZT's hashes ecdb805f…05eac2 and 14526cf1…7bec16 name files not in the repository, no byte identity) · DYAD-ART-Q403-CERT (not in the repository, not rerun) · DYAD-ALG-B5-ALLP-NONVANISHING · DYAD-ALG-VANISH-B2/B3/B4 · DYAD-ALG-P6-FACEFLUX; the p=8 and p=12 cascade values have no owner RID and are cited as text; the note labels of the dzt-v0.8 text are gone from the owner text | @DZT§7",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 455,
+          "text": "DZT-ALG-CASCADE-NORM ALG·validation table p=12–64 (14 points) | |N_+(M_p)| (absolute values; the sign of N_+(M_p) is not determined by DZT), p=12,16,…,64: ¼, ⅛, ¼, ⅛, ⅛, 1/32, ⅛, 25/16, 1/32, 1/32, 1/64, 1/64, 1/16, 1/512; pure 2-power except p=40 (5²·2⁻⁴) | canonical computation: the p≤1000 closed-form audit (DZT-ALG-CASCADE-ANOMALY-SET); a finite case of DZT-THM-CASCADE-NORM-LAW | cert dzt_casev_norm_audit.py (DZT-ART-CASEV-AUDIT; exit 1 by design: falsifier fires at p=40) | @DZT§6.3",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-OPEN-LOCAL-FORMAL-ZETA",
+      "ranges": [
+        [
+          102,
+          106
+        ]
+      ],
+      "home": 555,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "OPEN local",
+      "action": "RETAIN_DISTINCT_FRONTIER",
+      "scope": "Formal local NF/dynamical zeta near P1, order-six strobe, candidate W_m from contraction or channel data; weights unspecified.",
+      "repair": "Retain actual B1 question and requirements for typed nonlinear observable, declared weight, discrimination target and coordinate law. Local periodic-count and finite-jet objections scoped only. L465 is a navigation pointer, not L2 theorem or second home.",
+      "findings": [
+        "A-DZT-11",
+        "A-DZT-12",
+        "A-DZT-14"
+      ],
+      "evidence": "Source definition/status or historical record inspected; no new execution, adoption or closure.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 102,
+        "decl_text": "**DZT-OPEN-B1 — Formal local NF/dynamical zeta near $P_1$** [RID: DZT-OPEN-LOCAL-FORMAL-ZETA]",
+        "statement_ranges": [
+          [
+            102,
+            106
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 555,
+        "id": "DZT-OPEN-LOCAL-FORMAL-ZETA",
+        "old_text": "**arithmetic transforms** DZT-OPEN-REPRODUCTION-AUDIT (0A) CLOSED finite horizon · DZT-OPEN-NORM-LAW (0B-R) CLOSED by DZT-THM-CASCADE-NORM-LAW (all p=4s≥12, assuming DYAD-THM-Q403-PHASELAW; D2.L2) · DZT-OPEN-LOCAL-FORMAL-ZETA (B1): ζ_loc(z)=exp(Σ_mW_mz^m/m), W_m from Q_true contraction or certified p-step channel data (weights unspecified), local only · DZT-OPEN-ANALYTIC-ZETA (B2, deferred): needs operator type (Perron–Frobenius/Koopman/weighted Ruelle), domain, function space, weight, periodic-point finiteness; elliptic P₁, hyperbolic P₂, nonconstant det; branch accounting for det(I−DT^m) on resonant orbits.",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D2.L3 L555; distinct keyed subrecord"
+      },
+      "prior_candidates": [
+        [
+          465,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          555,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 465,
+          "text": "DZT-OPEN-LOCAL-FORMAL-ZETA / DZT-OPEN-ANALYTIC-ZETA → D2.L3",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        }
+      ],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-OPEN-ANALYTIC-ZETA",
+      "ranges": [
+        [
+          110,
+          113
+        ]
+      ],
+      "home": 555,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "OPEN deferred",
+      "action": "RETAIN_DISTINCT_FRONTIER",
+      "scope": "Operator, domain, space, weight, periodic-point finiteness and singular-resonant accounting unset; depends on B1 and finite reproduction settlement.",
+      "repair": "Retain B2 deferred/no launch. Infinite-count and resonant denominator objections scoped to named choices, not general impossibility. L465 typed pointer only.",
+      "findings": [
+        "A-DZT-02",
+        "A-DZT-13"
+      ],
+      "evidence": "Source definition/status or historical record inspected; no new execution, adoption or closure.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 110,
+        "decl_text": "**DZT-OPEN-B2 — Analytic transfer/Ruelle zeta (deferred)** [RID: DZT-OPEN-ANALYTIC-ZETA]",
+        "statement_ranges": [
+          [
+            110,
+            113
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 555,
+        "id": "DZT-OPEN-ANALYTIC-ZETA",
+        "old_text": "**arithmetic transforms** DZT-OPEN-REPRODUCTION-AUDIT (0A) CLOSED finite horizon · DZT-OPEN-NORM-LAW (0B-R) CLOSED by DZT-THM-CASCADE-NORM-LAW (all p=4s≥12, assuming DYAD-THM-Q403-PHASELAW; D2.L2) · DZT-OPEN-LOCAL-FORMAL-ZETA (B1): ζ_loc(z)=exp(Σ_mW_mz^m/m), W_m from Q_true contraction or certified p-step channel data (weights unspecified), local only · DZT-OPEN-ANALYTIC-ZETA (B2, deferred): needs operator type (Perron–Frobenius/Koopman/weighted Ruelle), domain, function space, weight, periodic-point finiteness; elliptic P₁, hyperbolic P₂, nonconstant det; branch accounting for det(I−DT^m) on resonant orbits.",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": "D2.L3 L555; distinct keyed subrecord"
+      },
+      "prior_candidates": [
+        [
+          465,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          555,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 465,
+          "text": "DZT-OPEN-LOCAL-FORMAL-ZETA / DZT-OPEN-ANALYTIC-ZETA → D2.L3",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        }
+      ],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-OPEN-NORM-LAW",
+      "ranges": [
+        [
+          117,
+          117
+        ],
+        [
+          215,
+          219
+        ]
+      ],
+      "home": 458,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CLOSED_RECORD",
+      "grade": "CLOSED conditional THM",
+      "action": "ATTACH_DISTINCT_CLOSED_RECORD",
+      "scope": "Closed module 0B-R by DZT-THM-CASCADE-NORM-LAW for p=4s≥12 conditional on DYAD-THM-Q403-PHASELAW.",
+      "repair": "Preserve module/result identity distinction and sign/p8 boundaries. Retain closure at L458, L555 closed-reference navigation not active OPEN. No new scientific closure.",
+      "findings": [
+        "A-DZT-01",
+        "A-DZT-06",
+        "A-DZT-18"
+      ],
+      "evidence": "Source definition/status or historical record inspected; no new execution, adoption or closure.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 117,
+        "decl_text": "**DZT-OPEN-0B-R — Corrected odd-prime anomaly law (resultant pattern)** [RID: DZT-OPEN-NORM-LAW] :: CLOSED :: `[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]` :: all $p=4s\\ge12$ :: Results: DZT-THM-CASCADE-NORM-LAW :: §6.3",
+        "statement_ranges": [
+          [
+            117,
+            117
+          ],
+          [
+            215,
+            219
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 458,
+        "id": "DZT-OPEN-NORM-LAW",
+        "old_text": "DZT-THM-CASCADE-NORM-LAW THM (assuming: DYAD-THM-Q403-PHASELAW; proof: written derivation) | ∀p=4s≥12: |N_+(M_p)|=ℓ(p)²/2^{d_p}, d_p=φ(p)/4+[p=2^k]+[p=3·2^k]; ℓ(p)=ℓ if p=8ℓ^a (ℓ an odd prime, ℓ^a≡1 mod 4), ℓ(p)=1 otherwise; so the odd-prime anomalies are exactly p=8ℓ^a, ℓ^a≡1 mod 4 (20 for p≤1000; p=40 the only one on the 14-point table), with |N_+(M_{8ℓ^a})|=ℓ²/2^{φ(ℓ^a)}, and the denominator is always 2^{d_p}; the mod-4 gate is the order of L^{s−2} (for p=8q: q if q≡1 mod 4, 2q if q≡3 mod 4); proof by cyclotomic norms N(1−η)=Φ_n(1)^{φ(p)/φ(n)} on A_s=(I−1)L²(1−L^{s−2}) | ¬ the sign of N_+(M_p) (not part of the statement); ¬ p=8 (Q₈=0, outside the statement); ¬ unconditional (the imported Dyadic closed form is assumed); ¬ a bearing on RH or prime distribution (SG-DZT-4) | contains as finite cases: DZT-ALG-CASCADE-NORM (p=12–64) and DZT-ALG-CASCADE-ANOMALY-SET (p≤1000) | closes DZT-OPEN-NORM-LAW (0B-R) | retires the earlier [HYP] reading of the mod-4 gate as the reality of ℚ(√q)⊂ℚ(ζ_q)⁺ (owner [SUPERSEDED] DZT19-C01: no quadratic subfield enters; fails at q=9, p=72) | <DYAD-THM-Q403-PHASELAW (the closed form of Q_p and M_p=Q_p/(iζ_p³)∈ℚ(ζ_p)⁺; owned by DYAD) | proof sources (owner §9): the recovered DZT proof notes (odd support; denominator), the LIT note DZT_NORM_LAW_PROOF_NOTE.md (rtg-lit 8e2fb5cb), the owner review records/dzt/DZT_NORM_LAW_OWNER_REVIEW.md, the independent review 5983698371; grade, RID and entry by edition: PI, 20 Nov 2026 | cert DZT-ART-NORMLAW-CHECK (evidence/dzt/norm_law_review/dzt_norm_law_review_check.py, in the repository: exact integer resultants for 12≤p≤4000, every norm of the proof and the law, signed products p≤1000, six negative controls; run for the owner review on 19 Nov 2026, not rerun here; a finite check, not the proof) @DZT§6.3",
+        "type": "PROPOSED_CLOSED_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          458,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          555,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 555,
+          "text": "**arithmetic transforms** DZT-OPEN-REPRODUCTION-AUDIT (0A) CLOSED finite horizon · DZT-OPEN-NORM-LAW (0B-R) CLOSED by DZT-THM-CASCADE-NORM-LAW (all p=4s≥12, assuming DYAD-THM-Q403-PHASELAW; D2.L2) · DZT-OPEN-LOCAL-FORMAL-ZETA (B1): ζ_loc(z)=exp(Σ_mW_mz^m/m), W_m from Q_true contraction or certified p-step channel data (weights unspecified), local only · DZT-OPEN-ANALYTIC-ZETA (B2, deferred): needs operator type (Perron–Frobenius/Koopman/weighted Ruelle), domain, function space, weight, periodic-point finiteness; elliptic P₁, hyperbolic P₂, nonconstant det; branch accounting for det(I−DT^m) on resonant orbits.",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        }
+      ],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-THM-CASCADE-NORM-LAW",
+      "ranges": [
+        [
+          215,
+          219
+        ],
+        [
+          354,
+          354
+        ]
+      ],
+      "home": 458,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM conditional",
+      "action": "RETAIN_HEAD_SCOPE_EVIDENCE",
+      "scope": "Absolute real-subfield norm formula for every p=4s≥12 conditional on imported Q403 closed form; d_p=phi(p)/4+[p=2^k]+[p=3·2^k], odd numerator ell^2 exactly p=8ell^a, ell^a≡1 mod4. Mod-4 order of L^(s−2), not quadratic-subfield mechanism.",
+      "repair": "Retain exact theorem/assumption, p8 outside, sign excluded; distinguish norm object, finite table, anomaly audit, written proof and prior finite owner review. Remove stale finite-pattern-only readout by scoped correction referral, preserve DZT19-C01 replacement and A-DZT-18 proof/provenance distinction. No inferred prime-ideal valuations or physical selection.",
+      "findings": [
+        "A-DZT-06",
+        "A-DZT-07",
+        "A-DZT-08",
+        "A-DZT-09",
+        "A-DZT-10",
+        "A-DZT-18"
+      ],
+      "evidence": "Adopted conditional written proof; earlier owner review and finite checker distinct; A-DZT-18 preserved.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 215,
+        "decl_text": "`[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]` `[proof: written derivation]` `[RID: DZT-THM-CASCADE-NORM-LAW]` **Amplitude-norm law.** For every $p=4s\\ge12$,",
+        "statement_ranges": [
+          [
+            215,
+            219
+          ],
+          [
+            354,
+            354
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 458,
+        "id": "DZT-THM-CASCADE-NORM-LAW",
+        "old_text": "DZT-THM-CASCADE-NORM-LAW THM (assuming: DYAD-THM-Q403-PHASELAW; proof: written derivation) | ∀p=4s≥12: |N_+(M_p)|=ℓ(p)²/2^{d_p}, d_p=φ(p)/4+[p=2^k]+[p=3·2^k]; ℓ(p)=ℓ if p=8ℓ^a (ℓ an odd prime, ℓ^a≡1 mod 4), ℓ(p)=1 otherwise; so the odd-prime anomalies are exactly p=8ℓ^a, ℓ^a≡1 mod 4 (20 for p≤1000; p=40 the only one on the 14-point table), with |N_+(M_{8ℓ^a})|=ℓ²/2^{φ(ℓ^a)}, and the denominator is always 2^{d_p}; the mod-4 gate is the order of L^{s−2} (for p=8q: q if q≡1 mod 4, 2q if q≡3 mod 4); proof by cyclotomic norms N(1−η)=Φ_n(1)^{φ(p)/φ(n)} on A_s=(I−1)L²(1−L^{s−2}) | ¬ the sign of N_+(M_p) (not part of the statement); ¬ p=8 (Q₈=0, outside the statement); ¬ unconditional (the imported Dyadic closed form is assumed); ¬ a bearing on RH or prime distribution (SG-DZT-4) | contains as finite cases: DZT-ALG-CASCADE-NORM (p=12–64) and DZT-ALG-CASCADE-ANOMALY-SET (p≤1000) | closes DZT-OPEN-NORM-LAW (0B-R) | retires the earlier [HYP] reading of the mod-4 gate as the reality of ℚ(√q)⊂ℚ(ζ_q)⁺ (owner [SUPERSEDED] DZT19-C01: no quadratic subfield enters; fails at q=9, p=72) | <DYAD-THM-Q403-PHASELAW (the closed form of Q_p and M_p=Q_p/(iζ_p³)∈ℚ(ζ_p)⁺; owned by DYAD) | proof sources (owner §9): the recovered DZT proof notes (odd support; denominator), the LIT note DZT_NORM_LAW_PROOF_NOTE.md (rtg-lit 8e2fb5cb), the owner review records/dzt/DZT_NORM_LAW_OWNER_REVIEW.md, the independent review 5983698371; grade, RID and entry by edition: PI, 20 Nov 2026 | cert DZT-ART-NORMLAW-CHECK (evidence/dzt/norm_law_review/dzt_norm_law_review_check.py, in the repository: exact integer resultants for 12≤p≤4000, every norm of the proof and the law, signed products p≤1000, six negative controls; run for the owner review on 19 Nov 2026, not rerun here; a finite check, not the proof) @DZT§6.3",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          449,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          454,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          455,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          457,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          458,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          555,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 449,
+          "text": "DYAD-THM-Q403-PHASELAW THM (proof: exact algebraic identity) | p=4s, s≥2: Q_p=[λ^{−s}f_p^s−Id]^W_{(0,3)}=iζ_p³M_p, M_p∈ℚ(ζ_p)⁺; Q(L,I)=L⁵(IL²+I−L²+1)/(2(L+1)⁴(L²+L+1)), I=L^{p/4}=i; arg Q_p=π/2+6π/p (p≥12); Q₈=0; p=12: Q₁₂=−M₁₂=−13+15√3/2=−0.0096189 (modulus ≈0.0096); σ₋₁(Q)=−L⁻⁶Q exact in ℚ(I)(L); three paths (one cubic cancels S₋₄=0; two quadratic–quadratic) | ¬ generic-s formula | universal q=4,(0,3) cancellation FAIL | >NUMGEN (retires N-3C+ q=4 item; pin v6.4.18; NUMGEN grades RES[THM]), DZT (the assumption of DZT-THM-CASCADE-NORM-LAW and of the norm object; cited by this RID at dzt-v0.19 §7, its parts without separate RIDs), PROG (correct RID), AZ (import-ref at az-v0.7 §4.1.1, §8) | @DYAD§6.11",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 454,
+          "text": "*DZT:norm-object ALG (sc: object level, all p=4s≥12) | Q_p=iζ_p³M_p with M_p=Q_p/(iζ_p³)∈ℚ(ζ_p)⁺ (DYAD THM, imported) ⇒ N_+(M_p)∈ℚ well-defined for all p=4s≥12; M_p real, its sign not asserted; values and anomaly pattern: DZT-THM-CASCADE-NORM-LAW | <DYAD-THM-Q403-PHASELAW | @DZT§6.3",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 455,
+          "text": "DZT-ALG-CASCADE-NORM ALG·validation table p=12–64 (14 points) | |N_+(M_p)| (absolute values; the sign of N_+(M_p) is not determined by DZT), p=12,16,…,64: ¼, ⅛, ¼, ⅛, ⅛, 1/32, ⅛, 25/16, 1/32, 1/32, 1/64, 1/64, 1/16, 1/512; pure 2-power except p=40 (5²·2⁻⁴) | canonical computation: the p≤1000 closed-form audit (DZT-ALG-CASCADE-ANOMALY-SET); a finite case of DZT-THM-CASCADE-NORM-LAW | cert dzt_casev_norm_audit.py (DZT-ART-CASEV-AUDIT; exit 1 by design: falsifier fires at p=40) | @DZT§6.3",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 457,
+          "text": "DZT-ALG-CASCADE-ANOMALY-SET ALG·finite horizon p≤1000 (249 points, 4|p) | odd-prime anomalies exactly at p=8ℓ^a, ℓ^a≡1 mod 4: {40,72,104,136,200,232,296,328,392,424,488,584,648,712,776,808,872,904,968,1000} (20 points), |N_+| numerator exactly ℓ² (72→9/64, 200→25/2²⁰, 392→49/2⁴²); via N_full=Res(Φ_p,A_s)/[2^{φ(p)}Res(Φ_p,L+1)⁴Res(Φ_p,L²+L+1)], A_s=L^{s+2}+L^s−L²+1 | the p≤1000 case of DZT-THM-CASCADE-NORM-LAW | COR (of the imported note): \"p=40 isolated\" horizon-local; \"every odd prime power\" false (q≡3 mod 4: p=24,56,88,152,184,216 clean); the note's value N_+=2^{−φ(q)} wrong (on the set only its denominator exponent is right: |N_+(M_{8ℓ^a})|=ℓ²/2^{φ(ℓ^a)}; denominators in general: DZT-THM-CASCADE-NORM-LAW) | cert dzt_casev_norm_from_closed_form.py (DZT-ART-CF-AUDIT, CSV p8–1000), dzt_anomaly_rule_check.py (0/249 mismatches) | @DZT",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 555,
+          "text": "**arithmetic transforms** DZT-OPEN-REPRODUCTION-AUDIT (0A) CLOSED finite horizon · DZT-OPEN-NORM-LAW (0B-R) CLOSED by DZT-THM-CASCADE-NORM-LAW (all p=4s≥12, assuming DYAD-THM-Q403-PHASELAW; D2.L2) · DZT-OPEN-LOCAL-FORMAL-ZETA (B1): ζ_loc(z)=exp(Σ_mW_mz^m/m), W_m from Q_true contraction or certified p-step channel data (weights unspecified), local only · DZT-OPEN-ANALYTIC-ZETA (B2, deferred): needs operator type (Perron–Frobenius/Koopman/weighted Ruelle), domain, function space, weight, periodic-point finiteness; elliptic P₁, hyperbolic P₂, nonconstant det; branch accounting for det(I−DT^m) on resonant orbits.",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 454,
+          "text": "*DZT:norm-object ALG (sc: object level, all p=4s≥12) | Q_p=iζ_p³M_p with M_p=Q_p/(iζ_p³)∈ℚ(ζ_p)⁺ (DYAD THM, imported) ⇒ N_+(M_p)∈ℚ well-defined for all p=4s≥12; M_p real, its sign not asserted; values and anomaly pattern: DZT-THM-CASCADE-NORM-LAW | <DYAD-THM-Q403-PHASELAW | @DZT§6.3",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-ALG-CASCADE-NORM",
+      "ranges": [
+        [
+          221,
+          223
+        ],
+        [
+          346,
+          346
+        ]
+      ],
+      "home": 455,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG finite table",
+      "action": "RETAIN_HEAD_FINITE_SCOPE",
+      "scope": "Fourteen-point validation p=12..64 by fours, absolute norms; p40=25/16 sole above-one and anomaly on this table. Finite case of conditional theorem.",
+      "repair": "Retain exact table and distinction between absolute norm and sign; source-reported CASEV exit1 is intended falsifier, not theorem-check failure; canonical closed-form audit separate. No all-p inference from table.",
+      "findings": [
+        "A-DZT-06",
+        "A-DZT-07",
+        "A-DZT-08",
+        "A-DZT-16"
+      ],
+      "evidence": "Source-reported table and falsifier, no rerun.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 221,
+        "decl_text": "`[ALG]` `[RID: DZT-ALG-CASCADE-NORM]` `[scope: validation table, p=12–64; canonical computation is the p≤1000 closed-form audit below]` The absolute value of the real-subfield norm, $\\lvert N_{\\mathbb{Q}(\\zeta_p)^+/\\mathbb{Q}}(M_p)\\rvert$, is rational at every point:",
+        "statement_ranges": [
+          [
+            221,
+            223
+          ],
+          [
+            346,
+            346
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 455,
+        "id": "DZT-ALG-CASCADE-NORM",
+        "old_text": "DZT-ALG-CASCADE-NORM ALG·validation table p=12–64 (14 points) | |N_+(M_p)| (absolute values; the sign of N_+(M_p) is not determined by DZT), p=12,16,…,64: ¼, ⅛, ¼, ⅛, ⅛, 1/32, ⅛, 25/16, 1/32, 1/32, 1/64, 1/64, 1/16, 1/512; pure 2-power except p=40 (5²·2⁻⁴) | canonical computation: the p≤1000 closed-form audit (DZT-ALG-CASCADE-ANOMALY-SET); a finite case of DZT-THM-CASCADE-NORM-LAW | cert dzt_casev_norm_audit.py (DZT-ART-CASEV-AUDIT; exit 1 by design: falsifier fires at p=40) | @DZT§6.3",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          455,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          458,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 458,
+          "text": "DZT-THM-CASCADE-NORM-LAW THM (assuming: DYAD-THM-Q403-PHASELAW; proof: written derivation) | ∀p=4s≥12: |N_+(M_p)|=ℓ(p)²/2^{d_p}, d_p=φ(p)/4+[p=2^k]+[p=3·2^k]; ℓ(p)=ℓ if p=8ℓ^a (ℓ an odd prime, ℓ^a≡1 mod 4), ℓ(p)=1 otherwise; so the odd-prime anomalies are exactly p=8ℓ^a, ℓ^a≡1 mod 4 (20 for p≤1000; p=40 the only one on the 14-point table), with |N_+(M_{8ℓ^a})|=ℓ²/2^{φ(ℓ^a)}, and the denominator is always 2^{d_p}; the mod-4 gate is the order of L^{s−2} (for p=8q: q if q≡1 mod 4, 2q if q≡3 mod 4); proof by cyclotomic norms N(1−η)=Φ_n(1)^{φ(p)/φ(n)} on A_s=(I−1)L²(1−L^{s−2}) | ¬ the sign of N_+(M_p) (not part of the statement); ¬ p=8 (Q₈=0, outside the statement); ¬ unconditional (the imported Dyadic closed form is assumed); ¬ a bearing on RH or prime distribution (SG-DZT-4) | contains as finite cases: DZT-ALG-CASCADE-NORM (p=12–64) and DZT-ALG-CASCADE-ANOMALY-SET (p≤1000) | closes DZT-OPEN-NORM-LAW (0B-R) | retires the earlier [HYP] reading of the mod-4 gate as the reality of ℚ(√q)⊂ℚ(ζ_q)⁺ (owner [SUPERSEDED] DZT19-C01: no quadratic subfield enters; fails at q=9, p=72) | <DYAD-THM-Q403-PHASELAW (the closed form of Q_p and M_p=Q_p/(iζ_p³)∈ℚ(ζ_p)⁺; owned by DYAD) | proof sources (owner §9): the recovered DZT proof notes (odd support; denominator), the LIT note DZT_NORM_LAW_PROOF_NOTE.md (rtg-lit 8e2fb5cb), the owner review records/dzt/DZT_NORM_LAW_OWNER_REVIEW.md, the independent review 5983698371; grade, RID and entry by edition: PI, 20 Nov 2026 | cert DZT-ART-NORMLAW-CHECK (evidence/dzt/norm_law_review/dzt_norm_law_review_check.py, in the repository: exact integer resultants for 12≤p≤4000, every norm of the proof and the law, signed products p≤1000, six negative controls; run for the owner review on 19 Nov 2026, not rerun here; a finite check, not the proof) @DZT§6.3",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        }
+      ],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-HYP-MAHLER-NEARMISS",
+      "ranges": [
+        [
+          225,
+          225
+        ],
+        [
+          342,
+          342
+        ],
+        [
+          346,
+          346
+        ]
+      ],
+      "home": 456,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NEGATIVE_RECORD",
+      "grade": "FAIL",
+      "action": "RETAIN_SCOPED_FALSIFICATION",
+      "scope": "Historical all-4|p support-on-2/pure-two-power hypothesis rejected at p40, abs norm 25/16; previous finite window success remains historical.",
+      "repair": "Retain FAIL with original RID; do not make HYP active or conflate with the distinct withdrawn RESULT interpretation. L546 points to this constraint; L453 references it. No refutation of exact p12 norm or universal prime-ideal classification.",
+      "findings": [
+        "A-DZT-06",
+        "A-DZT-10"
+      ],
+      "evidence": "Source definition/status or historical record inspected; no new execution, adoption or closure.",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 225,
+        "decl_text": "`[FAIL]` `[RID: DZT-HYP-MAHLER-NEARMISS]` The v0.4 hypothesis — $N_+(M_p)$ a pure 2-power / amplitude supported only on the prime above 2 for all $4\\mid p$ — is **falsified** by $p=40$. The 2-power pattern held on the original $p=12$–$36$ window and at $p=44,48,52$, but is not a family law. Permanent record: Appendix B.",
+        "statement_ranges": [
+          [
+            225,
+            225
+          ],
+          [
+            342,
+            342
+          ],
+          [
+            346,
+            346
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 456,
+        "id": "DZT-HYP-MAHLER-NEARMISS",
+        "old_text": "DZT-HYP-MAHLER-NEARMISS FAIL | pure 2-power norm for all 4|p — falsified at p=40 (held on 12–36, 44, 48, 52) | @DZT",
+        "type": "PROPOSED_NEGATIVE_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          453,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          456,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          546,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 453,
+          "text": "DZT-ALG-P12-NORM ALG | v=−13+15√3/2 (|v|≈0.0096; conjugate v̄≈−25.99): N_{ℚ(√3)/ℚ}(v)=169−675/4=¼ (reduced norm, family member φ/2=2) | partial answer to DYAD OPEN \"near-cancellation of −13+15√3/2\" (cited by DYAD §2 OPEN 9 at finite DZT scope) | the Mahler reading: its RESULT voice retracted (DZT-RETRACT-MAHLER-RESULT), its family form DZT-HYP-MAHLER-NEARMISS falsified at p=40; the value survives | @DZT",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 546,
+          "text": "FAIL (DZT) | DZT-HYP-MAHLER-NEARMISS (2-power norm law) · \"every odd prime power\" anomaly reading · the imported note's value N_+=2^{−φ(q)}",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 546,
+          "text": "FAIL (DZT) | DZT-HYP-MAHLER-NEARMISS (2-power norm law) · \"every odd prime power\" anomaly reading · the imported note's value N_+=2^{−φ(q)}",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-ALG-P12-NORM",
+      "ranges": [
+        [
+          227,
+          227
+        ]
+      ],
+      "home": 453,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_HEAD_SCOPE",
+      "scope": "Exact reduced norm of v=−13+15sqrt3/2 at p12 is 1/4; one Case V value; p8 zero degeneracy distinct.",
+      "repair": "Retain exact norm and approximate principal/conjugate values as approximations; no Mahler mechanism. DYAD near-cancellation question and GEN p12 context remain separate references; G4 must check actual use/pins. Separate retired RESULT from live norm.",
+      "findings": [
+        "A-DZT-10",
+        "A-DZT-15",
+        "A-DZT-18"
+      ],
+      "evidence": "Source exact one-value calculation, historical run source-reported.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 227,
+        "decl_text": "`[ALG]` `[RID: DZT-ALG-P12-NORM]` The certified cascade-boundary survivor $v=-13+\\tfrac{15\\sqrt3}{2}\\in\\mathbb{Q}(\\sqrt3)$ (Dyadic, channel $(q,D)=(4,(0,3))$, $p=12$; $|v|\\approx0.0096$) has $\\mathbb{Q}(\\sqrt3)/\\mathbb{Q}$ **reduced** field norm $N_{\\mathbb{Q}(\\sqrt3)/\\mathbb{Q}}(v)=v\\,\\bar v=(-13)^2-3\\big(\\tfrac{15}{2}\\big)^2=169-\\tfrac{675}{4}=\\tfrac14$. The smallness of $|v|$ coincides with a large conjugate ($\\bar v\\approx-25.99$) and a small rational norm $\\tfrac14$. The norm value is exact and machine-verified (`dzt_open_0a_verify.py`, §8; run source-reported). It is the $\\varphi/2=2$ point ($\\mathbb{Q}(\\zeta_{12})^+=\\mathbb{Q}(\\sqrt3)$); $p=8$ is the $Q_8=0$ degeneracy ($\\mathbb{Q}(\\zeta_8)^+=\\mathbb{Q}(\\sqrt2)$). A fact about one value; survives the family falsification.",
+        "statement_ranges": [
+          [
+            227,
+            227
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 453,
+        "id": "DZT-ALG-P12-NORM",
+        "old_text": "DZT-ALG-P12-NORM ALG | v=−13+15√3/2 (|v|≈0.0096; conjugate v̄≈−25.99): N_{ℚ(√3)/ℚ}(v)=169−675/4=¼ (reduced norm, family member φ/2=2) | partial answer to DYAD OPEN \"near-cancellation of −13+15√3/2\" (cited by DYAD §2 OPEN 9 at finite DZT scope) | the Mahler reading: its RESULT voice retracted (DZT-RETRACT-MAHLER-RESULT), its family form DZT-HYP-MAHLER-NEARMISS falsified at p=40; the value survives | @DZT",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          453,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          554,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          902,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 554,
+          "text": "**p-resonance** DYAD-OPEN-P-RESONANCE (OPEN 9) PARTIAL: universal ν₅^(p) generator; general Lie-gauge retained-channel theorem; higher lattice harmonics; universal Z^miss_{p,q,D} (reachable-basis projector formalism; NUMGEN N-3C+ supplies charge reachability only); near-cancellation structure of −13+15√3/2 (DZT-ALG-P12-NORM: reduced norm ¼ at finite DZT scope; exact large-p behaviour of |Q_p| OPEN); asymptotics of G₃₂(p); exact smooth baseline of G₃₂/K_p (not constant); all-b≥5 persistence of secular β=1 (scan b=6 only); general-coefficient (non-dyadic) versions; harmonic-count comparison across p (needs a degree cutoff); definitions of 𝒬(p), Π^extra, J^{extra,raw}, ℬ^extra, Z^miss, C^mult_sub, C^uniq_sub, Δ_overlap and the eigenframe linear-part lemma statement (source: v5.4.x OPEN-9 owner files); P0 h-source bridge (×2/×4/none; needs OPEN M, ≡ DYAD-CAND-P0-DYADIC chain).",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 902,
+          "text": "GEN OPEN-9 imports (no GEN claim; owner D2): DYAD-ALG-P567-LEDGER, -GLATTICE5, -NU5-P5 [GEN v2.10 §7 label: exact in ℚ(ζ₅), real and imaginary parts in ℚ(√5, √(10+2√5)), pin dyad-v6.4.23 §6.11; ν₅^(5)=(355−159√5)/48+i(1106√5−2473)√(10+2√5)/48, conv one-step NF/K₅/W_p/resonant h=0], p=7 c₀₆^(7)∈ℚ(ζ₇), p=12 boundary −13+15√3/2≠0 (~ D2: DZT-ALG-P12-NORM), c_θ^(6)=−119√3/648 [Lie strict-kernel; GEN v2.10 §6.2: archival reference only, not imported, not a chart or phase-moment input]",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        }
+      ],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-ALG-CASCADE-ANOMALY-SET",
+      "ranges": [
+        [
+          229,
+          231
+        ],
+        [
+          350,
+          350
+        ]
+      ],
+      "home": 457,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG finite audit",
+      "action": "RETAIN_HEAD_COUNT_SCOPE",
+      "scope": "Corrected finite audit p=8..1000 by fours: 249 CSV rows including p8 zero, 248 nonzero theorem cases p≥12; 20 named anomalies p=8ell^a, ell^a≡1 mod4, odd numerator ell².",
+      "repair": "Retain all 20 points and exact examples, distinguish legacy CSV flag from nonzero theorem domain. Correct 249-point wording at use; attach exact ART-ANOMALY-RULE, source-reported 0/249 mismatches, separate written proof and current theorem. No global unique odd-prime anomaly.",
+      "findings": [
+        "A-DZT-07",
+        "A-DZT-08",
+        "A-DZT-10",
+        "A-DZT-16"
+      ],
+      "evidence": "Source-reported finite CSV/anomaly check, no new run or sign conclusion.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 229,
+        "decl_text": "`[ALG]` `[scope: finite horizon p≤1000, 249 points]` `[RID: DZT-ALG-CASCADE-ANOMALY-SET]` The odd-prime anomalies are exactly $p=8\\ell^a$ with $\\ell^a\\equiv1\\!\\pmod4$: the 20 points $\\{40,72,104,136,200,232,296,328,392,424,488,584,648,712,776,808,872,904,968,1000\\}$, each with $\\lvert N_+\\rvert$ numerator exactly $\\ell^2$ (e.g. $p=72=8\\cdot3^2\\!\\to9/64$; $p=200=8\\cdot5^2\\!\\to25/2^{20}$; $p=392=8\\cdot7^2\\!\\to49/2^{42}$). Machine-verified `dzt_anomaly_rule_check.py` (exit 0, 0 mismatches / 249; run source-reported, §8). It is the $p\\le1000$ case of DZT-THM-CASCADE-NORM-LAW.",
+        "statement_ranges": [
+          [
+            229,
+            231
+          ],
+          [
+            350,
+            350
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 457,
+        "id": "DZT-ALG-CASCADE-ANOMALY-SET",
+        "old_text": "DZT-ALG-CASCADE-ANOMALY-SET ALG·finite horizon p≤1000 (249 points, 4|p) | odd-prime anomalies exactly at p=8ℓ^a, ℓ^a≡1 mod 4: {40,72,104,136,200,232,296,328,392,424,488,584,648,712,776,808,872,904,968,1000} (20 points), |N_+| numerator exactly ℓ² (72→9/64, 200→25/2²⁰, 392→49/2⁴²); via N_full=Res(Φ_p,A_s)/[2^{φ(p)}Res(Φ_p,L+1)⁴Res(Φ_p,L²+L+1)], A_s=L^{s+2}+L^s−L²+1 | the p≤1000 case of DZT-THM-CASCADE-NORM-LAW | COR (of the imported note): \"p=40 isolated\" horizon-local; \"every odd prime power\" false (q≡3 mod 4: p=24,56,88,152,184,216 clean); the note's value N_+=2^{−φ(q)} wrong (on the set only its denominator exponent is right: |N_+(M_{8ℓ^a})|=ℓ²/2^{φ(ℓ^a)}; denominators in general: DZT-THM-CASCADE-NORM-LAW) | cert dzt_casev_norm_from_closed_form.py (DZT-ART-CF-AUDIT, CSV p8–1000), dzt_anomaly_rule_check.py (0/249 mismatches) | @DZT",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          455,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          457,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          458,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 455,
+          "text": "DZT-ALG-CASCADE-NORM ALG·validation table p=12–64 (14 points) | |N_+(M_p)| (absolute values; the sign of N_+(M_p) is not determined by DZT), p=12,16,…,64: ¼, ⅛, ¼, ⅛, ⅛, 1/32, ⅛, 25/16, 1/32, 1/32, 1/64, 1/64, 1/16, 1/512; pure 2-power except p=40 (5²·2⁻⁴) | canonical computation: the p≤1000 closed-form audit (DZT-ALG-CASCADE-ANOMALY-SET); a finite case of DZT-THM-CASCADE-NORM-LAW | cert dzt_casev_norm_audit.py (DZT-ART-CASEV-AUDIT; exit 1 by design: falsifier fires at p=40) | @DZT§6.3",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        },
+        {
+          "line": 458,
+          "text": "DZT-THM-CASCADE-NORM-LAW THM (assuming: DYAD-THM-Q403-PHASELAW; proof: written derivation) | ∀p=4s≥12: |N_+(M_p)|=ℓ(p)²/2^{d_p}, d_p=φ(p)/4+[p=2^k]+[p=3·2^k]; ℓ(p)=ℓ if p=8ℓ^a (ℓ an odd prime, ℓ^a≡1 mod 4), ℓ(p)=1 otherwise; so the odd-prime anomalies are exactly p=8ℓ^a, ℓ^a≡1 mod 4 (20 for p≤1000; p=40 the only one on the 14-point table), with |N_+(M_{8ℓ^a})|=ℓ²/2^{φ(ℓ^a)}, and the denominator is always 2^{d_p}; the mod-4 gate is the order of L^{s−2} (for p=8q: q if q≡1 mod 4, 2q if q≡3 mod 4); proof by cyclotomic norms N(1−η)=Φ_n(1)^{φ(p)/φ(n)} on A_s=(I−1)L²(1−L^{s−2}) | ¬ the sign of N_+(M_p) (not part of the statement); ¬ p=8 (Q₈=0, outside the statement); ¬ unconditional (the imported Dyadic closed form is assumed); ¬ a bearing on RH or prime distribution (SG-DZT-4) | contains as finite cases: DZT-ALG-CASCADE-NORM (p=12–64) and DZT-ALG-CASCADE-ANOMALY-SET (p≤1000) | closes DZT-OPEN-NORM-LAW (0B-R) | retires the earlier [HYP] reading of the mod-4 gate as the reality of ℚ(√q)⊂ℚ(ζ_q)⁺ (owner [SUPERSEDED] DZT19-C01: no quadratic subfield enters; fails at q=9, p=72) | <DYAD-THM-Q403-PHASELAW (the closed form of Q_p and M_p=Q_p/(iζ_p³)∈ℚ(ζ_p)⁺; owned by DYAD) | proof sources (owner §9): the recovered DZT proof notes (odd support; denominator), the LIT note DZT_NORM_LAW_PROOF_NOTE.md (rtg-lit 8e2fb5cb), the owner review records/dzt/DZT_NORM_LAW_OWNER_REVIEW.md, the independent review 5983698371; grade, RID and entry by edition: PI, 20 Nov 2026 | cert DZT-ART-NORMLAW-CHECK (evidence/dzt/norm_law_review/dzt_norm_law_review_check.py, in the repository: exact integer resultants for 12≤p≤4000, every norm of the proof and the law, signed products p≤1000, six negative controls; run for the owner review on 19 Nov 2026, not rerun here; a finite check, not the proof) @DZT§6.3",
+          "role": "NOT_AN_ADDITIONAL_HOME"
+        }
+      ],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-RETRACT-MAHLER-RESULT",
+      "ranges": [
+        [
+          338,
+          338
+        ]
+      ],
+      "home": 453,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NEGATIVE_RECORD",
+      "grade": "RETRACTED",
+      "action": "RETAIN_DISTINCT_NONUSE_RECORD",
+      "scope": "Earlier RESULT voice of a small-Mahler-measure signature withdrawn; exact algebraic norm survives, mechanism not established.",
+      "repair": "Distinct keyed non-use record at L453 alongside reference to surviving norm; preserve old verdict and replacement trail, later HYP FAIL at L456. Retraction is not a new theorem or proof of falsity of every Mahler interpretation.",
+      "findings": [
+        "A-DZT-10",
+        "A-DZT-18"
+      ],
+      "evidence": "Source definition/status or historical record inspected; no new execution, adoption or closure.",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 338,
+        "decl_text": "`[RETRACTED | RID: DZT-RETRACT-MAHLER-RESULT]` Earlier draft phrasing called the $p=12$ near-miss a \"small-Mahler-measure signature\" in `[RESULT]` voice. Reason: the norm computation is exact `[ALG]` but the *mechanism* identification is not earned at v0.1. Replaced by: DZT-HYP-MAHLER-NEARMISS `[HYP]` (§6.3). Version: v0.1.",
+        "statement_ranges": [
+          [
+            338,
+            338
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 453,
+        "id": "DZT-RETRACT-MAHLER-RESULT",
+        "old_text": "DZT-ALG-P12-NORM ALG | v=−13+15√3/2 (|v|≈0.0096; conjugate v̄≈−25.99): N_{ℚ(√3)/ℚ}(v)=169−675/4=¼ (reduced norm, family member φ/2=2) | partial answer to DYAD OPEN \"near-cancellation of −13+15√3/2\" (cited by DYAD §2 OPEN 9 at finite DZT scope) | the Mahler reading: its RESULT voice retracted (DZT-RETRACT-MAHLER-RESULT), its family form DZT-HYP-MAHLER-NEARMISS falsified at p=40; the value survives | @DZT",
+        "type": "PROPOSED_NEGATIVE_RECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          453,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 456,
+          "text": "DZT-HYP-MAHLER-NEARMISS FAIL | pure 2-power norm for all 4|p — falsified at p=40 (held on 12–36, 44, 48, 52) | @DZT",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 546,
+          "text": "FAIL (DZT) | DZT-HYP-MAHLER-NEARMISS (2-power norm law) · \"every odd prime power\" anomaly reading · the imported note's value N_+=2^{−φ(q)}",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": null,
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-ART-VERIFY-0A",
+      "ranges": [
+        [
+          266,
+          267
+        ]
+      ],
+      "home": 448,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "RETAIN_EVIDENCE_REF",
+      "scope": "Recovered two contents: (1)/(2) ownership-safe wording versus unsuffixed earlier wording; match exact declared variant, p12 reduced norm also supported. Exit0 source-reported, not rerun.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor; actual bytes/run/custody and claim binding remain G5.",
+      "findings": [
+        "A-DZT-01",
+        "A-DZT-16"
+      ],
+      "evidence": "SOURCE_REPORTED_RECOVERED_VARIANTS",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 266,
+        "decl_text": "- [RID: DZT-ART-VERIFY-0A] :: `dzt_open_0a_verify.py` :: computes $R_{(0,5)}(p)$ over the horizon sweep and the $p=12$ reduced field norm; reproduces imported $b=5$ survival on the tested horizon (ownership-safe wording) and norm $=\\tfrac14$ :: `[ENG]` exit 0",
+        "statement_ranges": [
+          [
+            266,
+            267
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 448,
+        "id": "DZT-ART-VERIFY-0A",
+        "old_text": "DZT-ALG-B5-RESULTANT RES[ALG]·finite horizon | R_{(0,5)}(p)=Res(Φ_p,N): 147 (p=6), 30808 (7), 4132 (8), 101 (10), 3589 (12), 1004078323 (13), 155968 (14), 3232051 (30) — nonzero throughout, reproduces DYAD survival with magnitude | all-p statement DYAD-owned | cert dzt_open_0a_verify.py (DZT-ART-VERIFY-0A) | @DZT",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          448,
+          "D2.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 453,
+          "text": "DZT-ALG-P12-NORM ALG | v=−13+15√3/2 (|v|≈0.0096; conjugate v̄≈−25.99): N_{ℚ(√3)/ℚ}(v)=169−675/4=¼ (reduced norm, family member φ/2=2) | partial answer to DYAD OPEN \"near-cancellation of −13+15√3/2\" (cited by DYAD §2 OPEN 9 at finite DZT scope) | the Mahler reading: its RESULT voice retracted (DZT-RETRACT-MAHLER-RESULT), its family form DZT-HYP-MAHLER-NEARMISS falsified at p=40; the value survives | @DZT",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-ART-CHANNEL-AUDIT",
+      "ranges": [
+        [
+          268,
+          269
+        ]
+      ],
+      "home": 446,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "RETAIN_EVIDENCE_REF",
+      "scope": "Recovered structural-absence encoding audit, b5 contrast, cascade row not computed. Exit0 source-reported.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor; actual bytes/run/custody and claim binding remain G5.",
+      "findings": [
+        "A-DZT-01",
+        "A-DZT-16"
+      ],
+      "evidence": "SOURCE_REPORTED_RECOVERED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 268,
+        "decl_text": "- [RID: DZT-ART-CHANNEL-AUDIT] :: `dzt_channel_audit.py` :: two-layer channel-state audit; certifies $b\\le4$ $E_C=0$ structural-absence encoding (no resultant), distinct from $b=5$ $E_C=1$ cyclotomic survival; cascade row intentionally not computed :: `[ENG]` exit 0",
+        "statement_ranges": [
+          [
+            268,
+            269
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 446,
+        "id": "DZT-ART-CHANNEL-AUDIT",
+        "old_text": "DZT-ALG-B234-STRUCTURAL ALG | b∈{2,3,4}, p≥b+2: E_{(0,b)}=0 (structural absence), distinct from b=5 E_C=1 survival | <VANISH-B2/B3/B4 | cert dzt_channel_audit.py (DZT-ART-CHANNEL-AUDIT) | @DZT",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          446,
+          "D2.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-ART-CASCADE-AUDIT",
+      "ranges": [
+        [
+          270,
+          271
+        ]
+      ],
+      "home": 452,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "ADD_EXACT_EVIDENCE_REF",
+      "scope": "Recovered dzt_0b_audit.py, finite Q_p extraction and norms p12–28. Calls absent DYAD engine; no end-to-end execution or upstream byte identity. L450 reference context.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor; actual bytes/run/custody and claim binding remain G5.",
+      "findings": [
+        "A-DZT-01",
+        "A-DZT-16",
+        "A-DZT-15"
+      ],
+      "evidence": "CUSTODY_GAP_UPSTREAM_ENGINE",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 270,
+        "decl_text": "- [RID: DZT-ART-CASCADE-AUDIT] :: `dzt_0b_audit.py` :: re-extracts $Q_p$ from the Dyadic engine, verifies the phase law and $M_p\\in\\mathbb{Q}(\\zeta_p)^+$, computes field norms $p=12$–$28$ :: `[ENG]` exit 0",
+        "statement_ranges": [
+          [
+            270,
+            271
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 452,
+        "id": "DZT-ART-CASCADE-AUDIT",
+        "old_text": "DZT-ALG-CASCADE-ROW ALG·finite horizon | cascade (4,(0,3)) via DYAD Case-V values reproduces p=8 cancellation and p=12 value; transform = real-subfield norm (not a Φ_p resultant) | @DZT",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 450,
+          "text": "*DZT:imports-dyad (import record; no DZT claim; grades are the owner's) | DZT §7 imports from DYAD v6.4.24 by owner RID only: DYAD-THM-Q403-PHASELAW, with its parts named without separate RIDs as DYAD App F classifies them (universal direction λ^{−s}=ζ_p^{−p/4}=−i ∀4|p; reality relation f^{W̄}_{(b,a)}=conj f^W_{(a,b)}, J(f^s)=(Jf)^s, J realized by σ₋₁; leading (0,3) accumulation Σ_{k=0}^{s−1}ζ_p^{−4k}=0 (s≥2), so Q_p is the subleading remainder and Q₈=0; remainder relation σ₋₁(A_p)=ζ_p^{−6}A_p; the closed form, DZT-checked against the extractor at p=12,16,20,24,40,44,60, source-reported) · DYAD-ART-Q403-EXTRACT (Case-V values p=8–64; correspondence by content only: DZT's hashes ecdb805f…05eac2 and 14526cf1…7bec16 name files not in the repository, no byte identity) · DYAD-ART-Q403-CERT (not in the repository, not rerun) · DYAD-ALG-B5-ALLP-NONVANISHING · DYAD-ALG-VANISH-B2/B3/B4 · DYAD-ALG-P6-FACEFLUX; the p=8 and p=12 cascade values have no owner RID and are cited as text; the note labels of the dzt-v0.8 text are gone from the owner text | @DZT§7",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-ART-NORMLAW",
+      "ranges": [
+        [
+          272,
+          273
+        ]
+      ],
+      "home": 455,
+      "layer": "D2.L2",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "artifact identity, not scientific grade",
+      "action": "EXCLUDE_ACTIVE_CERT_KEEP_HISTORY",
+      "scope": "Seven-point p12–36 computation superseded as evidence by 14-point and canonical CF audits; preserve exact historical registry identity with source-reported exit0 and replacement links. Not evidence of current all-p theorem.",
+      "repair": "Exclude from active cert coverage, not from registry/history. Add exact historical ID at L455 with successor references; retain source-reported evidence scope.",
+      "findings": [
+        "A-DZT-01",
+        "A-DZT-16"
+      ],
+      "evidence": "HISTORICAL_REGISTER_ONLY",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 272,
+        "decl_text": "- [RID: DZT-ART-NORMLAW] :: `dzt_0b_normlaw.py` :: 7-point amplitude-norm computation ($p=12$–$36$); superseded as evidence by the 14-point transcription harness and, canonically, by the closed-form audit DZT-ART-CF-AUDIT :: `[ENG]` exit 0",
+        "statement_ranges": [
+          [
+            272,
+            273
+          ]
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 456,
+          "text": "DZT-HYP-MAHLER-NEARMISS FAIL | pure 2-power norm for all 4|p — falsified at p=40 (held on 12–36, 44, 48, 52) | @DZT",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 458,
+          "text": "DZT-THM-CASCADE-NORM-LAW THM (assuming: DYAD-THM-Q403-PHASELAW; proof: written derivation) | ∀p=4s≥12: |N_+(M_p)|=ℓ(p)²/2^{d_p}, d_p=φ(p)/4+[p=2^k]+[p=3·2^k]; ℓ(p)=ℓ if p=8ℓ^a (ℓ an odd prime, ℓ^a≡1 mod 4), ℓ(p)=1 otherwise; so the odd-prime anomalies are exactly p=8ℓ^a, ℓ^a≡1 mod 4 (20 for p≤1000; p=40 the only one on the 14-point table), with |N_+(M_{8ℓ^a})|=ℓ²/2^{φ(ℓ^a)}, and the denominator is always 2^{d_p}; the mod-4 gate is the order of L^{s−2} (for p=8q: q if q≡1 mod 4, 2q if q≡3 mod 4); proof by cyclotomic norms N(1−η)=Φ_n(1)^{φ(p)/φ(n)} on A_s=(I−1)L²(1−L^{s−2}) | ¬ the sign of N_+(M_p) (not part of the statement); ¬ p=8 (Q₈=0, outside the statement); ¬ unconditional (the imported Dyadic closed form is assumed); ¬ a bearing on RH or prime distribution (SG-DZT-4) | contains as finite cases: DZT-ALG-CASCADE-NORM (p=12–64) and DZT-ALG-CASCADE-ANOMALY-SET (p≤1000) | closes DZT-OPEN-NORM-LAW (0B-R) | retires the earlier [HYP] reading of the mod-4 gate as the reality of ℚ(√q)⊂ℚ(ζ_q)⁺ (owner [SUPERSEDED] DZT19-C01: no quadratic subfield enters; fails at q=9, p=72) | <DYAD-THM-Q403-PHASELAW (the closed form of Q_p and M_p=Q_p/(iζ_p³)∈ℚ(ζ_p)⁺; owned by DYAD) | proof sources (owner §9): the recovered DZT proof notes (odd support; denominator), the LIT note DZT_NORM_LAW_PROOF_NOTE.md (rtg-lit 8e2fb5cb), the owner review records/dzt/DZT_NORM_LAW_OWNER_REVIEW.md, the independent review 5983698371; grade, RID and entry by edition: PI, 20 Nov 2026 | cert DZT-ART-NORMLAW-CHECK (evidence/dzt/norm_law_review/dzt_norm_law_review_check.py, in the repository: exact integer resultants for 12≤p≤4000, every norm of the proof and the law, signed products p≤1000, six negative controls; run for the owner review on 19 Nov 2026, not rerun here; a finite check, not the proof) @DZT§6.3",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "HISTORICAL_NONUSE_ONLY",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Exclude from active cert coverage, not from registry/history. Add exact historical ID at L455 with successor references; retain source-reported evidence scope.",
+        "registry_reference": {
+          "line": 455,
+          "old_text": "DZT-ALG-CASCADE-NORM ALG·validation table p=12–64 (14 points) | |N_+(M_p)| (absolute values; the sign of N_+(M_p) is not determined by DZT), p=12,16,…,64: ¼, ⅛, ¼, ⅛, ⅛, 1/32, ⅛, 25/16, 1/32, 1/32, 1/64, 1/64, 1/16, 1/512; pure 2-power except p=40 (5²·2⁻⁴) | canonical computation: the p≤1000 closed-form audit (DZT-ALG-CASCADE-ANOMALY-SET); a finite case of DZT-THM-CASCADE-NORM-LAW | cert dzt_casev_norm_audit.py (DZT-ART-CASEV-AUDIT; exit 1 by design: falsifier fires at p=40) | @DZT§6.3"
+        },
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-ART-CASEV-AUDIT",
+      "ranges": [
+        [
+          274,
+          275
+        ]
+      ],
+      "home": 455,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "RETAIN_EVIDENCE_REF",
+      "scope": "Recovered (1) variant is described 14-point p12–64 audit; unsuffixed earlier shorter horizon. Exit1 intentional p40 falsifier, not failed theorem test. No new run.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor; actual bytes/run/custody and claim binding remain G5.",
+      "findings": [
+        "A-DZT-01",
+        "A-DZT-16"
+      ],
+      "evidence": "SOURCE_REPORTED_RECOVERED_VARIANTS",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 274,
+        "decl_text": "- [RID: DZT-ART-CASEV-AUDIT] :: `dzt_casev_norm_audit.py` :: reusable 14-point transcription-based Case-V audit ($p=12$–$64$); **falsifies** support-on-2 at $p=40$ :: `[ENG]` exit 1 (falsifier fired, as designed)",
+        "statement_ranges": [
+          [
+            274,
+            275
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 455,
+        "id": "DZT-ART-CASEV-AUDIT",
+        "old_text": "DZT-ALG-CASCADE-NORM ALG·validation table p=12–64 (14 points) | |N_+(M_p)| (absolute values; the sign of N_+(M_p) is not determined by DZT), p=12,16,…,64: ¼, ⅛, ¼, ⅛, ⅛, 1/32, ⅛, 25/16, 1/32, 1/32, 1/64, 1/64, 1/16, 1/512; pure 2-power except p=40 (5²·2⁻⁴) | canonical computation: the p≤1000 closed-form audit (DZT-ALG-CASCADE-ANOMALY-SET); a finite case of DZT-THM-CASCADE-NORM-LAW | cert dzt_casev_norm_audit.py (DZT-ART-CASEV-AUDIT; exit 1 by design: falsifier fires at p=40) | @DZT§6.3",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          455,
+          "D2.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-ART-CF-AUDIT",
+      "ranges": [
+        [
+          276,
+          277
+        ]
+      ],
+      "home": 457,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "RETAIN_EVIDENCE_REF",
+      "scope": "Corrected (2)/(3) variant prints mod4 condition, earlier unsuffixed/(1) uncorrected heuristic; canonical CSV p8..1000, 249 rows, absolute sqrt(|N_full|) not sign. Source reports DZT rerun, not fresh execution.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor; actual bytes/run/custody and claim binding remain G5.",
+      "findings": [
+        "A-DZT-01",
+        "A-DZT-16"
+      ],
+      "evidence": "SOURCE_REPORTED_RECOVERED_VARIANTS",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 276,
+        "decl_text": "- [RID: DZT-ART-CF-AUDIT] :: `dzt_casev_norm_from_closed_form.py` :: transcription-free closed-form norm audit to $p=1000$ (249 points) from the Dyadic closed form (DYAD-THM-Q403-PHASELAW, §7); it reports $\\sqrt{\\lvert N_{\\rm full}\\rvert}$, so the sign of $N_+(M_p)$ is not part of its output; CSV `dzt_casev_norm_closed_form_p8_1000.csv` :: `[ENG]` (Dyadic-imported script, DZT-rerun)",
+        "statement_ranges": [
+          [
+            276,
+            277
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 457,
+        "id": "DZT-ART-CF-AUDIT",
+        "old_text": "DZT-ALG-CASCADE-ANOMALY-SET ALG·finite horizon p≤1000 (249 points, 4|p) | odd-prime anomalies exactly at p=8ℓ^a, ℓ^a≡1 mod 4: {40,72,104,136,200,232,296,328,392,424,488,584,648,712,776,808,872,904,968,1000} (20 points), |N_+| numerator exactly ℓ² (72→9/64, 200→25/2²⁰, 392→49/2⁴²); via N_full=Res(Φ_p,A_s)/[2^{φ(p)}Res(Φ_p,L+1)⁴Res(Φ_p,L²+L+1)], A_s=L^{s+2}+L^s−L²+1 | the p≤1000 case of DZT-THM-CASCADE-NORM-LAW | COR (of the imported note): \"p=40 isolated\" horizon-local; \"every odd prime power\" false (q≡3 mod 4: p=24,56,88,152,184,216 clean); the note's value N_+=2^{−φ(q)} wrong (on the set only its denominator exponent is right: |N_+(M_{8ℓ^a})|=ℓ²/2^{φ(ℓ^a)}; denominators in general: DZT-THM-CASCADE-NORM-LAW) | cert dzt_casev_norm_from_closed_form.py (DZT-ART-CF-AUDIT, CSV p8–1000), dzt_anomaly_rule_check.py (0/249 mismatches) | @DZT",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          457,
+          "D2.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-ART-ANOMALY-RULE",
+      "ranges": [
+        [
+          278,
+          279
+        ]
+      ],
+      "home": 457,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "ADD_EXACT_EVIDENCE_REF",
+      "scope": "Corrected anomaly check on 249-row CSV, 0 mismatches/249 source-reported. Distinct from general proof and finite nonzero theorem cases.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor; actual bytes/run/custody and claim binding remain G5.",
+      "findings": [
+        "A-DZT-01",
+        "A-DZT-16",
+        "A-DZT-07"
+      ],
+      "evidence": "SOURCE_REPORTED_RECOVERED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 278,
+        "decl_text": "- [RID: DZT-ART-ANOMALY-RULE] :: `dzt_anomaly_rule_check.py` :: verifies the **corrected** anomaly rule ($p=8\\ell^a$, $\\ell^a\\equiv1\\!\\pmod4$, numerator $\\ell^2$) against the 249-row CSV :: `[ENG]` exit 0 (0 mismatches)",
+        "statement_ranges": [
+          [
+            278,
+            279
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 457,
+        "id": "DZT-ART-ANOMALY-RULE",
+        "old_text": "DZT-ALG-CASCADE-ANOMALY-SET ALG·finite horizon p≤1000 (249 points, 4|p) | odd-prime anomalies exactly at p=8ℓ^a, ℓ^a≡1 mod 4: {40,72,104,136,200,232,296,328,392,424,488,584,648,712,776,808,872,904,968,1000} (20 points), |N_+| numerator exactly ℓ² (72→9/64, 200→25/2²⁰, 392→49/2⁴²); via N_full=Res(Φ_p,A_s)/[2^{φ(p)}Res(Φ_p,L+1)⁴Res(Φ_p,L²+L+1)], A_s=L^{s+2}+L^s−L²+1 | the p≤1000 case of DZT-THM-CASCADE-NORM-LAW | COR (of the imported note): \"p=40 isolated\" horizon-local; \"every odd prime power\" false (q≡3 mod 4: p=24,56,88,152,184,216 clean); the note's value N_+=2^{−φ(q)} wrong (on the set only its denominator exponent is right: |N_+(M_{8ℓ^a})|=ℓ²/2^{φ(ℓ^a)}; denominators in general: DZT-THM-CASCADE-NORM-LAW) | cert dzt_casev_norm_from_closed_form.py (DZT-ART-CF-AUDIT, CSV p8–1000), dzt_anomaly_rule_check.py (0/249 mismatches) | @DZT",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 458,
+          "text": "DZT-THM-CASCADE-NORM-LAW THM (assuming: DYAD-THM-Q403-PHASELAW; proof: written derivation) | ∀p=4s≥12: |N_+(M_p)|=ℓ(p)²/2^{d_p}, d_p=φ(p)/4+[p=2^k]+[p=3·2^k]; ℓ(p)=ℓ if p=8ℓ^a (ℓ an odd prime, ℓ^a≡1 mod 4), ℓ(p)=1 otherwise; so the odd-prime anomalies are exactly p=8ℓ^a, ℓ^a≡1 mod 4 (20 for p≤1000; p=40 the only one on the 14-point table), with |N_+(M_{8ℓ^a})|=ℓ²/2^{φ(ℓ^a)}, and the denominator is always 2^{d_p}; the mod-4 gate is the order of L^{s−2} (for p=8q: q if q≡1 mod 4, 2q if q≡3 mod 4); proof by cyclotomic norms N(1−η)=Φ_n(1)^{φ(p)/φ(n)} on A_s=(I−1)L²(1−L^{s−2}) | ¬ the sign of N_+(M_p) (not part of the statement); ¬ p=8 (Q₈=0, outside the statement); ¬ unconditional (the imported Dyadic closed form is assumed); ¬ a bearing on RH or prime distribution (SG-DZT-4) | contains as finite cases: DZT-ALG-CASCADE-NORM (p=12–64) and DZT-ALG-CASCADE-ANOMALY-SET (p≤1000) | closes DZT-OPEN-NORM-LAW (0B-R) | retires the earlier [HYP] reading of the mod-4 gate as the reality of ℚ(√q)⊂ℚ(ζ_q)⁺ (owner [SUPERSEDED] DZT19-C01: no quadratic subfield enters; fails at q=9, p=72) | <DYAD-THM-Q403-PHASELAW (the closed form of Q_p and M_p=Q_p/(iζ_p³)∈ℚ(ζ_p)⁺; owned by DYAD) | proof sources (owner §9): the recovered DZT proof notes (odd support; denominator), the LIT note DZT_NORM_LAW_PROOF_NOTE.md (rtg-lit 8e2fb5cb), the owner review records/dzt/DZT_NORM_LAW_OWNER_REVIEW.md, the independent review 5983698371; grade, RID and entry by edition: PI, 20 Nov 2026 | cert DZT-ART-NORMLAW-CHECK (evidence/dzt/norm_law_review/dzt_norm_law_review_check.py, in the repository: exact integer resultants for 12≤p≤4000, every norm of the proof and the law, signed products p≤1000, six negative controls; run for the owner review on 19 Nov 2026, not rerun here; a finite check, not the proof) @DZT§6.3",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    },
+    {
+      "owner": "DZT",
+      "id": "DZT-ART-NORMLAW-CHECK",
+      "ranges": [
+        [
+          281,
+          282
+        ]
+      ],
+      "home": 458,
+      "layer": "D2.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "artifact identity, not scientific grade",
+      "action": "RETAIN_EVIDENCE_REF",
+      "scope": "Owner review 19 Nov 2026: exact integer resultants p12–4000, p8/CSV/table controls, signed products ≤1000, reported LIT sign-pattern check ≤100000 and six negative controls. Finite verification not proof, no adopted sign theorem, not rerun here.",
+      "repair": "Retain or attach exact artifact ID at named evidence anchor; actual bytes/run/custody and claim binding remain G5.",
+      "findings": [
+        "A-DZT-01",
+        "A-DZT-16",
+        "A-DZT-18"
+      ],
+      "evidence": "SOURCE_REPORTED_PRIOR_OWNER_RUN",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+        "tag": "dzt-v0.19",
+        "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+        "decl_line": 281,
+        "decl_text": "- [RID: DZT-ART-NORMLAW-CHECK] :: `evidence/dzt/norm_law_review/dzt_norm_law_review_check.py` (repository path) :: exact integer resultants for $12\\le p\\le4000$ checking every norm in the proof of DZT-THM-CASCADE-NORM-LAW and the law itself, $p=8$, the recovered CSV and the 14-point table; signed products for $p\\le1000$; the LIT sign pattern for $p\\le100000$ :: `[ENG]` exit 0",
+        "statement_ranges": [
+          [
+            281,
+            282
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 458,
+        "id": "DZT-ART-NORMLAW-CHECK",
+        "old_text": "DZT-THM-CASCADE-NORM-LAW THM (assuming: DYAD-THM-Q403-PHASELAW; proof: written derivation) | ∀p=4s≥12: |N_+(M_p)|=ℓ(p)²/2^{d_p}, d_p=φ(p)/4+[p=2^k]+[p=3·2^k]; ℓ(p)=ℓ if p=8ℓ^a (ℓ an odd prime, ℓ^a≡1 mod 4), ℓ(p)=1 otherwise; so the odd-prime anomalies are exactly p=8ℓ^a, ℓ^a≡1 mod 4 (20 for p≤1000; p=40 the only one on the 14-point table), with |N_+(M_{8ℓ^a})|=ℓ²/2^{φ(ℓ^a)}, and the denominator is always 2^{d_p}; the mod-4 gate is the order of L^{s−2} (for p=8q: q if q≡1 mod 4, 2q if q≡3 mod 4); proof by cyclotomic norms N(1−η)=Φ_n(1)^{φ(p)/φ(n)} on A_s=(I−1)L²(1−L^{s−2}) | ¬ the sign of N_+(M_p) (not part of the statement); ¬ p=8 (Q₈=0, outside the statement); ¬ unconditional (the imported Dyadic closed form is assumed); ¬ a bearing on RH or prime distribution (SG-DZT-4) | contains as finite cases: DZT-ALG-CASCADE-NORM (p=12–64) and DZT-ALG-CASCADE-ANOMALY-SET (p≤1000) | closes DZT-OPEN-NORM-LAW (0B-R) | retires the earlier [HYP] reading of the mod-4 gate as the reality of ℚ(√q)⊂ℚ(ζ_q)⁺ (owner [SUPERSEDED] DZT19-C01: no quadratic subfield enters; fails at q=9, p=72) | <DYAD-THM-Q403-PHASELAW (the closed form of Q_p and M_p=Q_p/(iζ_p³)∈ℚ(ζ_p)⁺; owned by DYAD) | proof sources (owner §9): the recovered DZT proof notes (odd support; denominator), the LIT note DZT_NORM_LAW_PROOF_NOTE.md (rtg-lit 8e2fb5cb), the owner review records/dzt/DZT_NORM_LAW_OWNER_REVIEW.md, the independent review 5983698371; grade, RID and entry by edition: PI, 20 Nov 2026 | cert DZT-ART-NORMLAW-CHECK (evidence/dzt/norm_law_review/dzt_norm_law_review_check.py, in the repository: exact integer resultants for 12≤p≤4000, every norm of the proof and the law, signed products p≤1000, six negative controls; run for the owner review on 19 Nov 2026, not rerun here; a finite check, not the proof) @DZT§6.3",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "shared_parent": null
+      },
+      "prior_candidates": [
+        [
+          458,
+          "D2.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "exclusion": null
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 465,
+      "old_text": "DZT-OPEN-LOCAL-FORMAL-ZETA / DZT-OPEN-ANALYTIC-ZETA → D2.L3",
+      "action": "KEEP_TYPED_FRONTIER_POINTER",
+      "reason": "B1/B2 active/deferred home at L555, not L2 nodes; lexical candidate alone not coverage."
+    },
+    {
+      "line": 555,
+      "old_text": "**arithmetic transforms** DZT-OPEN-REPRODUCTION-AUDIT (0A) CLOSED finite horizon · DZT-OPEN-NORM-LAW (0B-R) CLOSED by DZT-THM-CASCADE-NORM-LAW (all p=4s≥12, assuming DYAD-THM-Q403-PHASELAW; D2.L2) · DZT-OPEN-LOCAL-FORMAL-ZETA (B1): ζ_loc(z)=exp(Σ_mW_mz^m/m), W_m from Q_true contraction or certified p-step channel data (weights unspecified), local only · DZT-OPEN-ANALYTIC-ZETA (B2, deferred): needs operator type (Perron–Frobenius/Koopman/weighted Ruelle), domain, function space, weight, periodic-point finiteness; elliptic P₁, hyperbolic P₂, nonconstant det; branch accounting for det(I−DT^m) on resonant orbits.",
+      "action": "SEPARATE_ACTIVE_AND_CLOSED_LIFECYCLE",
+      "reason": "Keep B1/B2 distinct OPEN subrecords; 0A and 0B-R distinct closed records with result links at L452/L458; closed references not active frontier."
+    },
+    {
+      "line": 453,
+      "old_text": "DZT-ALG-P12-NORM ALG | v=−13+15√3/2 (|v|≈0.0096; conjugate v̄≈−25.99): N_{ℚ(√3)/ℚ}(v)=169−675/4=¼ (reduced norm, family member φ/2=2) | partial answer to DYAD OPEN \"near-cancellation of −13+15√3/2\" (cited by DYAD §2 OPEN 9 at finite DZT scope) | the Mahler reading: its RESULT voice retracted (DZT-RETRACT-MAHLER-RESULT), its family form DZT-HYP-MAHLER-NEARMISS falsified at p=40; the value survives | @DZT",
+      "action": "SEPARATE_SURVIVING_VALUE_AND_RETIREMENT",
+      "reason": "Single P12 ALG result, separate keyed withdrawn RESULT non-use record and reference to falsified family HYP at L456; no merged grade."
+    },
+    {
+      "line": 457,
+      "old_text": "DZT-ALG-CASCADE-ANOMALY-SET ALG·finite horizon p≤1000 (249 points, 4|p) | odd-prime anomalies exactly at p=8ℓ^a, ℓ^a≡1 mod 4: {40,72,104,136,200,232,296,328,392,424,488,584,648,712,776,808,872,904,968,1000} (20 points), |N_+| numerator exactly ℓ² (72→9/64, 200→25/2²⁰, 392→49/2⁴²); via N_full=Res(Φ_p,A_s)/[2^{φ(p)}Res(Φ_p,L+1)⁴Res(Φ_p,L²+L+1)], A_s=L^{s+2}+L^s−L²+1 | the p≤1000 case of DZT-THM-CASCADE-NORM-LAW | COR (of the imported note): \"p=40 isolated\" horizon-local; \"every odd prime power\" false (q≡3 mod 4: p=24,56,88,152,184,216 clean); the note's value N_+=2^{−φ(q)} wrong (on the set only its denominator exponent is right: |N_+(M_{8ℓ^a})|=ℓ²/2^{φ(ℓ^a)}; denominators in general: DZT-THM-CASCADE-NORM-LAW) | cert dzt_casev_norm_from_closed_form.py (DZT-ART-CF-AUDIT, CSV p8–1000), dzt_anomaly_rule_check.py (0/249 mismatches) | @DZT",
+      "action": "REPAIR_FINITE_AUDIT_DENOMINATOR_AND_CERT_ID",
+      "reason": "249 CSV rows includes p8 zero; 248 nonzero theorem cases p≥12. Preserve 0/249 source-reported audit, attach exact DZT-ART-ANOMALY-RULE; no rerun."
+    }
+  ],
+  "assertions": [
+    "exact frozen source/Atlas and cross-domain blobs",
+    "exact prior inventory, D2, B8b, B9.2, G0 correction and entry",
+    "prior B9 cumulative 34 and no DZT overlap",
+    "exact 24 owner-qualified prior identities",
+    "all prior declaration anchors and statement ranges",
+    "every primary and reference/context locus exists at frozen Atlas",
+    "ten unique existing definition/result head candidates in D2 slice",
+    "three absent ART IDs remain proposed evidence/history additions",
+    "D2 finding links including restored A-DZT-18",
+    "B8b prior lifecycle and history retained",
+    "typed partition 10+2+2+2+7+1",
+    "source-specific proof/negative/evidence boundaries",
+    "frontier pointer and closed records not promoted",
+    "entry insertion anchors"
+  ],
+  "limitations": [
+    "Draft coverage-map precursor; not edition-specific checker input or reviewed/applied semantic coverage.",
+    "All 24 prior DZT rows, not 24 scientific results; one historical artifact exclusion preserves registry pointer, two distinct scoped negative/non-use records retained.",
+    "Prior B7/B8b/D2 and restored A-DZT-18 retained; source-reported artifacts, variant identity and missing upstream engine not reauthenticated.",
+    "No native checker, evidence retrieval/hash/replay, new RID, source repin, owner adoption, independent review or applied change. Other owner and local/archival populations remain open; G3-B OPEN_PARTIAL, G8 NOT READY."
+  ]
+}

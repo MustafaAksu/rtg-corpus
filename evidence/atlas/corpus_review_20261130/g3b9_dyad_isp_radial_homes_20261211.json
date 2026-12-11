@@ -1,0 +1,824 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.4",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN07",
+  "claim": "00204",
+  "parent": "cf409db88a9e13632f44c6d3253d8aa2d8665811",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "tag": "atlas-v0.15",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+  },
+  "sources": {
+    "DYAD": {
+      "tag": "dyad-v6.4.24",
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "commit": "f0af6392ed560b55aedc640bc166f0b87f612f7c",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+      "bytes": 285321,
+      "lines_LF": 1638,
+      "manifest_sha256": "10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    },
+    "NUMGEN": {
+      "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa"
+    },
+    "RECOG": {
+      "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 4,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 419,
+    "cumulative_B9_dispositions": 423,
+    "remaining_prior_identity_rows": 302,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 4,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 18,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 46,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 1,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-ISP-MAPS",
+      "home": 267,
+      "layer": "D2.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_WRAPPED_POLAR_COORDINATES_WITH_DOMAIN",
+      "scope": "Primitive p=6,K=1 ISP coordinates based on wrapped eta; polar chart away from origin; coordinate/proof layer, not replacement dynamics.",
+      "repair": "Retain L267. For W=rho-eta_wrap/2+i sqrt(3)eta_wrap/2, Q=|W|² and Theta=arg W on Q>0. At Q=0 there is no mathematical angle; reconstruction at zero gives origin but not a unique angle. Inverse reconstructs the wrapped representative on its valid strip, not a unique lifted eta or a global bijection from unrestricted polar coordinates. U+iV=W exp(-i pi/6) gives U=sqrt(3)rho/2 and V=eta_wrap-rho/2. At Atlas L266 distinguish lifted W_L=rho+omega eta from wrapped W_wrap=rho+omega eta_wrap; their equality holds on the local representative chart only, not for arbitrary winding. Winding invisibility pertains to sin/cos, not all lifted quantities; unnumbered source L513 separate from the registered forward/reconstruction RID. RECOG L1155 records dyad-v6.4.23 for ISP/Qc, not automatic repin; L606 older v6.4.22 counterpart note retained as historical context. NUMGEN frame equivalence limited to matching representatives, angle shift and normalization.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-08",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; direct coordinate reasoning; M4 historical same-script replay source-reported; EV-NOT-RERUN.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 502,
+        "decl_text": "`[ALG]` [RID: DYAD-ALG-ISP-MAPS] `[v6.4.20; RID registered at adoption, 21 Oct 2026; covers the forward map and the reconstruction below; owner check M4]` **Forward map:**",
+        "statement_ranges": [
+          [
+            47,
+            61
+          ],
+          [
+            67,
+            67
+          ],
+          [
+            318,
+            327
+          ],
+          [
+            496,
+            513
+          ],
+          [
+            1468,
+            1468
+          ],
+          [
+            1538,
+            1538
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              47,
+              61
+            ],
+            "text": "`[DEF]` `DYAD-DEF-PRIMITIVE-MAP` `[v6.4.11]` `[scope: the Programme's reference map (Programme Overview v1.4 §5); the selection of the generator is open (`RTG-OPEN-GENERATOR-SELECTION`, OPEN-P0)]` **Dyad map.** The primitive continuous dyadic generator is the 2D non-symplectic map\n$$\\rho' = \\rho - \\sin\\eta, \\qquad \\eta' = \\eta + (e^\\rho - 1) - \\sin\\eta.$$\n*Custody (OFN v0.9 CUST-O09-01 / REQ-O09-04):* Dyadic is the source lineage and owns this definition. Genesis uses `GEN-DEF-PRIMITIVE-MAP` for the same formula; that RID is **not** retired by this document. `[v6.4.13]` Genesis v2.8.6 (G-B02, retained in v2.8.7 §1) records it as an import/alias of DYAD-DEF-PRIMITIVE-MAP (notice N1 answered); both identifiers resolve to the identical formula and neither owner's theorem RIDs change.\n\n`[ALG]` Fixed points: $P_1=(0,0)$ elliptic order-6; $P_2=(0,\\pi)$ hyperbolic saddle.\n\n`[ALG]` `[v6.4.20]` **Fixed-point scope.**\n\n| Chart | Fixed points of $T$ | Note |\n|---|---|---|\n| Lifted chart $(\\rho,\\eta)\\in\\mathbb R^2$ | $\\{(0,m\\pi):m\\in\\mathbb Z\\}$ | lifts of $P_1$ ($m$ even) and $P_2$ ($m$ odd) |\n| Wrapped cylinder ($\\eta$ mod $2\\pi$), zero winding | $P_1=(0,0)$, $P_2=(0,\\pi)$ | the fixed points used in §6 |\n| Wrapped cylinder, winding $k\\ge1$ | $(\\log(1+2\\pi k),0)$ and $(\\log(1+2\\pi k),\\pi)$ | on the lift $T$ adds $2\\pi k$ to $\\eta$, so these are not fixed in the lifted chart |\n\nLocal results concern germs at $P_1$ under the §6.15 domain convention unless stated otherwise. The winding inventory agrees with RECOG §6.3 (v0.3.22). Owner check: `dyad_p2_math_checks.py` M9."
+          },
+          {
+            "range": [
+              67,
+              67
+            ],
+            "text": "`[ALG]` **Primary observable.** $Q_{\\rm true} = \\rho^2 - \\rho\\eta_{\\rm wrap} + \\eta_{\\rm wrap}^2 = |W_{\\rm DSN}|^2$ where $W_{\\rm DSN} = u + iv$, $u = \\rho - \\eta_{\\rm wrap}/2$, $v = (\\sqrt{3}/2)\\eta_{\\rm wrap}$. This is the $p=6$, $K=1$ Birkhoff frame. $Q_{\\rm euclid} = \\rho^2 + \\eta_{\\rm wrap}^2$ is comparison-only."
+          },
+          {
+            "range": [
+              318,
+              327
+            ],
+            "text": "**[SG-1]** $Q_{\\rm true}$ is the sole primary radial observable. $Q_{\\rm euclid}$ is comparison-only and must never appear in certification claims.  \nViolation: Using $Q_{\\rm euclid}$ as a primary observable.\n\n**[SG-2]** All canonical asymptotic dyad claims use six-step sampled data: $n=6,12,\\ldots$, block index $m=n/6$.  \nViolation: Mixing step-level and block-level claims without explicit conversion.\n\n**[SG-3]** $W_{\\rm DSN}=u+iv$ is the $p=6$ primitive master analytic coordinate, derived from $(\\rho,\\eta)$. It does not replace the primitive ontology. For general $p$-resonance work use $Z_{\\rm eng}/W_{\\rm new}$ (§6.11).  \nViolation: Treating $W_{\\rm DSN}$ as a generic $p$-resonance coordinate.\n\n**[SG-4]** The exact six-step finite iterate of the primitive map is the canonical nonlinear object. Continuous Birkhoff vector fields are permitted as structural surrogates or cross-checks, not as primary extraction vehicles for new certification claims.  "
+          },
+          {
+            "range": [
+              496,
+              513
+            ],
+            "text": "### §6.4 ISP Coordinate System — entry grades: ALG, DEF {#sec-6-4-isp}\n\n> **[Local guard SG-4 applies]**\n\n`[ALG]` `[scope: structure]` ISP is a coordinate/proof layer overlying the primitive DSN structure, not a replacement. Primitive map, $Q_{\\rm true}$, six-step block formulation, and certificate program remain the reference mathematical model. In case of conflict, the primitive record wins.\n\n`[ALG]` [RID: DYAD-ALG-ISP-MAPS] `[v6.4.20; RID registered at adoption, 21 Oct 2026; covers the forward map and the reconstruction below; owner check M4]` **Forward map:**\n$$Q=\\rho^2-\\rho\\eta_{\\rm wrap}+\\eta_{\\rm wrap}^2,\\quad \\Theta=\\text{atan2}(\\sqrt3\\eta_{\\rm wrap},2\\rho-\\eta_{\\rm wrap})\\in(-\\pi,\\pi].$$\n\n`[ALG]` **Reconstruction:**\n$$\\eta_{\\rm wrap}=\\tfrac{2}{\\sqrt3}\\sqrt{Q}\\sin\\Theta,\\quad\\rho=\\tfrac{2}{\\sqrt3}\\sqrt{Q}\\cos(\\Theta-\\tfrac{\\pi}{6}).$$\nThe $\\pi/6$ offset is the exact geometric imprint of the Birkhoff shear.\n\n`[ALG]` **Anti-correlation frame:** $U=\\frac{\\sqrt3}{2}\\rho$, $V=\\eta_{\\rm wrap}-\\frac{\\rho}{2}$, $U+iV=We^{-i\\pi/6}$.\n\n`[DEF]` The symbol $\\ell$ denotes the winding index throughout this document, to avoid collision with normal-form coefficients such as $\\nu_5$.\n\n`[ALG]` **Winding-index invisibility.** Winding index $\\ell\\in\\mathbb{Z}$ is invisible to all quantities entering through $\\sin\\eta$ or $\\cos\\eta$."
+          },
+          {
+            "range": [
+              1468,
+              1468
+            ],
+            "text": "| `DYAD-ALG-ISP-MAPS` | ALG — new in v6.4.20 | as stated at the entry | §6.4 | P2 M4 | `dyad_p2_math_checks.py` | SymPy exact | forward map and reconstruction |"
+          },
+          {
+            "range": [
+              1538,
+              1538
+            ],
+            "text": "| `DYAD-ALG-ISP-MAPS` | P2, 21 Oct 2026 | r1 review, 21 Oct 2026: `dyad_p2_math_checks.py` M4 rerun from the r1 package (same script) | — | no (same-script replay, not a second method) | new RID (v6.4.20) |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L1",
+        "line": 267,
+        "id": "DYAD-ALG-ISP-MAPS",
+        "old_text": "DYAD-ALG-ISP-MAPS ALG | ISP forward map Q=ρ²−ρη_w+η_w², Θ=atan2(√3η_w, 2ρ−η_w)∈(−π,π]=arg W; reconstruction η_w=(2/√3)√Q sinΘ, ρ=(2/√3)√Q cos(Θ−π/6) (π/6 = Birkhoff-shear imprint); U+iV=We^{−iπ/6}, U=√3ρ/2, V=η_w−ρ/2; winding index ℓ invisible to sin/cos | @DYAD§6.4",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          267,
+          "D2.L1",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          606,
+          "D3.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 606,
+          "layer": "D3.L1",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "imports (edges only): T, DT, det DT=1+(e^ρ−1)cosη, P₁, P₂ <DYAD-DEF-PRIMITIVE-MAP; C₀ <DYAD-DEF-CRITICAL-CURVE; Q_c=(arcsin ln2)² <DYAD-ALG-QC-CRITICAL-AMPLITUDE; ISP <DYAD-ALG-ISP-MAPS (DYAD v6.4.22 §7 import counterparts; statement-level audit, not certificate replay) · A=DT(P₁), B, Q=rᵀBr=ρ²−ρη+η², J_Q, I_ab, ω_ab, 𝒪₀=0 <GEN-DEF-PRIMITIVE-METRIC, GEN-THM-PRIMITIVE-METRIC-INVARIANCE · W=ρ+ωη, ω=½(−1+i√3) ≡ DYAD/GEN 𝓛 · U={0<Q₀≤1/625}, U_T=⋃_{j<6}T^j(U) <DYAD-THM-PRIM-CTR · h, h₂, six-step jet J, F̂=h⁻¹F_Wh, q=|z|², Q_prim=|h(z)|² (q≠Q_prim) <DYAD-ALG-NF6 · μ≡μ₆=c₂₁=−½−i2√3/3, τ=2√3/3, λ_DSI=e^{π√3}, R*=e^{π/τ} <DYAD-THM-C21 · a₃₂=c₃₂^NF=−97/432+197i√3/324, a₀₅=c₀₅^NF=−49/8640−307i√3/25920=6λ̄ν₅^(1,6) <DYAD-ALG-NF6 · Δ₀,Δ₁,Δ₂,D_Θ,Ψ_W,Θ_W,M_W,𝒫₂,P_W2 <DYAD-ALG-OPEN3-PHASE-OFFSET · K_p family, Z-frame <DYAD p-resonance family · NG objects (RECOG pins NUMGEN v1.20.8; governing counterpart v1.21, whose GAP-LOCK/INF-2 RIDs RECOG may cite at its next edition; valid v1.15 producer pins retained where stated; GAP-LOCK v2): B-event predicate η_wrap(x)<0≤η_wrap(Tx), ρ>0 both sides, n_j index of Tx; o_j=φ̂_{n_j}−2π⌊φ̂_{n_j}/2π⌋; Δ_j=2π−Λ₆(x_j); G_n=(π/3)n−(φ̂_n−φ̂₀); n_j=n₀+6j+s_j; slips M_k,r_k with n_{j_k}=6M_k+r_k; lift φ̂_n=θ_n+2πc_n (c_n=B-event count) <NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT, NUMGEN GAP-LOCK"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            1155,
+            1155
+          ],
+          "text": "- [RID: DYAD-ALG-QC-CRITICAL-AMPLITUDE ($Q_c$), DYAD-ALG-ISP-MAPS (ISP maps, $\\Theta$); winding-index invisibility has no Dyadic RID] :: $Q_c=(\\arcsin\\ln2)^2$, winding-index invisibility, ISP $\\Theta$ :: Dyadic §6.4 (v6.4.23; RIDs registered v6.4.20; quoted content present) :: SG-R8, distinction anchoring, $\\arg W=\\Theta$ :: crossing-step local",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-QC-CRITICAL-AMPLITUDE",
+      "home": 268,
+      "layer": "D2.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_QC_SUFFICIENT_BOUND_WITH_SG8",
+      "scope": "Sufficient local crossing-step protection for Q<Qc at canonical pre-crossing, not global no-rank-loss or exact minimal critical amplitude.",
+      "repair": "Retain L268 with explicit SG-8 predicate rho<0, sin eta<0, rho-sin eta>=0; Q uses wrapped eta. If landing were on C0 then rho'=rho-sin eta>=ln 2. Set t=-rho>0 and y=-eta_wrap in (0,pi), so sin y>=ln 2+t. With y0=arcsin(ln 2), y>=y0 and sin y-sin y0<=y-y0 by the Lipschitz bound, hence y-t>=y0. Q=t²-ty+y²=(y-t)²+ty>=y0²=Qc, consistent with the owner's exclusion for Q<Qc. Elementary scope reasoning, not a new certified theorem or a sharpness/attainment result. No converse, guarantee for all future steps, or replacement of approximate Q_min(C0)≈2.9159. Do not treat Qc or the ISP safe-funnel sector alone as a crossing predicate or certificate. RECOG L861 records same semantics and older v6.4.10 pre-RID pin; L1155 cites v6.4.23, keep both distinct. Diagnostic twin has separate bound and map; no transfer. Source M3 evidence table states value to 4 d.p.; fresh scalar float evaluation 0.5865203941188646 agrees to four decimals, not an interval certificate or M3 replay.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-07",
+        "A-DYAD-20"
+      ],
+      "evidence": "EV-SRC-READ; elementary scope reasoning plus scalar float evaluation only; M3 historical same-script replay source-reported; EV-NOT-RERUN.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 515,
+        "decl_text": "`[ALG]` [RID: DYAD-ALG-QC-CRITICAL-AMPLITUDE] `[v6.4.20; RID registered at adoption, 21 Oct 2026; owner check M3]` **Critical ISP amplitude:** $Q_c := (\\arcsin(\\ln 2))^2 \\approx 0.5865$. If $Q < Q_c$ at pre-crossing, critical curve is unreachable at the crossing step.",
+        "statement_ranges": [
+          [
+            339,
+            340
+          ],
+          [
+            446,
+            453
+          ],
+          [
+            515,
+            515
+          ],
+          [
+            606,
+            606
+          ],
+          [
+            1484,
+            1484
+          ],
+          [
+            1554,
+            1554
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              339,
+              340
+            ],
+            "text": "**[SG-8]** ISP pre-crossing tables built from sector membership alone are diagnostic overlays. Canonical pre-crossing requires: $\\rho<0$, $\\sin\\eta<0$, $\\rho-\\sin\\eta\\ge0$.  \nViolation: Treating sector-based ISP tables as theorem-grade pre-crossing certification."
+          },
+          {
+            "range": [
+              446,
+              453
+            ],
+            "text": "`[ALG]` **Jacobian:**\n$$J(\\rho,\\eta)=\\begin{pmatrix}1&-\\cos\\eta\\\\e^\\rho&1-\\cos\\eta\\end{pmatrix},\\qquad\\det J=1+(e^\\rho-1)\\cos\\eta.$$\n\n`[ALG]` [RID: DYAD-ALG-NOT-AREA-PRESERVING] Map is not globally area-preserving. The equality $\\det J=1$ holds when $(e^\\rho-1)\\cos\\eta=0$, i.e. on $\\rho=0$ or $\\cos\\eta=0$, not globally.\n\n`[DEF]` `[v6.4.20 entry; RID registered at adoption, 21 Oct 2026]` [RID: DYAD-DEF-CRITICAL-CURVE] **Critical curve (rank-one locus).** $C_0:=\\{\\det DT=0\\}=\\{1+(e^\\rho-1)\\cos\\eta=0\\}$. Because $|\\cos\\eta|\\le1$, this is the set described in the next entry ($\\rho\\ge\\ln2$). On $C_0$ the kernel of $DT$ is spanned by $k=(\\cos\\eta,1)$, since $DT\\,k=(0,\\det DT)$ identically; RECOG-ALG-P2-C0-WHITNEY-FOLD uses this direction. Owner check M2.\n\n`[ALG]` **Critical curve:** $C_0=\\{\\rho\\ge\\ln2,\\;\\cos\\eta=-1/(e^\\rho-1)\\}$. Map not globally invertible beyond $C_0$. $Q_{\\min}(C_0)\\approx2.9159$."
+          },
+          {
+            "range": [
+              515,
+              515
+            ],
+            "text": "`[ALG]` [RID: DYAD-ALG-QC-CRITICAL-AMPLITUDE] `[v6.4.20; RID registered at adoption, 21 Oct 2026; owner check M3]` **Critical ISP amplitude:** $Q_c := (\\arcsin(\\ln 2))^2 \\approx 0.5865$. If $Q < Q_c$ at pre-crossing, critical curve is unreachable at the crossing step."
+          },
+          {
+            "range": [
+              606,
+              606
+            ],
+            "text": "`[ALG]` `[scope: structure]` **ISP-safe funnel:** $\\mathcal{S}_{\\rm ISP}:=\\{(Q,\\Theta):Q<Q_c,\\Theta\\in[-2\\pi/3,-\\pi/3]\\}$."
+          },
+          {
+            "range": [
+              1484,
+              1484
+            ],
+            "text": "| `DYAD-ALG-QC-CRITICAL-AMPLITUDE` | ALG — new in v6.4.20 | as stated at the entry | §6.4 | P2 M3 | `dyad_p2_math_checks.py` | SymPy | value to 4 d.p. |"
+          },
+          {
+            "range": [
+              1554,
+              1554
+            ],
+            "text": "| `DYAD-ALG-QC-CRITICAL-AMPLITUDE` | P2, 21 Oct 2026 | r1 review, 21 Oct 2026: `dyad_p2_math_checks.py` M3 rerun from the r1 package (same script) | — | no (same-script replay, not a second method) | new RID (v6.4.20) |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L1",
+        "line": 268,
+        "id": "DYAD-ALG-QC-CRITICAL-AMPLITUDE",
+        "old_text": "DYAD-ALG-QC-CRITICAL-AMPLITUDE ALG | Q_c=(arcsin ln2)²≈0.5865: Q<Q_c at pre-crossing ⇒ C₀ unreachable at the crossing step | @DYAD§6.4",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          268,
+          "D2.L1",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          606,
+          "D3.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 606,
+          "layer": "D3.L1",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "imports (edges only): T, DT, det DT=1+(e^ρ−1)cosη, P₁, P₂ <DYAD-DEF-PRIMITIVE-MAP; C₀ <DYAD-DEF-CRITICAL-CURVE; Q_c=(arcsin ln2)² <DYAD-ALG-QC-CRITICAL-AMPLITUDE; ISP <DYAD-ALG-ISP-MAPS (DYAD v6.4.22 §7 import counterparts; statement-level audit, not certificate replay) · A=DT(P₁), B, Q=rᵀBr=ρ²−ρη+η², J_Q, I_ab, ω_ab, 𝒪₀=0 <GEN-DEF-PRIMITIVE-METRIC, GEN-THM-PRIMITIVE-METRIC-INVARIANCE · W=ρ+ωη, ω=½(−1+i√3) ≡ DYAD/GEN 𝓛 · U={0<Q₀≤1/625}, U_T=⋃_{j<6}T^j(U) <DYAD-THM-PRIM-CTR · h, h₂, six-step jet J, F̂=h⁻¹F_Wh, q=|z|², Q_prim=|h(z)|² (q≠Q_prim) <DYAD-ALG-NF6 · μ≡μ₆=c₂₁=−½−i2√3/3, τ=2√3/3, λ_DSI=e^{π√3}, R*=e^{π/τ} <DYAD-THM-C21 · a₃₂=c₃₂^NF=−97/432+197i√3/324, a₀₅=c₀₅^NF=−49/8640−307i√3/25920=6λ̄ν₅^(1,6) <DYAD-ALG-NF6 · Δ₀,Δ₁,Δ₂,D_Θ,Ψ_W,Θ_W,M_W,𝒫₂,P_W2 <DYAD-ALG-OPEN3-PHASE-OFFSET · K_p family, Z-frame <DYAD p-resonance family · NG objects (RECOG pins NUMGEN v1.20.8; governing counterpart v1.21, whose GAP-LOCK/INF-2 RIDs RECOG may cite at its next edition; valid v1.15 producer pins retained where stated; GAP-LOCK v2): B-event predicate η_wrap(x)<0≤η_wrap(Tx), ρ>0 both sides, n_j index of Tx; o_j=φ̂_{n_j}−2π⌊φ̂_{n_j}/2π⌋; Δ_j=2π−Λ₆(x_j); G_n=(π/3)n−(φ̂_n−φ̂₀); n_j=n₀+6j+s_j; slips M_k,r_k with n_{j_k}=6M_k+r_k; lift φ̂_n=θ_n+2πc_n (c_n=B-event count) <NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT, NUMGEN GAP-LOCK"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            861,
+            861
+          ],
+          "text": "> **[Local guard SG-R4]** Diagnostic twin $T_s$ only. **Semantics imported from the owner:** $Q_c=(\\arcsin\\ln2)^2$ is the ISP *pre-crossing sufficient bound* — \"if $Q<Q_c$ at pre-crossing, the critical curve is unreachable at the crossing step\" (DYAD-ALG-QC-CRITICAL-AMPLITUDE, Dyadic v6.4.23 §6.4; pinned at v6.4.10 §4 before the RID existed; canonical pre-crossing predicate $\\rho<0$, $\\sin\\eta<0$, $\\rho-\\sin\\eta\\ge0$). It is local crossing-step protection, not a global no-rank-loss statement. The twin analogue is posed with exactly these semantics.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            1155,
+            1155
+          ],
+          "text": "- [RID: DYAD-ALG-QC-CRITICAL-AMPLITUDE ($Q_c$), DYAD-ALG-ISP-MAPS (ISP maps, $\\Theta$); winding-index invisibility has no Dyadic RID] :: $Q_c=(\\arcsin\\ln2)^2$, winding-index invisibility, ISP $\\Theta$ :: Dyadic §6.4 (v6.4.23; RIDs registered v6.4.20; quoted content present) :: SG-R8, distinction anchoring, $\\arg W=\\Theta$ :: crossing-step local",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-RAW-ANGULAR-MEAN",
+      "home": 345,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_RAW_ANGULAR_MEAN_NOT_POINTWISE_LAW",
+      "scope": "Raw W fixed-radius uniform-angle averaging operator, local analytic expansion; not orbit recurrence or fitted backbone.",
+      "repair": "Retain L345 with Q>0 small in primitive raw local W chart, all angles at one radius and uniform angular measure. Q-Q²+47/54 Q³+O(Q⁴) is the averaged image amplitude. Odd homogeneous total degrees vanish under theta->theta+pi; degree six angular constant mode is W³ Wbar³. From owner coefficients |mu|²=19/12 and Re c32_raw=-77/216, 19/12-77/108=47/54. Keep this identity distinct from pointwise expansion (degree-five radial term), 37/40 ray, 245/216 chart mean coefficient, 19/12 cubic-vector truncation and fitted 7/54 logarithmic correction. No assumption of uniform distribution along a trajectory, exchange of ensemble average and iteration, autonomous backbone theorem, fitted offset validation or transfer through h. RECOG R11 chart scope closed, exact orbit/fitted identification OPEN. NUMGEN SG-NG-18 uses distinct objects with only leading -Q² shared under its scope; no new use edge or repin. Historical M8 exact rational-jet check source-reported, not replayed.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-08",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; exact coefficient arithmetic; M8 historical same-script replay source-reported; EV-NOT-RERUN.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 523,
+        "decl_text": "`[ALG]` `[scope: fixed-radius uniform-angle mean in the raw $W$-frame]` [RID: DYAD-ALG-RAW-ANGULAR-MEAN] `[v6.4.20; RID registered at adoption, 21 Oct 2026; owner check M8]` **Raw angular-mean recurrence coefficient.** Define",
+        "statement_ranges": [
+          [
+            73,
+            75
+          ],
+          [
+            369,
+            369
+          ],
+          [
+            519,
+            531
+          ],
+          [
+            537,
+            541
+          ],
+          [
+            626,
+            627
+          ],
+          [
+            1485,
+            1485
+          ],
+          [
+            1555,
+            1555
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              73,
+              75
+            ],
+            "text": "`[ALG]` `[scope: fixed-radius uniform-angle mean in the raw $W$-frame]` **Backbone coefficient $47/54$.** $\\mathcal A_{\\rm raw}(Q):=\\tfrac1{2\\pi}\\int_0^{2\\pi}|F_W(\\sqrt Q\\,e^{i\\theta})|^2d\\theta=Q-Q^2+\\tfrac{47}{54}Q^3+O(Q^4)$ (§6.5). `[COR]` `[v6.4.10]` The former unqualified scalar backbone map did not identify its averaging/projection operator; the long-orbit backbone law $Q_m\\sim1/(m+\\kappa_{\\rm bb})$ (`[v6.4.20]` $\\kappa\\to\\kappa_{\\rm bb}$; certified leading decay: §6.5) is retained as a historical fitted surrogate under its own definition, and its identification with $\\mathcal A_{\\rm raw}$ or with any final-chart quantity remains `[OPEN]` as a fitted-backbone identification problem. RECOG R11 is CLOSED at its final-chart ledger scope; the SG-19 non-transfer guard remains.\n\n`[ALG]` **One-block burst** (on the positive real primitive ray $(\\rho,\\eta)=(t,0)$, $Q_0=t^2$): $Q_6 = Q_0 - Q_0^2 - \\frac{5}{24}Q_0^{5/2} + \\frac{37}{40}Q_0^3 + O(Q_0^{7/2})$. `[COR]` `[v6.4.10]` The half-power term $-\\frac5{24}Q_0^{5/2}$ is nonzero on this ray (it is $P_5$ restricted to the ray, §6.14). Coefficient $37/40$ is distinct from the raw fixed-radius angular-mean coefficient $47/54$; a different symmetrized observable, if intended, needs its own definition (the fixed-radius mean $\\mathcal A_{\\rm raw}$ is already defined in §6.5)."
+          },
+          {
+            "range": [
+              369,
+              369
+            ],
+            "text": "**[SG-19]** Normalization-object guard (v6.4.10). Three distinct operations have historically all been called \"normalization\": (i) the **archival coordinate change** $\\Phi_{\\rm archive}=\\mathrm{id}+h_4+h_{5,\\rm nr}$ (`normalize_p6_liegauge_exact.py`; preserves every raw coefficient through degree 5, $F_4\\ne0$ survives); (ii) the **log-channel projection** $G_{\\rm proj}=\\exp(\\mathscr P_{\\rm keep}\\log F_W)$, $\\mathscr P_{\\rm keep}$ the channel projector onto the retained channels (`normalize_pstep_lie.py`; a defined reduced model, not a solved conjugacy); (iii) the **polynomial conjugacy** $\\mathcal J_{\\le6}(f\\circ h-h\\circ n)=0$ with additive $h$ and the resonant monomial coefficients of each $h_n$ zero (§6.14). A \"normalized coefficient\" claim must name which operation it refers to. $G_{\\rm proj}$ is never called the normalized return. Coefficients are not transferred between operations: the standing example is the obstruction $c^{({\\rm raw},6)}_{05}-a_{05}=\\tfrac{-13+3i\\sqrt3}{576}\\ne0$ (DYAD-ALG-NF6-OBS). Finite jets ($n$, $J$) are stated as finite-order identities, never as all-orders polynomial identities; the actual maps $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact only on their proved domains.  "
+          },
+          {
+            "range": [
+              519,
+              531
+            ],
+            "text": "`[THM]` `[v6.4.20]` `[import: RECOG v0.3.22 §6.13b | RECOG-THM-A1A-RECIPROCAL-AMPLITUDE]` `[scope: $x_0\\in U=\\{0<Q\\le\\tfrac1{625}\\}$; primitive $Q_m=Q(T^{6m}x_0)$]` **Leading decay.** $\\lvert Q_{m+1}^{-1}-Q_m^{-1}-1\\rvert<\\tfrac{15}2\\sqrt{Q_m}$ (RECOG proves it from DYAD-THM-PRIM-CTR alone), hence $Q_m^{-1}=Q_0^{-1}+m+O(\\sqrt m)$, $Q_m=\\dfrac1{m+Q_0^{-1}}+O(m^{-3/2})$ and $mQ_m\\to1$; in primitive steps $n=6m$, $nQ\\to6$.\n\n`[DEF]` `[v6.4.20: replaces the v6.4.19 [ALG] \"backbone law\"]` **Historical backbone ansatz.** $Q_m\\approx1/(m+\\kappa_{\\rm bb})$, $Q_n\\approx6/(n+C_{\\rm bb})$, $C_{\\rm bb}=6\\kappa_{\\rm bb}$, with $\\kappa_{\\rm bb}$, $C_{\\rm bb}$ fit parameters (SG-7). By the leading-decay statement an offset $\\kappa_{\\rm bb}$ is subleading and start-dependent, not a canonical constant. $47/54$, $37/40$ and $245/216$ remain distinct objects.\n\n`[ALG]` `[scope: fixed-radius uniform-angle mean in the raw $W$-frame]` [RID: DYAD-ALG-RAW-ANGULAR-MEAN] `[v6.4.20; RID registered at adoption, 21 Oct 2026; owner check M8]` **Raw angular-mean recurrence coefficient.** Define\n$$\\mathcal A_{\\rm raw}(Q):=\\frac1{2\\pi}\\int_0^{2\\pi}\\bigl|F_W(\\sqrt Q\\,e^{i\\theta})\\bigr|^2d\\theta .$$\nThe exact radial jet gives\n$$\\mathcal A_{\\rm raw}(Q)=Q-Q^2+\\tfrac{47}{54}Q^3+O(Q^4),\\qquad \\tfrac{47}{54}=\\tfrac{19}{12}+2\\Re c^{({\\rm raw},6)}_{32}=[W^3\\bar W^3]\\,\\Delta Q_6 ,$$\nsince odd total degrees average to zero and the degree-six $(3,3)$ coefficient is $47/54$. This is an averaging operator, not a pointwise recurrence for $Q$ along arbitrary primitive orbits (the pointwise update carries the nonzero $Q^{5/2}$ term below), and not by itself a long-orbit backbone theorem.\n\n`[COR]` `[v6.4.10]` The former unqualified wording $Q_{m+1}=Q_m-Q_m^2+\\tfrac{47}{54}Q_m^3+O(Q_m^4)$ did not identify its averaging or projection operator; it is superseded by the scoped statement above. Its historical occurrence and evidence are preserved (Appendix A of v6.4.20, tag `dyad-v6.4.20`). The $37/40$ positive-ray coefficient and the $47/54$ raw angular-mean coefficient are different scoped coefficients.\n\n`[OPEN]` Any autonomous backbone recursion, the fitted logarithmic correction below, or a final-chart transfer requires its explicit observable/projection definition and proof or stated numerical scope. This ledger does not transfer those claims through $h$. RECOG R11 is CLOSED at its final-chart ledger scope; that closure does not identify the historical fitted backbone with the exact dynamics or transfer it through $h$."
+          },
+          {
+            "range": [
+              537,
+              541
+            ],
+            "text": "`[DEF]` $37/40$ (one-block burst, positive real ray) and $47/54$ (raw fixed-radius angular mean) are distinct objects; they must not be conflated.\n\n`[DEF]` **Historical fitting ansatz — DSI logarithmic transport (retained, not identified with the exact primitive orbit law).** The recorded fitting form is\n$$\\kappa_{\\rm fit}(M)\\approx\\tfrac{1}{Q_6}-1+\\tfrac{7}{54}\\ln(MQ_6)+O(1/M).$$\n`[COR]` `[v6.4.10]` This records the earlier fit expression; it does not certify the displayed error or the logarithmic coefficient for the exact primitive dynamics of $T$. Its fitting protocol/surrogate, observation window, and the identification of its amplitude must accompany any use; the primitive/final-chart interpretation remains `[OPEN]` under the §6.5 and SG-19 non-transfer qualifications. `[v6.4.20]` The certified leading decay is the statement at the top of this section; the offset form $1/(m+\\kappa_{\\rm bb})$ is the historical ansatz. No new fit validation is claimed."
+          },
+          {
+            "range": [
+              626,
+              627
+            ],
+            "text": "`[ALG]` `[conv: Lie strict-kernel gauge]` Canonical 6-step jet coefficients in $\\mathbb{Q}(i\\sqrt3)$ (`[v6.4.20]` field label corrected; values unchanged):\n$$c_{21}^{({\\rm raw},6\\text{-step})}=-\\tfrac12-i\\tfrac{2\\sqrt3}{3},\\quad c_{32}^{({\\rm raw},6\\text{-step})}=-\\tfrac{77}{216}+i\\tfrac{97\\sqrt3}{648},\\quad c_{05}^{({\\rm raw},6\\text{-step})}=-\\tfrac{61}{2160}-i\\tfrac{43\\sqrt3}{6480}.$$"
+          },
+          {
+            "range": [
+              1485,
+              1485
+            ],
+            "text": "| `DYAD-ALG-RAW-ANGULAR-MEAN` | ALG — new in v6.4.20 | scope: fixed-radius uniform-angle mean in the raw $W$-frame | §6.5 | P2 M8 | `dyad_p2_math_checks.py` | exact rational jets | raw fixed-radius mean |"
+          },
+          {
+            "range": [
+              1555,
+              1555
+            ],
+            "text": "| `DYAD-ALG-RAW-ANGULAR-MEAN` | P2, 21 Oct 2026 | r1 review, 21 Oct 2026: `dyad_p2_math_checks.py` M8 rerun from the r1 package (same script) | — | no (same-script replay, not a second method) | new RID (v6.4.20); long-orbit identification OPEN |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 345,
+        "id": "DYAD-ALG-RAW-ANGULAR-MEAN",
+        "old_text": "DYAD-ALG-RAW-ANGULAR-MEAN ALG | sc: fixed-radius uniform-angle mean in raw W | 𝒜_raw(Q)=(1/2π)∫|F_W(√Qe^{iθ})|²dθ=Q−Q²+47/54·Q³+O(Q⁴); 47/54=19/12+2Re c₃₂^(raw,6)=[W³W̄³]ΔQ₆ | ¬ pointwise recurrence (pointwise update carries the Q^{5/2} term); ¬ long-orbit backbone theorem; ¬ = 37/40, ≠ 245/216 | cert dyad_p2_math_checks.py M8 | @DYAD§1,§6.5",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          345,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            249,
+            249
+          ],
+          "text": "**[SG-NG-18] Typed-object non-conflation for radial coefficients.** `[COR v1.20]` Primitive ray burst (`37/40`, carrying the `-(5/24)Q^(5/2)` half-power term) ≠ raw fixed-radius angular mean (`47/54`) ≠ normalized-chart observable ≠ long-orbit backbone. Only the leading `-Q^2` transfers without an explicit representation/observable bridge. Source: Dyadic v6.4.10 `[DEF]` (distinct objects) and `[COR v6.4.10]` (half-power term; averaging operator). The former \"provenance unresolved upstream\" wording is withdrawn.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            1153,
+            1153
+          ],
+          "text": "`[GUARD]` **Coefficient conflation.** `[COR v1.20]` Upstream provenance is now resolved (Dyadic v6.4.10 §6.5, §6.14, `[DEF]`: distinct objects, must not be conflated). Four typed objects share only the leading `-Q^2`: the primitive-frame law `-Q^2 + O(Q^(5/2))`; the positive-ray one-block burst `Q_6 = Q_0 - Q_0^2 - (5/24)Q_0^(5/2) + (37/40)Q_0^3 + O(Q_0^(7/2))`; the raw fixed-radius uniform-angle mean `A_raw(Q) = Q - Q^2 + (47/54)Q^3 + O(Q^4)` (an averaging operator, not a pointwise recurrence); and any normalized-chart observable or long-orbit backbone. Transfer between them requires an explicit representation/observable bridge.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-ONE-BLOCK-BURST",
+      "home": 346,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_POSITIVE_RAY_BURST_HALF_POWER",
+      "scope": "Exact local asymptotic one-block amplitude expansion on positive real primitive ray (t,0), t>0, Q0=t².",
+      "repair": "Retain L346. Q(T^6(t,0))=t²-t⁴-(5/24)t⁵+(37/40)t⁶+O(t⁷). Substitution into P5 at eta=0, rho=t gives -(5/24)t⁵, hence Q0^(5/2) term with stated negative sign on the positive ray only. Q0³ coefficient 37/40 distinct from raw angle mean 47/54; remainder O(Q0^(7/2)) on named ray, not all phase angles, negative ray, arbitrary blocks or exact scalar recurrence. Do not conflate radial one-block output with phase extraction, global asymptotics, normalized chart, or fitted-log coefficient. Preserve separate P5-RADIAL identity and owner M7 same-script replay (not independent proof); no replay in this batch. NUMGEN SG-NG-18 reference is typed non-conflation not transfer.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-08",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; ray substitution reasoning; M7 historical same-script replay source-reported; EV-NOT-RERUN.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 533,
+        "decl_text": "`[ALG]` [RID: DYAD-ALG-ONE-BLOCK-BURST] `[v6.4.20; RID registered at adoption, 21 Oct 2026; owner check M7]` **One-block burst on the positive real primitive ray** $(\\rho,\\eta)=(t,0)$, $t>0$, $Q_0=t^2$:",
+        "statement_ranges": [
+          [
+            75,
+            75
+          ],
+          [
+            342,
+            342
+          ],
+          [
+            521,
+            541
+          ],
+          [
+            787,
+            787
+          ],
+          [
+            1475,
+            1475
+          ],
+          [
+            1545,
+            1545
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              75,
+              75
+            ],
+            "text": "`[ALG]` **One-block burst** (on the positive real primitive ray $(\\rho,\\eta)=(t,0)$, $Q_0=t^2$): $Q_6 = Q_0 - Q_0^2 - \\frac{5}{24}Q_0^{5/2} + \\frac{37}{40}Q_0^3 + O(Q_0^{7/2})$. `[COR]` `[v6.4.10]` The half-power term $-\\frac5{24}Q_0^{5/2}$ is nonzero on this ray (it is $P_5$ restricted to the ray, §6.14). Coefficient $37/40$ is distinct from the raw fixed-radius angular-mean coefficient $47/54$; a different symmetrized observable, if intended, needs its own definition (the fixed-radius mean $\\mathcal A_{\\rm raw}$ is already defined in §6.5)."
+          },
+          {
+            "range": [
+              342,
+              342
+            ],
+            "text": "**[SG-9]** Single-block ISP tests isolate $c_{21}$ but do not isolate $c_\\theta$ without spiral subtraction. The per-block phase residual carries an $O(\\sqrt{Q})$ spiral contribution dominating the $O(Q)$ quintic phase signal.  "
+          },
+          {
+            "range": [
+              521,
+              541
+            ],
+            "text": "`[DEF]` `[v6.4.20: replaces the v6.4.19 [ALG] \"backbone law\"]` **Historical backbone ansatz.** $Q_m\\approx1/(m+\\kappa_{\\rm bb})$, $Q_n\\approx6/(n+C_{\\rm bb})$, $C_{\\rm bb}=6\\kappa_{\\rm bb}$, with $\\kappa_{\\rm bb}$, $C_{\\rm bb}$ fit parameters (SG-7). By the leading-decay statement an offset $\\kappa_{\\rm bb}$ is subleading and start-dependent, not a canonical constant. $47/54$, $37/40$ and $245/216$ remain distinct objects.\n\n`[ALG]` `[scope: fixed-radius uniform-angle mean in the raw $W$-frame]` [RID: DYAD-ALG-RAW-ANGULAR-MEAN] `[v6.4.20; RID registered at adoption, 21 Oct 2026; owner check M8]` **Raw angular-mean recurrence coefficient.** Define\n$$\\mathcal A_{\\rm raw}(Q):=\\frac1{2\\pi}\\int_0^{2\\pi}\\bigl|F_W(\\sqrt Q\\,e^{i\\theta})\\bigr|^2d\\theta .$$\nThe exact radial jet gives\n$$\\mathcal A_{\\rm raw}(Q)=Q-Q^2+\\tfrac{47}{54}Q^3+O(Q^4),\\qquad \\tfrac{47}{54}=\\tfrac{19}{12}+2\\Re c^{({\\rm raw},6)}_{32}=[W^3\\bar W^3]\\,\\Delta Q_6 ,$$\nsince odd total degrees average to zero and the degree-six $(3,3)$ coefficient is $47/54$. This is an averaging operator, not a pointwise recurrence for $Q$ along arbitrary primitive orbits (the pointwise update carries the nonzero $Q^{5/2}$ term below), and not by itself a long-orbit backbone theorem.\n\n`[COR]` `[v6.4.10]` The former unqualified wording $Q_{m+1}=Q_m-Q_m^2+\\tfrac{47}{54}Q_m^3+O(Q_m^4)$ did not identify its averaging or projection operator; it is superseded by the scoped statement above. Its historical occurrence and evidence are preserved (Appendix A of v6.4.20, tag `dyad-v6.4.20`). The $37/40$ positive-ray coefficient and the $47/54$ raw angular-mean coefficient are different scoped coefficients.\n\n`[OPEN]` Any autonomous backbone recursion, the fitted logarithmic correction below, or a final-chart transfer requires its explicit observable/projection definition and proof or stated numerical scope. This ledger does not transfer those claims through $h$. RECOG R11 is CLOSED at its final-chart ledger scope; that closure does not identify the historical fitted backbone with the exact dynamics or transfer it through $h$.\n\n`[ALG]` [RID: DYAD-ALG-ONE-BLOCK-BURST] `[v6.4.20; RID registered at adoption, 21 Oct 2026; owner check M7]` **One-block burst on the positive real primitive ray** $(\\rho,\\eta)=(t,0)$, $t>0$, $Q_0=t^2$:\n$$Q(T^6(t,0))=t^2-t^4-\\tfrac{5}{24}t^5+\\tfrac{37}{40}t^6+O(t^7),\\qquad\\text{i.e.}\\qquad Q_6=Q_0-Q_0^2-\\tfrac{5}{24}Q_0^{5/2}+\\tfrac{37}{40}Q_0^3+O(Q_0^{7/2}).$$\n`[COR]` `[v6.4.10]` The half-power term is the ray restriction of $P_5=\\tfrac{Q}{24}(5\\eta^3-43\\eta^2\\rho+4\\eta\\rho^2-5\\rho^3)$ (§6.14). The $Q_0^3$ coefficient $37/40$ is unchanged.\n\n`[DEF]` $37/40$ (one-block burst, positive real ray) and $47/54$ (raw fixed-radius angular mean) are distinct objects; they must not be conflated.\n\n`[DEF]` **Historical fitting ansatz — DSI logarithmic transport (retained, not identified with the exact primitive orbit law).** The recorded fitting form is\n$$\\kappa_{\\rm fit}(M)\\approx\\tfrac{1}{Q_6}-1+\\tfrac{7}{54}\\ln(MQ_6)+O(1/M).$$\n`[COR]` `[v6.4.10]` This records the earlier fit expression; it does not certify the displayed error or the logarithmic coefficient for the exact primitive dynamics of $T$. Its fitting protocol/surrogate, observation window, and the identification of its amplitude must accompany any use; the primitive/final-chart interpretation remains `[OPEN]` under the §6.5 and SG-19 non-transfer qualifications. `[v6.4.20]` The certified leading decay is the statement at the top of this section; the offset form $1/(m+\\kappa_{\\rm bb})$ is the historical ansatz. No new fit validation is claimed."
+          },
+          {
+            "range": [
+              787,
+              787
+            ],
+            "text": "`[ALG]` `[v6.4.20 entry; RID registered at adoption, 21 Oct 2026]` [RID: DYAD-ALG-P5-RADIAL] **Degree-five radial part of the six-step return.** In primitive coordinates $Q(T^6x)-Q=-Q^2+P_5+O(\\|x\\|^6)$ with $P_5=\\tfrac{Q}{24}(5\\eta^3-43\\eta^2\\rho+4\\eta\\rho^2-5\\rho^3)$, $Q=\\rho^2-\\rho\\eta+\\eta^2$; the quadratic and cubic parts vanish. This registers as a result the identity used inside `DYAD-THM-PRIM-CTR` below; no statement changes. Owner check M6."
+          },
+          {
+            "range": [
+              1475,
+              1475
+            ],
+            "text": "| `DYAD-ALG-ONE-BLOCK-BURST` | ALG — new in v6.4.20 | as stated at the entry | §6.5 | P2 M7 | `dyad_p2_math_checks.py` | exact rational jets | positive real ray |"
+          },
+          {
+            "range": [
+              1545,
+              1545
+            ],
+            "text": "| `DYAD-ALG-ONE-BLOCK-BURST` | P2, 21 Oct 2026 | r1 review, 21 Oct 2026: `dyad_p2_math_checks.py` M7 rerun from the r1 package (same script) | — | no (same-script replay, not a second method) | new RID (v6.4.20) |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 346,
+        "id": "DYAD-ALG-ONE-BLOCK-BURST",
+        "old_text": "DYAD-ALG-ONE-BLOCK-BURST ALG | positive real primitive ray (t,0), t>0, Q₀=t²: Q₆=Q₀−Q₀²−5/24·Q₀^{5/2}+37/40·Q₀³+O(Q₀^{7/2}); half-power term = P₅ on the ray | 37/40≠47/54 (different objects) | cert dyad_p2_math_checks.py M7 | @DYAD§1,§6.5",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          346,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            249,
+            249
+          ],
+          "text": "**[SG-NG-18] Typed-object non-conflation for radial coefficients.** `[COR v1.20]` Primitive ray burst (`37/40`, carrying the `-(5/24)Q^(5/2)` half-power term) ≠ raw fixed-radius angular mean (`47/54`) ≠ normalized-chart observable ≠ long-orbit backbone. Only the leading `-Q^2` transfers without an explicit representation/observable bridge. Source: Dyadic v6.4.10 `[DEF]` (distinct objects) and `[COR v6.4.10]` (half-power term; averaging operator). The former \"provenance unresolved upstream\" wording is withdrawn.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            1153,
+            1153
+          ],
+          "text": "`[GUARD]` **Coefficient conflation.** `[COR v1.20]` Upstream provenance is now resolved (Dyadic v6.4.10 §6.5, §6.14, `[DEF]`: distinct objects, must not be conflated). Four typed objects share only the leading `-Q^2`: the primitive-frame law `-Q^2 + O(Q^(5/2))`; the positive-ray one-block burst `Q_6 = Q_0 - Q_0^2 - (5/24)Q_0^(5/2) + (37/40)Q_0^3 + O(Q_0^(7/2))`; the raw fixed-radius uniform-angle mean `A_raw(Q) = Q - Q^2 + (47/54)Q^3 + O(Q^4)` (an averaging operator, not a pointwise recurrence); and any normalized-chart observable or long-orbit backbone. Transfer between them requires an explicit representation/observable bridge.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-ALG-P6-LINEAR-ORDER",
+    "DYAD-ALG-HOMOLOGICAL-RESONANCE",
+    "DYAD-ALG-SIXSTEP-CUBIC-JET",
+    "DYAD-THM-OPEN18",
+    "DYAD-THM-OPEN18-STEP-MONOTONE",
+    "DYAD-ALG-A1A2-LIEGAUGE",
+    "DYAD-ALG-BRIDGE-LEMMA",
+    "DYAD-ALG-KP-FRAME-SCALE",
+    "DYAD-THM-OPEN11",
+    "DYAD-ALG-NU5-P5",
+    "DYAD-ALG-GLATTICE5",
+    "DYAD-ALG-VANISH-B2",
+    "DYAD-ALG-VANISH-B3",
+    "DYAD-ALG-VANISH-B4",
+    "DYAD-ALG-B5-ALLP-NONVANISHING",
+    "DYAD-CAND-P0-DYADIC",
+    "DYAD-ALG-Q3-DEG2-CANCEL",
+    "DYAD-THM-Q403-PHASELAW",
+    "DYAD-ALG-PROTECTION-MATRIX",
+    "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+    "DYAD-ALG-NF6",
+    "DYAD-ALG-NF6-OBS",
+    "DYAD-ALG-P5-RADIAL",
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "scalar_check": {
+    "expression": "Math.asin(Math.log(2))**2",
+    "value": 0.5865203941188646,
+    "rounding": "0.5865",
+    "state": "FLOAT_ONLY_NOT_CERTIFIED"
+  },
+  "assertions": [
+    "Pinned inventory, last shard, source, Atlas, receivers and entry blob identities",
+    "155-key inventory, exact earlier four-shard fourteen-key union (read before claim), residual141",
+    "Four disjoint registered keys and unique source/home locators and grades",
+    "ISP forward/inverse, winding and separate unnumbered statement boundaries",
+    "Qc pre-crossing guard, receiver pin and historical check's stated precision",
+    "Raw angular mean scope and receiver non-conflation guard",
+    "Ray-burst half-power and distinct coefficient guard",
+    "Historical M3/M4/M7/M8 same-script replays, not second methods",
+    "Scalar floating-point Qc rounds to 0.5865 and exact integer arithmetic for 19/12-77/108=47/54",
+    "Residual137 exact partition 46+15+1+75",
+    "Unique entry anchors and no existing batch links"
+  ],
+  "limitations": [
+    "Frozen document inspection, elementary scope reasoning and single floating-point scalar evaluation only; no source repin, new proof/RID or owner/Atlas change.",
+    "Prior global 419/725 inherited plus four disjoint IDs; not a fresh global recount.",
+    "No native scientific run or M3/M4/M7/M8 certificate replay, fresh SHA256 or historical original-proof authentication. Scalar Qc evaluation is not certified interval arithmetic.",
+    "Historical receiver pins and provenance retained; no actual-use edge certified or pipe sent. Earlier AZ referral remains unsent.",
+    "No independent acceptance, applied edit, adoption, publication, merge or tag.",
+    "Initial payload construction stopped on an incorrect integer-expression assertion before any write; corrected 19*9-77=94=47*2, refs reverified, no duplicate write."
+  ]
+}
