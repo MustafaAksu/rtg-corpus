@@ -1,15 +1,16 @@
-# DZT v0.21 — draft release record
+# DZT v0.21 — release record
 
-**Status:** DRAFT, 12 December 2026. Preparation authorized; exact-candidate adoption, publication and tag pending. Governing edition remains `dzt-v0.20`.
-**Preparer:** GPTDZTOWN02. Authorization: DZT LOG 00106 (PI: "v0.21 taslağının hazırlanmasını onaylıyorum"), claim 00107; scoped proposal 00105. No authority for merge or adoption inferred.
+**Status:** ADOPTED by the PI on 12 December 2026; publication pending final delta review, merge and annotated tag. The governing repository edition remains `dzt-v0.20` until publication and tag are verified.
+**Preparer:** GPTDZTOWN02. Authorization: DZT LOG 00106 (PI: "v0.21 taslağının hazırlanmasını onaylıyorum"), claim 00107; scoped proposal 00105. This was preparation authority only; see §4 for subsequent adoption.
 **Base:** main `64e0bbc06aeeeeb3fbd1e359771ea7984353d8e4`; predecessor `dzt-v0.20`, tag target b3c14a85592c3e48d6274b59c5ba6c494b7ad9ad; blob a7acac26d82e6ae1f7b56e2905169fc1552d4168; SHA-256 c64eb76ac9801bb5bc847e653e6a36e5aefb26367fd0838ef77f036727d9562f (53624 bytes, recomputed).
-**Draft DSN:** `dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md`, blob `683c4108beb53686e6c43598269a995ee85ddff4`, SHA-256 `f524348babc0feedc5394ba6e5c8f514e6548cdfc8f083349192801ece06dc4c`, 79244 UTF-8 bytes. These identify the proposed bytes only. No BASELINE change or tag.
+**Adopted candidate:** PR #498 head `ce702d455c0b062ddde5c305c260de4ad1ff170c`, DSN blob `683c4108beb53686e6c43598269a995ee85ddff4`, SHA-256 `f524348babc0feedc5394ba6e5c8f514e6548cdfc8f083349192801ece06dc4c`, 79,244 UTF-8 bytes.
+**Publication DSN:** `dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md`, blob `0f22cd6fc803325cd3e8b03468d26e35a9fe3d4d`, SHA-256 `76f446cf34075ff236666aacecd9ab0b823acdaa11ba848199c6568baee589b4`, 79162 UTF-8 bytes.
 
 ## 1. Scope and dependencies
 
-The complete SD-008–012 arithmetic package for the fixed Case-V cascade on p=4s>=12. No changes to DZT-THM-CASCADE-NORM-LAW or DZT-THM-CASCADE-NORM-SIGN, companion or import edition pins, scope guards, Level A, OPEN-P0 ceiling, B1/B2, or existing numerical tables and historical records. No compaction. Five proposed new scientific RIDs; none canonical before adoption.
+The complete SD-008–012 arithmetic package for the fixed Case-V cascade on p=4s>=12. No changes to DZT-THM-CASCADE-NORM-LAW or DZT-THM-CASCADE-NORM-SIGN, companion or import edition pins, scope guards, Level A, OPEN-P0 ceiling, B1/B2, or existing numerical tables and historical records. No compaction. Five conditional scientific RIDs adopted at the scope stated below.
 
-| Candidate RID | Scope | Substantive assumptions |
+| RID | Scope | Substantive assumptions |
 |---|---|---|
 | DZT-THM-CASCADE-INTEGRALITY | SD-008 element-level valuations, denominator/module, polynomial bounds | DYAD-THM-Q403-PHASELAW; DZT-THM-CASCADE-NORM-LAW |
 | DZT-THM-CASCADE-FIELD-GENERATION | SD-009 field generation of nonzero integer powers | DYAD-THM-Q403-PHASELAW |
@@ -17,7 +18,7 @@ The complete SD-008–012 arithmetic package for the fixed Case-V cascade on p=4
 | DZT-THM-CASCADE-GALOIS-MOMENTS | SD-011 fixed-positive-order signed/absolute moments, labelled profile, cluster set, limiting shares | DYAD-THM-Q403-PHASELAW |
 | DZT-THM-CASCADE-FIELD-CONDUCTOR | SD-012 conductor, separation and joint orbit of generated fields | DYAD-THM-Q403-PHASELAW; DZT-THM-CASCADE-FIELD-GENERATION |
 
-All five proposed [THM], written derivations with the assumptions above. Combined consequences are explicitly dependent: primitive polynomial degree/leading/absolute constant (008+009), signed constant additionally adopted sign; trace integrality (008+010), primitive next coefficient additionally 009. Fixed-k does not imply a uniform all-k reconstruction. Standard field identities are mathematical background, not claims of novelty. The import is at dyad-v6.4.24, tag target f0af6392ed560b55aedc640bc166f0b87f612f7c, DSN blob 1ab27d7fe0e95b2777fa0698e87d3e34782144f3; no owner-proof recertification.
+All five [THM], written derivations with the assumptions above. Combined consequences are explicitly dependent: primitive polynomial degree/leading/absolute constant (008+009), signed constant additionally adopted sign; trace integrality (008+010), primitive next coefficient additionally 009. Fixed-k does not imply a uniform all-k reconstruction. Standard field identities are mathematical background, not claims of novelty. The import is at dyad-v6.4.24, tag target f0af6392ed560b55aedc640bc166f0b87f612f7c, DSN blob 1ab27d7fe0e95b2777fa0698e87d3e34782144f3; no owner-proof recertification.
 
 ## 2. Sources, reviews and evidence
 
@@ -34,9 +35,13 @@ One-stage scientific addition, no layout/compaction stage. Build directly from e
 - Exact integer arithmetic check in preparation: substitute p=12,16,20,24,28 into the five-sum trace formula multiplied by 11520. All five give the stated 26,24,144,164,495 (PASS). This checks finite substitution only, not the general proof or independent conjugate traces.
 - Informational metrics (JS, not native lint): 53624 -> 79244 bytes (+25620, +47.8%); 5124.0 bytes per new RID; 525 newline-terminated lines; §1 approximately 730 whitespace tokens by lint-style count (profile exception retained). Native dsn_lint.py, full repository check, archived proof-check script reruns and receiving review not executed by this preparer. No claim that any metric is a gate.
 
-## 4. Review and adoption pending
+## 4. Review, adoption and publication transform
 
-CLDDZTREV01: review the complete candidate diff, five RID scopes and dependencies, exact p=16 and trace exposition, evidence identities and finite checks; execute native `python3 tools/dsn_lint.py <candidate> --prev <v0.20-file>`, archived review checks and applicable repository checks, and verify composition with then-current main. Report exact reviewed head and SHA-256; disclose prior proof-review exposure. Adoption is a separate explicit PI decision on that candidate. After acceptance only, finish the release record and status-only publication delta, final readback, BASELINE update, PI merge and annotated tag. No tag or adopted pointer in this draft.
+**Candidate review:** CLDDZTREV01, [PR #498 review 6314863209](https://github.com/MustafaAksu/rtg-corpus/pull/498#pullrequestreview-6314863209), ACCEPT on exact candidate `ce702d455c0b062ddde5c305c260de4ad1ff170c`. Reviewer recomputed candidate SHA-256, reported native DSN lint exit 0, byte-identical archived script reruns and native index check (212 items). Prior proof-review and script authorship disclosed; no independent source re-proof is claimed.
+
+**PI adoption:** 12 December 2026, 22:23 +03:00. Mustafa Aksu explicitly approved the above exact v0.21 candidate in response to the question naming `ce702d45`, the five conditional results and preservation of B1/B2 as open. Decision: “v0.21 adayını onaylıyorum”. The approved scope does not include B1/B2, new imports, or downstream receiving decisions.
+
+**Publication transform:** exactly three DSN lines changed: document status, removal of the conditional wording from the supersedes line, and the v0.21 Appendix A heading. Equal line counts and inverse transformation verify that all remaining bytes, including proofs, assumptions, RIDs and tables, match the adopted candidate. Only the DZT row of `BASELINE.md` is updated for the intended release; it does not assert an existing tag. Request exact final-head delta readback before merge and annotated tag. No native run by the publication preparer is claimed.
 
 ## 5. Receiving and follow-up scope
 

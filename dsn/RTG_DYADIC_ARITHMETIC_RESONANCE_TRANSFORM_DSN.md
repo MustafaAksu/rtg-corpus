@@ -6,8 +6,8 @@
 **Scope:** Arithmetic transforms (cyclotomic resultants and real-subfield norms) over Dyadic-owned OPEN 9 $p$-resonance observables, and the diagnostics they produce; no Dyadic result is re-owned, no AZ graph-zeta result transfers, and nothing is claimed about the Riemann Hypothesis or prime distribution.
 **Document class:** Technical scientific ledger (Methodology v1.4 §0.5), standard layout. Short name: *Dyadic Zeta/Arithmetic Transform (DZT)*.
 **Programme tier:** Tier 3 — Continuous Programme, downstream diagnostic of Dyadic. Maturity **Level A** (defined model; exploration begun). All results inherit the OPEN-P0 ceiling (SG-PROG-2 / SG-DZT-6).
-**Document status:** DRAFT — arithmetic-only candidate (SD-008–012; five conditional theorem RIDs proposed). Preparation authorized by the PI; adoption pending exact-candidate review and PI decision. Draft record: `records/dzt/DZT_v0_21_RELEASE_RECORD.md`.
-**Supersedes:** `RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN` v0.20 (tag `dzt-v0.20`, SHA-256 `c64eb76ac9801bb5bc847e653e6a36e5aefb26367fd0838ef77f036727d9562f`), if adopted.
+**Document status:** ADOPTED by the PI on 12 December 2026 — arithmetic-only edition (SD-008–012; five conditional theorem RIDs). Release record: `records/dzt/DZT_v0_21_RELEASE_RECORD.md`.
+**Supersedes:** `RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN` v0.20 (tag `dzt-v0.20`, SHA-256 `c64eb76ac9801bb5bc847e653e6a36e5aefb26367fd0838ef77f036727d9562f`).
 **Companion documents:** Programme Overview v1.4 (`programme-v1.4`) · Dyadic Oscillator v6.4.24 (`dyad-v6.4.24`; source of truth for all OPEN 9 arithmetic) · Arithmetic Resonance and Zeta v0.10 (`az-v0.10`; discrete branch, quarantined, see SG-DZT-1) · Ontological Foundations v0.12 (`ofn-v0.12`)
 **DSN Methodology:** v1.4 (`methodology-v1.4`)
 **§1 length:** above the 200–400-word guide of Methodology §1: the three founding `[DEF]` records and scoped arithmetic readouts are retained in full or by precise theorem locator.
@@ -484,7 +484,7 @@ The exit codes of the recovered files are source-reported and were not rerun; DZ
 
 ## Appendix A — Version History
 
-### v0.21 — 12 December 2026 — DRAFT
+### v0.21 — adopted 12 December 2026
 Add five conditional arithmetic theorem RIDs: DZT-THM-CASCADE-INTEGRALITY, DZT-THM-CASCADE-FIELD-GENERATION, DZT-THM-CASCADE-FIELD-TRACE, DZT-THM-CASCADE-GALOIS-MOMENTS, DZT-THM-CASCADE-FIELD-CONDUCTOR. Include explicitly dependent polynomial/trace corollaries and scoped supporting evidence. Reason: reviewed SD-008–012 proofs, authorized for draft preparation in LOG 00106. No change to prior norm theorems, OPENs, guards, maturity, or pins; no compaction. Predecessor: `dzt-v0.20`. Draft record: `records/dzt/DZT_v0_21_RELEASE_RECORD.md`.
 
 ### v0.20 — 8 December 2026 — adopted 8 December 2026
