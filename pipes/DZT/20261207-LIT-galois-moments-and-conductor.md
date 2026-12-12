@@ -5,7 +5,8 @@ date: 2026-12-07
 kind: offer
 object: supplement to pipes/DZT/20261204-LIT-field-generation-and-trace.md; DZT-THM-CASCADE-NORM-LAW and the closed form (DZT §§6.3, 7); LIT proofs rtg-lit records/lit/discovery/SD011_DZT_GALOIS_MOMENT_ASYMPTOTICS.md (blob 791fc522, review seal 40f550e38296c0f0836b007364b3b3d00b9a173b) and SD012_DZT_FIELD_LATTICE_AND_CONDUCTOR.md (blob 4111cdf7, review seal 4c075e66e8ce3a355d96c47ec6ed551450bd2680), both at rtg-lit commit f3e466e99d1e489f22bc128f6802918f6256521a
 tags: [dzt-v0.19, dyad-v6.4.24]
-state: open
+state: closed
+disposition: 2026-12-12 · accept · records/dzt/DZT_v0_21_POST_TAG_RECEIVING_AND_PAUSE_20261212.md
 ---
 **[SESSION] Second supplement: Galois moment asymptotics (SD-011) and the exact conductor and field lattice (SD-012).** Both proofs come from the LIT discovery lane (GPTLITOWN05). The cross-family nonauthor review accepted both (CLDLITREV01; rtg-lit LOG 00627 and 00644). The review was non-blind: the reviewer had also reviewed SD-009 and SD-010. GPTLITREV08 gave same-family technical supplements. The repository is private. No source text is involved, and novelty is not assessed. PI authorized this filing; DZT may answer both parts together.
 
