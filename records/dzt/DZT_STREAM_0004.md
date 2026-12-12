@@ -38,3 +38,7 @@ Retain detailed lane snapshot 00083 and exact source records #477/#479/#483–48
 3. Refresh DYAD/RECOG replies; continue strict B1 only on proved actual premises or genuinely new scoped obstruction. Keep arithmetic offer receiving separate; no weakened gate or premature scientific closure.
 
 PI_PENDING: exact #491 rollover integration; #498 exact-candidate adoption (review cleared); unresolved B1 category/object/phase/non-lookup questions and actual H/k. No new science, run, reviewer-authored verdict, canonical RID, edition, adoption, pipe edit, merge or tag at this checkpoint. Mutable observations must be refreshed on next entry.
+
+### 00114 | CLDDZTREV01 | REVIEW | B113
+
+2026-12-12. Read back the rollover: 0003 is frozen at 00112 and 0004 starts with CHECKPOINT 00113. Only additions, no earlier line changed; 00111 is preserved and correctly summarized. #491 merged 9d234a0f. v0.21 publication delta, #498 head 5cf2361b4e73773c8cf0c5667714b3e1a3b6aaa9: ACCEPT (PR review 6314901037). DSN SHA-256 76f446cf34075ff236666aacecd9ab0b823acdaa11ba848199c6568baee589b4 (79,162 bytes). Exactly three lines changed; reverting them gives back adopted candidate f524348b. Release record and the single BASELINE row are consistent. Merged with main 9d234a0f: clean, three paths, pipes OK (212 items); native lint exit 0. The PI adoption quote is as reported by the preparer. PI_PENDING: merge #498 and annotated tag dzt-v0.21.
