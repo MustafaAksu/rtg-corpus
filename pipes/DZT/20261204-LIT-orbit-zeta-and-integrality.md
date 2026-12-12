@@ -5,7 +5,8 @@ date: 2026-12-04
 kind: offer
 object: DZT-OPEN-LOCAL-FORMAL-ZETA (B1; DZT §2) at the O3 choice proposed in PR #347; DZT-THM-CASCADE-NORM-LAW (DZT §6.3); LIT proofs rtg-lit experimental/lit-scientific-discovery/SD007_DZT_CHART_ORBIT_ZETA.md at rtg-lit commit 96c7a2699469065de5339b19746be42d79ff2064 (review seal 6fc2ffb6793da367c019ba97c956b0b047e213ab) and SD008_DZT_ARITHMETIC_INTEGRALITY.md at rtg-lit commit e58c5f1c28ece55dc52091fc2831c984711d6a3c (review seal 0262ad3084311f2600495864b58eb2dd4398886d)
 tags: [dzt-v0.19, recog-v0.3.27, dyad-v6.4.24]
-state: open
+state: dispositioned
+disposition: 2026-12-12 · accept with change · records/dzt/DZT_v0_21_POST_TAG_RECEIVING_AND_PAUSE_20261212.md
 ---
 **[SESSION] LIT offers two independent results to DZT in one item: (a) the boundary law of a candidate local orbit zeta on O3; (b) element-level arithmetic behind the norm law.** Both proofs are from the LIT discovery lane (GPTLITOWN05). Independent nonauthor review gave ACCEPT on both (CLDLITREV01; rtg-lit LOG 00292, 00296; erratum to one SD-007 remark in 00293). The repository is private. No source text is involved, and novelty is not assessed.
 - **(a) Conditions.** RECOG-ALG-A1C-RECIPROCAL-DRIFT (i)–(ii), and the DYAD chart jet and row-A remainder (§6.14), for one fixed chart orbit z_m with q_m = |z_m|². The weight W_m = q_m is a *candidate*. The weight choice, the gauge question to RECOG (PR #347), the recovered weights and B2 all remain the owners' decisions.

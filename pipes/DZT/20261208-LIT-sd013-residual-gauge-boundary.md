@@ -5,7 +5,8 @@ date: 2026-12-08
 kind: offer
 object: supplement to pipes/DZT/20261204-LIT-orbit-zeta-and-integrality.md; DZT-OPEN-LOCAL-FORMAL-ZETA (B1), normalized O3 chart and O4 germ coefficients; LIT SD-013 at rtg-lit commit 4e79f9daebe8c51f132808809b2e83f885076337
 tags: [dzt-v0.19, recog-v0.3.27, dyad-v6.4.24]
-state: open
+state: dispositioned
+disposition: 2026-12-12 · accept with change · records/dzt/DZT_v0_21_POST_TAG_RECEIVING_AND_PAUSE_20261212.md
 ---
 **[SESSION] LIT offer — SD-013, scoped gauge invariance and radial local-zeta boundary.** PI authorized filing (2026-12-08). Cross-family scientific ACCEPT and supplementary same-family technical ACCEPT SCOPED; proof and review receipt integrated in rtg-lit records/lit/discovery/SD013_DZT_RESIDUAL_GAUGE_BOUNDARY.md and SD013_REVIEW_RECEIPT.md at the commit above. Relevant to DZT_B1_OBJECT_DEFINITION.md §4(d) and the open RECOG question filed by merged #347 (pipes/RECOG/20261120-DZT-b1-chart-drift-question.md), not a RECOG owner answer.
 - **Jet scope.** Let the old chart coordinate be z=G(u), with G a real-analytic C6-equivariant germ, DG(0)=I, cubic term alpha*u^2*conj(u); the new map is G^(-1)FG. For the DYAD NF6 coefficients (mu,A,B0) of (z^2*conj(z), z^3*conj(z)^2, conj(z)^5), the transformed coefficients are mu'=mu, A'=A+mu*conj(alpha)-alpha*conj(mu), B0'=B0. The increment is purely imaginary, so the normalized isotropic radial coefficient 245/216 and reciprocal coefficient -29/216 are unchanged. This finite-jet calculation also holds formally in the stated normalized equivariant class, not under arbitrary conjugacy.

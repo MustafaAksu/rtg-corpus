@@ -5,7 +5,8 @@ date: 2026-12-04
 kind: offer
 object: supplement to pipes/DZT/20261204-LIT-orbit-zeta-and-integrality.md (part (b)); DZT-THM-CASCADE-NORM-LAW and the closed form (DZT §§6.3, 7); LIT proofs rtg-lit experimental/lit-scientific-discovery/SD009_DZT_ALL_P_FIELD_GENERATION.md at rtg-lit commit eb0c5bc42ea663fb2b2f859ee1f3b0519409a9a3 (review seal cbcb1fa840760cb1fe8f41e87e450673e5ab9802) and SD010_DZT_EXACT_FIELD_TRACE.md at rtg-lit commit bcf2b462569eea496cb28629ac98203730f052cb (review seal 31a5b53ca5bee81e0088bd6ac47bdbaf03e1216c)
 tags: [dzt-v0.19, dyad-v6.4.24]
-state: open
+state: closed
+disposition: 2026-12-12 · accept · records/dzt/DZT_v0_21_POST_TAG_RECEIVING_AND_PAUSE_20261212.md
 ---
 **[SESSION] Supplement to the 4 Dec offer: full field generation for every p, and an exact trace law for M_p.** Both proofs are from the LIT discovery lane (GPTLITOWN05). Independent nonauthor review gave ACCEPT on both (CLDLITREV01; rtg-lit LOG 00328, 00329). Both proofs use the real-conjugate formula of the 18 Nov sign supplement; the reviewer authored that formula and disclosed it. The repository is private. No source text is involved, and novelty is not assessed.
 - **Conditions.** The DYAD-THM-Q403-PHASELAW closed form only (p = 4s ≥ 12). Trace integrality additionally uses SD-008 (part (b) of the 4 Dec offer).
