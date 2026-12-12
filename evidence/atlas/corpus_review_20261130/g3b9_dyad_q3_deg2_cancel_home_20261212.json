@@ -1,0 +1,701 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.13",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN08",
+  "claim": "00227",
+  "parent": "b2f4fe615a3f7f58a7fc3155b4e6f80eab4f53e7",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+      "tag": "dyad-v6.4.24"
+    },
+    "AZ": {
+      "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+      "tag": "az-v0.10"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p0_candidate_home_20261212.json",
+      "git_blob": "bcc7c784fc5f8fe4a643109f38fda7a47c709bca"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 439,
+    "cumulative_B9_dispositions": 440,
+    "remaining_prior_identity_rows": 285,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 1,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 35,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 29,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 1,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-Q3-DEG2-CANCEL",
+      "home": 459,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_Q3_RAW_STROBE_DEGREE_TWO_WITH_CUSTODY_GUARD",
+      "scope": "Selected K_p map, q=3, p=3s>3, (0,2), D>=2; one-step reachable slot, zero raw linear-part-reduced strobe coefficient only.",
+      "repair": "Retain D2.L2 L459 ALG as the sole registered home. State q=3, p=3s>3, primitive lambda, fixed-origin raw W_p eigenframe, normalized-by-linear-part strobe L_p^{-s} f_p^s - Id (not nonlinear normal form), D>=2. One-step (0,2) coefficient nonzero in the declared K_p map; degree-two accumulation vanishes because lambda^{-3} has order s, with no nonlinear cascade at degree two. No higher-degree, entire jet, full-return, or arbitrary-map reachability claim. Owner historical eigenframe lemma statement remains unrecovered; new elementary derivation is not recovery of that document. Located rtg_p_certs.py candidate is inspected not rerun and owner digest not recorded; do not infer historical byte identity or execution. AZ v0.10 §8 reference-only at dyad-v6.4.24; no new use edge or source repin. Separate Q403 and artifact dispositions pending.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-16",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; DYAD/Atlas/AZ tag-to-frozen Git blob matches; located historical candidate inspected only, no owner digest; new exact session derivation and BigInt polynomial checks, no historical replay or independent acceptance.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 683,
+        "decl_text": "- [RID: DYAD-ALG-Q3-DEG2-CANCEL] `[v6.4.20; RID registered at adoption, 21 Oct 2026; evidence rtg_p_certs.py (DYAD-ART-P-CERTS), not rerun in P2]` Degree-2 $q=3,(0,2)$ cancellation for all $p>3$ with $3\\mid p$.",
+        "statement_ranges": [
+          [
+            190,
+            190
+          ],
+          [
+            635,
+            636
+          ],
+          [
+            666,
+            666
+          ],
+          [
+            678,
+            683
+          ],
+          [
+            1246,
+            1246
+          ],
+          [
+            1430,
+            1430
+          ],
+          [
+            1447,
+            1447
+          ],
+          [
+            1483,
+            1483
+          ],
+          [
+            1553,
+            1553
+          ],
+          [
+            1626,
+            1628
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              190,
+              190
+            ],
+            "text": "- Raw cubic theorem: `[THM]` ✓ [RID: DYAD-THM-RAW-CUBIC] `[v6.4.21: formula recovered and algebraically verified; identity with the historical proposition not yet established (Appendix E)]` For the declared $K_p$ family in the raw $Z_p$ eigenframe ($\\eta=Z+\\bar Z$, $\\rho=uZ+\\bar u\\bar Z$, $u=1/(1-\\lambda)$, $\\lambda=e^{2\\pi i/p}$), the $z^2\\bar z$ coefficient of the **raw one-step map** (before any normalizer $h_d$) is $\\nu_{3,\\rm raw}^{(p)}=\\tfrac{K_p}{4}+i\\,\\tfrac{2\\cos^2(2\\pi/p)-2\\cos(2\\pi/p)+1}{4\\sin(2\\pi/p)}$. Source: `OPEN9_full_onestep_normalization_table_v2.md` §4 (companion to DSN v5.4.x; SHA-256 `af90dc13…700e`). Proof: a one-step coefficient involves no composition, so it is read off the cubic Taylor terms $\\rho'\\ni\\eta^3/6$, $\\eta'\\ni K_p(\\rho^3+\\eta^3)/6$; owner re-derivation in P1 (`dyad_p1_math_checks.py` P1-2). Scope: one-step, raw frame; $p\\ge3$ (the raw $Z_p$ eigenframe needs $\\lambda\\ne\\bar\\lambda$; the denominator $4\\sin(2\\pi/p)$ vanishes at $p=2$). It is not the normalized $\\nu_3$ of RECOG-ALG-NU3-CLOSED-FORM, not the six-step $\\mu$, and not a statement about the raw $p$-step map."
+          },
+          {
+            "range": [
+              635,
+              636
+            ],
+            "text": "`[ALG]` [RID: DYAD-ALG-KP-FRAME-SCALE] `[v6.4.20; RID registered at adoption, 21 Oct 2026]` `[proof: exact algebra; `dyad_p1_math_checks.py` P1-1]` **Frame qualifier for the bridge lemma.** The lemma holds in each linear eigenframe for that frame's one-step coefficient. For the declared $K_p$ family the two frames in use are $Z$ ($\\eta=Z+\\bar Z$, $\\rho=uZ+\\bar u\\bar Z$, $u=1/(1-\\lambda)$; RECOG) and $W_p=\\rho+\\tfrac{\\lambda-1}{K_p}\\eta$ (Dyadic; the §1 frame at $p=6$). Since $\\bar u+\\tfrac{\\lambda-1}{K_p}=0$ and $u=\\tfrac12+\\tfrac i2\\cot(\\pi/p)$,\n$$W_p=i\\cot(\\pi/p)\\,Z .$$"
+          },
+          {
+            "range": [
+              666,
+              666
+            ],
+            "text": "`[ALG]` `[RID: DYAD-ALG-VANISH-B2]` **Degree-2 raw-vanishing.** $F_{\\rm raw}^p(0,2)=0$ for all $p\\ge4$. The direct accumulated contribution carries weight $\\lambda^{-3k}$ with orbit sum $\\sum_{k=0}^{p-1}\\lambda^{-3k}=0$ for $p\\nmid3$. No pure anti-holomorphic cross-term exists at degree 2: under composition a term built from nonlinear parts of degrees $a,b\\ge2$ has degree $a+b-1\\ge3>2$ (`[COR]` `[v6.4.20]` v6.4.19 said \"degree $\\ge4$\"; quadratic–quadratic composition already contributes at degree 3, e.g. $(x+x^2)\\circ(x+x^2)=x+2x^2+2x^3+x^4$; the conclusion is unchanged). The direct mechanism is therefore the complete account, and the result is `[ALG]`. Resonant exception $p=3$ (nonzero). Verified numerically through $p=35$ as regression."
+          },
+          {
+            "range": [
+              678,
+              683
+            ],
+            "text": "`[ALG]` **Subgroup-charge projector formalism.** Current OPEN 9 canonical objects: $\\mathcal{Q}(p)$, $s=p/q$, $\\chi_p(a,b)=a-b-1\\pmod p$, $K^{\\rm extra}_{p,q}$ with $|K^{\\rm extra}_{p,q}|=s-1$, $\\Pi^{\\rm extra}_{p,q}$, $J^{extra,raw}_{p,q,D}$, $\\mathcal{B}^{extra}_{p,q,D}$, $Z^{\\rm miss}_{p,q,D}$, $C^{\\rm mult}_{\\rm sub}$, $C^{\\rm uniq}_{\\rm sub}$, $\\Delta_{\\rm overlap}$. Eight of these objects ($\\mathcal Q(p)$, $\\Pi^{\\rm extra}_{p,q}$, $J^{extra,raw}_{p,q,D}$, $\\mathcal B^{extra}_{p,q,D}$, $Z^{\\rm miss}_{p,q,D}$, $C^{\\rm mult}_{\\rm sub}$, $C^{\\rm uniq}_{\\rm sub}$, $\\Delta_{\\rm overlap}$) have no recovered definition (Appendix D). Named source: the OPEN 9 owner working files of the v5.4.x series beyond `OPEN9_arithmetic_horizon_definitions.md`; next step: the owner locates them and records the definitions, or records them as unrecoverable.\n\n`[ALG]` **Eigenframe linear-part lemma.** Anchors the degree-2 no-cascade bypass. Its statement is not recovered (Appendix D); named source: the OPEN 9 owner working files of the v5.4.x series; next step: the owner recovers and records the statement.\n\n`[ALG]` **Exact micro-certifications:**\n- [RID: DYAD-ALG-Q3-DEG2-CANCEL] `[v6.4.20; RID registered at adoption, 21 Oct 2026; evidence rtg_p_certs.py (DYAD-ART-P-CERTS), not rerun in P2]` Degree-2 $q=3,(0,2)$ cancellation for all $p>3$ with $3\\mid p$."
+          },
+          {
+            "range": [
+              1246,
+              1246
+            ],
+            "text": "- [RID: DYAD-ART-P-CERTS] :: `rtg_p_certs.py` :: Exact SymPy/cyclotomic micro-certification authority for OPEN 9 :: `[ENG]`"
+          },
+          {
+            "range": [
+              1430,
+              1430
+            ],
+            "text": "| $K_p$ family | $\\rho'=\\rho-\\sin\\eta$, $\\eta'=\\eta+K_p(e^\\rho-1)-K_p\\sin\\eta$, $K_p=2-2\\cos(2\\pi/p)$, $\\lambda=e^{2\\pi i/p}$ | OPEN9 definitions §1 |"
+          },
+          {
+            "range": [
+              1447,
+              1447
+            ],
+            "text": "**Symbols without recovered definitions.** $\\mathcal Q(p)$, $\\Pi^{\\rm extra}_{p,q}$, $J^{extra,raw}_{p,q,D}$, $\\mathcal B^{extra}_{p,q,D}$, $Z^{\\rm miss}_{p,q,D}$, $C^{\\rm mult}_{\\rm sub}$, $C^{\\rm uniq}_{\\rm sub}$, $\\Delta_{\\rm overlap}$, the statement of the eigenframe linear-part lemma. They keep their names in §6.11; no definition is reconstructed for them here."
+          },
+          {
+            "range": [
+              1483,
+              1483
+            ],
+            "text": "| `DYAD-ALG-Q3-DEG2-CANCEL` | ALG — new in v6.4.20 | as stated at the entry | §6.11 | `rtg_p_certs.py` (DYAD-ART-P-CERTS) | not recorded | SymPy/cyclotomic | all $p>3$, $3\\mid p$ |"
+          },
+          {
+            "range": [
+              1553,
+              1553
+            ],
+            "text": "| `DYAD-ALG-Q3-DEG2-CANCEL` | historical | not recorded | not recorded | not recorded | new RID (v6.4.20); not rerun in P2 |"
+          },
+          {
+            "range": [
+              1626,
+              1628
+            ],
+            "text": "| AZ v0.7 §4.1, §8 | DYAD-ALG-Q3-DEG2-CANCEL | exact match | `DYAD-ALG-Q3-DEG2-CANCEL` | — |\n| AZ v0.7 §4.1, §6, §8 | DYAD-THM-Q403-PHASELAW | exact match | `DYAD-THM-Q403-PHASELAW` | registered by AZ as closed |\n| AZ v0.7 Appendix A | DYAD-ALG-Q3-CANCEL | historical mention | none; not cited as an RID | one occurrence, in AZ's own change entry |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 459,
+        "id": "DYAD-ALG-Q3-DEG2-CANCEL",
+        "old_text": "DYAD-ALG-Q3-DEG2-CANCEL ALG | degree-2 q=3,(0,2) cancellation ∀p>3 with 3|p: Coeff_{(0,2)}[τ_{≤D}(L_p^{−p/3}f_p^{p/3}−Id)]=0 ∀D≥2 (reachable slot killed by the primitive s-th-root phase sum) | cert rtg_p_certs.py (DYAD-ART-P-CERTS; EV-NOT-RERUN in the v6.4.20 review) | >AZ (import-ref under this RID; the eigenframe linear-part lemma's statement is not recovered at the owner, DYAD App D) | @DYAD§6.11",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          459,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1365,
+          "role": "ABBREVIATED_REFERENCE_NOT_HOME",
+          "text": "*AZ:A-ledger (→ D2 reference-only edges; each owner result is cited once, in AZ §8; pin dyad-v6.4.24 — read at dyad-v6.4.23 and synchronized, no cited statement differs) | DYAD raw cubic (raw one-step map, p≥3; carried with the owner caveat on the historical proposition), P567 ledger, GLATTICE5, VANISH-B2/B3/B4, B5-ALLP-NONVANISHING (DYAD-OPEN-B5-ALLP named as the closed lifecycle identifier), DIRECT-WEIGHT, CROSS-IDENTITY, Q3-DEG2-CANCEL, Q403-PHASELAW (closed; import-ref), subgroup-charge 𝒬(p) (named sub-items of DYAD-OPEN-P-RESONANCE; eight projector objects not recovered at the owner), P6-FACEFLUX; *AZ:A-heur \"operative arithmetic = divisor structure, subgroup charge, cyclotomic cancellation, not primality\" (AZ §4.1.3) @AZ§8"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            6,
+            6
+          ],
+          "text": "**Scope:** A reference-only index of the arithmetic-resonance results of the Dyadic DSN; the TDR-G $\\mathbb{Z}_N$ arithmetic structure as a bridge-candidate observable family; and the graph/transfer-zeta diagnostic infrastructure with the diagnostics it has produced. No cross-branch import is made and nothing is claimed about the Riemann Hypothesis.  ",
+          "status": "REFERENCE_ONLY_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            33,
+            33
+          ],
+          "text": "- `[import-ref]` marks a reference-only citation of a result owned by another DSN (Methodology §4.3, the first of its three uses). A status tag printed next to it is the owner's tag at the pinned edition; ownership is not transferred.",
+          "status": "REFERENCE_ONLY_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            74,
+            74
+          ],
+          "text": "- **Thread A** (continuous $p$-resonance): a reference-only index of Dyadic OPEN 9 results at `dyad-v6.4.24` (§4.1, §8). Nothing in it is owned here.",
+          "status": "REFERENCE_ONLY_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            527,
+            527
+          ],
+          "text": "- [RID: DYAD-ALG-Q3-DEG2-CANCEL] :: degree-2 $q=3$ anti-holomorphic cancellation (raw Birkhoff-strobe). For all $p>3$ with $3\\mid p$, $\\operatorname{Coeff}_{(0,2)}[\\tau_{\\le D}(L_p^{-p/3} f_p^{p/3}-\\mathrm{Id})]=0$ for all $D\\ge2$. Two-component structure: (a) reachability — the $(0,2)$ slot is dynamically active in the one-step map for $p>3$, so the zero is not vacuous; (b) cancellation — the $s$-step strobe kills the reachable slot by a geometric phase sum of a primitive $s$-th root of unity at the direct-averaging layer, anchored by the eigenframe linear-part lemma (the owner keeps that lemma `[ALG]`; its statement is not recovered, Dyadic Appendix D, `dyad-v6.4.24`). This is a closed general sub-horizon cancellation theorem and a clear source-scoped example of composite-horizon cyclic-subgroup structure producing a selection rule. :: `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 §6.11 :: `[ALG]` `[conv: raw Birkhoff-strobe]`",
+          "status": "REFERENCE_ONLY_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-THM-Q403-PHASELAW",
+    "DYAD-ALG-PROTECTION-MATRIX",
+    "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+    "DYAD-ALG-NF6",
+    "DYAD-ALG-NF6-OBS",
+    "DYAD-ALG-P5-RADIAL",
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "inspected_evidence": [
+    {
+      "path": "upload/corpus-originals-20261123/rtg_p_certs.py",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "996137eb20f84ade150841ade9b420b37165f550",
+      "owner_artifact": "DYAD-ART-P-CERTS",
+      "status": "LOCATED_CANDIDATE_EV_CODE_READ_NOT_RERUN_OR_AUTHENTICATED",
+      "owner_digest": "not recorded",
+      "scope_ranges": [
+        [
+          80,
+          85
+        ],
+        [
+          87,
+          115
+        ],
+        [
+          117,
+          122
+        ],
+        [
+          124,
+          172
+        ],
+        [
+          207,
+          210
+        ]
+      ],
+      "notes": "Located script asserts degree-one diagonal coefficients (L80-85); constant absence follows from its builder, not a separate constant-term assertion. L167-172 degree-two branch replaces a full composition by 0/1 according to cyclotomic sum zero, relying on the degree-two no-cascade argument. Named q3 cases p6,9,12 only; other q4 cases not processed here. Historical lemma exact statement and original hash remain unverified. New argument does not reconstruct the historical text."
+    }
+  ],
+  "missing_historical_paths": [
+    "Historical exact eigenframe linear-part lemma statement (owner Appendix D); not recovered."
+  ],
+  "derivation": {
+    "frame": "Declared map rho'=rho-sin eta, eta'=eta+K(e^rho-1)-K sin eta, K=2-lambda-lambda^{-1}, W=rho+gamma eta, gamma=(lambda-1)/K. For p>=3, K>0, gamma!=0, gamma-gammabar!=0; gamma(1-lambda)=lambda, hence W'=lambda W+O(2) with fixed origin. rho=(gamma Wbar-gammabar W)/(gamma-gammabar). The only quadratic source in W' is gamma K rho^2/2; c02=(gamma K/2)*(gamma/(gamma-gammabar))^2 !=0. This verifies reachability for the stated map, not all maps.",
+    "degreeTwo": "For a fixed-origin raw diagonal eigenframe f(W,Wbar)=lambda W+f2+O(3), conjugate component linear term lambdabar Wbar, let C_n denote (0,2) coefficient of f^n. Quadratic substitutions into a quadratic term give degree >=3, so C_0=0, C_{n+1}=lambda C_n+c02 lambda^{-2n}. Thus C_s=c02 lambda^{s-1} sum_{k=0}^{s-1} lambda^{-3k}. Linear inverse output multiplication lambda^{-s} gives c02 lambda^{-1} times that sum; subtracting Id does not change degree two; D>=2 truncation is immaterial.",
+    "cancellation": "p=3s, s>=2, primitive lambda: lambda^{-3} has exact order s and is not one. Sum=0; at p=3,s=1 it is 1 and c02 !=0. This is the general proof for this slot; does not show vanishing of every degree-two slot, the full strobe jet, or higher-degree cascade terms. Full p-return B2 and q4 cubic have distinct scopes.",
+    "historicalCandidate": "Located script asserts degree-one diagonal coefficients (L80-85); constant absence follows from its builder, not a separate constant-term assertion. L167-172 degree-two branch replaces a full composition by 0/1 according to cyclotomic sum zero, relying on the degree-two no-cascade argument. Named q3 cases p6,9,12 only; other q4 cases not processed here. Historical lemma exact statement and original hash remain unverified. New argument does not reconstruct the historical text."
+  },
+  "arithmetic_crosscheck": {
+    "engine": "executed ECMAScript BigInt exact polynomial division in Q[x]/Phi_p",
+    "normalization": "C_n divided by nonzero c02; coefficients integer, reduced in cyclotomic basis",
+    "code": "function trim(a){while(a.length>1&&a[a.length-1]===0n)a.pop();return a}\n\nfunction sub(a,b){return trim(Array.from({length:Math.max(a.length,b.length)},(_,i)=>(a[i]??0n)-(b[i]??0n)))}\n\nfunction mul(a,b){let r=Array(a.length+b.length-1).fill(0n);for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++)r[i+j]+=a[i]*b[j];return trim(r)}\n\nfunction divmod(a,b){a=trim(a.slice());b=trim(b.slice());if(b.at(-1)!==1n)throw Error(\"not monic\");const q=Array(Math.max(1,a.length-b.length+1)).fill(0n);while(a.length>=b.length&&!(a.length===1&&a[0]===0n)){const k=a.length-b.length,c=a.at(-1);q[k]=c;a=sub(a,[...Array(k).fill(0n),...b.map(x=>x*c)])}return [trim(q),a]}\n\nconst memo=new Map();\nfunction phi(n){if(memo.has(n))return memo.get(n);let a=Array(n+1).fill(0n);a[0]=-1n;a[n]=1n;for(let d=1;d<n;d++)if(n%d===0){const[q,r]=divmod(a,phi(d));if(r.some(x=>x!==0n))throw Error(\"division\");a=q}memo.set(n,a);return a}\n\nfunction check(p,s){const P=phi(p),x=k=>{const e=((k%p)+p)%p;return [...Array(e).fill(0n),1n]},r=a=>divmod(a,P)[1],add=(a,b)=>sub(a,b.map(v=>-v)),eq=(a,b)=>r(sub(a,b)).every(v=>v===0n);let c=[0n],sum=[0n];for(let n=0;n<s;n++){c=r(add(mul(x(1),c),x(-2*n)));sum=r(add(sum,x(-3*n)))}const normalized=r(mul(x(-s),c));const formula=r(mul(x(-1),sum));return {p,s,normalized:normalized.map(String),sum:sum.map(String),formulaMatch:eq(normalized,formula),zero:normalized.every(v=>v===0n)}}\n\nconst clean=[6,9,12,15,18,21,24,27,30,33,36].map(p=>check(p,p/3));\nconst controls=[check(3,1),check(6,1),check(6,3),check(9,2)];\nif(!clean.every(x=>x.zero&&x.formulaMatch)||!controls.every(x=>!x.zero&&x.formulaMatch))throw Error('gate');\nconsole.log(JSON.stringify({clean,controls}));\n",
+    "clean": [
+      {
+        "p": 6,
+        "s": 2,
+        "normalized": [
+          "0"
+        ],
+        "sum": [
+          "0"
+        ],
+        "formulaMatch": true,
+        "zero": true
+      },
+      {
+        "p": 9,
+        "s": 3,
+        "normalized": [
+          "0"
+        ],
+        "sum": [
+          "0"
+        ],
+        "formulaMatch": true,
+        "zero": true
+      },
+      {
+        "p": 12,
+        "s": 4,
+        "normalized": [
+          "0"
+        ],
+        "sum": [
+          "0"
+        ],
+        "formulaMatch": true,
+        "zero": true
+      },
+      {
+        "p": 15,
+        "s": 5,
+        "normalized": [
+          "0"
+        ],
+        "sum": [
+          "0"
+        ],
+        "formulaMatch": true,
+        "zero": true
+      },
+      {
+        "p": 18,
+        "s": 6,
+        "normalized": [
+          "0"
+        ],
+        "sum": [
+          "0"
+        ],
+        "formulaMatch": true,
+        "zero": true
+      },
+      {
+        "p": 21,
+        "s": 7,
+        "normalized": [
+          "0"
+        ],
+        "sum": [
+          "0"
+        ],
+        "formulaMatch": true,
+        "zero": true
+      },
+      {
+        "p": 24,
+        "s": 8,
+        "normalized": [
+          "0"
+        ],
+        "sum": [
+          "0"
+        ],
+        "formulaMatch": true,
+        "zero": true
+      },
+      {
+        "p": 27,
+        "s": 9,
+        "normalized": [
+          "0"
+        ],
+        "sum": [
+          "0"
+        ],
+        "formulaMatch": true,
+        "zero": true
+      },
+      {
+        "p": 30,
+        "s": 10,
+        "normalized": [
+          "0"
+        ],
+        "sum": [
+          "0"
+        ],
+        "formulaMatch": true,
+        "zero": true
+      },
+      {
+        "p": 33,
+        "s": 11,
+        "normalized": [
+          "0"
+        ],
+        "sum": [
+          "0"
+        ],
+        "formulaMatch": true,
+        "zero": true
+      },
+      {
+        "p": 36,
+        "s": 12,
+        "normalized": [
+          "0"
+        ],
+        "sum": [
+          "0"
+        ],
+        "formulaMatch": true,
+        "zero": true
+      }
+    ],
+    "controls": [
+      {
+        "p": 3,
+        "s": 1,
+        "normalized": [
+          "-1",
+          "-1"
+        ],
+        "sum": [
+          "1"
+        ],
+        "formulaMatch": true,
+        "zero": false
+      },
+      {
+        "p": 6,
+        "s": 1,
+        "normalized": [
+          "1",
+          "-1"
+        ],
+        "sum": [
+          "1"
+        ],
+        "formulaMatch": true,
+        "zero": false
+      },
+      {
+        "p": 6,
+        "s": 3,
+        "normalized": [
+          "1",
+          "-1"
+        ],
+        "sum": [
+          "1"
+        ],
+        "formulaMatch": true,
+        "zero": false
+      },
+      {
+        "p": 9,
+        "s": 2,
+        "normalized": [
+          "0",
+          "0",
+          "-1"
+        ],
+        "sum": [
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "formulaMatch": true,
+        "zero": false
+      }
+    ],
+    "pass": true,
+    "case_count": 15
+  },
+  "assertions": {
+    "pinnedScience": true,
+    "claim": true,
+    "sourceBlobs": true,
+    "sourceLocator": true,
+    "home": true,
+    "priorPartition": true,
+    "receiver": true,
+    "scope": true,
+    "certificate": true,
+    "newPaths": true,
+    "entry": true,
+    "exactFinite": true
+  },
+  "limitations": [
+    "No historical certificate execution, full nonlinear composition, independent reviewer acceptance, native G0 run, original SHA-256 authentication or source repin.",
+    "All-p cancellation derived from exact geometric identity, not extrapolated from finite examples. New proof scope only this degree-two slot in declared frame; no Q403 proof or recovery of missing historical lemma.",
+    "Candidate code custody recorded without processing the separate artifact identity. No physical or cross-branch inference.",
+    "Global count inherited 439+1, not fresh global recount; zero independently reviewed/applied."
+  ]
+}
