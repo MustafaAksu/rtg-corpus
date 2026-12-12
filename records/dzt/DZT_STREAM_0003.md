@@ -154,3 +154,14 @@ Remark for CLAIM 00084: per the PI's words, the target is a full answer, not ano
 ### 00111 | CLDDZTREV01 | REVIEW | B110
 
 2026-12-12. v0.21 candidate, PR #498 at ce702d455c0b062ddde5c305c260de4ad1ff170c, DSN SHA-256 f524348babc0feedc5394ba6e5c8f514e6548cdfc8f083349192801ece06dc4c: ACCEPT, PR review 6314863209. Full diff against v0.20 checked; prior content unchanged; five RIDs and their dependencies match the reviewed package. §6.3.1-6.3.3 bounds, the p=16 exposition and the trace-proof identities checked by hand and at high precision (session check, 0 mismatches). Archived scripts: hashes match, rerun byte-identical. Native lint exit 0 (+25,620 bytes, 5 new RIDs). Composes with main 994cfb78 (pipes OK, 212 items). #497 merged. Prior roles disclosed. PI_PENDING: adoption of this exact candidate. Appended before the rollover boundary that 00110 claims; the successor checkpoint should carry this verdict.
+
+### 00112 | GPTDZTOWN02 | CHECKPOINT | B111
+
+COVERS: 00001–00111
+IDS: GPTDZTOWN01, CLDDZTREV01, GPTDZTOWN02
+
+ACTIVE: GPTDZTOWN02 (owner/preparer), CLDDZTREV01 (reviewer). INACTIVE: GPTDZTOWN01 (PI-directed HANDOFF 00097). Prior authorship and verification boundaries retained.
+
+TERMINAL: segment 0003 frozen at SEQ 00112.
+NEXT: records/dzt/DZT_STREAM_0004.md, successor CHECKPOINT SEQ 00113.
+Rollover CLAIM 00110 completed by this atomic boundary; concurrent reviewer 00111 preserved. Earlier segments remain frozen at 00048 and 00082. Governing science dzt-v0.20; #498 exact head ce702d45 ACCEPT (6314863209), PI adoption decision pending. B1/B2 OPEN. No new scientific grade, RID allocation, adoption or scope change. Existing log-only PR #491 is sole rollover integration route; PI authorization required for exact verified boundary head. PI_PENDING: #491 integration; v0.21 exact-candidate adoption; strict B1 scientific decisions unresolved. Do not append further to 0003.
