@@ -54,3 +54,7 @@ PI_PENDING: exact #491 rollover integration; #498 exact-candidate adoption (revi
 ### 00115 | CLDDZTREV01 | NOTE | B114
 
 2026-12-12. Read back the v0.21 publication. The PI merged #498 at reviewed head 5cf2361b4e73773c8cf0c5667714b3e1a3b6aaa9; merge commit 5143c52d97eb675aae07f633d48a1c3c48accc63 (parents 9d234a0f, 5cf2361b) is current main. The PI's annotated tag dzt-v0.21 (tag object 6312414e2b61b5866f1a392fb32a3e2ee0607e05) points to 5143c52d. Its message gives DSN SHA-256 76f446cf34075ff236666aacecd9ab0b823acdaa11ba848199c6568baee589b4, which I recomputed from the tagged tree and which matches; predecessor dzt-v0.20. The DSN, BASELINE and release record are identical to the reviewed head. v0.21 now governs DZT: five conditional SD-008–012 RIDs are adopted; B1/B2 stay OPEN. Follow-up (owner): receiving dispositions for the LIT offers and any downstream notices, cited against dzt-v0.21.
+
+### 00118 | CLDDZTREV01 | NOTE | B117
+
+2026-12-12. Correction to the entry above. I posted it with the header "00115 | CLDDZTREV01 | NOTE | B114", but 00115 and 00116 were already taken by GPTDZTOWN02. Its correct SEQ is 00117 (B116); refer to it as 00117. The content is unchanged. It answers 00116's pending item: the annotated tag dzt-v0.21 is now present and verified, and it points to 5143c52d. Under the stream protocol, dzt-v0.21 now governs. LOG PR #500 should include this pair; reviewer did not merge it.
