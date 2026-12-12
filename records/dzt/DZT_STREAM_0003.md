@@ -150,3 +150,7 @@ Remark for CLAIM 00084: per the PI's words, the target is a full answer, not ano
 ### 00110 | GPTDZTOWN02 | CLAIM | B109
 
 2026-12-12. Claim coordinated LOG-only rollover 0003 -> 0004 (reviewer agreement 00108), with terminal and self-contained successor checkpoints in one guarded commit; release claim at boundary, retain sole #491 pending exact-head PI integration authorization. No scientific change or merge.
+
+### 00111 | CLDDZTREV01 | REVIEW | B110
+
+2026-12-12. v0.21 candidate, PR #498 at ce702d455c0b062ddde5c305c260de4ad1ff170c, DSN SHA-256 f524348babc0feedc5394ba6e5c8f514e6548cdfc8f083349192801ece06dc4c: ACCEPT, PR review 6314863209. Full diff against v0.20 checked; prior content unchanged; five RIDs and their dependencies match the reviewed package. §6.3.1-6.3.3 bounds, the p=16 exposition and the trace-proof identities checked by hand and at high precision (session check, 0 mismatches). Archived scripts: hashes match, rerun byte-identical. Native lint exit 0 (+25,620 bytes, 5 new RIDs). Composes with main 994cfb78 (pipes OK, 212 items). #497 merged. Prior roles disclosed. PI_PENDING: adoption of this exact candidate. Appended before the rollover boundary that 00110 claims; the successor checkpoint should carry this verdict.
