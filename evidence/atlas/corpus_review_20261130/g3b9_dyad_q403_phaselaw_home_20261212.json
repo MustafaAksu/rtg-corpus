@@ -1,0 +1,763 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.14",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN08",
+  "claim": "00229",
+  "parent": "3a9e03a739473e5b41653b4e8d7308e549121fe2",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+    },
+    "AZ": {
+      "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a"
+    },
+    "DZT": {
+      "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9"
+    },
+    "NUMGEN": {
+      "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa"
+    },
+    "PROG": {
+      "path": "dsn/RTG_PROGRAMME_OVERVIEW.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "08bf37c38ef162f4e5b57d2654bf6b47d11d61ec"
+    },
+    "RECOG": {
+      "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p0_candidate_home_20261212.json",
+      "git_blob": "bcc7c784fc5f8fe4a643109f38fda7a47c709bca"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q3_deg2_cancel_home_20261212.json",
+      "git_blob": "7a0acdc186ebf0207fbd7a46749d529abe378dee"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 440,
+    "cumulative_B9_dispositions": 441,
+    "remaining_prior_identity_rows": 284,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 1,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 36,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 28,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 1,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-THM-Q403-PHASELAW",
+      "home": 449,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_Q403_PHASELAW_WITH_EMBEDDING_AND_CUSTODY_GUARDS",
+      "scope": "Selected K_p map, raw W_p, q=4, p=4s>=8, I=L^s=i for principal root; cubic (0,3) strobe only. No generic-s, normalized-chart, physical, or signed norm claim.",
+      "repair": "Retain sole D2.L2 L449 THM for the raw W_p subgroup coefficient q=4, p=4s, s>=2 with principal primitive root L=exp(2*pi*i/p), I=L^s=i. Inverse linear part is not a nonlinear normalizer. Preserve three paths, direct cubic cancellation and ordered quadratic pairs, denominator guard, real-subfield conjugation and p=8 zero/undefined phase. The named embedding has M_p>0 for p>=12, hence actual argument pi/2+6*pi/p; not a claim about all embeddings or sign of N_+(M_p). The exact amplitude and large-p expansion are already A-DYAD-17/FC-DYAD-31 SESSION deductions; preserve as proposed referral, not owner closure. Retain NUMGEN .18 actual boundary import (DYAD §7.0 summary .22 not a repin), DZT .24 conditional norm and AZ .24 reference-only, PROG IF12 and RECOG p8 distinct scope. Qualify Atlas L450 blanket absence using located candidate paths and intake identity levels, without artifact disposition, historical replay or source repin.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-16",
+        "A-DYAD-17",
+        "A-DYAD-18",
+        "A-DYAD-20",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; DYAD/Atlas/DZT/NUMGEN/AZ tag-to-frozen Git blob matches; new local symbolic derivation and full degree-three cyclotomic composition at 12 horizons; historical candidates read, not rerun or authenticated; no independent receiving acceptance.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 689,
+        "decl_text": "`[THM]` `[proof: exact algebraic identity]` `[scope: all $p=4s$, $s\\ge2$]` `[RID: DYAD-THM-Q403-PHASELAW]` **Cubic cascade $q=4,(0,3)$ all-$p$ phase/factorization law — CLOSED (v6.4.9).** For the subgroup-strobe cascade coefficient $Q_p=[\\lambda^{-s}f_p^s-\\mathrm{Id}]^W_{(0,3)}$ with $s=p/4$, $\\lambda=\\zeta_p$, on the family $p=4s$, $s\\ge2$:",
+        "statement_ranges": [
+          [
+            87,
+            87
+          ],
+          [
+            201,
+            201
+          ],
+          [
+            210,
+            210
+          ],
+          [
+            635,
+            636
+          ],
+          [
+            678,
+            680
+          ],
+          [
+            684,
+            695
+          ],
+          [
+            1115,
+            1115
+          ],
+          [
+            1243,
+            1244
+          ],
+          [
+            1278,
+            1278
+          ],
+          [
+            1430,
+            1430
+          ],
+          [
+            1520,
+            1520
+          ],
+          [
+            1590,
+            1590
+          ],
+          [
+            1606,
+            1614
+          ],
+          [
+            1627,
+            1627
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              87,
+              87
+            ],
+            "text": "`[ALG]` `[family: p=5,6,7]` **OPEN 9 finite ledger sealed.** Raw cubic theorem `[THM]`; one-step ledger exact for $p=5,6,7$; $G_{\\rm lattice}(5)=0$ `[ALG]` — unique non-trivial degree-4 lattice bridge cancellation. Sub-horizon inheritance conjecture `[RETRACTED]` `[scope: reframed]`: $G_{04}(10)=0$ is an instance of the observed degree-4 raw-vanishing pattern, not divisor inheritance. Universal $q=4,(0,3)$ cancellation `[FAIL]` (channel survives for $p\\ge12$); cascade boundary $p=12,q=4,(0,3)$: exact value $-13+15\\sqrt{3}/2\\ne0$, modulus $\\approx 0.0096$. The surviving value is now characterized all-$p$: $Q_p=i\\zeta_p^3 M_p$, $M_p\\in\\mathbb{Q}(\\zeta_p)^+$ `[THM]` `[proof: exact algebraic identity]` (DYAD-THM-Q403-PHASELAW, §6.11)."
+          },
+          {
+            "range": [
+              201,
+              201
+            ],
+            "text": "- $q=4,(0,3)$ all-$p$ phase/factorization law $Q_p=i\\zeta_p^3 M_p$, $M_p\\in\\mathbb{Q}(\\zeta_p)^+$ (family $p=4s$, $s\\ge2$): `[THM]` `[proof: exact algebraic identity]` ✓ `DYAD-THM-Q403-PHASELAW`"
+          },
+          {
+            "range": [
+              210,
+              210
+            ],
+            "text": "- Exact cubic cascade formula for $q=4,(0,3)$: **CLOSED (v6.4.9)** `[THM]` `[proof: exact algebraic identity]` — all-$p$ closed form, $Q_p=i\\zeta_p^3 M_p$, $M_p\\in\\mathbb{Q}(\\zeta_p)^+$ (DYAD-THM-Q403-PHASELAW)"
+          },
+          {
+            "range": [
+              635,
+              636
+            ],
+            "text": "`[ALG]` [RID: DYAD-ALG-KP-FRAME-SCALE] `[v6.4.20; RID registered at adoption, 21 Oct 2026]` `[proof: exact algebra; `dyad_p1_math_checks.py` P1-1]` **Frame qualifier for the bridge lemma.** The lemma holds in each linear eigenframe for that frame's one-step coefficient. For the declared $K_p$ family the two frames in use are $Z$ ($\\eta=Z+\\bar Z$, $\\rho=uZ+\\bar u\\bar Z$, $u=1/(1-\\lambda)$; RECOG) and $W_p=\\rho+\\tfrac{\\lambda-1}{K_p}\\eta$ (Dyadic; the §1 frame at $p=6$). Since $\\bar u+\\tfrac{\\lambda-1}{K_p}=0$ and $u=\\tfrac12+\\tfrac i2\\cot(\\pi/p)$,\n$$W_p=i\\cot(\\pi/p)\\,Z .$$"
+          },
+          {
+            "range": [
+              678,
+              680
+            ],
+            "text": "`[ALG]` **Subgroup-charge projector formalism.** Current OPEN 9 canonical objects: $\\mathcal{Q}(p)$, $s=p/q$, $\\chi_p(a,b)=a-b-1\\pmod p$, $K^{\\rm extra}_{p,q}$ with $|K^{\\rm extra}_{p,q}|=s-1$, $\\Pi^{\\rm extra}_{p,q}$, $J^{extra,raw}_{p,q,D}$, $\\mathcal{B}^{extra}_{p,q,D}$, $Z^{\\rm miss}_{p,q,D}$, $C^{\\rm mult}_{\\rm sub}$, $C^{\\rm uniq}_{\\rm sub}$, $\\Delta_{\\rm overlap}$. Eight of these objects ($\\mathcal Q(p)$, $\\Pi^{\\rm extra}_{p,q}$, $J^{extra,raw}_{p,q,D}$, $\\mathcal B^{extra}_{p,q,D}$, $Z^{\\rm miss}_{p,q,D}$, $C^{\\rm mult}_{\\rm sub}$, $C^{\\rm uniq}_{\\rm sub}$, $\\Delta_{\\rm overlap}$) have no recovered definition (Appendix D). Named source: the OPEN 9 owner working files of the v5.4.x series beyond `OPEN9_arithmetic_horizon_definitions.md`; next step: the owner locates them and records the definitions, or records them as unrecoverable.\n\n`[ALG]` **Eigenframe linear-part lemma.** Anchors the degree-2 no-cascade bypass. Its statement is not recovered (Appendix D); named source: the OPEN 9 owner working files of the v5.4.x series; next step: the owner recovers and records the statement."
+          },
+          {
+            "range": [
+              684,
+              695
+            ],
+            "text": "- $p=8,q=4,(0,3)$: cancellation exact ($Q_8=0$ zero degeneracy).\n- $p=12,q=4,(0,3)$: cascade boundary, exact value $-13+15\\sqrt{3}/2\\ne0$, modulus $\\approx0.0096$.\n\n`[FAIL]` Universal $q=4,(0,3)$ cancellation (the channel does NOT cancel for $p\\ge12$; superseded in scope by the all-$p$ phase-law theorem below, which characterizes the surviving value).\n\n`[THM]` `[proof: exact algebraic identity]` `[scope: all $p=4s$, $s\\ge2$]` `[RID: DYAD-THM-Q403-PHASELAW]` **Cubic cascade $q=4,(0,3)$ all-$p$ phase/factorization law — CLOSED (v6.4.9).** For the subgroup-strobe cascade coefficient $Q_p=[\\lambda^{-s}f_p^s-\\mathrm{Id}]^W_{(0,3)}$ with $s=p/4$, $\\lambda=\\zeta_p$, on the family $p=4s$, $s\\ge2$:\n$$Q_p=i\\,\\zeta_p^3\\,M_p,\\qquad M_p=\\frac{Q_p}{i\\zeta_p^3}\\in\\mathbb{Q}(\\zeta_p)^+,$$\ni.e. the value factors as a universal phase direction $i\\zeta_p^3$ times a real amplitude in the maximal real subfield. Equivalently $\\arg(Q_p)=\\tfrac{\\pi}{2}+\\tfrac{6\\pi}{p}$ for the nonzero cases ($p\\ge12$); $p=8$ is the zero degeneracy ($Q_8=0$, phase undefined). **Closed form** (with $L=\\zeta_p$, $I=L^{p/4}=i$ forced on the family):\n$$Q(L,I)=\\frac{L^5\\,(IL^2+I-L^2+1)}{2(L+1)^4(L^2+L+1)}.$$\n**Proof** by the degree-3 near-identity recursion $(\\mathcal H_s)_3=\\sum_j H_{j,3}+\\sum_{j<k}DH_{k,2}\\cdot H_{j,2}$ ($\\mathcal H_s=L^{-s}f^s$, $H_j=L^{-j}hL^j$, $h=L^{-1}f$): degree counting bounds the insertion depth to $\\le2$ for the degree-3 channel, so exactly three paths feed $W_{(0,3)}$ — one cubic ($h^W_{(0,3)}$, charge $-4$, which cancels by the leading-cancellation sum $S_{-4}=0$, i.e. LEAD) and two ordered quadratic–quadratic paths (charges $(-1,-3)$ and $(-3,-1)$). The collapsed single/ordered-double sums use $L^{cs}=I^c$ at $s=p/4$. The remainder relation\n$$\\sigma_{-1}(Q)=-L^{-6}Q,\\qquad \\sigma_{-1}:L\\mapsto L^{-1},\\ I\\mapsto -I$$\nis an exact symbolic identity over $\\mathbb{Q}(I)(L)$ (holds with $I$ a free symbol), giving $\\sigma_{-1}(A_p)=\\zeta_p^{-6}A_p$ for $A_p=[f^s]^W_{(0,3)}=iQ_p$, hence $M_p$ is $\\sigma_{-1}$-fixed (real subfield). Denominator $2(L+1)^4(L^2+L+1)$ is nonzero for primitive $p$-th roots with $4\\mid p$. **Verification:** closed form reproduces the certified in-field extractor values exactly at $p=8,12,\\dots,52$ (independent method); three-path derivation, $h$-coefficient cross-check, and $\\sigma_{-1}$ identity all symbolic. **Scope:** family statement for $p=4s$ via the forced collapse $I=\\zeta_p^{p/4}=i$; NOT a generic-$s$ formula. The four supporting links are all-$p$: $\\lambda^{-s}=-i$ `[THM]`, reality `[THM]`, leading cancellation $S_{-4}=0$ `[THM]`, remainder relation (R) `[THM]` `[proof: exact algebraic identity]`. [cert: q4_03_R_identity_certificate.py → CERTIFICATE PASS; q4_03_cascade_extract.py]"
+          },
+          {
+            "range": [
+              1115,
+              1115
+            ],
+            "text": "- **Consumer (acceptance recorded): `RTG_NUMBER_GENESIS_DSN`** — `DYAD-THM-PRIM-CTR` (seed admitted to the tube), `DYAD-THM-Q403-PHASELAW` and `DYAD-THM-LPHASE-ROWA-REMAINDER` (adopted use at §6.6, §9.1, pin `dyad-v6.4.22`); v1.21 (adopted 26 Oct 2026); `DYAD-ALG-P5-RADIAL` recorded by NUMGEN as the owner name of its $\\Delta Q_5$. Tube membership does not certify GAP-LOCK; GAP-LOCK is NUMGEN-owned (pointer below)."
+          },
+          {
+            "range": [
+              1243,
+              1244
+            ],
+            "text": "- [RID: DYAD-ART-Q403-CERT] :: `q4_03_R_identity_certificate.py` :: All-$p$ phase-law remainder-relation certificate (3-path derivation, $\\sigma_{-1}(Q)=-L^{-6}Q$ exact, denominator guard, horizon $p=8$–$52$); exits `CERTIFICATE PASS` :: `[ALG]`\n- [RID: DYAD-ART-Q403-EXTRACT] :: `q4_03_cascade_extract.py` :: Calibration-gated exact in-field extractor for $Q_p$ (gates on $p=8\\to0$, $p=12\\to-13+15\\sqrt3/2$) :: `[ALG]`"
+          },
+          {
+            "range": [
+              1278,
+              1278
+            ],
+            "text": "**v6.4.9 closure note:** the $q=4,(0,3)$ all-$p$ theorem (DYAD-THM-Q403-PHASELAW) was closed collaboratively — degree-counting diagnosis (insertion depth $\\le2$) and the three-path enumeration narrowed a stalled symbolic fit to a closed form; independent cross-checks against the certified in-field extractor confirm it reproduces the actual cascade object. Method note: the closure technique (degree-bound → finite charge-path enumeration → cyclotomic/collapse identity) is the same shape as the $b=5$ all-$p$ closure (cyclotomic non-division, DYAD-OPEN-B5-ALLP) — a twice-validated reusable strategy for all-$p$ frontiers."
+          },
+          {
+            "range": [
+              1430,
+              1430
+            ],
+            "text": "| $K_p$ family | $\\rho'=\\rho-\\sin\\eta$, $\\eta'=\\eta+K_p(e^\\rho-1)-K_p\\sin\\eta$, $K_p=2-2\\cos(2\\pi/p)$, $\\lambda=e^{2\\pi i/p}$ | OPEN9 definitions §1 |"
+          },
+          {
+            "range": [
+              1520,
+              1520
+            ],
+            "text": "| `DYAD-THM-Q403-PHASELAW` | THM | scope: all $p=4s$, $s\\ge2$ | §6.11 | `q4_03_R_identity_certificate.py` (DYAD-ART-Q403-CERT); `q4_03_cascade_extract.py` | not recorded | exact symbolic over $\\mathbb Q(I)(L)$ | all $p=4s$, $s\\ge2$; extractor $p=8$–$52$ |"
+          },
+          {
+            "range": [
+              1590,
+              1590
+            ],
+            "text": "| `DYAD-THM-Q403-PHASELAW` | historical (v6.4.9) | not recorded | not recorded | extractor is an independent method (owner) | — |"
+          },
+          {
+            "range": [
+              1606,
+              1614
+            ],
+            "text": "| DZT v0.8 §7 | DYAD-THM-Q403-PHASE-ALLP | historical note label | the theorem `DYAD-THM-Q403-PHASELAW` (§6.11); label from a non-DSN Dyadic phase-law note | no alias created; consumer repin to `DYAD-THM-Q403-PHASELAW` |\n| DZT v0.8 §7 | DYAD-THM-P1 | component of PHASELAW | universal direction factor $\\lambda^{-s}=\\zeta_p^{-p/4}=-i$ ($I=L^{p/4}=i$ in §6.11) | no separate RID |\n| DZT v0.8 §7 | DYAD-THM-REALITY | component of PHASELAW | conjugation/Galois $\\sigma_{-1}$ step of the §6.11 proof | no separate RID |\n| DZT v0.8 §7 | DYAD-THM-LEAD | component of PHASELAW | leading cancellation $S_{-4}=0$ (LEAD) in the §6.11 proof | no separate RID |\n| DZT v0.8 §7 | DYAD-THM-R | component of PHASELAW | remainder relation $\\sigma_{-1}(Q)=-L^{-6}Q$ (equivalently for $A_p$) | no separate RID |\n| DZT v0.8 §7 | DYAD-CF-Q403 | component of PHASELAW | closed form $Q(L,I)$ displayed in §6.11 | no separate RID |\n| DZT v0.8 §7 | DYAD-ALG-PHASELAW | historical note label | superseded finite-horizon phase law $\\arg Q_p=\\tfrac\\pi2+\\tfrac{6\\pi}p$ (now part of `DYAD-THM-Q403-PHASELAW`) | no alias created |\n| DZT v0.8 §7 | DYAD-ALG-CASCADE-P12 | unmatched | the §6.11 micro-certification $p=12,q=4,(0,3)$ value $-13+15\\sqrt3/2$ (no RID) | DZT marks it subsumed by its artifact string |\n| DZT v0.8 §7 | DYAD-ART-CASCADE-Q4-03 | artifact (correspondence not hash-verified) | content matches `DYAD-ART-Q403-EXTRACT` (`q4_03_cascade_extract.py`, gates $p=8\\to0$, $p=12\\to-13+15\\sqrt3/2$) | DZT prints extractor SHA-256 `ecdb805f…05eac2`; §8 prints no hash, so no byte identity is claimed |"
+          },
+          {
+            "range": [
+              1627,
+              1627
+            ],
+            "text": "| AZ v0.7 §4.1, §6, §8 | DYAD-THM-Q403-PHASELAW | exact match | `DYAD-THM-Q403-PHASELAW` | registered by AZ as closed |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 449,
+        "id": "DYAD-THM-Q403-PHASELAW",
+        "old_text": "DYAD-THM-Q403-PHASELAW THM (proof: exact algebraic identity) | p=4s, s≥2: Q_p=[λ^{−s}f_p^s−Id]^W_{(0,3)}=iζ_p³M_p, M_p∈ℚ(ζ_p)⁺; Q(L,I)=L⁵(IL²+I−L²+1)/(2(L+1)⁴(L²+L+1)), I=L^{p/4}=i; arg Q_p=π/2+6π/p (p≥12); Q₈=0; p=12: Q₁₂=−M₁₂=−13+15√3/2=−0.0096189 (modulus ≈0.0096); σ₋₁(Q)=−L⁻⁶Q exact in ℚ(I)(L); three paths (one cubic cancels S₋₄=0; two quadratic–quadratic) | ¬ generic-s formula | universal q=4,(0,3) cancellation FAIL | >NUMGEN (retires N-3C+ q=4 item; pin v6.4.18; NUMGEN grades RES[THM]), DZT (the assumption of DZT-THM-CASCADE-NORM-LAW and of the norm object; cited by this RID at dzt-v0.19 §7, its parts without separate RIDs), PROG (correct RID), AZ (import-ref at az-v0.7 §4.1.1, §8) | @DYAD§6.11",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          63,
+          "L0_INDEX",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          193,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          449,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          450,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          454,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          458,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          555,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          564,
+          "D2.L4",
+          "CONSTRAINT_MENTION"
+        ],
+        [
+          701,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 63,
+          "layer": "L0_INDEX",
+          "role": "INDEX_MENTION_NOT_HOME",
+          "text": "all-p cascade phase law · DYAD-THM-Q403-PHASELAW (D2) > DZT, AZ Thread A, PROG"
+        },
+        {
+          "line": 193,
+          "layer": "D1.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*ATLAS:checked-D1 | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: μ=6λ̄n₂₁ with n₂₁=⅛−7i√3/72 gives −½−i2√3/3 (= DYAD c₂₁ = RECOG μ₆(|k|=1)); c₁₁=−1/3 ⇔ RRF s₂=2h₂ (WW̄ coefficient −⅔); Im c=−(2/9)(m−m*), (2/9)²=4/81; PRIM-CTR decay from Q′≤Q−½Q²; narrow band k<N/6; LEM-RETRIG |d|≤2k; Finding A 2c=0; Gram spectrum; |ρ|→1/√12 fixed point of Δρ=S(1/6−2ρ²); RRF 2C₇=200 (C₇=100), 60 (C₇=30); 119/960<π; s₂=2h₂ = DYAD h₂ | source: P0 map = DYAD-DEF-PRIMITIVE-MAP; PROG cites DYAD-THM-Q403-PHASELAW (owner RID); PROG \"Legacy not an active scientific branch\" consistent with Legacy v0.7 limited module; atlas grade vocabulary = METH §8.1, D-* are not truth tags; OFN owner counts 11 DEF / 21 OPEN; Q_c^T consistent with TRIAD"
+        },
+        {
+          "line": 450,
+          "layer": "D2.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*DZT:imports-dyad (import record; no DZT claim; grades are the owner's) | DZT §7 imports from DYAD v6.4.24 by owner RID only: DYAD-THM-Q403-PHASELAW, with its parts named without separate RIDs as DYAD App F classifies them (universal direction λ^{−s}=ζ_p^{−p/4}=−i ∀4|p; reality relation f^{W̄}_{(b,a)}=conj f^W_{(a,b)}, J(f^s)=(Jf)^s, J realized by σ₋₁; leading (0,3) accumulation Σ_{k=0}^{s−1}ζ_p^{−4k}=0 (s≥2), so Q_p is the subleading remainder and Q₈=0; remainder relation σ₋₁(A_p)=ζ_p^{−6}A_p; the closed form, DZT-checked against the extractor at p=12,16,20,24,40,44,60, source-reported) · DYAD-ART-Q403-EXTRACT (Case-V values p=8–64; correspondence by content only: DZT's hashes ecdb805f…05eac2 and 14526cf1…7bec16 name files not in the repository, no byte identity) · DYAD-ART-Q403-CERT (not in the repository, not rerun) · DYAD-ALG-B5-ALLP-NONVANISHING · DYAD-ALG-VANISH-B2/B3/B4 · DYAD-ALG-P6-FACEFLUX; the p=8 and p=12 cascade values have no owner RID and are cited as text; the note labels of the dzt-v0.8 text are gone from the owner text | @DZT§7"
+        },
+        {
+          "line": 454,
+          "layer": "D2.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*DZT:norm-object ALG (sc: object level, all p=4s≥12) | Q_p=iζ_p³M_p with M_p=Q_p/(iζ_p³)∈ℚ(ζ_p)⁺ (DYAD THM, imported) ⇒ N_+(M_p)∈ℚ well-defined for all p=4s≥12; M_p real, its sign not asserted; values and anomaly pattern: DZT-THM-CASCADE-NORM-LAW | <DYAD-THM-Q403-PHASELAW | @DZT§6.3"
+        },
+        {
+          "line": 458,
+          "layer": "D2.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "DZT-THM-CASCADE-NORM-LAW THM (assuming: DYAD-THM-Q403-PHASELAW; proof: written derivation) | ∀p=4s≥12: |N_+(M_p)|=ℓ(p)²/2^{d_p}, d_p=φ(p)/4+[p=2^k]+[p=3·2^k]; ℓ(p)=ℓ if p=8ℓ^a (ℓ an odd prime, ℓ^a≡1 mod 4), ℓ(p)=1 otherwise; so the odd-prime anomalies are exactly p=8ℓ^a, ℓ^a≡1 mod 4 (20 for p≤1000; p=40 the only one on the 14-point table), with |N_+(M_{8ℓ^a})|=ℓ²/2^{φ(ℓ^a)}, and the denominator is always 2^{d_p}; the mod-4 gate is the order of L^{s−2} (for p=8q: q if q≡1 mod 4, 2q if q≡3 mod 4); proof by cyclotomic norms N(1−η)=Φ_n(1)^{φ(p)/φ(n)} on A_s=(I−1)L²(1−L^{s−2}) | ¬ the sign of N_+(M_p) (not part of the statement); ¬ p=8 (Q₈=0, outside the statement); ¬ unconditional (the imported Dyadic closed form is assumed); ¬ a bearing on RH or prime distribution (SG-DZT-4) | contains as finite cases: DZT-ALG-CASCADE-NORM (p=12–64) and DZT-ALG-CASCADE-ANOMALY-SET (p≤1000) | closes DZT-OPEN-NORM-LAW (0B-R) | retires the earlier [HYP] reading of the mod-4 gate as the reality of ℚ(√q)⊂ℚ(ζ_q)⁺ (owner [SUPERSEDED] DZT19-C01: no quadratic subfield enters; fails at q=9, p=72) | <DYAD-THM-Q403-PHASELAW (the closed form of Q_p and M_p=Q_p/(iζ_p³)∈ℚ(ζ_p)⁺; owned by DYAD) | proof sources (owner §9): the recovered DZT proof notes (odd support; denominator), the LIT note DZT_NORM_LAW_PROOF_NOTE.md (rtg-lit 8e2fb5cb), the owner review records/dzt/DZT_NORM_LAW_OWNER_REVIEW.md, the independent review 5983698371; grade, RID and entry by edition: PI, 20 Nov 2026 | cert DZT-ART-NORMLAW-CHECK (evidence/dzt/norm_law_review/dzt_norm_law_review_check.py, in the repository: exact integer resultants for 12≤p≤4000, every norm of the proof and the law, signed products p≤1000, six negative controls; run for the owner review on 19 Nov 2026, not rerun here; a finite check, not the proof) @DZT§6.3"
+        },
+        {
+          "line": 555,
+          "layer": "D2.L3",
+          "role": "SHARED_FRONTIER_MENTION",
+          "text": "**arithmetic transforms** DZT-OPEN-REPRODUCTION-AUDIT (0A) CLOSED finite horizon · DZT-OPEN-NORM-LAW (0B-R) CLOSED by DZT-THM-CASCADE-NORM-LAW (all p=4s≥12, assuming DYAD-THM-Q403-PHASELAW; D2.L2) · DZT-OPEN-LOCAL-FORMAL-ZETA (B1): ζ_loc(z)=exp(Σ_mW_mz^m/m), W_m from Q_true contraction or certified p-step channel data (weights unspecified), local only · DZT-OPEN-ANALYTIC-ZETA (B2, deferred): needs operator type (Perron–Frobenius/Koopman/weighted Ruelle), domain, function space, weight, periodic-point finiteness; elliptic P₁, hyperbolic P₂, nonconstant det; branch accounting for det(I−DT^m) on resonant orbits."
+        },
+        {
+          "line": 564,
+          "layer": "D2.L4",
+          "role": "CONSTRAINT_MENTION",
+          "text": "**DZT guards** SG-DZT-1 no AZ Thread-C graph-zeta (Hashimoto/Ihara) carryover; shared \"zeta\" vocabulary ≠ bridge (≡ SG-AZ-7) · SG-DZT-2 continuous only; no ℤ_N/discrete observable · SG-DZT-3 DYAD owns OPEN 9 facts; DZT diagnostics reproduce or predict, prediction confirmed only by DYAD enumeration · SG-DZT-4 no RH / prime-distribution reading; primes only via named RTG mechanisms (divisor structure, cyclic closure, subgroup charge, cyclotomic sum/divisibility, missing slot, secular inclusion) (≡ SG-AZ-1/2) · SG-DZT-5 no OPEN-M amplitude import (no σ_f resolution) · SG-DZT-6 OPEN-P0 ceiling · SG-DZT-7 λ₆≠ζ_p except p=6 · SG-DZT-8 no lookup-table transform (must map zero locus/resultant/norm/valuation/special value/functional relation onto a certified DYAD fact; pure relabeling = FAIL). High-risk: DZT does not prove all-p b=5 survival; the amplitude-norm law is [THM] only under DYAD-THM-Q403-PHASELAW and says nothing about the sign of N_+(M_p); the 2-power law is falsified; no zeta-continuation/Euler-product reading; no relation to AZ without bridge."
+        },
+        {
+          "line": 701,
+          "layer": "D3.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*RECOG:p8 ALG | p=8 zero degeneracy belongs to the q=4,(0,3) strobe channel only; cubic ν₃(ζ₈)≠0 | ¬ μ₈=0 | ≡ DYAD-THM-Q403-PHASELAW (Q₈=0) | @§5"
+        },
+        {
+          "line": 1365,
+          "role": "ABBREVIATED_REFERENCE_NOT_HOME",
+          "text": "*AZ:A-ledger (→ D2 reference-only edges; each owner result is cited once, in AZ §8; pin dyad-v6.4.24 — read at dyad-v6.4.23 and synchronized, no cited statement differs) | DYAD raw cubic (raw one-step map, p≥3; carried with the owner caveat on the historical proposition), P567 ledger, GLATTICE5, VANISH-B2/B3/B4, B5-ALLP-NONVANISHING (DYAD-OPEN-B5-ALLP named as the closed lifecycle identifier), DIRECT-WEIGHT, CROSS-IDENTITY, Q3-DEG2-CANCEL, Q403-PHASELAW (closed; import-ref), subgroup-charge 𝒬(p) (named sub-items of DYAD-OPEN-P-RESONANCE; eight projector objects not recovered at the owner), P6-FACEFLUX; *AZ:A-heur \"operative arithmetic = divisor structure, subgroup charge, cyclotomic cancellation, not primality\" (AZ §4.1.3) @AZ§8"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            519,
+            519
+          ],
+          "text": "- [RID: DYAD-THM-Q403-PHASELAW] :: cubic cascade $q=4,(0,3)$ phase/factorization law, $p=4s$, $s\\ge2$; $p=8$ is the zero degeneracy ($Q_8=0$). This closes the exact cascade formula for the family $p=4s$; it is not a generic-$s$ formula. :: `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 §6.11 :: `[THM]` `[scope: all $p=4s$, $s\\ge2$]`",
+          "status": "REFERENCE_ONLY_AT_DYAD_6.4.24"
+        },
+        {
+          "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+          "range": [
+            56,
+            62
+          ],
+          "text": "where $F_C$ is the Dyadic coefficient field fixed by the source convention and $\\mathbb{Q}(\\zeta_p)$ is the $p$-step cyclotomic field. **Cascade correction:** for the $q=4,(0,3)$ cascade family the channel value is generically complex and lives in the full $\\mathbb{Q}(\\zeta_p)$; the natural real invariant is taken in the **maximal real subfield $\\mathbb{Q}(\\zeta_p)^+$** (degree $\\varphi(p)/2$ over $\\mathbb{Q}$), via $M_p=Q_p/(i\\zeta_p^3)\\in\\mathbb{Q}(\\zeta_p)^+$ and the norm $N_{\\mathbb{Q}(\\zeta_p)^+/\\mathbb{Q}}(M_p)$. The earlier \"coefficients in $\\mathbb{Q}(\\sqrt3)$\" reading is a **$p=12$-only** artifact: $\\mathbb{Q}(\\zeta_{12})^+=\\mathbb{Q}(\\sqrt3)$, whereas $p=8$ is the zero degeneracy ($Q_8=0$, and $\\mathbb{Q}(\\zeta_8)^+=\\mathbb{Q}(\\sqrt2)\\ne\\mathbb{Q}(\\sqrt3)$). It is not the family law. `[RID: DZT-DEF-AMBIENT-FIELD]`\n\n`[ALG]` **$p=12$ reduced norm.** The certified cascade value $v=-13+\\tfrac{15\\sqrt3}{2}$ (Dyadic, channel $(4,(0,3))$, $p=12$) has $N_{\\mathbb{Q}(\\sqrt3)/\\mathbb{Q}}(v)=\\tfrac14$; it is the $\\varphi(12)/2=2$ case of the amplitude norm below. Statement: §6.3, DZT-ALG-P12-NORM.\n\n`[ALG]` `[scope: validation table p=12–64, 14 points]` **Amplitude norm.** With $M_p=Q_p/(i\\zeta_p^3)\\in\\mathbb{Q}(\\zeta_p)^+$ (Dyadic all-$p$ factorization, DYAD-THM-Q403-PHASELAW), $\\lvert N_{\\mathbb{Q}(\\zeta_p)^+/\\mathbb{Q}}(M_p)\\rvert$ is rational at every audited point. The tabulated values are absolute values; their sign is not determined here. The canonical computation is the closed-form audit for $p\\le1000$. Statement and values: §6.3, DZT-ALG-CASCADE-NORM.\n\n`[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]` **Amplitude-norm law.** For every $p=4s\\ge12$, $\\lvert N_+(M_p)\\rvert=\\ell(p)^2/2^{d_p}$ with $d_p=\\varphi(p)/4+[p=2^k]+[p=3\\cdot2^k]$, where $\\ell(p)=\\ell$ if $p=8\\ell^a$ ($\\ell$ an odd prime, $\\ell^a\\equiv1\\!\\pmod4$) and $1$ otherwise. The odd-prime anomalies are exactly these points (20 for $p\\le1000$; on the 14-point table only $p=40$). The sign is not part of the statement. Statement and proof: §6.3, DZT-THM-CASCADE-NORM-LAW.",
+          "status": "REAL_SUBFIELD_AND_CONDITIONAL_ABSOLUTE_NORM"
+        },
+        {
+          "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+          "range": [
+            213,
+            218
+          ],
+          "text": "`[import-ref]` `[THM]` `[import: RTG_DYADIC_OSCILLATOR_DSN v6.4.24 §6.11 | DYAD-THM-Q403-PHASELAW]` Each $q=4,(0,3)$ cascade value (Dyadic extraction DYAD-ART-Q403-EXTRACT; closed form in §7) factors as $Q_p=i\\zeta_p^3 M_p$ with $M_p=Q_p/(i\\zeta_p^3)\\in\\mathbb{Q}(\\zeta_p)^+$ for all $p=4s\\ge12$ ($p=8$ the zero degeneracy); the direction $i\\zeta_p^3$ is universal ($\\lambda^{-s}=-i$). $M_p$ is a real algebraic number whose sign is not asserted here. DZT's pointwise re-verification at the audited $p$ (incl. $p=40$) corroborates the Dyadic theorem; the all-$p$ proof is Dyadic-owned. `[ALG]` `[scope: object-level, all p=4s≥12]` Hence the norm $N_{\\mathbb{Q}(\\zeta_p)^+/\\mathbb{Q}}(M_p)\\in\\mathbb{Q}$ is a well-defined invariant for all $p=4s\\ge12$; its *values and anomaly pattern* are finite-horizon (below).\n\n`[THM]` `[assuming: DYAD-THM-Q403-PHASELAW]` `[proof: written derivation]` `[RID: DZT-THM-CASCADE-NORM-LAW]` **Amplitude-norm law.** For every $p=4s\\ge12$,\n$$\\lvert N_+(M_p)\\rvert=\\frac{\\ell(p)^2}{2^{d_p}},\\qquad d_p=\\frac{\\varphi(p)}{4}+[p=2^k]+[p=3\\cdot2^k],$$\nwhere $\\ell(p)=\\ell$ if $p=8\\ell^a$ with $\\ell$ an odd prime and $\\ell^a\\equiv1\\!\\pmod4$, and $\\ell(p)=1$ otherwise. Hence the odd part of the numerator is $\\ell^2$ exactly at the points $p=8\\ell^a$, $\\ell^a\\equiv1\\!\\pmod4$, and $1$ elsewhere; the denominator is always $2^{d_p}$; on that set $\\lvert N_+(M_{8\\ell^a})\\rvert=\\ell^2/2^{\\varphi(\\ell^a)}$. The sign of $N_+(M_p)$ is not part of the statement. The assumption is the imported closed form of $Q_p$ (§7); $L=\\zeta_p$ and $I=L^s$ are field elements of $K=\\mathbb{Q}(\\zeta_p)$.\n*Proof.* (i) Roots of unity in $K$ have norm 1 and $M_p\\in K^+$, so $N_+(M_p)^2=N_{K/\\mathbb{Q}}(M_p)=N_{K/\\mathbb{Q}}(A_s)\\big/\\big(N_{K/\\mathbb{Q}}(2)\\,N_{K/\\mathbb{Q}}(L+1)^4\\,N_{K/\\mathbb{Q}}(L^2+L+1)\\big)$ with $A_s=IL^2+I-L^2+1$. (ii) $A_s=(I-1)(L^2-I)$ and $L^2-I=L^2(1-L^{s-2})$. (iii) `[MATH]` For $\\eta\\in K$ of exact order $n>1$: $N_{K/\\mathbb{Q}}(1-\\eta)=\\Phi_n(1)^{\\varphi(p)/\\varphi(n)}$, with $\\Phi_n(1)=\\ell$ if $n=\\ell^a$ and $\\Phi_n(1)=1$ otherwise. (iv) By (iii): $N(2)=2^{\\varphi(p)}$; $N(I-1)=2^{\\varphi(p)/2}$ ($I$ has order 4; $I-1$ is not a unit); $N(L+1)=2$ if $p=2^k$ and $1$ otherwise ($1+L=1-L^{2s+1}$, of order $p$); $N(L^2+L+1)=4$ if $p=3\\cdot2^k$ and $1$ otherwise ($L^2+L+1=(1-L^3)/(1-L)$). The order of $L^{s-2}$ is $n=p/\\gcd(p,s-2)$; with $p=2^\\alpha m$, $m$ odd: $n=p$ if $\\alpha=2$; $n=2^{\\alpha-1}m$ if $\\alpha\\ge4$; and for $p=8q$, $n=q$ if $q\\equiv1\\!\\pmod4$ and $n=2q$ if $q\\equiv3\\!\\pmod4$. So $N(1-L^{s-2})=\\ell^4$ if $p=8\\ell^a$ with $\\ell^a\\equiv1\\!\\pmod4$, $4$ if $p=2^k$, and $1$ otherwise; at $p=8$, $n=1$ and $Q_8=0$. (v) Assembling, $N_+(M_p)^2=2^{-\\varphi(p)/2}\\,\\ell(p)^4\\,4^{[p=2^k]}\\big/\\big(16^{[p=2^k]}\\,4^{[p=3\\cdot2^k]}\\big)$, the square of the stated value ($4\\mid\\varphi(p)$). $\\square$",
+          "status": "DZT_OWNER_NORM_CONDITIONAL"
+        },
+        {
+          "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+          "range": [
+            252,
+            257
+          ],
+          "text": "- [RID: DYAD-THM-Q403-PHASELAW] :: for $p=4s$, $s\\ge2$: $\\sigma_{-1}(Q)=-L^{-6}Q$ for the closed form $Q=L^5(IL^2+I-L^2+1)/[2(L+1)^4(L^2+L+1)]$, $L=\\zeta_p$, $I=L^{p/4}=i$; hence $Q_p=i\\zeta_p^3M_p$ with $M_p=Q_p/(i\\zeta_p^3)\\in\\mathbb{Q}(\\zeta_p)^+$ ($p=8$ the zero degeneracy; nonzero phase law from $p=12$) :: Dyadic v6.4.24 §6.11 :: §6.3 norm object; the assumption of DZT-THM-CASCADE-NORM-LAW; closed-form audit :: dyadic map, $4\\mid p$\n  Source status: `[THM]` `[proof: exact algebraic identity]`. Its parts at the owner carry no separate RIDs (owner Appendix F, `dyad-v6.4.24`): the universal direction $\\lambda^{-s}=\\zeta_p^{-p/4}=-i$ for all $4\\mid p$; the reality relation $f^{\\bar W}_{(b,a)}=\\overline{f^W_{(a,b)}}$, lifting through composition ($J(f^s)=(Jf)^s$), with $J$ realized by the Galois automorphism $\\sigma_{-1}$; the leading $(0,3)$ accumulation $\\sum_{k=0}^{s-1}\\zeta_p^{-4k}=0$ for $s\\ge2$, so that $Q_p$ is the subleading remainder (total cancellation at $s=2$, i.e. $Q_8=0$); the remainder relation in its $A_p$-form, $\\sigma_{-1}(A_p)=\\zeta_p^{-6}A_p$; and the closed form above.\n  Verification: owner entry inspected (`EV-SRC-READ`). DZT checked the closed form against the Dyadic extractor at $p=12,16,20,24,40,44,60$ (source-reported). The owner certificate is DYAD-ART-Q403-CERT; not rerun by DZT.\n- [RID: DYAD-ART-Q403-EXTRACT] :: exact in-field extractor `q4_03_cascade_extract.py` for the Case-V values $Q_p\\in\\mathbb{Q}(\\zeta_p)$ ($p=8$–$64$, $4\\mid p$): raw $R^{\\rm raw}_{p,4}=\\lambda^{-s}f_p^s-\\mathrm{Id}$, $s=p/4$, charge-projected on $K^{\\rm extra}_{p,4}$, $\\chi(a,b)=(a-b-1)\\bmod p$; calibration gates $p=8\\to0$, $p=12\\to-13+\\tfrac{15\\sqrt3}{2}$ :: Dyadic v6.4.24 §8 :: source of the Case-V values used for §6.3 and DZT-ALG-CASCADE-ROW :: dyadic map, $4\\mid p$, $p=8$–$64$\n  Source status: owner artifact `[ALG]`. Correspondence by content only: DZT cited the extractor with SHA-256 `ecdb805f…05eac2` and its horizon file with `14526cf1…7bec16`; the owner records no hash and neither file is in this repository, so no byte identity is claimed.\n- [RID: DYAD-ART-Q403-CERT] :: certificate `q4_03_R_identity_certificate.py`, exits `CERTIFICATE PASS` :: Dyadic v6.4.24 §8 :: proof artifact of DYAD-THM-Q403-PHASELAW :: —",
+          "status": "IMPORT_LEDGER_AND_CUSTODY"
+        },
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            134,
+            134
+          ],
+          "text": "`[RESULT] [from: THM]` `[import: RTG_DYADIC_OSCILLATOR_DSN_v6.4.18 §6.11 | DYAD-THM-Q403-PHASELAW]` **Upstream cascade item synchronized:** the formerly OPEN N-3C+ `q=4,(0,3)` exact cascade formula is CLOSED all-`p` in the Dyadic owner. Number Genesis imports the closure only as a boundary result; it does not re-own the nonlinear coefficient theorem.",
+          "status": "ACTUAL_BOUNDARY_IMPORT_AT_DYAD_6.4.18"
+        },
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            1517,
+            1525
+          ],
+          "text": "`[RESULT] [from: THM]` `[import: RTG_DYADIC_OSCILLATOR_DSN_v6.4.18 §6.11 | DYAD-THM-Q403-PHASELAW]` **All-`p` cascade closure imported.** On `p=4s`, `s>=2`, the Dyadic owner gives the exact subgroup-strobe coefficient\n\n```text\nQ(L,I) = L^5 (I L^2 + I - L^2 + 1) / (2 (L+1)^4 (L^2+L+1)),\nI = zeta_p^(p/4),\nQ_p = i zeta_p^3 M_p,   M_p in Q(zeta_p)^+,\n```\n\nwith `p=8` the exact zero degeneracy and nonzero survival for the later family as certified by the owner theorem. Number Genesis imports only the closure needed to retire its stale item; ownership of the nonlinear/cyclotomic theorem remains Dyadic.",
+          "status": "ACTUAL_CLOSURE_IMPORT_AT_DYAD_6.4.18"
+        },
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            2759,
+            2759
+          ],
+          "text": "| `q=4,(0,3)` all-`p` cascade closure | `[import: RTG_DYADIC_OSCILLATOR_DSN_v6.4.18 §6.11 | DYAD-THM-Q403-PHASELAW]` | retire stale N-3C+ item 5; representation/dynamics boundary | verified against owner source; `[v1.20.8]` unchanged in v6.4.18; ownership remains Dyadic |",
+          "status": "IMPORT_LEDGER_PIN_6.4.18"
+        },
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            2804,
+            2804
+          ],
+          "text": "| import | Dyadic | §6.1/§6.4 map and winding, SG-14, §6.11 DYAD-THM-Q403-PHASELAW, §6.14 DYAD-THM-PRIM-CTR | v6.4.18 (statements unchanged at v6.4.24) | `dyad-v6.4.24` | IF12 |",
+          "status": "CURRENT_SOURCE_SYNCHRONIZATION_DISTINCT_FROM_PROOF_PIN"
+        },
+        {
+          "path": "dsn/RTG_PROGRAMME_OVERVIEW.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "08bf37c38ef162f4e5b57d2654bf6b47d11d61ec",
+          "range": [
+            309,
+            309
+          ],
+          "text": "**DZT — Dyadic Arithmetic-Resonance Transform** (v0.19, `dzt-v0.19`). Owns channel-state, resultant/norm and transform diagnostics of Dyadic-owned coefficients; its §7 imports at `dyad-v6.4.24`. DZT-OPEN-NORM-LAW is closed at the scope of DZT-THM-CASCADE-NORM-LAW (absolute norm for p=4s≥12, conditional on DYAD-THM-Q403-PHASELAW; sign excluded). Level A retained; B1/B2 open. Not a Riemann-Hypothesis claim, AZ bridge or OPEN-M source calibration. Owner pass and Methodology v1.4 migration executed (§9.2).",
+          "status": "DZT_CONDITIONAL_SCOPE_CONTEXT"
+        },
+        {
+          "path": "dsn/RTG_PROGRAMME_OVERVIEW.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "08bf37c38ef162f4e5b57d2654bf6b47d11d61ec",
+          "range": [
+            435,
+            435
+          ],
+          "text": "| IF12 | DYAD → NUMGEN | declared-import | selected-map support for continuous history constructions; the L-PHASE row-A remainder | NUMGEN §9.1 | v6.4.18 (map, PRIM-CTR, Q403); v6.4.22 (`DYAD-THM-LPHASE-ROWA-REMAINDER`) |",
+          "status": "IF12_ACTUAL_PIN_6.4.18"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            328,
+            328
+          ],
+          "text": "| $p=8$ zero degeneracy | belongs to the $q=4,(0,3)$ strobe channel only; cubic $\\nu_3(\\zeta_8)\\ne0$ `[ALG]` | $\\mu_8=0$ | §6.10 |",
+          "status": "P8_STROBE_NOT_CUBIC_RETURN_ZERO"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-ALG-PROTECTION-MATRIX",
+    "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+    "DYAD-ALG-NF6",
+    "DYAD-ALG-NF6-OBS",
+    "DYAD-ALG-P5-RADIAL",
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "inspected_evidence": [
+    {
+      "path": "upload/corpus-originals-20261123/q4_03_R_identity_certificate.py",
+      "git_blob": "94380df14673713a1cd75d3b9e60775911844a02",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "owner_artifact": "DYAD-ART-Q403-CERT",
+      "status": "NAME_ONLY_LOCATED_CODE_READ_NOT_RERUN",
+      "intake": "L275 name-only, no recorded owner digest; intake reports dbbc4c5a46369aead6a0cc77c01335357eba7a4d76a2bed65902f068d01981e5; not freshly recomputed",
+      "notes": "Symbolic three paths and three conjugation checks; closed-form equality printed not explicitly exit-gated; horizon loop numeric and checks divisibility by 4, not s>=2 or equality against extractor. New session script gates exact equality and p=8,12 anchors."
+    },
+    {
+      "path": "upload/corpus-originals-20261123/q4_03_cascade_extract.py",
+      "git_blob": "2ba9ee8dfc516649a64b2f56dedc784be86ad282",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "owner_artifact": "DYAD-ART-Q403-EXTRACT",
+      "status": "NAME_AND_SHORT_DIGEST_INTAKE_MATCH_CODE_READ_NOT_RERUN",
+      "intake": "L274 intake reports ecdb805fd9a6ba443f452b409e6be95922feec92ed5f86047670fd44cd05eac2 matching DZT short digest ecdb805f…05eac2; no fresh SHA256 or authenticated historical bytes",
+      "notes": "Exact in-field per-p composition; docstring names p8,p12 calibration; located CLI does not explicitly assert these two values or validate family, only prints/saves. Historical horizon file hash 14526cf1…7bec16 not established by this check."
+    }
+  ],
+  "intake": {
+    "path": "evidence/atlas/intake/corpus_originals_20261123/intake_result.csv",
+    "git_blob": "9a21e42c7a118c421264bdc70f0ecf2ec803b88f",
+    "range": [
+      274,
+      275
+    ]
+  },
+  "missing_historical_paths": [
+    "Historical exact horizon file 14526cf1…7bec16 identity not established in this bounded check."
+  ],
+  "derivation": {
+    "frame": "K=2-L-L^-1, gamma=(L-1)/K=-L/(L-1), gammabar=1/(L-1). W=rho+gamma eta; rho=(W+L Wbar)/(L+1). For h=L^{-1}f (inverse diagonal linear map), u=h^W_02=L(L-1)/(2(L+1)^2), v=h^W_11=(L-1)/(L+1)^2, w=h^Wbar_02=-L*u. These follow from the sole quadratic term K*rho^2/2 of eta' and the fixed origin. Script verifies them symbolically.",
+    "paths": "For H_j=L^{-j}h L^j, order-three part of H_{s-1}...H_0 is sum_j H_{j,3}+sum_{j<k} DH_{k,2} H_{j,2}. Degree and component counting for W_(0,3): one direct cubic W03 (charge -4), two ordered quadratic pairs (outer W02 wrt Wbar times inner Wbar02, charges inner -1/outer -3; outer W11 wrt W times inner W02, charges inner -3/outer -1). Other derivatives or insertions cannot produce this monomial at degree 3. S_-4=0 since L^-4 order s>=2. S_-1=(1+I)L/(L-1), S_-3=(1-I)L^3/(L^3-1) when I^2=-1, I=L^s. Ordered sums are S_-3*L/(L-1) and S_-1*L^3/(L^3-1). Then Q=2*u*w*S_-3*L/(L-1)+v*u*S_-1*L^3/(L^3-1), exactly the owner expression. All divisions safe for p>=8. This is a new bounded session derivation of the already-adopted result; no historical proof recovery.",
+    "phase": "Symbolic sigma(Q)+L^-6 Q=0 under L->L^-1,I->-I. Hence M=Q/(i L^3) real in Q(L)^+. With theta=2*pi/p, numerator factor (i-1)L^2+i+1=2i L(cos(theta)-sin(theta)), (L+1)^4=16 L^2 cos(theta/2)^4, L^2+L+1=L(1+2cos(theta)). M=(cos(theta)-sin(theta))/(4(1+cos(theta))^2(1+2cos(theta)). At p=8 theta=pi/4 zero; at p>=12 theta<=pi/6 positive. Q12=-M12=-13+15sqrt(3)/2. No sign of field norm follows from this one embedding.",
+    "asymptotic": "Reverified prior A-DYAD-17/FC-DYAD-31 at audit L356-372: M(theta)=1/48-theta/48+theta^2/144-theta^3/72+O(theta^4). Thus |Q_p|=1/48-pi/(24p)+pi^2/(36p^2)-pi^3/(9p^3)+O(p^-4) on 4|p as p tends to infinity. Limit 1/48. Owner frontier L222 and Atlas L554 remain unchanged; propose owner disposition of exact large-p target, no novelty/closure claim."
+  },
+  "arithmetic_crosscheck": {
+    "engine": "executed local Python/SymPy 1.14.0; exact rational symbolic and Q[x]/Phi_p full degree-three composition",
+    "script": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q403_session_check_20261212.py",
+    "git_blob": "5624f15a9e2025b14621438246b379e64749d5e8",
+    "sha256": "655e5f3f4ed656fe95156a23b304c8cb7ee66d4e101a1c471a9c9936912e39f5",
+    "bytes": 2811,
+    "exit": 0,
+    "case_count": 12,
+    "p": [
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      44,
+      48,
+      52
+    ],
+    "pass": true,
+    "stdout": "symbolic: PASS; M series: 1/48 - t/48 + t**2/144 - t**3/72 + O(t**4)\n8 0\n12 -15/2*x**3 + 15*x - 13\n16 6*x**7 - 6*x**6 + 11/2*x**5 - 7/2*x**4 + 7/2*x**2 - 11/2*x + 6\n20 -55*x**7 + 105/2*x**6 + 10*x**5 - 39/2*x**4 - 55/2*x**3 + 39/2*x**2 + 45*x - 105/2\n24 47*x**7 - 91/2*x**6 + 41*x**5 - 67/2*x**4 - 47/2*x**3 + 67/2*x**2 - 41*x + 91/2\n28 -253/2*x**11 + 136*x**10 - 25/2*x**9 - 114*x**7 + 110*x**6 + 27*x**5 - 101/2*x**4 - 57*x**3 + 101/2*x**2 + 87*x - 110\n32 95/2*x**15 - 115/2*x**14 + 65*x**13 - 139/2*x**12 + 71*x**11 - 139/2*x**10 + 65*x**9 - 115/2*x**8 + 95/2*x**7 - 36*x**6 + 24*x**5 - 12*x**4 + 12*x**2 - 24*x + 36\n36 -469/2*x**11 + 244*x**10 - 247*x**9 + 244*x**8 - 469/2*x**7 + 435/2*x**6 + 42*x**5 - 167/2*x**4 + 247*x**3 - 321/2*x**2 + 385/2*x - 435/2\n40 429/2*x**15 - 475/2*x**14 + 256*x**13 - 537/2*x**12 + 117/2*x**11 - 31*x**10 + 31*x**8 + 156*x**7 - 156*x**6 + 309/2*x**5 - 297/2*x**4 - 78*x**3 + 235/2*x**2 - 309/2*x + 187\n44 -325*x**19 + 376*x**18 - 191/2*x**17 + 81*x**16 - 777/2*x**15 + 839/2*x**14 - 235/2*x**13 + 81*x**12 - 733/2*x**11 + 376*x**10 - 54*x**9 - 271*x**7 + 537/2*x**6 + 64*x**5 - 255/2*x**4 - 271/2*x**3 + 255/2*x**2 + 207*x - 537/2\n48 751/2*x**15 - 801/2*x**14 + 835/2*x**13 - 427*x**12 + 430*x**11 - 427*x**10 + 835/2*x**9 - 801/2*x**8 + 115/2*x**6 - 113*x**5 + 331/2*x**4 - 215*x**3 + 523/2*x**2 - 609/2*x + 343\n52 -913/2*x**23 + 532*x**22 - 289/2*x**21 + 263/2*x**20 - 1147/2*x**19 + 1261/2*x**18 - 220*x**17 + 363/2*x**16 - 598*x**15 + 1261/2*x**14 - 391/2*x**13 + 263/2*x**12 - 1045/2*x**11 + 532*x**10 - 157/2*x**9 - 378*x**7 + 374*x**6 + 93*x**5 - 365/2*x**4 - 189*x**3 + 365/2*x**2 + 285*x - 374\n12/12 full cubic checks PASS",
+    "scope": "New exact session code; not historical replay, independent reviewer acceptance, or all-p inference from finite sweep."
+  },
+  "referrals": [
+    {
+      "id": "A-DYAD-17/FC-DYAD-31",
+      "status": "DRAFT_REFERRAL_NOT_SENT",
+      "source": "records/atlas/ATLAS_CORPUS_REVIEW_20261130.md L345,356–372",
+      "action": "Owner disposition of named large-p |Q_p| frontier using already-adopted closed form and SESSION deduction. No new RID, adoption or priority claim."
+    }
+  ],
+  "assertions": {
+    "pinnedScience": true,
+    "claim": true,
+    "sourceBlobs": true,
+    "sourceLocator": true,
+    "home": true,
+    "priorPartition": true,
+    "receivers": true,
+    "normScope": true,
+    "recogScope": true,
+    "newPaths": true,
+    "entry": true,
+    "remainingScope": true
+  },
+  "limitations": [
+    "No historical certificate/extractor execution, fresh original SHA-256 authentication, native G0 run, independent receiving review, source repin or actual-use graph closure.",
+    "All-p proof uses named family/paths; finite exact composition checks only 12 horizons. Principal amplitude positivity not norm sign. Historical candidates remain separate artifact identities.",
+    "Global count inherited 440+1, not fresh global recount; zero independently reviewed/applied."
+  ]
+}
