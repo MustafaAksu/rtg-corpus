@@ -1,0 +1,700 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.12",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN08",
+  "claim": "00225",
+  "parent": "96fed75f16566a62752804a37cf689890d2ee4f8",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+    },
+    "GEN": {
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2"
+    },
+    "UVM": {
+      "path": "dsn/RTG_OPEN_M_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227"
+    },
+    "AZ": {
+      "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a"
+    },
+    "PREL": {
+      "path": "dsn/RTG_PRE_LEGACY_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "b8187f457becb0a5a6bdb591407986c1f8cc3ec3"
+    },
+    "PROG": {
+      "path": "dsn/RTG_PROGRAMME_OVERVIEW.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "08bf37c38ef162f4e5b57d2654bf6b47d11d61ec"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 438,
+    "cumulative_B9_dispositions": 439,
+    "remaining_prior_identity_rows": 286,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 1,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 34,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 30,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 1,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-CAND-P0-DYADIC",
+      "home": 471,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "CAND",
+      "action": "RETAIN_CONDITIONAL_CALIBRATION_HOME_WITH_TARGET_CONTRACT",
+      "scope": "Conditional h-source bridge only; exact selected-map SU(2) sub-results and HYP target separate; no certified physical transfer or deficit.",
+      "repair": "Retain D2.L2 L471 as the single CAND conditional candidate home. Keep exact half/full-angle ratio and stipulated-target conversion under separate DYAD-ALG-P6-FACEFLUX. Preserve all five existing premises, explicitly including single-jet, large-positive-g (or admitted exact finite-g norm), typed source/lowering and metric, distinct wrapper/assembler states, nondegenerate quotient, and R15 h cancellation as specified in frozen UVM v0.7.2 SG-M-7. Conditional two-fold amplitude conversion requires source identification and an explicit E proportional to A squared constitutive relation; neither follows from norm homogeneity. No certified physical deficit, correction or direction. Keep GEN import pinned to DYAD v6.4.13, UVM v0.7.2 reference to DYAD v6.4.24 distinct from Atlas historical UVM v0.7.1 and AZ reference-only v0.7.1. No repin. Shared D4b chain and L5 diagnostic are reference loci; G4/G6/G7 and independent review remain pending.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-21"
+      ],
+      "evidence": "EV-SRC-READ; source tags checked against frozen blobs for DYAD, Atlas, GEN, UVM; four exact elementary session arithmetic gates PASS; no historical certificate replay or independent acceptance.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 676,
+        "decl_text": "`[ALG]` `DYAD-ALG-P6-FACEFLUX` **p=6 / K₄ face-flux identity (OPEN-P0-DYADIC).** $\\lambda=e^{i\\pi/3}=e^{iF_f/2}$, $F_f=2\\pi/3$; $E_{\\rm full}/E_{\\rm half}=4$ `[ALG]` (Pre-Legacy §1.8). The OPEN-M R11 cascade-gate conversion is `[ALG]`: at $\\theta_f=2\\pi/3$, the factor is $3/4$, so the cascade threshold $0.024$ maps to $\\rho r^4\\gtrsim0.032=4/125$. The threshold $0.024$ itself inherits OPEN-GEN-II-7B `[HYP]` status, so the gate's physical scope is `[HYP]` `[scope: inherited]` while the conversion is exact. `[CAND]` `[scope: conditional]` **h-transfer:** OPEN-M R11 treats $h$ as an external amplitude (Audit-1: $|H|_B=hr^2$ at the optimum). `[v6.4.20: Audit-1 = OPEN-M v0.7.1 R16, UVM-RESULT-AUDIT1, a conditional calibration branch. The 0.024 threshold and its image 4/125 inherit the reduced birth-race wrapper, the 9C raw-array premise, the large-g limit, state/window matching and the source normalization (OPEN-M v0.7.1; GEN-OPEN-UVJET-SCOPE); OPEN-M records no certified numerical deficit]` Whether the SU(2) factor enters $\\rho=h\\ell/(gm)$ as $\\times2$, $\\times4$, or not at all is undetermined by OPEN-M R11 and blocked from the dyadic side by Genesis SG-5. Any OPEN-M gate correction is `[CAND]` `[scope: conditional]` pending the h-source bridge (OPEN M proper). See §6.12, SG-15. [RID: DYAD-CAND-P0-DYADIC]",
+        "statement_ranges": [
+          [
+            39,
+            39
+          ],
+          [
+            109,
+            109
+          ],
+          [
+            127,
+            127
+          ],
+          [
+            225,
+            225
+          ],
+          [
+            363,
+            363
+          ],
+          [
+            412,
+            412
+          ],
+          [
+            676,
+            676
+          ],
+          [
+            743,
+            745
+          ],
+          [
+            1113,
+            1113
+          ],
+          [
+            1117,
+            1117
+          ],
+          [
+            1492,
+            1492
+          ],
+          [
+            1562,
+            1562
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              39,
+              39
+            ],
+            "text": "| `DYAD-CAND-P0-DYADIC` | `[CAND]` `[scope: conditional]` | §6.11, §6.12 |"
+          },
+          {
+            "range": [
+              109,
+              109
+            ],
+            "text": "`[ALG]` **OPEN-P0-DYADIC structural connection.** The p=6 eigenvalue is the SU(2) half-angle representative of the K₄ ESM face flux: $\\lambda=e^{i\\pi/3}=e^{iF_f/2}$, $F_f=2\\pi/3$ (Pre-Legacy §1.8). The SU(2) half/full-angle energy ratio is $E_{\\rm full}/E_{\\rm half}=F_f^2/(F_f/2)^2=4$ `[ALG]`. The OPEN-M R11 cascade-gate arithmetic conversion is `[ALG]`; the gate's physical threshold inherits OPEN-GEN-II-7B `[HYP]` status. Whether the SU(2) factor transfers to the OPEN-M source amplitude (giving $\\times2$ or $\\times4$) is `[CAND]` `[scope: conditional]`: OPEN-M R11 treats $h$ as an external amplitude (Audit-1 = OPEN-M v0.7.1 R16, `UVM-RESULT-AUDIT1`; Genesis SG-5). `[v6.4.11]` OPEN-M v0.7.1 records **no certified numerical deficit** (R15 corrected). `[v6.4.20]` The $0.024$/$4/125$ target inherits five conditions: the reduced birth-race wrapper, the 9C raw-array premise, the large-$g$ limit $\\|M\\|_B\\to2g$, state/window matching, and the source normalization ($m=C_mh$, $Q_s$) (OPEN-M v0.7.1 §§2, 6; Genesis `GEN-OPEN-UVJET-SCOPE`). So this route is an OPEN-M calibration branch, not a deficit correction. See §6.2, §6.6, §6.12, SG-15."
+          },
+          {
+            "range": [
+              127,
+              127
+            ],
+            "text": "5. **OPEN-P0-DYADIC h-transfer** — `[CAND]` `[scope: conditional]`; depends on the OPEN-M h-source bridge, not a Dyadic-internal task."
+          },
+          {
+            "range": [
+              225,
+              225
+            ],
+            "text": "- OPEN-P0-DYADIC h-source bridge: whether the SU(2) factor transfers to OPEN-M $h$ as $\\times2$ (amplitude) or $\\times4$ (energy) or neither; requires OPEN M proper (Genesis SG-5/SG-6 block the dyadic route): `[OPEN]`"
+          },
+          {
+            "range": [
+              363,
+              363
+            ],
+            "text": "**[SG-15]** OPEN-P0-DYADIC scope guard. The p=6 eigenvalue satisfies $\\lambda=e^{i\\pi/3}=e^{iF_f/2}$ with $F_f=2\\pi/3$ `[ALG]`, and the SU(2) half/full-angle energy ratio is $E_{\\rm full}/E_{\\rm half}=4$ `[ALG]`. However OPEN-M R11 treats $h$ as an external amplitude parameter and does not derive whether $h\\sim F_f$, $h\\sim F_f^2$, or neither. Therefore neither $h\\mapsto2h$ nor $h\\mapsto4h$ is DSN-certified, and any OPEN-M gate correction from this route is `[CAND]` `[scope: conditional]` pending the h-source bridge. `[v6.4.11]` OPEN-M v0.7.1 certifies no numerical deficit in either direction; the route is a conditional calibration branch only. Genesis SG-5 prohibits deriving $\\alpha_f$ or UV data from dyadic coefficients alone.  "
+          },
+          {
+            "range": [
+              412,
+              412
+            ],
+            "text": "| OPEN-P0-DYADIC h-transfer | SU(2) energy ratio 4 `[ALG]`; transfer to $\\rho$ `[CAND]` `[scope: conditional]` | Asserting definite $\\times2$/$\\times4$ OPEN-M correction | §6.12, SG-15 |"
+          },
+          {
+            "range": [
+              676,
+              676
+            ],
+            "text": "`[ALG]` `DYAD-ALG-P6-FACEFLUX` **p=6 / K₄ face-flux identity (OPEN-P0-DYADIC).** $\\lambda=e^{i\\pi/3}=e^{iF_f/2}$, $F_f=2\\pi/3$; $E_{\\rm full}/E_{\\rm half}=4$ `[ALG]` (Pre-Legacy §1.8). The OPEN-M R11 cascade-gate conversion is `[ALG]`: at $\\theta_f=2\\pi/3$, the factor is $3/4$, so the cascade threshold $0.024$ maps to $\\rho r^4\\gtrsim0.032=4/125$. The threshold $0.024$ itself inherits OPEN-GEN-II-7B `[HYP]` status, so the gate's physical scope is `[HYP]` `[scope: inherited]` while the conversion is exact. `[CAND]` `[scope: conditional]` **h-transfer:** OPEN-M R11 treats $h$ as an external amplitude (Audit-1: $|H|_B=hr^2$ at the optimum). `[v6.4.20: Audit-1 = OPEN-M v0.7.1 R16, UVM-RESULT-AUDIT1, a conditional calibration branch. The 0.024 threshold and its image 4/125 inherit the reduced birth-race wrapper, the 9C raw-array premise, the large-g limit, state/window matching and the source normalization (OPEN-M v0.7.1; GEN-OPEN-UVJET-SCOPE); OPEN-M records no certified numerical deficit]` Whether the SU(2) factor enters $\\rho=h\\ell/(gm)$ as $\\times2$, $\\times4$, or not at all is undetermined by OPEN-M R11 and blocked from the dyadic side by Genesis SG-5. Any OPEN-M gate correction is `[CAND]` `[scope: conditional]` pending the h-source bridge (OPEN M proper). See §6.12, SG-15. [RID: DYAD-CAND-P0-DYADIC]"
+          },
+          {
+            "range": [
+              743,
+              745
+            ],
+            "text": "`[ALG]` **OPEN-P0-DYADIC structural result.** $\\lambda=e^{i\\pi/3}=e^{iF_f/2}$, the SU(2) half-angle representative of the K₄ face flux $F_f=2\\pi/3$ — an exact structural connection between the dyadic arithmetic-horizon program and the ESM geometry, independent of OPEN-M's determination of $h$.\n\n`[CAND]` `[scope: conditional]` **OPEN-M calibration route (RESULT-P0-DYADIC).** `[v6.4.11]` OPEN-M v0.7.1 records no certified numerical deficit (R15: $h$ cancels; target conditional on 9C, large $g$ and state matching); the text below describes a conditional calibration branch, not the correction of an established deficit. The OPEN-M gate $\\rho r^4\\ge4/125$ has an `[ALG]` arithmetic conversion from the cascade threshold $0.024$ via the OPEN-M R11 factor $3/4$ at $\\theta_f=2\\pi/3$; the threshold inherits OPEN-GEN-II-7B `[HYP]` status. OPEN-M R11's source formula $|H|_B=hr^2$ treats $h$ as external (Audit-1). `[v6.4.20: Audit-1 = OPEN-M v0.7.1 R16, UVM-RESULT-AUDIT1. The 4/125 gate inherits the reduced birth-race wrapper, the 9C raw-array premise, the large-g limit, state/window matching and the source normalization (OPEN-M v0.7.1; GEN-OPEN-UVJET-SCOPE)]` The SU(2) energy ratio is 4 `[ALG]`, but whether this transfers to $\\rho$ as $\\times2$, $\\times4$, or not at all depends on $h$'s source scaling, which OPEN-M R11 does not fix and Genesis SG-5 blocks from the dyadic side. The OPEN-M deficit characterization is therefore `[CAND]` `[scope: conditional]`. Resolution requires OPEN M proper. See SG-15. `DYAD-CAND-P0-DYADIC`"
+          },
+          {
+            "range": [
+              1113,
+              1113
+            ],
+            "text": "- `RTG_GENESIS_GEOMETRY_DSN` (v2.10, adopted 3 Nov 2026) — imports $\\mu_6$, $\\tau$, the bridge frame and protection matrix, `DYAD-ALG-NF6`, the OPEN 9 finite ledger, `DYAD-ALG-NU5-P5`, `DYAD-ALG-GLATTICE5`, `DYAD-ALG-ALIAS-PHASE`, `DYAD-ALG-A1A2-LIEGAUGE` and the conditional `DYAD-CAND-P0-DYADIC`. Genesis pins Dyadic v6.4.13 for these rows (historical proof pins; no bulk repin), except `DYAD-ALG-NU5-P5`, which it pins at `dyad-v6.4.23` (§6.11, field label). It also has a scoped import of `DYAD-THM-SMOOTH-EMBEDDING` and `DYAD-THM-SMOOTH-EQUIVARIANT-CHART` at `dyad-v6.4.22` for its §6.3c G-20 note only."
+          },
+          {
+            "range": [
+              1117,
+              1117
+            ],
+            "text": "- **Reference consumers:** OPEN-M v0.7.1 (`DYAD-CAND-P0-DYADIC` conditional only; R16 `UVM-RESULT-AUDIT1`); RRF v0.8.4 (profiles RRF-DYAD-W, RRF-DYAD-NF; N7, N9, N14 recorded; `DYAD-ALG-NF6-DEG10` as VF-1)."
+          },
+          {
+            "range": [
+              1492,
+              1492
+            ],
+            "text": "| `DYAD-CAND-P0-DYADIC` | CAND | conditional h-transfer (h-source bridge OPEN in OPEN-M); exact sub-results are not part of this row: face-flux identity and OPEN-M R11 factor $3/4$ under `DYAD-ALG-P6-FACEFLUX` `[ALG]`; threshold $0.024$ `[HYP]` inherited | §6.11 | none | — | — | conditional calibration branch |"
+          },
+          {
+            "range": [
+              1562,
+              1562
+            ],
+            "text": "| `DYAD-CAND-P0-DYADIC` | — | — | — | — | h-source bridge OPEN (OPEN-M) |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 471,
+        "id": "DYAD-CAND-P0-DYADIC",
+        "old_text": "DYAD-CAND-P0-DYADIC CAND·c | OPEN-M R11 gate: at θ_f=2π/3 factor ¾ maps cascade threshold 0.024 to ρr⁴≳0.032=4/125 (conversion ALG exact; threshold HYP inherited from OPEN-GEN-II-7B); the 0.024/4/125 target inherits five conditions: reduced birth-race wrapper, 9C raw-array premise, large-g limit ‖M‖_B→2g, state/window matching, source normalization (m=C_mh, Q_s) (OPEN-M v0.7.1 §§2,6; GEN-OPEN-UVJET-SCOPE); ×2 vs ×4 vs none transfer to ρ=hℓ/(gm) undetermined; OPEN-M R11 treats h as external (Audit-1 = UVM-RESULT-AUDIT1) | an OPEN-M calibration branch, not a deficit correction; OPEN-M records no certified deficit | ≡ one chain *UVM:deficit-chain (D4b) | @DYAD§1,§6.11–6.12 (SG-15)",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          471,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          554,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          579,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1163,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1177,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1182,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1244,
+          "D4b.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1254,
+          "D4b.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 554,
+          "layer": "D2.L3",
+          "role": "SHARED_FRONTIER_MENTION",
+          "text": "**p-resonance** DYAD-OPEN-P-RESONANCE (OPEN 9) PARTIAL: universal ν₅^(p) generator; general Lie-gauge retained-channel theorem; higher lattice harmonics; universal Z^miss_{p,q,D} (reachable-basis projector formalism; NUMGEN N-3C+ supplies charge reachability only); near-cancellation structure of −13+15√3/2 (DZT-ALG-P12-NORM: reduced norm ¼ at finite DZT scope; exact large-p behaviour of |Q_p| OPEN); asymptotics of G₃₂(p); exact smooth baseline of G₃₂/K_p (not constant); all-b≥5 persistence of secular β=1 (scan b=6 only); general-coefficient (non-dyadic) versions; harmonic-count comparison across p (needs a degree cutoff); definitions of 𝒬(p), Π^extra, J^{extra,raw}, ℬ^extra, Z^miss, C^mult_sub, C^uniq_sub, Δ_overlap and the eigenframe linear-part lemma statement (source: v5.4.x OPEN-9 owner files); P0 h-source bridge (×2/×4/none; needs OPEN M, ≡ DYAD-CAND-P0-DYADIC chain)."
+        },
+        {
+          "line": 579,
+          "layer": "D2.L5",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME",
+          "text": "DYAD.X8 D-CONV | R11 gate 4/125 (DYAD-ALG-P6-FACEFLUX; DYAD-CAND-P0-DYADIC) and GEN reduced-wrapper target 0.024 are one chain (0.024·4/3=0.032); OPEN-M v0.7.1 R15: no certified deficit. One node across DYAD ↔ GEN-OPEN-UVJET-SCOPE ↔ OPEN-M R15 (≡ OPEN-M U2, D4b)."
+        },
+        {
+          "line": 1163,
+          "layer": "D4b.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "UVM-ALG-2B-ASSEMBLY (R11) ALG | sc: BCH-seeded assembly; stiffness map in the R2/HYP-IDENT frame [DEF/HYP] | ‖H‖_B=(2/√3)h sinθ_f r² (χ-collapse); m|w|=ℓ sin²(θ_f/2) r²; (‖H‖_B/g)|w|=(2/√3)ρ sinθ_f sin²(θ_f/2) r⁴, ρ:=hℓ/(gm); optimum tan²(θ_f/2)=3 ⇒ θ_f=2π/3, f_max=3√3/8, prefactor ¾ ⇒ ρr⁴≥4/125 (ρ≥16/5 at Q_s=0.1); falsifier g_soft=2ℓsin²(θ_f/2)r²|cos arg w|; zero relative BCH phase ⇒ the lock is untwisted | COR v0.7.1: 4/125 inherits |α_f|≳0.012 via conditional 9C and ‖M‖_B→2g; it is not a universal gate | θ_f=2π/3 ↔ tetrahedral/OFN 120° is INTERP | ≡ DYAD-CAND-P0-DYADIC, DYAD-ALG-P6-FACEFLUX (θ_f=F_f) | cert bch_minimal_jet_assembly.py | >*UVM:deficit-chain | @UVM"
+        },
+        {
+          "line": 1177,
+          "layer": "D4b.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "GEN-IMPORT-P0-DYADIC CAND | λ=e^{iF_f/2}, F_f=2π/3 (ALG exact, DYAD); E_full/E_half=4; the ×4 rescue is not certified (SG-15); RES·c: a ×2 amplitude verdict needs (1) an h↔‖H‖_B bridge ∧ (2) an energy∝amplitude² constitutive relation | <DYAD-CAND-P0-DYADIC | ≡ UVM-RESULT-AUDIT1 | @GEN§2"
+        },
+        {
+          "line": 1182,
+          "layer": "D4b.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*UVM:deficit-chain RES (atlas-unified node; owners GEN, UVM, DYAD) | 0.024 (GEN reduced-wrapper target) = 2×0.012 via ‖M‖_B→2g; ×4/3 ⇒ 0.032=4/125 (R11 prefactor ¾; DYAD-CAND-P0-DYADIC) ⇔ ρr⁴≥4/125 ⇔ ρ≥16/5 at Q_s=0.1; R15 proxy ρr⁴≈0.007–0.008; RESULT-M3B: target not certified at g=1 (|D|/g=½ on the soft branch); R16: the 2× branch is conditional on two unproved premises ⇒ **no certified numerical OPEN-M deficit factor, magnitude undetermined in either direction**; R15 is a calibration-conditional proxy diagnostic; 0.024/4/125 inherits reduced-wrapper + conditional-9C + large-g + state/window assumptions | ≡ PROG: the \"2× short\" headline is not adopted as a programme-certified deficit (D1) | ≡ DYAD X8 | SUPERSEDED readings: R15 \"~4× deficit\", R16 \"legal 2×\" | (L5 OPENM.U2)"
+        },
+        {
+          "line": 1244,
+          "layer": "D4b.L5",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME",
+          "text": "OPENM.U1 D-LINK: OPEN-M's chart-dependent full-map source-coupling audit OPEN-M-6 and its downstream references (GCL-xx dispositions, DYAD-CAND-P0-DYADIC, the h₃ chart distinction) do not consider DYAD's exact C^∞ λ-equivariant chart (DYAD-THM-SMOOTH-EQUIVARIANT-CHART, SMOOTH-EMBEDDING F3)."
+        },
+        {
+          "line": 1254,
+          "layer": "D4b.L5",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME",
+          "text": "OPENM.U11 ~ D-LINK: R16's E_full/E_half=4 is the PREL Pauli-lift E_full=4E_half (*PL:SU2-lift, D6) via DYAD-CAND-P0-DYADIC. AZ §6 cites R15/R16 as stated; its v0.6 \"legal ×2\" sentence is withdrawn (AZ App. B)."
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            221,
+            227
+          ],
+          "text": "**RESULT-P0-DYADIC — SU(2) representation lift of the $p=6$ resonance** [RID: GEN-IMPORT-P0-DYADIC]\n\nStatus: `[CAND]` `[scope: conditional]` (repinned to Dyadic DSN v6.4.13 [v2.8.8; previous pins: v6.4.11 from v2.8.6, v6.4.10 before that]; scientific import scope corrected in v2.8.5 release) | historical integration v2.8.1  \nImport (under SG-15 / no-unaudited-import guard — recorded, not certified by Genesis): the dyadic $p=6$ NF identifies $\\lambda=e^{iF_f/2}$, $F_f=2\\pi/3$ `[ALG, exact]`, with an SU(2) half/full energy ratio $E_{\\rm full}/E_{\\rm half}=4$. The proposal that this supplies a legal $\\times4$ cascade rescue is `[CAND]` with one exact leg ($\\lambda=e^{iF_f/2}$) and one open leg (the $h$-source bridge). **Genesis does not certify the $\\times4$ rescue**; SG-15 forbids importing the dyadic factor as a certified gate factor.\n\n`[RESULT]` `[scope: conditional calibration]` **×2 cross-stream amplitude verdict (AUDIT-1-DIMENSIONAL, corrected GCL-08).** The Genesis cascade test is linear in the admitted source amplitude \\(\\|H\\|_B\\). If **both** of the following are supplied: (1) the assembler/source bridge identifying the representation-theory source variable with the certified \\(\\|H\\|_B\\) pipeline, and (2) a constitutive relation in which the SU(2) energy ratio maps to source amplitude by a square root (\\(E\\propto\\) amplitude²), then \\(E_{\\rm full}/E_{\\rm half}=4\\) corresponds to an amplitude factor \\(2\\), not \\(4\\). Norm homogeneity alone does not establish premise (2). Therefore the numerical “OPEN-M is \\(\\sim2\\times\\) short” reading remains **conditional on both bridges**; the \\(\\times4\\) energy factor is not directly admissible in an amplitude-linear inequality.\n",
+          "status": "ACTUAL_CONDITIONAL_IMPORT_AT_DYAD_6.4.13"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            544,
+            547
+          ],
+          "text": "**[SG-5]** The dyad alone does not fix the Genesis birth coefficient $\\kappa$, UV source $\\alpha_f$, or stiffness $w$. These are distinct objects requiring separate derivations.  \nViolation: Deriving $\\kappa_{\\rm phys}$, $\\alpha_f$, or $w$ from dyadic coefficients alone.\n\n**[SG-6]** $\\alpha_f = c_0|w|$ holds only if the single-jet construction is explicitly derived (OPEN M). Until then, $\\alpha_f$ and $w$ are independent UV data.  ",
+          "status": "SCOPE_GUARDS"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1265,
+            1265
+          ],
+          "text": "- [RID: GEN-OPEN-UVJET-SCOPE] :: OPEN M constraint scoping — reduction to two UV scalars \\(\\{\\|H\\|,g\\}\\) is conditional on the additional 9C raw-array \\(B\\)-self-adjointness modelling premise plus the single-jet hypothesis; norm convention remains \\(B\\)-native and the 0.024 target retains reduced-wrapper scope :: `[RESULT]` `[scope: conditional on the listed 9C + single-jet premises]` — `open_m_constraint_scope.py` (historical verification retained)",
+          "status": "CONDITIONAL_UV_SCOPE"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1272,
+            1272
+          ],
+          "text": "- [RID: GEN-IMPORT-P0-DYADIC] :: RESULT-P0-DYADIC import + conditional ×2 amplitude verdict — requires both the source/HINDEX bridge and an explicit \\(E\\propto\\) amplitude² constitutive relation; the numerical “~2× short” conclusion is not unconditional :: `[CAND]` `[scope: conditional representation lift]` / `[RESULT]` `[scope: conditional calibration]` — imported from Dyadic DSN v6.4.13 (`DYAD-CAND-P0-DYADIC`, conditional only; previous pins: v6.4.11 from v2.8.6, v6.4.10 before that)",
+          "status": "HISTORICAL_IMPORT_PIN"
+        },
+        {
+          "path": "dsn/RTG_OPEN_M_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+          "range": [
+            187,
+            198
+          ],
+          "text": "**[SG-M-7]** **Target contract — every use of $0.024$, $4/125=0.032$ or $16/5$ inherits these conditions.** The numbers are diagnostic targets, not universal thresholds. The arithmetic conversion of an externally stipulated target is exact without proving its physical provenance.\n\n| Dependency / quantity | Required scope or state | Status / limit |\n|---|---|---|\n| $\\lvert\\alpha_f\\rvert\\gtrsim0.012$ | Genesis v2.10 OPEN-GEN-II-7B reduced birth-race wrapper | HYP estimate; control loss varies over $Q_{s,0}\\in[10^{-3},10^{-2}]$ and up to $5\\times10^{-2}$ |\n| Single-jet | $\\alpha_f=c_0\\lvert w\\rvert$, $c_0=\\|H\\|_B/\\|M\\|_B$ | HYP; not derived in the general physical category |\n| Source / restoring objects | $H\\in V^*$, $M_{\\rm spin2}:V\\to V^*$; conditional $S_f=Bc_f$; common typed metric, generator and physical clock | source/lowering/normalization OPEN |\n| 9C / restoring norm | added raw-array $K^\\top B=BK$, exact spectrum RESULT-M-3B; $\\|M\\|_B\\to2g$ only in large-positive-$g$ limit | physical premise OPEN; finite-$g$ use needs exact admitted norm |\n| $0.024\\to4/125$ | R11's supplied target, angular optimum $3/4$ in the admitted two-face assembly | exact arithmetic, HYP physical input; no network identification |\n| $Q_s=r^2=0.1$; $16/5$ | assembler evaluation at upper primitive-window edge, not a selected operating state; $Q_{s,0}$ is the wrapper's initial state | state/window matching OPEN; no equality of these states implied |\n| Metric convention | RRF §3.1 records $Q_T=2Q_G$ only for identical identified planar vectors | reference-only convention comparison; UVM/GEN/TRIAD same-vector bridge absent; no factor 2 applied to 0.1 |\n| $0.007$–$0.008$ | R15: $gC_mh\\ne0$, $m=C_mh$, declared $C_m=1$, scalar $g=1$, proxy $\\ell$ | diagnostic NUM; $K_{\\rm vac}\\leftrightarrow g$ and source bridge OPEN |",
+          "status": "TARGET_CONTRACT"
+        },
+        {
+          "path": "dsn/RTG_OPEN_M_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+          "range": [
+            301,
+            304
+          ],
+          "text": "`[ALG]` `[scope: BCH-seeded assembly; stiffness map in the R2/HYP-IDENT frame; nondegenerate positive-m branch for the lock]` `[certificate: bch_minimal_jet_assembly.py]` **R11 — OPEN-M-2B assembly formulas.** [RID: UVM-ALG-2B-ASSEMBLY]\nSource map ($\\chi$-collapse, BCH coefficient real): $\\|H\\|_B=\\tfrac{2}{\\sqrt3}\\,h\\sin\\theta_f\\,r^2$. Stiffness map in this assembly: $m|w|=\\ell\\sin^2(\\theta_f/2)\\,r^2$. For $\\ell\\ge0$, $r>0$, $|w|>0$ the latter equality implies $m\\ge0$ inside this assembly only; $m>0$ is required for its nondegenerate lock/quotient branch. The general signed face-lift magnitude is $|m||w|$. Cascade: $(\\|H\\|_B/g)|w|=\\tfrac{2}{\\sqrt3}\\rho\\sin\\theta_f\\sin^2(\\theta_f/2)r^4$, $\\rho:=h\\ell/(gm)$ where $gm\\ne0$. Exact angular optimum (declared angle domain): $\\tan^2(\\theta_f/2)=3\\Rightarrow\\theta_f=2\\pi/3$, $f_{\\max}=3\\sqrt3/8$, prefactor exactly $3/4$. For the stipulated inequality $(\\|H\\|_B/g)|w|\\ge0.024$, exact arithmetic at the optimum gives $\\rho r^4\\ge4/125$; at $Q_s=r^2=0.1$, $\\rho\\ge16/5$. For an approximate input target, the converted thresholds inherit that approximation; the physical threshold is not derived. Falsifier in the same lock branch, $w\\ne0$: $g_{\\rm soft}=2\\ell\\sin^2(\\theta_f/2)r^2|\\cos\\arg w|$. Zero relative BCH phase implies untwisted lock orientation in the certified frame (consistency, not a re-derivation). The optimum is ALG within the assembly; its tetrahedral/chiral/OFN 120° relation is HEUR pending a named bridge. Audit: PI-audited historical assembly; script delivered, not rerun here.\n\n`[HYP]` Physical use of the arithmetic target requires the entire SG-M-7 target contract: Genesis reduced-wrapper estimate, single-jet relation, conditional 9C, admitted B-native norm with justified large-positive-$g$ approximation (otherwise finite-$g$ re-derivation), source/lowering and matched state/window. $4/125$ is not a first-principles universal gate. The ESM proxy and Genesis wrapper state have not been identified; the apparent single-number reduction is only within the declared algebraic assembly and the admitted target assumptions. No physical deficit follows.",
+          "status": "R11_ASSEMBLY_SCOPE"
+        },
+        {
+          "path": "dsn/RTG_OPEN_M_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+          "range": [
+            319,
+            321
+          ],
+          "text": "`[NUM]` `[scope: calibration-conditional diagnostic; certificate: open_m_2f_rho_assembler.py]` **R15 — RESULT-M-2F-RHO: proxy-calibration assembler.** [RID: UVM-NUM-2F-RHO] Under the assembler convention $m=C_mh$ and $gC_mh\\ne0$ (in particular $gm\\ne0$),\n$$\\rho r^4=\\frac{h\\ell}{gm}r^4=\\frac{\\ell}{gC_m}Q_s^2,$$\nso the source amplitude $h$ cancels **exactly** from the total. With the declared proxy/convention choices $\\ell:=\\sigma(z_{\\rm centered})$, $C_m=1$, scalar $g=1$, and $Q_s=r^2=0.1$, the reproducible diagnostic is $\\rho r^4\\approx0.007$–$0.008$. Only $\\ell$ is obtained from the packs, and even there the identification of the measured centered-$z$ statistic with the physical R11 coefficient $\\ell$ remains a model bridge. $C_m=1$ is a normalization convention; $Q_s=0.1$ is the upper edge of the declared primitive window $(0,0.1]$, not a derived physical operating point; and $g=1$ inherits the unproved $K_{\\rm vac}\\leftrightarrow g$ identification. Therefore R15 does **not** measure the harmonic-source amplitude and does **not** certify a physical $\\sim4\\times$ source deficit. The band values are $\\rho_{\\rm band}r^4=f_{\\rm band}\\rho_{\\rm total}r^4$ with $0\\le f_{\\rm band}\\le1$; their gate failures follow algebraically whenever the total lies below the same target and are not independent tests. SG-M-ESM-CAL still certifies the narrower fact that no forbidden hypercubic coefficient enters the path. **Current status:** the number $0.007$–$0.008$ is a declared-v0.6 proxy-calibration diagnostic; the physical mismatch magnitude relative to the reduced-wrapper target is undetermined; all SG-M-7 conditions apply. The singular case $gC_mh=0$ is outside the quotient formula and is not a calibrated deficit. Evidence: original script delivered; original numerical campaign output unavailable; no R15 rerun in this release.",
+          "status": "R15_PROXY_NOT_DEFICIT"
+        },
+        {
+          "path": "dsn/RTG_OPEN_M_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+          "range": [
+            330,
+            330
+          ],
+          "text": "`[COR]` **R16 — AUDIT-1-DIMENSIONAL: conditional $2\\times$ calibration branch, not a physical verdict.** [RID: UVM-RESULT-AUDIT1] The cascade test is linear in the admitted source amplitude $\\|H\\|_B$. **If** (1) the ESM/BCH source variable is identified with the physical $\\|H\\|_B$ pipeline and (2) an explicit constitutive relation establishes $E\\propto A^2$ for that source, then the exact SU(2) energy ratio $E_{\\rm full}/E_{\\rm half}=4$ maps algebraically to an amplitude ratio $A_{\\rm full}/A_{\\rm half}=2$. Norm homogeneity alone does not prove premise (2), and the source bridge does not prove premise (1). Genesis v2.8.5 GCL-08 therefore classifies the numerical “~$2\\times$ short” reading as **conditional on both bridges**. The alternative $4\\times$ energy factor is likewise not directly admissible in the amplitude-linear inequality. Dyadic v6.4.24 SG-15 retains the OPEN-M gate-correction route only as `[CAND/conditional]`. Current physical verdict: no certified numerical deficit factor exists. The conditional $2\\times$ and $4\\times$ representation branches remain unadmitted, while R15 and the target side each carry independent calibration/typing assumptions. The physical mismatch magnitude and direction are undetermined.",
+          "status": "R16_CONDITIONAL_CALIBRATION"
+        },
+        {
+          "path": "dsn/RTG_OPEN_M_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+          "range": [
+            412,
+            412
+          ],
+          "text": "- DYAD-THM-C21; DYAD-ALG-P6-FACEFLUX; DYAD-CAND-P0-DYADIC :: local cubic coefficient, tau, face-flux identity and conditional h-transfer :: DYAD v6.4.24 §§6.2,6.11–6.12 and SG-15; old v6.4.10 as historical pin :: §0/R16 :: raw local p=6, K=1 coefficient; identity only for declared selected model",
+          "status": "REFERENCE_AT_DYAD_6.4.24_HISTORICAL_6.4.10"
+        },
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            491,
+            491
+          ],
+          "text": "`[bridge-candidate]` The $p=6/K_4$ face-flux identity $\\lambda=e^{iF_f/2}$ is a Dyadic import-ref. The SU(2) energy ratio $E_{\\rm full}/E_{\\rm half}=4$ is source-scoped, and the OPEN-M cascade test is linear in the admitted source amplitude $\\|H\\|_B$. OPEN-M v0.7.1 certifies no numerical deficit factor: R16 (`UVM-RESULT-AUDIT1`, `[COR]`) withdraws the earlier \"legal SU(2) correction $=2\\times$\" as a physical conclusion — the $2\\times$ branch is conditional on two unproved bridges (the source identification and an $E\\propto A^2$ constitutive relation), and the $4\\times$ energy factor is likewise not directly admissible in the amplitude-linear inequality — and R15 (`UVM-NUM-2F-RHO`) is a calibration-conditional proxy diagnostic. No arithmetic-horizon or graph-zeta result in this DSN contributes to or supersedes that verdict. `[import: RTG_OPEN_M_DSN v0.7.1 R15, R16 | UVM-NUM-2F-RHO; UVM-RESULT-AUDIT1]` (reference only) `[SG-AZ-6, SG-PROG-4]`",
+          "status": "REFERENCE_ONLY_UVM_0.7.1"
+        },
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            652,
+            652
+          ],
+          "text": "`[COR]` §6 \"To OPEN M\" (as printed in v0.6): \"the legal correction is $\\times2$, not $\\times4$; applying $\\times4$ is a certified dimensional type error under AUDIT-1-DIMENSIONAL in the OPEN-M ledger.\" Withdrawn as a current statement. Reason: OPEN-M v0.7.1 R16 (`UVM-RESULT-AUDIT1`) withdrew the \"legal $2\\times$\" verdict as a physical conclusion and records that no certified numerical deficit factor exists. Replacement: §6 \"To OPEN M\". The sentence reported an owner reading; it was never an AZ result, and no AZ grade depended on it.",
+          "status": "WITHDRAWN_PHYSICAL_VERDICT"
+        },
+        {
+          "path": "dsn/RTG_PRE_LEGACY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "b8187f457becb0a5a6bdb591407986c1f8cc3ec3",
+          "range": [
+            280,
+            282
+          ],
+          "text": "`[ALG]` **SU(2) lift — Pauli matrix construction** (Legacy formalization of pre-Legacy holonomy operations; the binary spin gate of §1.1 is superseded by this continuous SU(2) algebra at the Legacy level — they are different objects at different levels `[SG-PL-9]`):\n$$\\hat{J}_i=\\cos(\\theta_i)\\sigma_1+\\sin(\\theta_i)\\sigma_2,\\quad U_{ij}^{\\rm base}=\\exp\\!\\left(-i\\tfrac{(\\theta_j-\\theta_i)-\\alpha_{ij}}{2}\\sigma_3\\right)$$\nMinimize: $L(A)=\\sum_f\\|\\log(H_{t,f}^\\dagger H_f(A))\\|_F^2+\\lambda\\sum_e\\|A_e\\|^2$. **Energy normalization:** $E_{\\rm full}=4E_{\\rm half}$ (factor-4 between half/full-angle conventions).",
+          "status": "HISTORICAL_NORMALIZATION_CONTEXT"
+        },
+        {
+          "path": "dsn/RTG_PROGRAMME_OVERVIEW.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "08bf37c38ef162f4e5b57d2654bf6b47d11d61ec",
+          "range": [
+            239,
+            239
+          ],
+          "text": "**Dependencies:** the source-specific UV, metric and gluing requirements. OPEN M v0.7.2 (tag `uvm-v0.7.2`) supplies no completed physical UV blocks and records no certified numerical deficit factor; R15 remains calibration-conditional and R16 retains source/constitutive bridge obligations (§§1, 6, 9). OPEN-M-6 stage 1 is a reviewed SESSION record; C3 awaits the Genesis source-bundle review (IF09). OPEN M completion is not by itself Regge closure. Preparatory Regge definitions and consistency studies need not wait for every UV computation; their final physical coupling use does.",
+          "status": "NO_CERTIFIED_DEFICIT_CONTEXT"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-ALG-Q3-DEG2-CANCEL",
+    "DYAD-THM-Q403-PHASELAW",
+    "DYAD-ALG-PROTECTION-MATRIX",
+    "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+    "DYAD-ALG-NF6",
+    "DYAD-ALG-NF6-OBS",
+    "DYAD-ALG-P5-RADIAL",
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "inspected_evidence": [],
+  "missing_historical_paths": [],
+  "derivation": {
+    "angular": "On 0<=theta<=pi, t=sin(theta/2)^2, A=(2/sqrt(3))*sin(theta)*t>=0 and A^2=(16/3)t^3(1-t). Derivative of t^3(1-t) is t^2(3-4t); endpoints zero, unique interior maximum t=3/4, A=3/4. R11 elementary arithmetic only, not physical assembly.",
+    "scaling": "rho=h*ell/(g*m), gm!=0. At fixed ell,g,m scaling h alone by k scales rho by k; under R15 m=C_m*h, g*C_m*h!=0, scaling h and m together by admissible nonzero k leaves rho=ell/(g*C_m) unchanged. At fixed Q_s=r^2, rho*r^4=ell*Q_s^2/(g*C_m). Representation-energy ratio alone implies no correction; conditional amplitude factor 2 also needs two explicit bridges. No general physical model inference.",
+    "target": "0.024/(3/4)=4/125. At Q_s=1/10, r^4=1/100 so rho>=16/5 if stipulated target is exact; approximate physical target inherits approximation. All SG-M-7 prerequisites remain."
+  },
+  "arithmetic_crosscheck": {
+    "engine": "executed ECMAScript BigInt integer cross-products",
+    "results": [
+      {
+        "name": "half/full angle squared ratio",
+        "code": "2n*2n===4n",
+        "pass": true
+      },
+      {
+        "name": "angular prefactor squared at t=3/4",
+        "code": "16n*27n*16n===9n*3n*256n",
+        "pass": true
+      },
+      {
+        "name": "0.024 divided by 3/4 equals 4/125",
+        "code": "24n*4n*125n===4n*1000n*3n",
+        "pass": true
+      },
+      {
+        "name": "at Qs=1/10 rho=16/5",
+        "code": "4n*100n*5n===16n*125n",
+        "pass": true
+      }
+    ]
+  },
+  "assertions": {
+    "pinnedScience": true,
+    "claim": true,
+    "sourceBlobs": true,
+    "sourceLocator": true,
+    "home": true,
+    "priorPartition": true,
+    "receiverPins": true,
+    "scope": true,
+    "noDeficit": true,
+    "newPaths": true,
+    "entry": true,
+    "arithmetic": true
+  },
+  "limitations": [
+    "No certificate, R15 numerical campaign or native G0 replay executed; no new SHA-256, historical authentication, adoption, or independent review.",
+    "Historical owner reference pins and frozen current-context sources distinct; no Atlas source repin, no ordinary-refresh edit, no use graph closure.",
+    "Previous UVM/GEN shared-locus dispositions not recounted. Separate generator-selection P0 and normalization P0/P1 artifact identities not processed.",
+    "Global cumulative count inherited 438+1, not fresh global recount. No proof promotion or physical conclusion.",
+    "First preparation guard used wrong single-jet line locator and stopped before writes; corrected to exact SG-M-7 range."
+  ]
+}
