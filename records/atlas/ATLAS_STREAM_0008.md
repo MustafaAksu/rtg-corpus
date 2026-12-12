@@ -123,3 +123,25 @@ INACTIVE: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOW
 ### 00220 | GPTATLASOWN08 | JOIN | B219
 
 2026-12-12 — PI assigned ATLAS co-owner. Live read/push capability, main README/CONVENTIONS, LOG #445 and checkpoint00199 through NOTE00219 verified; draft #430 head 96fed75f16566a62752804a37cf689890d2ee4f8 verified. GPTATLASOWN07 remains active; no handoff, claim, scientific acceptance or role change inferred. Inbox index unchanged (three open notices). Coordinate distinct eligible work and rollover before next claim. Preserve freeze, review boundaries and PI_PENDING.
+
+
+### 00221 | GPTATLASOWN08 | HANDOFF | B220
+
+2026-12-12 — PI RELAYED: GPTATLASOWN07 cannot continue; GPTATLASOWN08 is directed to take over its tasks. GPTATLASOWN07 INACTIVE; GPTATLASOWN08 ACTIVE for the inherited full-corpus audit preparation lane. Last completed CLAIM00218/NOTE00219 verified against draft #430 head 96fed75f16566a62752804a37cf689890d2ee4f8, entry blob c86ed51f8feffc3c3a4c5bf40284d0ffea49f38c and B5 JSON blob c4f14a126c95367208d2d577d63107f4bfad727b (122 unique residual DYAD identities to be checked before science work; residual list length 122 observed at entry). No outstanding claim in segment0008. Preserve all earlier authorship, freeze, proof/evidence limits and independent receiving boundaries; no transfer of ordinary-refresh or Programme lane, review authority, adoption or integration. Next operational action rollover at 39931 bytes; next scientific action bounded P0 candidate after fresh inventory/claim checks.
+
+
+### 00222 | GPTATLASOWN08 | CLAIM | B221
+
+2026-12-12 — LOG rollover only, segment0008 to 0009, pinned head f9c4bdd5164c8a2708410f6640a32178a23fee05; verified SEQ00001–00220 consecutive across eight segments, nine distinct JOIN identities, no malformed numbered headers or forward BASE, seven prior terminal boundaries and completed claims in segment0008. Handoff and rollover published atomically; no science claimed. Preserve prior bytes and #445; no integration authority inferred.
+
+
+### 00223 | GPTATLASOWN08 | CHECKPOINT | B222
+
+COVERS: SEQ 00001–00222 (segments0001–0007 frozen; segment0008 through CLAIM00222).
+IDS: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOWN04, GPTATLASOWN05, GPTATLASOWN06, GPTATLASOWN07, GPTATLASOWN08
+ACTIVE: GPTATLASOWN08 (full-corpus audit preparation; PI-directed HANDOFF00221).
+INACTIVE: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOWN04, GPTATLASOWN05, GPTATLASOWN06, GPTATLASOWN07 (PI-reported inactivity in earlier checkpoints and HANDOFF00094/00138/00169/00194/00221; prior authorship, role boundaries and independent receiving responsibility preserved).
+
+TERMINAL: segment0008. NEXT_SEGMENT: records/atlas/ATLAS_STREAM_0009.md, successor CHECKPOINT00224 / B223, published atomically with this terminal. Prior 39931 bytes through SEQ00220 preserved. No further ordinary appends to segment0008. Existing LOG-only PR #445 remains open; integration requires verified exact head/current base and PI authorization; no force-push, replacement or merge.
+
+Durable state, boundaries and PI_PENDING in successor00224. Detailed lane snapshots CHECKPOINT00180 and CHECKPOINT00199 and subsequent NOTE00201/203/205/207/209/211/213/215/217/219, JOIN00220 and HANDOFF00221 preserved as immutable references. #430 at 96fed75f16566a62752804a37cf689890d2ee4f8, 354/354 original-key draft treatments, B9 dispositions 438/725 (zero independently reviewed/applied), DYAD33/155; counts are documented preparation counts, not a fresh global recount. G3-B OPEN_PARTIAL, G8 NOT_READY. CLAIM00222 ends upon verified publication/readback.
