@@ -1,0 +1,1477 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.10",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN07",
+  "claim": "00216",
+  "parent": "224f0d864d6ae13b6e7e0cc82fa71c73269a9a52",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "tag": "atlas-v0.15",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+  },
+  "sources": {
+    "DYAD": {
+      "tag": "dyad-v6.4.24",
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "commit": "f0af6392ed560b55aedc640bc166f0b87f612f7c",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+      "bytes": 285321,
+      "lines_LF": 1638,
+      "manifest_sha256": "10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    },
+    "AZ": {
+      "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a"
+    },
+    "DZT": {
+      "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 3,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 434,
+    "cumulative_B9_dispositions": 437,
+    "remaining_prior_identity_rows": 288,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 3,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 32,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 32,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 1,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-VANISH-B2",
+      "home": 443,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_DIRECT_COMPLETE_DEG2_CLEAN_RANGE",
+      "scope": "Raw degree-two (0,2), primitive full p-return p>=4; p=3 nonzero in declared map.",
+      "repair": "Retain L443. At degree two no nonlinear cross path, since composing nonlinear terms of degrees a,b>=2 first gives a+b-1>=3. Direct orbit sum (not individual weight) is zero when p does not divide 3; p>=4 suffices. Source numerical regression through p=35 not replayed. New explicit axis-support derivation and exact direct composition p=3..8 reproduce the named exception and clean zeros; finite results supplement rather than replace the algebraic argument. No p=2 eigenframe claim, no subgroup/normal-form substitution.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-08",
+        "A-DYAD-16",
+        "A-DYAD-18",
+        "A-DYAD-20",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; selected code inspected; new exact axis support and finite cyclotomic computation; historical certificates not rerun; no independent receiving acceptance.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 666,
+        "decl_text": "`[ALG]` `[RID: DYAD-ALG-VANISH-B2]` **Degree-2 raw-vanishing.** $F_{\\rm raw}^p(0,2)=0$ for all $p\\ge4$. The direct accumulated contribution carries weight $\\lambda^{-3k}$ with orbit sum $\\sum_{k=0}^{p-1}\\lambda^{-3k}=0$ for $p\\nmid3$. No pure anti-holomorphic cross-term exists at degree 2: under composition a term built from nonlinear parts of degrees $a,b\\ge2$ has degree $a+b-1\\ge3>2$ (`[COR]` `[v6.4.20]` v6.4.19 said \"degree $\\ge4$\"; quadratic–quadratic composition already contributes at degree 3, e.g. $(x+x^2)\\circ(x+x^2)=x+2x^2+2x^3+x^4$; the conclusion is unchanged). The direct mechanism is therefore the complete account, and the result is `[ALG]`. Resonant exception $p=3$ (nonzero). Verified numerically through $p=35$ as regression.",
+        "statement_ranges": [
+          [
+            206,
+            206
+          ],
+          [
+            366,
+            367
+          ],
+          [
+            666,
+            666
+          ],
+          [
+            672,
+            672
+          ],
+          [
+            1255,
+            1257
+          ],
+          [
+            1488,
+            1488
+          ],
+          [
+            1558,
+            1558
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              206,
+              206
+            ],
+            "text": "- Degree-2 raw-vanishing $F_{\\rm raw}^p(0,2)=0$ for $p\\ge4$ (no cross-path at degree 2): `[ALG]` ✓ `DYAD-ALG-VANISH-B2`"
+          },
+          {
+            "range": [
+              366,
+              367
+            ],
+            "text": "**[SG-16]** Low-degree vanishing path-enumeration guard. Manual path enumeration is unsafe for pure anti-holomorphic vanishing claims (the $p=3,b=3$ nonzero case, where the direct term already vanishes, exhibits a cross-path that naive listing misses). For $b\\le4$, automatic $\\beta$-mode path enumeration certifies `[ALG]` (source $\\beta$-sets carry no secular mode). `[v6.4.20]` Available certificates, owner-rerun 21 Oct 2026: `rtg_betagraded_vanishing.py` (DYAD-ART-VANISH-BGRADED) and `degree_b_vanishing_cert.py`; the registry name `degree_b_vanishing_cert_v2.py` is not available in the project (audit note, §6.11). For $b\\ge5$, no promotion without the same source $\\beta$-set certificate.  \nViolation: `[v6.4.20]` (i) tagging a vanishing statement `[ALG]` without a registered enumeration proof; (ii) using DYAD-ALG-VANISH-B2/B3/B4 outside $p\\ge b+2$, or asserting \"$(c_{02})^2$ is the only cross-term\". The certified statements for $b=2,3,4$ at $p\\ge b+2$ are not violations."
+          },
+          {
+            "range": [
+              666,
+              666
+            ],
+            "text": "`[ALG]` `[RID: DYAD-ALG-VANISH-B2]` **Degree-2 raw-vanishing.** $F_{\\rm raw}^p(0,2)=0$ for all $p\\ge4$. The direct accumulated contribution carries weight $\\lambda^{-3k}$ with orbit sum $\\sum_{k=0}^{p-1}\\lambda^{-3k}=0$ for $p\\nmid3$. No pure anti-holomorphic cross-term exists at degree 2: under composition a term built from nonlinear parts of degrees $a,b\\ge2$ has degree $a+b-1\\ge3>2$ (`[COR]` `[v6.4.20]` v6.4.19 said \"degree $\\ge4$\"; quadratic–quadratic composition already contributes at degree 3, e.g. $(x+x^2)\\circ(x+x^2)=x+2x^2+2x^3+x^4$; the conclusion is unchanged). The direct mechanism is therefore the complete account, and the result is `[ALG]`. Resonant exception $p=3$ (nonzero). Verified numerically through $p=35$ as regression."
+          },
+          {
+            "range": [
+              672,
+              672
+            ],
+            "text": "`[ALG]` `[v6.4.20]` **Certificate audit (FA-DYAD-04).** Both available engines compose the full jet ($g_{n+1}=F\\circ g_n$ with all lower-degree parts), so every degree-$(a+b-1)$ cross term is enumerated; neither uses the withdrawn \"degree $\\ge4$\" argument. Owner reruns, 21 Oct 2026: `rtg_betagraded_vanishing.py` (SHA-256 `dec08174…d774`, DYAD-ART-VANISH-BGRADED) exits 0 with source $\\beta$-sets $\\{-2\\}$, $\\{-3,-2,0\\}$, $\\{-4,-3,-2,-1,0,2\\}$ for $b=2,3,4$, matching the text; the source coefficients have denominators only in $\\Phi_1\\Phi_2\\Phi_3\\Phi_4$, nonzero at primitive $p$-th roots for $p\\ge5$. `degree_b_vanishing_cert.py` (`c9a369e6…0dc6`) exits 0; its symbolic Route A treats the one-step coefficients as self-conjugate and reports the $(0,3)$ source set $\\{-3,0\\}$ (the $\\beta=-2$ coefficient cancels under that simplification); the vanishing range is the same. The registry name `degree_b_vanishing_cert_v2.py` (DYAD-ART-VANISH-CERT) is not available in the project; the two files above are the available evidence. Grades unchanged."
+          },
+          {
+            "range": [
+              1255,
+              1257
+            ],
+            "text": "- [RID: DYAD-ART-VANISH-CERT] :: `degree_b_vanishing_cert_v2.py` `[v6.4.20: custody OPEN; the file is not available in the project and has not been recreated; available evidence DYAD-ART-VANISH-BGRADED and degree_b_vanishing_cert.py (FA-DYAD-04, §6.11)]` :: Exit-code-gated certificate: Route A (β-mode path enumeration, exact source β-sets) + Route B (direct high-precision dyadic-map iteration); certifies $F_{\\rm raw}^p(0,b)=0$ for $p\\ge b+2$, $b\\in\\{2,3,4\\}$ :: `[ALG]`\n- [RID: DYAD-ART-VANISH-BGRADED] :: `rtg_betagraded_vanishing.py` :: β-graded jet-composition engine; computes exact source β-sets and vanishing ranges; scales to $b\\ge5$ for the channel-boundary scan :: `[ENG]` `[ALG]`\n- [RID: DYAD-ART-VANISH-B234] :: `degree_b_vanishing_scan.py` :: Direct-weight $\\lambda^{-(b+1)k}$ vanishing (exact symbolic) + $(c_{02})^2$ cyclotomic identity (exact symbolic) + finite verification of $F_{\\rm raw}^p(0,b)=0$ through $p=35$ at 80 dps. $b=2$ proof complete (no cross-path); $b=3,4$ finite scan is `[NUM]` `[scope: strong numerical evidence]`, general-$p$ path-enumeration NOT included (open) :: `[ENG]` `[NUM]` `[scope: strong numerical evidence]`"
+          },
+          {
+            "range": [
+              1488,
+              1488
+            ],
+            "text": "| `DYAD-ALG-VANISH-B2` | ALG | as stated at the entry | §6.11 | `rtg_betagraded_vanishing.py` (DYAD-ART-VANISH-BGRADED); `degree_b_vanishing_cert.py` | `dec08174…d774`; `c9a369e6…0dc6` | β-graded exact engine; SymPy Route A/B | $p\\ge4$ |"
+          },
+          {
+            "range": [
+              1558,
+              1558
+            ],
+            "text": "| `DYAD-ALG-VANISH-B2` | P1, 21 Oct 2026 (both exit 0) | P1 review: both scripts PASS | — | two owner engines; no third-party engine | `degree_b_vanishing_cert_v2.py` (registry name) not available; not recreated |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 443,
+        "id": "DYAD-ALG-VANISH-B2",
+        "old_text": "DYAD-ALG-VANISH-B2 ALG | F_raw^p(0,2)=0 ∀p≥4 (direct weight λ^{−3k}, no cross path at degree 2); p=3 nonzero | @DYAD§6.11",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          443,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          450,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 450,
+          "layer": "D2.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*DZT:imports-dyad (import record; no DZT claim; grades are the owner's) | DZT §7 imports from DYAD v6.4.24 by owner RID only: DYAD-THM-Q403-PHASELAW, with its parts named without separate RIDs as DYAD App F classifies them (universal direction λ^{−s}=ζ_p^{−p/4}=−i ∀4|p; reality relation f^{W̄}_{(b,a)}=conj f^W_{(a,b)}, J(f^s)=(Jf)^s, J realized by σ₋₁; leading (0,3) accumulation Σ_{k=0}^{s−1}ζ_p^{−4k}=0 (s≥2), so Q_p is the subleading remainder and Q₈=0; remainder relation σ₋₁(A_p)=ζ_p^{−6}A_p; the closed form, DZT-checked against the extractor at p=12,16,20,24,40,44,60, source-reported) · DYAD-ART-Q403-EXTRACT (Case-V values p=8–64; correspondence by content only: DZT's hashes ecdb805f…05eac2 and 14526cf1…7bec16 name files not in the repository, no byte identity) · DYAD-ART-Q403-CERT (not in the repository, not rerun) · DYAD-ALG-B5-ALLP-NONVANISHING · DYAD-ALG-VANISH-B2/B3/B4 · DYAD-ALG-P6-FACEFLUX; the p=8 and p=12 cascade values have no owner RID and are cited as text; the note labels of the dzt-v0.8 text are gone from the owner text | @DZT§7"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            520,
+            520
+          ],
+          "text": "- [RID: DYAD-ALG-VANISH-B2] :: $F_{\\rm raw}^p(0,2)=0$ for $p\\ge4$; exception $p=3$ :: `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 §2 OPEN 9 / §6.11 (located by identifier) :: `[ALG]`",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+          "range": [
+            242,
+            242
+          ],
+          "text": "- [RID: DYAD-ALG-VANISH-B2] :: $F_{\\rm raw}^p(0,2)=0$ for $p\\ge4$; no secular mode :: Dyadic v6.4.24 §6.11 :: $b\\le4$ row of DZT-OPEN-0A (DZT-ALG-B234-STRUCTURAL) :: dyadic map, $p\\ge b+2$ only",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-VANISH-B3",
+      "home": 444,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_B3_ALL_PATHS_AND_BOUNDARY_SPLIT",
+      "scope": "Raw degree-three (0,3), p>=5; p=3,4 nonzero in declared map.",
+      "repair": "Retain L444; replace bare v2 cert pointer with typed missing-original and available-evidence route. Complete axis expansion S03 includes quadratic-quadratic terms; source beta bound {-3,-2,0}, no secular beta=1, exceptions {2,3,4}. Exact finite check p=3 has nonzero cross contribution and zero direct contribution, p=4 has both direct resonant and nonzero cross contributions, so not a blanket direct-only rule. Predecessor symbolic Route A treats coefficient symbols as self-conjugate and checks only b=3 at p=5,6,7,8,9,11,13; Route B is 50-dps finite checks (four clean orders per b and p=b+1). Preserve owner exact beta engine proof and distinguish actual ranges. The historical beta engine and predecessor not executed or hash-authenticated here. AZ L521 cross wording must preserve p=4 direct-resonant plus cross, and p=3 direct zero plus cross. DZT individual RID pin .24 retained.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-08",
+        "A-DYAD-16",
+        "A-DYAD-18",
+        "A-DYAD-20",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; selected code inspected; new exact axis support and finite cyclotomic computation; historical certificates not rerun; no independent receiving acceptance.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 668,
+        "decl_text": "`[ALG]` `[RID: DYAD-ALG-VANISH-B3]` **Degree-3 raw-vanishing.** $F_{\\rm raw}^p(0,3)=0$ for all $p\\ge5$. Proof by automatic $\\beta$-mode path enumeration (β-graded jet composition, which enumerates ALL cascade paths — resolving the earlier gap exposed by the $p=3$ nonzero case where the direct term already vanishes). The complete source $\\beta$-set of the $(0,3)$ channel is $\\{-3,-2,0\\}$; it contains no secular mode ($\\beta=1$). At a primitive $p$-th root, each term carries $\\sum_{k=0}^{p-1}\\lambda^{(\\beta-1)k}=0$ unless $p\\mid(\\beta-1)$; the exceptional orders are $\\{2,3,4\\}$, so for $p\\ge5$ every term vanishes. Boundary cases $p=3,4$ nonzero. Doubly certified: exact symbolic evaluation at $\\lambda=e^{2\\pi i/p}$ ($p=5..13$) and direct 50–60 dps iteration. Promoted from `[CAND]` `[target: ALG]` in v6.2. [cert: degree_b_vanishing_cert_v2.py] `[v6.4.20: registry name only; this file is not available in the project and has not been recreated; available evidence: rtg_betagraded_vanishing.py and degree_b_vanishing_cert.py (FA-DYAD-04)]`",
+        "statement_ranges": [
+          [
+            207,
+            207
+          ],
+          [
+            366,
+            367
+          ],
+          [
+            668,
+            668
+          ],
+          [
+            672,
+            672
+          ],
+          [
+            1255,
+            1257
+          ],
+          [
+            1489,
+            1489
+          ],
+          [
+            1559,
+            1559
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              207,
+              207
+            ],
+            "text": "- Degree-3 raw-vanishing $F_{\\rm raw}^p(0,3)=0$ for $p\\ge5$ ($\\beta$-set $\\{-3,-2,0\\}$, no secular): `[ALG]` ✓ `DYAD-ALG-VANISH-B3`"
+          },
+          {
+            "range": [
+              366,
+              367
+            ],
+            "text": "**[SG-16]** Low-degree vanishing path-enumeration guard. Manual path enumeration is unsafe for pure anti-holomorphic vanishing claims (the $p=3,b=3$ nonzero case, where the direct term already vanishes, exhibits a cross-path that naive listing misses). For $b\\le4$, automatic $\\beta$-mode path enumeration certifies `[ALG]` (source $\\beta$-sets carry no secular mode). `[v6.4.20]` Available certificates, owner-rerun 21 Oct 2026: `rtg_betagraded_vanishing.py` (DYAD-ART-VANISH-BGRADED) and `degree_b_vanishing_cert.py`; the registry name `degree_b_vanishing_cert_v2.py` is not available in the project (audit note, §6.11). For $b\\ge5$, no promotion without the same source $\\beta$-set certificate.  \nViolation: `[v6.4.20]` (i) tagging a vanishing statement `[ALG]` without a registered enumeration proof; (ii) using DYAD-ALG-VANISH-B2/B3/B4 outside $p\\ge b+2$, or asserting \"$(c_{02})^2$ is the only cross-term\". The certified statements for $b=2,3,4$ at $p\\ge b+2$ are not violations."
+          },
+          {
+            "range": [
+              668,
+              668
+            ],
+            "text": "`[ALG]` `[RID: DYAD-ALG-VANISH-B3]` **Degree-3 raw-vanishing.** $F_{\\rm raw}^p(0,3)=0$ for all $p\\ge5$. Proof by automatic $\\beta$-mode path enumeration (β-graded jet composition, which enumerates ALL cascade paths — resolving the earlier gap exposed by the $p=3$ nonzero case where the direct term already vanishes). The complete source $\\beta$-set of the $(0,3)$ channel is $\\{-3,-2,0\\}$; it contains no secular mode ($\\beta=1$). At a primitive $p$-th root, each term carries $\\sum_{k=0}^{p-1}\\lambda^{(\\beta-1)k}=0$ unless $p\\mid(\\beta-1)$; the exceptional orders are $\\{2,3,4\\}$, so for $p\\ge5$ every term vanishes. Boundary cases $p=3,4$ nonzero. Doubly certified: exact symbolic evaluation at $\\lambda=e^{2\\pi i/p}$ ($p=5..13$) and direct 50–60 dps iteration. Promoted from `[CAND]` `[target: ALG]` in v6.2. [cert: degree_b_vanishing_cert_v2.py] `[v6.4.20: registry name only; this file is not available in the project and has not been recreated; available evidence: rtg_betagraded_vanishing.py and degree_b_vanishing_cert.py (FA-DYAD-04)]`"
+          },
+          {
+            "range": [
+              672,
+              672
+            ],
+            "text": "`[ALG]` `[v6.4.20]` **Certificate audit (FA-DYAD-04).** Both available engines compose the full jet ($g_{n+1}=F\\circ g_n$ with all lower-degree parts), so every degree-$(a+b-1)$ cross term is enumerated; neither uses the withdrawn \"degree $\\ge4$\" argument. Owner reruns, 21 Oct 2026: `rtg_betagraded_vanishing.py` (SHA-256 `dec08174…d774`, DYAD-ART-VANISH-BGRADED) exits 0 with source $\\beta$-sets $\\{-2\\}$, $\\{-3,-2,0\\}$, $\\{-4,-3,-2,-1,0,2\\}$ for $b=2,3,4$, matching the text; the source coefficients have denominators only in $\\Phi_1\\Phi_2\\Phi_3\\Phi_4$, nonzero at primitive $p$-th roots for $p\\ge5$. `degree_b_vanishing_cert.py` (`c9a369e6…0dc6`) exits 0; its symbolic Route A treats the one-step coefficients as self-conjugate and reports the $(0,3)$ source set $\\{-3,0\\}$ (the $\\beta=-2$ coefficient cancels under that simplification); the vanishing range is the same. The registry name `degree_b_vanishing_cert_v2.py` (DYAD-ART-VANISH-CERT) is not available in the project; the two files above are the available evidence. Grades unchanged."
+          },
+          {
+            "range": [
+              1255,
+              1257
+            ],
+            "text": "- [RID: DYAD-ART-VANISH-CERT] :: `degree_b_vanishing_cert_v2.py` `[v6.4.20: custody OPEN; the file is not available in the project and has not been recreated; available evidence DYAD-ART-VANISH-BGRADED and degree_b_vanishing_cert.py (FA-DYAD-04, §6.11)]` :: Exit-code-gated certificate: Route A (β-mode path enumeration, exact source β-sets) + Route B (direct high-precision dyadic-map iteration); certifies $F_{\\rm raw}^p(0,b)=0$ for $p\\ge b+2$, $b\\in\\{2,3,4\\}$ :: `[ALG]`\n- [RID: DYAD-ART-VANISH-BGRADED] :: `rtg_betagraded_vanishing.py` :: β-graded jet-composition engine; computes exact source β-sets and vanishing ranges; scales to $b\\ge5$ for the channel-boundary scan :: `[ENG]` `[ALG]`\n- [RID: DYAD-ART-VANISH-B234] :: `degree_b_vanishing_scan.py` :: Direct-weight $\\lambda^{-(b+1)k}$ vanishing (exact symbolic) + $(c_{02})^2$ cyclotomic identity (exact symbolic) + finite verification of $F_{\\rm raw}^p(0,b)=0$ through $p=35$ at 80 dps. $b=2$ proof complete (no cross-path); $b=3,4$ finite scan is `[NUM]` `[scope: strong numerical evidence]`, general-$p$ path-enumeration NOT included (open) :: `[ENG]` `[NUM]` `[scope: strong numerical evidence]`"
+          },
+          {
+            "range": [
+              1489,
+              1489
+            ],
+            "text": "| `DYAD-ALG-VANISH-B3` | ALG | as stated at the entry | §6.11 | as DYAD-ALG-VANISH-B2 | as B2 | as B2 | $p\\ge5$ |"
+          },
+          {
+            "range": [
+              1559,
+              1559
+            ],
+            "text": "| `DYAD-ALG-VANISH-B3` | P1, 21 Oct 2026 | P1 review: PASS | — | two owner engines | v2 certificate custody OPEN |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 444,
+        "id": "DYAD-ALG-VANISH-B3",
+        "old_text": "DYAD-ALG-VANISH-B3 ALG | F_raw^p(0,3)=0 ∀p≥5; source β-set {−3,−2,0} (no secular β=1); breakers {2,3,4}; boundary p=3,4 (p=4 cross path) | cert degree_b_vanishing_cert_v2.py | @DYAD§6.11",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          444,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            521,
+            521
+          ],
+          "text": "- [RID: DYAD-ALG-VANISH-B3] :: $F_{\\rm raw}^p(0,3)=0$ for $p\\ge5$; boundary $p=3,4$, by automatic $\\beta$-mode path enumeration; boundary cases $p=3$ and $p=4$ are nonzero, with $p=4$ arising from cross-path contribution rather than the direct-resonant $p=b+1$ case alone. :: `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 §2 OPEN 9 / §6.11 (located by identifier) :: `[ALG]`",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+          "range": [
+            244,
+            244
+          ],
+          "text": "- [RID: DYAD-ALG-VANISH-B3] :: $F_{\\rm raw}^p(0,3)=0$ for $p\\ge5$; no secular mode :: Dyadic v6.4.24 §6.11 :: as above :: dyadic map, $p\\ge b+2$ only",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-VANISH-B4",
+      "home": 445,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_B4_FULL_AXIS_SUPPORT_NOT_SINGLE_CROSS_PATH",
+      "scope": "Raw degree-four (0,4), p>=6; p=4,5 nonzero in declared map; p=5 bridge gap separately zero.",
+      "repair": "Retain L445. Full axis expansion S04 and safe lower denominators give beta support bound {-4,-3,-2,-1,0,2}, no secular mode, exceptions {2,3,4,5}. One selected cross-sum identity is not the entire proof. New finite exact composition confirms p=4 cross-only boundary and p=5 nonzero raw coefficient, with p=5 lattice gap handled separately in B9.11b.9. Do not claim p=4 resonant direct contribution or p=5 harmonic absence. Preserve B5 separate result and higher-b OPEN. Historical v2 registry custody OPEN; beta engine and predecessor distinct, finite scan not all-p enumeration. Earlier AZ L526 wording issue remains unsent; align with owner SG-16, no repeated referral. DZT individual imports .24 and structural clean range retained.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-08",
+        "A-DYAD-16",
+        "A-DYAD-18",
+        "A-DYAD-20",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; selected code inspected; new exact axis support and finite cyclotomic computation; historical certificates not rerun; no independent receiving acceptance.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 670,
+        "decl_text": "`[ALG]` `[RID: DYAD-ALG-VANISH-B4]` **Degree-4 raw-vanishing.** $F_{\\rm raw}^p(0,4)=0$ for all $p\\ge6$. Proof by automatic $\\beta$-mode path enumeration. The complete source $\\beta$-set of the $(0,4)$ channel is $\\{-4,-3,-2,-1,0,2\\}$; it contains no secular mode ($\\beta=1$). The exceptional orders are $\\{2,3,4,5\\}$, so for $p\\ge6$ every geometric sum $\\sum_{k=0}^{p-1}\\lambda^{(\\beta-1)k}$ vanishes, hence $F_{\\rm raw}^p(0,4)=0$. The $(c_{02})^2$ quadratic-quadratic path (orbit sum $\\tfrac12[(\\sum_j\\lambda^{2j})^2-\\sum_j\\lambda^{4j}]=0$ for $p\\ge5$) is one contributing path among those the enumeration captures, not the whole story. Boundary cases $p=4,5$ nonzero ($p=5$ is the unique lattice anomaly $G_{\\rm lattice}(5)=0$). Doubly certified: $\\beta$-graded engine (exact) and direct high-precision iteration. Promoted from `[CAND]` `[target: ALG]` in v6.2. [cert: degree_b_vanishing_cert_v2.py] `[v6.4.20: registry name only; this file is not available in the project and has not been recreated; available evidence: rtg_betagraded_vanishing.py and degree_b_vanishing_cert.py (FA-DYAD-04)]`",
+        "statement_ranges": [
+          [
+            208,
+            208
+          ],
+          [
+            366,
+            367
+          ],
+          [
+            660,
+            674
+          ],
+          [
+            1255,
+            1257
+          ],
+          [
+            1490,
+            1490
+          ],
+          [
+            1560,
+            1560
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              208,
+              208
+            ],
+            "text": "- Degree-4 raw-vanishing $F_{\\rm raw}^p(0,4)=0$ for $p\\ge6$ ($\\beta$-set $\\{-4,-3,-2,-1,0,2\\}$, no secular): `[ALG]` ✓ `DYAD-ALG-VANISH-B4`"
+          },
+          {
+            "range": [
+              366,
+              367
+            ],
+            "text": "**[SG-16]** Low-degree vanishing path-enumeration guard. Manual path enumeration is unsafe for pure anti-holomorphic vanishing claims (the $p=3,b=3$ nonzero case, where the direct term already vanishes, exhibits a cross-path that naive listing misses). For $b\\le4$, automatic $\\beta$-mode path enumeration certifies `[ALG]` (source $\\beta$-sets carry no secular mode). `[v6.4.20]` Available certificates, owner-rerun 21 Oct 2026: `rtg_betagraded_vanishing.py` (DYAD-ART-VANISH-BGRADED) and `degree_b_vanishing_cert.py`; the registry name `degree_b_vanishing_cert_v2.py` is not available in the project (audit note, §6.11). For $b\\ge5$, no promotion without the same source $\\beta$-set certificate.  \nViolation: `[v6.4.20]` (i) tagging a vanishing statement `[ALG]` without a registered enumeration proof; (ii) using DYAD-ALG-VANISH-B2/B3/B4 outside $p\\ge b+2$, or asserting \"$(c_{02})^2$ is the only cross-term\". The certified statements for $b=2,3,4$ at $p\\ge b+2$ are not violations."
+          },
+          {
+            "range": [
+              660,
+              674
+            ],
+            "text": "`[ALG]` `[RID: DYAD-ALG-GLATTICE5]` **$p=5$ lattice cancellation.** $G_{\\rm lattice}(5)=0$: both $F_1^5(0,4)$ and $F_{\\rm raw}^5(0,4)$ are nonzero and equal:\n$$F_1^5(0,4)=F_{\\rm raw}^5(0,4)=-\\tfrac{83}{24}\\lambda^3-\\tfrac{13}{24}\\lambda^2-\\tfrac53\\lambda-\\tfrac94.$$\nUnique non-trivial degree-4 lattice bridge cancellation.\n\n`[ALG]` **Exact $G_{04}(10)=0$ reinterpretation.** The $p=10$ result is not divisor inheritance: $(0,4)$ is dynamically active in $J^{extra,raw}_{10,5,D}$.\n\n`[ALG]` `[RID: DYAD-ALG-VANISH-B2]` **Degree-2 raw-vanishing.** $F_{\\rm raw}^p(0,2)=0$ for all $p\\ge4$. The direct accumulated contribution carries weight $\\lambda^{-3k}$ with orbit sum $\\sum_{k=0}^{p-1}\\lambda^{-3k}=0$ for $p\\nmid3$. No pure anti-holomorphic cross-term exists at degree 2: under composition a term built from nonlinear parts of degrees $a,b\\ge2$ has degree $a+b-1\\ge3>2$ (`[COR]` `[v6.4.20]` v6.4.19 said \"degree $\\ge4$\"; quadratic–quadratic composition already contributes at degree 3, e.g. $(x+x^2)\\circ(x+x^2)=x+2x^2+2x^3+x^4$; the conclusion is unchanged). The direct mechanism is therefore the complete account, and the result is `[ALG]`. Resonant exception $p=3$ (nonzero). Verified numerically through $p=35$ as regression.\n\n`[ALG]` `[RID: DYAD-ALG-VANISH-B3]` **Degree-3 raw-vanishing.** $F_{\\rm raw}^p(0,3)=0$ for all $p\\ge5$. Proof by automatic $\\beta$-mode path enumeration (β-graded jet composition, which enumerates ALL cascade paths — resolving the earlier gap exposed by the $p=3$ nonzero case where the direct term already vanishes). The complete source $\\beta$-set of the $(0,3)$ channel is $\\{-3,-2,0\\}$; it contains no secular mode ($\\beta=1$). At a primitive $p$-th root, each term carries $\\sum_{k=0}^{p-1}\\lambda^{(\\beta-1)k}=0$ unless $p\\mid(\\beta-1)$; the exceptional orders are $\\{2,3,4\\}$, so for $p\\ge5$ every term vanishes. Boundary cases $p=3,4$ nonzero. Doubly certified: exact symbolic evaluation at $\\lambda=e^{2\\pi i/p}$ ($p=5..13$) and direct 50–60 dps iteration. Promoted from `[CAND]` `[target: ALG]` in v6.2. [cert: degree_b_vanishing_cert_v2.py] `[v6.4.20: registry name only; this file is not available in the project and has not been recreated; available evidence: rtg_betagraded_vanishing.py and degree_b_vanishing_cert.py (FA-DYAD-04)]`\n\n`[ALG]` `[RID: DYAD-ALG-VANISH-B4]` **Degree-4 raw-vanishing.** $F_{\\rm raw}^p(0,4)=0$ for all $p\\ge6$. Proof by automatic $\\beta$-mode path enumeration. The complete source $\\beta$-set of the $(0,4)$ channel is $\\{-4,-3,-2,-1,0,2\\}$; it contains no secular mode ($\\beta=1$). The exceptional orders are $\\{2,3,4,5\\}$, so for $p\\ge6$ every geometric sum $\\sum_{k=0}^{p-1}\\lambda^{(\\beta-1)k}$ vanishes, hence $F_{\\rm raw}^p(0,4)=0$. The $(c_{02})^2$ quadratic-quadratic path (orbit sum $\\tfrac12[(\\sum_j\\lambda^{2j})^2-\\sum_j\\lambda^{4j}]=0$ for $p\\ge5$) is one contributing path among those the enumeration captures, not the whole story. Boundary cases $p=4,5$ nonzero ($p=5$ is the unique lattice anomaly $G_{\\rm lattice}(5)=0$). Doubly certified: $\\beta$-graded engine (exact) and direct high-precision iteration. Promoted from `[CAND]` `[target: ALG]` in v6.2. [cert: degree_b_vanishing_cert_v2.py] `[v6.4.20: registry name only; this file is not available in the project and has not been recreated; available evidence: rtg_betagraded_vanishing.py and degree_b_vanishing_cert.py (FA-DYAD-04)]`\n\n`[ALG]` `[v6.4.20]` **Certificate audit (FA-DYAD-04).** Both available engines compose the full jet ($g_{n+1}=F\\circ g_n$ with all lower-degree parts), so every degree-$(a+b-1)$ cross term is enumerated; neither uses the withdrawn \"degree $\\ge4$\" argument. Owner reruns, 21 Oct 2026: `rtg_betagraded_vanishing.py` (SHA-256 `dec08174…d774`, DYAD-ART-VANISH-BGRADED) exits 0 with source $\\beta$-sets $\\{-2\\}$, $\\{-3,-2,0\\}$, $\\{-4,-3,-2,-1,0,2\\}$ for $b=2,3,4$, matching the text; the source coefficients have denominators only in $\\Phi_1\\Phi_2\\Phi_3\\Phi_4$, nonzero at primitive $p$-th roots for $p\\ge5$. `degree_b_vanishing_cert.py` (`c9a369e6…0dc6`) exits 0; its symbolic Route A treats the one-step coefficients as self-conjugate and reports the $(0,3)$ source set $\\{-3,0\\}$ (the $\\beta=-2$ coefficient cancels under that simplification); the vanishing range is the same. The registry name `degree_b_vanishing_cert_v2.py` (DYAD-ART-VANISH-CERT) is not available in the project; the two files above are the available evidence. Grades unchanged.\n\n`[ALG]` (all $p$, complete) [RID: DYAD-ALG-B5-ALLP-NONVANISHING] `[v6.4.20; RID for the b=5 statement (F_raw^p(0,5) != 0 for every p >= 6), registered at adoption, 21 Oct 2026; the lifecycle identifier DYAD-OPEN-B5-ALLP is unchanged]` **Channel classification boundary at $b=4$ (dyadic map).** Universal pure anti-holomorphic vanishing (for $p\\ge b+2$) holds for $b\\in\\{2,3,4\\}$ `[ALG]` (source $\\beta$-sets carry no secular mode; exceptional orders bounded by $b+1$), and FAILS at $b=5$ for EVERY $p\\ge6$ `[ALG]`. Proof of the $b=5$ failure: the $(0,5)$ source carries the secular mode $\\beta=1$ with five-term coefficient $S\\propto c_{02}^2$ (nonzero `[ALG]`). For $p=6..12$, exact cyclotomic certificates give $F_{\\rm raw}^p(0,5)\\ne0$ in $\\mathbb{Q}(\\zeta_p)$ `[ALG]` `[scope: finite sweep]` (e.g. $F_{\\rm raw}^7(0,5)=\\tfrac{15}{2}\\lambda^5+\\tfrac{23}{8}\\lambda^4+\\tfrac{21}{8}\\lambda^3+\\tfrac{15}{2}\\lambda^2-\\tfrac18\\lambda+\\tfrac{17}{2}$). For $p\\ge13$, all nonsecular $m=0$ modes vanish (geometric sums, $p\\nmid(\\beta-1)$ for $\\beta-1\\in\\{-6,\\dots,-1,1\\}$) and the polynomial mode $(-2,1)$ has exact sum $-p/(1-\\lambda^{-3})$, giving the exact identity $F_{\\rm raw}^p(0,5)=p\\lambda^{p-1}S_{\\rm eff}$, $S_{\\rm eff}=S-c_{(-2,1)}/(1-\\lambda^{-3})$. The effective ratio is the explicit rational $S_{\\rm eff}/S=N/D$ with $N=2\\lambda^6+\\lambda^5-5\\lambda^4-3\\lambda^3-4\\lambda^2+2\\lambda+1$ ($\\lim_{\\lambda\\to1}=3$, `[ALG]`). Since $\\deg N=6$, a primitive $p$-th root can be a zero of $N$ only if $\\varphi(p)\\le6$ (finitely many $p$: $\\{1..10,12,14,18\\}$); exact division shows $\\Phi_p\\nmid N$ for every one, so $N(\\lambda_p)\\ne0$ for all $p$, hence $S_{\\rm eff}\\ne0$ for all $p\\ge13$. Therefore $F_{\\rm raw}^p(0,5)\\ne0$ for ALL $p\\ge6$ `[ALG]` (complete proof, not a finite scan). Net `[ALG]` for the dyadic map: **universal pure anti-holomorphic raw vanishing holds for $b\\in\\{2,3,4\\}$ and first fails at $b=5$, for every $p\\ge6$.** Whether it fails for every $b\\ge6$ is `[OPEN]` (all-$b\\ge5$ persistence; scan-confirmed $b=6$ only), as is the general-coefficient version. `[COR]` `[v6.4.11]` The former wording \"holds iff $b\\le4$\" asserted the open $b\\ge6$ direction and is withdrawn. [cert: rtg_b5_Seff_limit_cert.py (all-$p$ closure); exact_Fraw_b5_sweep.py ($p=6..12$); rtg_b5_step3_reduction.py; rtg_extract_b5_secular_coeff.py (source)]"
+          },
+          {
+            "range": [
+              1255,
+              1257
+            ],
+            "text": "- [RID: DYAD-ART-VANISH-CERT] :: `degree_b_vanishing_cert_v2.py` `[v6.4.20: custody OPEN; the file is not available in the project and has not been recreated; available evidence DYAD-ART-VANISH-BGRADED and degree_b_vanishing_cert.py (FA-DYAD-04, §6.11)]` :: Exit-code-gated certificate: Route A (β-mode path enumeration, exact source β-sets) + Route B (direct high-precision dyadic-map iteration); certifies $F_{\\rm raw}^p(0,b)=0$ for $p\\ge b+2$, $b\\in\\{2,3,4\\}$ :: `[ALG]`\n- [RID: DYAD-ART-VANISH-BGRADED] :: `rtg_betagraded_vanishing.py` :: β-graded jet-composition engine; computes exact source β-sets and vanishing ranges; scales to $b\\ge5$ for the channel-boundary scan :: `[ENG]` `[ALG]`\n- [RID: DYAD-ART-VANISH-B234] :: `degree_b_vanishing_scan.py` :: Direct-weight $\\lambda^{-(b+1)k}$ vanishing (exact symbolic) + $(c_{02})^2$ cyclotomic identity (exact symbolic) + finite verification of $F_{\\rm raw}^p(0,b)=0$ through $p=35$ at 80 dps. $b=2$ proof complete (no cross-path); $b=3,4$ finite scan is `[NUM]` `[scope: strong numerical evidence]`, general-$p$ path-enumeration NOT included (open) :: `[ENG]` `[NUM]` `[scope: strong numerical evidence]`"
+          },
+          {
+            "range": [
+              1490,
+              1490
+            ],
+            "text": "| `DYAD-ALG-VANISH-B4` | ALG | as stated at the entry | §6.11 | as DYAD-ALG-VANISH-B2 | as B2 | as B2 | $p\\ge6$ |"
+          },
+          {
+            "range": [
+              1560,
+              1560
+            ],
+            "text": "| `DYAD-ALG-VANISH-B4` | P1, 21 Oct 2026 | P1 review: PASS | — | two owner engines | v2 certificate custody OPEN |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 445,
+        "id": "DYAD-ALG-VANISH-B4",
+        "old_text": "DYAD-ALG-VANISH-B4 ALG | F_raw^p(0,4)=0 ∀p≥6; β-set {−4,−3,−2,−1,0,2}; breakers {2..5}; p=4,5 nonzero (p=5 lattice anomaly) | @DYAD§6.11",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          445,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            522,
+            522
+          ],
+          "text": "- [RID: DYAD-ALG-VANISH-B4] :: $F_{\\rm raw}^p(0,4)=0$ for $p\\ge6$; boundary $p=4,5$, by automatic $\\beta$-mode path enumeration; boundary cases $p=4$ and $p=5$ are nonzero, with $p=4$ a small-$p$ cross-contribution case and $p=5$ the direct-resonant/lattice-anomaly boundary. :: `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 §2 OPEN 9 / §6.11 (located by identifier) :: `[ALG]`",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+          "range": [
+            246,
+            246
+          ],
+          "text": "- [RID: DYAD-ALG-VANISH-B4] :: $F_{\\rm raw}^p(0,4)=0$ for $p\\ge6$; no secular mode :: Dyadic v6.4.24 §6.11 :: as above :: dyadic map, $p\\ge b+2$ only",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-ALG-B5-ALLP-NONVANISHING",
+    "DYAD-CAND-P0-DYADIC",
+    "DYAD-ALG-Q3-DEG2-CANCEL",
+    "DYAD-THM-Q403-PHASELAW",
+    "DYAD-ALG-PROTECTION-MATRIX",
+    "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+    "DYAD-ALG-NF6",
+    "DYAD-ALG-NF6-OBS",
+    "DYAD-ALG-P5-RADIAL",
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "inspected_evidence": [
+    {
+      "path": "upload/corpus-originals-20261123/rtg_betagraded_vanishing.py",
+      "git_blob": "6d16c5826ebb828532ee81a51a1b568898f5308c",
+      "role": "available beta-graded candidate",
+      "state": "INSPECTED_NOT_EXECUTED",
+      "ranges": [
+        {
+          "range": [
+            18,
+            24
+          ],
+          "text": "\nVANISHING CRITERION (exact cyclotomic arithmetic):\n  A^p_(0,b) = sum_beta C_beta * lam^{p-1} * G(beta-1),  G(m)=sum_{k<p} lam^{m k}.\n  At a primitive p-th root: G(m) = p if p|m else 0.\n  => A^p_(0,b) = 0  iff  for every source beta, p does NOT divide (beta-1),\n     AND there is no secular mode (beta=1) in the source.\n"
+        },
+        {
+          "range": [
+            61,
+            71
+          ],
+          "text": "def bp_conj(P):\n    out={}\n    subs={}\n    for k in cs: subs[cs[k]]=cbar[k]; subs[cbar[k]]=cs[k]\n    for (b,m),c in P.items():\n        cc=c.subs(lam,1/lam).subs(subs,simultaneous=True)\n        out[(-b,m)]=out.get((-b,m),0)+cc\n    return {k:sp.expand(c) for k,c in out.items() if sp.expand(c)!=0}\n\ndef jet_conj(J):\n    out={}"
+        },
+        {
+          "range": [
+            96,
+            120
+          ],
+          "text": "    return out\n\ndef solve_channel(src):\n    \"\"\"Solve A^{n+1}=lam A^n + S(n), S given as {(beta,m):coeff}*n^m*lam^{beta n}.\n    Closed form via discrete Duhamel. For non-secular (beta!=1,m=0):\n      contributes {(beta,0): C*lam^{-1}/(lam^{beta-1}-1), (1,0): -C*lam^{-1}/(lam^{beta-1}-1)}.\n    For source already secular or m>0, use general accumulation:\n      A^n = sum_{k=0}^{n-1} lam^{n-1-k} S(k). We resolve the standard cases and\n      otherwise return a symbolic flag. For b<=4 only (beta!=1,m=0) occurs in (0,b).\n    Returns (solved_bp, has_unresolved_secular_bool).\"\"\"\n    out={}; unresolved=False\n    for (b,m),c in src.items():\n        if m==0 and b!=1:\n            denom=lam**(b-1)-1\n            k=c*lam**(-1)/denom\n            out[(b,0)]=out.get((b,0),0)+k\n            out[(1,0)]=out.get((1,0),0)-k\n        elif m==0 and b==1:\n            # secular: A^n gets c * n * lam^{n-1}\n            out[(1,1)]=out.get((1,1),0)+c*lam**(-1)\n        else:\n            # higher secular powers: resolvable but mark; needed only for b>=5 analysis\n            unresolved=True\n            out[(b,m)]=out.get((b,m),0)+c  # placeholder (not exact); flagged\n    return {k:sp.expand(v) for k,v in out.items() if sp.expand(v)!=0}, unresolved"
+        },
+        {
+          "range": [
+            124,
+            147
+          ],
+          "text": "\n    Important: the source record for (0,b) is reliable because it is captured before\n    solving degree b. This avoids the old reporting recomposition that could hang\n    once higher secular polynomial modes appeared at b=5.\n    \"\"\"\n    J={(1,0):{(1,0):sp.Integer(1)}}\n    source_record={}\n    unresolved_channels=[]\n    for deg in range(2,maxdeg+1):\n        FJ=F_apply(J,deg)\n        for (a,b) in [(a,b) for a in range(deg+1) for b in range(deg+1) if a+b==deg]:\n            src=FJ.get((a,b),{})\n            source_record[(a,b)]=src\n            solved,unres=solve_channel(src)\n            J[(a,b)]=solved\n            if unres:\n                unresolved_channels.append((a,b))\n            if verbose and a==0:\n                sb=sorted({bb for (bb,m) in src})\n                sm=sorted({(bb,m) for (bb,m) in src})\n                bset=sorted({bb for (bb,m) in solved})\n                print(f\"  (0,{b}) source beta={sb}, source modes={sm}\")\n                print(f\"        solved beta-set={bset}, has n-secular={any(m>0 for (bb,m) in solved)}, unresolved={unres}\")\n    return J, source_record, unresolved_channels"
+        },
+        {
+          "range": [
+            159,
+            185
+          ],
+          "text": "    MAXDEG=int(sys.argv[1]) if len(sys.argv)>1 else 4\n    print(f\"Building beta-graded jet to degree {MAXDEG}...\")\n    J, source_record, unresolved_channels = build_jet(MAXDEG)\n    print(\"\\nSource beta-sets for (0,b) and vanishing ranges:\")\n    fail=False\n    for b in range(2,MAXDEG+1):\n        bs,has_poly=source_summary(source_record,b)\n        breakers=sorted({p for B in bs if B!=1 for p in range(2,abs(B-1)+1) if (B-1)%p==0})\n        secular = (1 in bs) or has_poly\n        vrange = \"NEVER / NOT UNIVERSAL (secular or polynomial source mode)\" if secular else f\"p>={max(breakers)+1 if breakers else 2}\"\n        print(f\"  (0,{b}): source beta={bs}  source_has_n_poly={has_poly}  secular={1 in bs}  vanishes {vrange}\")\n        if b in (2,3,4):\n            expected = {2:4,3:5,4:6}[b]\n            ok = (not secular) and breakers and (max(breakers)+1==expected)\n            if not ok:\n                print(f\"  FAIL: (0,{b}) did not certify p>={expected}\")\n                fail=True\n    if unresolved_channels:\n        print(\"\\nNote: higher-degree solved coefficients with n-polynomial/secular structure were encountered:\")\n        print(\"  \"+\", \".join(map(str, unresolved_channels[:20])) + (\" ...\" if len(unresolved_channels)>20 else \"\"))\n        print(\"  Source records are still reliable at the degree they are printed; later degrees may need the boundary-scan or a full polynomial-mode solver.\")\n    if fail:\n        print(\"\\nCERTIFICATE FAILED\"); sys.exit(1)\n    print(\"\\nCERTIFICATE PASSED for b in {2,3,4}: F_raw^p(0,b)=0 for p>=b+2  [ALG]\")\n    if MAXDEG>=5 and 1 in source_summary(source_record,5)[0]:\n        print(\"BOUNDARY SIGNAL: beta=1 enters the (0,5) source, so universal vanishing breaks at b=5 [candidate/scan].\")\n    sys.exit(0)"
+        }
+      ]
+    },
+    {
+      "path": "upload/corpus-originals-20261123/degree_b_vanishing_cert.py",
+      "git_blob": "0b05e8752a44fe9bb40ca3ca54163872c80683af",
+      "role": "available predecessor candidate",
+      "state": "INSPECTED_NOT_EXECUTED",
+      "ranges": [
+        {
+          "range": [
+            18,
+            34
+          ],
+          "text": "# ---------- Route A: symbolic (b=3) ----------\nlam = sp.symbols('lambda', nonzero=True)\nn = sp.symbols('n', integer=True, positive=True)\ncs = {(a,b): sp.symbols(f'c_{a}_{b}') for a in range(5) for b in range(5) if 2<=a+b<=4}\n\ndef solve_rec(src):\n    tot = sp.Integer(0)\n    for coeff, beta in src:\n        gs = n if (beta-1)==0 else (lam**((beta-1)*n)-1)/(lam**(beta-1)-1)\n        tot += coeff*lam**(n-1)*gs\n    return sp.expand(tot)\n\ndef conj_jet(gg):\n    o={}\n    for (a,b),c in gg.items():\n        o[(b,a)] = o.get((b,a),sp.Integer(0)) + sp.expand(c.subs(lam,1/lam))\n    return o"
+        },
+        {
+          "range": [
+            69,
+            85
+          ],
+          "text": "deg2={(a,b):solve_rec([(cs[(a,b)],a-b)]) for (a,b) in [(2,0),(1,1),(0,2)]}\nX=sp.symbols('X')\ng={(1,0):lam**n}\nfor k,v in deg2.items(): g[k]=v\ng[(0,3)]=X\ngn=Fof(g,3)\nR3=sp.expand(gn[(0,3)]-lam*X)\nsrc3=decompose(R3)\nbeta_set_3 = sorted([b for _,b in src3])\nif 1 in beta_set_3:\n    print(f\"FAIL: secular mode beta=1 in (0,3) source {beta_set_3}\"); FAIL=True\nA03=solve_rec(src3)\nfor pval in [5,6,7,8,9,11,13]:\n    e=sp.simplify(sp.expand_complex(A03.subs(n,pval).subs(lam, sp.exp(2*sp.pi*sp.I/pval))))\n    if sp.simplify(e)!=0:\n        print(f\"FAIL: symbolic A^{pval}_(0,3) != 0 (got {e})\"); FAIL=True\nprint(f\"Route A (symbolic, b=3): source beta-set {beta_set_3}, A^p_(0,3)=0 for p in 5..13  [OK]\")"
+        },
+        {
+          "range": [
+            88,
+            127
+          ],
+          "text": "mp.mp.dps=50\ndef make_Frawp(p):\n    lm=mp.exp(2j*mp.pi/p); K=2-2*mp.cos(2*mp.pi/p)\n    u=1/(1-lm); ub=mp.conj(u); D=u-ub\n    def raw(Z):\n        Zb=mp.conj(Z); rho=u*Z+ub*Zb; eta=Z+Zb\n        return (rho-mp.sin(eta)-ub*(eta+K*(mp.exp(rho)-1)-K*mp.sin(eta)))/D\n    def Fp(W):\n        Z=W\n        for _ in range(p): Z=raw(Z)\n        return Z\n    return Fp\nN=28\ndef coeff(F,d,k):\n    if (d+k)%2: return mp.mpc(0)\n    if (d+k)//2<0 or (d-k)//2<0: return mp.mpc(0)\n    t=mp.mpc(0)\n    for j in range(N):\n        phi=2*mp.pi*j/N\n        tay=mp.taylor(lambda r,phi=phi,F=F:F(r*mp.exp(mp.mpc(0,phi))),0,d)\n        t+=tay[d]*mp.exp(mp.mpc(0,-phi*k))\n    return t/N\n\nTOL=mp.mpf('1e-35')\nfor b,clean_start in [(2,4),(3,5),(4,6)]:\n    # must vanish for p>=clean_start\n    for p in range(clean_start, clean_start+4):\n        c=coeff(make_Frawp(p), b, -b)\n        if abs(c) > TOL:\n            print(f\"FAIL: |F_raw^{p}(0,{b})| = {mp.nstr(abs(c),4)} should be 0\"); FAIL=True\n    # must be nonzero at the resonant exception p=b+1\n    c=coeff(make_Frawp(b+1), b, -b)\n    if abs(c) <= TOL:\n        print(f\"FAIL: |F_raw^{b+1}(0,{b})| should be nonzero (resonant)\"); FAIL=True\nprint(\"Route B (direct iteration, 50 dps): vanishes p>=b+2, nonzero at p=b+1  [OK]\")\n\nif FAIL:\n    print(\"\\nCERTIFICATE FAILED\")\n    sys.exit(1)\nprint(\"\\nCERTIFICATE PASSED: F_raw^p(0,b)=0 for p>=b+2, b in {2,3,4}  [ALG]\")"
+        }
+      ]
+    }
+  ],
+  "axis_support_derivation": "Let g_n=f^n, A_ab=[g_n]_(a,b), U=g_n(0,t)=A02 t²+A03 t³+..., V=conjugate-component g_n(0,t)=B1 t+B2 t²+B3 t³+..., B1=lambda^(-n), B2=bar A20, B3=bar A30. In the recurrence A(n+1)=lambda A(n)+S(n), expand nonlinear f(U,V) by total t-degree. S02=c02 B1²; S03=c11 A02 B1+2c02 B1 B2+c03 B1³. S04=c20 A02²+c11(A03 B1+A02 B2)+c02(2B1 B3+B2²)+c12 A02 B1²+3c03 B1² B2+c04 B1⁴. On z-axis S20=c20 lambda^(2n), S30=2c20 lambda^n A20+c11 lambda^n bar A02+c30 lambda^(3n). These exhaust axis terms at the named degrees because all omitted components contribute at higher order. For each lower source mode beta !=1 with lambda^(beta-1)!=1, solution starting at zero is C lambda^(-1)(lambda^(beta n)-lambda^n)/(lambda^(beta-1)-1), so solved support lies in source union {1}; conjugation reverses beta. Set arithmetic gives support upper bounds {-2}, {-3,-2,0}, {-4,-3,-2,-1,0,2} for S02,S03,S04 and {2},{0,2,3} for S20,S30. These bounds equal the printed generic sets without needing every coefficient nonzero. All needed lower denominators nonzero at the clean p thresholds (degree 2 direct; degree 3 lower quadratic; degree 4 lower quadratic/cubic); all target geometric sums vanish. This is a sufficient cancellation argument, not an iff criterion or a proof of nonzero for arbitrary coefficients at exceptional p. The finite checks separately use the declared dyadic K_p map in Z eigenframe.",
+  "arithmetic_crosscheck": {
+    "state": "EXECUTED_EXACT_SUPPORT_AND_BOUNDED_CYCLOTOMIC_SESSION_CHECK_NOT_HISTORICAL_REPLAY",
+    "reproduction": "function verifyB234(){\nconst union=(...ss)=>[...new Set(ss.flat())].sort((a,b)=>a-b),sum=(a,b)=>union(a.flatMap(x=>b.map(y=>x+y))),neg=a=>a.map(x=>-x),solve=a=>union(a,[1]),breakers=a=>union(a.flatMap(b=>Array.from({length:Math.max(0,Math.abs(b-1)-1)},(_,i)=>i+2).filter(p=>(b-1)%p===0)));\nconst source02=[-2],source20=[2],a02=solve(source02),a20=solve(source20),b1=[-1],b2=neg(a20),source03=union(sum(a02,b1),sum(b1,b2),[-3]),source30=union(sum([1],a20),sum([1],neg(a02)),[3]),a03=solve(source03),b3=neg(solve(source30)),source04=union(sum(a02,a02),sum(a03,b1),sum(a02,b2),sum(b1,b3),sum(b2,b2),sum(a02,[-2]),sum(b2,[-2]),[-4]);\nconst sources={2:source02,3:source03,4:source04}, supportChecks={B2:JSON.stringify(breakers(source02))===\"[3]\",B3:JSON.stringify(breakers(source03))===\"[2,3,4]\",B4:JSON.stringify(breakers(source04))===\"[2,3,4,5]\",noSecular:[source02,source20,source03,source30,source04].every(s=>!s.includes(1)),lowerDenominators:Math.max(...breakers(union(source02,source20,source03,source30)))===4};\nconst polys={3:[1,1,1],4:[1,0,1],5:[1,1,1,1,1],6:[1,-1,1],7:[1,1,1,1,1,1,1],8:[1,0,0,0,1]};\nfunction atP(p){\nconst phi=polys[p],d=phi.length-1;\nconst abs=a=>a<0n?-a:a,gcd=(a,b)=>{a=abs(a);b=abs(b);while(b)[a,b]=[b,a%b];return a||1n},q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(!b)throw Error(\"zero divisor\");if(b<0n){a=-a;b=-b}const g=gcd(a,b);return[a/g,b/g]},qa=(a,b)=>q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),qn=a=>q(-a[0],a[1]),qm=(a,b)=>q(a[0]*b[0],a[1]*b[1]),qd=(a,b)=>q(a[0]*b[1],a[1]*b[0]),zero=()=>Array.from({length:d},()=>q(0)),K=(a,b=1)=>[q(a,b),...Array.from({length:d-1},()=>q(0))],one=K(1),L=zero();L[1]=q(1);\nconst add=(a,b)=>a.map((v,i)=>qa(v,b[i])),neg=a=>a.map(qn),sub=(a,b)=>add(a,neg(b)),is0=a=>a.every(v=>v[0]===0n);\nconst mul=(a,b)=>{const r=Array.from({length:2*d-1},()=>q(0));for(let i=0;i<d;i++)for(let j=0;j<d;j++)r[i+j]=qa(r[i+j],qm(a[i],b[j]));for(let k=2*d-2;k>=d;k--)for(let j=0;j<d;j++)r[k-d+j]=qa(r[k-d+j],qn(qm(r[k],q(phi[j]))));return r.slice(0,d)},pow=(a,n)=>{let r=one;for(let i=0;i<n;i++)r=mul(r,a);return r},lb=pow(L,p-1),bar=a=>a.reduce((r,v,i)=>add(r,pow(lb,i).map(w=>qm(w,v))),zero());\nconst inv=a=>{const cols=Array.from({length:d},(_,j)=>mul(a,Array.from({length:d},(_,i)=>q(i===j?1:0)))),M=Array.from({length:d},(_,i)=>[...cols.map(c=>c[i]),q(i===0?1:0)]);for(let i=0;i<d;i++){const j=M.findIndex((r,k)=>k>=i&&r[i][0]!==0n);if(j<0)throw Error(\"singular\");[M[i],M[j]]=[M[j],M[i]];const t=M[i][i];M[i]=M[i].map(v=>qd(v,t));for(let k=0;k<d;k++)if(k!==i){const c=M[k][i];M[k]=M[k].map((v,h)=>qa(v,qn(qm(c,M[i][h]))))}}return M.map(r=>r[d])};\nconst D=4,enc=(a,b)=>10*a+b,dec=k=>[Math.floor(k/10),k%10],P=(a,b,c=one)=>new Map([[enc(a,b),c]]),Z=P(1,0),B=P(0,1),unit=P(0,0),pa=(...ps)=>{const r=new Map;for(const p of ps)for(const[k,v]of p){const w=add(r.get(k)||zero(),v);if(is0(w))r.delete(k);else r.set(k,w)}return r},ps=(p,c)=>new Map([...p].map(([k,v])=>[k,mul(v,c)]).filter(([k,v])=>!is0(v))),pm=(a,b)=>{const r=new Map;for(const[k,v]of a)for(const[l,w]of b){const[i,j]=dec(k),[h,t]=dec(l);if(i+j+h+t>D)continue;const key=enc(i+h,j+t),u=add(r.get(key)||zero(),mul(v,w));if(is0(u))r.delete(key);else r.set(key,u)}return r},pb=p=>new Map([...p].map(([k,v])=>{const[i,j]=dec(k);return[enc(j,i),bar(v)]})),powers=p=>{let r=[unit];for(let i=1;i<=D;i++)r.push(pm(r[i-1],p));return r},comp=(p,h)=>{const hp=powers(h),bp=powers(pb(h));return pa(...[...p].map(([k,c])=>{const[i,j]=dec(k);return ps(pm(hp[i],bp[j]),c)}))},coef=(p,a,b)=>p.get(enc(a,b))||zero();\nconst u=inv(sub(one,L)),ub=bar(u),s=sub(u,ub),kp=sub(sub(K(2),L),lb),rho=pa(ps(Z,u),ps(B,ub)),eta=pa(Z,B),rp=powers(rho),ep=powers(eta),ex=pa(rho,ps(rp[2],K(1,2)),ps(rp[3],K(1,6)),ps(rp[4],K(1,24))),si=pa(eta,ps(ep[3],K(-1,6))),rn=pa(rho,ps(si,K(-1))),en=pa(eta,ps(ex,kp),ps(si,neg(kp))),raw=ps(pa(rn,ps(en,neg(ub))),inv(s));let ret=Z;for(let i=0;i<p;i++)ret=comp(raw,ret);const show=a=>a.map(v=>`${v[0]}/${v[1]}`),result={p,linearOK:is0(sub(coef(raw,1,0),L))&&is0(coef(raw,0,1)),returnLinearOK:is0(sub(coef(ret,1,0),one))&&is0(coef(ret,0,1)),channels:{}};\nfor(const b of [2,3,4]){const v=coef(ret,0,b),geom=Array.from({length:p},(_,k)=>pow(L,((-(b+1)*k)%p+p)%p)).reduce(add,zero()),direct=mul(mul(lb,coef(raw,0,b)),geom),cross=sub(v,direct);result.channels[b]={value:show(v),zero:is0(v),orbitSum:show(geom),sumOK:is0(sub(geom,K((b+1)%p===0?p:0))),direct:show(direct),directZero:is0(direct),cross:show(cross),crossZero:is0(cross)};}return result;\n}\nconst rows=Object.keys(polys).map(Number).map(atP),clean=rows.flatMap(r=>[2,3,4].filter(b=>r.p>=b+2).map(b=>({p:r.p,b,pass:r.channels[b].zero}))),boundary=[[3,2],[3,3],[4,3],[4,4],[5,4]].map(([p,b])=>({p,b,pass:!rows.find(r=>r.p===p).channels[b].zero}));\nreturn {sources,auxiliary:{source20,source30},breakers:Object.fromEntries(Object.entries(sources).map(([b,s])=>[b,breakers(s)])),supportChecks,finite:{basis:\"1,L,...,L^(phi(p)-1), primitive root L\",rows,clean,boundary,checks:{linear:rows.every(r=>r.linearOK&&r.returnLinearOK),clean:clean.length===12&&clean.every(x=>x.pass),boundary:boundary.length===5&&boundary.every(x=>x.pass),directSums:rows.every(r=>Object.values(r.channels).every(c=>c.sumOK)),quadraticNoCross:rows.every(r=>r.channels[2].crossZero),p3B3CrossOnly:rows[0].channels[3].directZero&&!rows[0].channels[3].crossZero,p4B3Both:!rows[1].channels[3].directZero&&!rows[1].channels[3].crossZero,p4B4CrossOnly:rows[1].channels[4].directZero&&!rows[1].channels[4].crossZero}}};\n}\nconsole.log(JSON.stringify(verifyB234(),null,2));",
+    "outputs": {
+      "sources": {
+        "2": [
+          -2
+        ],
+        "3": [
+          -3,
+          -2,
+          0
+        ],
+        "4": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          2
+        ]
+      },
+      "auxiliary": {
+        "source20": [
+          2
+        ],
+        "source30": [
+          0,
+          2,
+          3
+        ]
+      },
+      "breakers": {
+        "2": [
+          3
+        ],
+        "3": [
+          2,
+          3,
+          4
+        ],
+        "4": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "supportChecks": {
+        "B2": true,
+        "B3": true,
+        "B4": true,
+        "noSecular": true,
+        "lowerDenominators": true
+      },
+      "finite": {
+        "basis": "1,L,...,L^(phi(p)-1), primitive root L",
+        "rows": [
+          {
+            "p": 3,
+            "linearOK": true,
+            "returnLinearOK": true,
+            "channels": {
+              "2": {
+                "value": [
+                  "-3/2",
+                  "-3/2"
+                ],
+                "zero": false,
+                "orbitSum": [
+                  "3/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "-3/2",
+                  "-3/2"
+                ],
+                "directZero": false,
+                "cross": [
+                  "0/1",
+                  "0/1"
+                ],
+                "crossZero": true
+              },
+              "3": {
+                "value": [
+                  "-1/2",
+                  "-1/1"
+                ],
+                "zero": false,
+                "orbitSum": [
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "0/1",
+                  "0/1"
+                ],
+                "directZero": true,
+                "cross": [
+                  "-1/2",
+                  "-1/1"
+                ],
+                "crossZero": false
+              },
+              "4": {
+                "value": [
+                  "4/3",
+                  "-13/24"
+                ],
+                "zero": false,
+                "orbitSum": [
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "0/1",
+                  "0/1"
+                ],
+                "directZero": true,
+                "cross": [
+                  "4/3",
+                  "-13/24"
+                ],
+                "crossZero": false
+              }
+            }
+          },
+          {
+            "p": 4,
+            "linearOK": true,
+            "returnLinearOK": true,
+            "channels": {
+              "2": {
+                "value": [
+                  "0/1",
+                  "0/1"
+                ],
+                "zero": true,
+                "orbitSum": [
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "0/1",
+                  "0/1"
+                ],
+                "directZero": true,
+                "cross": [
+                  "0/1",
+                  "0/1"
+                ],
+                "crossZero": true
+              },
+              "3": {
+                "value": [
+                  "2/3",
+                  "-2/3"
+                ],
+                "zero": false,
+                "orbitSum": [
+                  "4/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "-1/3",
+                  "-2/3"
+                ],
+                "directZero": false,
+                "cross": [
+                  "1/1",
+                  "0/1"
+                ],
+                "crossZero": false
+              },
+              "4": {
+                "value": [
+                  "-1/6",
+                  "-1/6"
+                ],
+                "zero": false,
+                "orbitSum": [
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "0/1",
+                  "0/1"
+                ],
+                "directZero": true,
+                "cross": [
+                  "-1/6",
+                  "-1/6"
+                ],
+                "crossZero": false
+              }
+            }
+          },
+          {
+            "p": 5,
+            "linearOK": true,
+            "returnLinearOK": true,
+            "channels": {
+              "2": {
+                "value": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "zero": true,
+                "orbitSum": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "directZero": true,
+                "cross": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "crossZero": true
+              },
+              "3": {
+                "value": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "zero": true,
+                "orbitSum": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "directZero": true,
+                "cross": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "crossZero": true
+              },
+              "4": {
+                "value": [
+                  "-9/4",
+                  "-5/3",
+                  "-13/24",
+                  "-83/24"
+                ],
+                "zero": false,
+                "orbitSum": [
+                  "5/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "-1/24",
+                  "1/24",
+                  "1/24",
+                  "-1/24"
+                ],
+                "directZero": false,
+                "cross": [
+                  "-53/24",
+                  "-41/24",
+                  "-7/12",
+                  "-41/12"
+                ],
+                "crossZero": false
+              }
+            }
+          },
+          {
+            "p": 6,
+            "linearOK": true,
+            "returnLinearOK": true,
+            "channels": {
+              "2": {
+                "value": [
+                  "0/1",
+                  "0/1"
+                ],
+                "zero": true,
+                "orbitSum": [
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "0/1",
+                  "0/1"
+                ],
+                "directZero": true,
+                "cross": [
+                  "0/1",
+                  "0/1"
+                ],
+                "crossZero": true
+              },
+              "3": {
+                "value": [
+                  "0/1",
+                  "0/1"
+                ],
+                "zero": true,
+                "orbitSum": [
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "0/1",
+                  "0/1"
+                ],
+                "directZero": true,
+                "cross": [
+                  "0/1",
+                  "0/1"
+                ],
+                "crossZero": true
+              },
+              "4": {
+                "value": [
+                  "0/1",
+                  "0/1"
+                ],
+                "zero": true,
+                "orbitSum": [
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "0/1",
+                  "0/1"
+                ],
+                "directZero": true,
+                "cross": [
+                  "0/1",
+                  "0/1"
+                ],
+                "crossZero": true
+              }
+            }
+          },
+          {
+            "p": 7,
+            "linearOK": true,
+            "returnLinearOK": true,
+            "channels": {
+              "2": {
+                "value": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "zero": true,
+                "orbitSum": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "directZero": true,
+                "cross": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "crossZero": true
+              },
+              "3": {
+                "value": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "zero": true,
+                "orbitSum": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "directZero": true,
+                "cross": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "crossZero": true
+              },
+              "4": {
+                "value": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "zero": true,
+                "orbitSum": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "directZero": true,
+                "cross": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "crossZero": true
+              }
+            }
+          },
+          {
+            "p": 8,
+            "linearOK": true,
+            "returnLinearOK": true,
+            "channels": {
+              "2": {
+                "value": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "zero": true,
+                "orbitSum": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "directZero": true,
+                "cross": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "crossZero": true
+              },
+              "3": {
+                "value": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "zero": true,
+                "orbitSum": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "directZero": true,
+                "cross": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "crossZero": true
+              },
+              "4": {
+                "value": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "zero": true,
+                "orbitSum": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "sumOK": true,
+                "direct": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "directZero": true,
+                "cross": [
+                  "0/1",
+                  "0/1",
+                  "0/1",
+                  "0/1"
+                ],
+                "crossZero": true
+              }
+            }
+          }
+        ],
+        "clean": [
+          {
+            "p": 4,
+            "b": 2,
+            "pass": true
+          },
+          {
+            "p": 5,
+            "b": 2,
+            "pass": true
+          },
+          {
+            "p": 5,
+            "b": 3,
+            "pass": true
+          },
+          {
+            "p": 6,
+            "b": 2,
+            "pass": true
+          },
+          {
+            "p": 6,
+            "b": 3,
+            "pass": true
+          },
+          {
+            "p": 6,
+            "b": 4,
+            "pass": true
+          },
+          {
+            "p": 7,
+            "b": 2,
+            "pass": true
+          },
+          {
+            "p": 7,
+            "b": 3,
+            "pass": true
+          },
+          {
+            "p": 7,
+            "b": 4,
+            "pass": true
+          },
+          {
+            "p": 8,
+            "b": 2,
+            "pass": true
+          },
+          {
+            "p": 8,
+            "b": 3,
+            "pass": true
+          },
+          {
+            "p": 8,
+            "b": 4,
+            "pass": true
+          }
+        ],
+        "boundary": [
+          {
+            "p": 3,
+            "b": 2,
+            "pass": true
+          },
+          {
+            "p": 3,
+            "b": 3,
+            "pass": true
+          },
+          {
+            "p": 4,
+            "b": 3,
+            "pass": true
+          },
+          {
+            "p": 4,
+            "b": 4,
+            "pass": true
+          },
+          {
+            "p": 5,
+            "b": 4,
+            "pass": true
+          }
+        ],
+        "checks": {
+          "linear": true,
+          "clean": true,
+          "boundary": true,
+          "directSums": true,
+          "quadraticNoCross": true,
+          "p3B3CrossOnly": true,
+          "p4B3Both": true,
+          "p4B4CrossOnly": true
+        }
+      }
+    }
+  },
+  "assertions": [
+    "Pinned inventory, last shard, source, Atlas, receivers, selected code and entry blobs",
+    "Exact 155-key inventory, earlier ten-shard 29-key union checked before claim and residual126",
+    "Three disjoint registered keys and unique source/home locators",
+    "Owner full-degree and cross-path guards, printed beta sets",
+    "Owner evidence distinction: missing v2, beta engine, predecessor and finite scan",
+    "Read beta-engine scope/gate limits and predecessor actual Route A range",
+    "Receiver pins and cross-path/finite-range wording issue; DZT separate actual RIDs",
+    "Executed exact support bounds 5/5 and finite degree-four cyclotomic checks 8/8 PASS (12 clean zeros, five named nonzero boundaries, explicit geometric sums)",
+    "Residual123 exact partition 32+15+1+75",
+    "Unique entry anchors and no existing batch links"
+  ],
+  "limitations": [
+    "Frozen source and selected code inspection, new bounded axis-support proof/check and exact finite p=3..8 degree-four composition only; no owner/Atlas edit or source repin.",
+    "Global 434/725 inherited plus three disjoint IDs; not a fresh global recount.",
+    "First auxiliary direct/cross split mistakenly used p%(b+1) instead of (b+1)%p; raw full-composition coefficients unaffected. Corrected by computing explicit geometric sums and checking divisibility plus zero quadratic cross and boundary splits before repository write. Only corrected outputs retained.",
+    "Support sets are upper bounds sufficient for all-p clean-range cancellation; exceptional modes do not force nonzero arbitrary coefficients. No extension to b>=5, higher polynomial modes or arbitrary subgroup cancellation.",
+    "Located beta code has an overstrong iff docstring and placeholder for unresolved higher polynomial modes; MAXDEG<4 does not cover all B234 despite printed status. Earlier predecessor symbolic Route A only b3 with self-conjugate symbols and subset of listed p; finite Route B only. Historical hashes and v2 original identity unverified; no script replay.",
+    "No independent acceptance, applied edit, new RID, pipe sent, adoption, publication, merge or tag. Earlier referrals remain unsent."
+  ]
+}
