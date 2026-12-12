@@ -211,6 +211,15 @@
     "SND_independent_values"
    ]
   },
+  "r4_regressions": {
+   "false": [],
+   "gates": [
+    "B1_canonical_seam_pin",
+    "B2_fixed_walls",
+    "B3_first_source_in_S1",
+    "B4_exact_ideal_cells"
+   ]
+  },
   "seed": {
    "false": [],
    "gates": [

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """dyad_open20_an_stage3c_b_run.py -- the one command of DYAD OPEN 20 stage 3c-b (analytic branch, tube route).
 
-PREPARED PACKAGE.  Writing this driver is stage 3c-b PREPARATION (PI decision of 14 November 2026).  A production run
+PREPARED PACKAGE, candidate r4 (corrections B1-B4 and C1 of the pre-run review by GPTDYADREV01, PR #455; seed
+transport route in the proof record).  Writing this driver is stage 3c-b PREPARATION (PI decision of 14 November 2026).  A production run
 and its replay need a separate authorization of the PI.  The driver itself decides nothing about the mathematics: it
 checks that the code is the frozen code, runs every process of the hand-over record (section 4) once, records every
 exit code, applies one acceptance rule, and writes a ledger.
@@ -29,7 +30,7 @@ What a run does
      failing query stops the run.  The commit is recorded.
   4. Rule test: the acceptance rule is applied to 16 synthetic ledgers (one good, fifteen bad).  A wrong answer stops
      the run.
-  5. Jobs: 11 positive processes and 23 negative controls, each run once.  A job whose output is missing, not JSON,
+  5. Jobs: 12 positive processes (r4: with the regressions of findings B1-B4) and 23 negative controls, each run once.  A job whose output is missing, not JSON,
      not a JSON object or without a gates object gets an error record; a job whose dependency did not end as expected
      is not run and gets a skipped record.  Every job ends with exactly one record.
   6. Verdict by the rule (see `verdict`): every job exactly once; exit 0 (positive) or 1 (control); exactly the gate
@@ -59,6 +60,9 @@ ROOT = os.path.normpath(os.path.join(HERE, '..', '..', '..'))
 SD = 'evidence/dyad/scripts'
 PKG = 'evidence/dyad/open20-an/stage3c-b'
 REF = 'evidence/dyad/open20-an/stage3c-a'
+# r4: development references of the jobs whose output changed with the r4 corrections (B1-B4); the others keep the
+# stage-3c-a references, which r4 must reproduce byte for byte.
+REF4 = PKG + '/r4-ref'
 SEEDREF = 'evidence/dyad/open20-an/seed'
 STAGE2 = 'evidence/dyad/open20-an/stage2/scout_N216_dps840.json'
 MANIFEST = PKG + '/MANIFEST_SHA256.txt'
@@ -74,6 +78,7 @@ P = lambda name: SD + '/dyad_open20_an_' + name + '.py'
 W1, W2, W2B = P('stage3c_w1_check'), P('stage3c_w2_check'), P('stage3c_w2b_check')
 W3, W4, W5, W6 = P('stage3c_w3_zone2'), P('stage3c_w4_zone1'), P('stage3c_w5_arc'), P('stage3c_w6_legs')
 STR, BRA, SEED = P('stage3c_w7_structure'), P('stage3c_w7_branch'), P('seed_q1_check')
+REG4 = P('stage3c_r4_regressions')
 A = ['--stage2', STAGE2]
 
 
@@ -107,24 +112,29 @@ def job_table():
     for c in ('SHRINKREM', 'SHIFTINV'):
         neg('engine_w2b_' + c, W2B, A + ['--control', c], 'w2b_control_' + c, REF + '/w2b_control_%s.json' % c)
     # zone II (tube hypotheses on the cover), both sides
-    pos('zone2_F', W3, A + ['--side', '0', '--rho0', '0.05'], 'w3_zone2_F', REF + '/w3_zone2_F.json')
-    pos('zone2_G', W3, A + ['--side', '1', '--rho0', '0.05'], 'w3_zone2_G', REF + '/w3_zone2_G.json')
+    pos('zone2_F', W3, A + ['--side', '0', '--rho0', '0.05'], 'w3_zone2_F', REF4 + '/w3_zone2_F.json')
+    pos('zone2_G', W3, A + ['--side', '1', '--rho0', '0.05'], 'w3_zone2_G', REF4 + '/w3_zone2_G.json')
     for c in ('CORE', 'SIGMA', 'QZERO'):
         neg('zone2_' + c, W3, A + ['--side', '0', '--rho0', '0.40', '--control', c], 'w3_control_' + c,
-            REF + '/w3_control_%s.json' % c)
+            REF4 + '/w3_control_%s.json' % c)
     # zone I and the seam with zone II
-    pos('zone1', W4, A + ['--w3dir', '{OUT}'], 'w4_zone1', REF + '/w4_zone1.json', z2)
+    pos('zone1', W4, A + ['--w3dir', '{OUT}'], 'w4_zone1', REF4 + '/w4_zone1.json', z2)
     for c, ref in (('BIGZONE', 'w4_control_BIGZONE'), ('SIGMA', 'w4_control_SIGMA'), ('CORE', 'w4_control_CORE'),
                    ('ALPHA', 'w6_control_ALPHA'), ('BRANCH', 'w8_control_BRANCH')):
-        neg('zone1_' + c, W4, A + ['--w3dir', '{OUT}', '--control', c], 'w4_control_' + c, REF + '/%s.json' % ref, z2)
+        neg('zone1_' + c, W4, A + ['--w3dir', '{OUT}', '--control', c], 'w4_control_' + c, REF4 + '/%s.json' % ref, z2)
     # the one inverse branch
-    pos('branch', BRA, A + ['--w3', '{OUT}/w3_zone2_G.json', '--strict-e'], 'branch', REF + '/w8_branch.json', ['zone2_G'])
+    pos('branch', BRA, A + ['--w3', '{OUT}/w3_zone2_G.json', '--strict-e'], 'branch', REF4 + '/w8_branch.json', ['zone2_G'])
     neg('branch_SMALLSECTOR', BRA, A + ['--w3', '{OUT}/w3_zone2_G.json', '--control', 'SMALLSECTOR'],
-        'branch_control_SMALLSECTOR', REF + '/w7_branch_control_SMALLSECTOR.json', ['zone2_G'])
+        'branch_control_SMALLSECTOR', REF4 + '/w7_branch_control_SMALLSECTOR.json', ['zone2_G'])
     # the legs and the two-disc test; the two controls run in the default form of the leg, as in W6
-    pos('legs', W6, A + ['--full-fibre', '--strict-snd'], 'legs', REF + '/w8_legs.json')
-    neg('legs_SHORT', W6, A + ['--control', 'SHORT'], 'legs_control_SHORT', REF + '/w6_control_SHORT.json')
-    neg('legs_ZEROJUMP', W6, A + ['--control', 'ZEROJUMP'], 'legs_control_ZEROJUMP', REF + '/w6_control_ZEROJUMP.json')
+    pos('legs', W6, A + ['--full-fibre', '--strict-snd'], 'legs', REF4 + '/w8_legs.json')
+    neg('legs_SHORT', W6, A + ['--control', 'SHORT'], 'legs_control_SHORT', REF4 + '/w6_control_SHORT.json')
+    neg('legs_ZEROJUMP', W6, A + ['--control', 'ZEROJUMP'], 'legs_control_ZEROJUMP', REF4 + '/w6_control_ZEROJUMP.json')
+    # r4: regressions of the review findings B1-B4 (positive process; its negative cases are internal)
+    pos('r4_regressions', REG4, [], 'r4_regressions', REF4 + '/r4_regressions.json')
+    for j in T:                                          # r4 references are named by the output stem
+        if j['ref'].startswith(REF4 + '/'):
+            j['ref'] = REF4 + '/' + j['stem'] + '.json'
     known = {j['name'] for j in T}
     assert all(d in known for j in T for d in j['deps'])
     names = [j['name'] for j in T]

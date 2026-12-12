@@ -25,7 +25,7 @@ import dyad_open20_an_stage3c_lib as L
 
 STAGE2_SHA = '6ca8c663061ce2fa9e062938a1e6046c932da4cbddccc6e3e2c3de4df68c477e'
 H0, MAXDEPTH, SIGMA, KAPPA, RMAX, XENG, RHO0 = 0.02, 5, '0.05', '0.15', 0.60, 1.03, 0.05    # the cover of W3
-S_RAD, S_LO, S_HI = 0.47, 0.03, 0.50
+S_RAD, S_LO, S_HI = L.INJ_SECTOR                                 # r4: shared with leg_G (finding B3)
 
 
 def main():
@@ -44,21 +44,17 @@ def main():
     s_rad = 0.30 if o.control == 'SMALLSECTOR' else S_RAD
     cabs = float(abs(K.c).mid()); carg = float(K.c.arg().mid())
 
-    def piece(s, t, hs, ht):
-        return L.piece_disc(K, s, t, hs, ht)                   # with the machine check of the covering claim (W8)
 
     # ---- INJ: sup |b0' - 1| on a cover of S1 ----------------------------------------------------------------------------
-    TB = L.Tube(K, TAU, 1)
+    TB = L.Tube(K, TAU, 1, fixed_walls=True)
     X0 = L._assert_up(float((arb(RHO0) / arb(abs(K.c).lower()) * (1 + arb('1e-9'))).upper()), arb(RHO0) / arb(abs(K.c).lower()))
     Linner = L._fup(L._up(eng.b0p(acb(0), X0) - 1))            # checked float upper bounds: the gate compares them with 1
-    alo, ahi = S_LO * math.pi, S_HI * math.pi
-    ns = math.ceil((math.log(S_RAD) - math.log(RHO0)) / H0); nt = math.ceil((ahi - alo) / H0)
-    hs = (math.log(S_RAD) - math.log(RHO0)) / ns / 2; ht = (ahi - alo) / nt / 2
+    GI = L.LogPolarGrid(K, repr(RHO0), repr(S_RAD), repr(S_LO), repr(S_HI), H0)   # r4 (B4): exact ideal cells
+    ns, nt = GI.ns, GI.nt
     Lmax, where = Linner, [0.0, 0.0]
-    for i in range(ns):
-        for k in range(nt):
-            s, t = math.log(RHO0) + (2 * i + 1) * hs, alo + (2 * k + 1) * ht
-            xc, r = piece(s, t, hs, ht)
+    for cell in GI.roots():
+            s, t, _, _ = GI.floats(cell)
+            xc, r = GI.disc(cell)
             v = L._fup(L._up(eng.b0p(xc, r) - 1))
             if v > Lmax:
                 Lmax, where = v, [float('%.5g' % math.exp(s)), float('%.5g' % (t / math.pi))]
@@ -67,14 +63,14 @@ def main():
                        sup_abs_b0prime_minus_1=float('%.6g' % Lmax), attained_near=where)
 
     # ---- SRC: the sources of the zone-II cover of Omega_1 ---------------------------------------------------------------
-    alo, ahi = float(TB.chart[1]) * math.pi, float(TB.chart[2]) * math.pi
-    ns = math.ceil((math.log(RMAX) - math.log(RHO0)) / H0); nt = math.ceil((ahi - alo) / H0)
-    hs = (math.log(RMAX) - math.log(RHO0)) / ns / 2; ht = (ahi - alo) / nt / 2
-    stack = [(math.log(RHO0) + (2 * i + 1) * hs, alo + (2 * k + 1) * ht, hs, ht, 0) for i in range(ns) for k in range(nt)]
+    assert TB.chart_s[0] == '%.2f' % RMAX
+    G = L.LogPolarGrid(K, repr(RHO0), TB.chart_s[0], TB.chart_s[1], TB.chart_s[2], H0)   # the cover of W3 G (r4, B4)
+    stack = list(G.roots()); leaves = []
     cnt = collections.Counter(); bad = []; ext = dict(abs_xi=0.0, arg_lo=9.0, arg_hi=-9.0, E_margin=None, rho=0.0, r_over_rp=0.0)
     while stack:
-        s, t, hs_, ht_, dep = stack.pop()
-        xc, r = piece(s, t, hs_, ht_)
+        cell = stack.pop(); dep = cell[0]
+        s, t, hs_, ht_ = G.floats(cell)
+        xc, r = G.disc(cell)
         if float(abs(xc).upper()) + r >= XENG:
             f, sec = TB.functionals(xc + acb(arb(0, r), arb(0, r)))
             st, inf = ('out', {}) if (f <= 1 or sec <= TB.cw) else ('guard', {})
@@ -82,14 +78,12 @@ def main():
             st, inf = L.piece_check(SER, MC, TB, xc, r, SIGMA, kappa=KAPPA, inverse=True)
         if st in ('fail', 'guard'):
             if dep < MAXDEPTH:
-                for ds in (-hs_ / 2, hs_ / 2):
-                    for dt in (-ht_ / 2, ht_ / 2):
-                        stack.append((s + ds, t + dt, hs_ / 2, ht_ / 2, dep + 1))
+                stack.extend(G.children(cell))
                 cnt['cut'] += 1
                 continue
             bad.append(dict(abs_xi=float('%.5g' % math.exp(s)), arg_over_pi=float('%.5g' % (t / math.pi)), why='unresolved'))
             break
-        cnt[st] += 1
+        cnt[st] += 1; leaves.append((cell, st))
         if st == 'pass':
             ax, a1, a2, em, rho, em_lo = inf['src']
             if o.strict_e:
@@ -103,11 +97,12 @@ def main():
                 bad.append(dict(abs_xi=float('%.5g' % math.exp(s)), arg_over_pi=float('%.5g' % (t / math.pi)),
                                 source=[float('%.5g' % v) for v in (ax, a1, a2, em)]))
     try:
-        w3 = json.load(open(o.w3)); same = (w3['all_pass'] is True and w3['info']['Z2']['side'] == 1 and w3['info']['Z2']['counts'] == dict(cnt))
+        w3 = json.load(open(o.w3)); same = (w3['all_pass'] is True and w3['info']['Z2']['side'] == 1 and w3['info']['Z2']['counts'] == dict(cnt)
+                                            and w3['info']['Z2']['leaf_digest'] == L.leaf_digest(leaves))   # r4 (B4): same leaves
     except (OSError, KeyError, ValueError):
         same = False
     g['SRC_sources_of_zone_II_in_the_sector'] = bool(not bad and same)
-    info['SRC'] = dict(counts=dict(cnt), counts_equal_those_of_W3=bool(same), not_in_sector=bad[:10], not_in_sector_total=len(bad),
+    info['SRC'] = dict(counts=dict(cnt), leaf_digest=L.leaf_digest(leaves), counts_and_leaves_equal_those_of_W3=bool(same), grid=G.describe(), not_in_sector=bad[:10], not_in_sector_total=len(bad),
                        sources=dict(largest_abs_xi=float('%.5g' % ext['abs_xi']), arg_over_pi=[float('%.5g' % ext['arg_lo']), float('%.5g' % ext['arg_hi'])],
                                     smallest_fibre_radius_minus_sup_E=None if ext['E_margin'] is None else float('%.4g' % ext['E_margin']),
                                     largest_fibre_radius_rho=float('%.5g' % ext['rho']), largest_r_over_rp=float('%.5g' % ext['r_over_rp'])))

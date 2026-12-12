@@ -202,3 +202,77 @@ R1 and R3 of the previous review were accepted, and the counter-examples of R2 w
 - **Result:** seven driver tests, all PASS (`driver_tests.json`, `DRIVER_TESTS_SHA256SUMS.txt`). OWNER-RUN.
 - **Manifest r3:** `2553ea87…280f`; only the driver changed since r2. No script of the job table changed; no campaign was run.
 - **Kept output:** the stored selftest ledger of r1 is a ledger only. A selftest or a run that is to be checked by `validate` must be kept as a whole directory (§6 step 5).
+
+## 12. r4 — corrections after the independent pre-run review (GPTDYADREV01), 6 December 2026
+
+**Authority.** PI, 6 December 2026 (LOG 00038): "r4'e de sırada başlayabiliriz". This is preparation under the authorization of 14 November. The production run and its replay are not authorized. **Prepared by** CLDDYADOWN01 on branch `claude/dyad-3cb-r4`, from main `43c07eb`. **Basis:** the sealed review records of PR #455 (findings B1–B4, C1; seed transport lemma, owner check LOG 00035).
+
+| Finding | What r3 did | r4 |
+|---|---|---|
+| B1 | W4 SEAM pinned the W3 outputs by raw file SHA-256; a 3c-b run rewrites their `status`, so SEAM would fail in production and replay (fail-closed) | `lib.canonical_digest`: SHA-256 of the output without `status`, sorted-key JSON; W4 pins W3 by it (`W3_CANON`), equal in development and 3c-b runs |
+| B2 | walls c₀, c₁ defined in the proof record as the upper endpoint of `TB.cw` in the engine profile; not asserted at run time | `lib.FIXED_WALLS` (proof record §1); `Tube.__init__` asserts `cw.upper()` equals them as normalized dyadics; otherwise AssertionError |
+| B3 | leg G identified the local inverse with G only through its final, tightened discs | `lib.INJ_SECTOR` shared with W7; on the map engine, each first local-inverse source disc of leg G must lie in S1 (closed square, ball arithmetic) before any tightening, else AssertionError; W6 LEGG requires it on every step and records the margins |
+| B4 | cover rectangles in floats, overlap argued by a relative margin 1e-12; the reviewer's depth-5 witness has an exact gap | `lib.LogPolarGrid`: cells are exact index triples (d, i, k) whose ideal rectangles partition the domain by index arithmetic; each leaf's disc is checked in ball arithmetic to contain its ideal cell. Used by W3 F/G, W7 SRC and W7 INJ. W7 SRC compares the W3 G leaf digest (`lib.leaf_digest`), not only counts |
+| C1 | proof record §8 step 2: t_M argued from \|w\| ≥ t; arg γ → π/6 | t_M from \|w\|² = (Re τ*)² + t² as implemented; limit π/6 + arg(L)/3, L = 3A₃c³, stated as not used; §13 (ii) amended |
+
+**Proof record.** §11–§13 are rewritten to the seed transport route. (L0) is López-Hernanz 2012, Theorem 4.2(1)–(2) as read, and replaces (L1) (Theorem 5.1) and (L3) (Theorem 4.2(3)). §12a gives Lemma 12a.1 (GPTDYADREV01, commit `6fd4c07`) and Lemma 12a.2 (r3's (L1), proved from (L0)). A LIT premise check of (L0) as used is to be requested.
+
+**Regressions.** `dyad_open20_an_stage3c_r4_regressions.py` is the twelfth positive job of the driver. Its internal negative cases are:
+- B1: the 3c-b status line leaves the digest unchanged, and a content change breaks it.
+- B2: a wall moved by one ulp is refused.
+- B3: with S1 cut to \|ξ\| ≤ 0.30, leg G stops at step 1 before any tightening.
+- B4: the reviewer's witness gap is positive in exact rationals; the corresponding r4 cells share their endpoint; the discs contain their ideal cells; a disc with its radius cut by 1 % is refused; children tile the parent.
+
+**Effect on the outputs** (development runs, python-flint 0.9.0, mpmath 1.3.0, sympy 1.14.0):
+- W3 F and G: the same counts, depth distribution and smallest margins as r3. F has 4312 pass, 6427 out, 288 cut, 10739 leaves; G has 3663 pass, 5884 out, 99 cut, 9547 leaves. New fields: grid, leaves, leaf_digest.
+- Leg G, first 12 steps from the seed: every first source disc lies in S1, with minimum margins 0.078 (radius) and 0.154 / 0.229 (argument, in units of π).
+- The jobs whose output changed have new references in `evidence/dyad/open20-an/stage3c-b/r4-ref/`: W3 F/G and its three controls, W4 and its five controls, W7 branch and SMALLSECTOR, the legs and their two controls, and the regressions. All other jobs keep the stage-3c-a references, which r4 must reproduce byte for byte.
+
+**Still to do before freezing r4:**
+- complete the references;
+- regenerate `GATE_SCHEMA.json` and `MANIFEST_SHA256.txt` (driver modes `schema` and `manifest`);
+- run the driver tests;
+- run a development selftest on the PI's server (command block to follow);
+- review of the frozen r4 by GPTDYADREV01.
+
+### 12.1 r4 — H1 (GPTDYADREV01, LOG 00046): exact sector constants, discharged by margin
+
+`lib.INJ_SECTOR = (0.47, 0.03, 0.50)` holds binary64 numbers. The exact differences fl(v) − v are:
+- 0.47: −3/112589990684262400 < 0, so the test |ξ| ≤ fl(0.47) is conservative;
+- 0.03: −1/900719925474099200 < 0, so it is not conservative for a lower bound;
+- 0.50: 0, exact.
+
+W7 INJ proves injectivity on the exact-decimal S1 (`LogPolarGrid` built from the decimal strings). The two source tests (leg_G via `source_in_inj_sector`, W7 SRC at line 96) compare against fl(0.03). **Discharge.** Both tests require a strictly positive lower margin, and the recorded minimum margins in the r4 references are as follows:
+- **leg G, all 334 first source discs:** (inf arg ξ)/π − fl(0.03) ≥ 0.154 (legs.json `first_source_discs_in_S1.min_margins`);
+- **W7 SRC sources:** arg ξ/π ∈ [0.128, 0.387] and |ξ| ≤ 0.417 (branch.json `SRC.sources`).
+
+Hence (inf arg ξ)/π ≥ 3/100 − 1/900719925474099200 + 0.154 > 3/100. Every source disc lies in the exact-decimal S1 on which W7 INJ is proved, so the identification with G is unaffected.
+
+In a production run the same discharge must be read from that run's own outputs. Acceptance then requires the reported minimum argument margins to exceed 10⁻¹⁵, which they do by about 14 orders of magnitude. No package file is changed (manifest `b996e563…47a7` unchanged); code hardening (exact decimal strings in `INJ_SECTOR`) is left for a later revision, if the reviewer or the PI asks for it.
+
+### 12.2 Development selftest of r4 on the PI's server (6 December 2026)
+
+**Run by the PI** on the Ubuntu server at `ba756fc` (the r4 package; manifest `b996e563…47a7`, 19 files), git state clean. Python 3.12.3, python-flint 0.9.0 (FLINT 3.6.0), mpmath 1.3.0, sympy 1.14.0; one CPU (DO-Regular); two workers. The run took 21:12–23:53 UTC (2 h 41 min) in development mode. It is **not a certification run** and **not** the 3c-b production run. The run directory came unchanged on `upload/dyad-3cb-selftest-r4-server`, commit `0112a2f`.
+
+| Check | Result |
+|---|---|
+| Verdict of the run | **ACCEPTED**, reasons empty |
+| `validate` (owner, from the uploaded files, driver at `ba756fc`) | **VALID** |
+| `SHA256SUMS.txt` | all entries match |
+| Byte identity with the committed references (17 jobs against `stage3c-b/r4-ref`, 18 against `stage3c-a` and the seed check) | **70 of 70 files** |
+| Jobs | 35 (12 positive, 23 controls), all with the expected exit |
+| Rule test | complete, as expected |
+| r4 regressions on the server | B1, B2, B3, B4 PASS |
+| H1 margins from the server's own outputs | leg G: 334/334 first source discs in S1, minimum margins 0.0784 (radius), 0.1543 / 0.1786 (argument, in units of π); W7 SRC: arg/π ∈ [0.128, 0.387], \|ξ\| ≤ 0.417; SRC1 relative radius 0.000262 |
+
+**What it settles.**
+- r4 runs completely under the driver.
+- Its outputs on a second machine (one CPU, Python 3.12) equal the references made here (two CPUs, Python 3.12, same package versions) byte for byte.
+- The jobs that r4 did not touch still reproduce the stage-3c-a references.
+- The B2 assertion holds in the server's environment.
+- H1 is discharged on the server's own outputs.
+
+**What it does not settle.**
+- It runs the same frozen code, so it is a second-operator reproducibility check, not an independent implementation.
+- It is not REVIEWER-REPLAYED and not a run of stage 3c-b.
+- The production run and its replay remain unauthorized.

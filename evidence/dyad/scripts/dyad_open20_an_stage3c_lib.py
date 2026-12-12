@@ -23,7 +23,7 @@ W2a (further down): first-order jets in d, the order-zero series, Cauchy constan
 W2b (last part): second-order jets, the remainder in d (d_remainder_constants), the step on a tube piece (tube_step),
 and the local inverse lemma (inverse_conditions, inverse_step).
 """
-import os, sys
+import os, sys, json
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fractions import Fraction as Fr
@@ -45,6 +45,19 @@ def run_status(dev):
 def run_tail(dev):
     """The same for the last printed line."""
     return '| stage 3c-b run; see the ledger of the run' if os.environ.get(RUN_ENV) == '1' else dev
+
+
+def canonical_digest(d):
+    """r4 (finding B1).  SHA-256 of an output object without its 'status' field, serialized with sorted keys and no
+    whitespace.  run_status makes 'status' differ between a development run and a 3c-b run; every other field of the
+    engine outputs is deterministic.  A consumer that pins another script's output (W4 SEAM pins W3) compares this
+    digest, so the pin holds in both kinds of run, while any change of content still breaks it."""
+    import hashlib
+    if not isinstance(d, dict):
+        raise TypeError('output must be a JSON object')
+    body = {k: v for k, v in d.items() if k != 'status'}
+    return hashlib.sha256(json.dumps(body, sort_keys=True, separators=(',', ':'), ensure_ascii=True,
+                                     allow_nan=False).encode('ascii')).hexdigest()
 
 
 class Consts:
@@ -753,6 +766,31 @@ def inverse_step(SER, TAU, MC, xcp, rp, Rp):
 # a wall of D_j is not cut.  Every inequality is verified for all points of the piece that satisfy the two wedge
 # conditions; the functionals enter through their enclosures on the piece and through the lower bounds that the
 # conditions give (first >= 1, second >= c_j).
+# r4 (finding B2).  The walls c_0, c_1 are fixed exact dyadic numbers (proof record \u00a71; PI decision 17 Nov 2026,
+# owner finding O-1): c_j = m_j * 2^e_j, defined as the upper endpoint of TB.cw in the engine profile.  Tube asserts
+# at construction (fixed_walls=True, set by the engine scripts W3-W7, which run in the engine profile) that the upper
+# endpoint computed in this run is exactly that number, so the definition does not rest on the environment.  A
+# different value stops the run (fail-closed).  The seed check (200 bits) and the wall-constants check build Tube at
+# other precisions on purpose and do not assert.
+FIXED_WALLS = {0: (1086324957910094173414457875632740785514726345335, -158),
+               1: (389963341406742017386679541510573444277057039337, -156)}
+
+
+def _norm_dyadic(m, e):
+    if m == 0:
+        return 0, 0
+    while m % 2 == 0:
+        m //= 2; e += 1
+    return m, e
+
+
+def _check_wall(j, cw):
+    m, e = cw.upper().man_exp()
+    got = _norm_dyadic(int(m), int(e)); want = _norm_dyadic(*FIXED_WALLS[j])
+    if got != want:
+        raise AssertionError('fixed wall c_%d: TB.cw.upper() = %d*2^%d, recorded %d*2^%d' % ((j,) + got + want))
+
+
 class Tube:
     """Design objects for j = 0 (F on D0) or j = 1 (G on D1), as balls.
         tau(x) = A3 x^-3 + A2 x^-2 + A1 x^-1 + kappa log x          (principal log; x = xi / c)
@@ -760,7 +798,7 @@ class Tube:
         second(x) = Re(rot tau),  rot = e^{i theta0} (j = 0), -e^{-i theta0} (j = 1);   wedge condition: second > c_j
         R(x) = eps |xi^alpha| first^(-q1/3) second^(-q2/3),  eps fixed by R(xi*) = rstar
     with theta0 = pi/2 - pi/8, s_j = Re tau* -+ 0.25, c_j = second(xi*) - 0.15, xi* = 0.40 e^{i pi/6}."""
-    def __init__(self, K, TAU, j, rstar='0.002', q=9):
+    def __init__(self, K, TAU, j, rstar='0.002', q=9, fixed_walls=False):
         self.j, self.K, self.TAU, self.q3 = j, K, TAU, q // 3
         assert q % 3 == 0
         th0 = arb.pi() / 2 - arb.pi() / 8
@@ -770,9 +808,12 @@ class Tube:
         ts = self.tau(xs)
         self.s = ts.real - self.sgn * arb('0.25')
         self.cw = (self.rot * ts).real - arb('0.15')
+        if fixed_walls:                                      # r4 (B2): set by the engine scripts W3-W7 (engine profile, 160 bits)
+            _check_wall(j, self.cw)
         self.eps = arb(rstar) / (self.xi_alpha(xs) * arb('1.25') ** (-self.q3) * (self.cw + arb('0.15')) ** (-self.q3))
         # chart sector and guard core (in xi): radius limits and argument limits in units of pi
-        self.chart = (arb('0.60'), arb('-0.20'), arb('0.30')) if j == 0 else (arb('0.60'), arb('0.03'), arb('0.50'))
+        self.chart_s = ('0.60', '-0.20', '0.30') if j == 0 else ('0.60', '0.03', '0.50')   # r4 (B4): exact decimals
+        self.chart = tuple(arb(v) for v in self.chart_s)
         self.core = (arb('0.47'), arb('-0.08'), arb('0.20')) if j == 0 else (arb('0.42'), arb('0.09'), arb('0.43'))
 
     def tau(self, x):
@@ -1339,12 +1380,46 @@ def leg_F(eng, TB, xs, n, rounds):
     return D[0], hist, X, D
 
 
-def leg_G(eng, TB, xs, n, rounds, inner=1, full_fibre=False):
+def eng_K(eng, TB):
+    return TB.K
+
+
+# r4 (finding B3).  The convex sector S1 of W7 INJ, in xi = c x: |xi| <= 0.47, 0.03 pi <= arg xi <= 0.50 pi.  b0 is
+# injective on S1 (W7 INJ).  Shared by W7 and leg_G.
+INJ_SECTOR = (0.47, 0.03, 0.50)
+
+
+def source_in_inj_sector(K, xc, r, sector=None):
+    """r4 (B3).  Whether the whole closed square xc + [-r, r]^2 (in x), mapped by xi = K.c x, lies in S1.  Returns
+    (ok, margins) with margins = (0.47 - sup|xi|, inf arg/pi - 0.03, 0.50 - sup arg/pi) as lower bounds (floats
+    rounded down); ok is True only if all three are positive, decided in ball arithmetic."""
+    rad, lo, hi = sector or INJ_SECTOR
+    xi = K.c * (xc + _disc0(r))
+    m = abs(xi); a = xi.arg() / arb.pi()
+    d = (arb(rad) - m, a - arb(lo), arb(hi) - a)
+    ok = all(v > 0 for v in d)
+    return bool(ok), tuple(_fdown(v) for v in d)
+
+
+def _fdown(v):
+    """A float f <= v of either sign (verified in ball arithmetic); for reporting margins."""
+    import math
+    f = math.nextafter(float(arb(v).lower()), -math.inf)
+    if not arb(f) <= arb(v):
+        raise ArithmeticError('float lower bound not verified')
+    return f
+
+
+def leg_G(eng, TB, xs, n, rounds, inner=1, full_fibre=False, src_log=None):
     """Enclosure of d1* (leg G).  Returns (D_0 = (centre, radius), history of the radius, X, D).
     full_fibre=True: in the first round the local inverse lemma is called for the whole a-priori fibre over X_k, not
     only for the current disc D_k.  The proof record (inverse branch, leg) needs this form: the target set then
     contains the point of the reference curve at which the local inverse is identified with the branch G.  The
-    default keeps the behaviour of the W6 development run."""
+    default keeps the behaviour of the W6 development run.
+    r4 (B3): for the map, the source disc returned by the FIRST local inverse at each step (before any tightening, and
+    before the a-priori tube bound is applied to it) must lie in S1, so that the local inverse is the branch G
+    (proof record s4.3).  Otherwise AssertionError (fail-closed); later tightening cannot hide it.  The margins of
+    every first source disc are appended to src_log when it is given."""
     X = [(_mid(xs), _radc(xs))] + [None] * n
     D = [_apriori(TB, X[0])] + [None] * n; Q = [None] * (n + 1)
     hist = []
@@ -1353,6 +1428,12 @@ def leg_G(eng, TB, xs, n, rounds, inner=1, full_fibre=False):
             if X[k + 1] is None:
                 Rp = _ds(D[k]).max(_apriori(TB, X[k])[1]) if full_fibre else _ds(D[k])
                 c, r, rho = eng.inv0(X[k][0], _fup(X[k][1]), _fup(Rp) if full_fibre else float(Rp.upper()))
+                if isinstance(eng, MapEngine):
+                    ok, mg = source_in_inj_sector(eng_K(eng, TB), c, arb(r))
+                    if src_log is not None:
+                        src_log.append(dict(step=k + 1, ok=ok, margins=mg))
+                    if not ok:
+                        raise AssertionError('B3: source disc of the first local inverse at step %d not in S1' % (k + 1))
                 X[k + 1] = (c, arb(r)); D[k + 1] = _tighter((acb(0), arb(rho)), _apriori(TB, X[k + 1]))
             for _ in range(inner):
                 q, qc = _leg_data(eng, X[k + 1], D[k + 1])
@@ -1383,3 +1464,78 @@ def piece_disc(K, s, t, hs, ht):
     hmax = (arb(hs) ** 2 + arb(ht) ** 2).sqrt() * (1 + arb('1e-12')) + off
     _assert_up(r, _up(xc) * (hmax.exp() - 1))
     return xc, r
+
+
+# ----------------------------------------------------------------------------------------------------------------------
+# r4 (finding B4): covers by exact ideal cells.
+class LogPolarGrid:
+    """The cover of a log-polar rectangle  log r0 <= log|xi| <= log r1,  a0 pi <= arg xi <= a1 pi  by ideal cells.
+
+    A cell is an index triple (d, i, k): depth d >= 0, radial index 0 <= i < ns 2^d, angular index 0 <= k < nt 2^d, and
+    its ideal rectangle is
+        [s0 + i ds_d, s0 + (i + 1) ds_d] x [t0 + k dt_d, t0 + (k + 1) dt_d],   ds_d = (s1 - s0) / (ns 2^d),  likewise dt_d,
+    with s0 = log r0, s1 = log r1, t0 = a0 pi, t1 = a1 pi exact (here: balls that contain the exact values).  The four
+    children of (d, i, k) are (d + 1, 2i + e, 2k + f), e, f in {0, 1}; their ideal rectangles partition the parent's.  So
+    every set of leaves of the subdivision tree partitions the whole rectangle, by index arithmetic alone: no rounding
+    of rectangle edges enters the covering claim (r3 used float edges and a relative margin 1e-12; review B4 showed
+    that this does not imply overlap at depth 4-5).  Floats are used only to choose disc centres; disc() then checks
+    in ball arithmetic that the disc contains the ideal cell."""
+    def __init__(self, K, r0, r1, a0, a1, h0):
+        import math
+        self.K = K
+        self.r0, self.r1, self.a0, self.a1 = str(r0), str(r1), str(a0), str(a1)
+        self.s0, self.s1 = arb(self.r0).log(), arb(self.r1).log()
+        self.t0, self.t1 = arb(self.a0) * arb.pi(), arb(self.a1) * arb.pi()
+        self.ns = math.ceil((math.log(float(self.r1)) - math.log(float(self.r0))) / h0)
+        self.nt = math.ceil((float(self.a1) - float(self.a0)) * math.pi / h0)
+        assert self.ns >= 1 and self.nt >= 1
+
+    def roots(self):
+        return [(0, i, k) for i in range(self.ns) for k in range(self.nt)]
+
+    @staticmethod
+    def children(cell):
+        d, i, k = cell
+        return [(d + 1, 2 * i + e, 2 * k + f) for e in (0, 1) for f in (0, 1)]
+
+    def ideal(self, cell):
+        d, i, k = cell
+        assert 0 <= i < self.ns << d and 0 <= k < self.nt << d
+        ds = (self.s1 - self.s0) / (self.ns << d); dt = (self.t1 - self.t0) / (self.nt << d)
+        return (self.s0 + i * ds, self.s0 + (i + 1) * ds, self.t0 + k * dt, self.t0 + (k + 1) * dt)
+
+    def floats(self, cell):
+        """Float centre and half-sides of the cell (reporting and sampling only)."""
+        slo, shi, tlo, thi = self.ideal(cell)
+        return (float(((slo + shi) / 2).mid()), float(((tlo + thi) / 2).mid()),
+                float(((shi - slo) / 2).mid()), float(((thi - tlo) / 2).mid()))
+
+    def disc(self, cell):
+        """Centre xc (a point) and float radius r of a disc in x = xi / c that contains the ideal cell, with the check
+        in ball arithmetic: for log(c x) = sigma + i theta in the cell, x / xc = exp(delta), delta = sigma + i theta -
+        log(c xc), |delta| <= dmax = sqrt(max|sigma - Re L|^2 + max|theta - Im L|^2), L = log(c xc) (principal; the
+        cells lie in -pi < arg xi < pi), so |x - xc| <= |xc| (exp(dmax) - 1) <= r.  ArithmeticError (from _assert_up) if not."""
+        import math
+        s, t, hs, ht = self.floats(cell)
+        cabs = float(abs(self.K.c).mid()); carg = float(self.K.c.arg().mid())
+        xc = acb(arb(s - math.log(cabs)), arb(t - carg)).exp(); xc = acb(xc.real.mid(), xc.imag.mid())
+        r = float(abs(xc).upper()) * (math.exp(math.hypot(hs, ht)) - 1) * (1 + 1e-9)
+        slo, shi, tlo, thi = self.ideal(cell)
+        assert thi < arb.pi() and tlo > -arb.pi(), 'cell outside the principal sheet'
+        Lc = (self.K.c * xc).log()
+        ms = arb(abs(slo - Lc.real).upper()).max(arb(abs(shi - Lc.real).upper()))
+        mt = arb(abs(tlo - Lc.imag).upper()).max(arb(abs(thi - Lc.imag).upper()))
+        dmax = (ms * ms + mt * mt).sqrt()
+        _assert_up(r, _up(xc) * (dmax.exp() - 1))
+        return xc, r
+
+    def describe(self):
+        return dict(r0=self.r0, r1=self.r1, arg_over_pi=[self.a0, self.a1], ns=self.ns, nt=self.nt,
+                    cells='(d, i, k): ideal rectangle s0 + [i, i+1] ds/2^d x t0 + [k, k+1] dt/2^d')
+
+
+def leaf_digest(leaves):
+    """SHA-256 of the sorted leaf list [(d, i, k, status)] (r4, B4: identity of a cover, not only its counts)."""
+    import hashlib
+    body = json.dumps(sorted([list(c) + [st] for c, st in leaves]), separators=(',', ':'))
+    return hashlib.sha256(body.encode('ascii')).hexdigest()
