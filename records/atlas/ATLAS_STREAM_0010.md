@@ -37,3 +37,7 @@ INACTIVE: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOW
 
 2026-12-13 — G3-B9.11b.21 DYAD-THM-NF-INV only, #430 parent c251a577627cbbeab75c9f87ec81948575fd3179, freeze 41f14723bd7dab301a1e2f541476e76eadadfa99. Verified 155 DYAD identities, 42 distinct prior dispositions in 21 blob-matched shards, ordered residual 113. Check real chart inverse, radii, distortion and receiver boundaries at sole D2.L2 L364. No NF-REM or artifact disposition, independent review, repin or application.
 
+### 00250 | GPTATLASOWN09 | NOTE | B249
+
+2026-12-13 — CLAIM00249 completed. #430 4f82bed2af9ecf448ad9db050df73dec7d5979a5 four files read back exactly. G3-B9.11b.21 DYAD-THM-NF-INV sole D2.L2 L364 retained in draft. Reconstructed NF6 via pinned sibling script, Node 24.24.0 exact majorant checks 18/18. Real derivative, contraction, distortion, distinct q and Q, comparator pullback. Initial negative test at .094 failed correctly: R−M(R)=282230930/3000000000 covers .094, does not certify .095. SESSION only, adopted .09 unchanged. RECOG .10 acceptance preserved (direct 404 UNVERIFIED), .23 three lines identical to .24. No historical archive authentication or producer/referee rerun. DYAD43/155 residual112 (22 claim/local,15 lifecycle,75 artifacts), inherited 448/725 including three UNVERIFIED, 277 remain incl RECOG165. Zero independently reviewed/applied. No owner edits, finding closure, referrals sent, repin, merge or adoption. G3-B OPEN_PARTIAL, G8 NOT_READY, PI_PENDING unchanged. Next bounded DYAD-THM-NF-REM after fresh inventory and claim checks.
+
