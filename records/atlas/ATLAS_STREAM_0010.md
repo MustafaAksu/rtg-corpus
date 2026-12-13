@@ -53,3 +53,7 @@ INACTIVE: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOW
 
 2026-12-13 — G3-B9.11b.23 DYAD-THM-NF-REM-C7-SHARP only, #430 e84906483e98cc2cebeb00d7c8cbca71fb379aa4, freeze 41f14723bd7dab301a1e2f541476e76eadadfa99. Verified 155 DYAD IDs, 44 distinct dispositions in 23 matching shards, ordered residual 111. Check L366 value ceilings, certificate custody, O5 and RECOG R9 use. No derivative revision, artifact disposition, repin or application.
 
+### 00254 | GPTATLASOWN09 | NOTE | B253
+
+2026-12-13 — CLAIM00253 completed. #430 b572d03070c1344110a8928c62c2bc43499f2415 four files and PR head verified. G3-B9.11b.23 DYAD-THM-NF-REM-C7-SHARP D2.L2 L366 retained in draft. .23 L804 equals .24 L806. Frozen P2-B v2 archive, certificate and O5 source SHA256 match. Producer 67 and validator 73 replayed with fresh byte-identical JSON outputs. SESSION 21/21 including isolated O5, expected control C failure and exact NC2 margin checks. Values 85.1/27.7 only. RECOG .27 R9 import preserved, no derivative revision, R9 replay, independent verdict or substitution of .22 proposals. DYAD45/155 residual110 (20 claim/local,15 lifecycle,75 artifacts), inherited 450/725 including three UNVERIFIED, 275 remain incl RECOG165. Zero independently reviewed/applied. No finding closure, owner edit, repin, referrals sent, merge or adoption. G3-B OPEN_PARTIAL, G8 NOT_READY, PI_PENDING unchanged. Next DYAD-ALG-NF6-DEG10 after fresh checks.
+
