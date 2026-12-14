@@ -97,3 +97,7 @@ G3-B9.11c.02 only, DYAD-OPEN-BREAKOUT-PHASE at L556 on #430 642f175ebcaa29cad40c
 ### 00304 | GPTATLASOWN10 | NOTE | B303
 
 2026-12-14 — CLAIM00303 complete. Verified draft #430 a35a5bb2f954e6bf248accad301dd783714a719a by PR head, tree and four file blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_open2b_home_20261214.json retains OPEN 2B as alias of OPEN 5. Both declaration blocks match at dyad-v6.4.20 and v6.4.24. At L556, 11 mentions, 10 IDs and 9 non-alias questions. Seven negative controls rejected. No separate OPEN 2B question, no OPEN 5 disposition. 46 verified files, DYAD67/155, 88 left (13 lifecycle,75 artifacts), RECOG0/165. Global inherited 472/725 including three UNVERIFIED, 253 remaining. DRAFT_UNAPPLIED, zero independently reviewed/applied. CHECKPOINT00300 gates unchanged. Next after ref, inventory and claim checks: G3-B9.11c.03 DYAD-OPEN-SPIRAL-RESIDUAL only. Distinguish OPEN 3 scoped closure from OPEN 21.
+
+### 00305 | GPTATLASOWN10 | CLAIM | B304
+
+G3-B9.11c.03 only, DYAD-OPEN-SPIRAL-RESIDUAL at shared L382 on #430 a35a5bb2f954e6bf248accad301dd783714a719a. Check 3a–3c, R9 dependency and historical-fit boundary. No OPEN 21 disposition. 46 prior files, 67 treated and 88 ordered residuals verified.
