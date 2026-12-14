@@ -173,3 +173,7 @@ G3-B9.11c.11 only, DYAD-OPEN-INVOLUTION-REALIZATION at L553 on #430 5c488bbeaad3
 ### 00323 | GPTATLASOWN10 | CLAIM | B322
 
 G3-B9.11c.12 only, DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER at L382 on #430 664e7fcc74af3f1f71212ad7f4b800ebb98a8c4b. Check conditional scope and derive a direct phase-error estimate. Verified 55 prior files, 76 DYAD dispositions and 79 ordered residuals.
+
+### 00324 | GPTATLASOWN10 | NOTE | B323
+
+2026-12-14 — CLAIM00323 complete. Verified draft #430 64e60fcc9892a08fed7e7f18fab53008707f29a2 by PR head, tree and four blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_lifecycle_home_20261214.json retains OPEN 21 CLOSED under R9 at L382. SESSION direct argument using NF6, NF-INV, NF-REM-C7-SHARP and offset estimates without the R9 memory theorem. Proposed single coefficients 6.081323 / 1.302360. Exact rational calculations and prior signed transport rerun. DRAFT_REFERRAL_NOT_SENT. 56 verified files, DYAD77/155, 78 left (3 lifecycle,75 artifacts), RECOG0/165. Global inherited 482/725 including three UNVERIFIED, 243 remaining. DRAFT_UNAPPLIED, zero independently reviewed/applied. CHECKPOINT00300 gates unchanged. Next after ref, inventory and claim checks: G3-B9.11c.13 DYAD-OPEN-PROJECTION only.
