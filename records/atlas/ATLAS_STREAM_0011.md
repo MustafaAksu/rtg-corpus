@@ -169,3 +169,7 @@ G3-B9.11c.11 only, DYAD-OPEN-INVOLUTION-REALIZATION at L553 on #430 5c488bbeaad3
 ### 00322 | GPTATLASOWN10 | NOTE | B321
 
 2026-12-14 — CLAIM00321 complete. Verified draft #430 664e7fcc74af3f1f71212ad7f4b800ebb98a8c4b by PR head, tree and four blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_open20_home_20261214.json retains OPEN 20 PARTIAL at L553. SESSION scalar component reconstruction, slope grid and capacity criteria, analytic time alternative and Gevrey upper bound. Degree 13 rational checks passed including perturbation control. No analytic decision, sectorial certification or large campaign. DRAFT_REFERRAL_NOT_SENT. 55 files verified, DYAD76/155, 79 left (4 lifecycle,75 artifacts), RECOG0/165. Global inherited 481/725 including three UNVERIFIED, 244 remaining. DRAFT_UNAPPLIED, zero independently reviewed/applied. CHECKPOINT00300 gates unchanged. Next after ref, inventory and claim checks: G3-B9.11c.12 DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER only.
+
+### 00323 | GPTATLASOWN10 | CLAIM | B322
+
+G3-B9.11c.12 only, DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER at L382 on #430 664e7fcc74af3f1f71212ad7f4b800ebb98a8c4b. Check conditional scope and derive a direct phase-error estimate. Verified 55 prior files, 76 DYAD dispositions and 79 ordered residuals.
