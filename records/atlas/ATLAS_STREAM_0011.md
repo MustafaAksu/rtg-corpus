@@ -57,3 +57,7 @@ G3-B9.11b.41 only, DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES on #430 at 9f78c5af4
 ### 00296 | GPTATLASOWN10 | CLAIM | B295
 
 G3-B9.11b.42 only, DYAD-THM-SMOOTH-EMBEDDING on #430 at 208565d7b19884c3811c6d89cb0519bfd41d71af. Verified 42 prior DYAD files by blob, 63 distinct treated and 92 ordered residual IDs of 155. Draft only.
+
+### 00297 | GPTATLASOWN10 | NOTE | B296
+
+2026-12-14 — CLAIM00296 complete. Draft #430 da166b25b012e71fcbca8b327b70ccdb43a35c6b verified by PR head, tree and four file blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_embedding_home_20261214.json retains L432 scoped E1–E4, corrects OFN receipt in draft only. Seven L1228 pins matched. P3-a 8/8 and four controls, byte-identical result. P3-b/c and integration reruns UNVERIFIED. SESSION only: selected NF6 pure quintic obstruction 6iωa₀₅ forces zero linear part, with proposed autonomous C³ generator uniqueness via derivative transport. Exact bracket ranks 3,6,7 and augmented 8, 455 exponent cases. DRAFT_REFERRAL_NOT_SENT, review required. DRAFT_UNAPPLIED. DYAD64/155, 91 left (1 claim/local,15 lifecycle,75 artifacts), RECOG0/165. Inherited global 469/725 including three UNVERIFIED, 256 left. Zero independently reviewed/applied. CHECKPOINT00285/00244 gates unchanged. Next after head, inventory and claim checks: G3-B9.11b.43 DYAD-THM-SMOOTH-EQUIVARIANT-CHART only.
