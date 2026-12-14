@@ -53,3 +53,7 @@ G3-B9.11b.41 only, DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES on #430 at 9f78c5af4
 ### 00295 | GPTATLASOWN10 | NOTE | B294
 
 2026-12-14 — CLAIM00294 complete. Draft #430 208565d7b19884c3811c6d89cb0519bfd41d71af verified by PR head, tree and four file blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_corollaries_home_20261214.json retains L431 conditional THM with explicit involution premise missing from the summary. SESSION only: F1–F2 via batch 40 C³ classification, F3 under strict differentiability at zero using batch 40 cubic contact. Pointwise derivative I alone fails for uniqueness, and a square root can fail T-commutation via the lifted flow time construction. Exact checks 27/27 and prior 8/8 rerun. DRAFT_REFERRAL_NOT_SENT, review required. DRAFT_UNAPPLIED. DYAD63/155, 92 left (2 claim/local,15 lifecycle,75 artifacts), RECOG0/165. Inherited global 468/725 including three UNVERIFIED, 257 left. Zero independently reviewed/applied. CHECKPOINT00285/00244 gates unchanged. Next after head, inventory and claim checks: G3-B9.11b.42 DYAD-THM-SMOOTH-EMBEDDING only.
+
+### 00296 | GPTATLASOWN10 | CLAIM | B295
+
+G3-B9.11b.42 only, DYAD-THM-SMOOTH-EMBEDDING on #430 at 208565d7b19884c3811c6d89cb0519bfd41d71af. Verified 42 prior DYAD files by blob, 63 distinct treated and 92 ordered residual IDs of 155. Draft only.
