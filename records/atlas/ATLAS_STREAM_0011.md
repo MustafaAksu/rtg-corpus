@@ -145,3 +145,7 @@ G3-B9.11c.08 only, DYAD-OPEN-P-RESONANCE at L554 on #430 d778fa10ceee9625a5470d1
 ### 00316 | GPTATLASOWN10 | NOTE | B315
 
 2026-12-14 — CLAIM00315 complete. Verified draft #430 658b557f46ecb7085f104aa8ff4d5cdd238c187b by PR head, tree and four file blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_open9_home_20261214.json retains OPEN 9 PARTIAL at L554. SESSION only. In W_p with zero resonant normalizer, derived n32 and G32/K_p for p>=5, G32 tends to 13π/864. Direct raw checks in cyclotomic fields at 5,6,7,8,12 passed. No Lie-gauge identification. DRAFT_REFERRAL_NOT_SENT. 52 verified files, DYAD73/155, 82 left (7 lifecycle,75 artifacts), RECOG0/165. Global inherited 478/725 including three UNVERIFIED, 247 remaining. DRAFT_UNAPPLIED, zero independently reviewed/applied. CHECKPOINT00300 gates unchanged. Next after ref, inventory and claim checks: G3-B9.11c.09 DYAD-OPEN-P2-SADDLE only.
+
+### 00317 | GPTATLASOWN10 | CLAIM | B316
+
+G3-B9.11c.09 only, DYAD-OPEN-P2-SADDLE at L556 on #430 658b557f46ecb7085f104aa8ff4d5cdd238c187b. Check imported first encounter and bound later crossings on a finite outward arc. 52 prior files, 73 treated and 82 ordered residuals verified.
