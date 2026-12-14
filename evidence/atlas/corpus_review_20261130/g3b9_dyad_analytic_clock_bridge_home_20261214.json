@@ -1,0 +1,650 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.35",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN09",
+  "claim": "00277",
+  "parent": "1e4c558a91573f85228b988663ae54189606697e",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+    },
+    "RRF": {
+      "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef"
+    },
+    "FMS": {
+      "path": "noncanonical/FMS_MODEL_SELECTION_LEDGER.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "d2e19845550758bb30532d30745c493c7f1c4a0a"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p0_candidate_home_20261212.json",
+      "git_blob": "bcc7c784fc5f8fe4a643109f38fda7a47c709bca"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q3_deg2_cancel_home_20261212.json",
+      "git_blob": "7a0acdc186ebf0207fbd7a46749d529abe378dee"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q403_phaselaw_home_20261212.json",
+      "git_blob": "7e71ee1c6d802993f690cec140f11160951671ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_protection_matrix_home_20261212.json",
+      "git_blob": "6b53762248d4c3022117385bf5c4d19a63f5e1dc"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_export_contract_home_20261212.json",
+      "git_blob": "030a4c43e09f81923b7ae17e7419a2fa8b3557ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_home_20261212.json",
+      "git_blob": "e2fdbaa7125c1d0b8b126d2bb176479c166edb84"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_obs_home_20261212.json",
+      "git_blob": "f22398825118570a0870d3ea385bf86735adcc8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_radial_home_20261213.json",
+      "git_blob": "67a205dba0418977428135b31eb7030ffd364ae1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_prim_ctr_home_20261213.json",
+      "git_blob": "c58d5955e5fa0cffd1b17d856750e96144b6ffeb"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_inv_home_20261213.json",
+      "git_blob": "c0bf244bed791e7b4195bb3f2d7934015ae55a3a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_rem_home_20261213.json",
+      "git_blob": "1b51cf9189f691dfdf3c5a0add280d9213af98a1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_c7_sharp_home_20261213.json",
+      "git_blob": "0e14d557804a8fabb6b81a7d7a5c9868f7574180"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_deg10_home_20261213.json",
+      "git_blob": "1a11859e58869e55618272e08bc2b9338c650084"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_leading_home_20261214.json",
+      "git_blob": "b36c3e6d882afffe090bdf7f7081ab5159b59fb3"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_spiral_rem_home_20261214.json",
+      "git_blob": "5d0ba9e610dbc5d86a4164f83d794b35553c0d13"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_home_20261214.json",
+      "git_blob": "c008d3946837514ebdbccac9566fe9a61a0b53f6"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_bounds_home_20261214.json",
+      "git_blob": "9d7d86e78df8e4aafc363a2a4e5bbece6d0597f8"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_asymptotic_phase_home_20261214.json",
+      "git_blob": "cbffa0c5d879c5b7b002d65adeda65e3a2b6fa8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_primitive_phase_remainder_home_20261214.json",
+      "git_blob": "836dd9451f635e23881a19f89c333e3fc9c74805"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_sharp_rows_home_20261214.json",
+      "git_blob": "155cfe0736ad896eec89d67b7341501eeb937f9b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_remainder_home_20261214.json",
+      "git_blob": "dbbdcad321b22f5703db460a5de27a623a088c9f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_bridge_home_20261214.json",
+      "git_blob": "40d054bff24eead0df3ac3b1f92e1ed42f9f4909"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_local_involution_germ_home_20261214.json",
+      "git_blob": "3f316398174b32d34ae4713aee87738a7660db4c"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 461,
+    "cumulative_B9_dispositions": 462,
+    "remaining_prior_identity_rows": 263,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 1,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 57,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 8,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 0,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+      "home": 429,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_ANALYTIC_CLOCK_BRIDGE_AND_SEPARATE_SMOOTH_F1",
+      "scope": "Selected T. Real analytic local involution fixing zero with derivative −I, commuting with T⁶ on the §6.15 domain. SESSION finite-regularity propositions separate.",
+      "repair": "Retain sole D2.L2 L429. State involutivity and the §6.15 common domain explicitly. Keep the analytic proof separate from smooth F1 and from the proposed finite-regularity results below.",
+      "findings": [],
+      "evidence": "EV-SRC-READ. OPEN19 v1.2 verified. Exact matrix checks and analytic proof candidate.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 972,
+        "decl_text": "`[THM]` `[scope: analytic]` [RID: DYAD-THM-ANALYTIC-CLOCK-BRIDGE] `[v6.4.12 r1]` `[depends: DYAD-THM-FORMAL-INVOLUTION-UNIQUE]` `[scope: selected $T$, local germs]` **Analytic versus smooth commutation (Corollary A).** Let $R$ be a real-analytic local involution with $R(0)=0$ that commutes with $F=T^6$ in the sense of the domain convention above, and let $DR(0)=-I$. (Under the hypotheses of (b), $R(0)=0$ is automatic and every non-identity germ has $DR(0)=-I$.) Then $RT=TR$ exactly on a neighbourhood of $0$.",
+        "statement_ranges": [
+          [
+            469,
+            471
+          ],
+          [
+            494,
+            494
+          ],
+          [
+            776,
+            780
+          ],
+          [
+            797,
+            804
+          ],
+          [
+            808,
+            810
+          ],
+          [
+            949,
+            959
+          ],
+          [
+            968,
+            978
+          ],
+          [
+            992,
+            994
+          ],
+          [
+            1009,
+            1013
+          ],
+          [
+            1037,
+            1044
+          ],
+          [
+            1050,
+            1052
+          ],
+          [
+            1215,
+            1215
+          ],
+          [
+            1497,
+            1497
+          ],
+          [
+            1567,
+            1567
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              469,
+              471
+            ],
+            "text": "`[THM]` `[RID: DYAD-THM-C21]` **Cubic coefficient:**\n$$c_{21}=-\\tfrac12-i\\tfrac{2\\sqrt3}{3}.$$\n$\\Re(c_{21})=-\\frac{1}{2}$ (radial contraction); $\\Im(c_{21})=-\\frac{2\\sqrt{3}}{3}$ (nonlinear phase shear)."
+          },
+          {
+            "range": [
+              494,
+              494
+            ],
+            "text": "`[ALG]` [RID: DYAD-ALG-CUBIC-PARABOLIC] $F=T^6$ is tangent to the identity at $P_1$ with vanishing quadratic return and nonzero cubic term ($\\mu\\ne0$, DYAD-THM-C21): a cubic parabolic germ in the raw frame (its raw quartic part is nonzero, §6.7)."
+          },
+          {
+            "range": [
+              776,
+              780
+            ],
+            "text": "`[ALG]` `[RID: DYAD-ALG-NF6]` **One-step polynomial normalizer and six-step normal-form jet (finite-order identities).**\n$$\\mathcal J_{\\le6}(f\\circ h-h\\circ n)=0,\\qquad \\mathcal J_{\\le6}(F_W\\circ h-h\\circ J)=0,$$\n$$h_2=-\\tfrac{1+i\\sqrt3}{12}z^2-\\tfrac13z\\bar z+\\tfrac{1-i\\sqrt3}{24}\\bar z^2\\ \\ (\\text{unique quadratic change removing }F_4\\text{; cancellation system rank 6}),\\qquad h_3\\ne0\\ (\\text{channels }(3,0),(1,2),(0,3)),$$\n$$n=\\lambda z+n_{21}z^2\\bar z+n_{32}z^3\\bar z^2+n_{05}\\bar z^5,\\quad n_{21}=\\tfrac18-\\tfrac{7i\\sqrt3}{72},\\ n_{32}=-\\tfrac5{432}+\\tfrac{23i\\sqrt3}{3888},\\ n_{05}=\\tfrac{43}{17280}-\\tfrac{227i\\sqrt3}{155520},$$\n$$J(z)=z+\\mu z^2\\bar z+a_{32}z^3\\bar z^2+a_{05}\\bar z^5,\\quad \\mu=-\\tfrac12-\\tfrac{2i\\sqrt3}{3},\\ a_{32}=-\\tfrac{97}{432}+\\tfrac{197i\\sqrt3}{324},\\ a_{05}=-\\tfrac{49}{8640}-\\tfrac{307i\\sqrt3}{25920}.$$"
+          },
+          {
+            "range": [
+              797,
+              804
+            ],
+            "text": "`[THM]` `[proof: exact vector jet to degree 9 + majorant tail from degree 10 + finite defect + differentiated conjugacy identity]` `[RID: DYAD-THM-NF-REM]` **Radius-indexed normalized remainders (first real derivative, Euclidean norm).** In the chart of DYAD-THM-NF-INV, for the exact map $\\widehat F=h^{-1}F_Wh$ and the jet $J$ of DYAD-ALG-NF6:\n\n| $\\vert z\\vert \\le$ | $\\vert \\widehat F(z)-J(z)\\vert \\le C_7\\vert z\\vert ^7$ | $\\Vert D\\widehat F(z)-DJ(z)\\Vert _2\\le C_D\\vert z\\vert ^6$ |\n|---|---|---|\n| $\\tfrac1{20}$ | $C_7=100$ (certified bound $85.0732$, rounded up) | $C_D=1000$ (certified bound $812.894$, rounded up) |\n| $\\tfrac1{40}$ | $C_7=30$ (certified bound $27.6023$, rounded up) | $C_D=250$ (certified bound $216.77$, rounded up) |\n\n`[COR]` `[v6.4.23]` The bracketed values in the table are the certificate's exact upper bounds rounded up; the earlier displays $85.07$, $27.60$ and $812.89$ were nearest-rounded and below the bounds ($216.77$ was already an outward value). Constants travel with their radius and this chart; profiles are not to be mixed. Ingredients: vector ceilings $|F_7|\\le\\tfrac{2079}{1000}|W|^7$, $|F_8|\\le\\tfrac{577}{500}|W|^8$, $|F_9|\\le\\tfrac{1763}{1000}|W|^9$; tail $|R^{\\rm prim}_{\\ge10,\\rm vec}|\\le332000|W|^{10}$ on $|W|\\le\\tfrac1{16}$; the **finite conjugacy defect** $D_{\\rm poly}$, which vanishes through degree 6 but not identically ($[D_{\\rm poly}]_{(0,7)}=\\tfrac{31}{9720}-\\tfrac{77i\\sqrt3}{19440}$), bounded by $|D_{\\rm poly}(z)|\\le C_{\\rm poly}(r)|z|^7$ for $|z|\\le r$ with $C_{\\rm poly}(\\tfrac1{20})<17$, $C_{\\rm poly}(\\tfrac1{40})<16$; all compositions enclosed in the inverse domain ($H(\\tfrac1{20})<\\tfrac1{16}$, $S_6(H(\\tfrac1{20}))<0.0653<\\tfrac9{100}$). The full tube of DYAD-THM-PRIM-CTR maps into the normalized disk: $\\tfrac{16}{15}\\max_{j\\le5}S_j(\\tfrac1{25})<\\tfrac1{20}$, so $\\widehat U_T=h^{-1}(\\mathcal L(U_T))\\subset\\{|z|<\\tfrac1{20}\\}$ is invariant under $\\widehat F$. **Normalized one-orbit contraction** `[THM]`: $0<q-\\tfrac32q^2\\le|\\widehat F(z)|^2\\le q-\\tfrac12q^2$ for $0<q\\le\\tfrac1{400}$ (rational certificate margin $\\approx0.011$ vs $\\tfrac12$), giving $q_m\\le q_0/(1+\\tfrac12q_0m)$ and $\\sum_mq_m^3\\le2q_0^2$ directly in the normalized sequence $q_m$. Weaker baseline P2-B v1 $(\\tfrac1{40};\\,8000,\\,60000)$ retained as valid. The withdrawn $(64,\\tfrac1{256},\\tfrac1{1024})$ record is listed in Appendix B (withdrawn, not falsified)."
+          },
+          {
+            "range": [
+              808,
+              810
+            ],
+            "text": "`[ALG]` [RID: DYAD-ALG-NF6-DEG10] `[v6.4.11]` `[scope: fixed adopted $h_6$ of DYAD-ALG-NF6; exact Taylor computation through total degree 10]` `[provenance: Claude-checked written verification record `DYAD_CHECK_degree10_even_term_hatF.md` (25 Sep 2026, SHA-256 `dcfd808c…f4d4`), exact $\\mathbb Q(i\\sqrt3)$ engine `dyad_return_qchi_exact.py` (`e45286fa…50f6`) shared with DYAD-ART-RE-REFEREE, independent of producer/validator code; confirms the third-party PRR_RRF_REVIEW_v1 report; registered in RRF v0.8 as finding VF-1]` **Degree-ten even term of the delivered map.** For $\\widehat F=h_6^{-1}\\circ F_W\\circ h_6$ with $h_6^{-1}$ taken as the degree-ten Taylor jet of the certified local inverse ($h_6\\circ h_6^{-1}=\\mathrm{id}$ verified through degree 10): $\\mathcal J_{\\le6}\\widehat F=J$; the even homogeneous parts of degrees 2, 4, 6, 8 vanish identically; the degree-10 even part does not, with\n$$[\\widehat F]_{(5,5)}=-\\tfrac{6113}{839808}-\\tfrac{3152683}{403107840}\\,i\\sqrt3\\ne0.$$\nConsequences, at this scope only: $\\widehat F(-z)+\\widehat F(z)\\not\\equiv0$ and $\\chi_1(-z)-\\chi_1(z)\\not\\equiv0$ (identity failure, not a pointwise lower bound); $\\chi_m$, $m\\ge2$, not computed. Not affected: the formal all-order normal form (odd), the jet $J$, DYAD-THM-NF-REM, DYAD-THM-PRIM-CTR. Reading: a degree-6 truncated normalizer is not expected to preserve normal-form parity beyond its order; this is a property of the delivered chart/action pair, not of the primitive dynamics."
+          },
+          {
+            "range": [
+              949,
+              959
+            ],
+            "text": "`[DEF]` **Domain convention (G2-DOM form).** Let $V$ be an open neighbourhood of $0$ in the **lifted** $(\\rho,\\eta)$-plane and $R:V\\to V$ a $C^k$ map with $R\\circ R=\\mathrm{id}_V$. Let $\\Phi\\in\\{T,\\,F=T^6\\}$ and $V_\\Phi:=V\\cap\\Phi^{-1}(V)$ (an open neighbourhood of $0$, since $\\Phi(0)=0$). \"$R$ commutes with $\\Phi$\" means $R\\circ\\Phi=\\Phi\\circ R$ on $D_\\Phi:=V_\\Phi\\cap R^{-1}(V_\\Phi)$, and it is **required** that\n$$0\\in\\operatorname{int}D_\\Phi .$$\nThis does not presuppose $R(0)=0$; it only guarantees that both compositions are defined, and equal, on a neighbourhood of $0$, so that the identity may be evaluated and differentiated at $0$. `[COR r3, R2-01]` r2 omitted this requirement. All statements are about germs at $0$.\n\n`[THM]` [RID: DYAD-THM-LOCAL-INVOLUTION-GERM] `[proof: elementary; conditional on the stated domain/regularity hypotheses; scope: selected $T$]`\n\n**(a) Primitive clock.** If $k\\ge1$, $R$ commutes with $T$, and $V\\subset\\{|\\eta|<\\pi\\}$, then $R(0)=0$ and $DR(0)\\in\\{I,-I\\}$.\n\n**(b) Six-step clock.** If $k\\ge3$, $R$ commutes with $F=T^6$, and $V\\subset U_T\\cup\\{0\\}$ with $U_T$ the six-phase tube of DYAD-THM-PRIM-CTR, then $R(0)=0$ and $DR(0)\\in\\{I,-I\\}$.\n\n**(c) Dichotomy.** In either case, $DR(0)=I$ implies $R=\\mathrm{id}$ on a neighbourhood of $0$. Hence $R$ is not the identity germ $\\iff DR(0)=-I$; and then $\\Psi:=\\tfrac12(\\mathrm{id}-R)$ is a local $C^k$ diffeomorphism with $\\Psi\\circ R=-\\Psi$, i.e. $R$ is locally $C^k$-conjugate to $-I$ (Bochner)."
+          },
+          {
+            "range": [
+              968,
+              978
+            ],
+            "text": "`[DEF]` **Relation to $S_h$.** RECOG/RRF's $S_h=h_6\\circ(-I)\\circ h_6^{-1}$ has $DS_h(0)=-I$ but commutes with $f$ only through degree 6; it is **not** an exact commuting involution and the lemma does not apply to it as such. The formal $\\widehat S=\\widehat h(-I)\\widehat h^{-1}$ commutes formally. `[v6.4.12]` The identity $\\widehat S=R_0$ (§6.16) holds in the formal category only; $S_h$ remains a finite chart object (equal to $R_0$ through degree 6) and is not upgraded by the closure of OPEN 19.\n\n`[v6.4.12]` **Formal uniqueness (now proved, separate RID).** DYAD-THM-LOCAL-INVOLUTION-GERM is unchanged. The jet identification is proved in §6.16 (DYAD-THM-FORMAL-INVOLUTION-UNIQUE): for $C^\\infty$ or analytic $R$ in the nontrivial branch of (a) or (b), $j^\\infty R=R_0=\\widehat S$. Both clocks select the same formal involution. (v6.4.11 recorded this as a conditional reduction under OPEN 19.) Any $C^r$ ($4\\le r<\\infty$) transfer conditional on RRF/G1 lemmas (L-SHADOW-POLY) is not registered here.\n\n`[THM]` `[scope: analytic]` [RID: DYAD-THM-ANALYTIC-CLOCK-BRIDGE] `[v6.4.12 r1]` `[depends: DYAD-THM-FORMAL-INVOLUTION-UNIQUE]` `[scope: selected $T$, local germs]` **Analytic versus smooth commutation (Corollary A).** Let $R$ be a real-analytic local involution with $R(0)=0$ that commutes with $F=T^6$ in the sense of the domain convention above, and let $DR(0)=-I$. (Under the hypotheses of (b), $R(0)=0$ is automatic and every non-identity germ has $DR(0)=-I$.) Then $RT=TR$ exactly on a neighbourhood of $0$.\n\n*Proof.* $j^\\infty R$ is a formal involution commuting with $F$ with linear part $-I$, so $j^\\infty R=R_0$ (§6.16). $R_0$ commutes with $T$ formally, so the Taylor series of $RT-TR$ is $R_0T-TR_0=0$. Since $T(0)=R(0)=0$, both compositions are defined and real-analytic on a connected neighbourhood of $0$; an analytic map with vanishing Taylor series vanishes there. $\\square$\n\n- If $R_0$ diverges (negative answer to OPEN 20 (B-an)), no analytic non-identity involution commutes with $T^6$ under the hypotheses of (b).\n- For $C^\\infty$ $R$, the argument of this section gives only $j^\\infty(RT-TR)=0$; exact primitive-clock commutation is F1 (§6.17) and existence is DYAD-THM-SMOOTH-EMBEDDING (§6.17).\n- This does not identify the distinct factor contracts $EF=TE$ and $EF=T^6E$, and it does not establish the existence of an analytic or $C^\\infty$ involution."
+          },
+          {
+            "range": [
+              992,
+              994
+            ],
+            "text": "`[ALG]` [RID: DYAD-ALG-CENT-KERNEL] `[v6.4.12 r1]` **Lemma K (homogeneous kernel).** For every $k\\ge2$,\n$$\\ker(\\operatorname{ad}_{X_3})\\cap\\mathfrak X_k=\\mathbb R\\,X_3\\ (k=3),\\qquad =0\\ (k\\ne3).$$\nOnly $\\Re\\mu\\ne0$ and $\\Im\\mu\\ne0$ are used."
+          },
+          {
+            "range": [
+              1009,
+              1013
+            ],
+            "text": "`[THM]` [RID: DYAD-THM-FORMAL-INVOLUTION-UNIQUE] `[v6.4.12 r1]` `[scope: formal category]` **Corollary U.** Let $R_0:=T^3\\circ F^{-1/2}=T^3\\circ\\exp(-\\tfrac12X)$.\n- (i) $R_0$ is a formal involution with $DR_0(0)=-I$ that commutes with $T$, hence with $F$.\n- (ii) Every formal involution $\\widehat R$ commuting with $F$ with $D\\widehat R(0)=-I$ equals $R_0$.\n\n*Proof.* (i) $T$ commutes with $F$, so $\\mathrm{Ad}_TX=X$ and $T^3$ commutes with every $\\exp(sX)$. Then $R_0^2=T^6\\exp(-X)=\\mathrm{id}$ and $DR_0(0)=A^3=-I$. (ii) $C=\\widehat RR_0$ is tangent to the identity and commutes with $F$, so $C=\\exp(sX)$ by Theorem C. Since $R_0$ commutes with $X$, $\\widehat R^2=C^2R_0^2=\\exp(2sX)=\\mathrm{id}$, so $s=0$. $\\square$"
+          },
+          {
+            "range": [
+              1037,
+              1044
+            ],
+            "text": "`[THM]` [RID: DYAD-CAND-FLAT-CENTRALIZER] `[v6.4.13]` `[proof: elementary; uses DYAD-THM-PRIM-CTR only; scope: stated ball and flat-contact hypothesis]` **Lemma F.** Raw frame $W$, $Q=|W|^2$, $B_s=\\{Q\\le s\\}$. Fix $s_0\\in(0,\\tfrac1{400}]$ and $K$ with $\\|DF(W)-I\\|\\le KQ(W)$ on $B_{s_0}$; choose $r$ with $4r\\le s_0$, $4rK\\le\\tfrac12$, $B:=B_{4r}$. If $C:B_r\\to B$ is any map with $C\\circ F=F\\circ C$ on $B_r$ and $|C(W)-W|\\le c_N|W|^N$ for every $N$, then $C=\\mathrm{id}$ on $B_r$.\n\n*Proof sketch* (full text in the proof record). By DYAD-THM-PRIM-CTR, $B_r$ and $B$ are forward-invariant and orbits obey $Q(F^kz)\\le\\min(4r,2/k)$. For $a=C(x)$, $b=x$, convexity of $Q$ and the mean-value inequality give $|F^na-F^nb|\\ge c_0n^{-4K}|a-b|$, while commutation and flatness give $|F^na-F^nb|=|C(F^nx)-F^nx|\\le c_N(2/n)^{N/2}$. Take $N>8K$, $n\\to\\infty$. $\\square$ Only the radial contraction ($\\Re\\mu<0$) is used; no regularity of $C$ is assumed.\n\n`[THM]` `[assuming: hypotheses stated in the entry]` [RID: DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES] `[v6.4.13]` `[conditional on: Lemma F; and on the existence of the $C^\\infty$ involution or root concerned — no existence is asserted]` For $C^\\infty$ maps, flatness follows from jets (Taylor's theorem and the chain rule); this is the only use of $C^\\infty$.\n- **F1 ($C^\\infty$ clock bridge).** A $C^\\infty$ local involution $R$ with $R(0)=0$, $RF=FR$ (§6.15 domain convention), $DR(0)=-I$ satisfies $RT=TR$ near $0$. ($C=TRT^{-1}R$ has jet $TR_0T^{-1}R_0=\\mathrm{id}$.)\n- **F2 ($C^\\infty$ uniqueness).** Two such involutions coincide near $0$.\n- **F3 (smooth roots).** A $C^\\infty$ tangent-to-identity $K$ with $K^m=F$ commutes with $T$ and is unique. Hence in $C^\\infty$: $F^{1/6}$ exists ⟺ $J$ exists ⟺ an exactly $\\lambda$-equivariant $C^\\infty$ chart exists, without a separate commutation hypothesis; likewise $F^{1/2}$ ⟺ $R_0$."
+          },
+          {
+            "range": [
+              1050,
+              1052
+            ],
+            "text": "`[THM]` [RID: DYAD-THM-SMOOTH-EMBEDDING] `[v6.4.18]` `[proof: Borel realization + flat conjugacy by inverse iteration + polynomial derivative bounds + Lemma F/F2/F3; scope: $C^\\infty$ local germs at $P_1$, raw frame $W$, lifted chart]` **Smooth flow embedding of the six-step return.** Let $\\widehat X=\\log F$ be the formal generator of §6.16. (E1) There are a ball $U^*=B(0,r'')$ and a $C^\\infty$ vector field $X$ near $0$ with $j^\\infty_0X=\\widehat X$ and $F=\\varphi^1_X$ on $U^*$. (E2) If $X'$ is a $C^\\infty$ field with $\\varphi^1_{X'}=F$ near $0$ and $DX'(0)=0$, then $X'=X$ as germs; in particular $X$ does not depend on the Borel realization used. (E3) For every $m\\ge1$, $K_m:=\\varphi_X^{1/m}$ is a $C^\\infty$ tangent-to-identity germ with $K_m^m=F$; it commutes with $T$ and is the unique such root (F3). (E4) $J:=T\\circ K_6^{-1}$ satisfies $J^6=\\mathrm{id}$, $DJ(0)=A$, $JT=TJ$; $R:=T^3\\circ K_2^{-1}$ is a $C^\\infty$ local involution with $DR(0)=-I$, $RT=TR$, unique by F2, and satisfies the §6.15 domain convention with $V=B\\cap R^{-1}(B)$.\n\n*Proof outline* (full text in the records). (i) $X_\\infty$: a $C^\\infty$ Borel realization of $\\widehat X$; $G_\\infty:=\\varphi^1_{X_\\infty}$ has $j^\\infty G_\\infty=j^\\infty F$ (jet ODE on finite-dimensional jet spaces). (ii) On $\\bar B(0,3\\rho)$, $F$ and $G_\\infty$ are local diffeomorphisms with $\\|DH-I\\|\\le c_1|w|^2$ and $Q(Hw)\\le Q-\\tfrac12Q^2$ (common cubic term $\\mu|W|^2W$, $\\operatorname{Re}\\mu=-\\tfrac12$; DYAD-THM-PRIM-CTR for $F$), and $F-G_\\infty$ is flat. (iii) P2-b: for $N_0>2\\gamma+4$, $\\gamma=2c_1/a$, the inverse-branch iterates $p_n=\\Gamma_n\\circ F^n$, $\\Gamma_n=(G_\\infty^n|_{B(0,3\\rho)})^{-1}$, are defined on a fixed ball $B(0,\\rho_1)$ and converge uniformly to $\\Phi_\\infty$ with $\\Phi_\\infty F=G_\\infty\\Phi_\\infty$; by the symmetric construction and Lemma F (re-proved for $G_\\infty$ from its own hypotheses) $\\Phi_\\infty$ is a local homeomorphism. (iv) P3-a: $\\|D^\\ell H^n\\|\\le C_\\ell(1+n)^{A_\\ell}$, $\\|D^\\ell\\Gamma_m\\|\\le\\bar C_\\ell(1+m)^{B_\\ell}$, $\\|D^\\ell p_n\\|\\le\\hat C_\\ell(1+n)^{P_\\ell}$, uniform in the base point, with $A_\\ell=(2\\alpha+1)(\\ell-1)+\\alpha$, $B_\\ell=(7\\alpha+1)(\\ell-1)+2\\alpha$, $P_\\ell=(7\\alpha+1)(\\ell-1)+(\\ell+2)\\alpha$, $\\alpha=c_1/a$. A uniform form $(1+nQ)^{A}$ is impossible for $\\ell=3$: $j^3F^n=\\mathrm{id}+nP_3$. (v) P3-b/c: $\\|D^j(F-G_\\infty)(w)\\|\\le C_{N,j}|w|^N$ for all $N,j$; $d_n=p_{n+1}-p_n=\\int_0^1D\\Gamma_{n+1}(z_t)[(F-G_\\infty)(F^nx)]\\,dt$ with one flat factor per Leibniz term gives $\\|D^\\ell d_n\\|\\le M_{N,\\ell}(1+n)^{E_\\ell}|F^nx|^N$, $E_\\ell=(8\\alpha+1)\\ell+2\\alpha$; with the integer $N_k=\\lceil2E_k+3\\rceil$, $\\sum_n\\|d_n\\|_{C^k(B(0,\\rho_1))}<\\infty$ for every $k$ on the same ball. So $\\Phi_\\infty\\in C^\\infty$, $\\Phi_\\infty-\\mathrm{id}$ flat. (vi) Inverse function theorem, a Grönwall flow ball for $X_\\infty$ and a forward-invariant common ball $U^*$ give $F=\\varphi^1_X$, $X=\\Phi_\\infty^*X_\\infty$. (vii) E2: the jet of $X'$ equals $\\widehat X$ (needs $DX'(0)=0$); $C_t=\\varphi_X^{-t}\\varphi_{X'}^t$ commutes with $F$, is flat-close to the identity and maps $B_r\\to B_{4r}$ for all $t\\in[0,1]$, so Lemma F gives $C_t=\\mathrm{id}$. (viii) E3–E4: F3, with its existence condition discharged by E1; F2; §6.15 convention checked in the audit. *Checks* (DYAD-ART-OPEN20-BINF-CHECKS): exact 3-jet of $T^6$ ($j^3F^n=\\mathrm{id}+nP_3$, $DQ\\cdot P_3=-Q^2$, cubic part $=\\mu|W|^2W$), $A^6=I$, $A^3=-I$, exponent recursions, input pins; negative controls fail as required. The checks do not replace the all-orders arguments."
+          },
+          {
+            "range": [
+              1215,
+              1215
+            ],
+            "text": "- [RID: DYAD-ART-OPEN19-SESSION] `[v6.4.12 r1]` :: `DYAD_OPEN19_FORMAL_CENTRALIZER_PROOF_SESSION.md` v1.2 (SHA-256 `6749df1126b36453f1f860dd797a872f291fcc7926412225f839acfb2e60e1c6`) :: proof record for §6.16 and Corollary A; reviewer records: SESSION v1.1 review (ACCEPT), RRF sync review `RTG_RRF_OPEN19_G2_POSTADOPTION_SYNC_REVIEW_v0_2.md` (`ACCEPT SCOPED`) :: `[SESSION]` record; role: provenance, not a truth grade"
+          },
+          {
+            "range": [
+              1497,
+              1497
+            ],
+            "text": "| `DYAD-THM-ANALYTIC-CLOCK-BRIDGE` | THM | scope: analytic | §6.15 | proof in §6.15 (Corollary A); DYAD-ART-OPEN19-SESSION | `6749df11…60e1c6` | — | analytic germs |"
+          },
+          {
+            "range": [
+              1567,
+              1567
+            ],
+            "text": "| `DYAD-THM-ANALYTIC-CLOCK-BRIDGE` | — | SESSION v1.1 review ACCEPT | not recorded | — | existence (B-an) OPEN |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 429,
+        "id": "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+        "old_text": "DYAD-THM-ANALYTIC-CLOCK-BRIDGE THM | analytic R, R(0)=0, RF=FR, DR(0)=−I ⇒ RT=TR near 0 (j^∞R=R₀, identity theorem) | C^∞ case superseded by F1 | @DYAD§6.15",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Retain sole D2.L2 L429. State involutivity and the §6.15 common domain explicitly. Keep the analytic proof separate from smooth F1 and from the proposed finite-regularity results below."
+      },
+      "prior_candidates": [
+        [
+          429,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          999,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 999,
+          "layer": "D4a.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "RER-DYAD-FORMAL-INVOLUTION THM(owner D2)·FORMAL_ONLY nc-record | carrier formal germs at P₁ in raw linear frame W=𝓛(ρ,η) (RRF registers formal involution at RRF-DYAD-NF+§2.4b; RRF-DYAD-W relabel candidate finite S_h=R₀ only through jet 6; isolated-dyad W≠RRF-NET-W-RAW) | F=T⁶=id+μ|W|²W+O(4), Reμ≠0, Imμ≠0; R₀=T³∘F^{−1/2}=ĥ(−I)ĥ⁻¹ unique formal involution with DR(0)=−I commuting with F, also with T; tangent-to-id formal centralizer {exp(s log F)} | <DYAD-THM-FORMAL-INVOLUTION-UNIQUE, -FORMAL-CENTRALIZER, DYAD-ALG-CENT-KERNEL, DYAD-THM-ANALYTIC-CLOCK-BRIDGE, DYAD-CAND-FLAT-CENTRALIZER/-SMOOTH-CENTRALIZER-COROLLARIES (pin v6.4.13), DYAD-THM-SMOOTH-EMBEDDING (pin v6.4.18: C^∞ germ scope, B-∞ existence CLOSED; qualitative radius) (D2) | owner-grade import, owner proofs not re-audited in RER | ¬ transfer to triad, pole exchange or G2 carrier map (Lemma F uses DYAD-THM-PRIM-CTR; no triad contraction theorem) | OPEN B-an, B-6 (analytic convergence)"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+          "range": [
+            200,
+            200
+          ],
+          "text": "`[THM] [scope: conditional real-analytic local germs] [import: DYAD v6.4.12 §6.15 #sec-6-15-involution; RID: DYAD-THM-ANALYTIC-CLOCK-BRIDGE]` A nonidentity **analytic** local involution commuting with `F=T^6` under the §6.15(b) hypotheses has derivative `−I` and commutes **exactly** with primitive `T`. A `C^∞` six-step involution has the same formal jet as `R_0`; **adopted DYAD v6.4.13 §6.17 F1 now upgrades this to exact primitive commutation** on its stated domain. The §6.15 analytical result remains a distinct earlier owner theorem. Network factor hypotheses `EF=TE` and `EF=T^6E` are still **different contracts**. `[import: DYAD v6.4.13 §6.17; RID: DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES]`",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+          "range": [
+            422,
+            422
+          ],
+          "text": "**Regularity/clock decision — OPEN-B/E1 and OFN:** The elementary fixed-set implication needs only a defined equivariant map, not analyticity. A $C^\\infty$ carrier may be studied as a **candidate**; this does not choose it over an analytic carrier, supply a convergent odd normalizer or make it a physical realization. Explicitly declare `regularity: analytic / C^\\infty / formal / other`, valid domain and `clock: primitive T / six-step T^6 / other physical update` in each submitted realization contract. Adopted DYAD v6.4.12 §6.16 now proves **formal** uniqueness for the `F=T^6`-commuting involution, and §6.15(b) constrains even six-step `C³` involution linear parts to `±I`; §6.15 Corollary A promotes a nonidentity **analytic** six-step involution to exact primitive commutation under its local domain hypotheses. For an **existing `C^∞`** involution on DYAD §6.15/§6.17 local domains, adopted F1 upgrades flat primitive commutation to **exact** `RT=TR`; F2 gives uniqueness, and F3 upgrades existing smooth roots. **DYAD v6.4.18 E1–E4 now separately supplies such smooth roots/involution on its local domain**; this is not physical network realization. [import: DYAD v6.4.18 §6.17; RID: DYAD-THM-SMOOTH-EMBEDDING] For finite `C^r` the exact clock bridge is not imported. **No clock implication identifies** `EF=TE` with `EF=T^6E`; these remain different network-factor hypotheses and physical clock must still be declared. `[import: DYAD v6.4.12 §6.15; RID: DYAD-THM-LOCAL-INVOLUTION-GERM] [import: DYAD v6.4.12 §6.16; RID: DYAD-THM-FORMAL-INVOLUTION-UNIQUE] [import: DYAD v6.4.12 §6.15; RID: DYAD-THM-ANALYTIC-CLOCK-BRIDGE] [import: DYAD v6.4.13 §6.17; RID: DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES]",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+          "range": [
+            565,
+            565
+          ],
+          "text": "| I-54 | DYAD v6.4.12 §6.15; RID: DYAD-THM-ANALYTIC-CLOCK-BRIDGE | Current DYAD v6.4.24 L972: [THM]; conditional | §6.2; use line 422; complete block and referenced domain/guard at that site | Historical proof/receipt pin; current-source check as recorded at point of use; EV-NOT-RERUN |",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "noncanonical/FMS_MODEL_SELECTION_LEDGER.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "d2e19845550758bb30532d30745c493c7f1c4a0a",
+          "range": [
+            77,
+            84
+          ],
+          "text": "| Item | Primitive clock T | Six-step clock T⁶ | Grade |\n|---|---|---|---|\n| Formal exchange jet | unique, = Ŝ (G1 square-root argument; covered by `DYAD-THM-FORMAL-INVOLUTION-UNIQUE`) | unique, = Ŝ (`DYAD-THM-FORMAL-CENTRALIZER`) | `[OWNER]` formal |\n| Analytic involution commuting with T⁶, DR(0) = −I | — | commutes exactly with T | `[OWNER]` `DYAD-THM-ANALYTIC-CLOCK-BRIDGE` |\n| C^∞ involution commuting with T⁶ | — | exact commutation conditional on existence (DYAD v6.4.13 Lemma F/F3) | `[OWNER]`; existence OPEN 20 |\n| Existence of an analytic or C^∞ odd carrier | — | — | `[OPEN]` OPEN 20 (Problem B) |\n| Raw carrier, R = −I | not a symmetry (T is not odd) | not automatically a six-step symmetry | `[ALG]` |\n| Finite charts B₂, B₆ | finite-order only | finite-order only | not an exact coincidence theorem |",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "noncanonical/FMS_MODEL_SELECTION_LEDGER.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "d2e19845550758bb30532d30745c493c7f1c4a0a",
+          "range": [
+            88,
+            96
+          ],
+          "text": "**Regularity gates.**\n\n| R | Supported | Still open |\n|---|---|---|\n| C¹ | involution-germ dichotomy (`DYAD-THM-LOCAL-INVOLUTION-GERM`); d=1,3 factor exclusion | rank-2 factors |\n| C³ | rank-2 neutral factor exclusion (R1, R7); three-edge closure tangency (§5.1) | odd-carrier existence |\n| C⁵ | lock tangents restricted to μ₆ (§5.2) | full lock-manifold classification |\n| C^∞ | formal j^∞R = Ŝ if a true involution exists | realization only; conditional flat uniqueness/commutation owner-closed |\n| analytic | formal j^∞R = Ŝ; exact T-commutation from T⁶-commutation | existence |",
+          "status": "REFERENCE_ONLY"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "historical_pin_checks": {
+    "12": "404 UNVERIFIED",
+    "22": {
+      "git_blob": "3c300a11a6da8725a97d967d0ffececd597985d4",
+      "line": 950,
+      "same": true
+    },
+    "23": {
+      "git_blob": "e7d4b78737b84b3e609a139081e58dc2b43a29c6",
+      "line": 958,
+      "same": true
+    }
+  },
+  "derivation": "## Adopted bridge and evidence\n\n[THM] DYAD v6.4.24 §6.15 L972–978. Let R be a real-analytic involution germ fixing 0 with DR(0)=−I and RF=FR for F=T⁶. All compositions are on a common neighborhood as in §6.15. Corollary U identifies the formal Taylor series of R with the unique formal involution R₀ commuting with F and having linear part −I. Since R₀ commutes formally with T, every Taylor coefficient of RT−TR vanishes. Analyticity gives equality near 0. For smooth germs that argument alone gives flatness. The owner smooth proof F1 uses Lemma F.\n\nThe archived OPEN19 v1.2 proof record matches SHA-256 6749df1126b36453f1f860dd797a872f291fcc7926412225f839acfb2e60e1c6. The .22 and .23 theorem and proof match .24. The historical .12 tag is UNVERIFIED. RRF v0.9 I-54 retains that pin. FMS and RER are references. No analytic existence, convergence of R₀, equivalence of factor contracts, or physical realization follows.\n\n## SESSION proposition — C³ suffices\n\n[THM] [SESSION] For the same selected T and local germ hypotheses, replace real analyticity by C³. Then RT=TR. The following proof uses the NF6 chart and contraction, without the smooth embedding.\n\n### 1. Contact through degree three\n\nConjugate both maps into the analytic NF6 chart, reusing T,F for the conjugates. Write J for positive quarter-turn, τ=2√3/3, B=−I/2−τJ. The return is\n\nF(x)=x+G(x)+O(|x|⁵),   G(x)=|x|²Bx.\n\nIn particular the quartic term vanishes here. The fixed finite chart need not make F odd at all orders. For any C³ involution U with DU(0)=−I commuting with F, write U(x)=−x+P₂(x)+P₃(x)+o(|x|³). To compare degree four, subtract U(x) on both sides. By segment integration with bounded second derivative,\n\nU(Fx)−U(x)=−G(x)+DP₂(x)G(x)+O(|x|⁵),\n\nF(Ux)−U(x)=−G(x)+DG(x)P₂(x)+O(|x|⁵).\n\nThese are expansions of increments. No fourth derivative of U is required. The equation DP₂ G−DG P₂=0 has trivial quadratic kernel. In the two component bases (x²,xy,y²), with quartic coefficients ordered by descending x power in each output component, the first six rows of the 10×6 matrix have determinant 6859/432. Hence P₂=0. Now U²(x)=x−2P₃(x)+o(|x|³) gives P₃=0.\n\n### 2. Cubic contact implies equality\n\nLet U,V be two such involutions. On a sufficiently small forward-invariant disk all germ identities hold and all images used below lie in the chart. Set x_n=Fⁿx, r_n=|x_n|>0, d_n=U(x_n)−V(x_n)=o(r_n³). By NF-REM, r_n→0 and Σ r_n⁴<∞. Each segment between the two images is within o(r_n³) of −x_n. Integrating DF there gives\n\nd_{n+1}=[I+DG(x_n)+O(r_n⁴)]d_n.\n\nIndeed DG is even and quadratic, and the analytic return remainder has derivative O(r_n⁴). In the orthonormal frame E_n with first column x_n/r_n and second column Jx_n/r_n, the angular step is −τr_n²+O(r_n⁴), and r_{n+1}/r_n=1−r_n²/2+O(r_n⁴). Consequently y_n=E_nᵀd_n/r_n³ obeys\n\ny_{n+1}=[I+r_n² M+O(r_n⁴)]y_n,   M=[[0,0],[−2τ,1]].\n\nThe fixed matrix S=[[1,0],[2τ,1]] gives S⁻¹MS=diag(0,1). For v_n=S⁻¹y_n the smallest singular value of the unperturbed step is 1, so |v_{n+1}|≥(1−C r_n⁴)|v_n|. Shrink the disk so every factor exceeds 1/2. Their product is positive since Σ r_n⁴ converges. Yet v_n→0 by cubic contact. Therefore d₀=0 for every sufficiently small x.\n\n### 3. Clock transfer\n\nTake U=R and V=TRT⁻¹. The local inverse exists, T commutes with its sixth iterate and both involutions have derivative −I. Step 2 gives U=V, hence RT=TR as germs.\n\n## SESSION counterexample — C² with locally Lipschitz second derivative\n\n[THM] [SESSION] This direction uses DYAD-THM-SMOOTH-EMBEDDING E1–E4. Let φᵗ be its local flow in raw W coordinates, F=φ¹, and Rₛ=T³φ^(−1/2). By E2 the pushforward T_*X equals X: it has zero linear part and time-one map TFT⁻¹=F. Thus T and Rₛ commute with the local flow. Work on small neighborhoods where all bounded times below are defined.\n\n### 1. Orbit label\n\nThe smooth field is X(x)=G(x)+O(|x|⁴). In polar coordinates its equations are\n\ndr/dt=r³(−1/2+r a),   dθ/dt=r²(−τ+r b),\n\nwith smooth bounded a,b on the closed polar collar after shrinking. The radial speed is strictly negative. Hence\n\ndθ/dr=2τ/r+H(r,θ),   H=(b−2τa)/(−1/2+ra).\n\nDefine α(x) modulo 2π as the limit of θ−2τ log r along the forward flow. It exists since H is bounded. It is constant along that flow and α=θ−2τ log r+O(r). As T is tangent to rotation by π/3, evaluating the difference of labels along the common forward flow gives α(Tx)=α(x)+π/3 modulo 2π exactly. Similarly α(Rₛx)=α(x)+π.\n\nFor clarity, derivatives of the label on the punctured disk satisfy Dʲα=O(r^(−j)) for j=1,2,3 in local lifts. To see this, integrate to radius ρ=ru, 0<u≤1. Write θ(ru)=θ+2τ log u+v(u). Then\n\nv(u)=r∫₁ᵘ H(rs,θ+2τ log s+v(s)) ds.\n\nThe integral operator on continuous v on [0,1] is a contraction for small r. Its parameter and v derivatives through order three are bounded by differentiation under the integral, since the oscillatory log s is independent of r,θ and all H derivatives are uniformly bounded. The fixed point therefore has bounded parameter derivatives by the implicit function theorem. Use α=θ−2τ log r+v(0) and the polar chain rule.\n\n### 2. Involution and noncommutation\n\nPut b₀(x)=cos α(x), R(x)=φ^{b₀(x)}(Rₛx) for x≠0 and R(0)=0. Flow invariance gives b₀(Fx)=b₀(x) and b₀(Rx)=−b₀(x). Thus R²=id and RF=FR. On the other hand RTx and TRx are flow shifts of the same point RₛTx by cos(α+π/3) and cos α. The shifts differ arbitrarily close to zero, for instance along a ray where α approaches 0 modulo 2π on a subsequence. Strict radial decrease makes the resulting points distinct. Shrinking to B₀∩R⁻¹(B₀) gives the involution domain convention.\n\n### 3. Regularity\n\nFor fixed |t|≤1 the displacement φᵗ(y)−y vanishes to spatial order three, uniformly with its time derivatives. This follows by smoothness and the identical spatial jets through order two for all t. Its mixed derivatives with j≤3 spatial derivatives are O(|y|^(3−j)). Composing with Rₛx and b₀(x), whose derivatives of order j are O(r^(−j)), yields Dʲ(R−Rₛ)=O(r^(3−j)) for 0≤j≤3 off zero. The first two derivatives extend continuously with zero difference at zero. The third is bounded on the punctured ball, hence the second is locally Lipschitz by segment integration, splitting segments that cross zero.\n\nThe difference along x=ru, |u|=1, divided by r³ equals −cos(α(ru))G(u)+O(r). Since α(ru)=arg u−2τ log r+O(r) and G(u)≠0, this has distinct subsequential limits. Thus R is C^{2,1} with DR(0)=−I but lacks a cubic Taylor jet. This counterexample is for the selected return, conditional on its adopted embedding. It does not challenge the analytic or smooth theorems.",
+  "arithmetic_crosscheck": {
+    "engine": "Python SymPy exact matrices and polar identities",
+    "script": "evidence/atlas/corpus_review_20261130/g3b9_dyad_analytic_clock_bridge_session_check_20261214.py",
+    "git_blob": "e8003c11250ec21d7f0135485a821c4a35eb5d24",
+    "inputs": [
+      {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+      },
+      {
+        "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef"
+      },
+      {
+        "path": "noncanonical/FMS_MODEL_SELECTION_LEDGER.md",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "d2e19845550758bb30532d30745c493c7f1c4a0a"
+      },
+      {
+        "path": "upload/corpus-originals-20261123/DYAD_OPEN19_FORMAL_CENTRALIZER_PROOF_SESSION.md",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "a72b72664abb4836723cdf9fd68b1b62cf41930d"
+      }
+    ],
+    "result": {
+      "checks": {
+        "inward": true,
+        "shear": true,
+        "odd": true,
+        "derivative_even": true,
+        "order6_rotation": true,
+        "kernel_shape": true,
+        "quadratic_injective": true,
+        "nonzero_minor": true,
+        "cubic_involution": true,
+        "moving": true,
+        "basis": true,
+        "normalized_linear": true,
+        "normalized_step": true,
+        "square_radial_ratio": true,
+        "critical_power": true,
+        "polar_cancellation": true,
+        "log_phase_rate": true,
+        "involution_shift": true,
+        "six_step_shift": true,
+        "primitive_failure": true,
+        "nonzero_cubic_shift": true,
+        "log_period": true,
+        "half_period": true
+      },
+      "count": 23,
+      "quadratic_rank": 6,
+      "independent_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor": "6859/432",
+      "scaled_matrix": "Matrix([[0, 0], [-4*sqrt(3)/3, 1]])",
+      "basis": "Matrix([[1, 0], [4*sqrt(3)/3, 1]])"
+    },
+    "check_count": 23,
+    "pass": true
+  },
+  "limitations": "The 23 symbolic checks verify algebraic components only. The estimates, domain restrictions and flow construction require independent mathematical review. Both SESSION results DRAFT_REFERRAL_NOT_SENT. No new RID, formal-centralizer disposition, owner edit, repin, adoption or original-finding closure."
+}
