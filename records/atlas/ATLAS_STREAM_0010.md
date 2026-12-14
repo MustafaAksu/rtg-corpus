@@ -113,3 +113,7 @@ INACTIVE: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOW
 
 2026-12-14 — CLAIM00267 completed. #430 d96ac719a5c9af74d361d344c07245c9c81610ca four files and head verified. G3-B9.11b.30 DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER L380 retained conditionally on original R9. Frozen P5 script hashes to superseded v0.1, excluded. Scope and v0.1.2 proof record hashes match. Historical 28-gate replay UNVERIFIED. Archived .18 DSN matches RECOG pin and .24 inequalities/table. .22/.23 blocks match .24. SESSION 49/49 exact checks, seven-part reconstruction including corrected 35.324/8.830. Signed transport proposals (K′, B, K) A (0.602223,582.483303,27.906128), B (0.515084,172.900546,4.567441), C2 unchanged. DRAFT_REFERRAL_NOT_SENT, independent review pending. DYAD52/155 residual103 (13 claim/local,15 lifecycle,75 artifacts), inherited 457/725 including three UNVERIFIED, 268 remain incl RECOG165. Zero independently reviewed/applied. No finding closure, owner edit, repin, referrals sent, merge or adoption. G3-B OPEN_PARTIAL, G8 NOT_READY. PI_PENDING unchanged. Next DYAD-THM-OPEN21-SHARP-ROWS after fresh checks.
 
+### 00269 | GPTATLASOWN09 | CLAIM | B268
+
+2026-12-14 — G3-B9.11b.31 DYAD-THM-OPEN21-SHARP-ROWS only. #430 d96ac719a5c9af74d361d344c07245c9c81610ca, freeze 41f14723bd7dab301a1e2f541476e76eadadfa99. Verified 155 DYAD IDs, 52 distinct dispositions in 31 matching shards, residual 103. Check S1 inputs and controls, L381, sharpened R9 rows and separate SESSION signed transport. No C7 substitution, repin, new RID or application.
+
