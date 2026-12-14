@@ -1,0 +1,614 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11c.11",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN10",
+  "claim": "00321",
+  "parent": "5c488bbeaad3b07f480e5d498ba5cfd0c2568c67",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p0_candidate_home_20261212.json",
+      "git_blob": "bcc7c784fc5f8fe4a643109f38fda7a47c709bca"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q3_deg2_cancel_home_20261212.json",
+      "git_blob": "7a0acdc186ebf0207fbd7a46749d529abe378dee"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q403_phaselaw_home_20261212.json",
+      "git_blob": "7e71ee1c6d802993f690cec140f11160951671ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_protection_matrix_home_20261212.json",
+      "git_blob": "6b53762248d4c3022117385bf5c4d19a63f5e1dc"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_export_contract_home_20261212.json",
+      "git_blob": "030a4c43e09f81923b7ae17e7419a2fa8b3557ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_home_20261212.json",
+      "git_blob": "e2fdbaa7125c1d0b8b126d2bb176479c166edb84"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_obs_home_20261212.json",
+      "git_blob": "f22398825118570a0870d3ea385bf86735adcc8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_radial_home_20261213.json",
+      "git_blob": "67a205dba0418977428135b31eb7030ffd364ae1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_prim_ctr_home_20261213.json",
+      "git_blob": "c58d5955e5fa0cffd1b17d856750e96144b6ffeb"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_inv_home_20261213.json",
+      "git_blob": "c0bf244bed791e7b4195bb3f2d7934015ae55a3a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_rem_home_20261213.json",
+      "git_blob": "1b51cf9189f691dfdf3c5a0add280d9213af98a1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_c7_sharp_home_20261213.json",
+      "git_blob": "0e14d557804a8fabb6b81a7d7a5c9868f7574180"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_deg10_home_20261213.json",
+      "git_blob": "1a11859e58869e55618272e08bc2b9338c650084"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_leading_home_20261214.json",
+      "git_blob": "b36c3e6d882afffe090bdf7f7081ab5159b59fb3"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_spiral_rem_home_20261214.json",
+      "git_blob": "5d0ba9e610dbc5d86a4164f83d794b35553c0d13"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_home_20261214.json",
+      "git_blob": "c008d3946837514ebdbccac9566fe9a61a0b53f6"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_bounds_home_20261214.json",
+      "git_blob": "9d7d86e78df8e4aafc363a2a4e5bbece6d0597f8"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_asymptotic_phase_home_20261214.json",
+      "git_blob": "cbffa0c5d879c5b7b002d65adeda65e3a2b6fa8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_primitive_phase_remainder_home_20261214.json",
+      "git_blob": "836dd9451f635e23881a19f89c333e3fc9c74805"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_sharp_rows_home_20261214.json",
+      "git_blob": "155cfe0736ad896eec89d67b7341501eeb937f9b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_remainder_home_20261214.json",
+      "git_blob": "dbbdcad321b22f5703db460a5de27a623a088c9f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_bridge_home_20261214.json",
+      "git_blob": "40d054bff24eead0df3ac3b1f92e1ed42f9f4909"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_local_involution_germ_home_20261214.json",
+      "git_blob": "3f316398174b32d34ae4713aee87738a7660db4c"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_analytic_clock_bridge_home_20261214.json",
+      "git_blob": "056bb47e40fbc85aee9d6c688bc14de65e23542d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_cent_kernel_home_20261214.json",
+      "git_blob": "a63704c38556f6acfb4bd610ffc82f2e7ecc1433"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_centralizer_home_20261214.json",
+      "git_blob": "335def13469a4996f808dacf0a2ceeb55bb4520f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_involution_unique_home_20261214.json",
+      "git_blob": "217c844a372fe297906abc511d78f1394bfb9ca4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_z6_generator_home_20261214.json",
+      "git_blob": "86fe9df7b2211f19d9815650e06636bd33e7a41a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_flat_centralizer_home_20261214.json",
+      "git_blob": "15a2f8536bad4e08cbf24f440639102721eeab1c"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_corollaries_home_20261214.json",
+      "git_blob": "d1989a8e9c2f95b3ed72b35d376e05dd0c5bca5a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_embedding_home_20261214.json",
+      "git_blob": "9c35515c4941e8042e02c7ec7b5e2d4cbb672c58"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_chart_home_20261214.json",
+      "git_blob": "2fbe0f21e798e814d89b94267179ede0cd32f7e5"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open2a_home_20261214.json",
+      "git_blob": "5bda575629e6fec1f9e2f4d88b9ba8c1dff43635"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open2b_home_20261214.json",
+      "git_blob": "3273d1ef97e2931963920679411c498b42eec924"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_lifecycle_home_20261214.json",
+      "git_blob": "18830cfcfa416822d310f29fd7a5df5212f780e8"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open4_home_20261214.json",
+      "git_blob": "e163ddc8c0dfbcbb2b7301f9d41451056e925dcd"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open4b_home_20261214.json",
+      "git_blob": "dfaa00fbe6159f76a885a2907781803c9a08463f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open5_home_20261214.json",
+      "git_blob": "2673a5f6f966fe7db3e5f551cbea3b0c8a1100eb"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open6_home_20261214.json",
+      "git_blob": "7cac713c96fb1146799c577c02f5ecf551397d46"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open9_home_20261214.json",
+      "git_blob": "ce899521606d83ab2915bf4bdf0f014fa3f77f6c"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open12_home_20261214.json",
+      "git_blob": "27cab27ff96e0196aa21a05584e6c0e8d08b2db8"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open19_home_20261214.json",
+      "git_blob": "5a5b85a2f7d2d1bf93a7df9c38d14225d153cedf"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 480,
+    "cumulative_B9_dispositions": 481,
+    "remaining_prior_identity_rows": 244,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 0,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 76,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 0,
+    "DYAD_remaining_lifecycle_rows": 4,
+    "DYAD_remaining_export_rows": 0,
+    "DYAD_remaining_artifact_rows": 75,
+    "proposed_shared_subrecords": 1,
+    "selected_PARTIAL": 1
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-OPEN-INVOLUTION-REALIZATION",
+      "home": 553,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "action": "RETAIN_SMOOTH_CLOSURE_ANALYTIC_OPEN",
+      "scope": "Lifted germs at P1. Separate direct scalar criteria for the analytic fractional iterates.",
+      "repair": "Keep L553 PARTIAL. The smooth embedding and flat uniqueness are closed. B-an and B-6 remain open. A jump for an invariant curve does not settle either root. Keep the sectorial pilot at SESSION scope.",
+      "findings": [],
+      "evidence": "DYAD L258–267 and §§6.16–17. Compare owner scope note §4.1. Finite interpolation checks only.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 258,
+        "decl_text": "**OPEN 20 — Realization of the formal involution (Problem B)** [RID: DYAD-OPEN-INVOLUTION-REALIZATION] `[v6.4.12 r1; restructured v6.4.13]`",
+        "statement_ranges": [
+          [
+            258,
+            267
+          ],
+          [
+            438,
+            440
+          ],
+          [
+            990,
+            990
+          ],
+          [
+            1017,
+            1023
+          ],
+          [
+            1037,
+            1045
+          ],
+          [
+            1048,
+            1052
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              258,
+              267
+            ],
+            "text": "**OPEN 20 — Realization of the formal involution (Problem B)** [RID: DYAD-OPEN-INVOLUTION-REALIZATION] `[v6.4.12 r1; restructured v6.4.13]`\n\nStatus: PARTIAL — B-∞ existence **CLOSED (v6.4.18)** by `DYAD-THM-SMOOTH-EMBEDDING` (§6.17; `[THM]`, $C^\\infty$ germ scope); B-∞ flat uniqueness CLOSED (v6.4.13, $C^\\infty$ scope); B-an and B-6 ACTIVE.  \n(B-an) `[OPEN]` Does $R_0=T^3\\circ F^{-1/2}$ converge? `[ALG]` (§6.16) Equivalently: does the tangent-to-identity formal square root $F^{1/2}=\\exp(\\tfrac12\\log F)$ of the six-step return converge? A positive answer gives an analytic non-identity involution commuting with $T$. A negative answer excludes analytic non-identity involutions commuting with $T$ (by §6.15(a)) and, under the §6.15(b) hypotheses, with $T^6$ (Corollary A).  \n(B-6) `[OPEN]` `[v6.4.13]` Does the tangent-to-identity formal sixth root $F^{1/6}=\\exp(\\tfrac16\\log F)$ converge? `[ALG]` (§6.16) Equivalent: the canonical generator $J=T\\circ F^{-1/6}$ converges; equivalent: an analytic local chart exists in which $T$ commutes exactly with $A$ (Bochner averaging). B-6 ⟺ (B-an and B-3), B-3: $F^{1/3}$ (equivalently $G=J^2$) converges. Hence B-6 ⇒ B-an, and a negative B-an answers B-6 negatively; B-an alone does not give B-6.  \n(B-∞) Two sub-questions, separated in v6.4.13:  \n(B-∞ existence — v6.4.18) `[THM]` `[v6.4.18]` **CLOSED (v6.4.18).** Yes: by `DYAD-THM-SMOOTH-EMBEDDING` (§6.17), $R=T^3\\circ K_2^{-1}$ is a $C^\\infty$ local involution with $DR(0)=-I$ commuting with $T$, and $K_6=F^{1/6}$, $J=T\\circ K_6^{-1}$ exist in $C^\\infty$. The route used is $\\Phi_\\infty=\\lim G_\\infty^{-n}F^n$, not the §6.17 sequence $F^{-n}R_\\infty F^n$ (which stays unproved).  \n(B-∞ flat uniqueness) `[THM]` **CLOSED (v6.4.13, $C^\\infty$ scope).** For an *existing* $C^\\infty$ local involution $R$ with $R(0)=0$, $RF=FR$ (§6.15 domain convention) and $DR(0)=-I$: $RT=TR$ exactly near $0$ (F1, §6.17); such an involution is unique (F2); an existing $C^\\infty$ tangent-to-identity root of $F$ commutes with $T$ and is unique (F3). Closed only in this sense: nothing is asserted about existence, finite $C^k$, or analytic convergence. RRF L-SHADOW-POLY is not imported and is not used.  \n(B-an, analytic branch — state of work) `[SESSION]` `[v6.4.24]` **Sectorial pilot; no result is claimed.** Records: `records/dyad/DYAD_OPEN20_AN_LH2012_OWNER_ASSESSMENT.md`, `records/dyad/DYAD_OPEN20_AN_SECTORIAL_PILOT_DESIGN.md` and the stage records (§8 DYAD-ART-OPEN20-AN-PILOT); the literature was read through the LIT stream, whose records are named there. In the complexified raw frame, $F=T^6$ has two formal invariant curves $\\Gamma_\\pm$ ($w=a_\\pm z^2+\\cdots$), exchanged by $T$. By the pilot's decision rule, a certified nonzero sectorial jump of one branch would give divergence of $\\Gamma_\\pm$ and of $\\log F$; it would not decide B-an or B-6. (i) Stage 1, exact (OWNER-RUN): normalized data $k=3$, $m=2$, $\\alpha=-\\tfrac{102}{19}-\\tfrac{16\\sqrt3}{19}i$ on both branches. An exact owner-run finding at SESSION scope, not registered as a result of this ledger: $P'(u)=\\alpha\\,(c_{40}+\\mu u)$ identically, with $P$ the quadratic whose roots are $a_\\pm$ and $c_{40}=[z^4]F_z$; this is why the ratio is the same on both branches. (ii) Literature basis, SESSION scope: 3-summability of $\\Gamma_\\pm$ from L. López-Hernanz, *Summable formal invariant curves of diffeomorphisms*, Ergodic Theory Dynam. Systems 32 (2012) 211–221, Corollary 5.2; local orbit structure of the complexified germ along $\\Gamma_\\pm$ from L. López-Hernanz and R. Rosas, *A flower theorem in dimension two*, Ergodic Theory Dynam. Systems 45 (2025) 3223–3254, Theorem 1.3, and from L. López-Hernanz, J. Raissy, J. Ribón and F. Sanz-Sánchez, *Stable manifolds of two-dimensional biholomorphisms asymptotic to formal curves*, Int. Math. Res. Not. IMRN 2021, 12847–12887, Theorems 5.1 and 7.1 (read from arXiv:1710.03728v1, not from the journal version). The orbit statements are conditional and carry open source questions (FL-Q1, IMRN-Q1); the identification of the curves with the 3-sums is a separate SESSION step; none of this is a theorem-grade import. The statements concern the complexified germ only: on the real slice $w=\\bar z$, $|w/z^2|=1/|z|\\to\\infty$, so no real-orbit statement follows. (iii) Stage 2, `[NUM]`: the coefficients $a_2,\\dots,a_{216}$ of $\\Gamma_+$; the Borel scale read from them was INCONCLUSIVE. (iv) Stage 3a, owner calculation: the a-priori operator route (explicit constants for López-Hernanz 2012, Theorems 3.1 and 4.2, written out by LIT) is negative — in the $m=2$ normalized chart it admits only $|\\xi|<1.76\\cdot10^{-6}$, for every admissible sector opening and every scaling of the transversal coordinate, far below any radius at which the jump is resolvable. (v) Stage 2b, `[NUM]` scouting on one branch ($\\Gamma_+$), one overlap ($S_0\\cap S_1$) and one direction ($\\arg\\xi_*=\\pi/6$), with no certified truncation bound: the two sectorial values differ numerically, $|\\Delta_Y|=|\\Delta w|/|z_*|^2$ from $1.6\\cdot10^{-5}$ at $|\\xi_*|=0.45$ to $7.3\\cdot10^{-50}$ at $|\\xi_*|=0.24$. The nine local slopes of $\\ln|\\Delta_Y|$ between the ten radii, taken against the Fatou time $T$ of the restricted map, are consistent with $e^{-2\\pi T}$ after the stated prefactor (ratio $0.984$ to $0.9988$); no asymptotic exponent is certified. None of (i)–(v) is a theorem about B-an or B-6; both stay ACTIVE, and no certification run is authorized.  \nNo conjecture on the analytic or existence outcomes is recorded. Not claimed: any physical exchange or G2 realization (SG-14/15)."
+          },
+          {
+            "range": [
+              438,
+              440
+            ],
+            "text": "`[DEF]` [RID: DYAD-DEF-PRIMITIVE-MAP] **Dyad map** (custody note §1):\n$$\\rho' = \\rho - \\sin\\eta, \\qquad \\eta' = \\eta + (e^\\rho - 1) - \\sin\\eta.$$\n$\\eta$ treated as a lifted angle; $\\eta_{\\rm wrap} = \\text{wrap}_{(-\\pi,\\pi]}(\\eta)$."
+          },
+          {
+            "range": [
+              990,
+              990
+            ],
+            "text": "`[DEF]` **Setting.** $F=T^6$ in the raw linear frame $W=\\mathcal L(\\rho,\\eta)$; $F=\\mathrm{id}+G_3+O(|W|^4)$ with $G_3=\\mu|W|^2W$, $\\mu=-\\tfrac12-\\tfrac{2i\\sqrt3}{3}$, no quadratic term (DYAD-THM-C21, §6.7). Real formal vector fields with vanishing 1-jet are written by their complex component $V(z,\\bar z)$; $\\mathfrak X_k$ denotes the homogeneous fields of degree $k$. $X:=\\log F=X_3+X_4+\\cdots$ (formal), with $X_3$ of component $V_3=\\mu z^2\\bar z$."
+          },
+          {
+            "range": [
+              1017,
+              1023
+            ],
+            "text": "`[ALG]` **Problem B reduction** (OPEN 20). $T^3$ is analytic and invertible near $0$ and $F^{1/2}=R_0T^3$. So $R_0$ converges iff the tangent-to-identity formal square root $F^{1/2}$ of the six-step return converges. ($T^3=R_0\\circ F^{1/2}$ factors the analytic square root of $F$ with linear part $-I$.) Existence of a formal root does not imply convergence; the question is not answered here.\n\n`[THM]` [RID: DYAD-THM-FORMAL-Z6-GENERATOR] `[v6.4.13]` `[scope: formal category]` **Canonical ℤ₆ generator.** Let $J:=T\\circ\\exp(-\\tfrac16X)=T\\circ F^{-1/6}$. Then $J^6=\\mathrm{id}$, $JT=TJ$, $DJ(0)=A$, $R_0=J^3$ and $G:=J^2=T^2F^{-1/3}$. $J$ is the unique formal map commuting with $F$ with linear part $A$ and $J^6=\\mathrm{id}$; likewise $G$ (order 3, linear part $A^2$).\n\n*Proof.* $T$ commutes with $X$, so $J^6=T^6\\exp(-X)=\\mathrm{id}$ and $J$ commutes with $T$. If $J'$ has the stated properties, $J'J^{-1}$ is tangent to the identity and commutes with $F$, so $J'=\\exp(sX)J$ (Theorem C); $J$ commutes with $X$, so $\\mathrm{id}=J'^6=\\exp(6sX)$ and $s=0$. The same argument applies to $G$. $\\square$ (No use of the full centralizer of $T$ is needed; cf. FMS v0.5.1 R3, SESSION.)\n\n`[ALG]` `[v6.4.13]` **Analytic realization hierarchy** (OPEN 20). Let $K:=F^{1/6}=\\exp(\\tfrac16X)$. (a) $K$ converges ⟺ $J=TK^{-1}$ converges ⟺ an analytic chart exists in which $T$ commutes exactly with $A$: given analytic $J$, $\\Phi=\\tfrac16\\sum_{k=0}^5A^{-k}J^k$ satisfies $D\\Phi(0)=I$, $\\Phi J=A\\Phi$, so $\\Phi T\\Phi^{-1}$ commutes with $A$; conversely, in such a chart $A^{-1}T'$ is an analytic tangent-to-identity sixth root. (b) $K$ converges ⟺ $F^{1/2}$ and $F^{1/3}$ converge: $F^{1/2}=K^3$, $F^{1/3}=K^2$, and $K=F^{1/2}\\circ F^{-1/3}$, with exact commutation by the identity theorem. Hence B-6 ⇒ B-an. The admissible exactly-equivariant charts are $\\{\\psi\\circ\\Phi:\\psi A=A\\psi\\}$."
+          },
+          {
+            "range": [
+              1037,
+              1045
+            ],
+            "text": "`[THM]` [RID: DYAD-CAND-FLAT-CENTRALIZER] `[v6.4.13]` `[proof: elementary; uses DYAD-THM-PRIM-CTR only; scope: stated ball and flat-contact hypothesis]` **Lemma F.** Raw frame $W$, $Q=|W|^2$, $B_s=\\{Q\\le s\\}$. Fix $s_0\\in(0,\\tfrac1{400}]$ and $K$ with $\\|DF(W)-I\\|\\le KQ(W)$ on $B_{s_0}$; choose $r$ with $4r\\le s_0$, $4rK\\le\\tfrac12$, $B:=B_{4r}$. If $C:B_r\\to B$ is any map with $C\\circ F=F\\circ C$ on $B_r$ and $|C(W)-W|\\le c_N|W|^N$ for every $N$, then $C=\\mathrm{id}$ on $B_r$.\n\n*Proof sketch* (full text in the proof record). By DYAD-THM-PRIM-CTR, $B_r$ and $B$ are forward-invariant and orbits obey $Q(F^kz)\\le\\min(4r,2/k)$. For $a=C(x)$, $b=x$, convexity of $Q$ and the mean-value inequality give $|F^na-F^nb|\\ge c_0n^{-4K}|a-b|$, while commutation and flatness give $|F^na-F^nb|=|C(F^nx)-F^nx|\\le c_N(2/n)^{N/2}$. Take $N>8K$, $n\\to\\infty$. $\\square$ Only the radial contraction ($\\Re\\mu<0$) is used; no regularity of $C$ is assumed.\n\n`[THM]` `[assuming: hypotheses stated in the entry]` [RID: DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES] `[v6.4.13]` `[conditional on: Lemma F; and on the existence of the $C^\\infty$ involution or root concerned — no existence is asserted]` For $C^\\infty$ maps, flatness follows from jets (Taylor's theorem and the chain rule); this is the only use of $C^\\infty$.\n- **F1 ($C^\\infty$ clock bridge).** A $C^\\infty$ local involution $R$ with $R(0)=0$, $RF=FR$ (§6.15 domain convention), $DR(0)=-I$ satisfies $RT=TR$ near $0$. ($C=TRT^{-1}R$ has jet $TR_0T^{-1}R_0=\\mathrm{id}$.)\n- **F2 ($C^\\infty$ uniqueness).** Two such involutions coincide near $0$.\n- **F3 (smooth roots).** A $C^\\infty$ tangent-to-identity $K$ with $K^m=F$ commutes with $T$ and is unique. Hence in $C^\\infty$: $F^{1/6}$ exists ⟺ $J$ exists ⟺ an exactly $\\lambda$-equivariant $C^\\infty$ chart exists, without a separate commutation hypothesis; likewise $F^{1/2}$ ⟺ $R_0$.\n"
+          },
+          {
+            "range": [
+              1048,
+              1052
+            ],
+            "text": "**OPEN 20 B-∞ existence — smooth flow embedding (v6.4.18).** Sources: the O20-∞ SESSION records (§8 DYAD-ART-OPEN20-BINF-RECORDS), reviewed 19–20 Oct 2026 (P2-b v0.2.1, P3-a v0.1 and P3-b/c v0.1 accepted; integration audit v0.1 accepted with the E2 scope correction applied in v0.1.1). Requested by FMS (OPEN 20 priority, `DYAD_REPLY_TO_FMS_OPEN20_PRIORITY_v0_1.md`).\n\n`[THM]` [RID: DYAD-THM-SMOOTH-EMBEDDING] `[v6.4.18]` `[proof: Borel realization + flat conjugacy by inverse iteration + polynomial derivative bounds + Lemma F/F2/F3; scope: $C^\\infty$ local germs at $P_1$, raw frame $W$, lifted chart]` **Smooth flow embedding of the six-step return.** Let $\\widehat X=\\log F$ be the formal generator of §6.16. (E1) There are a ball $U^*=B(0,r'')$ and a $C^\\infty$ vector field $X$ near $0$ with $j^\\infty_0X=\\widehat X$ and $F=\\varphi^1_X$ on $U^*$. (E2) If $X'$ is a $C^\\infty$ field with $\\varphi^1_{X'}=F$ near $0$ and $DX'(0)=0$, then $X'=X$ as germs; in particular $X$ does not depend on the Borel realization used. (E3) For every $m\\ge1$, $K_m:=\\varphi_X^{1/m}$ is a $C^\\infty$ tangent-to-identity germ with $K_m^m=F$; it commutes with $T$ and is the unique such root (F3). (E4) $J:=T\\circ K_6^{-1}$ satisfies $J^6=\\mathrm{id}$, $DJ(0)=A$, $JT=TJ$; $R:=T^3\\circ K_2^{-1}$ is a $C^\\infty$ local involution with $DR(0)=-I$, $RT=TR$, unique by F2, and satisfies the §6.15 domain convention with $V=B\\cap R^{-1}(B)$.\n\n*Proof outline* (full text in the records). (i) $X_\\infty$: a $C^\\infty$ Borel realization of $\\widehat X$; $G_\\infty:=\\varphi^1_{X_\\infty}$ has $j^\\infty G_\\infty=j^\\infty F$ (jet ODE on finite-dimensional jet spaces). (ii) On $\\bar B(0,3\\rho)$, $F$ and $G_\\infty$ are local diffeomorphisms with $\\|DH-I\\|\\le c_1|w|^2$ and $Q(Hw)\\le Q-\\tfrac12Q^2$ (common cubic term $\\mu|W|^2W$, $\\operatorname{Re}\\mu=-\\tfrac12$; DYAD-THM-PRIM-CTR for $F$), and $F-G_\\infty$ is flat. (iii) P2-b: for $N_0>2\\gamma+4$, $\\gamma=2c_1/a$, the inverse-branch iterates $p_n=\\Gamma_n\\circ F^n$, $\\Gamma_n=(G_\\infty^n|_{B(0,3\\rho)})^{-1}$, are defined on a fixed ball $B(0,\\rho_1)$ and converge uniformly to $\\Phi_\\infty$ with $\\Phi_\\infty F=G_\\infty\\Phi_\\infty$; by the symmetric construction and Lemma F (re-proved for $G_\\infty$ from its own hypotheses) $\\Phi_\\infty$ is a local homeomorphism. (iv) P3-a: $\\|D^\\ell H^n\\|\\le C_\\ell(1+n)^{A_\\ell}$, $\\|D^\\ell\\Gamma_m\\|\\le\\bar C_\\ell(1+m)^{B_\\ell}$, $\\|D^\\ell p_n\\|\\le\\hat C_\\ell(1+n)^{P_\\ell}$, uniform in the base point, with $A_\\ell=(2\\alpha+1)(\\ell-1)+\\alpha$, $B_\\ell=(7\\alpha+1)(\\ell-1)+2\\alpha$, $P_\\ell=(7\\alpha+1)(\\ell-1)+(\\ell+2)\\alpha$, $\\alpha=c_1/a$. A uniform form $(1+nQ)^{A}$ is impossible for $\\ell=3$: $j^3F^n=\\mathrm{id}+nP_3$. (v) P3-b/c: $\\|D^j(F-G_\\infty)(w)\\|\\le C_{N,j}|w|^N$ for all $N,j$; $d_n=p_{n+1}-p_n=\\int_0^1D\\Gamma_{n+1}(z_t)[(F-G_\\infty)(F^nx)]\\,dt$ with one flat factor per Leibniz term gives $\\|D^\\ell d_n\\|\\le M_{N,\\ell}(1+n)^{E_\\ell}|F^nx|^N$, $E_\\ell=(8\\alpha+1)\\ell+2\\alpha$; with the integer $N_k=\\lceil2E_k+3\\rceil$, $\\sum_n\\|d_n\\|_{C^k(B(0,\\rho_1))}<\\infty$ for every $k$ on the same ball. So $\\Phi_\\infty\\in C^\\infty$, $\\Phi_\\infty-\\mathrm{id}$ flat. (vi) Inverse function theorem, a Grönwall flow ball for $X_\\infty$ and a forward-invariant common ball $U^*$ give $F=\\varphi^1_X$, $X=\\Phi_\\infty^*X_\\infty$. (vii) E2: the jet of $X'$ equals $\\widehat X$ (needs $DX'(0)=0$); $C_t=\\varphi_X^{-t}\\varphi_{X'}^t$ commutes with $F$, is flat-close to the identity and maps $B_r\\to B_{4r}$ for all $t\\in[0,1]$, so Lemma F gives $C_t=\\mathrm{id}$. (viii) E3–E4: F3, with its existence condition discharged by E1; F2; §6.15 convention checked in the audit. *Checks* (DYAD-ART-OPEN20-BINF-CHECKS): exact 3-jet of $T^6$ ($j^3F^n=\\mathrm{id}+nP_3$, $DQ\\cdot P_3=-Q^2$, cubic part $=\\mu|W|^2W$), $A^6=I$, $A^3=-I$, exponent recursions, input pins; negative controls fail as required. The checks do not replace the all-orders arguments."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 553,
+        "id": "DYAD-OPEN-INVOLUTION-REALIZATION",
+        "old_text": "**smooth/analytic realization** DYAD-OPEN-INVOLUTION-REALIZATION (OPEN 20) PARTIAL: B-∞ existence CLOSED (SMOOTH-EMBEDDING), B-∞ flat uniqueness CLOSED; B-an (R₀ / F^{1/2} analytic) OPEN; B-6 (F^{1/6} / J_ℤ6 / exactly equivariant analytic chart) OPEN. Negative B-an excludes analytic non-identity involutions commuting with T (and with T⁶ under §6.15(b)). Blocks: analytic class-C realization (>D4a, D1 FMS/RRF/OFN). Quantitative: finite-C^k / quantitative-radius smooth embedding. State of work on B-an at v6.4.24 (owner [SESSION] paragraph; no result claimed): sectorial pilot in the complexified raw frame — F=T⁶ has two formal invariant curves Γ_± (w=a_±z²+…), exchanged by T; stage 1 exact (OWNER-RUN): k=3, m=2, α=−102/19−16√3i/19 on both branches; literature basis at SESSION scope (3-summability of Γ_±; not a theorem-grade import; the statements concern the complexified germ only, no real-orbit statement follows); stage 2 [NUM]: coefficients a₂..a₂₁₆ of Γ_+, Borel scale INCONCLUSIVE; stage 3a: the a-priori operator route is negative (it admits only |ξ|<1.76·10⁻⁶); stage 2b [NUM] scouting on one branch, one overlap, one direction, no certified truncation bound: the two sectorial values differ numerically, slopes consistent with e^{−2πT}, no asymptotic exponent certified. By the pilot's decision rule a certified nonzero sectorial jump would give divergence of Γ_± and of log F and would not decide B-an or B-6; both stay ACTIVE; no certification run is authorized (evidence DYAD-ART-OPEN20-AN-PILOT, SESSION working evidence; no theorem rests on it).",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Keep L553 PARTIAL. The smooth embedding and flat uniqueness are closed. B-an and B-6 remain open. A jump for an invariant curve does not settle either root. Keep the sectorial pilot at SESSION scope."
+      },
+      "prior_candidates": [
+        [
+          553,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 382,
+          "text": "*DYAD:closed-modules | DYAD-OPEN-SPIRAL-RESIDUAL (OPEN 3) CLOSED within its defined scope: 3a OPEN3-LEADING + OPEN3-SPIRAL-REM, 3b OPEN3-ASYMPTOTIC-PHASE (T1/T2 ·c R9), 3c historical-fit comparison (*DYAD:historical-fit-P0) · DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER (OPEN 21) CLOSED by OPEN21-PRIMITIVE-PHASE-REMAINDER (·c R9) · DYAD-OPEN-FORMAL-CENTRALIZER (OPEN 19) CLOSED formal scope by FORMAL-CENTRALIZER, FORMAL-INVOLUTION-UNIQUE, CENT-KERNEL (realization → OPEN 20) · DYAD-OPEN-B5-ALLP (closed lifecycle item, untagged; not an owner RID of a result) CLOSED by DYAD-ALG-B5-ALLP-NONVANISHING · OPEN 1 (C21), OPEN 11, OPEN 13 (archived, LIEGAUGE-NORM), OPEN 17 (through a₂), OPEN 18 closed (current form DYAD-THM-OPEN18-STEP-MONOTONE) | @DYAD§2"
+        },
+        {
+          "line": 426,
+          "text": "DYAD-THM-FORMAL-INVOLUTION-UNIQUE THM | sc: formal | R₀=T³∘F^{−1/2} formal involution, DR₀=−I, commutes with T; unique with linear part −I commuting with F; Ŝ=R₀ for any λ-equivariant PD normalizer; R₀ converges⇔F^{1/2} converges | @DYAD§6.16"
+        },
+        {
+          "line": 427,
+          "text": "DYAD-THM-FORMAL-Z6-GENERATOR THM | sc: formal | J_ℤ6=T∘F^{−1/6}: J⁶=id, DJ(0)=A, JT=TJ, unique commuting with F; R₀=J³, G=J² (unique order-3 analogue) | @DYAD§6.16"
+        },
+        {
+          "line": 428,
+          "text": "*DYAD:realization-hierarchy ALG | F^{1/6} converges⇔J_ℤ6 converges⇔analytic chart with T commuting exactly with A (Φ=⅙ΣA^{−k}J^k, ΦJ=AΦ); F^{1/6}⇔(F^{1/2}∧F^{1/3}); B-6⇒B-an; admissible equivariant charts {ψ∘Φ: ψA=Aψ} | @DYAD§6.16"
+        }
+      ],
+      "receiver_loci": [],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null,
+      "lifecycle_status": "PARTIAL"
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "derivation": "### [ALG] SESSION — one scalar component suffices\n\nWork in the lifted primitive variables at P₁. Put F=T⁶, X=log F formally and H_t=exp(tX)=(P_t,Q_t). These symbols denote components, with Q_t unrelated to the quadratic energy. Since T commutes with F, conjugation preserves its unique formal logarithm. Thus H_t commutes with T. Taking the first component and using the inverse of sine at zero gives\n\n    Q_t = arcsin(P_t − P_t ∘ T).\n\nConsequently H_t is analytic if and only if P_t is analytic. This uses both primitive variables inside P_t. Restricting P_t to one line gives a one-sided obstruction only. In particular, set t=1/2 for B-an and t=1/6 for B-6. For the latter one may instead test 1/2 and 1/3 together, by the owner hierarchy. Differentiating the scalar identity at t=0 also gives X_η=(X_ρ−X_ρ∘T)/cos η.\n\n### [THM candidate] SESSION — exact directional criterion\n\nWrite p_n(t,u)=[xⁿ]P_t(x,ux). Its degree in slope u is at most n. Its degree in time t is at most d=⌊(n−1)/2⌋ because X starts in degree three, so each application of its derivation to a coordinate raises degree by at least two. The integer-time values for j=0,…,d come directly from T^(6j). Thus the calculation requires no analytic embedding assumption.\n\nFor fixed t each of the following is equivalent to convergence of H_t.\n\n1. P_t(x,ux) converges as a series in x for every real slope u.\n2. It converges for slopes on a set of positive logarithmic capacity, allowing radii to depend on the slope.\n3. For some finite A≥1, every n≥1 satisfies max_{0≤j≤n}|p_n(t,−1+2j/n)| ≤ Aⁿ.\n\nHere positive capacity means a bounded subset carries a probability measure with finite double integral of log⁺(1/|u−v|). All convergence sets used here are Borel, as exponential bounds are countable unions of closed conditions. Intervals have positive capacity by integration of the logarithm against uniform measure.\n\n**Grid proof.** Convergence gives a uniform exponential bound on the unit slope interval by the bivariate coefficient bound. Conversely interpolate on the n+1 nodes in (3). On |u|≤1 in the complex plane each Lagrange numerator has modulus ≤2ⁿ and the denominator at index j has modulus (2/n)ⁿ j!(n−j)!. The sum of absolute weights is at most (2n)ⁿ/n! ≤ (2e)ⁿ. Cauchy's coefficient inequality now bounds each bivariate coefficient of P_t by (2eA)ⁿ. The scalar identity completes the implication.\n\n**Capacity proof.** Here is an interpolation argument also usable for the time variable. Let polynomials f_n of degree ≤n obey a pointwise exponential bound on a set with such a probability measure ν. Restrict to a compact positive-mass subset K where |f_n|≤Bⁿ for all n and the potential ∫log⁺(1/|u−v|)dν(v) is bounded by M. Such a subset exists by countable exhaustion, finite energy and inner regularity. After restriction and normalization the potential on K is bounded by L=M/ν(K). Choose n+1 points in K maximizing the product of pairwise distances. They are distinct because the measure has no atoms. For each point the product of distances to the other n points is maximal over replacements in K. Averaging its logarithm over replacements gives a lower bound −nL. Thus every Lagrange denominator is at least exp(−nL). On the unit disk each numerator is bounded by (1+max_K |u|)ⁿ. The resulting bound is exponential, as required. Apply this to p_n(t,·) and use Cauchy's inequality as before. If H_t diverges, its exceptional convergent slopes therefore have capacity zero. A single divergent slope would suffice to disprove the corresponding analytic root.\n\n### Consequence for the analytic time subgroup\n\nLet S={t real : H_t converges}, as in the DYAD SESSION scope note §4.1. Either X converges and S=ℝ, or S has logarithmic capacity zero. Indeed if S has positive capacity, apply the same interpolation proof to the individual degree-n coefficients of P_t as polynomials in t. Use a common compact K by requiring the maximum of the n+1 coefficient magnitudes to be bounded by Bⁿ for every n. Cauchy differentiation on |t|=1 gives an exponential coefficient bound for X_ρ. The differentiated identity gives convergence of X_η. Conversely the analytic local flow of a field vanishing to third order exists as a germ at each fixed time, by shrinking the initial ball. This proves the alternative. A countable dense subgroup can have zero capacity. Neither discreteness nor membership of a specific fraction follows from this alternative.\n\n### Uniform upper growth bound\n\nFor bounded complex times |t|≤M, every degree-n coefficient of H_t is bounded by C_Mⁿ √(n!). This Gevrey-1/2 upper bound does not imply divergence. In the complex sup norm take δ>0 and B>0 with |F(y)−y|≤B|y|³ for |y|≤2δ and 8Bδ²≤1. Starting at |y|≤r=δ/√n, the first n iterations stay within 2r by induction, since nB(2r)³≤r. Cauchy's estimate bounds each degree-n coefficient of every integer iterate through d by 2r·r^(−n). Interpolate in time at 0,…,d. For d≥1 the sum of absolute weights is ≤[2(M+d)]^d/d! ≤ [2e(1+M)]^d. Absorb constants using n^(n/2)≤e^(n/2)√(n!), treating d=0 separately. The same upper order holds for X by differentiation. This argument concerns fractional maps, separate from the sectorial invariant-curve calculation.\n\n### Decision boundary\n\nA proof of a uniform all-degree bound on the scalar grid would give convergence. A sequence with unbounded n-th roots of grid maxima would give divergence. No finite prefix settles either question. No large coefficient campaign or sectorial certification was run. The historical pilot snapshot at the scientific freeze is retained without a claim about subsequent owner activity.",
+  "arithmetic_crosscheck": {
+    "engine": "python-flint 0.9.0",
+    "script": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open20_session_check_20261214.py",
+    "git_blob": "479308c2c86d286c0c22a663ab55e7555ae4be70",
+    "inputs": [
+      {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+      }
+    ],
+    "result": {
+      "degree": 13,
+      "negative_control_detected": true,
+      "top_degree": {
+        "1/2": [
+          [
+            "8022329701/99632332800",
+            "-1780297193/1532805120",
+            "35987116549/5109350400",
+            "-49357141/2177280",
+            "697344409/15482880",
+            "-5899458967/103219200",
+            "6354457787/154828800",
+            "-20011483/13271040",
+            "-10360031347/309657600",
+            "839496089/19906560",
+            "-1605873943/55738368",
+            "6752995547/567705600",
+            "-27481552013/10218700800",
+            "9795257533/44281036800"
+          ],
+          [
+            "19516013711/132843110400",
+            "-15189096193/6131220480",
+            "8296685407/729907200",
+            "-7926071651/278691840",
+            "93203893/1990656",
+            "-15584383691/309657600",
+            "13225182581/464486400",
+            "197912557/25804800",
+            "-3391919501/103219200",
+            "18889111721/557383680",
+            "-14159483003/696729600",
+            "39482342201/5109350400",
+            "-18473147263/10218700800",
+            "6199818893/30656102400"
+          ]
+        ],
+        "1/3": [
+          [
+            "79658865119/4539498163200",
+            "-56601144613/116397388800",
+            "103289677037/29099347200",
+            "-187701168337/15872371200",
+            "4043867551/176359680",
+            "-23431266377/881798400",
+            "17920367281/1322697600",
+            "9076502569/881798400",
+            "-96840550547/3527193600",
+            "25180944569/906992640",
+            "-89515021153/5290790400",
+            "46443469979/7274836800",
+            "-56119179071/43649020800",
+            "1602341087/24018508800"
+          ],
+          [
+            "333293063459/1513166054400",
+            "-80559014111/43649020800",
+            "378799569493/58198694400",
+            "-34872564113/2645395200",
+            "15037598477/906992640",
+            "-2029738031/220449600",
+            "-4334548103/440899200",
+            "77857822907/2645395200",
+            "-1114912697/31492800",
+            "5469313505/211631616",
+            "-189710041321/15872371200",
+            "4916900893/1454967360",
+            "-1849386467/3325639680",
+            "15512190713/349192166400"
+          ]
+        ],
+        "1/6": [
+          [
+            "-16122124973/660290641920",
+            "52484238929/465589555200",
+            "78936372763/931179110400",
+            "-578037868223/507915878400",
+            "18361692341/7524679680",
+            "-337811230079/225740390400",
+            "-549995331523/169305292800",
+            "990716776571/112870195200",
+            "-336446514383/32248627200",
+            "1538533931131/203166351360",
+            "-74816175247/21163161600",
+            "769788194771/744943288320",
+            "-84124643183/638522818560",
+            "-13365565141/717352796160"
+          ],
+          [
+            "13586546001409/96842627481600",
+            "-1370041412687/2031663513600",
+            "729399941581/532102348800",
+            "-39128632793/42326323200",
+            "-229046031331/101583175680",
+            "1930302381391/225740390400",
+            "-588719000501/37623398400",
+            "6411085766167/338610585600",
+            "-3487148998799/225740390400",
+            "1058510992897/135444234240",
+            "-891426232187/507915878400",
+            "-319209914351/931179110400",
+            "294139685321/1064204697600",
+            "-939429056509/22348298649600"
+          ]
+        ]
+      }
+    }
+  },
+  "limitations": "DRAFT_REFERRAL_NOT_SENT. SESSION only. No analytic decision or independent review.",
+  "comparison_record": {
+    "path": "records/dyad/DYAD_OPEN20_ANALYTIC_ROOTS_SCOPE_SESSION_v0_1.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "6ff441dbd770a992321cdc72c0a47f4fa2b8440a",
+    "lines": [
+      [
+        24,
+        43
+      ],
+      [
+        94,
+        118
+      ]
+    ],
+    "role": "SESSION comparison only"
+  }
+}
