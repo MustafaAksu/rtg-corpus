@@ -1,0 +1,677 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11c.04",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN10",
+  "claim": "00307",
+  "parent": "8f72b9f02a188679f8dc62a3703bc17438a3b925",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p0_candidate_home_20261212.json",
+      "git_blob": "bcc7c784fc5f8fe4a643109f38fda7a47c709bca"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q3_deg2_cancel_home_20261212.json",
+      "git_blob": "7a0acdc186ebf0207fbd7a46749d529abe378dee"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q403_phaselaw_home_20261212.json",
+      "git_blob": "7e71ee1c6d802993f690cec140f11160951671ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_protection_matrix_home_20261212.json",
+      "git_blob": "6b53762248d4c3022117385bf5c4d19a63f5e1dc"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_export_contract_home_20261212.json",
+      "git_blob": "030a4c43e09f81923b7ae17e7419a2fa8b3557ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_home_20261212.json",
+      "git_blob": "e2fdbaa7125c1d0b8b126d2bb176479c166edb84"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_obs_home_20261212.json",
+      "git_blob": "f22398825118570a0870d3ea385bf86735adcc8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_radial_home_20261213.json",
+      "git_blob": "67a205dba0418977428135b31eb7030ffd364ae1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_prim_ctr_home_20261213.json",
+      "git_blob": "c58d5955e5fa0cffd1b17d856750e96144b6ffeb"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_inv_home_20261213.json",
+      "git_blob": "c0bf244bed791e7b4195bb3f2d7934015ae55a3a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_rem_home_20261213.json",
+      "git_blob": "1b51cf9189f691dfdf3c5a0add280d9213af98a1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_c7_sharp_home_20261213.json",
+      "git_blob": "0e14d557804a8fabb6b81a7d7a5c9868f7574180"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_deg10_home_20261213.json",
+      "git_blob": "1a11859e58869e55618272e08bc2b9338c650084"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_leading_home_20261214.json",
+      "git_blob": "b36c3e6d882afffe090bdf7f7081ab5159b59fb3"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_spiral_rem_home_20261214.json",
+      "git_blob": "5d0ba9e610dbc5d86a4164f83d794b35553c0d13"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_home_20261214.json",
+      "git_blob": "c008d3946837514ebdbccac9566fe9a61a0b53f6"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_bounds_home_20261214.json",
+      "git_blob": "9d7d86e78df8e4aafc363a2a4e5bbece6d0597f8"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_asymptotic_phase_home_20261214.json",
+      "git_blob": "cbffa0c5d879c5b7b002d65adeda65e3a2b6fa8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_primitive_phase_remainder_home_20261214.json",
+      "git_blob": "836dd9451f635e23881a19f89c333e3fc9c74805"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_sharp_rows_home_20261214.json",
+      "git_blob": "155cfe0736ad896eec89d67b7341501eeb937f9b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_remainder_home_20261214.json",
+      "git_blob": "dbbdcad321b22f5703db460a5de27a623a088c9f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_bridge_home_20261214.json",
+      "git_blob": "40d054bff24eead0df3ac3b1f92e1ed42f9f4909"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_local_involution_germ_home_20261214.json",
+      "git_blob": "3f316398174b32d34ae4713aee87738a7660db4c"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_analytic_clock_bridge_home_20261214.json",
+      "git_blob": "056bb47e40fbc85aee9d6c688bc14de65e23542d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_cent_kernel_home_20261214.json",
+      "git_blob": "a63704c38556f6acfb4bd610ffc82f2e7ecc1433"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_centralizer_home_20261214.json",
+      "git_blob": "335def13469a4996f808dacf0a2ceeb55bb4520f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_involution_unique_home_20261214.json",
+      "git_blob": "217c844a372fe297906abc511d78f1394bfb9ca4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_z6_generator_home_20261214.json",
+      "git_blob": "86fe9df7b2211f19d9815650e06636bd33e7a41a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_flat_centralizer_home_20261214.json",
+      "git_blob": "15a2f8536bad4e08cbf24f440639102721eeab1c"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_corollaries_home_20261214.json",
+      "git_blob": "d1989a8e9c2f95b3ed72b35d376e05dd0c5bca5a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_embedding_home_20261214.json",
+      "git_blob": "9c35515c4941e8042e02c7ec7b5e2d4cbb672c58"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_chart_home_20261214.json",
+      "git_blob": "2fbe0f21e798e814d89b94267179ede0cd32f7e5"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open2a_home_20261214.json",
+      "git_blob": "5bda575629e6fec1f9e2f4d88b9ba8c1dff43635"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open2b_home_20261214.json",
+      "git_blob": "3273d1ef97e2931963920679411c498b42eec924"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_lifecycle_home_20261214.json",
+      "git_blob": "18830cfcfa416822d310f29fd7a5df5212f780e8"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 473,
+    "cumulative_B9_dispositions": 474,
+    "remaining_prior_identity_rows": 251,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 0,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 69,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 0,
+    "DYAD_remaining_lifecycle_rows": 11,
+    "DYAD_remaining_export_rows": 0,
+    "DYAD_remaining_artifact_rows": 75,
+    "proposed_shared_subrecords": 1,
+    "selected_ACTIVE": 1
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-OPEN-MORPHOLOGY",
+      "home": 556,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "action": "RETAIN_MORPHOLOGY_SELECTION_OPEN",
+      "scope": "First-block observation versus branch selection at Q₀=4.",
+      "repair": "Retain OPEN 4 ACTIVE at L556. Attribute the Q₀=4 first-block split to the DYAD L158 ALG report. The lifecycle entry supplies no explicit branch classifier. Keep mechanism OPEN, separate from the low-Q window problem and the step-indexed OPEN 18 result. Do not equate sheet labels with owner morphology.",
+      "findings": [],
+      "evidence": "DYAD L155–158, map and ISP definitions. SESSION paired-arc interval proof. Historical branch definition UNVERIFIED.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 155,
+        "decl_text": "**OPEN 4 — Morphology boundary / branch selection** [RID: DYAD-OPEN-MORPHOLOGY]",
+        "statement_ranges": [
+          [
+            57,
+            59
+          ],
+          [
+            126,
+            126
+          ],
+          [
+            155,
+            158
+          ],
+          [
+            162,
+            165
+          ],
+          [
+            438,
+            440
+          ],
+          [
+            446,
+            447
+          ],
+          [
+            502,
+            506
+          ],
+          [
+            604,
+            604
+          ],
+          [
+            774,
+            774
+          ],
+          [
+            789,
+            791
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              57,
+              59
+            ],
+            "text": "| Lifted chart $(\\rho,\\eta)\\in\\mathbb R^2$ | $\\{(0,m\\pi):m\\in\\mathbb Z\\}$ | lifts of $P_1$ ($m$ even) and $P_2$ ($m$ odd) |\n| Wrapped cylinder ($\\eta$ mod $2\\pi$), zero winding | $P_1=(0,0)$, $P_2=(0,\\pi)$ | the fixed points used in §6 |\n| Wrapped cylinder, winding $k\\ge1$ | $(\\log(1+2\\pi k),0)$ and $(\\log(1+2\\pi k),\\pi)$ | on the lift $T$ adds $2\\pi k$ to $\\eta$, so these are not fixed in the lifted chart |"
+          },
+          {
+            "range": [
+              126,
+              126
+            ],
+            "text": "4. **Large-amplitude and transport items** — OPEN 2A, 4, 4b, 5 (with its alias OPEN 2B), 6, 12, 16."
+          },
+          {
+            "range": [
+              155,
+              158
+            ],
+            "text": "**OPEN 4 — Morphology boundary / branch selection** [RID: DYAD-OPEN-MORPHOLOGY]\n\nStatus: ACTIVE  \nCurrent state: First-block split at $Q_0=4$ is `[ALG]`. Branch-selection mechanism `[OPEN]`."
+          },
+          {
+            "range": [
+              162,
+              165
+            ],
+            "text": "**OPEN 4b — Low-$Q_0$ asymptotic-side transition** [RID: DYAD-OPEN-LOW-Q-TRANSITION]\n\nStatus: ACTIVE  \nCurrent state: `[OBS]` `[ALG]` `[scope: structure]`. Reclassified as window-dependent $C_{\\rm est}$/spiral-phase alignment problem, not a primitive itinerary shift. Current object is $Q_0^*(w)$ for a specified observation window. Itinerary-shift mechanism: `[FAIL]` `[scope: not confirmed]`. Historical label: OPEN 13 (pre-reconciliation). `[v6.4.20: this historical label is not the current OPEN 13, which is the archived Lie-gauge normalization (§2 closed list)]`"
+          },
+          {
+            "range": [
+              438,
+              440
+            ],
+            "text": "`[DEF]` [RID: DYAD-DEF-PRIMITIVE-MAP] **Dyad map** (custody note §1):\n$$\\rho' = \\rho - \\sin\\eta, \\qquad \\eta' = \\eta + (e^\\rho - 1) - \\sin\\eta.$$\n$\\eta$ treated as a lifted angle; $\\eta_{\\rm wrap} = \\text{wrap}_{(-\\pi,\\pi]}(\\eta)$."
+          },
+          {
+            "range": [
+              446,
+              447
+            ],
+            "text": "`[ALG]` **Jacobian:**\n$$J(\\rho,\\eta)=\\begin{pmatrix}1&-\\cos\\eta\\\\e^\\rho&1-\\cos\\eta\\end{pmatrix},\\qquad\\det J=1+(e^\\rho-1)\\cos\\eta.$$"
+          },
+          {
+            "range": [
+              502,
+              506
+            ],
+            "text": "`[ALG]` [RID: DYAD-ALG-ISP-MAPS] `[v6.4.20; RID registered at adoption, 21 Oct 2026; covers the forward map and the reconstruction below; owner check M4]` **Forward map:**\n$$Q=\\rho^2-\\rho\\eta_{\\rm wrap}+\\eta_{\\rm wrap}^2,\\quad \\Theta=\\text{atan2}(\\sqrt3\\eta_{\\rm wrap},2\\rho-\\eta_{\\rm wrap})\\in(-\\pi,\\pi].$$\n\n`[ALG]` **Reconstruction:**\n$$\\eta_{\\rm wrap}=\\tfrac{2}{\\sqrt3}\\sqrt{Q}\\sin\\Theta,\\quad\\rho=\\tfrac{2}{\\sqrt3}\\sqrt{Q}\\cos(\\Theta-\\tfrac{\\pi}{6}).$$"
+          },
+          {
+            "range": [
+              604,
+              604
+            ],
+            "text": "`[THM-ALG via IA]` [RID: DYAD-THM-OPEN18-STEP-MONOTONE] `[v6.4.23]` `[scope: canonical family $(\\rho_0,\\eta_0)=(0,q)$; step-indexed; the labels $\\Gamma_3:=(0,q_{3/4}]$, $\\Gamma_4:=[q_{3/4},2]$ are a presentation convention, not a footprint-branch claim]` **OPEN 18, step-indexed form.** With $Q_n=\\rho_n^2-\\rho_n\\eta_n+\\eta_n^2$ and $\\Theta_n=\\operatorname{Arg}(\\rho_n+\\omega\\eta_n)$, $\\omega=e^{2\\pi i/3}$, along the orbit of $(0,q)$ (unwrapped $\\eta$, as in the certificate; this is the §6.8 angle wherever $|\\eta_n|<\\pi$): $dQ_3/dq>0$ and $d\\Theta_3/dq<0$ for $q\\in(0,\\,1.26021520256]$; $dQ_4/dq>0$ and $d\\Theta_4/dq<0$ for $q\\in[1.26021320256,\\,2]$. In $G=[1.26021320256,\\,1.26021520256]$, $\\rho_4$ has exactly one zero $q_{3/4}\\in[1.260214202563477114872438560955,\\ 1.260214202563477114872438560958]$, and $\\Theta_4(q_{3/4})=-\\pi/3$ (the ISP-funnel edge). Uniqueness is stated in $G$ only. *Evidence:* DYAD-ART-OPEN18 (macro sweeps $n=3$ on $[0.001,\\inf G]$ and $n=4$ on $[\\sup G,2]$, micro strip on $(0,0.001]$; the program exits 0 unconditionally, so its result is read from its printed lines) and DYAD-ART-INBOX-20261030 checks O1 (isolation) and O3 (both steps on all of $G$). $q_{3/4}$ is not NUMGEN's $q_*$ (a root of $\\eta_6(q)-q$): $\\eta_6(q_{3/4})-q_{3/4}\\approx-0.5537$ (O2)."
+          },
+          {
+            "range": [
+              774,
+              774
+            ],
+            "text": "`[DEF]` **Objects.** $T(\\rho,\\eta)=(\\rho-\\sin\\eta,\\ \\eta+e^\\rho-1-\\sin\\eta)$, $F=T^6$; $\\mathcal L(\\rho,\\eta)=\\rho-\\tfrac\\eta2+i\\tfrac{\\sqrt3}{2}\\eta$ (the §1 Birkhoff frame, lifted local phase, no wrapping seam); $f=\\mathcal L T\\mathcal L^{-1}$, $F_W=f^{\\circ6}$, $Q_{\\rm prim}=|W|^2$. $\\lambda=\\tfrac{1+i\\sqrt3}{2}$ (branch fixed). Chart: $W=h(z,\\bar z)$ with $h=\\mathrm{id}+h_2+\\cdots+h_6$ the exact additive polynomial (23 nonzero coefficients incl. linear, all in $\\mathbb{Q}(i\\sqrt3)$) determined by the one-step homological equation with the **resonant monomial coefficients of each $h_n$ set to zero** (resonance $a-b-1\\equiv0\\bmod6$); complete table: `DYAD_RETURN_ENCLOSURE_P2B_v2_evidence.zip` → `DYAD_RETURN_ENCLOSURE_P2B_v2/outputs/certificate.json`, keys `jets.h_degree6`, `jets.J_through6` (hash in the installation manifest). $q=|z|^2$. Notation used below: $P:=\\mathcal J_{\\le6}F_W$; $D_{\\rm poly}:=P\\circ h-h\\circ J$; $M(s)$ the coefficient-modulus majorant of $h-\\mathrm{id}$ (DYAD-THM-NF-INV), $H(s):=s+M(s)$; $\\Psi(s):=s+(e^{as}-1-as)+(\\sinh as-as)$ with $a=\\tfrac76$, $S_0(s):=s$, $S_{j+1}(s):=\\Psi(S_j(s))$; primitive iterates $Q_m:=Q_{\\rm prim}(F^mx)$, normalized iterates $q_m:=|\\widehat F^m z|^2$ — these two sequences are **not** identified by the coordinate-comparison inequalities. Decimal values quoted in parentheses are approximations of exact rational certificate quantities. $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact maps on their proved domains; $n$, $J$ are their **finite jets**."
+          },
+          {
+            "range": [
+              789,
+              791
+            ],
+            "text": "`[THM]` `[proof: analytic majorant + exact-rational certificate]` `[RID: DYAD-THM-PRIM-CTR]` **Primitive contraction and six-phase invariant tube.** With $P_5=\\tfrac{Q}{24}(5\\eta^3-43\\eta^2\\rho+4\\eta\\rho^2-5\\rho^3)$ and $R^{\\rm prim}_{\\ge6,\\rm rad}=Q(T^6x)-Q+Q^2-P_5$:\n$$|R^{\\rm prim}_{\\ge6,\\rm rad}(x)|\\le108\\,Q(x)^3\\quad(0\\le Q\\le\\tfrac1{400}),\\qquad 0<Q-\\tfrac32Q^2\\le Q(T^6x)\\le Q-\\tfrac12Q^2<Q\\quad(0<Q\\le\\tfrac1{400}).$$\nMethod: exact signed radial degrees $-Q^2$, $P_5$, $P_6$, $P_7$ (phase-uniform rational ceilings $|P_5|\\le\\tfrac{16931}{10000}Q^{5/2}$, $|P_6|\\le\\tfrac{6671}{5000}Q^3$, $|P_7|\\le\\tfrac{3567}{1000}Q^{7/2}$; $[W^3\\bar W^3]P_6=\\tfrac{47}{54}$, cf. §6.5), scalar majorant $\\Psi$ ($a=\\tfrac76>\\tfrac2{\\sqrt3}$), applied only from radial degree 8 ($|R^{\\rm prim}_{\\ge8}|\\le42355\\,Q^4$ on $Q\\le\\tfrac1{400}$). Tube: $U=\\{0<Q\\le\\tfrac1{625}\\}$, $U_T=\\bigcup_{j=0}^{5}T^j(U)$; $\\max_j|W(T^jx)|<\\tfrac{47}{1000}$ on $U$, so $T(U_T)\\subseteq U_T\\subset\\{0<Q<\\tfrac{2209}{10^6}\\}$; every trajectory in $U_T$ tends to $0$, no nonzero periodic orbit in $U_T$; $Q_m\\le Q_0/(1+\\tfrac12Q_0m)$, $\\sum_mQ_m^2\\le2Q_0$, $\\sum_mQ_m^3\\le2Q_0^2$. At $Q=0$ the map is fixed (strictness excluded). Weaker baseline $(1560,\\tfrac1{3600},\\tfrac1{10000})$ (P2-A v1) retained as valid. The radius is sufficient, not optimal. **NUMGEN interface** `[ALG]`: the exact seed $(\\rho,\\eta)=(\\tfrac1{100},\\tfrac1{250})$ has $Q_0=\\tfrac{19}{250000}<\\tfrac1{625}$ and is admitted to $U$ (ratio $\\tfrac{400}{19}$); this discharges its radial/tube-membership premise only, **not** the additional angular inequalities of GAP-LOCK. NUMGEN's L1 ownership is unchanged."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 556,
+        "id": "DYAD-OPEN-MORPHOLOGY",
+        "old_text": "**dyad dynamics** DYAD-OPEN-TRANSPORT-HIGH-Q (OPEN 2A) transport for Q₀≳0.6 · DYAD-OPEN-BREAKOUT-PHASE (OPEN 2B) ≡ alias of DYAD-OPEN-PHASE-MATCH (OPEN 5) · DYAD-OPEN-MORPHOLOGY (OPEN 4) branch selection (first-block split at Q₀=4 ALG) · DYAD-OPEN-LOW-Q-TRANSITION (OPEN 4b) window-dependent Q₀*(w) (C_est/spiral alignment; historical label 'OPEN 13' ≠ current OPEN 13) · DYAD-OPEN-PHASE-MATCH (OPEN 5) full Π(Q₀,window,history) (Π₀, a₁, a₂ closed) · DYAD-OPEN-INTERMEDIATE (OPEN 6) phase-rich region Q₀≈2 (OBS) · DYAD-OPEN-P2-SADDLE (OPEN 12) PARTIAL: W^s(P₂) global geometry, later C₀ re-intersections, large-amplitude dynamics (≡ NUMGEN N-4 territory) · DYAD-OPEN-WEDGE-IA (OPEN 14), DYAD-OPEN-MICROREGIME-IA (OPEN 15) optional IA programs · DYAD-OPEN-PROJECTION (OPEN 16) full projection operator Π(Q₀,U,𝒪).",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Retain OPEN 4 ACTIVE at L556. Attribute the Q₀=4 first-block split to the DYAD L158 ALG report. The lifecycle entry supplies no explicit branch classifier. Keep mechanism OPEN, separate from the low-Q window problem and the step-indexed OPEN 18 result. Do not equate sheet labels with owner morphology."
+      },
+      "prior_candidates": [
+        [
+          556,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null,
+      "lifecycle_status": "ACTIVE",
+      "shared_line_context": [
+        {
+          "id": "DYAD-OPEN-TRANSPORT-HIGH-Q",
+          "source_line": 131,
+          "status_line": 133,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-BREAKOUT-PHASE",
+          "source_line": 138,
+          "status_line": 140,
+          "owner_status_text": "Status: ALIAS of OPEN 5 `[v6.4.20]`. The identifier `DYAD-OPEN-BREAKOUT-PHASE` is kept (no rename) and resolves to OPEN 5 (`DYAD-OPEN-PHASE-MATCH`); it is not counted as a separate open item.  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-PHASE-MATCH",
+          "source_line": 169,
+          "status_line": 171,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-MORPHOLOGY",
+          "source_line": 155,
+          "status_line": 157,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": true
+        },
+        {
+          "id": "DYAD-OPEN-LOW-Q-TRANSITION",
+          "source_line": 162,
+          "status_line": 164,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-INTERMEDIATE",
+          "source_line": 176,
+          "status_line": 178,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-P2-SADDLE",
+          "source_line": 241,
+          "status_line": 243,
+          "owner_status_text": "Status: PARTIAL (v6.4.11, by consumer theorems)  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-WEDGE-IA",
+          "source_line": 291,
+          "status_line": 293,
+          "owner_status_text": "Status: ACTIVE | Optional — no longer blocking OPEN 11.",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-MICROREGIME-IA",
+          "source_line": 297,
+          "status_line": 299,
+          "owner_status_text": "Status: ACTIVE | Optional — no longer needed for scoped OPEN 11 theorem.",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-PROJECTION",
+          "source_line": 279,
+          "status_line": 281,
+          "owner_status_text": "Status: PARTIAL  ",
+          "selected": false
+        }
+      ]
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "derivation": "### Owner boundary\n\nDYAD L155–158 records a first-block split at Q₀=4 as ALG while keeping branch selection open. Three archived DSN copies (v6.4.12, .13 and .18) carry the same sentence. These entries do not specify a phase pair, a branch statistic or a classifier. Their precise historical interpretation is UNVERIFIED. The experiment below uses explicit observables. It does not reconstruct the historical split or settle OPEN 4. OPEN 4b and the step-indexed OPEN 18 concern different questions.\n\n### [ALG via IA] SESSION — an obstruction to selection from block amplitudes\n\nUse the lifted DYAD map T. Write η_n=2πk_n+z_n with −π<z_n≤π and Q_n=ρ_n²−ρ_n z_n+z_n². Here n counts primitive steps. The integer k_n is a sheet index, not a rotation number. Take Q₀=4 and angle t in radians, with η₀=4 sin(t)/√3 and ρ₀=2 cos(t)+η₀/2. All such initial points have k₀=0.\n\nFor **every u in [4.43,4.57]** there is one start in each of the following two arcs with Q₆=u, unique within its arc. Both have k₁,…,k₇=(0,0,0,0,1,1,1). Yet they have different next-block amplitudes and sheet labels.\n\n| Quantity | Arc A | Arc B |\n|---|---:|---:|\n| t | [−2.174,−2.169] | [−1.594,−1.592] |\n| Q₆ at left endpoint | (4.571,4.572) | (4.379,4.380) |\n| Q₆ at right endpoint | (4.415,4.417) | (4.576,4.577) |\n| dQ₆/dt | <−25 | >90 |\n| z₆ | <−1 | >2 |\n| ρ₇ | >2 | <0 |\n| k₈ through k₁₈ | 2 | 1 |\n| Q₁₂ | >1.5 | <0.7 |\n| Q₁₈ | (0,1) | (0,1) |\n\nThe enclosed derivatives and strict seam margins give continuity and monotonicity on each arc. The endpoint bounds give the common image interval by the intermediate value theorem. Thus equality of Q₆ is exact, not a tolerance test. The opposite signs of z₆ distinguish this pair of arcs, without giving a global rule.\n\nFor each u, any deterministic scalar predictor of Q₁₂ based only on (Q₀,Q₆,k₀,…,k₇) returns the same value for both starts. Since the outcomes differ by more than 4/5, its worst absolute error on the pair exceeds 2/5. This is a finite-time statement independent of OPEN 2A. It does not rule out using the full state, intermediate amplitudes, or other history.\n\n### Exact one-step test for the observed separation\n\nOn sheet 1 at step seven, the next lift crosses the upper seam 3π iff\n\n    ρ₇ > log(1+π−z₇+sin z₇).\n\nThis follows directly by substituting the primitive update. The logarithm argument is positive since z−sin z is nondecreasing and at most π on the principal interval. Interval evaluation proves the strict upper-side inequality on A and the reverse on B. The explicit bounds on k₈ exclude any extra crossings at that endpoint. This threshold classifies this seam event only.\n\n### Conditional long-time consequence\n\nInvoking the separate OPEN 2A SESSION bound (batch 11c.01), translated by 2πk₁₈, the two lifted orbits approach (0,4π) and (0,2π), respectively. Indeed T commutes with these translations. For 0<Q₁₈<1 the verified descent and no-seam bounds in that calculation apply until entry into Q≤1/400 in the translated frame. DYAD-THM-PRIM-CTR then yields convergence at six-step times, and continuity at the fixed point gives convergence at every intermediate offset. Both limits represent the same P₁ on the wrapped cylinder. No distinct physical attractors are inferred.\n\n### Enclosure method\n\nAt a leaf t=c+h v with |v|≤1, propagate the center orbit and interval derivatives (a,b) with respect to t. Enclose each lifted point by its center plus [−h,h] times the corresponding derivative. At each step propagate derivatives using\n\n    (a,b) ↦ (a−cos(η)b, exp(ρ)a+(1−cos(η))b).\n\nThe Jacobian is evaluated over the entire input box. Segment integration justifies recentering at each step. The strict test |η_n−2πk_n|<π fixes the sheet, so dQ₆/dt=(2ρ₆−z₆)a+(2z₆−ρ₆)b. Rejected intervals split into both children. Any depth failure aborts. The exact binary coverage sum is checked on each arc. Separate endpoint runs enclose the image bounds.\n\nThe 96-bit run covered A/B in 16/5 leaves. At 160 bits, starting with seven subintervals per arc, 15/7 leaves passed. Each run also accepted two interior point witnesses and rejected their swapped labels. These are two runs of one implementation. The 80-bit OPEN 2A rerun matched its earlier 571876-leaf result exactly.",
+  "arithmetic_crosscheck": {
+    "engine": "python-flint 0.9.0 Arb",
+    "script": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open4_session_check_20261214.py",
+    "git_blob": "d4e1bd831960b13a92893558f6a47e3163b661f4",
+    "inputs": [
+      {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+      }
+    ],
+    "result": [
+      {
+        "bits": 96,
+        "arcs": [
+          {
+            "milliradians": [
+              -2174,
+              -2169
+            ],
+            "endpoints": [
+              "[4.571721256742143366036097 +/- 2.18e-25]",
+              "[4.415958378864364973358512 +/- 4.22e-25]"
+            ],
+            "sheet8_to_18": 2,
+            "initial_parts": 1,
+            "leaves": 16,
+            "depths": {
+              "4": 16
+            }
+          },
+          {
+            "milliradians": [
+              -1594,
+              -1592
+            ],
+            "endpoints": [
+              "[4.379142169984404061645351 +/- 8.33e-25]",
+              "[4.576649627007454191412087 +/- 7.81e-25]"
+            ],
+            "sheet8_to_18": 1,
+            "initial_parts": 1,
+            "leaves": 5,
+            "depths": {
+              "2": 3,
+              "3": 2
+            }
+          }
+        ],
+        "label_controls": 2
+      },
+      {
+        "bits": 160,
+        "arcs": [
+          {
+            "milliradians": [
+              -2174,
+              -2169
+            ],
+            "endpoints": [
+              "[4.5717212567421433660360971068786091869124008 +/- 3.37e-44]",
+              "[4.41595837886436497335851230090906013481292729 +/- 9.06e-45]"
+            ],
+            "sheet8_to_18": 2,
+            "initial_parts": 7,
+            "leaves": 15,
+            "depths": {
+              "1": 13,
+              "2": 2
+            }
+          },
+          {
+            "milliradians": [
+              -1594,
+              -1592
+            ],
+            "endpoints": [
+              "[4.3791421699844040616453514334410459044029629 +/- 3.09e-44]",
+              "[4.5766496270074541914120873100527794239684676 +/- 3.91e-44]"
+            ],
+            "sheet8_to_18": 1,
+            "initial_parts": 7,
+            "leaves": 7,
+            "depths": {
+              "0": 7
+            }
+          }
+        ],
+        "label_controls": 2
+      }
+    ],
+    "conditional_extension": {
+      "prior": {
+        "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open2a_home_20261214.json",
+        "git_blob": "5bda575629e6fec1f9e2f4d88b9ba8c1dff43635"
+      },
+      "script": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open2a_session_check_20261214.py",
+      "git_blob": "f2bd81cc7d773e792351848b5ff59f11f31d0266",
+      "matched_result_index": 0
+    }
+  },
+  "limitations": "DRAFT_REFERRAL_NOT_SENT. No independent review. Historical branch observable unspecified in inspected lifecycle notes. Only the lift-limit conclusion uses the OPEN 2A SESSION bound. OPEN 4 remains ACTIVE.",
+  "historical_copies": [
+    {
+      "path": "upload/corpus-originals-20261123/RTG_DYADIC_OSCILLATOR_DSN_v6_4_12.md",
+      "git_blob": "bb95d61767d66da47b47642fad46cd6ede79ab22",
+      "line": 121,
+      "text": "Current state: First-block split at $Q_0=4$ is `[ALG]`. Branch-selection mechanism `[OPEN]`."
+    },
+    {
+      "path": "upload/corpus-originals-20261123/RTG_DYADIC_OSCILLATOR_DSN_v6_4_13.md",
+      "git_blob": "87e10dc071d4c92acd0e2d02037acb8dc98756d9",
+      "line": 125,
+      "text": "Current state: First-block split at $Q_0=4$ is `[ALG]`. Branch-selection mechanism `[OPEN]`."
+    },
+    {
+      "path": "upload/corpus-originals-20261123/RTG_DYADIC_OSCILLATOR_DSN_v6_4_18.md",
+      "git_blob": "6addf90c4ab793a915020ea5b89fd092005d2f48",
+      "line": 147,
+      "text": "Current state: First-block split at $Q_0=4$ is `[ALG]`. Branch-selection mechanism `[OPEN]`."
+    }
+  ]
+}
