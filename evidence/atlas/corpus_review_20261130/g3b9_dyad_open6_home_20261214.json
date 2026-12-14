@@ -1,0 +1,2478 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11c.07",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN10",
+  "claim": "00313",
+  "parent": "b309a2605e91bd70126d9b012196a2796e11ae4a",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p0_candidate_home_20261212.json",
+      "git_blob": "bcc7c784fc5f8fe4a643109f38fda7a47c709bca"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q3_deg2_cancel_home_20261212.json",
+      "git_blob": "7a0acdc186ebf0207fbd7a46749d529abe378dee"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q403_phaselaw_home_20261212.json",
+      "git_blob": "7e71ee1c6d802993f690cec140f11160951671ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_protection_matrix_home_20261212.json",
+      "git_blob": "6b53762248d4c3022117385bf5c4d19a63f5e1dc"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_export_contract_home_20261212.json",
+      "git_blob": "030a4c43e09f81923b7ae17e7419a2fa8b3557ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_home_20261212.json",
+      "git_blob": "e2fdbaa7125c1d0b8b126d2bb176479c166edb84"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_obs_home_20261212.json",
+      "git_blob": "f22398825118570a0870d3ea385bf86735adcc8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_radial_home_20261213.json",
+      "git_blob": "67a205dba0418977428135b31eb7030ffd364ae1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_prim_ctr_home_20261213.json",
+      "git_blob": "c58d5955e5fa0cffd1b17d856750e96144b6ffeb"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_inv_home_20261213.json",
+      "git_blob": "c0bf244bed791e7b4195bb3f2d7934015ae55a3a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_rem_home_20261213.json",
+      "git_blob": "1b51cf9189f691dfdf3c5a0add280d9213af98a1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_c7_sharp_home_20261213.json",
+      "git_blob": "0e14d557804a8fabb6b81a7d7a5c9868f7574180"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_deg10_home_20261213.json",
+      "git_blob": "1a11859e58869e55618272e08bc2b9338c650084"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_leading_home_20261214.json",
+      "git_blob": "b36c3e6d882afffe090bdf7f7081ab5159b59fb3"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_spiral_rem_home_20261214.json",
+      "git_blob": "5d0ba9e610dbc5d86a4164f83d794b35553c0d13"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_home_20261214.json",
+      "git_blob": "c008d3946837514ebdbccac9566fe9a61a0b53f6"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_bounds_home_20261214.json",
+      "git_blob": "9d7d86e78df8e4aafc363a2a4e5bbece6d0597f8"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_asymptotic_phase_home_20261214.json",
+      "git_blob": "cbffa0c5d879c5b7b002d65adeda65e3a2b6fa8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_primitive_phase_remainder_home_20261214.json",
+      "git_blob": "836dd9451f635e23881a19f89c333e3fc9c74805"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_sharp_rows_home_20261214.json",
+      "git_blob": "155cfe0736ad896eec89d67b7341501eeb937f9b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_remainder_home_20261214.json",
+      "git_blob": "dbbdcad321b22f5703db460a5de27a623a088c9f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_bridge_home_20261214.json",
+      "git_blob": "40d054bff24eead0df3ac3b1f92e1ed42f9f4909"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_local_involution_germ_home_20261214.json",
+      "git_blob": "3f316398174b32d34ae4713aee87738a7660db4c"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_analytic_clock_bridge_home_20261214.json",
+      "git_blob": "056bb47e40fbc85aee9d6c688bc14de65e23542d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_cent_kernel_home_20261214.json",
+      "git_blob": "a63704c38556f6acfb4bd610ffc82f2e7ecc1433"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_centralizer_home_20261214.json",
+      "git_blob": "335def13469a4996f808dacf0a2ceeb55bb4520f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_involution_unique_home_20261214.json",
+      "git_blob": "217c844a372fe297906abc511d78f1394bfb9ca4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_z6_generator_home_20261214.json",
+      "git_blob": "86fe9df7b2211f19d9815650e06636bd33e7a41a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_flat_centralizer_home_20261214.json",
+      "git_blob": "15a2f8536bad4e08cbf24f440639102721eeab1c"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_corollaries_home_20261214.json",
+      "git_blob": "d1989a8e9c2f95b3ed72b35d376e05dd0c5bca5a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_embedding_home_20261214.json",
+      "git_blob": "9c35515c4941e8042e02c7ec7b5e2d4cbb672c58"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_chart_home_20261214.json",
+      "git_blob": "2fbe0f21e798e814d89b94267179ede0cd32f7e5"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open2a_home_20261214.json",
+      "git_blob": "5bda575629e6fec1f9e2f4d88b9ba8c1dff43635"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open2b_home_20261214.json",
+      "git_blob": "3273d1ef97e2931963920679411c498b42eec924"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_lifecycle_home_20261214.json",
+      "git_blob": "18830cfcfa416822d310f29fd7a5df5212f780e8"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open4_home_20261214.json",
+      "git_blob": "e163ddc8c0dfbcbb2b7301f9d41451056e925dcd"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open4b_home_20261214.json",
+      "git_blob": "dfaa00fbe6159f76a885a2907781803c9a08463f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open5_home_20261214.json",
+      "git_blob": "2673a5f6f966fe7db3e5f551cbea3b0c8a1100eb"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 476,
+    "cumulative_B9_dispositions": 477,
+    "remaining_prior_identity_rows": 248,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 0,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 72,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 0,
+    "DYAD_remaining_lifecycle_rows": 8,
+    "DYAD_remaining_export_rows": 0,
+    "DYAD_remaining_artifact_rows": 75,
+    "proposed_shared_subrecords": 1,
+    "selected_ACTIVE": 1
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-OPEN-INTERMEDIATE",
+      "home": 556,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "action": "RETAIN_PHASE_RICH_INTERMEDIATE_REGIME_OPEN",
+      "scope": "Intermediate Q₀≈2. First six steps only in the accompanying SESSION calculation.",
+      "repair": "Retain L556 OPEN 6 ACTIVE with OBS only. State the initial phase and time horizon for any additional claim. The first-block sheet partition is a SESSION diagnostic, distinct from long-time transport, branch selection, and the critical locus of T.",
+      "findings": [],
+      "evidence": "DYAD L176–179, lifted map, Jacobian and ISP reconstruction. Separate interval analysis.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 176,
+        "decl_text": "**OPEN 6 — Intermediate regime near $Q_0\\approx2$** [RID: DYAD-OPEN-INTERMEDIATE]",
+        "statement_ranges": [
+          [
+            57,
+            59
+          ],
+          [
+            126,
+            126
+          ],
+          [
+            155,
+            158
+          ],
+          [
+            176,
+            179
+          ],
+          [
+            241,
+            244
+          ],
+          [
+            318,
+            322
+          ],
+          [
+            327,
+            327
+          ],
+          [
+            438,
+            440
+          ],
+          [
+            446,
+            447
+          ],
+          [
+            451,
+            453
+          ],
+          [
+            502,
+            506
+          ],
+          [
+            774,
+            774
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              57,
+              59
+            ],
+            "text": "| Lifted chart $(\\rho,\\eta)\\in\\mathbb R^2$ | $\\{(0,m\\pi):m\\in\\mathbb Z\\}$ | lifts of $P_1$ ($m$ even) and $P_2$ ($m$ odd) |\n| Wrapped cylinder ($\\eta$ mod $2\\pi$), zero winding | $P_1=(0,0)$, $P_2=(0,\\pi)$ | the fixed points used in §6 |\n| Wrapped cylinder, winding $k\\ge1$ | $(\\log(1+2\\pi k),0)$ and $(\\log(1+2\\pi k),\\pi)$ | on the lift $T$ adds $2\\pi k$ to $\\eta$, so these are not fixed in the lifted chart |"
+          },
+          {
+            "range": [
+              126,
+              126
+            ],
+            "text": "4. **Large-amplitude and transport items** — OPEN 2A, 4, 4b, 5 (with its alias OPEN 2B), 6, 12, 16."
+          },
+          {
+            "range": [
+              155,
+              158
+            ],
+            "text": "**OPEN 4 — Morphology boundary / branch selection** [RID: DYAD-OPEN-MORPHOLOGY]\n\nStatus: ACTIVE  \nCurrent state: First-block split at $Q_0=4$ is `[ALG]`. Branch-selection mechanism `[OPEN]`."
+          },
+          {
+            "range": [
+              176,
+              179
+            ],
+            "text": "**OPEN 6 — Intermediate regime near $Q_0\\approx2$** [RID: DYAD-OPEN-INTERMEDIATE]\n\nStatus: ACTIVE  \nCurrent state: `[OBS]` — phase-rich region; not yet systematically characterized."
+          },
+          {
+            "range": [
+              241,
+              244
+            ],
+            "text": "**OPEN 12 — $P_2$ saddle manifold and large-amplitude dynamics** [RID: DYAD-OPEN-P2-SADDLE]\n\nStatus: PARTIAL (v6.4.11, by consumer theorems)  \nCurrent state: `[THM]` `[import: RECOG v0.3.20 §2 R8, §6.11 | RECOG-THM-P2-HET]` $W^u_-(P_2)\\setminus\\{P_2\\}\\subset\\mathcal B(P_1)$, with entry into the DYAD-THM-PRIM-CTR tube. `[THM]` `[import: RECOG-THM-P2-C0-FIRST]` the first outward encounter of $W^u_+(P_2)$ with $C_0$ is unique and transverse, $2.03334<\\rho_*<2.03342$. Owner: RECOG; Dyadic has not rerun these certificates. Remaining `[OPEN]`: global geometry of $W^s(P_2)$, later re-intersections with $C_0$, large-amplitude dynamics."
+          },
+          {
+            "range": [
+              318,
+              322
+            ],
+            "text": "**[SG-1]** $Q_{\\rm true}$ is the sole primary radial observable. $Q_{\\rm euclid}$ is comparison-only and must never appear in certification claims.  \nViolation: Using $Q_{\\rm euclid}$ as a primary observable.\n\n**[SG-2]** All canonical asymptotic dyad claims use six-step sampled data: $n=6,12,\\ldots$, block index $m=n/6$.  \nViolation: Mixing step-level and block-level claims without explicit conversion."
+          },
+          {
+            "range": [
+              327,
+              327
+            ],
+            "text": "**[SG-4]** The exact six-step finite iterate of the primitive map is the canonical nonlinear object. Continuous Birkhoff vector fields are permitted as structural surrogates or cross-checks, not as primary extraction vehicles for new certification claims.  "
+          },
+          {
+            "range": [
+              438,
+              440
+            ],
+            "text": "`[DEF]` [RID: DYAD-DEF-PRIMITIVE-MAP] **Dyad map** (custody note §1):\n$$\\rho' = \\rho - \\sin\\eta, \\qquad \\eta' = \\eta + (e^\\rho - 1) - \\sin\\eta.$$\n$\\eta$ treated as a lifted angle; $\\eta_{\\rm wrap} = \\text{wrap}_{(-\\pi,\\pi]}(\\eta)$."
+          },
+          {
+            "range": [
+              446,
+              447
+            ],
+            "text": "`[ALG]` **Jacobian:**\n$$J(\\rho,\\eta)=\\begin{pmatrix}1&-\\cos\\eta\\\\e^\\rho&1-\\cos\\eta\\end{pmatrix},\\qquad\\det J=1+(e^\\rho-1)\\cos\\eta.$$"
+          },
+          {
+            "range": [
+              451,
+              453
+            ],
+            "text": "`[DEF]` `[v6.4.20 entry; RID registered at adoption, 21 Oct 2026]` [RID: DYAD-DEF-CRITICAL-CURVE] **Critical curve (rank-one locus).** $C_0:=\\{\\det DT=0\\}=\\{1+(e^\\rho-1)\\cos\\eta=0\\}$. Because $|\\cos\\eta|\\le1$, this is the set described in the next entry ($\\rho\\ge\\ln2$). On $C_0$ the kernel of $DT$ is spanned by $k=(\\cos\\eta,1)$, since $DT\\,k=(0,\\det DT)$ identically; RECOG-ALG-P2-C0-WHITNEY-FOLD uses this direction. Owner check M2.\n\n`[ALG]` **Critical curve:** $C_0=\\{\\rho\\ge\\ln2,\\;\\cos\\eta=-1/(e^\\rho-1)\\}$. Map not globally invertible beyond $C_0$. $Q_{\\min}(C_0)\\approx2.9159$."
+          },
+          {
+            "range": [
+              502,
+              506
+            ],
+            "text": "`[ALG]` [RID: DYAD-ALG-ISP-MAPS] `[v6.4.20; RID registered at adoption, 21 Oct 2026; covers the forward map and the reconstruction below; owner check M4]` **Forward map:**\n$$Q=\\rho^2-\\rho\\eta_{\\rm wrap}+\\eta_{\\rm wrap}^2,\\quad \\Theta=\\text{atan2}(\\sqrt3\\eta_{\\rm wrap},2\\rho-\\eta_{\\rm wrap})\\in(-\\pi,\\pi].$$\n\n`[ALG]` **Reconstruction:**\n$$\\eta_{\\rm wrap}=\\tfrac{2}{\\sqrt3}\\sqrt{Q}\\sin\\Theta,\\quad\\rho=\\tfrac{2}{\\sqrt3}\\sqrt{Q}\\cos(\\Theta-\\tfrac{\\pi}{6}).$$"
+          },
+          {
+            "range": [
+              774,
+              774
+            ],
+            "text": "`[DEF]` **Objects.** $T(\\rho,\\eta)=(\\rho-\\sin\\eta,\\ \\eta+e^\\rho-1-\\sin\\eta)$, $F=T^6$; $\\mathcal L(\\rho,\\eta)=\\rho-\\tfrac\\eta2+i\\tfrac{\\sqrt3}{2}\\eta$ (the §1 Birkhoff frame, lifted local phase, no wrapping seam); $f=\\mathcal L T\\mathcal L^{-1}$, $F_W=f^{\\circ6}$, $Q_{\\rm prim}=|W|^2$. $\\lambda=\\tfrac{1+i\\sqrt3}{2}$ (branch fixed). Chart: $W=h(z,\\bar z)$ with $h=\\mathrm{id}+h_2+\\cdots+h_6$ the exact additive polynomial (23 nonzero coefficients incl. linear, all in $\\mathbb{Q}(i\\sqrt3)$) determined by the one-step homological equation with the **resonant monomial coefficients of each $h_n$ set to zero** (resonance $a-b-1\\equiv0\\bmod6$); complete table: `DYAD_RETURN_ENCLOSURE_P2B_v2_evidence.zip` → `DYAD_RETURN_ENCLOSURE_P2B_v2/outputs/certificate.json`, keys `jets.h_degree6`, `jets.J_through6` (hash in the installation manifest). $q=|z|^2$. Notation used below: $P:=\\mathcal J_{\\le6}F_W$; $D_{\\rm poly}:=P\\circ h-h\\circ J$; $M(s)$ the coefficient-modulus majorant of $h-\\mathrm{id}$ (DYAD-THM-NF-INV), $H(s):=s+M(s)$; $\\Psi(s):=s+(e^{as}-1-as)+(\\sinh as-as)$ with $a=\\tfrac76$, $S_0(s):=s$, $S_{j+1}(s):=\\Psi(S_j(s))$; primitive iterates $Q_m:=Q_{\\rm prim}(F^mx)$, normalized iterates $q_m:=|\\widehat F^m z|^2$ — these two sequences are **not** identified by the coordinate-comparison inequalities. Decimal values quoted in parentheses are approximations of exact rational certificate quantities. $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact maps on their proved domains; $n$, $J$ are their **finite jets**."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 556,
+        "id": "DYAD-OPEN-INTERMEDIATE",
+        "old_text": "**dyad dynamics** DYAD-OPEN-TRANSPORT-HIGH-Q (OPEN 2A) transport for Q₀≳0.6 · DYAD-OPEN-BREAKOUT-PHASE (OPEN 2B) ≡ alias of DYAD-OPEN-PHASE-MATCH (OPEN 5) · DYAD-OPEN-MORPHOLOGY (OPEN 4) branch selection (first-block split at Q₀=4 ALG) · DYAD-OPEN-LOW-Q-TRANSITION (OPEN 4b) window-dependent Q₀*(w) (C_est/spiral alignment; historical label 'OPEN 13' ≠ current OPEN 13) · DYAD-OPEN-PHASE-MATCH (OPEN 5) full Π(Q₀,window,history) (Π₀, a₁, a₂ closed) · DYAD-OPEN-INTERMEDIATE (OPEN 6) phase-rich region Q₀≈2 (OBS) · DYAD-OPEN-P2-SADDLE (OPEN 12) PARTIAL: W^s(P₂) global geometry, later C₀ re-intersections, large-amplitude dynamics (≡ NUMGEN N-4 territory) · DYAD-OPEN-WEDGE-IA (OPEN 14), DYAD-OPEN-MICROREGIME-IA (OPEN 15) optional IA programs · DYAD-OPEN-PROJECTION (OPEN 16) full projection operator Π(Q₀,U,𝒪).",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Retain L556 OPEN 6 ACTIVE with OBS only. State the initial phase and time horizon for any additional claim. The first-block sheet partition is a SESSION diagnostic, distinct from long-time transport, branch selection, and the critical locus of T."
+      },
+      "prior_candidates": [
+        [
+          556,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null,
+      "lifecycle_status": "ACTIVE",
+      "shared_line_context": [
+        {
+          "id": "DYAD-OPEN-TRANSPORT-HIGH-Q",
+          "source_line": 131,
+          "status_line": 133,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-BREAKOUT-PHASE",
+          "source_line": 138,
+          "status_line": 140,
+          "owner_status_text": "Status: ALIAS of OPEN 5 `[v6.4.20]`. The identifier `DYAD-OPEN-BREAKOUT-PHASE` is kept (no rename) and resolves to OPEN 5 (`DYAD-OPEN-PHASE-MATCH`); it is not counted as a separate open item.  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-PHASE-MATCH",
+          "source_line": 169,
+          "status_line": 171,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-MORPHOLOGY",
+          "source_line": 155,
+          "status_line": 157,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-LOW-Q-TRANSITION",
+          "source_line": 162,
+          "status_line": 164,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-INTERMEDIATE",
+          "source_line": 176,
+          "status_line": 178,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": true
+        },
+        {
+          "id": "DYAD-OPEN-P2-SADDLE",
+          "source_line": 241,
+          "status_line": 243,
+          "owner_status_text": "Status: PARTIAL (v6.4.11, by consumer theorems)  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-WEDGE-IA",
+          "source_line": 291,
+          "status_line": 293,
+          "owner_status_text": "Status: ACTIVE | Optional — no longer blocking OPEN 11.",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-MICROREGIME-IA",
+          "source_line": 297,
+          "status_line": 299,
+          "owner_status_text": "Status: ACTIVE | Optional — no longer needed for scoped OPEN 11 theorem.",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-PROJECTION",
+          "source_line": 279,
+          "status_line": 281,
+          "owner_status_text": "Status: PARTIAL  ",
+          "selected": false
+        }
+      ]
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "derivation": "### Owner boundary\n\nDYAD L176–179 describes a phase-rich intermediate regime as an observation. No unique classification observable is prescribed there. This analysis uses the integer sheet of the lifted angle at each of six primitive steps. It makes no assertion about asymptotic basins, physical phases or the OPEN 4 morphology classifier.\n\n### [ALG via IA] SESSION — one change of the first-block partition\n\nUse q=Q₀ in [1.999,2.001] and t=Θ₀ in radians. Here q is the primitive initial quadratic amplitude, not the normalized chart variable. Initialize η₀=2√(q/3) sin t and ρ₀=√q cos t+η₀/2. Then |η₀|<π. Iterate the lifted T without wrapping. Record k_n by η_n−2πk_n in (−π,π] and form the ordered tuple (k₁,…,k₆). A boundary is a phase where some η_n is an odd multiple of π. A phase arc is a maximal open interval of constant tuple on the circle. Distinct arcs may have the same tuple.\n\nThere is a unique transition value q* in this band, enclosed by\n\n    2.000256998531401 < q* < 2.000256998531402.\n\n| Range | Transverse crossings at steps 1 through 6 | Constant phase arcs | Distinct tuples | Final k₆ |\n|---|---|---:|---:|---|\n| q < q* | 2, 2, 4, 6, 8, 18 | 40 | 27 | 0 through 7 |\n| q ≥ q* | 2, 2, 4, 6, 8, 16 | 38 | 26 | 0 through 6 |\n\nAt equality there is also one noncrossing touch at η₆=13π. The specified wrap convention assigns that point to k₆=6 like both neighbors. It adds no new tuple. At a transverse crossing only one entry changes, and the boundary takes the value on one of its two sides.\n\nAt q=2 the open arc with k₆=7 lies between boundaries at about 0.606623698 and 0.619245267 radians. Its fraction of a uniform angular circle is 0.00200878518, approximately 0.201%. This is angular measure only.\n\n### Verification over the entire band\n\nThe code propagates the six exact recurrences in real ball arithmetic, including ∂t, ∂q and ∂tt. In particular the extra terms in the second angular derivative of the second component are exp(ρ)(∂tρ)² + sin(η)(∂tη)². An adaptive closed rectangle cover checks −π<η_n<15π throughout, so only the seven odd levels π through 13π can occur. A failed interval check forces bisection of both children, with the axis alone chosen in floating point. The depth limit is fatal. The binary coverage sum is checked exactly.\n\nOutside the strip 0.595≤t≤0.630 the cover excludes η₆=13π. Each accepted box admits at most one candidate pair (step, level), with ∂tη_n excluding zero at every candidate. Thus no other tangencies or simultaneous crossings are possible. On the compact phase circle the implicit function theorem continues the simple roots locally in q. Compactness excludes extra roots appearing away from these neighborhoods. Their cyclic order and direction cannot change without a collision or tangency. The artificial cut at ±π does not affect the circle count.\n\nInside the strip all earlier steps avoid seams, and 11π<η₆<15π. Write f(q,t)=η₆−13π. The cover proves f_q<−40 and f_tt<−700. The end slopes have opposite signs (positive on the left) uniformly in q, checked on 256 q intervals. Both end values are negative at q=1.999 and decrease thereafter. Thus the interior maximum is unique and strictly decreasing in q. At the lower q* bracket endpoint, f(q,t₀)>0 with t₀=0.61331198679858. At the upper endpoint, strong concavity gives\n\n    max_t f(q,t) ≤ f(q,t₀)+f_t(q,t₀)²/1400 < 0.\n\nThis proves the bracket and the change from two crossings to none. The maximizing angle t* at q* lies within 10^(−10) radians of t₀ by opposite derivative signs at those bounds.\n\nThe fixed-q root isolator separately checks q=1.999, 2 and 2.001. It excludes a level or proves strict monotonicity and tests endpoint signs. Every retained root has a disjoint interval narrower than 10^(−11) radians. Starting at −π, the program updates one sheet index at each oriented crossing and checks cyclic closure. The two runs agree on all 118 ordered root labels and directions, with overlapping isolating intervals. These samples anchor the counts. The rectangle argument extends them throughout the band.\n\n### Why the seventh sheet disappears\n\nThe two local solutions of f=0 have angular separation\n\n    width(q) = C √(q*−q) + O(q*−q),\n    C = 2√(2 f_q/f_tt) at (q*,t*),     0.78673 < C < 0.78674.\n\nIndeed f_q≠0 allows q to be written as a smooth function of t. Its first derivative vanishes and its second derivative is −f_tt/f_q<0. Inverting on the two sides yields the displayed law. At the same point the product of the six primitive Jacobian determinants is in (37.964,37.965). Thus the return is locally invertible. The tangency belongs to the measured angle and the chosen wrap seam. It is not a singularity of T⁶ or evidence of an attractor bifurcation.",
+  "arithmetic_crosscheck": {
+    "engine": "python-flint 0.9.0 Arb",
+    "script": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open6_session_check_20261214.py",
+    "git_blob": "0db9ed06291b9438fd30a68c64d7ea80a5db7b33",
+    "inputs": [
+      {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+      }
+    ],
+    "result": [
+      {
+        "bits": 112,
+        "cover": {
+          "leaves": 39147,
+          "max_depth": 27
+        },
+        "fold": {
+          "det": "[37.9646 +/- 4.14e-5]",
+          "low_test": "[3.12416228094599e-14 +/- 5.38e-29]",
+          "high_upper": "[-6.79213380155026e-14 +/- 2.91e-29]",
+          "dQ": "[-99.16296 +/- 8.18e-6]",
+          "dtt": "[-1281.6900 +/- 5.48e-5]",
+          "width": "[0.7867346 +/- 6.82e-8]"
+        },
+        "1999": {
+          "counts": [
+            2,
+            2,
+            4,
+            6,
+            8,
+            18
+          ],
+          "arcs": 40,
+          "distinct_words": 27,
+          "first_word": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "labels6": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "edges": [
+            {
+              "left": "[-1.73674806145361692617427502600922 +/- 3.60e-33]",
+              "right": "[-1.73674806144790240242713768350511 +/- 6.78e-33]",
+              "step": 6,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.72742457096710026460667696483467 +/- 8.54e-33]",
+              "right": "[-1.72742457096138574085953962233056 +/- 5.22e-33]",
+              "step": 5,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.67165631899555714042345422602108 +/- 6.44e-33]",
+              "right": "[-1.67165631898984261667631688351698 +/- 5.16e-33]",
+              "step": 4,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.29248647963265280521048759156520 +/- 4.65e-33]",
+              "right": "[-1.29248647962693828146335024906109 +/- 7.82e-33]",
+              "step": 6,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[-1.26623888324633650749177787352336 +/- 4.87e-33]",
+              "right": "[-1.26623888324062198374464053101925 +/- 6.30e-33]",
+              "step": 3,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-0.85892425284848645570531244188362 +/- 6.94e-33]",
+              "right": "[-0.85892425284277193195817509937952 +/- 4.25e-33]",
+              "step": 5,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[-0.70928006354448712358913232570342 +/- 4.97e-33]",
+              "right": "[-0.70928006353877259984199498319931 +/- 1.74e-33]",
+              "step": 2,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-0.60005665708262409496798048912275 +/- 3.97e-33]",
+              "right": "[-0.60005665707690957122084314661865 +/- 6.31e-33]",
+              "step": 6,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[-0.47872001131286534825562472601463 +/- 3.13e-33]",
+              "right": "[-0.478720011307150824508487383510521 +/- 7.99e-34]",
+              "step": 4,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[0.0089142009179632815508652544452776 +/- 4.83e-35]",
+              "right": "[0.0089142009236778052980025969493844 +/- 3.59e-35]",
+              "step": 1,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[0.0104563499775187959323106022286814 +/- 4.64e-35]",
+              "right": "[0.0104563499832333196794479447327882 +/- 5.60e-35]",
+              "step": 5,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[0.0147682522312695197807164628472328 +/- 2.02e-35]",
+              "right": "[0.0147682522369840435278538053513396 +/- 2.90e-35]",
+              "step": 3,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[0.096762000817156161185120130024379 +/- 5.39e-34]",
+              "right": "[0.096762000822870684932257472528485 +/- 6.29e-34]",
+              "step": 6,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[0.115732655192485884508497317858589 +/- 2.94e-34]",
+              "right": "[0.115732655198200408255634660362696 +/- 4.77e-34]",
+              "step": 5,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[0.147145527356128381063173185242279 +/- 5.62e-34]",
+              "right": "[0.147145527361842904810310527746386 +/- 7.45e-34]",
+              "step": 6,
+              "odd": 9,
+              "direction": 1
+            },
+            {
+              "left": "[0.46057199675807186328992314488167 +/- 4.55e-33]",
+              "right": "[0.460571996763786387037060487385773 +/- 8.16e-34]",
+              "step": 6,
+              "odd": 11,
+              "direction": 1
+            },
+            {
+              "left": "[0.48402829578993505771368054970489 +/- 4.99e-33]",
+              "right": "[0.48402829579564958146081789220900 +/- 1.82e-33]",
+              "step": 4,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[0.59746172111312513682719656008745 +/- 6.25e-33]",
+              "right": "[0.59746172111883966057433390259156 +/- 3.07e-33]",
+              "step": 6,
+              "odd": 13,
+              "direction": 1
+            },
+            {
+              "left": "[0.62545637622573562811938645088724 +/- 4.16e-33]",
+              "right": "[0.62545637623145015186652379339135 +/- 2.94e-33]",
+              "step": 6,
+              "odd": 13,
+              "direction": -1
+            },
+            {
+              "left": "[0.70908766057584547798929248126771 +/- 6.09e-33]",
+              "right": "[0.70908766058156000173642982377182 +/- 2.91e-33]",
+              "step": 4,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[0.72930105000179256665366720810772 +/- 6.00e-33]",
+              "right": "[0.72930105000750709040080455061183 +/- 2.83e-33]",
+              "step": 6,
+              "odd": 11,
+              "direction": -1
+            },
+            {
+              "left": "[0.79011458767259350925587113193172 +/- 2.04e-33]",
+              "right": "[0.79011458767830803300300847443583 +/- 4.37e-33]",
+              "step": 6,
+              "odd": 9,
+              "direction": -1
+            },
+            {
+              "left": "[0.79560992388969042748067504935435 +/- 2.40e-33]",
+              "right": "[0.79560992389540495122781239185846 +/- 4.04e-33]",
+              "step": 5,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[0.80898167595683697716133287366439 +/- 5.10e-33]",
+              "right": "[0.80898167596255150090847021616850 +/- 1.95e-33]",
+              "step": 3,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[0.83611897435138452632411683818624 +/- 5.51e-33]",
+              "right": "[0.83611897435709905007125418069034 +/- 4.86e-33]",
+              "step": 6,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[0.92133047947260377877258773689080 +/- 2.10e-33]",
+              "right": "[0.92133047947831830251972507939491 +/- 4.92e-33]",
+              "step": 5,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[0.92420834014705233117492513453321 +/- 5.32e-33]",
+              "right": "[0.92420834015276685492206247703732 +/- 2.15e-33]",
+              "step": 6,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[1.00346524900686467905158976490291 +/- 4.81e-33]",
+              "right": "[1.00346524901257920279872710740702 +/- 8.14e-33]",
+              "step": 6,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[1.03625411989780586828208185230188 +/- 6.99e-33]",
+              "right": "[1.03625411990352039202921919480598 +/- 7.22e-33]",
+              "step": 6,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[1.09700048399341491859680704629760 +/- 6.49e-33]",
+              "right": "[1.09700048399912944234394438880171 +/- 4.31e-33]",
+              "step": 6,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[1.10160908584018033000655923745700 +/- 7.92e-33]",
+              "right": "[1.10160908584589485375369657996110 +/- 6.81e-33]",
+              "step": 4,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.12920085061650543687376192788707 +/- 6.17e-33]",
+              "right": "[1.12920085062221996062089927039118 +/- 2.99e-33]",
+              "step": 6,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[1.18480310825086098870653121603964 +/- 5.50e-33]",
+              "right": "[1.18480310825657551245366855854374 +/- 8.23e-33]",
+              "step": 1,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.18648687084918881635785525802784 +/- 7.85e-33]",
+              "right": "[1.18648687085490334010499260053195 +/- 4.30e-33]",
+              "step": 5,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.21715751937623763303435956544549 +/- 8.84e-33]",
+              "right": "[1.21715751938195215678149690794959 +/- 6.42e-33]",
+              "step": 6,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.22927593844274823135555606444800 +/- 7.08e-33]",
+              "right": "[1.22927593844846275510269340695210 +/- 5.12e-33]",
+              "step": 2,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23489495394872682565860545998298 +/- 8.16e-33]",
+              "right": "[1.23489495395444134940574280248709 +/- 4.98e-33]",
+              "step": 3,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23566990836011722549515863968271 +/- 5.42e-33]",
+              "right": "[1.23566990836583174924229598218682 +/- 8.75e-33]",
+              "step": 4,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23578054345994178348418522848404 +/- 5.03e-33]",
+              "right": "[1.23578054346565630723132257098815 +/- 8.36e-33]",
+              "step": 5,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23579655033812108118148802945535 +/- 7.72e-33]",
+              "right": "[1.23579655034383560492862537195946 +/- 4.55e-33]",
+              "step": 6,
+              "odd": 1,
+              "direction": -1
+            }
+          ],
+          "fraction7": "[0.00445548774 +/- 3.60e-12]"
+        },
+        "2000": {
+          "counts": [
+            2,
+            2,
+            4,
+            6,
+            8,
+            18
+          ],
+          "arcs": 40,
+          "distinct_words": 27,
+          "first_word": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "labels6": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "edges": [
+            {
+              "left": "[-1.73743909440362732097970682487801 +/- 8.89e-33]",
+              "right": "[-1.73743909439791279723256948237391 +/- 6.67e-33]",
+              "step": 6,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.72809856228725837256764937409956 +/- 7.07e-33]",
+              "right": "[-1.72809856228154384882051203159546 +/- 7.63e-33]",
+              "step": 5,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.67224419415720301277409249721836 +/- 8.03e-33]",
+              "right": "[-1.67224419415148848902695515471426 +/- 5.33e-33]",
+              "step": 4,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.29331090935060259817944499209057 +/- 7.79e-33]",
+              "right": "[-1.29331090934488807443230764958647 +/- 8.36e-33]",
+              "step": 6,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[-1.26646767127913354995495980887708 +/- 6.54e-33]",
+              "right": "[-1.26646767127341902620782246637297 +/- 3.85e-33]",
+              "step": 3,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-0.85950776095965571820453438966508 +/- 6.54e-33]",
+              "right": "[-0.85950776095394119445739704716097 +/- 3.21e-33]",
+              "step": 5,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[-0.70953559369120055099559716699166 +/- 4.92e-33]",
+              "right": "[-0.70953559368548602724845982448756 +/- 4.35e-33]",
+              "step": 2,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-0.60071858533459270710293119666700 +/- 4.03e-33]",
+              "right": "[-0.60071858532887818335579385416289 +/- 2.95e-33]",
+              "step": 6,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[-0.47945358024038422741006304870462 +/- 4.73e-33]",
+              "right": "[-0.47945358023466970366292570620052 +/- 4.22e-33]",
+              "step": 4,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[0.0084722730927526477293259694712288 +/- 6.26e-35]",
+              "right": "[0.0084722730984671714764633119753356 +/- 5.02e-35]",
+              "step": 1,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[0.0099351894348045882806251860270750 +/- 3.73e-35]",
+              "right": "[0.0099351894405191120277625285311818 +/- 4.69e-35]",
+              "step": 5,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[0.0140273201627605491490109685769415 +/- 3.72e-35]",
+              "right": "[0.0140273201684750728961483110810483 +/- 4.69e-35]",
+              "step": 3,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[0.096166140025733897939358372390246 +/- 6.54e-34]",
+              "right": "[0.096166140031448421686495714894353 +/- 4.56e-34]",
+              "step": 6,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[0.115186821199166279378652824883924 +/- 5.79e-34]",
+              "right": "[0.115186821204880803125790167388031 +/- 3.58e-34]",
+              "step": 5,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[0.146854866928954905716758619796378 +/- 5.78e-34]",
+              "right": "[0.146854866934669429463895962300485 +/- 7.61e-34]",
+              "step": 6,
+              "odd": 9,
+              "direction": 1
+            },
+            {
+              "left": "[0.46427489047274386018042749913184 +/- 1.64e-33]",
+              "right": "[0.46427489047845838392756484163595 +/- 3.14e-33]",
+              "step": 6,
+              "odd": 11,
+              "direction": 1
+            },
+            {
+              "left": "[0.490189055027428863639479643715115 +/- 7.40e-34]",
+              "right": "[0.490189055033143387386616986219222 +/- 7.07e-34]",
+              "step": 4,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[0.60662369788337578650330242063513 +/- 3.58e-33]",
+              "right": "[0.60662369788909031025043976313924 +/- 3.20e-33]",
+              "step": 6,
+              "odd": 13,
+              "direction": 1
+            },
+            {
+              "left": "[0.61924526739955078327774140524151 +/- 1.82e-33]",
+              "right": "[0.61924526740526530702487874774562 +/- 5.15e-33]",
+              "step": 6,
+              "odd": 13,
+              "direction": -1
+            },
+            {
+              "left": "[0.70723376784520046729007512139617 +/- 4.46e-33]",
+              "right": "[0.70723376785091499103721246390027 +/- 6.30e-33]",
+              "step": 4,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[0.72965436145577564108191730071625 +/- 4.61e-33]",
+              "right": "[0.72965436146149016482905464322035 +/- 6.71e-33]",
+              "step": 6,
+              "odd": 11,
+              "direction": -1
+            },
+            {
+              "left": "[0.79082098947420683387431514824891 +/- 6.94e-33]",
+              "right": "[0.79082098947992135762145249075302 +/- 3.77e-33]",
+              "step": 6,
+              "odd": 9,
+              "direction": -1
+            },
+            {
+              "left": "[0.79636671662457410155363803451967 +/- 1.59e-33]",
+              "right": "[0.79636671663028862530077537702378 +/- 3.91e-33]",
+              "step": 5,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[0.80984185661538551840414671188980 +/- 6.41e-33]",
+              "right": "[0.80984185662110004215128405439391 +/- 3.23e-33]",
+              "step": 3,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[0.83682029802147328980306737506350 +/- 6.67e-33]",
+              "right": "[0.83682029802718781355020471756761 +/- 3.50e-33]",
+              "step": 6,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[0.92200852048144767556552316149693 +/- 5.03e-33]",
+              "right": "[0.92200852048716219931266050400104 +/- 2.28e-33]",
+              "step": 5,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[0.92488447663656535327576281794126 +/- 4.71e-33]",
+              "right": "[0.92488447664227987702290016044537 +/- 2.32e-33]",
+              "step": 6,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[1.00407764056114528255766573000228 +/- 5.87e-33]",
+              "right": "[1.00407764056685980630480307250638 +/- 8.29e-33]",
+              "step": 6,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[1.03683632598331196427350095187215 +/- 8.75e-33]",
+              "right": "[1.03683632598902648802063829437625 +/- 8.35e-33]",
+              "step": 6,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[1.09752287065577335953097482865992 +/- 4.49e-33]",
+              "right": "[1.09752287066148788327811217116403 +/- 7.82e-33]",
+              "step": 6,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[1.10212985042354409851178254409924 +/- 5.29e-33]",
+              "right": "[1.10212985042925862225891988660335 +/- 5.11e-33]",
+              "step": 4,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.12969767108250060754557527189744 +/- 5.09e-33]",
+              "right": "[1.12969767108821513129271261440154 +/- 7.18e-33]",
+              "step": 6,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[1.18530161248413468215490136760285 +/- 7.01e-33]",
+              "right": "[1.18530161248984920590203871010696 +/- 3.83e-33]",
+              "step": 1,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.18694086357695106883650318854082 +/- 6.25e-33]",
+              "right": "[1.18694086358266559258364053104493 +/- 3.07e-33]",
+              "step": 5,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.21759000650534823736780291328761 +/- 7.03e-33]",
+              "right": "[1.21759000651106276111494025579171 +/- 6.58e-33]",
+              "step": 6,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.22970407630498012692899296165461 +/- 5.77e-33]",
+              "right": "[1.22970407631069465067613030415872 +/- 9.10e-33]",
+              "step": 2,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23531603936291023786494979139128 +/- 7.40e-33]",
+              "right": "[1.23531603936862476161208713389538 +/- 8.07e-33]",
+              "step": 3,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23609006186119700203796208636418 +/- 4.96e-33]",
+              "right": "[1.23609006186691152578509942886829 +/- 8.29e-33]",
+              "step": 4,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23620056548697370963814968318063 +/- 6.33e-33]",
+              "right": "[1.23620056549268823338528702568474 +/- 3.64e-33]",
+              "step": 5,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23621655342150678557516208303794 +/- 6.98e-33]",
+              "right": "[1.23621655342722130932229942554205 +/- 5.52e-33]",
+              "step": 6,
+              "odd": 1,
+              "direction": -1
+            }
+          ],
+          "fraction7": "[0.00200878518 +/- 6.02e-12]"
+        },
+        "2001": {
+          "counts": [
+            2,
+            2,
+            4,
+            6,
+            8,
+            16
+          ],
+          "arcs": 38,
+          "distinct_words": 26,
+          "first_word": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "labels6": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "edges": [
+            {
+              "left": "[-1.73812891716608568952156715903582 +/- 8.14e-33]",
+              "right": "[-1.73812891716037116577442981653172 +/- 7.30e-33]",
+              "step": 6,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.72877131684732903007640767455691 +/- 4.61e-33]",
+              "right": "[-1.72877131684161450632927033205280 +/- 6.37e-33]",
+              "step": 5,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.67283039131181029946261520500244 +/- 5.80e-33]",
+              "right": "[-1.67283039130609577571547786249833 +/- 3.04e-33]",
+              "step": 4,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.29413245493127363969022854240757 +/- 5.93e-33]",
+              "right": "[-1.29413245492555911594309119990346 +/- 9.49e-33]",
+              "step": 6,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[-1.26669563162602558079259079190768 +/- 8.38e-33]",
+              "right": "[-1.26669563162031105704545344940358 +/- 6.54e-33]",
+              "step": 3,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-0.86009033604910373809557100692299 +/- 5.34e-33]",
+              "right": "[-0.86009033604338921434843366441888 +/- 2.01e-33]",
+              "step": 5,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[-0.70979064228642685463248387220907 +/- 5.37e-33]",
+              "right": "[-0.70979064228071233088534652970497 +/- 4.55e-33]",
+              "step": 2,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-0.60137872319198419862565131252983 +/- 3.07e-33]",
+              "right": "[-0.60137872318626967487851397002572 +/- 4.27e-33]",
+              "step": 6,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[-0.48018644138413535737467084024014 +/- 2.92e-33]",
+              "right": "[-0.48018644137842083362753349773604 +/- 5.93e-33]",
+              "step": 4,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[0.0080310187698818040206995335150353 +/- 3.41e-35]",
+              "right": "[0.0080310187755963277678368760191421 +/- 4.37e-35]",
+              "step": 1,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[0.0094151162059527959453727112322916 +/- 5.89e-35]",
+              "right": "[0.0094151162116673196925100537363984 +/- 4.65e-35]",
+              "step": 5,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[0.0132884671865684045080793734630095 +/- 6.04e-35]",
+              "right": "[0.0132884671922829282552167159671163 +/- 4.80e-35]",
+              "step": 3,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[0.095572115402223969875940664332903 +/- 3.15e-34]",
+              "right": "[0.095572115407938493623078006837010 +/- 4.21e-34]",
+              "step": 6,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[0.114644278314363125587103297090776 +/- 6.57e-34]",
+              "right": "[0.114644278320077649334240639594883 +/- 4.36e-34]",
+              "step": 5,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[0.146576534723872793369057946626105 +/- 4.07e-34]",
+              "right": "[0.146576534729587317116195289130212 +/- 5.90e-34]",
+              "step": 6,
+              "odd": 9,
+              "direction": 1
+            },
+            {
+              "left": "[0.46792017106759816302883591925164 +/- 5.31e-33]",
+              "right": "[0.46792017107331268677597326175574 +/- 3.42e-33]",
+              "step": 6,
+              "odd": 11,
+              "direction": 1
+            },
+            {
+              "left": "[0.49652324197459718571093873543908 +/- 3.95e-33]",
+              "right": "[0.49652324198031170945807607794318 +/- 5.10e-33]",
+              "step": 4,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[0.70520515549392480637049114786871 +/- 6.76e-33]",
+              "right": "[0.70520515549963933011762849037282 +/- 3.59e-33]",
+              "step": 4,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[0.73000044526584119240642833662053 +/- 5.82e-33]",
+              "right": "[0.73000044527155571615356567912464 +/- 2.65e-33]",
+              "step": 6,
+              "odd": 11,
+              "direction": -1
+            },
+            {
+              "left": "[0.79152520001883122369022659480171 +/- 1.32e-33]",
+              "right": "[0.79152520002454574743736393730582 +/- 4.65e-33]",
+              "step": 6,
+              "odd": 9,
+              "direction": -1
+            },
+            {
+              "left": "[0.79712145585677828931684685391883 +/- 3.82e-33]",
+              "right": "[0.79712145586249281306398419642293 +/- 6.95e-33]",
+              "step": 5,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[0.81069992557454473249051032252552 +/- 4.06e-33]",
+              "right": "[0.81069992558025925623764766502963 +/- 2.49e-33]",
+              "step": 3,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[0.83751999366946268383023723194964 +/- 3.43e-33]",
+              "right": "[0.83751999367517720757737457445375 +/- 3.57e-33]",
+              "step": 6,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[0.92268538080111112881784912759132 +/- 4.08e-33]",
+              "right": "[0.92268538080682565256498647009543 +/- 3.38e-33]",
+              "step": 5,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[0.92555944383165828362785199602650 +/- 6.07e-33]",
+              "right": "[0.92555944383737280737498933853061 +/- 2.89e-33]",
+              "step": 6,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[1.00468911111134808368538765071468 +/- 8.21e-33]",
+              "right": "[1.00468911111706260743252499321879 +/- 5.04e-33]",
+              "step": 6,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[1.03741770536581113314699200982567 +/- 8.51e-33]",
+              "right": "[1.03741770537152565689412935232978 +/- 5.34e-33]",
+              "step": 6,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[1.09804460075364039686731294417690 +/- 6.15e-33]",
+              "right": "[1.09804460075935492061445028668101 +/- 4.46e-33]",
+              "step": 6,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[1.10264996068250977229701444550601 +/- 7.18e-33]",
+              "right": "[1.10264996068822429604415178801012 +/- 4.69e-33]",
+              "step": 4,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.13019389790662535434883726178231 +/- 5.82e-33]",
+              "right": "[1.13019389791233987809597460428642 +/- 3.95e-33]",
+              "step": 6,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[1.18579943872916744398754480442439 +/- 8.67e-33]",
+              "right": "[1.18579943873488196773468214692849 +/- 5.63e-33]",
+              "step": 1,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.18739435949544779268886849701784 +/- 4.22e-33]",
+              "right": "[1.18739435950116231643600583952195 +/- 5.38e-33]",
+              "step": 5,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.21802204181563877428726117392651 +/- 4.43e-33]",
+              "right": "[1.21802204182135329803439851643062 +/- 7.76e-33]",
+              "step": 6,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.23013176653713786174011682716828 +/- 7.36e-33]",
+              "right": "[1.23013176654285238548725416967239 +/- 4.18e-33]",
+              "step": 2,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23573669522777262525153277410051 +/- 6.87e-33]",
+              "right": "[1.23573669523348714899867011660461 +/- 8.33e-33]",
+              "step": 3,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23650978811019430011021587099752 +/- 8.39e-33]",
+              "right": "[1.23650978811590882385735321350162 +/- 6.71e-33]",
+              "step": 4,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23662016058765101090839299856318 +/- 6.80e-33]",
+              "right": "[1.23662016059336553465553034106728 +/- 8.82e-33]",
+              "step": 5,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23663612962425405506221373733934 +/- 6.52e-33]",
+              "right": "[1.2366361296299685788093510798434 +/- 5.06e-32]",
+              "step": 6,
+              "odd": 1,
+              "direction": -1
+            }
+          ]
+        }
+      },
+      {
+        "bits": 192,
+        "cover": {
+          "leaves": 33666,
+          "max_depth": 24
+        },
+        "fold": {
+          "det": "[37.9646 +/- 4.14e-5]",
+          "low_test": "[3.12416228094598579360293151487516425654e-14 +/- 3.81e-53]",
+          "high_upper": "[-6.79213380155025843685527019198532038227e-14 +/- 1.27e-53]",
+          "dQ": "[-99.16296 +/- 8.18e-6]",
+          "dtt": "[-1281.6900 +/- 5.48e-5]",
+          "width": "[0.7867346 +/- 6.82e-8]"
+        },
+        "1999": {
+          "counts": [
+            2,
+            2,
+            4,
+            6,
+            8,
+            18
+          ],
+          "arcs": 40,
+          "distinct_words": 27,
+          "first_word": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "labels6": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "edges": [
+            {
+              "left": "[-1.73674806145262309595738157513894255028852489422579009028 +/- 7.99e-57]",
+              "right": "[-1.73674806144467245422223396817670701874336297956789463347 +/- 6.99e-57]",
+              "step": 6,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.72742457096809409482357041570494763433865543617010970784 +/- 8.07e-57]",
+              "right": "[-1.72742457096014345308842280874271210279349352151221425103 +/- 6.91e-57]",
+              "step": 5,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.67165631899679942819457103960893444795185000318465258331 +/- 4.50e-57]",
+              "right": "[-1.67165631898884878645942343264669891640668808852675712649 +/- 8.63e-57]",
+              "step": 4,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.29248647963488892319849785602333110947835725480361561171 +/- 4.79e-57]",
+              "right": "[-1.29248647962693828146335024906109557793319534014572015489 +/- 7.45e-57]",
+              "step": 6,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[-1.26623888324931799814245822613419940332961206878381509128 +/- 7.47e-57]",
+              "right": "[-1.26623888324136735640731061917196387178445015412591963446 +/- 3.78e-57]",
+              "step": 3,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-0.85892425284873491325953580460119563900169153429226038126 +/- 4.99e-57]",
+              "right": "[-0.85892425284078427152438819763896010745652961963436492444 +/- 4.04e-57]",
+              "step": 5,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[-0.70928006354473558114335568842098751209756948077998577119 +/- 2.07e-57]",
+              "right": "[-0.70928006353678493940820808145875198055240756612209031437 +/- 5.79e-57]",
+              "step": 2,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-0.60005665708684787338977765532144067433738260632519891943 +/- 5.57e-57]",
+              "right": "[-0.60005665707889723165463004835920514279222069166730346262 +/- 3.17e-57]",
+              "step": 6,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[-0.47872001131211997559295463786191826239386282110892931573 +/- 1.45e-57]",
+              "right": "[-0.47872001130416933385780703089968273084870090645103385891 +/- 4.48e-57]",
+              "step": 4,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[0.0089142009172179088881951662925680508711213574922949704644 +/- 8.86e-59]",
+              "right": "[0.008914200925168550623342773254803582416283272150190427280 +/- 1.99e-58]",
+              "step": 1,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[0.0104563499797549139203208666868101432705435826422387572831 +/- 8.11e-59]",
+              "right": "[0.010456349987705555655468473649045674815705497300134214099 +/- 2.35e-58]",
+              "step": 5,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[0.014768252233257180214503364587791694952598263845166109347 +/- 3.05e-58]",
+              "right": "[0.014768252241207821949650971550027226497760178503061566163 +/- 1.12e-58]",
+              "step": 3,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[0.096762000819392279173130394482507492981765588822854120328 +/- 5.65e-58]",
+              "right": "[0.096762000827342920908278001444743024526927503480749577143 +/- 7.51e-58]",
+              "step": 6,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[0.115732655196212747821847758622136907233897559244593691881 +/- 3.37e-58]",
+              "right": "[0.115732655204163389556995365584372438779059473902489148697 +/- 5.61e-58]",
+              "step": 5,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[0.147145527355383008400503097089569455764149060823859670145 +/- 7.74e-58]",
+              "right": "[0.147145527363333650135650704051804987309310975481755126961 +/- 5.26e-58]",
+              "step": 6,
+              "odd": 9,
+              "direction": 1
+            },
+            {
+              "left": "[0.46057199675682957551880633129381735966003368136588827056 +/- 4.92e-57]",
+              "right": "[0.46057199676478021725395393825605289120519559602378372737 +/- 2.42e-57]",
+              "step": 6,
+              "odd": 11,
+              "direction": 1
+            },
+            {
+              "left": "[0.48402829578745048217144692252919595102468324035544878955 +/- 1.40e-57]",
+              "right": "[0.48402829579540112390659452949143148256984515501334424637 +/- 4.90e-57]",
+              "step": 4,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[0.59746172111163439150185638378203630474380799989233404268 +/- 4.26e-57]",
+              "right": "[0.59746172111958503323700399074427183628896991455022949949 +/- 5.01e-57]",
+              "step": 6,
+              "odd": 13,
+              "direction": 1
+            },
+            {
+              "left": "[0.62545637622300259502292946099397472867311724645986260082 +/- 4.72e-57]",
+              "right": "[0.62545637623095323675807706795621026021827916111775805764 +/- 2.09e-57]",
+              "step": 6,
+              "odd": 13,
+              "direction": -1
+            },
+            {
+              "left": "[0.70908766057485164777239903039743575130498493056738187121 +/- 1.88e-57]",
+              "right": "[0.70908766058280228950754663735967128285014684522527732803 +/- 5.79e-57]",
+              "step": 4,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[0.72930105000204102420789057082529485089624597534129546051 +/- 3.27e-57]",
+              "right": "[0.72930105000999166594303817778753038244140788999919091732 +/- 5.87e-57]",
+              "step": 6,
+              "odd": 11,
+              "direction": -1
+            },
+            {
+              "left": "[0.79011458767159967903897768106144180228410392720467785635 +/- 6.50e-57]",
+              "right": "[0.79011458767955032077412528802367733382926584186257331317 +/- 2.41e-57]",
+              "step": 6,
+              "odd": 9,
+              "direction": -1
+            },
+            {
+              "left": "[0.79560992388969042748067504935435159120987691217921865304 +/- 5.52e-57]",
+              "right": "[0.79560992389764106921582265631658712275503882683711410986 +/- 2.51e-57]",
+              "step": 5,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[0.80898167595559468939021606007654483656485324587952616598 +/- 2.88e-57]",
+              "right": "[0.80898167596354533112536366703878036811001516053742162280 +/- 6.25e-57]",
+              "step": 3,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[0.83611897435486293208324391623221515912708639904560649898 +/- 5.74e-57]",
+              "right": "[0.83611897436281357381839152319445069067224831370350195580 +/- 2.04e-57]",
+              "step": 6,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[0.92133047947285223632681109960837100280284904330329994204 +/- 6.74e-57]",
+              "right": "[0.92133047948080287806195870657060653434801095796119539885 +/- 2.80e-57]",
+              "step": 5,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[0.92420834014730078872914849725078437545219291167231700831 +/- 3.48e-57]",
+              "right": "[0.92420834015525143046429610421301990699735482633021246512 +/- 6.83e-57]",
+              "step": 6,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[1.00346524900487701861780286316235097806072302220909255132 +/- 5.35e-57]",
+              "right": "[1.00346524901282766035295047012458650960588493686698800814 +/- 7.50e-57]",
+              "step": 6,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[1.03625411989407900496873141153833046867224066594512207457 +/- 6.13e-57]",
+              "right": "[1.03625411990202964670387901850056600021740258060301753139 +/- 5.45e-57]",
+              "step": 6,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[1.09700048399093034305457341912190589899165103888346865248 +/- 4.94e-57]",
+              "right": "[1.09700048399888098478972102608414143053681295354136410929 +/- 6.10e-57]",
+              "step": 6,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[1.10160908584390719331990967822054608709503934811204522423 +/- 4.64e-57]",
+              "right": "[1.10160908585185783505505728518278161864020126276994068105 +/- 7.01e-57]",
+              "step": 4,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.12920085061302703111463484984109686887068927977462020112 +/- 5.02e-57]",
+              "right": "[1.12920085062097767284978245680333240041585119443251565794 +/- 7.43e-57]",
+              "step": 6,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[1.18480310825135790381497794147477935256126613233365526553 +/- 7.16e-57]",
+              "right": "[1.18480310825930854555012554843701488410642804699155072234 +/- 7.08e-57]",
+              "step": 1,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.18648687084496503793605809182915827774238020833378649847 +/- 5.54e-57]",
+              "right": "[1.18648687085291567967120569879139380928754212299168195528 +/- 8.67e-57]",
+              "step": 5,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.21715751937598917548013620272791758368847830746384389807 +/- 7.84e-57]",
+              "right": "[1.21715751938393981721528380969015311523364022212173935488 +/- 5.07e-57]",
+              "step": 6,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.22927593844051211336754579998986845231726786122069662517 +/- 3.72e-57]",
+              "right": "[1.22927593844846275510269340695210398386242977587859208198 +/- 7.84e-57]",
+              "step": 2,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23489495394301230191146811747887971538416271157927650882 +/- 6.32e-57]",
+              "right": "[1.23489495395096294364661572444111524692932462623717196563 +/- 7.37e-57]",
+              "step": 3,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23566990835962031038671191424757044019016017583454038624 +/- 3.26e-57]",
+              "right": "[1.23566990836757095212185952120980597173532209049243584306 +/- 6.95e-57]",
+              "step": 4,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23578054345546954750816469956778447061664622366893655076 +/- 6.56e-57]",
+              "right": "[1.23578054346342018924331230653002000216180813832683200757 +/- 5.97e-57]",
+              "step": 5,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23579655033936336895260484304320477728651250075002546462 +/- 7.55e-57]",
+              "right": "[1.23579655034731401068775245000544030883167441540792092144 +/- 4.34e-57]",
+              "step": 6,
+              "odd": 1,
+              "direction": -1
+            }
+          ],
+          "fraction7": "[0.00445548774 +/- 3.33e-12]"
+        },
+        "2000": {
+          "counts": [
+            2,
+            2,
+            4,
+            6,
+            8,
+            18
+          ],
+          "arcs": 40,
+          "distinct_words": 27,
+          "first_word": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "labels6": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "edges": [
+            {
+              "left": "[-1.73743909440486960875082363846586590672060047196045855178 +/- 5.39e-57]",
+              "right": "[-1.73743909439691896701567603150363037517543855730256309496 +/- 7.69e-57]",
+              "step": 6,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.72809856228427688191696902148872667591315775570367105689 +/- 6.50e-57]",
+              "right": "[-1.72809856227632624018182141452649114436799584104577560008 +/- 6.61e-57]",
+              "step": 5,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.67224419416142679119588966341705392620267018539361455539 +/- 4.71e-57]",
+              "right": "[-1.67224419415347614946074205645481839465750827073571909858 +/- 8.63e-57]",
+              "step": 4,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.29331090935259025861323189383113425711785935885492523918 +/- 5.10e-57]",
+              "right": "[-1.29331090934463961687808428686889872557269744419702978236 +/- 5.85e-57]",
+              "step": 6,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[-1.26646767128161812549719343605277743366325574271233594207 +/- 6.31e-57]",
+              "right": "[-1.26646767127366748376204582909054190211809382805444048526 +/- 7.09e-57]",
+              "step": 3,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-0.85950776095642576999963067433666777462248565960576171305 +/- 6.03e-57]",
+              "right": "[-0.85950776094847512826448306737443224307732374494786625623 +/- 2.25e-57]",
+              "step": 5,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[-0.70953559369567278697161769590792173079891753526172914139 +/- 3.51e-57]",
+              "right": "[-0.70953559368772214523647008894568619925375562060383368457 +/- 4.00e-57]",
+              "step": 2,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-0.60071858533161121645225084405616047672267980726638386561 +/- 5.62e-57]",
+              "right": "[-0.60071858532366057471710323709392494517751789260848840880 +/- 4.08e-57]",
+              "step": 6,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[-0.47945358024535337849453030305602142434032962748493474628 +/- 5.55e-57]",
+              "right": "[-0.47945358023740273675938269609378589279516771282703928946 +/- 1.39e-57]",
+              "step": 4,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[0.0084722730910134448497624304482398261648919837101806813592 +/- 8.93e-59]",
+              "right": "[0.008472273098964086584910037410475357710053898368076138175 +/- 1.01e-58]",
+              "step": 1,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[0.009935189437040706268635450485203741616647352343067914345 +/- 4.27e-58]",
+              "right": "[0.0099351894449913480037830574474392731618092670009633711611 +/- 8.24e-59]",
+              "step": 5,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[0.014027320163009006703234331294511369285995292539230877777 +/- 3.06e-58]",
+              "right": "[0.0140273201709596484383819382567469008311572071971263345925 +/- 9.44e-59]",
+              "step": 3,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[0.096166140022255492180231294344268522558701101759170958579 +/- 3.55e-58]",
+              "right": "[0.096166140030206133915378901306504054103863016417066415395 +/- 3.98e-58]",
+              "step": 6,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[0.115186821196433246282195834990655989800547956895318304233 +/- 3.54e-58]",
+              "right": "[0.115186821204383888017343441952891521345709871553213761049 +/- 4.39e-58]",
+              "step": 5,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[0.146854866928209533054088531643668488065437021002984923412 +/- 5.79e-58]",
+              "right": "[0.146854866936160174789236138605904019610598935660880380228 +/- 2.91e-58]",
+              "step": 6,
+              "odd": 9,
+              "direction": 1
+            },
+            {
+              "left": "[0.46427489047547689327688448902510965301561155352505997018 +/- 5.52e-57]",
+              "right": "[0.46427489048342753501203209598734518456077346818295542700 +/- 1.23e-57]",
+              "step": 6,
+              "odd": 11,
+              "direction": 1
+            },
+            {
+              "left": "[0.49018905502643503342258619284483600216179853614027700385 +/- 2.91e-57]",
+              "right": "[0.49018905503438567515773379980707153370696045079817246067 +/- 3.19e-57]",
+              "step": 4,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[0.60662369787915200808150525443644492017510199313786270455 +/- 3.29e-57]",
+              "right": "[0.60662369788710264981665286139868045172026390779575816136 +/- 4.68e-57]",
+              "step": 6,
+              "odd": 13,
+              "direction": 1
+            },
+            {
+              "left": "[0.61924526739855695306084795437123142251771387006297535005 +/- 4.72e-57]",
+              "right": "[0.61924526740650759479599556133346695406287578472087080686 +/- 4.78e-57]",
+              "step": 6,
+              "odd": 13,
+              "direction": -1
+            },
+            {
+              "left": "[0.70723376784370972196473494509074930337706595679262488057 +/- 4.29e-57]",
+              "right": "[0.70723376785166036369988255205298483492222787145052033738 +/- 4.14e-57]",
+              "step": 4,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[0.72965436145428489575657712441082956830181457273029643939 +/- 5.26e-57]",
+              "right": "[0.72965436146223553749172473137306509984697648738819189621 +/- 3.36e-57]",
+              "step": 6,
+              "odd": 11,
+              "direction": -1
+            },
+            {
+              "left": "[0.79082098946874076768140116846237896614239448591002576829 +/- 7.07e-57]",
+              "right": "[0.79082098947669140941654877542461449768755640056792122511 +/- 2.78e-57]",
+              "step": 6,
+              "odd": 9,
+              "direction": -1
+            },
+            {
+              "left": "[0.79636671662358027133674458364939157647357368721089650014 +/- 3.25e-57]",
+              "right": "[0.79636671663153091307189219061162710801873560186879195696 +/- 5.90e-57]",
+              "step": 5,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[0.80984185660842870688589255579784927472142518922090803419 +/- 3.43e-57]",
+              "right": "[0.80984185661637934862104016276008480626658710387880349101 +/- 4.92e-57]",
+              "step": 3,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[0.83682029802147328980306737506350570725435155731741799779 +/- 2.18e-57]",
+              "right": "[0.83682029802942393153821498202574123879951347197531345461 +/- 6.34e-57]",
+              "step": 6,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[0.92200852048020538779440634790908469877923002051937221734 +/- 2.11e-57]",
+              "right": "[0.92200852048815602952955395487132023032439193517726767416 +/- 6.28e-57]",
+              "step": 5,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[0.92488447663408077773352919076556514870805099263697726995 +/- 3.74e-57]",
+              "right": "[0.92488447664203141946867679772780068025321290729487272676 +/- 6.74e-57]",
+              "step": 6,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[1.00407764056164219766611245543741929741737250974340967310 +/- 5.17e-57]",
+              "right": "[1.00407764056959283940126006239965482896253442440130512991 +/- 6.64e-57]",
+              "step": 6,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[1.03683632598082738873126732469645017394240467032492888975 +/- 8.39e-57]",
+              "right": "[1.03683632598877803046641493165868570548756658498282434656 +/- 4.10e-57]",
+              "step": 6,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[1.09752287065776101996476173040048060088054006584630324894 +/- 6.50e-57]",
+              "right": "[1.09752287066571166169990933736271613242570198050419870576 +/- 5.43e-57]",
+              "step": 6,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[1.1021298504287617071504731611682104765952617859016757295 +/- 1.13e-56]",
+              "right": "[1.10212985043671234888562076813044600814042370055957118632 +/- 6.78e-57]",
+              "step": 4,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.12969767107703454135266129211090197492937565823808624029 +/- 6.67e-57]",
+              "right": "[1.12969767108498518308780889907313750647453757289598169711 +/- 5.24e-57]",
+              "step": 6,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[1.18530161248637080014291163206098402991991493058117482924 +/- 6.45e-57]",
+              "right": "[1.18530161249432144187805923902321956146507684523907028606 +/- 4.39e-57]",
+              "step": 1,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.18694086357123654508936584603671799702505507202423225806 +/- 8.08e-57]",
+              "right": "[1.18694086357918718682451345299895352857021698668212771488 +/- 5.89e-57]",
+              "step": 5,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.21759000649888834095799548263079164150497609096999877782 +/- 6.39e-57]",
+              "right": "[1.21759000650683898269314308959302717305013800562789423464 +/- 4.21e-57]",
+              "step": 6,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.22970407630001097584452570730321476557610459220142321827 +/- 4.70e-57]",
+              "right": "[1.22970407630796161757967331426545029712126650685931867508 +/- 7.02e-57]",
+              "step": 2,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23531603936067411987693952693315058676016427886873474652 +/- 3.51e-57]",
+              "right": "[1.23531603936862476161208713389538611830532619352663020334 +/- 7.44e-57]",
+              "step": 3,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23609006185871242649572845918848230850265894722381888019 +/- 5.32e-57]",
+              "right": "[1.23609006186666306823087606615071784004782086188171433700 +/- 9.22e-57]",
+              "step": 4,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23620056548274993121635251698194670813172421209894113957 +/- 4.42e-57]",
+              "right": "[1.23620056549070057295150012394418223967688612675683659639 +/- 6.28e-57]",
+              "step": 5,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23621655342026449780404526945009534268074785941515646152 +/- 4.76e-57]",
+              "right": "[1.23621655342821513953919287641233087422590977407305191834 +/- 6.86e-57]",
+              "step": 6,
+              "odd": 1,
+              "direction": -1
+            }
+          ],
+          "fraction7": "[0.00200878518 +/- 5.86e-12]"
+        },
+        "2001": {
+          "counts": [
+            2,
+            2,
+            4,
+            6,
+            8,
+            16
+          ],
+          "arcs": 38,
+          "distinct_words": 26,
+          "first_word": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "labels6": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "edges": [
+            {
+              "left": "[-1.73812891716608568952156715903582617942216022745395871850 +/- 7.16e-57]",
+              "right": "[-1.73812891715813504778641955207359064787699831279606326168 +/- 6.08e-57]",
+              "step": 6,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.72877131684633519985951422368663174137118738096734288976 +/- 7.93e-57]",
+              "right": "[-1.72877131683838455812436661672439620982602546630944743295 +/- 4.94e-57]",
+              "step": 5,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.67283039131131338435416847956729867185075416013483373753 +/- 7.17e-57]",
+              "right": "[-1.67283039130336274261902087260506314030559224547693828071 +/- 3.75e-57]",
+              "step": 4,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-1.29413245493524896055780234588869173954700973803979767158 +/- 8.17e-57]",
+              "right": "[-1.29413245492729831882265473892645620800184782338190221477 +/- 4.16e-57]",
+              "step": 6,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[-1.26669563162826169878060105636581501800609778575011590352 +/- 8.53e-57]",
+              "right": "[-1.26669563162031105704545344940357948646093587109222044670 +/- 4.60e-57]",
+              "step": 3,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-0.86009033604835836543290091877027755394743276622951026051 +/- 2.27e-57]",
+              "right": "[-0.86009033604040772369775331180804202240227085157161480369 +/- 5.63e-57]",
+              "step": 5,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[-0.70979064229214137837962121471318132213341859033144409563 +/- 2.25e-57]",
+              "right": "[-0.70979064228419073664447360775094579058825667567354863881 +/- 5.38e-57]",
+              "step": 2,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[-0.60137872319521414683055502785823821873190094070333484494 +/- 5.59e-57]",
+              "right": "[-0.60137872318726350509540742089600268718673902604543938813 +/- 3.40e-57]",
+              "step": 6,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[-0.480186441380656951615543762194164309792505929375792612065 +/- 7.22e-58]",
+              "right": "[-0.48018644137270630988039615523192877824734401471789715525 +/- 1.49e-57]",
+              "step": 4,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[0.0080310187716210069002630725380243236696151949101087107085 +/- 7.79e-59]",
+              "right": "[0.008031018779571648635410679500259855214777109568004167524 +/- 3.21e-58]",
+              "step": 1,
+              "odd": 1,
+              "direction": 1
+            },
+            {
+              "left": "[0.009415116208188913933382975690420393215875906510780278868 +/- 2.73e-58]",
+              "right": "[0.009415116216139555668530582652655924761037821168675735684 +/- 1.50e-58]",
+              "step": 5,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[0.013288467185574574291185922592730103460075360895252963153 +/- 4.41e-58]",
+              "right": "[0.013288467193525216026333529554965635005237275553148419968 +/- 4.51e-58]",
+              "step": 3,
+              "odd": 3,
+              "direction": 1
+            },
+            {
+              "left": "[0.095572115401975512321717301615333312644341111677553022363 +/- 3.82e-58]",
+              "right": "[0.095572115409926154056864908577568844189503026335448479179 +/- 3.63e-58]",
+              "step": 6,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[0.114644278317096158683560286984045002870799502423019052746 +/- 2.68e-58]",
+              "right": "[0.114644278325046800418707893946280534415961417080914509562 +/- 4.33e-58]",
+              "step": 5,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[0.146576534726357368911291573801803790705783940587971384596 +/- 6.78e-58]",
+              "right": "[0.146576534734308010646439180764039322250945855245866841412 +/- 4.97e-58]",
+              "step": 6,
+              "odd": 9,
+              "direction": 1
+            },
+            {
+              "left": "[0.46792017106138672417325185131238966233090818494073490632 +/- 2.87e-57]",
+              "right": "[0.46792017106933736590839945827462519387607009959863036313 +/- 5.10e-57]",
+              "step": 6,
+              "odd": 11,
+              "direction": 1
+            },
+            {
+              "left": "[0.49652324197136723750603502011066958967563266512992258958 +/- 5.14e-57]",
+              "right": "[0.49652324197931787924118262707290512122079457978781804640 +/- 1.09e-57]",
+              "step": 4,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[0.70520515549094331571981079525787748262259155906448161469 +/- 4.78e-57]",
+              "right": "[0.70520515549889395745495840222011301416775347372237707150 +/- 4.10e-57]",
+              "step": 4,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[0.73000044526435044708108816031511571463659660504374267116 +/- 5.90e-57]",
+              "right": "[0.73000044527230108881623576727735124618175851970163812797 +/- 3.26e-57]",
+              "step": 6,
+              "odd": 11,
+              "direction": -1
+            },
+            {
+              "left": "[0.79152520001336515749731261501517356256087192602220706359 +/- 6.49e-57]",
+              "right": "[0.79152520002131579923246022197740909410603384068010252041 +/- 2.20e-57]",
+              "step": 6,
+              "odd": 9,
+              "direction": -1
+            },
+            {
+              "left": "[0.79712145585777211953374030478910854577279070634609252017 +/- 2.90e-57]",
+              "right": "[0.79712145586572276126888791175134407731795262100398797699 +/- 5.01e-57]",
+              "step": 5,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[0.81069992557081786917715988176197531787346399552895964091 +/- 4.81e-57]",
+              "right": "[0.81069992557876851091230748872421084941862591018685509772 +/- 4.68e-57]",
+              "step": 3,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[0.83751999366697810828800360477394387875699987696811916405 +/- 6.99e-57]",
+              "right": "[0.83751999367492875002315121173617941030216179162601462086 +/- 2.78e-57]",
+              "step": 6,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[0.92268538080135958637207249030889287512096047094431644109 +/- 2.70e-57]",
+              "right": "[0.92268538080931022810722009727112840666612238560221189791 +/- 5.47e-57]",
+              "step": 5,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[0.92555944382793142031450155526295710654628225157469909700 +/- 5.91e-57]",
+              "right": "[0.92555944383588206204964916222519263809144416623259455381 +/- 3.92e-57]",
+              "step": 6,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[1.00468911111606877721563154234851342521782802666800925914 +/- 4.63e-57]",
+              "right": "[1.00468911112401941895077914931074895676298994132590471595 +/- 6.60e-57]",
+              "step": 6,
+              "odd": 5,
+              "direction": 1
+            },
+            {
+              "left": "[1.03741770535984815184563130460399981327668254673513600390 +/- 4.50e-57]",
+              "right": "[1.03741770536779879358077891156623534482184446139303146072 +/- 9.14e-57]",
+              "step": 6,
+              "odd": 7,
+              "direction": 1
+            },
+            {
+              "left": "[1.09804460075264656665041949330662477175335472914441854449 +/- 5.45e-57]",
+              "right": "[1.09804460076059720838556710026886030329851664380231400130 +/- 7.10e-57]",
+              "step": 6,
+              "odd": 7,
+              "direction": -1
+            },
+            {
+              "left": "[1.10264996068375206006813125909386423081506979355310575590 +/- 5.85e-57]",
+              "right": "[1.10264996069170270180327886605609976236023170821100121272 +/- 7.78e-57]",
+              "step": 4,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.13019389790637689679461389906474426147370410493726913197 +/- 3.78e-57]",
+              "right": "[1.13019389791432753852976150602697979301886601959516458879 +/- 6.26e-57]",
+              "step": 6,
+              "odd": 5,
+              "direction": -1
+            },
+            {
+              "left": "[1.18579943872245909002351401105000066205112936213571897361 +/- 4.64e-57]",
+              "right": "[1.18579943873040973175866161801223619359629127679361443042 +/- 8.90e-57]",
+              "step": 1,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.18739435949370858980930495799485358532033062245916342911 +/- 7.99e-57]",
+              "right": "[1.18739435950165923154445256495708911686549253711705888592 +/- 5.08e-57]",
+              "step": 5,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.21802204181862026493794152653735011395051152490892464614 +/- 7.76e-57]",
+              "right": "[1.21802204182657090667308913349958564549567343956682010295 +/- 4.71e-57]",
+              "step": 6,
+              "odd": 3,
+              "direction": -1
+            },
+            {
+              "left": "[1.23013176653838014951123364075613508621914608366793108500 +/- 6.70e-57]",
+              "right": "[1.23013176654633079124638124771837061776430799832582654182 +/- 3.78e-57]",
+              "step": 2,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23573669522106427128750198072612313612824070938245214323 +/- 4.04e-57]",
+              "right": "[1.23573669522901491302264958768835866767340262404034760004 +/- 7.41e-57]",
+              "step": 3,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23650978810621897924264206751640000290418783262703900971 +/- 4.49e-57]",
+              "right": "[1.23650978811416962097778967447863553444934974728493446653 +/- 6.24e-57]",
+              "step": 4,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23662016058442106270348928323477156508747081551660109340 +/- 5.70e-57]",
+              "right": "[1.23662016059237170443863689019700709663263273017449655022 +/- 5.37e-57]",
+              "step": 5,
+              "odd": 1,
+              "direction": -1
+            },
+            {
+              "left": "[1.23663612962326022484532028646906171678662332101531556433 +/- 4.70e-57]",
+              "right": "[1.23663612963121086658046789343129724833178523567321102115 +/- 8.38e-57]",
+              "step": 6,
+              "odd": 1,
+              "direction": -1
+            }
+          ]
+        }
+      }
+    ],
+    "matched_root_pairs": 118
+  },
+  "limitations": "DRAFT_REFERRAL_NOT_SENT. SESSION only. Two runs of one implementation, not independent review. Six steps and stated angle convention only. No owner closure."
+}
