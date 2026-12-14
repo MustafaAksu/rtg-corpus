@@ -1,0 +1,577 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.38",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN10",
+  "claim": "00288",
+  "parent": "969cf69673c6868d9989166b050f7820b6f623a1",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+    },
+    "RRF": {
+      "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p0_candidate_home_20261212.json",
+      "git_blob": "bcc7c784fc5f8fe4a643109f38fda7a47c709bca"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q3_deg2_cancel_home_20261212.json",
+      "git_blob": "7a0acdc186ebf0207fbd7a46749d529abe378dee"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q403_phaselaw_home_20261212.json",
+      "git_blob": "7e71ee1c6d802993f690cec140f11160951671ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_protection_matrix_home_20261212.json",
+      "git_blob": "6b53762248d4c3022117385bf5c4d19a63f5e1dc"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_export_contract_home_20261212.json",
+      "git_blob": "030a4c43e09f81923b7ae17e7419a2fa8b3557ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_home_20261212.json",
+      "git_blob": "e2fdbaa7125c1d0b8b126d2bb176479c166edb84"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_obs_home_20261212.json",
+      "git_blob": "f22398825118570a0870d3ea385bf86735adcc8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_radial_home_20261213.json",
+      "git_blob": "67a205dba0418977428135b31eb7030ffd364ae1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_prim_ctr_home_20261213.json",
+      "git_blob": "c58d5955e5fa0cffd1b17d856750e96144b6ffeb"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_inv_home_20261213.json",
+      "git_blob": "c0bf244bed791e7b4195bb3f2d7934015ae55a3a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_rem_home_20261213.json",
+      "git_blob": "1b51cf9189f691dfdf3c5a0add280d9213af98a1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_c7_sharp_home_20261213.json",
+      "git_blob": "0e14d557804a8fabb6b81a7d7a5c9868f7574180"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_deg10_home_20261213.json",
+      "git_blob": "1a11859e58869e55618272e08bc2b9338c650084"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_leading_home_20261214.json",
+      "git_blob": "b36c3e6d882afffe090bdf7f7081ab5159b59fb3"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_spiral_rem_home_20261214.json",
+      "git_blob": "5d0ba9e610dbc5d86a4164f83d794b35553c0d13"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_home_20261214.json",
+      "git_blob": "c008d3946837514ebdbccac9566fe9a61a0b53f6"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_bounds_home_20261214.json",
+      "git_blob": "9d7d86e78df8e4aafc363a2a4e5bbece6d0597f8"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_asymptotic_phase_home_20261214.json",
+      "git_blob": "cbffa0c5d879c5b7b002d65adeda65e3a2b6fa8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_primitive_phase_remainder_home_20261214.json",
+      "git_blob": "836dd9451f635e23881a19f89c333e3fc9c74805"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_sharp_rows_home_20261214.json",
+      "git_blob": "155cfe0736ad896eec89d67b7341501eeb937f9b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_remainder_home_20261214.json",
+      "git_blob": "dbbdcad321b22f5703db460a5de27a623a088c9f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_bridge_home_20261214.json",
+      "git_blob": "40d054bff24eead0df3ac3b1f92e1ed42f9f4909"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_local_involution_germ_home_20261214.json",
+      "git_blob": "3f316398174b32d34ae4713aee87738a7660db4c"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_analytic_clock_bridge_home_20261214.json",
+      "git_blob": "056bb47e40fbc85aee9d6c688bc14de65e23542d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_cent_kernel_home_20261214.json",
+      "git_blob": "a63704c38556f6acfb4bd610ffc82f2e7ecc1433"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_centralizer_home_20261214.json",
+      "git_blob": "335def13469a4996f808dacf0a2ceeb55bb4520f"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 464,
+    "cumulative_B9_dispositions": 465,
+    "remaining_prior_identity_rows": 260,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 1,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 60,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 5,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 0,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+      "home": 426,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_FORMAL_INVOLUTION_UNIQUENESS",
+      "scope": "Real formal germs at zero, DR(0)=−I, R²=id, RF=FR.",
+      "repair": "Retain D2.L2 L426 as sole proposed home. Require real formal involutions fixing zero with linear part −I commuting with F=T⁶. Commutation with T follows. Specify a normalizer taking a λ-equivariant normal form to T, and the tangent-to-identity branch of the formal square root. Keep convergence OPEN 20.",
+      "findings": [],
+      "evidence": "DYAD §6.16 Corollary U, proof record v1.2 §3, exact R0 certificate at degrees 6, 8, 12.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 1009,
+        "decl_text": "`[THM]` [RID: DYAD-THM-FORMAL-INVOLUTION-UNIQUE] `[v6.4.12 r1]` `[scope: formal category]` **Corollary U.** Let $R_0:=T^3\\circ F^{-1/2}=T^3\\circ\\exp(-\\tfrac12X)$.",
+        "statement_ranges": [
+          [
+            970,
+            972
+          ],
+          [
+            1005,
+            1017
+          ],
+          [
+            1028,
+            1028
+          ],
+          [
+            1215,
+            1215
+          ],
+          [
+            1217,
+            1217
+          ],
+          [
+            1500,
+            1500
+          ],
+          [
+            1570,
+            1570
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              970,
+              972
+            ],
+            "text": "`[v6.4.12]` **Formal uniqueness (now proved, separate RID).** DYAD-THM-LOCAL-INVOLUTION-GERM is unchanged. The jet identification is proved in §6.16 (DYAD-THM-FORMAL-INVOLUTION-UNIQUE): for $C^\\infty$ or analytic $R$ in the nontrivial branch of (a) or (b), $j^\\infty R=R_0=\\widehat S$. Both clocks select the same formal involution. (v6.4.11 recorded this as a conditional reduction under OPEN 19.) Any $C^r$ ($4\\le r<\\infty$) transfer conditional on RRF/G1 lemmas (L-SHADOW-POLY) is not registered here.\n\n`[THM]` `[scope: analytic]` [RID: DYAD-THM-ANALYTIC-CLOCK-BRIDGE] `[v6.4.12 r1]` `[depends: DYAD-THM-FORMAL-INVOLUTION-UNIQUE]` `[scope: selected $T$, local germs]` **Analytic versus smooth commutation (Corollary A).** Let $R$ be a real-analytic local involution with $R(0)=0$ that commutes with $F=T^6$ in the sense of the domain convention above, and let $DR(0)=-I$. (Under the hypotheses of (b), $R(0)=0$ is automatic and every non-identity germ has $DR(0)=-I$.) Then $RT=TR$ exactly on a neighbourhood of $0$."
+          },
+          {
+            "range": [
+              1005,
+              1017
+            ],
+            "text": "`[THM]` [RID: DYAD-THM-FORMAL-CENTRALIZER] `[v6.4.12 r1]` `[scope: formal category, real coefficients]` **Theorem C.** $\\operatorname{Cent}_{{\\rm formal},\\,DG(0)=I}(F)=\\{\\exp(sX):s\\in\\mathbb R\\}$.\n\n*Proof.* Tangent-to-identity formal maps form a pro-unipotent group, so $G=\\exp Y$. If $G$ commutes with $F=\\exp X$ then $e^{\\operatorname{ad}X}Y=Y$; since $(e^{\\operatorname{ad}X}-1)=\\operatorname{ad}X\\cdot\\psi(\\operatorname{ad}X)$ with $\\psi$ invertible, $[X,Y]=0$. The lowest term $Y_k$ satisfies $[X_3,Y_k]=0$, so by Lemma K $k=3$ and $Y_3=sX_3$. Then $Y-sX$ commutes with $X$ and starts above degree 3, so it vanishes by Lemma K. $\\square$\n\n`[THM]` [RID: DYAD-THM-FORMAL-INVOLUTION-UNIQUE] `[v6.4.12 r1]` `[scope: formal category]` **Corollary U.** Let $R_0:=T^3\\circ F^{-1/2}=T^3\\circ\\exp(-\\tfrac12X)$.\n- (i) $R_0$ is a formal involution with $DR_0(0)=-I$ that commutes with $T$, hence with $F$.\n- (ii) Every formal involution $\\widehat R$ commuting with $F$ with $D\\widehat R(0)=-I$ equals $R_0$.\n\n*Proof.* (i) $T$ commutes with $F$, so $\\mathrm{Ad}_TX=X$ and $T^3$ commutes with every $\\exp(sX)$. Then $R_0^2=T^6\\exp(-X)=\\mathrm{id}$ and $DR_0(0)=A^3=-I$. (ii) $C=\\widehat RR_0$ is tangent to the identity and commutes with $F$, so $C=\\exp(sX)$ by Theorem C. Since $R_0$ commutes with $X$, $\\widehat R^2=C^2R_0^2=\\exp(2sX)=\\mathrm{id}$, so $s=0$. $\\square$\n\nNo normalizer is used. `[ALG]` **Identification.** For any formal Poincaré–Dulac normalizer $\\widehat h$ with $\\lambda$-equivariant normal form, $\\widehat S=\\widehat h(-I)\\widehat h^{-1}$ satisfies (ii) because $-I=\\lambda^3$; hence $\\widehat S=R_0$. In normal-form coordinates the centralizer $\\{\\exp(s\\widehat X)\\}$ consists of $\\lambda$-equivariant maps, which answers OPEN 19 as registered. $\\widehat S=R_0$ is a formal identity only; see §6.15 on $S_h$.\n\n`[ALG]` **Problem B reduction** (OPEN 20). $T^3$ is analytic and invertible near $0$ and $F^{1/2}=R_0T^3$. So $R_0$ converges iff the tangent-to-identity formal square root $F^{1/2}$ of the six-step return converges. ($T^3=R_0\\circ F^{1/2}$ factors the analytic square root of $F$ with linear part $-I$.) Existence of a formal root does not imply convergence; the question is not answered here."
+          },
+          {
+            "range": [
+              1028,
+              1028
+            ],
+            "text": "- `dyad_open19_R0_identity_cert.py` (DYAD-ART-OPEN19-R0CERT): 3 truncations ($N=6,8,12$) × 7 assertions — $R_0^2=\\mathrm{id}$, $R_0f=fR_0$, $R_0F=FR_0$, $DR_0(0)=-I$, $f\\circ h=h\\circ n$, $\\mathcal J_{\\le N}(h(-I)h^{-1})=\\mathcal J_{\\le N}R_0$, $[R_0]_2=2h_2$; all PASS; negative control (root factor $\\tfrac13$) exits 1. At $N=6$ it reproduces RECOG/RRF's $S_6$. It shares the engine of DYAD-ART-RE-REFEREE and is not an independent third implementation."
+          },
+          {
+            "range": [
+              1215,
+              1215
+            ],
+            "text": "- [RID: DYAD-ART-OPEN19-SESSION] `[v6.4.12 r1]` :: `DYAD_OPEN19_FORMAL_CENTRALIZER_PROOF_SESSION.md` v1.2 (SHA-256 `6749df1126b36453f1f860dd797a872f291fcc7926412225f839acfb2e60e1c6`) :: proof record for §6.16 and Corollary A; reviewer records: SESSION v1.1 review (ACCEPT), RRF sync review `RTG_RRF_OPEN19_G2_POSTADOPTION_SYNC_REVIEW_v0_2.md` (`ACCEPT SCOPED`) :: `[SESSION]` record; role: provenance, not a truth grade"
+          },
+          {
+            "range": [
+              1217,
+              1217
+            ],
+            "text": "- [RID: DYAD-ART-OPEN19-R0CERT] `[v6.4.12 r1]` :: `dyad_open19_R0_identity_cert.py` (SHA-256 `c8c144426b2c9e795df19a997b181209fce6ab7edeaa1b9c04e731ad0d059cf8`) + engine `dyad_return_qchi_exact.py` (`e45286fa100b2b31c4d547e8513e23f926b2bda36d31938577fa9f312ca350f6`) :: 3 truncations × 7 exit-gated assertions for $R_0$ (§6.16); owner rerun 16 Oct 2026 PASS at $N=6,8,12$; independent reviewer rerun PASS in the SESSION v1.1 review round (kernel check and $R_0$ certificate). The r1 review reran only `dyad_open19_a0_boundary_check.py` and relies on those earlier records for the other two :: `[ALG]` `[scope: finite jets]`"
+          },
+          {
+            "range": [
+              1500,
+              1500
+            ],
+            "text": "| `DYAD-THM-FORMAL-INVOLUTION-UNIQUE` | THM | scope: formal category | §6.16 | DYAD-ART-OPEN19-SESSION; DYAD-ART-OPEN19-R0CERT (3 truncations × 7 assertions) | `c8c14442…9cf8` | exact $\\mathbb Q(i\\sqrt3)$ | formal category |"
+          },
+          {
+            "range": [
+              1570,
+              1570
+            ],
+            "text": "| `DYAD-THM-FORMAL-INVOLUTION-UNIQUE` | v6.4.12 | SESSION review ACCEPT | not recorded | not recorded | convergence OPEN 20 |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 426,
+        "id": "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+        "old_text": "DYAD-THM-FORMAL-INVOLUTION-UNIQUE THM | sc: formal | R₀=T³∘F^{−1/2} formal involution, DR₀=−I, commutes with T; unique with linear part −I commuting with F; Ŝ=R₀ for any λ-equivariant PD normalizer; R₀ converges⇔F^{1/2} converges | @DYAD§6.16",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Retain D2.L2 L426 as sole proposed home. Require real formal involutions fixing zero with linear part −I commuting with F=T⁶. Commutation with T follows. Specify a normalizer taking a λ-equivariant normal form to T, and the tangent-to-identity branch of the formal square root. Keep convergence OPEN 20."
+      },
+      "prior_candidates": [
+        [
+          426,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          963,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          999,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 963,
+          "layer": "D4a.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "FMS-R3 ALG SESSION nc | Cent_formal(T)={T^k exp(sX): k∈{0..5}, s∈ℝ}, bijective (T⁶=exp X≠id); linear multipliers restricted to μ₆ because a₀₅≠0 | T^k exp(sX)=J^k exp((s+k/6)X) | consistent with DYAD \"a₀₅ no role in OPEN 19\" (tangent-to-id part) | <DYAD-THM-FORMAL-CENTRALIZER (≡ FMS-R2: formal tangent-to-id centralizer {exp(sX)}, unique formal involution with linear part −I Ŝ=T³F^{−1/2}, analytic six-step involution commutes with T; <DYAD-THM-FORMAL-INVOLUTION-UNIQUE, -ANALYTIC-CLOCK-BRIDGE)"
+        },
+        {
+          "line": 999,
+          "layer": "D4a.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "RER-DYAD-FORMAL-INVOLUTION THM(owner D2)·FORMAL_ONLY nc-record | carrier formal germs at P₁ in raw linear frame W=𝓛(ρ,η) (RRF registers formal involution at RRF-DYAD-NF+§2.4b; RRF-DYAD-W relabel candidate finite S_h=R₀ only through jet 6; isolated-dyad W≠RRF-NET-W-RAW) | F=T⁶=id+μ|W|²W+O(4), Reμ≠0, Imμ≠0; R₀=T³∘F^{−1/2}=ĥ(−I)ĥ⁻¹ unique formal involution with DR(0)=−I commuting with F, also with T; tangent-to-id formal centralizer {exp(s log F)} | <DYAD-THM-FORMAL-INVOLUTION-UNIQUE, -FORMAL-CENTRALIZER, DYAD-ALG-CENT-KERNEL, DYAD-THM-ANALYTIC-CLOCK-BRIDGE, DYAD-CAND-FLAT-CENTRALIZER/-SMOOTH-CENTRALIZER-COROLLARIES (pin v6.4.13), DYAD-THM-SMOOTH-EMBEDDING (pin v6.4.18: C^∞ germ scope, B-∞ existence CLOSED; qualitative radius) (D2) | owner-grade import, owner proofs not re-audited in RER | ¬ transfer to triad, pole exchange or G2 carrier map (Lemma F uses DYAD-THM-PRIM-CTR; no triad contraction theorem) | OPEN B-an, B-6 (analytic convergence)"
+        },
+        {
+          "line": 382,
+          "layer": "D2",
+          "role": "ABBREVIATED_LIFECYCLE_REFERENCE",
+          "text": "*DYAD:closed-modules | DYAD-OPEN-SPIRAL-RESIDUAL (OPEN 3) CLOSED within its defined scope: 3a OPEN3-LEADING + OPEN3-SPIRAL-REM, 3b OPEN3-ASYMPTOTIC-PHASE (T1/T2 ·c R9), 3c historical-fit comparison (*DYAD:historical-fit-P0) · DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER (OPEN 21) CLOSED by OPEN21-PRIMITIVE-PHASE-REMAINDER (·c R9) · DYAD-OPEN-FORMAL-CENTRALIZER (OPEN 19) CLOSED formal scope by FORMAL-CENTRALIZER, FORMAL-INVOLUTION-UNIQUE, CENT-KERNEL (realization → OPEN 20) · DYAD-OPEN-B5-ALLP (closed lifecycle item, untagged; not an owner RID of a result) CLOSED by DYAD-ALG-B5-ALLP-NONVANISHING · OPEN 1 (C21), OPEN 11, OPEN 13 (archived, LIEGAUGE-NORM), OPEN 17 (through a₂), OPEN 18 closed (current form DYAD-THM-OPEN18-STEP-MONOTONE) | @DYAD§2"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+          "range": [
+            164,
+            164
+          ],
+          "text": "| Formal involution — **owner-adopted, formal only** | `R_0=T^3F^{-1/2}=\\widehat h(-I)\\widehat h^{-1}` is the **unique formal** `−I`-linear involution commuting with `F=T^6` and it also commutes formally with primitive `T` `[THM] [scope: formal only] [import: DYAD v6.4.12 §6.16; RID: DYAD-THM-FORMAL-INVOLUTION-UNIQUE]`. The delivered **finite** $S_h=h_6(-I)h_6^{-1}$ is exactly involutive and equals `R_0` only through jet degree six under the shared normalizer convention; exact dynamical commutation is **not** established for $S_h$. Analytic existence/convergence remains **OPEN 20 (B-an/B-6)**. **C∞ existence CLOSED** (DYAD v6.4.24 §6.17 `DYAD-THM-SMOOTH-EMBEDDING`, producer v6.4.18 E1–E4); v6.4.13 F1–F3 classify existing smooth germs/roots. The smooth commuting R is not the finite S_h and inherits none of its finite-chart radii or bounds (§2.4b–c). Physical G2 and OPEN-A remain OPEN. |",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+          "range": [
+            190,
+            190
+          ],
+          "text": "`[THM] [scope: formal germs for F=T^6; owner-adopted] [import: DYAD v6.4.12 §6.16 #sec-6-16-centralizer; RID: DYAD-THM-FORMAL-INVOLUTION-UNIQUE]` The formal object",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+          "range": [
+            334,
+            334
+          ],
+          "text": "**Adopted DYAD owner formal-involution receipt (N7).** `[THM] [scope: formal] [import: DYAD v6.4.12 §6.16; RID: DYAD-THM-FORMAL-INVOLUTION-UNIQUE]` The unique formal `−I`-linear involution commuting with six-step `F=T^6` is `R_0=T^3F^{-1/2}=h_form(-I)h_form^{-1}`; its equality with the finite-chart `S_h` is **only through degree-six jet** under the stated shared normalization convention. Owner formal uniqueness **is now adopted**, not `source-pending`. `[THM] [scope: conditional analytic] [import: DYAD v6.4.12 §6.15; RID: DYAD-THM-ANALYTIC-CLOCK-BRIDGE]` A nonidentity analytic six-step commuting involution also commutes with primitive `T` under §6.15(b); analytic existence and physical pole relabeling are not established (DYAD OPEN 20; RRF OPEN-A). See §2.4b.",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+          "range": [
+            422,
+            422
+          ],
+          "text": "**Regularity/clock decision — OPEN-B/E1 and OFN:** The elementary fixed-set implication needs only a defined equivariant map, not analyticity. A $C^\\infty$ carrier may be studied as a **candidate**; this does not choose it over an analytic carrier, supply a convergent odd normalizer or make it a physical realization. Explicitly declare `regularity: analytic / C^\\infty / formal / other`, valid domain and `clock: primitive T / six-step T^6 / other physical update` in each submitted realization contract. Adopted DYAD v6.4.12 §6.16 now proves **formal** uniqueness for the `F=T^6`-commuting involution, and §6.15(b) constrains even six-step `C³` involution linear parts to `±I`; §6.15 Corollary A promotes a nonidentity **analytic** six-step involution to exact primitive commutation under its local domain hypotheses. For an **existing `C^∞`** involution on DYAD §6.15/§6.17 local domains, adopted F1 upgrades flat primitive commutation to **exact** `RT=TR`; F2 gives uniqueness, and F3 upgrades existing smooth roots. **DYAD v6.4.18 E1–E4 now separately supplies such smooth roots/involution on its local domain**; this is not physical network realization. [import: DYAD v6.4.18 §6.17; RID: DYAD-THM-SMOOTH-EMBEDDING] For finite `C^r` the exact clock bridge is not imported. **No clock implication identifies** `EF=TE` with `EF=T^6E`; these remain different network-factor hypotheses and physical clock must still be declared. `[import: DYAD v6.4.12 §6.15; RID: DYAD-THM-LOCAL-INVOLUTION-GERM] [import: DYAD v6.4.12 §6.16; RID: DYAD-THM-FORMAL-INVOLUTION-UNIQUE] [import: DYAD v6.4.12 §6.15; RID: DYAD-THM-ANALYTIC-CLOCK-BRIDGE] [import: DYAD v6.4.13 §6.17; RID: DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES]",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+          "range": [
+            530,
+            530
+          ],
+          "text": "| I-19 | DYAD v6.4.12 §6.16; RID: DYAD-THM-FORMAL-INVOLUTION-UNIQUE | Current DYAD v6.4.24 L1009: [THM] | §2.4; use line 164; complete block and referenced domain/guard at that site | Historical proof/receipt pin; current-source check as recorded at point of use; EV-NOT-RERUN |",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+          "range": [
+            532,
+            532
+          ],
+          "text": "| I-21 | DYAD v6.4.12 §6.16 #sec-6-16-centralizer; RID: DYAD-THM-FORMAL-INVOLUTION-UNIQUE | Current DYAD v6.4.24 L1009: [THM] | §2.4b; use line 190; complete block and referenced domain/guard at that site | Historical proof/receipt pin; current-source check as recorded at point of use; EV-NOT-RERUN |",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+          "range": [
+            552,
+            552
+          ],
+          "text": "| I-41 | DYAD v6.4.12 §6.16; RID: DYAD-THM-FORMAL-INVOLUTION-UNIQUE | Current DYAD v6.4.24 L1009: [THM] | §4.2; use line 334; complete block and referenced domain/guard at that site | Historical proof/receipt pin; current-source check as recorded at point of use; EV-NOT-RERUN |",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+          "range": [
+            564,
+            564
+          ],
+          "text": "| I-53 | DYAD v6.4.12 §6.16; RID: DYAD-THM-FORMAL-INVOLUTION-UNIQUE | Current DYAD v6.4.24 L1009: [THM] | §6.2; use line 422; complete block and referenced domain/guard at that site | Historical proof/receipt pin; current-source check as recorded at point of use; EV-NOT-RERUN |",
+          "status": "REFERENCE_ONLY"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "derivation": "### [THM] Owner result and scope\n\nWrite X = log F, F = T⁶. Conjugation by T fixes X, hence R₀ = T³ exp(−X/2) commutes with T, squares to the identity and has derivative −I. For any competing involution R commuting with F, RR₀ has identity derivative and commutes with F. Theorem C gives RR₀ = exp(sX). As R₀ preserves X, squaring R gives exp(2sX) = id. Its cubic term 2sX₃ vanishes only at s = 0. No commutation of R with T was assumed.\n\nIf h⁻¹Th is λ-equivariant, λ³ = −1 implies that h(−I)h⁻¹ is such an involution. This identifies its formal series. The tangent-to-identity root exp(X/2) = R₀T³ converges iff R₀ does, by analyticity and local invertibility of T³. Neither convergence nor uniqueness of smooth representatives follows.\n\n### [ALG] SESSION deduction — sharp finite precision\n\nFix N ≥ 2. Suppose R has linear part −I, squares to id and commutes with F through degree N, both identities read modulo terms of degree N+1. Put k = 2 floor(N/2). Then R agrees with R₀ through degree k−1. This bound is sharp.\n\nIndeed, a first discrepancy P of degree m ≤ N contributes ((−1)^m−1)P to R²−id in degree m, so m must be even. In C = RR₀ the first nonlinear term is then P. The degree m+2 part of CF−FC is DP X₃−DX₃ P, since F starts with id+X₃. If m+2 ≤ N, this vanishes, contradicting Lemma K (DYAD §6.16, real homogeneous kernel zero in even degrees). Thus only m=k is possible.\n\nConversely, for any real homogeneous vector polynomial P of degree k take H=id+P/2. Then HR₀H⁻¹ is an exact formal involution differing from R₀ by P in degree k. Its commutation defect starts no earlier than k+2>N, and for P nonzero Lemma K makes that order exact. Thus an odd N fixes through N−2 and an even N through N−1. Agreement through degree d is guaranteed once both identities hold through degree 2 floor(d/2)+2 for d ≥ 2 (degree one is prescribed). This finite statement concerns F, with no extra T-commutation constraint.",
+  "arithmetic_crosscheck": {
+    "engine": "Python exact Q(i√3)",
+    "script": "upload/corpus-originals-20261123/dyad_open19_R0_identity_cert.py",
+    "git_blob": "0973823f67cc3d47e0f0b0caca38037a37df99be",
+    "inputs": [
+      {
+        "path": "upload/corpus-originals-20261123/DYAD_OPEN19_FORMAL_CENTRALIZER_PROOF_SESSION.md",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "a72b72664abb4836723cdf9fd68b1b62cf41930d",
+        "sha256": "6749df1126b36453f1f860dd797a872f291fcc7926412225f839acfb2e60e1c6"
+      },
+      {
+        "path": "upload/corpus-originals-20261123/dyad_return_qchi_exact.py",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "d2c1988882a79ee86571a6bc60302b740fc988a9",
+        "sha256": "e45286fa100b2b31c4d547e8513e23f926b2bda36d31938577fa9f312ca350f6"
+      },
+      {
+        "path": "upload/corpus-originals-20261123/dyad_open19_R0_identity_cert.py",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "0973823f67cc3d47e0f0b0caca38037a37df99be",
+        "sha256": "c8c144426b2c9e795df19a997b181209fce6ab7edeaa1b9c04e731ad0d059cf8"
+      }
+    ],
+    "result": [
+      "N= 6\nR0 o R0 = id : True\nR0 f = f R0  : True\nR0 F = F R0  : True\nDR0 = -I     : True\nf h = h n    : True\nS_h jet == R0 jet through degree 6 : True\nCHECKS 7 PASS []\n",
+      "N= 8\nR0 o R0 = id : True\nR0 f = f R0  : True\nR0 F = F R0  : True\nDR0 = -I     : True\nf h = h n    : True\nS_h jet == R0 jet through degree 8 : True\nCHECKS 7 PASS []\n",
+      "N= 12\nR0 o R0 = id : True\nR0 f = f R0  : True\nR0 F = F R0  : True\nDR0 = -I     : True\nf h = h n    : True\nS_h jet == R0 jet through degree 12 : True\nCHECKS 7 PASS []\n"
+    ],
+    "check_count": 21,
+    "pass": true
+  },
+  "limitations": "Certificate checks selected jets only. The sharp finite bound is SESSION only, unreviewed. Historical receiver editions not reverified. No analytic realization, physical exchange, owner status change or closure."
+}
