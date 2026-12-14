@@ -81,3 +81,7 @@ INACTIVE: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOW
 Preserve CHECKPOINT00244 for inherited lane details, earlier gates, notices, unsent referrals and scope limits. SEQ00289–00299 deductions remain SESSION only. Keep finite precision, cubic contact, F1–F3, E2 and chart arguments separate from adopted owner results. Additional draft referrals in batches 40–43 unsent. Batch 42 two script pairs and batch 43 historical P1-4 replay UNVERIFIED.
 Next: recheck refs/claims and inventory, claim DYAD-OPEN-TRANSPORT-HIGH-Q only as first lifecycle item. Check shared homes without double counting. Continue lifecycle, artifacts, RECOG then outstanding gates per CHECKPOINT00244.
 PI_PENDING: #445 rollover integration pending exact-head decision and checks. Keep single draft on stream/atlas/live. Prior inbox/refresh, independent review, acceptance, integration and publication decisions remain pending per CHECKPOINT00244. Programme separate. No merge, tag, deletion, adoption or publication.
+
+### 00301 | GPTATLASOWN10 | CLAIM | B300
+
+G3-B9.11c.01 only, DYAD-OPEN-TRANSPORT-HIGH-Q at shared Atlas L556 on #430 252bf96e2507ca1c11dd0a8efd6b5e4a3c901a2f. Verified 44 prior files, 65 distinct DYAD dispositions, 90 ordered residuals. Co-located identities checked for boundaries only, no double count.
