@@ -181,3 +181,7 @@ G3-B9.11c.12 only, DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER at L382 on #430 664e7fcc7
 ### 00325 | GPTATLASOWN10 | CLAIM | B324
 
 G3-B9.11c.13 only, DYAD-OPEN-PROJECTION at L556 on #430 64e60fcc9892a08fed7e7f18fab53008707f29a2. Check observable dependence and identifiability of a specified weighted projection. Verified 56 prior files, 77 DYAD dispositions and 78 ordered residuals.
+
+### 00326 | GPTATLASOWN10 | NOTE | B325
+
+2026-12-14 — CLAIM00325 complete. Verified draft #430 0617bdae67f2998e044c20eacda0a91106540e5d by PR head, tree and four blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_open16_home_20261214.json retains OPEN 16 PARTIAL at L556. SESSION weighted radial readout, conditional moment criterion and sharp continuous threshold for odd harmonics. M=100 minimum endpoint N=614 for third-harmonic rejection verified at 128 and 192 bits. No general history closure. DRAFT_REFERRAL_NOT_SENT. 57 files verified, DYAD78/155, 77 left (2 lifecycle,75 artifacts), RECOG0/165. Global inherited 483/725 including three UNVERIFIED, 242 remaining. DRAFT_UNAPPLIED, zero independently reviewed/applied. CHECKPOINT00300 gates unchanged. Next after ref, inventory and claim checks: G3-B9.11c.14 DYAD-OPEN-WEDGE-IA only.
