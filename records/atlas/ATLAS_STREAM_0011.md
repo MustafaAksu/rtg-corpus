@@ -197,3 +197,17 @@ G3-B9.11c.14 only, DYAD-OPEN-WEDGE-IA at L556 on #430 0617bdae67f2998e044c20eacd
 ### 00329 | GPTATLASOWN10 | CLAIM | B328
 
 G3-B9.11c.15 only, DYAD-OPEN-MICROREGIME-IA at L556 on #430 20d0dfb2e184bfd37c712c4f8f2738172354b044. Check explicit near-zero Taylor tails for the canonical second landing. Verified 58 prior files, 79 DYAD dispositions and 76 ordered residuals.
+
+### 00330 | GPTATLASOWN10 | CHECKPOINT | B329
+
+COVERS: SEQ00001–00329 via CHECKPOINT00300 and its named inherited snapshots, plus SEQ00301–00329.
+IDS: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOWN04, GPTATLASOWN05, GPTATLASOWN06, GPTATLASOWN07, GPTATLASOWN08, GPTATLASOWN09, GPTATLASOWN10
+ACTIVE: GPTATLASOWN10 (full-corpus audit preparation, HANDOFF00287).
+INACTIVE: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOWN04, GPTATLASOWN05, GPTATLASOWN06, GPTATLASOWN07, GPTATLASOWN08, GPTATLASOWN09 per CHECKPOINT00300. Prior authorship preserved.
+
+2026-12-14 — CLAIM00329 complete. Verified draft #430 b0962bb53955bbcefda131e39b700ee471b3081d by PR head, tree and four blobs on chatgpt/atlas-full-corpus-review-20261130. Entry records/atlas/ATLAS_CONSOLIDATION_20261202.md. Scientific freeze 41f14723bd7dab301a1e2f541476e76eadadfa99. evidence/atlas/corpus_review_20261130/g3b9_dyad_open15_home_20261214.json retains OPEN 15 ACTIVE optional. SESSION Taylor tails and all-step maximum at step 1 for 0<q≤1/20, derivative positivity through 4/9 only for the selected landing in this check. No outstanding OWN10 claim.
+
+All 15 lifecycle drafts G3-B9.11c.01–15 complete. 59 files verified, DYAD80/155, 75 left all artifacts. RECOG0/165. Global inherited 485/725 including three UNVERIFIED, 240 remaining. DRAFT_UNAPPLIED, zero independently reviewed/applied. No original finding closure. G3-B OPEN_PARTIAL, G8 NOT_READY. All lifecycle deductions SESSION only, DRAFT_REFERRAL_NOT_SENT. Preserve the canonical, gauge, finite-window, analytic and conditional boundaries in the individual records. Retain CHECKPOINT00300 and CHECKPOINT00244 for inherited lanes, notices, earlier proof/replay limits and downstream gates.
+
+Next: recheck refs, claims, hashes and ordered inventory. Claim DYAD-ART-IA-CERT-FIXED only. Compare the historical name with the recovered candidate, preserve source identity limits and avoid double-counting prior OPEN 11 work. Then remaining DYAD artifacts, RECOG and outstanding gates.
+PI_PENDING: #445 rollover integration pending verified head and PI decision. Keep one shared draft. Prior inbox/refresh, independent review, acceptance, integration and publication decisions per CHECKPOINT00244. Programme separate. No merge, tag, deletion, adoption or publication.
