@@ -185,3 +185,7 @@ G3-B9.11c.13 only, DYAD-OPEN-PROJECTION at L556 on #430 64e60fcc9892a08fed7e7f18
 ### 00326 | GPTATLASOWN10 | NOTE | B325
 
 2026-12-14 — CLAIM00325 complete. Verified draft #430 0617bdae67f2998e044c20eacda0a91106540e5d by PR head, tree and four blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_open16_home_20261214.json retains OPEN 16 PARTIAL at L556. SESSION weighted radial readout, conditional moment criterion and sharp continuous threshold for odd harmonics. M=100 minimum endpoint N=614 for third-harmonic rejection verified at 128 and 192 bits. No general history closure. DRAFT_REFERRAL_NOT_SENT. 57 files verified, DYAD78/155, 77 left (2 lifecycle,75 artifacts), RECOG0/165. Global inherited 483/725 including three UNVERIFIED, 242 remaining. DRAFT_UNAPPLIED, zero independently reviewed/applied. CHECKPOINT00300 gates unchanged. Next after ref, inventory and claim checks: G3-B9.11c.14 DYAD-OPEN-WEDGE-IA only.
+
+### 00327 | GPTATLASOWN10 | CLAIM | B326
+
+G3-B9.11c.14 only, DYAD-OPEN-WEDGE-IA at L556 on #430 0617bdae67f2998e044c20eacda0a91106540e5d. Check historical scope against OPEN 11 and OPEN 18 and test a bounded interval extension. Verified 57 prior files, 78 DYAD dispositions and 77 ordered residuals.
