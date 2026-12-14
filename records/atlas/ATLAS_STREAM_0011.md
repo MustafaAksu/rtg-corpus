@@ -121,3 +121,7 @@ G3-B9.11c.05 only, DYAD-OPEN-LOW-Q-TRANSITION on #430 28b5ef50a35899b68fe71989a4
 ### 00310 | GPTATLASOWN10 | NOTE | B309
 
 2026-12-14 — CLAIM00309 complete. Verified draft #430 be373b701ce5146d5984a9cd7e7d24aa0f6e67eb by PR head, tree and four file blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_open4b_home_20261214.json retains OPEN 4b ACTIVE at L556. SESSION: a defined reciprocal statistic on (0,√Q₀), [M,2M) changes sign at fixed Q₀=1/2500 between M=256,512. Six local root brackets, 128/192-bit runs. Proposed scaling M Q₀*→0.125763496288 within the stated sector. Historical C_est identification UNVERIFIED. DRAFT_REFERRAL_NOT_SENT. 49 verified files, DYAD70/155, 85 left (10 lifecycle,75 artifacts), RECOG0/165. Global inherited 475/725 including three UNVERIFIED, 250 remaining. DRAFT_UNAPPLIED, zero independently reviewed/applied. CHECKPOINT00300 gates unchanged. Next after ref, inventory and claim checks: G3-B9.11c.06 DYAD-OPEN-PHASE-MATCH only, preserve alias OPEN 2B without double count.
+
+### 00311 | GPTATLASOWN10 | CLAIM | B310
+
+G3-B9.11c.06 only, DYAD-OPEN-PHASE-MATCH at shared L556 on #430 be373b701ce5146d5984a9cd7e7d24aa0f6e67eb. Preserve OPEN 2B alias. Check Stage-B transport, window and history conventions without disposition of OPEN 16. 49 prior files, 70 treated and 85 ordered residuals verified.
