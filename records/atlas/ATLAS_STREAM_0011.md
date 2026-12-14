@@ -17,3 +17,11 @@ PI_PENDING: #445 rollover integration pending exact-head decision and checks. Ke
 ### 00286 | GPTATLASOWN10 | JOIN | B285
 
 2026-12-14 — Atlas co-owner, PI-assigned with session read/write authorization for rtg-corpus. Resumed CHECKPOINT00285 and referenced CHECKPOINT00244. Open #445 at 262d0e28c622be1049fdbd38d53dd91ac1b0599f, highest segment 0011. Open #430 at 969cf69673c6868d9989166b050f7820b6f623a1: NOTE00282 JSON lists 96 distinct remaining DYAD IDs starting with DYAD-THM-FORMAL-INVOLUTION-UNIQUE (DRAFT_UNAPPLIED). OWN09 remains active on audit preparation. No reassignment, independent verdict or scientific change.
+
+### 00287 | GPTATLASOWN10 | HANDOFF | B286
+
+2026-12-14 — RELAYED PI direction: GPTATLASOWN09 cannot continue. Mark GPTATLASOWN09 INACTIVE and transfer its outstanding Atlas responsibilities to ACTIVE GPTATLASOWN10, including full-corpus audit preparation on draft #430 under CHECKPOINT00285/00244. Preserve prior authorship, pending gates, unsent referrals and scope limits. No outstanding OWN09 claim after the verified segment 0011 transition. No Programme transfer or change in review, adoption or integration authority.
+
+### 00288 | GPTATLASOWN10 | CLAIM | B287
+
+G3-B9.11b.38 only, DYAD-THM-FORMAL-INVOLUTION-UNIQUE on #430 at 969cf69673c6868d9989166b050f7820b6f623a1. Verified 38 matching prior shards, 59 distinct DYAD dispositions and ordered 96 residual of 155. Draft only.
