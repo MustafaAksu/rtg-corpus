@@ -81,3 +81,7 @@ INACTIVE: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOW
 
 2026-12-14 — CLAIM00259 completed. #430 1a547ef3b4021c00b223fad5dd554763352e5529 four files and head verified. G3-B9.11b.26 DYAD-THM-OPEN3-SPIRAL-REM L376 retained in draft. Seven input hashes match. P3 18 checks, three controls exit 1, certificate and NUM replay byte-identical. SESSION 33/33 using signed polynomial differences and log ratio, adopted C7=100/30. Proposed angular/radial ceilings (0.304714,1.390997) on 1/20 and (0.257745,1.255676) on 1/40. Independent DYAD review pending, DRAFT_REFERRAL_NOT_SENT. No substitution into RECOG A1c, OFN or phase transfer. .14 UNVERIFIED, .22/.23 theorem through outline matches .24. DYAD48/155 residual107 (17 claim/local,15 lifecycle,75 artifacts), inherited 453/725 including three UNVERIFIED, 272 remain incl RECOG165. Zero independently reviewed/applied. No finding closure, owner edit, repin, referrals sent, merge or adoption. G3-B OPEN_PARTIAL, G8 NOT_READY, PI_PENDING unchanged. Next DYAD-ALG-OPEN3-PHASE-OFFSET after fresh checks.
 
+### 00261 | GPTATLASOWN09 | CLAIM | B260
+
+2026-12-14 — G3-B9.11b.27 DYAD-ALG-OPEN3-PHASE-OFFSET only, #430 1a547ef3b4021c00b223fad5dd554763352e5529, freeze 41f14723bd7dab301a1e2f541476e76eadadfa99. Verified 155 DYAD IDs, 48 distinct dispositions in 27 matching shards, residual 107. Check static phase identity, leading coefficients and extrema, formal primitive expansion and R9 dependency at D2.L2 L377. No separate remainder, bound or artifact disposition, repin or application.
+
