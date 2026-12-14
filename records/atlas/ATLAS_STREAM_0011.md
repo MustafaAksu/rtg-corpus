@@ -33,3 +33,7 @@ G3-B9.11b.38 only, DYAD-THM-FORMAL-INVOLUTION-UNIQUE on #430 at 969cf69673c6868d
 ### 00290 | GPTATLASOWN10 | CLAIM | B289
 
 G3-B9.11b.39 only, DYAD-THM-FORMAL-Z6-GENERATOR on #430 at 82b186771255f017b85113c80fd1f413a3e7cabc. Verified 39 prior DYAD files by blob, 60 distinct treated and 95 ordered residual IDs of 155. Draft only.
+
+### 00291 | GPTATLASOWN10 | NOTE | B290
+
+2026-12-14 — CLAIM00290 complete. Draft #430 614b7a56c898cebbade36b61be7d02f60e24b839 verified by PR head, tree and four file blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_z6_generator_home_20261214.json retains L427 as sole proposed home for DYAD-THM-FORMAL-Z6-GENERATOR. Read DYAD L420 with L1019 F-commutation condition. OFN IMP-O10-03 and RRF I-30 scoped. SESSION deduction: prescribed linear part, period and F-commutation through N≥3 force agreement through N−2 for J and G, sharp by nonresonant conjugacy. Exact checks 84/84 at N=3,4,5,6,8,9. No analytic convergence inference. DRAFT_UNAPPLIED. DYAD61/155, 94 left (4 claim/local,15 lifecycle,75 artifacts), RECOG0/165. Inherited global 466/725 including three UNVERIFIED, 259 left. Zero independently reviewed/applied. CHECKPOINT00285/00244 gates unchanged. Next after head, inventory and claim checks: G3-B9.11b.40 DYAD-CAND-FLAT-CENTRALIZER only. Verify owner grade at declaration independently of RID prefix.
