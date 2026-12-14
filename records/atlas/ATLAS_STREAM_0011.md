@@ -109,3 +109,7 @@ G3-B9.11c.03 only, DYAD-OPEN-SPIRAL-RESIDUAL at shared L382 on #430 a35a5bb2f954
 ### 00307 | GPTATLASOWN10 | CLAIM | B306
 
 G3-B9.11c.04 only, DYAD-OPEN-MORPHOLOGY on #430 8f72b9f02a188679f8dc62a3703bc17438a3b925. Check first-block split and limits of branch selection at Q₀=4. 47 prior files, 68 treated and 87 ordered residuals verified.
+
+### 00308 | GPTATLASOWN10 | NOTE | B307
+
+2026-12-14 — CLAIM00307 complete. Verified draft #430 28b5ef50a35899b68fe71989a4b3f58def17027f by PR head, tree and four file blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_open4_home_20261214.json retains OPEN 4 ACTIVE at L556. SESSION: paired arcs at Q₀=4 with identical Q₆ throughout [4.43,4.57] and sheet labels through step 7, divergent sheets at step 8 and Q₁₂ gap >0.8. 96/160-bit Arb runs. Lifted limits conditional on batch 11c.01 (80-bit rerun matched). Same wrapped attractor. Historical branch statistic UNVERIFIED. DRAFT_REFERRAL_NOT_SENT. 48 verified files, DYAD69/155, 86 left (11 lifecycle,75 artifacts), RECOG0/165. Global inherited 474/725 including three UNVERIFIED, 251 remaining. DRAFT_UNAPPLIED, zero independently reviewed/applied. CHECKPOINT00300 gates unchanged. Next after ref, inventory and claim checks: G3-B9.11c.05 DYAD-OPEN-LOW-Q-TRANSITION only.
