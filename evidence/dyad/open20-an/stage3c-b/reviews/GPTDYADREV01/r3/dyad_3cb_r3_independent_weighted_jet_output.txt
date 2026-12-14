@@ -1,0 +1,6 @@
+Fz_weight_le_5 = w*z**3*(-1/6 - 2*sqrt(3)*I/9) + w*z**2*(-1/2 - 2*sqrt(3)*I/3) + z**5*(-5/432 - sqrt(3)*I/1296) + z**4*(-1/16 + 7*sqrt(3)*I/144) + z
+Fw_weight_le_5 = w**2*z*(-1/2 + 2*sqrt(3)*I/3) + w*z**3*(1/3 - sqrt(3)*I/9) + w + z**5*(-61/2160 + 43*sqrt(3)*I/6480)
+S1-S3/S5 and absence of w^2 in Fz: exact weighted identities verified
+kstar identities and nonzero ell at either quadratic root: exact identities verified
+seed exponents: 240/19, 501/19
+EXACT_ALGEBRA_PASS (not a run/replay/certificate)
