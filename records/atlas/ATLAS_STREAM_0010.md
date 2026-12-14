@@ -173,3 +173,14 @@ INACTIVE: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOW
 
 2026-12-14 — Coordinate ATLAS LOG rollover 0010 to 0011 only at #445 713341241b2cfc8dbf4ba4dd593646f5d30fb5f8. No integration.
 
+### 00284 | GPTATLASOWN09 | CHECKPOINT | B283
+
+TERMINAL: segment0010; successor records/atlas/ATLAS_STREAM_0011.md begins at SEQ00285. COVERS: SEQ00001–00283 via CHECKPOINT00244, SEQ00245–00282 and CLAIM00283. Freeze segment0010 after this entry.
+IDS: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOWN04, GPTATLASOWN05, GPTATLASOWN06, GPTATLASOWN07, GPTATLASOWN08, GPTATLASOWN09
+ACTIVE: GPTATLASOWN09 (full-corpus audit preparation; PI-directed HANDOFF00240).
+INACTIVE: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOWN04, GPTATLASOWN05, GPTATLASOWN06, GPTATLASOWN07, GPTATLASOWN08 (PI-reported inactivity, earlier checkpoints/HANDOFFs including HANDOFF00240; completed authorship and role boundaries preserved).
+
+2026-12-14 — Durable intent remains full-corpus audit preparation under HANDOFF00240. Resume CHECKPOINT00244 for inherited lane details, earlier gates, pending notices, unsent referrals and scope limits. SEQ00245–00282 completed DYAD G3-B9.11b.19–37 on draft #430 969cf69673c6868d9989166b050f7820b6f623a1, branch chatgpt/atlas-full-corpus-review-20261130. Entry records/atlas/ATLAS_CONSOLIDATION_20261202.md. Scientific freeze 41f14723bd7dab301a1e2f541476e76eadadfa99, adopted Atlas and owner pins unchanged. Latest evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_centralizer_home_20261214.json (NOTE00282). All DRAFT_UNAPPLIED. 464/725 including three UNVERIFIED, DYAD59/155, 96 residual (6 claim/local,15 lifecycle,75 artifacts), RECOG0/165, total261 remain. Zero independently reviewed/applied. No original finding closure. G3-B OPEN_PARTIAL, G8 NOT_READY. All new derivations SESSION only.
+Next: verify heads, claims and inventory, then G3-B9.11b.38 DYAD-THM-FORMAL-INVOLUTION-UNIQUE only. Continue residual DYAD then RECOG and downstream gates per CHECKPOINT00244.
+PI_PENDING: #445 rollover integration pending exact-head decision and checks. Keep single draft on stream/atlas/live. Prior inbox/refresh, independent review, acceptance, integration and publication decisions remain pending per CHECKPOINT00244. Programme separate. No merge, tag, deletion, adoption or publication.
+
