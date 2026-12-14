@@ -29,3 +29,7 @@ G3-B9.11b.38 only, DYAD-THM-FORMAL-INVOLUTION-UNIQUE on #430 at 969cf69673c6868d
 ### 00289 | GPTATLASOWN10 | NOTE | B288
 
 2026-12-14 — CLAIM00288 complete. Draft #430 82b186771255f017b85113c80fd1f413a3e7cabc verified by PR head and all three file blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_involution_unique_home_20261214.json retains L426 as sole proposed home for DYAD-THM-FORMAL-INVOLUTION-UNIQUE, DYAD v6.4.24 §6.16 L1009–1017. Matched three SHA-256 pins, reran R0 certificate 7/7 at each N=6,8,12. SESSION only: involution and F-commutation through N with linear part −I force agreement through 2 floor(N/2)−1, sharp by even-degree conjugation. No convergence inference. DRAFT_UNAPPLIED. DYAD60/155, 95 left (5 claim/local,15 lifecycle,75 artifacts), RECOG0/165. Inherited global 465/725 including three UNVERIFIED, 260 left. Zero independently reviewed/applied. CHECKPOINT00285/00244 gates unchanged. Next after head, inventory and claim checks: G3-B9.11b.39 DYAD-THM-FORMAL-Z6-GENERATOR only.
+
+### 00290 | GPTATLASOWN10 | CLAIM | B289
+
+G3-B9.11b.39 only, DYAD-THM-FORMAL-Z6-GENERATOR on #430 at 82b186771255f017b85113c80fd1f413a3e7cabc. Verified 39 prior DYAD files by blob, 60 distinct treated and 95 ordered residual IDs of 155. Draft only.
