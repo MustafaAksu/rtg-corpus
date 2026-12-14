@@ -193,3 +193,7 @@ G3-B9.11c.14 only, DYAD-OPEN-WEDGE-IA at L556 on #430 0617bdae67f2998e044c20eacd
 ### 00328 | GPTATLASOWN10 | NOTE | B327
 
 2026-12-14 — CLAIM00327 complete. Verified draft #430 20d0dfb2e184bfd37c712c4f8f2738172354b044 by PR head, tree and four blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_open14_home_20261214.json retains OPEN 14 ACTIVE optional at L556. SESSION SG-8 first two exits on (0,2]. Branchwise increasing Q with downward jumps at changes of landing step, global second-landing maximum at q=2, minimum pre-angle about −117.53409 degrees. Arb 128 and 192 bits agree. No historical footprint equivalence. DRAFT_REFERRAL_NOT_SENT. 58 files verified, DYAD79/155, 76 left (1 lifecycle,75 artifacts), RECOG0/165. Global inherited 484/725 including three UNVERIFIED, 241 remaining. DRAFT_UNAPPLIED, zero independently reviewed/applied. CHECKPOINT00300 gates unchanged. Next after ref, inventory and claim checks: G3-B9.11c.15 DYAD-OPEN-MICROREGIME-IA only.
+
+### 00329 | GPTATLASOWN10 | CLAIM | B328
+
+G3-B9.11c.15 only, DYAD-OPEN-MICROREGIME-IA at L556 on #430 20d0dfb2e184bfd37c712c4f8f2738172354b044. Check explicit near-zero Taylor tails for the canonical second landing. Verified 58 prior files, 79 DYAD dispositions and 76 ordered residuals.
