@@ -65,3 +65,19 @@ G3-B9.11b.42 only, DYAD-THM-SMOOTH-EMBEDDING on #430 at 208565d7b19884c3811c6d89
 ### 00298 | GPTATLASOWN10 | CLAIM | B297
 
 G3-B9.11b.43 only, DYAD-THM-SMOOTH-EQUIVARIANT-CHART on #430 at da166b25b012e71fcbca8b327b70ccdb43a35c6b. Verified 43 prior DYAD files by blob, 64 distinct treated and 91 ordered residual IDs of 155. Draft only.
+
+### 00299 | GPTATLASOWN10 | NOTE | B298
+
+2026-12-14 — CLAIM00298 complete. Draft #430 252bf96e2507ca1c11dd0a8efd6b5e4a3c901a2f verified by head, tree and four file blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_chart_home_20261214.json retains L433, proposes GEN/OFN/RRF navigation corrections. SESSION only: inverse averaging gauge, B-6 convergence criterion and exact degree-ten transport. 32/32 checks, P1-4 historical replay UNVERIFIED. DRAFT_REFERRAL_NOT_SENT.
+
+### 00300 | GPTATLASOWN10 | CHECKPOINT | B299
+
+COVERS: SEQ00001–00299 via CHECKPOINT00285, its inherited CHECKPOINT00244/00284 and SEQ00286–00299.
+IDS: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOWN04, GPTATLASOWN05, GPTATLASOWN06, GPTATLASOWN07, GPTATLASOWN08, GPTATLASOWN09, GPTATLASOWN10
+ACTIVE: GPTATLASOWN10 (full-corpus audit preparation, HANDOFF00287).
+INACTIVE: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOWN04, GPTATLASOWN05, GPTATLASOWN06, GPTATLASOWN07, GPTATLASOWN08, GPTATLASOWN09 (CHECKPOINT00285 and PI-directed HANDOFF00287). Prior authorship preserved.
+
+2026-12-14 — Continue full-corpus audit preparation on chatgpt/atlas-full-corpus-review-20261130, draft #430 252bf96e2507ca1c11dd0a8efd6b5e4a3c901a2f. Entry records/atlas/ATLAS_CONSOLIDATION_20261202.md. Scientific freeze 41f14723bd7dab301a1e2f541476e76eadadfa99. G3-B9.11b.38–43 complete in draft. Latest NOTE00299 JSON. 44 DYAD files by blob, 65 distinct treated of 155, 90 ordered residual (0 claim/local,15 lifecycle,75 artifacts). RECOG0/165. Global inherited 470/725 including three UNVERIFIED, 255 left. All DRAFT_UNAPPLIED, zero independently reviewed/applied. No original finding closure. G3-B OPEN_PARTIAL, G8 NOT_READY. No outstanding OWN10 claim.
+Preserve CHECKPOINT00244 for inherited lane details, earlier gates, notices, unsent referrals and scope limits. SEQ00289–00299 deductions remain SESSION only. Keep finite precision, cubic contact, F1–F3, E2 and chart arguments separate from adopted owner results. Additional draft referrals in batches 40–43 unsent. Batch 42 two script pairs and batch 43 historical P1-4 replay UNVERIFIED.
+Next: recheck refs/claims and inventory, claim DYAD-OPEN-TRANSPORT-HIGH-Q only as first lifecycle item. Check shared homes without double counting. Continue lifecycle, artifacts, RECOG then outstanding gates per CHECKPOINT00244.
+PI_PENDING: #445 rollover integration pending exact-head decision and checks. Keep single draft on stream/atlas/live. Prior inbox/refresh, independent review, acceptance, integration and publication decisions remain pending per CHECKPOINT00244. Programme separate. No merge, tag, deletion, adoption or publication.
