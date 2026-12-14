@@ -1,0 +1,883 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.31",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN09",
+  "claim": "00269",
+  "parent": "d96ac719a5c9af74d361d344c07245c9c81610ca",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+    },
+    "RECOG": {
+      "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+      "tag": "recog-v0.3.27",
+      "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p0_candidate_home_20261212.json",
+      "git_blob": "bcc7c784fc5f8fe4a643109f38fda7a47c709bca"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q3_deg2_cancel_home_20261212.json",
+      "git_blob": "7a0acdc186ebf0207fbd7a46749d529abe378dee"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q403_phaselaw_home_20261212.json",
+      "git_blob": "7e71ee1c6d802993f690cec140f11160951671ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_protection_matrix_home_20261212.json",
+      "git_blob": "6b53762248d4c3022117385bf5c4d19a63f5e1dc"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_export_contract_home_20261212.json",
+      "git_blob": "030a4c43e09f81923b7ae17e7419a2fa8b3557ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_home_20261212.json",
+      "git_blob": "e2fdbaa7125c1d0b8b126d2bb176479c166edb84"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_obs_home_20261212.json",
+      "git_blob": "f22398825118570a0870d3ea385bf86735adcc8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_radial_home_20261213.json",
+      "git_blob": "67a205dba0418977428135b31eb7030ffd364ae1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_prim_ctr_home_20261213.json",
+      "git_blob": "c58d5955e5fa0cffd1b17d856750e96144b6ffeb"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_inv_home_20261213.json",
+      "git_blob": "c0bf244bed791e7b4195bb3f2d7934015ae55a3a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_rem_home_20261213.json",
+      "git_blob": "1b51cf9189f691dfdf3c5a0add280d9213af98a1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_c7_sharp_home_20261213.json",
+      "git_blob": "0e14d557804a8fabb6b81a7d7a5c9868f7574180"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_deg10_home_20261213.json",
+      "git_blob": "1a11859e58869e55618272e08bc2b9338c650084"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_leading_home_20261214.json",
+      "git_blob": "b36c3e6d882afffe090bdf7f7081ab5159b59fb3"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_spiral_rem_home_20261214.json",
+      "git_blob": "5d0ba9e610dbc5d86a4164f83d794b35553c0d13"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_home_20261214.json",
+      "git_blob": "c008d3946837514ebdbccac9566fe9a61a0b53f6"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_bounds_home_20261214.json",
+      "git_blob": "9d7d86e78df8e4aafc363a2a4e5bbece6d0597f8"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_asymptotic_phase_home_20261214.json",
+      "git_blob": "cbffa0c5d879c5b7b002d65adeda65e3a2b6fa8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_primitive_phase_remainder_home_20261214.json",
+      "git_blob": "836dd9451f635e23881a19f89c333e3fc9c74805"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 457,
+    "cumulative_B9_dispositions": 458,
+    "remaining_prior_identity_rows": 267,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 1,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 53,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 12,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 0,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-THM-OPEN21-SHARP-ROWS",
+      "home": 381,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_CONDITIONAL_OPEN21_SHARP_ROWS_WITH_ORIGINAL_TRANSPORT",
+      "scope": "Conditional on RECOG-THM-R9-SHARPENED-ROWS only for matching primitive starts and NF-REM windows.",
+      "repair": "Retain sole D2.L2 L381. Keep RECOG-THM-R9-SHARPENED-ROWS as the explicit premise, the published K′, both primitive windows and the original OPEN21 result. Exclude the separate C7 rows. Distinguish S1 arithmetic from any R9 proof replay.",
+      "findings": [],
+      "evidence": "S1 six gates and five negative controls reproduced, output hashes verified. SESSION signed transport checked separately.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 894,
+        "decl_text": "`[THM]` `[assuming: RECOG-THM-R9-SHARPENED-ROWS]` [RID: DYAD-THM-OPEN21-SHARP-ROWS] `[v6.4.24]` `[proof: proof of DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER with the R9 constant replaced + exact-rational certificate]` `[scope: as DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER — rows A, B of NF-REM, not mixed; primitive start $W_0$]` `[import: RTG_RELATIONAL_RECOGNITION_DSN v0.3.26 §6.13a | RECOG-THM-R9-SHARPENED-ROWS; the entry is byte-identical at v0.3.27]` **Primitive-variable phase remainder, sharpened R9 rows.** With $\\mathcal P_2$, $M_W$ and $w_j$ as in DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER, for $0<|W_0|\\le w_j$:",
+        "statement_ranges": [
+          [
+            774,
+            774
+          ],
+          [
+            793,
+            795
+          ],
+          [
+            843,
+            848
+          ],
+          [
+            859,
+            864
+          ],
+          [
+            882,
+            892
+          ],
+          [
+            894,
+            904
+          ],
+          [
+            1071,
+            1076
+          ],
+          [
+            1193,
+            1193
+          ],
+          [
+            1511,
+            1511
+          ],
+          [
+            1581,
+            1581
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              774,
+              774
+            ],
+            "text": "`[DEF]` **Objects.** $T(\\rho,\\eta)=(\\rho-\\sin\\eta,\\ \\eta+e^\\rho-1-\\sin\\eta)$, $F=T^6$; $\\mathcal L(\\rho,\\eta)=\\rho-\\tfrac\\eta2+i\\tfrac{\\sqrt3}{2}\\eta$ (the §1 Birkhoff frame, lifted local phase, no wrapping seam); $f=\\mathcal L T\\mathcal L^{-1}$, $F_W=f^{\\circ6}$, $Q_{\\rm prim}=|W|^2$. $\\lambda=\\tfrac{1+i\\sqrt3}{2}$ (branch fixed). Chart: $W=h(z,\\bar z)$ with $h=\\mathrm{id}+h_2+\\cdots+h_6$ the exact additive polynomial (23 nonzero coefficients incl. linear, all in $\\mathbb{Q}(i\\sqrt3)$) determined by the one-step homological equation with the **resonant monomial coefficients of each $h_n$ set to zero** (resonance $a-b-1\\equiv0\\bmod6$); complete table: `DYAD_RETURN_ENCLOSURE_P2B_v2_evidence.zip` → `DYAD_RETURN_ENCLOSURE_P2B_v2/outputs/certificate.json`, keys `jets.h_degree6`, `jets.J_through6` (hash in the installation manifest). $q=|z|^2$. Notation used below: $P:=\\mathcal J_{\\le6}F_W$; $D_{\\rm poly}:=P\\circ h-h\\circ J$; $M(s)$ the coefficient-modulus majorant of $h-\\mathrm{id}$ (DYAD-THM-NF-INV), $H(s):=s+M(s)$; $\\Psi(s):=s+(e^{as}-1-as)+(\\sinh as-as)$ with $a=\\tfrac76$, $S_0(s):=s$, $S_{j+1}(s):=\\Psi(S_j(s))$; primitive iterates $Q_m:=Q_{\\rm prim}(F^mx)$, normalized iterates $q_m:=|\\widehat F^m z|^2$ — these two sequences are **not** identified by the coordinate-comparison inequalities. Decimal values quoted in parentheses are approximations of exact rational certificate quantities. $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact maps on their proved domains; $n$, $J$ are their **finite jets**."
+          },
+          {
+            "range": [
+              793,
+              795
+            ],
+            "text": "`[THM]` `[proof: majorant + contraction mapping]` `[RID: DYAD-THM-NF-INV]` **Quantitative inverse chart.** With $M(s)=\\tfrac7{12}s^2+\\tfrac{39}{500}s^3+\\tfrac{14}{125}s^4+\\tfrac{11}{250}s^5+\\tfrac1{20}s^6$ (coefficient-modulus ceilings of $h-\\mathrm{id}$; degree 2 exact), $R=\\tfrac1{10}$: $\\kappa=M'(R)=\\tfrac{358439}{3000000}<\\tfrac18$, $R-M(R)>\\tfrac9{100}$, $M(R)/R<\\tfrac1{16}$, $M''(R)=\\tfrac{368381}{300000}$. Hence $h$ is injective on $|z|\\le\\tfrac1{10}$ (segment integration, $h$ treated as a real $\\mathbb R^2$ map), $h^{-1}$ exists on $|W|\\le\\tfrac9{100}$ by the contraction $z\\mapsto W-(h(z)-z)$, $\\|Dh^{-1}\\|_2<\\tfrac87$, $\\|Dh^{-1}-I\\|_2<\\tfrac17$, and on $|z|\\le\\tfrac1{10}$\n$$\\tfrac{15}{16}|z|\\le|h(z)|\\le\\tfrac{17}{16}|z|,\\qquad \\tfrac{225}{256}|z|^2\\le Q_{\\rm prim}\\bigl(\\mathcal L^{-1}h(z)\\bigr)\\le\\tfrac{289}{256}|z|^2 .$$\nThese are comparison inequalities; $Q_{\\rm prim}$ is **not** identified with $q=|z|^2$, and the primitive comparator transports as $\\overline{h(z_a)}\\,h(z_b)$, not $\\bar z_az_b$."
+          },
+          {
+            "range": [
+              843,
+              848
+            ],
+            "text": "`[DEF]` `[v6.4.15]` **Lifted asymptotic phases.** For an orbit $z_m=\\widehat F^m(z_0)$ in a row disk, $W_m=h(z_m)$: $\\Theta_z(m)=\\Theta_z(0)+\\sum_{j<m}\\operatorname{Arg}(z_{j+1}/z_j)$, $\\Theta_W(m)=\\Theta_W(0)+\\sum_{j<m}\\operatorname{Arg}(W_{j+1}/W_j)$ with the tie $\\Theta_W(0):=\\Theta_z(0)+D_\\Theta(z_0)$; $\\Psi_z(m)=\\Theta_z(m)-\\tau\\log q_m$ (the $C_z$-track phase of RECOG-THM-R9-MEMORY), $\\Psi_W(m)=\\Theta_W(m)-\\tau\\log Q_m$; memories $M=\\Psi_\\infty-\\Psi_z(0)$, $M_W=\\Psi_{W,\\infty}-\\Psi_W(0)$ (independent of the initial lift). Static offset $\\Delta_0(z):=D_\\Theta(z)-\\tau\\log(1+D_Q(z)/q)$.\n\n`[ALG]` [RID: DYAD-ALG-OPEN3-PHASE-OFFSET] `[v6.4.15]` `[scope: chart of DYAD-ALG-NF6; row disks; $z=re^{i\\Theta}$]` **Exact offset and leading terms.** (P4-0) $\\Psi_W(m)-\\Psi_z(m)=\\Delta_0(z_m)$ for every $m$ (telescoping of $S_\\Theta$ as real numbers, and $Q=q+D_Q$). Leading terms:\n$$\\Delta_1=[\\Delta_0]_1=D_{\\Theta,1}-\\tau D_3/q=r\\bigl[\\tfrac{17\\sqrt3}{36}\\cos\\Theta-\\tfrac1{12}\\sin\\Theta-\\tfrac{7\\sqrt3}{72}\\cos3\\Theta+\\tfrac18\\sin3\\Theta\\bigr],$$\n$$\\Delta_2=[\\Delta_0]_2=r^2\\bigl[\\tfrac{\\sqrt3}{108}+\\tfrac{\\sqrt3}{1296}\\cos2\\Theta+\\tfrac7{432}\\sin2\\Theta-\\tfrac{\\sqrt3}{324}\\cos4\\Theta-\\tfrac5{108}\\sin4\\Theta-\\tfrac{\\sqrt3}{1728}\\cos6\\Theta-\\tfrac5{576}\\sin6\\Theta\\bigr].$$\n$\\Delta_1$ has harmonics $\\pm1,\\pm3$, zero angular mean, and is nonzero (on $\\Theta=0$: $\\tfrac{3\\sqrt3}8r$); $\\Delta_2$ has harmonics $0,\\pm2,\\pm4,\\pm6$. *Certificate:* DYAD-ART-OPEN3-P4 (`dyad_open3_p4_exact.py`; two routes — unit-circle Laurent arithmetic and real ray series compared at 60 digits, the latter internal to the same script; six negative controls fail). `[ALG]` `[scope: formal second order; remainder certified separately, OPEN 21]` **Primitive-variable form.** With $h^{-1}(W)=W-h_2(W)+O(|W|^3)$: $M_W(W_0)=-\\Delta_1(W_0)+Q_0[c_{\\rm iso}+\\Lambda_1(\\Theta_{W_0})]+P_{W2}(W_0)+O(Q_0^{3/2})$ with $P_{W2}=-\\Delta_2+D\\Delta_1[h_2]=|W|^2\\bigl[-\\tfrac{5\\sqrt3}{27}+\\tfrac{47\\sqrt3}{1296}\\cos2\\Theta-\\tfrac{19}{432}\\sin2\\Theta-\\tfrac{11\\sqrt3}{324}\\cos4\\Theta+\\tfrac1{54}\\sin4\\Theta-\\tfrac{\\sqrt3}{1728}\\cos6\\Theta-\\tfrac5{576}\\sin6\\Theta\\bigr]$; hence the $Q_0$-order isotropic coefficient on the raw track is $c_{\\rm iso}+\\langle P_{W2}\\rangle=-\\tfrac{\\sqrt3}3$ (arithmetic identity; no interpretation claimed). This expansion is formal at second order and is not itself a `[THM]`; its $O(Q_0^{3/2})$ remainder in primitive variables is certified separately by `DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER` (OPEN 21, `[assuming: RECOG-THM-R9-MEMORY]`)."
+          },
+          {
+            "range": [
+              859,
+              864
+            ],
+            "text": "`[THM]` `[assuming: hypotheses stated in the entry]` [RID: DYAD-THM-OPEN3-ASYMPTOTIC-PHASE] `[v6.4.15]` `[scope: orbits starting in a row disk; disks forward-invariant by NF-REM]` **Asymptotic-phase transfer.**\n- **T1 (limit equality)** `[THM]` `[assuming: RECOG-THM-R9-MEMORY]`: $|\\Psi_W(m)-\\Psi_z(m)|\\le K_0\\sqrt{q_m}\\le K_0\\sqrt{q_0/(1+\\tfrac12q_0m)}\\to0$; hence, where $\\Psi_z(m)\\to\\Psi_\\infty$ (R9, $C_z$ track, its certified rows), $\\Psi_{W,\\infty}=\\Psi_\\infty$. Not an independent existence theorem for $\\Psi_\\infty$. Leading-order rate `[ALG]`: $\\Psi_W(m)-\\Psi_\\infty=\\Delta_1(z_m)+O(q_m)$, an $O(m^{-1/2})$ spiral with logarithmically winding angle.\n- **T2 (finite-start offset)** `[THM]` `[assuming: T1]`: $M_W-M=-\\Delta_0(z_0)$, $|M_W-M+\\Delta_1(z_0)|\\le K_1q_0$, $|M_W-M|\\le K_0\\sqrt{q_0}$; the leading $-\\Delta_1(z_0)$ is $O(\\sqrt{q_0})$, nonzero, and larger than R9's $O(q_0)$ memory — the quantitative reason R9 is not read on the raw track (SG-R14).\n- **Chart-variable memory law** `[THM]` `[assuming: RECOG-THM-R9-MEMORY]`: $M_W(z_0)=-\\Delta_1(z_0)-\\Delta_2(z_0)+q_0[c_{\\rm iso}+\\Lambda_1(\\Theta_0)]+E$, $|E|\\le C_2q_0^2+K_2q_0^{3/2}$, with R9's own $C_2$ and $q_0$ windows ($517$, $\\tfrac1{400}$; $163$, $\\tfrac1{1600}$) on the matching NF-REM row; $z_0=h^{-1}(W_0)$.\n\n`[DEF]` `[v6.4.15]` **Recorded distinctions.** (i) T1 depends on R9's limit and is not a new existence theorem. (ii) The primitive-variable expansion of DYAD-ALG-OPEN3-PHASE-OFFSET is formal at second order; its remainder is certified by DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER (OPEN 21), and the chart-variable law by DYAD-THM-OPEN3-ASYMPTOTIC-PHASE. (iii) $M_W$ is the primitive asymptotic-phase memory defined above; no statement is made about the comparator $C_W^{(h)}$. (iv) [NUM] illustration (not a proof input): the P4-0 identity holds along 6 primitive orbits × 4000 blocks to $\\le1.5\\cdot10^{-40}$; sampled $|\\Psi_W-\\Psi_z|/\\sqrt{q_m}\\le0.792$, $|\\Delta_0-\\Delta_1|/q\\le0.075$, $|\\Delta_0-\\Delta_1-\\Delta_2|/q^{3/2}\\le0.139$; primitive expansion matches $-P_{W2}$ to $1.4\\cdot10^{-13}$."
+          },
+          {
+            "range": [
+              882,
+              892
+            ],
+            "text": "`[THM]` `[assuming: RECOG-THM-R9-MEMORY]` [RID: DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER] `[v6.4.17]` `[proof: function-level decomposition + analytic majorants + exact-rational certificate]` `[scope: rows A, B of NF-REM, not mixed; primitive start $W_0$]` **Certified primitive-variable phase remainder.** Let $\\mathcal P_2(W_0)=-\\Delta_1(W_0)+Q_0[c_{\\rm iso}+\\Lambda_1(\\Theta_{W_0})]+P_{W2}(W_0)$, $P_{W2}=-\\Delta_2+D\\Delta_1[h_2]$, be the adopted second-order form of DYAD-ALG-OPEN3-PHASE-OFFSET, and $M_W$ the primitive asymptotic-phase memory of DYAD-THM-OPEN3-ASYMPTOTIC-PHASE. For $0<|W_0|\\le w_j$:\n$$|M_W-\\mathcal P_2(W_0)|\\le K'_jQ_0^{3/2}+C_{2,j}\\bigl(\\tfrac{256}{225}\\bigr)^2Q_0^2\\qquad\\text{(primary)},\\qquad |M_W-\\mathcal P_2(W_0)|\\le K_jQ_0^{3/2}\\qquad\\text{(secondary)},$$\n\n| Row | Chart disk | Primitive domain $w_j$ | $K'_j$ | $C_{2,j}$ (R9) | $C_{2,j}(256/225)^2$ | $K_j$ |\n|---|---|---|---|---|---|---|\n| A | $\\lvert z\\rvert\\le\\tfrac1{20}$ | $\\tfrac3{64}$ | $\\tfrac{3951}{1000}$ | $517$ | $\\tfrac{33882112}{50625}$ | $\\tfrac{8831}{250}$ |\n| B | $\\lvert z\\rvert\\le\\tfrac1{40}$ | $\\tfrac3{128}$ | $\\tfrac{971}{250}$ | $163$ | $\\tfrac{10682368}{50625}$ | $\\tfrac{883}{100}$ |\n\n$K'_j$ is the published ceiling of the exact rational majorant ($3.95020\\ldots$, $3.88362\\ldots$); $K_j$ is the published ceiling of $K'_j+C_{2,j}(256/225)^2w_j$ built from the published $K'_j$. Constants are majorant suprema. *Proof outline* (full text in the record): with $z_0=h^{-1}(W_0)$, the adopted chart-variable memory law defines $E$, $|E|\\le C_2q_0^2+K_2q_0^{3/2}$, and the exact identity $M_W-\\mathcal P_2=E+T_{\\Delta1a}+T_{\\Delta1b}+T_{\\Delta2}+T_{\\rm iso}+T_{\\Lambda a}+T_{\\Lambda b}$ holds at function level. Domains: $|W_0|\\le\\tfrac{15}{16}r_j$ gives $|z_0|\\le r_j$ (and R9's window), $|z_0-W_0|<|W_0|/15$, segment points $|\\xi|\\ge\\tfrac{14}{15}|W_0|$ (DYAD-THM-NF-INV). Inverse remainder $|z_0-W_0+h_2(W_0)|\\le c_{\\rm inv}|W_0|^3$ ($c_{\\rm inv}^A\\le\\tfrac{467}{500}$, $c_{\\rm inv}^B\\le\\tfrac{927}{1000}$) from $M(s)$, with $M(s)-\\tfrac7{12}s^2$ checked as a majorant of degrees $\\ge3$ by certified upper bounds. $\\Lambda_1(\\Theta)=\\tfrac{43\\sin6\\Theta-5611\\sqrt3\\cos6\\Theta}{1270080}$ and $c_{\\rm iso}=-\\tfrac{4\\sqrt3}{27}$ reproduced exactly from the adopted $\\mu,a_{32},a_{05}$; $\\|\\Lambda_1\\|_\\infty=\\tfrac{\\sqrt{481897}}{90720}$, $\\|\\Lambda_1'\\|_\\infty=\\tfrac{\\sqrt{481897}}{15120}$. Each part is nondecreasing in $|W_0|$ by its algebraic structure, so it is evaluated at $w_j$ in exact rational arithmetic. *Certificate:* DYAD-ART-OPEN21-P5 (28 gates; negative controls `neg_dropDh2`, `neg_noTL`, `neg_noC2`, `neg_mix`, `neg_Mdeg3`, `neg_raw`, `neg_Kround` exit 1; reviewer replay byte-identical). On adoption this certifies the $O(Q_0^{3/2})$ remainder that the v6.4.15 entry of DYAD-ALG-OPEN3-PHASE-OFFSET records as `[ALG]` `[scope: formal]`; that entry is kept unchanged as the v6.4.15 record.\n\n`[DEF]` `[v6.4.17]` **Recorded distinctions.** (i) Conditional on RECOG-THM-R9-MEMORY: $M_W$ exists through T1, and the starting chart-variable memory law is conditional on R9. R9 is used at **statement level only** (RECOG v0.3.20 §6.13a–6.14: $\\Lambda_1$, $c_{\\rm iso}$, $C_2$, rows, $C_z$ observable); RECOG's internal Arb certificate and proof record were not available and are not re-certified. (ii) The R9 term $C_{2,j}(256/225)^2Q_0^2$ is kept separate from the new P5 error $K'_j$; it dominates the single constant $K_j$, especially on row A. (iii) [NUM] illustration (not a proof input): on 64 primitive orbits ($10^6$ blocks each; 4 radii × 8 angles per row) the estimator $\\widehat M_W(m)=\\Psi_W(m)-\\Delta_0(z_m)+q_m[c_{\\rm iso}+\\Lambda_1(\\Theta_z(m))]-\\Psi_W(0)$, $|\\widehat M_W-M_W|\\le C_2q_m^2$, gives $|\\widehat M_W-\\mathcal P_2|/Q_0^{3/2}\\le0.346$, nearly constant over an $8\\times$ range of $|W_0|$; all samples within the finite-time bound. This does not prove the absence of higher-order terms. (iv) T1, T2 and the chart-variable memory law keep their adopted grades; no statement on $C_W^{(h)}$."
+          },
+          {
+            "range": [
+              894,
+              904
+            ],
+            "text": "`[THM]` `[assuming: RECOG-THM-R9-SHARPENED-ROWS]` [RID: DYAD-THM-OPEN21-SHARP-ROWS] `[v6.4.24]` `[proof: proof of DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER with the R9 constant replaced + exact-rational certificate]` `[scope: as DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER — rows A, B of NF-REM, not mixed; primitive start $W_0$]` `[import: RTG_RELATIONAL_RECOGNITION_DSN v0.3.26 §6.13a | RECOG-THM-R9-SHARPENED-ROWS; the entry is byte-identical at v0.3.27]` **Primitive-variable phase remainder, sharpened R9 rows.** With $\\mathcal P_2$, $M_W$ and $w_j$ as in DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER, for $0<|W_0|\\le w_j$:\n$$|M_W-\\mathcal P_2(W_0)|\\le K'_jQ_0^{3/2}+C'_{2,j}\\bigl(\\tfrac{256}{225}\\bigr)^2Q_0^2\\qquad\\text{(primary)},\\qquad |M_W-\\mathcal P_2(W_0)|\\le S_jQ_0^{3/2}\\qquad\\text{(secondary)},$$\n\n| Row | Chart disk | Primitive domain $w_j$ | $K'_j$ (unchanged) | $C'_{2,j}$ (sharpened R9) | $C'_{2,j}(256/225)^2$ | $S_j$ | adopted $K_j$ |\n|---|---|---|---|---|---|---|---|\n| A | $\\lvert z\\rvert\\le\\tfrac1{20}$ | $\\tfrac3{64}$ | $\\tfrac{3951}{1000}$ | $259.2$ | $\\tfrac{1048576}{3125}$ | $\\tfrac{492}{25}$ | $\\tfrac{8831}{250}$ |\n| B | $\\lvert z\\rvert\\le\\tfrac1{40}$ | $\\tfrac3{128}$ | $\\tfrac{971}{250}$ | $81.49$ | $\\tfrac{133513216}{1265625}$ | $\\tfrac{6357}{1000}$ | $\\tfrac{883}{100}$ |\n\n$S_j$ is the three-decimal ceiling of $K'_j+C'_{2,j}(256/225)^2w_j$ (exact values $19.67964$ and $6.356466963\\ldots$). *Proof.* In the proof outline of DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER, R9 enters only through the error $E$ of the chart-variable memory law, $|E|\\le C_2q_0^2+K_2q_0^{3/2}$; $K_2$ and the $T$-terms are Dyadic's own, so the bound is affine in $C_2$ through $C_2q_0^2\\le C_2(256/225)^2Q_0^2$. By RECOG-THM-R9-SHARPENED-ROWS the statement of RECOG-THM-R9-MEMORY holds with $C'_2=259.2$ ($q_0\\le\\tfrac1{400}$) and $C'_2=81.49$ ($q_0\\le\\tfrac1{1600}$) on the same rows. Hence, inside this proof, the memory law holds with $|E|\\le C'_{2,j}q_0^2+K_2q_0^{3/2}$ on the matching row, and every other step is unchanged. *Certificate:* DYAD-ART-OPEN21-SHARP-ROWS (exact rationals; gates G0–G5; five negative controls).\n\n`[DEF]` `[v6.4.24]` **Recorded distinctions.** (i) DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER keeps its statement, rows and `[assuming: RECOG-THM-R9-MEMORY]`; this entry is a separate result. (ii) It is conditional on RECOG-THM-R9-SHARPENED-ROWS at statement level and is not unconditional in R9; RECOG's certificate is not rerun here. (iii) The $-$C7 rows (RECOG-THM-R9-SHARPENED-ROWS-C7) are not used. (iv) $K'_j$ is used at statement level, as the adopted published ceiling; the P5 certificate is not in the repository (`records/dyad/DYAD_SOURCE_RECOVERY_LIST.md`). (v) The R9 term is still the larger part of $S_A$ ($15.729$ of $19.680$). No optimality is claimed."
+          },
+          {
+            "range": [
+              1071,
+              1076
+            ],
+            "text": "- `[THM]` [import: RECOG v0.3.22 §6.13a | RECOG-THM-R9-MEMORY] track $C_z$ in the chart of DYAD-ALG-NF6; rows $(C_2,q_0)=(517,\\tfrac1{400})$ on $|z|\\le\\tfrac1{20}$ and $(163,\\tfrac1{1600})$ on $|z|\\le\\tfrac1{40}$, not mixed. Used by DYAD-THM-OPEN3-ASYMPTOTIC-PHASE (T1, memory law) and DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER. Custody: RECOG.\n- [RID: RECOG-THM-R9-SHARPENED-ROWS] :: the statement of RECOG-THM-R9-MEMORY holds with $(C_2',q_{\\max})=(259.2,\\tfrac1{400})$ on $|z|\\le\\tfrac1{20}$ and $(81.49,\\tfrac1{1600})$ on $|z|\\le\\tfrac1{40}$, rows not mixed :: RTG_RELATIONAL_RECOGNITION_DSN v0.3.26 §6.13a :: the R9 constant of DYAD-THM-OPEN21-SHARP-ROWS (§6.14) :: scope of RECOG-THM-R9-MEMORY, per row; the $-$C7 rows are not imported\n  Source status: `[THM]` in the inspected source.\n  Depends on: RECOG-THM-R9-MEMORY and RECOG-ALG-R9-SUM-LEMMA (RECOG's proof); no local bridge is required (same chart, rows and observable as the RECOG-THM-R9-MEMORY import above).\n  Verification: source statement inspected at `recog-v0.3.26` and read from the tag by DYAD-ART-OPEN21-SHARP-ROWS (gate G0); RECOG's certificate not rerun.\n  Synchronization: the entry is byte-identical at `recog-v0.3.27`; custody RECOG. The RECOG-THM-R9-MEMORY row above keeps its pin."
+          },
+          {
+            "range": [
+              1193,
+              1193
+            ],
+            "text": "- [RID: DYAD-ART-OPEN21-SHARP-ROWS] `[v6.4.24]` :: `evidence/dyad/scripts/dyad_s1_open21_sharp_rows_cert.py` (SHA-256 `325c2a8a787a5660d5acc243e5b27fcfc91fc225460b0ada9d4b52464c0130ef`); outputs `evidence/dyad/s1-open21-sharp/`; design and review record `records/dyad/DYAD_S1_OPEN21_SHARP_ROWS_DESIGN.md` :: exact-rational certificate of $S_A$, $S_B$: inputs read from the tags `dyad-v6.4.23` and `recog-v0.3.26` (G0), adopted table reproduced (G1), windows (G2), constant used (G3), outward minimal ceilings (G4), $S_j<K_j$ (G5); controls C7, MIX, FLOOR, NOFACTOR, W2 exit 1 :: evidence for DYAD-THM-OPEN21-SHARP-ROWS at constant level; OWNER-RUN"
+          },
+          {
+            "range": [
+              1511,
+              1511
+            ],
+            "text": "| `DYAD-THM-OPEN21-SHARP-ROWS` | THM `[assuming: RECOG-THM-R9-SHARPENED-ROWS]` — new in v6.4.24 | as DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER; rows not mixed | §6.14 | DYAD-ART-OPEN21-SHARP-ROWS | `325c2a8a…30ef` | exact rational | constants $S_A$, $S_B$ only; $K'_j$ and R9 at statement level |"
+          },
+          {
+            "range": [
+              1581,
+              1581
+            ],
+            "text": "| `DYAD-THM-OPEN21-SHARP-ROWS` | 3 Nov 2026 (certificate; gates G0–G5, five controls) | not recorded (co-owner source review, PR #150 reviews `5748327144`, `5748500129`) | not recorded | co-owner rational pre-check ($19.679640$, $6.356467$) | $K'_j$ at statement level (P5 certificate not in the repository); RECOG's certificate not rerun |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 381,
+        "id": "DYAD-THM-OPEN21-SHARP-ROWS",
+        "old_text": "DYAD-THM-OPEN21-SHARP-ROWS THM·c | sc: as DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER — rows A, B of NF-REM, not mixed; primitive start W₀, 0<|W₀|≤w_j; 𝒫₂, M_W, w_j as there | if RECOG-THM-R9-SHARPENED-ROWS: |M_W−𝒫₂(W₀)|≤K′_jQ₀^{3/2}+C′_{2,j}(256/225)²Q₀² (primary) and ≤S_jQ₀^{3/2} (secondary); row A w=3/64: K′=3951/1000 (unchanged), C′₂=259.2, S=492/25 (adopted single K=8831/250); row B w=3/128: K′=971/250, C′₂=81.49, S=6357/1000 (adopted 883/100); S_j = three-decimal ceiling of K′_j+C′_{2,j}(256/225)²w_j (exact 19.67964, 6.356466963…) | ¬ unconditional; rows not mixed; RECOG's −C7 rows are not imported; DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER and its rows are unchanged | cert DYAD-ART-OPEN21-SHARP-ROWS (exact rationals, gates G0–G5, five negative controls; OWNER-RUN; RECOG's certificate not rerun) | <RECOG-THM-R9-SHARPENED-ROWS (pin recog-v0.3.26 §6.13a; the entry is byte-identical at recog-v0.3.27) | @DYAD§6.14",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Retain sole D2.L2 L381. Keep RECOG-THM-R9-SHARPENED-ROWS as the explicit premise, the published K′, both primitive windows and the original OPEN21 result. Exclude the separate C7 rows. Distinguish S1 arithmetic from any R9 proof replay."
+      },
+      "prior_candidates": [
+        [
+          381,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "recog-v0.3.26",
+          "git_blob": "5d7abce3f45631e25375a574005e2666d4c4f187",
+          "range": [
+            660,
+            660
+          ],
+          "text": "`[THM]` [RID: RECOG-THM-R9-SHARPENED-ROWS] [scope: as RECOG-THM-R9-MEMORY and RECOG-THM-R9-COMPARATOR-INCOMPLETENESS, per row; adopted statements only] [proof: the proof of RECOG-THM-R9-MEMORY with its last step $|R|\\le K_\\Phi\\sum_mq_m^3$ replaced by RECOG-ALG-R9-SUM-LEMMA, so $|R|\\le K_\\Phi(1+q_{\\max})q_0^2$; $C_2'$ is the four-significant-digit ceiling of the interval upper bound of $K_\\Phi(1+q_{\\max})$, with $K_\\Phi$ re-enclosed by interval arithmetic ($258.4848$, $81.4328$; the adopted ceilings $258.49/81.44$ reproduced, gate G2); nothing else in the proof changes] Both theorems hold with $(C_2,q_{\\max})=(259.2,\\tfrac1{400})$ on $|z|\\le\\tfrac1{20}$ and $(81.49,\\tfrac1{1600})$ on $|z|\\le\\tfrac1{40}$; certified incompleteness windows $q_0<|G|/259.2\\approx2.952\\times10^{-5}$, resp. $q_0<|G|/81.49\\approx9.390\\times10^{-5}$ (factors $1.995$ and $2.000$ over the adopted windows). Depends on: RECOG-THM-R9-MEMORY (statement and proof); RECOG-ALG-R9-SUM-LEMMA; DYAD-THM-NF-REM ($C_7=100$, resp. $30$, as adopted).",
+          "status": "UPSTREAM_REFERENCE"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "recog-v0.3.27",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            660,
+            663
+          ],
+          "text": "`[THM]` [RID: RECOG-THM-R9-SHARPENED-ROWS] [scope: as RECOG-THM-R9-MEMORY and RECOG-THM-R9-COMPARATOR-INCOMPLETENESS, per row; adopted statements only] [proof: the proof of RECOG-THM-R9-MEMORY with its last step $|R|\\le K_\\Phi\\sum_mq_m^3$ replaced by RECOG-ALG-R9-SUM-LEMMA, so $|R|\\le K_\\Phi(1+q_{\\max})q_0^2$; $C_2'$ is the four-significant-digit ceiling of the interval upper bound of $K_\\Phi(1+q_{\\max})$, with $K_\\Phi$ re-enclosed by interval arithmetic ($258.4848$, $81.4328$; the adopted ceilings $258.49/81.44$ reproduced, gate G2); nothing else in the proof changes] Both theorems hold with $(C_2,q_{\\max})=(259.2,\\tfrac1{400})$ on $|z|\\le\\tfrac1{20}$ and $(81.49,\\tfrac1{1600})$ on $|z|\\le\\tfrac1{40}$; certified incompleteness windows $q_0<|G|/259.2\\approx2.952\\times10^{-5}$, resp. $q_0<|G|/81.49\\approx9.390\\times10^{-5}$ (factors $1.995$ and $2.000$ over the adopted windows). Depends on: RECOG-THM-R9-MEMORY (statement and proof); RECOG-ALG-R9-SUM-LEMMA; DYAD-THM-NF-REM ($C_7=100$, resp. $30$, as adopted).\n\n`[THM]` [RID: RECOG-THM-R9-SHARPENED-ROWS-C7] [scope: as RECOG-THM-R9-SHARPENED-ROWS] [import: RTG_DYADIC_OSCILLATOR_DSN_v6.4.23 §6.14 | DYAD-THM-NF-REM-C7-SHARP] ($C_7\\le85.1$ on $|z|\\le\\tfrac1{20}$ and $C_7\\le27.7$ on $|z|\\le\\tfrac1{40}$, chart and norm of DYAD-THM-NF-REM, rows not mixed; registered at v6.4.23 — the same ceilings RECOG assumed in v0.3.25–v0.3.26; v0.3.27) With these ceilings in place of the adopted $C_7=100$ / $30$, and the same proof: $(C_2,q_{\\max})=(221.4,\\tfrac1{400})$ and $(75.69,\\tfrac1{1600})$ ($K_\\Phi\\le220.8471$ / $75.6393$; certified $75.63920819\\ldots$; `[COR]` v0.3.27: outward display of the certified value; the earlier display was nearest-rounded in the unsafe direction, the certificate works with the exact interval); windows $q_0<3.456\\times10^{-5}$, resp. $q_0<1.010\\times10^{-4}$ (certified window $q_0<|G|/75.69=1.0109637\\ldots\\times10^{-4}$; `[COR]` v0.3.27: the earlier display $1.011\\times10^{-4}$ lay above the certified window; the theorem's formula and its $C_2$ row are unchanged) (factors $2.335$, $2.154$). Depends on: RECOG-THM-R9-SHARPENED-ROWS and DYAD-THM-NF-REM-C7-SHARP (the certificate's control NC2, written against the earlier displays $85.07$ / $27.60$ $+0.005$, remains conservative against the exact bounds $85.0732\\ldots$ / $27.6022\\ldots$).\n**Not supplied:** any change to the adopted rows; any claim about $C_7$ beyond DYAD-THM-NF-REM and DYAD-THM-NF-REM-C7-SHARP; the B1 study-plan targets ($C_2\\le12.2$, $3.06$ — not reached, as the Stage A budget predicted; Stage C remains the route); second-order memory. Records: `records/recog/RECOG_B1_STAGEA_R9_BUDGET_SESSION_v0_1.md` (Stage A error budget, analysis record v0.2.1) and `records/recog/RECOG_B1_L1L2_PROOF_CELL_v0_1.md` (proof cell v0.1).",
+          "status": "UPSTREAM_REFERENCE"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "historical_pin_checks": {
+    "recog_026_027_L660_equal": true
+  },
+  "derivation": "[THM] [assuming: RECOG-THM-R9-SHARPENED-ROWS] DYAD v6.4.24 §6.14 L894–904. Put s=|z|, W=h(z), w=|W|, Q=w². The same second-order form 𝒫₂ and primitive memory M_W as in the original OPEN21 entry obey\n\n|M_W−𝒫₂(W)| ≤ K′w³+B w⁴ ≤ S w³,  0<w≤w_j.\n\n## Owner result and reproduction\n\n| Row | s cap | w_j | C′₂ | K′ | B=C′₂(256/225)² | Exact K′+B w_j | S |\n|---|---:|---:|---:|---:|---:|---:|---:|\n| A | 1/20 | 3/64 | 259.2 | 3.951 | 1048576/3125 | 491991/25000 | 19.680 |\n| B | 1/40 | 3/128 | 81.49 | 3.884 | 133513216/1265625 | 5363269/843750 | 6.357 |\n\nOnly the chart-memory error C₂q² changes in the owner proof. The adopted K′ values are used as published. NF-INV gives s≤16w/15 and the correct R9 window. Multiplication by (16/15)⁴ and upward rounding at three decimals give the displayed rows. The original R9 constants 517 and 163 still govern the separate baseline. RECOG-THM-R9-SHARPENED-ROWS-C7 is excluded.\n\n[ALG] The S1 script SHA-256 matches DYAD L1193. The tag-file hashes for dyad-v6.4.23 and recog-v0.3.26 passed G0. RECOG v0.3.26 L660 equals v0.3.27 L660 verbatim. The positive run exited 0 with G0–G5 passing. C7, MIX, FLOOR, NOFACTOR and W2 each exited 1. All six JSON files and six stdout files matched the frozen SHA256SUMS.txt. The runner hash also matched. The script was invoked directly on the tag files. S1 verifies the constant substitution. R9 remains a theorem-level premise.\n\n## Conditional SESSION alternatives\n\n[ALG] [SESSION] Hold C′₂ fixed to the two values above. These calculations are proposals for review. The previous session's signed transport calculation is rerun from its pinned script, including 49 checks. It is not the superseded historical P5 script.\n\n| Row | S1 published S | Previous signed transport with C′₂ | Refined cubic K′ | Refined quartic B | Refined single S |\n|---|---:|---:|---:|---:|---:|\n| A | 19.680 | 14.291144 | 0.420004 | 279.484851 | 13.520857 |\n| B | 6.357 | 2.541014 | 0.373528 | 84.556508 | 2.355322 |\n\nThe two SESSION columns for single bounds use identical primitive windows and R9 constants. The refined calculation changes the lower estimate of w/s and bounds low-order harmonics together before summing the remaining moduli.\n\n### Domain\n\nLet g=(h−z)/z with degree-n radial coefficients gₙ(θ), and Gₙ their Fourier modulus sums rounded up. Then w/s=|1+g|≥1+Re g. With c=0.386711 bounding |Re g₁|, set\n\nL(R)=1−cR−Σ_{n=2}^5 Gₙ Rⁿ.\n\nFor s≤R we have w≥s L(R). Starting at the owner cap r, replace R five times by the minimum of R and w_j/L(R) rounded up to 12 decimals. Each step retains every admissible primitive start. This is finite induction, with no fixed-point convergence assumption. Final caps are 0.047766354728 and 0.023654946243. The corresponding lower bounds on w/s are 0.981339276849 and 0.990807578234. Use the exact internal fractions for the arithmetic.\n\n### Signed numerator\n\nBy T2 and the sharpened R9 statement the error equals qH(arg z)−Δ₀(z)−𝒫₂(h(z)) plus a remainder of modulus ≤C′₂s⁴, where H=c_iso+Λ₁. The preceding calculation constructs\n\nN=Q²[qH−L₈−𝒫₂(h(z))]/√3,\n\nwhere L₈ is the degree-eight radial truncation of Δ₀. It provides E(R) controlling the omitted log tail, with E(s)/s³ nondecreasing. All degrees below seven in N cancel. The coefficient at each radial degree n is a real trigonometric polynomial Nₙ. The new bounds on |N₇|, |N₈| and |N₉| are 0.192452, 0.400640 and 0.398322.\n\nFor each of those three polynomials and Re g₁, put t=tan(θ)/√3. Frequencies share parity, so a half-circle covers all magnitudes. With D the largest absolute frequency the real profile is p(t)/(1+3t²)^(D/2). For each stated bound b the script proves b²(1+3t²)^D−p(t)² strictly positive by exact real-root counting, positivity at zero and the positive leading coefficient of degree 2D for the vertical direction. The JSON stores the four rational witnesses.\n\nLet U be the sum of bₙ R^(n−7) for degrees 7–9 plus the modulus sums at higher degrees weighted by R^(n−7). Clearing Q² and dividing by w³ gives the sufficient coefficients\n\nK′ = √3 U/L(R)⁷ + E(R)/(R L(R))³,   B = C′₂/L(R)⁴.\n\nRound each upward to six decimals before rounding K′+Bw_j upward to six decimals. Since the shifted powers are nonnegative the bounds hold across each entire row. The refinements are conditional and no optimality claim is made.",
+  "arithmetic_crosscheck": {
+    "engine": "Python Fraction + SymPy, pinned P3 and signed transport",
+    "script": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_sharp_rows_session_check_20261214.py",
+    "git_blob": "d555982e1c2869e422381184e24223a8d00ea8e4",
+    "inputs": [
+      {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "ref": "dyad-v6.4.23",
+        "git_blob": "e7d4b78737b84b3e609a139081e58dc2b43a29c6"
+      },
+      {
+        "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+        "ref": "recog-v0.3.26",
+        "git_blob": "5d7abce3f45631e25375a574005e2666d4c4f187"
+      },
+      {
+        "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_primitive_phase_remainder_session_check_20261214.py",
+        "ref": "d96ac719a5c9af74d361d344c07245c9c81610ca",
+        "git_blob": "f1d65d8ccd0c80a3ff62fa5c7b1baad303a4f949"
+      },
+      {
+        "path": "upload/corpus-originals-20261123/dyad_open3_p3_remainder_cert.py",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "6cea87f3407325a0f68bdd27865f245932f1bbd0"
+      },
+      {
+        "path": "upload/corpus-originals-20261123/dyad_return_qchi_exact.py",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "d2c1988882a79ee86571a6bc60302b740fc988a9"
+      },
+      {
+        "path": "evidence/dyad/scripts/dyad_s1_open21_sharp_rows_cert.py",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "456eea99fb41f414f71b5348ee049c58a76e2a1b"
+      },
+      {
+        "path": "records/dyad/DYAD_S1_OPEN21_SHARP_ROWS_DESIGN.md",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "68702af1d038370b100b0d05815eabb8c0c1b527"
+      },
+      {
+        "path": "evidence/dyad/s1-open21-sharp/SHA256SUMS.txt",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "641982ef8481db6a7e7f76ee6b02b00f6d2f6e05"
+      },
+      {
+        "path": "evidence/dyad/s1-open21-sharp/run.sh",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "07eaa9311ab383605a1547e99c0397c3683bfab4"
+      }
+    ],
+    "S1_replay": {
+      "control_W2.json": {
+        "all_pass": false,
+        "control": "W2",
+        "gates": {
+          "G0_input_identity_and_text": true,
+          "G1_adopted_table_reproduced": false,
+          "G2_windows_match_rows": true,
+          "G3_primary_constants_exact": true,
+          "G4_published_ceilings_outward_minimal": false,
+          "G5_improvement_unconditional_rows": true
+        },
+        "info": {
+          "inputs_sha256": {
+            "dsn": "9f874ccc1cd684482f26a27fca13b37102977cba2a80a75e762ecd7b300425cb",
+            "recog": "45e307f8333c81a344158ada07ad34a1a3afab6e1b93b2aa04ee09f84878dd34"
+          },
+          "inputs_sha256_expected": {
+            "dsn": "9f874ccc1cd684482f26a27fca13b37102977cba2a80a75e762ecd7b300425cb",
+            "recog": "45e307f8333c81a344158ada07ad34a1a3afab6e1b93b2aa04ee09f84878dd34"
+          }
+        },
+        "rows": {
+          "A": {
+            "C2_used": "1296/5",
+            "adopted_K_j": "8831/250",
+            "adopted_secondary_exact_float": "5.4215777778",
+            "primary_C2_sharp_times_factor": "1048576/3125",
+            "primary_float": "335.5443200000",
+            "secondary_exact": "117207/25000",
+            "secondary_float": "4.6882800000",
+            "secondary_published": "492/25"
+          },
+          "B": {
+            "C2_used": "8149/100",
+            "adopted_K_j": "883/100",
+            "adopted_secondary_exact_float": "3.9999111111",
+            "primary_C2_sharp_times_factor": "133513216/1265625",
+            "primary_float": "105.4919237531",
+            "secondary_exact": "1108673/281250",
+            "secondary_float": "3.9419484444",
+            "secondary_published": "6357/1000"
+          }
+        },
+        "script": "dyad_s1_open21_sharp_rows_cert.py"
+      },
+      "control_NOFACTOR.json": {
+        "all_pass": false,
+        "control": "NOFACTOR",
+        "gates": {
+          "G0_input_identity_and_text": true,
+          "G1_adopted_table_reproduced": false,
+          "G2_windows_match_rows": true,
+          "G3_primary_constants_exact": false,
+          "G4_published_ceilings_outward_minimal": false,
+          "G5_improvement_unconditional_rows": true
+        },
+        "info": {
+          "inputs_sha256": {
+            "dsn": "9f874ccc1cd684482f26a27fca13b37102977cba2a80a75e762ecd7b300425cb",
+            "recog": "45e307f8333c81a344158ada07ad34a1a3afab6e1b93b2aa04ee09f84878dd34"
+          },
+          "inputs_sha256_expected": {
+            "dsn": "9f874ccc1cd684482f26a27fca13b37102977cba2a80a75e762ecd7b300425cb",
+            "recog": "45e307f8333c81a344158ada07ad34a1a3afab6e1b93b2aa04ee09f84878dd34"
+          }
+        },
+        "rows": {
+          "A": {
+            "C2_used": "1296/5",
+            "adopted_K_j": "8831/250",
+            "adopted_secondary_exact_float": "28.1853750000",
+            "primary_C2_sharp_times_factor": "1296/5",
+            "primary_float": "259.2000000000",
+            "secondary_exact": "16101/1000",
+            "secondary_float": "16.1010000000",
+            "secondary_published": "492/25"
+          },
+          "B": {
+            "C2_used": "8149/100",
+            "adopted_K_j": "883/100",
+            "adopted_secondary_exact_float": "7.7043125000",
+            "primary_C2_sharp_times_factor": "8149/100",
+            "primary_float": "81.4900000000",
+            "secondary_exact": "370811/64000",
+            "secondary_float": "5.7939218750",
+            "secondary_published": "6357/1000"
+          }
+        },
+        "script": "dyad_s1_open21_sharp_rows_cert.py"
+      },
+      "control_FLOOR.json": {
+        "all_pass": false,
+        "control": "FLOOR",
+        "gates": {
+          "G0_input_identity_and_text": true,
+          "G1_adopted_table_reproduced": true,
+          "G2_windows_match_rows": true,
+          "G3_primary_constants_exact": true,
+          "G4_published_ceilings_outward_minimal": false,
+          "G5_improvement_unconditional_rows": true
+        },
+        "info": {
+          "inputs_sha256": {
+            "dsn": "9f874ccc1cd684482f26a27fca13b37102977cba2a80a75e762ecd7b300425cb",
+            "recog": "45e307f8333c81a344158ada07ad34a1a3afab6e1b93b2aa04ee09f84878dd34"
+          },
+          "inputs_sha256_expected": {
+            "dsn": "9f874ccc1cd684482f26a27fca13b37102977cba2a80a75e762ecd7b300425cb",
+            "recog": "45e307f8333c81a344158ada07ad34a1a3afab6e1b93b2aa04ee09f84878dd34"
+          }
+        },
+        "rows": {
+          "A": {
+            "C2_used": "1296/5",
+            "adopted_K_j": "8831/250",
+            "adopted_secondary_exact_float": "35.3233259259",
+            "primary_C2_sharp_times_factor": "1048576/3125",
+            "primary_float": "335.5443200000",
+            "secondary_exact": "491991/25000",
+            "secondary_float": "19.6796400000",
+            "secondary_published": "19679/1000"
+          },
+          "B": {
+            "C2_used": "8149/100",
+            "adopted_K_j": "883/100",
+            "adopted_secondary_exact_float": "8.8295407407",
+            "primary_C2_sharp_times_factor": "133513216/1265625",
+            "primary_float": "105.4919237531",
+            "secondary_exact": "5363269/843750",
+            "secondary_float": "6.3564669630",
+            "secondary_published": "1589/250"
+          }
+        },
+        "script": "dyad_s1_open21_sharp_rows_cert.py"
+      },
+      "control_MIX.json": {
+        "all_pass": false,
+        "control": "MIX",
+        "gates": {
+          "G0_input_identity_and_text": true,
+          "G1_adopted_table_reproduced": true,
+          "G2_windows_match_rows": true,
+          "G3_primary_constants_exact": false,
+          "G4_published_ceilings_outward_minimal": false,
+          "G5_improvement_unconditional_rows": false
+        },
+        "info": {
+          "inputs_sha256": {
+            "dsn": "9f874ccc1cd684482f26a27fca13b37102977cba2a80a75e762ecd7b300425cb",
+            "recog": "45e307f8333c81a344158ada07ad34a1a3afab6e1b93b2aa04ee09f84878dd34"
+          },
+          "inputs_sha256_expected": {
+            "dsn": "9f874ccc1cd684482f26a27fca13b37102977cba2a80a75e762ecd7b300425cb",
+            "recog": "45e307f8333c81a344158ada07ad34a1a3afab6e1b93b2aa04ee09f84878dd34"
+          }
+        },
+        "rows": {
+          "A": {
+            "C2_used": "8149/100",
+            "adopted_K_j": "8831/250",
+            "adopted_secondary_exact_float": "35.3233259259",
+            "primary_C2_sharp_times_factor": "133513216/1265625",
+            "primary_float": "105.4919237531",
+            "secondary_exact": "30023777/3375000",
+            "secondary_float": "8.8959339259",
+            "secondary_published": "492/25"
+          },
+          "B": {
+            "C2_used": "1296/5",
+            "adopted_K_j": "883/100",
+            "adopted_secondary_exact_float": "8.8295407407",
+            "primary_C2_sharp_times_factor": "1048576/3125",
+            "primary_float": "335.5443200000",
+            "secondary_exact": "73427/6250",
+            "secondary_float": "11.7483200000",
+            "secondary_published": "6357/1000"
+          }
+        },
+        "script": "dyad_s1_open21_sharp_rows_cert.py"
+      },
+      "control_C7.json": {
+        "all_pass": false,
+        "control": "C7",
+        "gates": {
+          "G0_input_identity_and_text": true,
+          "G1_adopted_table_reproduced": true,
+          "G2_windows_match_rows": true,
+          "G3_primary_constants_exact": false,
+          "G4_published_ceilings_outward_minimal": false,
+          "G5_improvement_unconditional_rows": true
+        },
+        "info": {
+          "inputs_sha256": {
+            "dsn": "9f874ccc1cd684482f26a27fca13b37102977cba2a80a75e762ecd7b300425cb",
+            "recog": "45e307f8333c81a344158ada07ad34a1a3afab6e1b93b2aa04ee09f84878dd34"
+          },
+          "inputs_sha256_expected": {
+            "dsn": "9f874ccc1cd684482f26a27fca13b37102977cba2a80a75e762ecd7b300425cb",
+            "recog": "45e307f8333c81a344158ada07ad34a1a3afab6e1b93b2aa04ee09f84878dd34"
+          }
+        },
+        "rows": {
+          "A": {
+            "C2_used": "1107/5",
+            "adopted_K_j": "8831/250",
+            "adopted_secondary_exact_float": "35.3233259259",
+            "primary_C2_sharp_times_factor": "2686976/9375",
+            "primary_float": "286.6107733333",
+            "secondary_exact": "434647/25000",
+            "secondary_float": "17.3858800000",
+            "secondary_published": "492/25"
+          },
+          "B": {
+            "C2_used": "7569/100",
+            "adopted_K_j": "883/100",
+            "adopted_secondary_exact_float": "8.8295407407",
+            "primary_C2_sharp_times_factor": "13778944/140625",
+            "primary_float": "97.9836017778",
+            "secondary_exact": "579421/93750",
+            "secondary_float": "6.1804906667",
+            "secondary_published": "6357/1000"
+          }
+        },
+        "script": "dyad_s1_open21_sharp_rows_cert.py"
+      },
+      "s1_cert.json": {
+        "all_pass": true,
+        "control": null,
+        "gates": {
+          "G0_input_identity_and_text": true,
+          "G1_adopted_table_reproduced": true,
+          "G2_windows_match_rows": true,
+          "G3_primary_constants_exact": true,
+          "G4_published_ceilings_outward_minimal": true,
+          "G5_improvement_unconditional_rows": true
+        },
+        "info": {
+          "inputs_sha256": {
+            "dsn": "9f874ccc1cd684482f26a27fca13b37102977cba2a80a75e762ecd7b300425cb",
+            "recog": "45e307f8333c81a344158ada07ad34a1a3afab6e1b93b2aa04ee09f84878dd34"
+          },
+          "inputs_sha256_expected": {
+            "dsn": "9f874ccc1cd684482f26a27fca13b37102977cba2a80a75e762ecd7b300425cb",
+            "recog": "45e307f8333c81a344158ada07ad34a1a3afab6e1b93b2aa04ee09f84878dd34"
+          }
+        },
+        "rows": {
+          "A": {
+            "C2_used": "1296/5",
+            "adopted_K_j": "8831/250",
+            "adopted_secondary_exact_float": "35.3233259259",
+            "primary_C2_sharp_times_factor": "1048576/3125",
+            "primary_float": "335.5443200000",
+            "secondary_exact": "491991/25000",
+            "secondary_float": "19.6796400000",
+            "secondary_published": "492/25"
+          },
+          "B": {
+            "C2_used": "8149/100",
+            "adopted_K_j": "883/100",
+            "adopted_secondary_exact_float": "8.8295407407",
+            "primary_C2_sharp_times_factor": "133513216/1265625",
+            "primary_float": "105.4919237531",
+            "secondary_exact": "5363269/843750",
+            "secondary_float": "6.3564669630",
+            "secondary_published": "6357/1000"
+          }
+        },
+        "script": "dyad_s1_open21_sharp_rows_cert.py"
+      }
+    },
+    "verified_hashes": "d98aeff7fdc68bd97872fa06c8f41ac66ff94967a3d236e1240b58e1fca55057  s1_cert.json\nbc7a87910ad924b5d96ab5af921d4fd73a5027e1d6f18e005458747d8f39bb24  s1_cert.stdout.txt\n74b62323dfc8319d4307e9a055a7279fce6f425b02269250f06b0a7db12a3ce0  control_C7.json\n74d7eeb4e94ef2380b88b5dcac6ffc0f6339cdb20c0e202f7c5113c0f1cff143  control_FLOOR.json\n8cfbf1b6269e1ec0c1431f2e6102d977c4777eb1db0119677bf2059a32182a0d  control_MIX.json\n6751a0dbf70f1d7c94f75d5a1fe6323f5cf521d7a7270dd2cc1f74a0a0543746  control_NOFACTOR.json\nec813fe80de75d760f0fc3dd979557d1a0c8a90a17387ab0f8f50da48c6095eb  control_W2.json\n258cec45560cec6432a0370d2602ad17fb7179fc28e7859f435deb91b1c96c21  control_C7.stdout.txt\na4b178639193cd3f09b74df7f0c6a9ad520bf326dd4d946407ee259f4f658597  control_FLOOR.stdout.txt\n2e8b3feb62c560c9cb744620efd26332ab1ed0bd3c139002b70649d7f3d1e7aa  control_MIX.stdout.txt\nc1d9cba358b95a10b01ca0ecde3b289118955c60ee7b410958a2489c1d903968  control_NOFACTOR.stdout.txt\n2bc4720888e9c238a3ed693e4e2649e7a03d9e8b2a2576c4d1c54bf17fffa1b2  control_W2.stdout.txt\naca10dece38527949a36e2cdaa51352f8eba6909eef9ba66a3f620c7cff29d8c  run.sh\n",
+    "result": {
+      "checks": {
+        "prior_source": true,
+        "prior_checks": true,
+        "signed_order": true,
+        "g1_parity": true,
+        "g1_vertical": true,
+        "g1_positive": true,
+        "7_real": true,
+        "7_parity": true,
+        "7_vertical": true,
+        "7_positive": true,
+        "8_real": true,
+        "8_parity": true,
+        "8_vertical": true,
+        "8_positive": true,
+        "9_real": true,
+        "9_parity": true,
+        "9_vertical": true,
+        "9_positive": true,
+        "20_domain": true,
+        "20_primary": true,
+        "20_S": true,
+        "20_not_C7": true,
+        "20_not_floor": true,
+        "20_radius": true,
+        "20_gain": true,
+        "20_round": true,
+        "20_compare": true,
+        "40_domain": true,
+        "40_primary": true,
+        "40_S": true,
+        "40_not_C7": true,
+        "40_not_floor": true,
+        "40_radius": true,
+        "40_gain": true,
+        "40_round": true,
+        "40_compare": true
+      },
+      "count": 36,
+      "rows": [
+        {
+          "radius": "1/20",
+          "primitive": "3/64",
+          "C2": "1296/5",
+          "owner_exact": "491991/25000",
+          "owner_single": "492/25",
+          "prior_transport_with_new_C2": "14.291144",
+          "chart_bound": "5970794341/125000000000",
+          "lower_bound": "981339276849/1000000000000",
+          "Kp": "0.420004",
+          "B": "279.484851",
+          "single": "13.520857"
+        },
+        {
+          "radius": "1/40",
+          "primitive": "3/128",
+          "C2": "8149/100",
+          "owner_exact": "5363269/843750",
+          "owner_single": "6357/1000",
+          "prior_transport_with_new_C2": "2.541014",
+          "chart_bound": "23654946243/1000000000000",
+          "lower_bound": "495403789117/500000000000",
+          "Kp": "0.373528",
+          "B": "84.556508",
+          "single": "2.355322"
+        }
+      ],
+      "witnesses": {
+        "7": {
+          "D": 9,
+          "numerator": "234007*t**9/15680 - 137579*t**8/15680 + 19655*t**7/1176 - 126311*t**6/8820 + 417773*t**5/211680 - 448817*t**4/42336 - 38747*t**3/26460 - 53447*t**2/22680 - 48973*t/1270080 - 8893/47040",
+          "cap": "48113/250000"
+        },
+        "8": {
+          "D": 12,
+          "numerator": "6569567*t**12/71680 - 30305641*t**11/125440 + 18630401*t**10/107520 - 137544149*t**9/483840 + 99009073*t**8/645120 - 555735121*t**7/5080320 + 142694549*t**6/1451520 - 3652403*t**5/725760 + 4476605573*t**4/121927680 + 12947143*t**3/4354560 + 54928897*t**2/8709120 + 417167*t/4354560 + 145485337/365783040",
+          "cap": "1252/3125"
+        },
+        "9": {
+          "D": 15,
+          "numerator": "25580741*t**15/200704 - 1282837513*t**14/1003520 + 4386274519*t**13/3010560 - 5042648407*t**12/3010560 + 52333368503*t**11/27095040 - 4678554971*t**10/5419008 + 28809871171*t**9/27095040 - 24379791817*t**8/81285120 + 12121806509*t**7/48771072 - 29816478481*t**6/243855360 + 204419197*t**5/27095040 - 29036890159*t**4/731566080 - 3656028833*t**3/731566080 - 1555599013*t**2/243855360 - 20100763*t/48771072 - 39859069/104509440",
+          "cap": "199161/500000"
+        },
+        "g1": {
+          "D": 3,
+          "numerator": "9*t**3/8 - 13*t**2/8 - t/8 - 3/8",
+          "cap": "386711/1000000"
+        }
+      }
+    },
+    "check_count": 36,
+    "pass": true
+  },
+  "limitations": "DRAFT_REFERRAL_NOT_SENT. Same-session calculations, no independent receiving review, R9 Arb replay, historical P5 recovery, owner edit, repin, new RID, adoption or original-finding closure."
+}
