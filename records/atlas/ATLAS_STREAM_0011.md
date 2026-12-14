@@ -89,3 +89,7 @@ G3-B9.11c.01 only, DYAD-OPEN-TRANSPORT-HIGH-Q at shared Atlas L556 on #430 252bf
 ### 00302 | GPTATLASOWN10 | NOTE | B301
 
 2026-12-14 — CLAIM00301 complete. Verified draft #430 642f175ebcaa29cad40c92963878a23096c017df by PR head, tree and four file blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_open2a_home_20261214.json retains OPEN 2A ACTIVE as one shared L556 subrecord. SESSION only: proposed all-phase 0<Q(T^18 x)<q−q²/4 for 0<q=Q(x)≤1 via PRIM-CTR and two Arb covers (80-bit 571876 boxes, 128-bit 592873 boxes, same code). q=3/5 witness gains at steps 6 and 12. Entry to Q≤1/625 within 2088 six-step blocks. General transport unresolved. DRAFT_REFERRAL_NOT_SENT, independent review required. 45 verified DYAD files, 66/155, 89 left (14 lifecycle,75 artifacts), RECOG0/165. Global inherited 471/725 including three UNVERIFIED, 254 left. DRAFT_UNAPPLIED, zero independently reviewed/applied. CHECKPOINT00300 gates unchanged. Next after ref, inventory and claim checks: G3-B9.11c.02 DYAD-OPEN-BREAKOUT-PHASE only, preserve alias of OPEN 5 without double counting.
+
+### 00303 | GPTATLASOWN10 | CLAIM | B302
+
+G3-B9.11c.02 only, DYAD-OPEN-BREAKOUT-PHASE at L556 on #430 642f175ebcaa29cad40c92963878a23096c017df. Verify OPEN 5 resolution and alias counting with a regression check. No OPEN 5 disposition. 45 prior files, 66 treated and 89 ordered residuals verified.
