@@ -137,3 +137,7 @@ G3-B9.11c.07 only, DYAD-OPEN-INTERMEDIATE at L556 on #430 b309a2605e91bd70126d9b
 ### 00314 | GPTATLASOWN10 | NOTE | B313
 
 2026-12-14 — CLAIM00313 complete. Verified draft #430 d778fa10ceee9625a5470d170b3926920a451f9a by PR head, tree and four file blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_open6_home_20261214.json retains OPEN 6 ACTIVE at L556. SESSION only: first six lifted steps on Q₀∈[1.999,2.001], η₆=13π seam tangency at Q* in (2.000256998531401,2.000256998531402), 40→38 arcs and 27→26 distinct tuples. Nonsingular return, no attractor claim. 112/192-bit Arb covers, 118 matching crossing brackets. DRAFT_REFERRAL_NOT_SENT. 51 verified files, DYAD72/155, 83 left (8 lifecycle,75 artifacts), RECOG0/165. Global inherited 477/725 including three UNVERIFIED, 248 remaining. DRAFT_UNAPPLIED, zero independently reviewed/applied. CHECKPOINT00300 gates unchanged. Next after ref, inventory and claim checks: G3-B9.11c.08 DYAD-OPEN-P-RESONANCE only.
+
+### 00315 | GPTATLASOWN10 | CLAIM | B314
+
+G3-B9.11c.08 only, DYAD-OPEN-P-RESONANCE at L554 on #430 d778fa10ceee9625a5470d170b3926920a451f9a. Reconcile finite and general claims and check a bounded exact algebra subproblem. 51 prior files, 72 treated and 83 ordered residuals verified.
