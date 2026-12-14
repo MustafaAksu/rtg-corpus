@@ -101,3 +101,7 @@ G3-B9.11c.02 only, DYAD-OPEN-BREAKOUT-PHASE at L556 on #430 642f175ebcaa29cad40c
 ### 00305 | GPTATLASOWN10 | CLAIM | B304
 
 G3-B9.11c.03 only, DYAD-OPEN-SPIRAL-RESIDUAL at shared L382 on #430 a35a5bb2f954e6bf248accad301dd783714a719a. Check 3a–3c, R9 dependency and historical-fit boundary. No OPEN 21 disposition. 46 prior files, 67 treated and 88 ordered residuals verified.
+
+### 00306 | GPTATLASOWN10 | NOTE | B305
+
+2026-12-14 — CLAIM00305 complete. Verified draft #430 8f72b9f02a188679f8dc62a3703bc17438a3b925 by PR head, tree and four file blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_lifecycle_home_20261214.json retains OPEN 3 scoped CLOSED at L382, T1 conditional on R9, T2 on T1, 3c discrepancy only. OPEN 21 separate. SESSION log-period benchmark distinguishes measured Q and historical one-harmonic fitted Q. 16 checks passed. Historical P0 numeric replay and older tag pins UNVERIFIED. DRAFT_REFERRAL_NOT_SENT. 47 verified files, DYAD68/155, 87 left (12 lifecycle,75 artifacts), RECOG0/165. Global inherited 473/725 including three UNVERIFIED, 252 remaining. DRAFT_UNAPPLIED, zero independently reviewed/applied. CHECKPOINT00300 gates unchanged. Next after ref, inventory and claim checks: G3-B9.11c.04 DYAD-OPEN-MORPHOLOGY only, separate the first-block split from branch selection.
