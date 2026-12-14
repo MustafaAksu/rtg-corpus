@@ -1,0 +1,791 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.5",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN07",
+  "claim": "00206",
+  "parent": "d37ab242639873fe1574f32e31315eb8eb80ea1d",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "tag": "atlas-v0.15",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+  },
+  "sources": {
+    "DYAD": {
+      "tag": "dyad-v6.4.24",
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "commit": "f0af6392ed560b55aedc640bc166f0b87f612f7c",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+      "bytes": 285321,
+      "lines_LF": 1638,
+      "manifest_sha256": "10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    },
+    "NUMGEN": {
+      "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa"
+    },
+    "RECOG": {
+      "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 3,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 423,
+    "cumulative_B9_dispositions": 426,
+    "remaining_prior_identity_rows": 299,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 3,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 21,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 43,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 1,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-P6-LINEAR-ORDER",
+      "home": 326,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_LINEAR_ORDER_NOT_NONLINEAR_PERIOD",
+      "scope": "Exact order six of the eigenvalue at P1, fixed selected primitive K=1 map; linear part only.",
+      "repair": "Retain L326 ALG. In Z[lambda]/(lambda²-lambda+1), lambda powers through six are (1,lambda,lambda-1,-1,-lambda,1-lambda,1); exact order six, not merely lambda^6=1. This implies A^6=I for the stated diagonalizable linearization, not T^6=id, a period-six nonlinear orbit, or absence of homological resonance. It holds for every primitive root at its own order, not p=6 uniqueness or a physical spin/selection theorem. Source wording retagged from THM in v6.4.20, RID registered v6.4.24. B3 owner evidence reported, not replayed. Keep X4 historical diagnostic and separate RECOG-owned radial-rate reference.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-03",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; bounded exact root-order cross-check executed in this session; historical B3 not rerun or independently accepted.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 545,
+        "decl_text": "`[ALG]` [RID: DYAD-ALG-P6-LINEAR-ORDER] `[v6.4.20: retagged from [THM]; content stated exactly]` **$p=6$ linear order.** $\\lambda=e^{i\\pi/3}$ has order exactly six: $\\lambda^j\\ne1$ for $1\\le j\\le5$ and $\\lambda^6=1$. This concerns the linear part only; it holds for every primitive root of unity and is not a uniqueness property of $p=6$.",
+        "statement_ranges": [
+          [
+            461,
+            463
+          ],
+          [
+            543,
+            549
+          ],
+          [
+            1194,
+            1194
+          ],
+          [
+            1289,
+            1289
+          ],
+          [
+            1513,
+            1513
+          ],
+          [
+            1583,
+            1583
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              461,
+              463
+            ],
+            "text": "`[ALG]`\n$$J(P_1)=\\begin{pmatrix}1&-1\\\\1&0\\end{pmatrix},\\qquad \\lambda_\\pm=e^{\\pm i\\pi/3}.$$\nOrder-6 elliptic resonance: one step $=60°$ rotation; six steps $=$ one full rotation at linear order."
+          },
+          {
+            "range": [
+              543,
+              549
+            ],
+            "text": "### §6.6 Resonant Structure and Homological Algebra — entry grades: ALG, DEF, OPEN {#sec-6-6-resonance}\n\n`[ALG]` [RID: DYAD-ALG-P6-LINEAR-ORDER] `[v6.4.20: retagged from [THM]; content stated exactly]` **$p=6$ linear order.** $\\lambda=e^{i\\pi/3}$ has order exactly six: $\\lambda^j\\ne1$ for $1\\le j\\le5$ and $\\lambda^6=1$. This concerns the linear part only; it holds for every primitive root of unity and is not a uniqueness property of $p=6$.\n\n`[ALG]` [RID: DYAD-ALG-HOMOLOGICAL-RESONANCE] `[v6.4.20]` **Homological resonance is a separate condition.** In the one-step normal form a monomial $z^a\\bar z^b$ ($a+b\\ge2$) is resonant iff $\\lambda^a\\bar\\lambda^b=\\lambda$, i.e. $a-b-1\\equiv0\\pmod 6$. Resonant monomials occur at every odd degree and at no even degree: $z^2\\bar z$ at degree 3 ($\\lambda^2\\bar\\lambda=\\lambda$; coefficient $n_{21}$), $z^3\\bar z^2$ and $\\bar z^5$ at degree 5 ($n_{32}$, $n_{05}$; DYAD-ALG-NF6). They stay in the normal form and cannot be removed by the normalizer. For non-resonant monomials the homological divisors $\\lambda-\\lambda^a\\bar\\lambda^b=\\lambda(1-\\lambda^{a-b-1})$ have modulus $1$, $\\sqrt3$ or $2$, so no small divisors occur at any degree (`dyad_p1_math_checks.py` P1-3). `[COR]` `[v6.4.20]` The v6.4.19 sentence \"No intermediate resonance obstruction occurs\" conflated the order of $\\lambda$ with homological resonance; it is withdrawn (v6.4.20 Appendix A H-7, tag `dyad-v6.4.20`).\n\n`[DEF]` `[v6.4.20: replaces the v6.4.19 [THM] \"three-tier hierarchy\"]` **Classification by $p$** (declared $K_p$ family): sub-resonant $p<6$, resonant $p=6$, super-resonant $p>6$. A naming convention, not a theorem."
+          },
+          {
+            "range": [
+              1194,
+              1194
+            ],
+            "text": "- [RID: DYAD-ART-BRIDGE-NOTE-CHECK] `[v6.4.24]` :: `evidence/dyad/scripts/dyad_bridge_note_v1_1_check.py` (SHA-256 `a0382ceaab5c4a40c09dd2623e7c76d3f89adaa9ed1ec6713648646d75e24734`); outputs `evidence/dyad/bridge-note-v1-1/`; record `records/dyad/DYAD_UPLOAD_HASH_CHECK_20261103_BRIDGE_NOTE.md` :: exact replay (sympy) of DYAD-ART-BRIDGE-NOTE against the note text and `dyad-v6.4.23`: odd-channel identity for general $K$, $\\det\\nabla T$ (gate B2), the $p=6$ frame (B3), one-step $\\nu_3$ by an independent normal-form computation (B5), $\\mu_6$, bridge lemma for $p=5,6,7$, protection matrix, Genesis lift; five negative controls exit 1 :: evidence for DYAD-ALG-NOT-AREA-PRESERVING (B2); OWNER-RUN"
+          },
+          {
+            "range": [
+              1289,
+              1289
+            ],
+            "text": "- **RID registrations (Atlas DYAD.X4):** `DYAD-ALG-NOT-AREA-PRESERVING` (§6.1; displayed tag retagged `[THM]`→`[ALG]`, a direct Jacobian computation, content unchanged, §1 and §6.1), `DYAD-ALG-P6-LINEAR-ORDER`, `DYAD-ALG-HOMOLOGICAL-RESONANCE` (§6.6). The cubic radial rate across $p$ stays a statement-level import of `RECOG-ALG-NU3-CLOSED-FORM` without a Dyadic RID."
+          },
+          {
+            "range": [
+              1513,
+              1513
+            ],
+            "text": "| `DYAD-ALG-P6-LINEAR-ORDER` | ALG — RID new in v6.4.24 | linear part at $P_1$ | §6.6 | elementary; DYAD-ART-BRIDGE-NOTE-CHECK (gate B3: $\\lambda^6=1$, $\\lambda^3=-1$) | `a0382cea…4734` | exact symbolic (sympy) | order of $\\lambda$ only |"
+          },
+          {
+            "range": [
+              1583,
+              1583
+            ],
+            "text": "| `DYAD-ALG-P6-LINEAR-ORDER` | 3 Nov 2026 (bridge-note check, gate B3) | not recorded | not recorded | — | — |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 326,
+        "id": "DYAD-ALG-P6-LINEAR-ORDER",
+        "old_text": "DYAD-ALG-P6-LINEAR-ORDER ALG | λ=e^{iπ/3} has order exactly 6 (λ^j≠1, j=1..5; λ⁶=1); linear part only; holds for every primitive root of unity, not a uniqueness property of p=6 | cert DYAD-ART-BRIDGE-NOTE-CHECK (gate B3) | @DYAD§6.6",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          326,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          589,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 589,
+          "layer": "D2.L5",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME",
+          "text": "DYAD.X4 D-RID | one statement is used downstream without a Dyadic RID: the cubic radial rate across p (*DYAD:cubic-rate-across-p), which the owner keeps as a statement-level import of RECOG-ALG-NU3-CLOSED-FORM (owner decision, dyad-v6.4.24). The other three statements of this row have owner RIDs since v6.4.24: DYAD-ALG-NOT-AREA-PRESERVING, DYAD-ALG-P6-LINEAR-ORDER, DYAD-ALG-HOMOLOGICAL-RESONANCE."
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            1473,
+            1499
+          ],
+          "text": "**Status:** CLOSED at representation-kinematic level `[ALG]` `[assuming: ord(lambda)=p]` `[scope: formal complex vector-map monomials]`; the formerly OPEN `q=4,(0,3)` nonlinear cascade item is CLOSED-by-import from the Dyadic owner (pointer to the separate `DYAD-THM-Q403-PHASELAW` import; not graded here); universal missing-slot/reachable-basis work remains an Arithmetic-Dynamics interface target, not an NG foundational OPEN.\n\nLet `R(Z)=lambda Z`, with **`ord(lambda)=p`** (hence `lambda^p=1`), and let the cyclic action on a complex vector-map component be conjugation\n\\[\n\\mathcal C_R h := R^{-1}\\circ h\\circ R.\n\\]\nFor `M_ab=Z^a bar(Z)^b`,\n\\[\n\\mathcal C_R M_{ab}=\\lambda^{a-b-1}M_{ab}.\n\\]\nHence the vector charge is\n\\[\n\\boxed{\\chi_p(a,b)=a-b-1\\pmod p.}\n\\]\nThe residue projectors\n\\[\n\\Pi_r=\\frac1p\\sum_{j=0}^{p-1}\\lambda^{-jr}\\mathcal C_R^j\n\\]\nsatisfy\n\\[\n\\Pi_rM_{ab}=\\delta_{\\chi_p(a,b),r}M_{ab}.\n\\]\nIn particular,\n\\[\n\\boxed{\\Pi_0M_{ab}\\neq0\\iff a-b\\equiv1\\pmod p.}\n\\]\nThis is the exact representation-theoretic origin of the one-step p-resonance condition. `[COR v1.19]` The exact-order hypothesis is load-bearing: `lambda^p=1` alone is insufficient (for example `lambda=1` makes the conjugation action trivial). The output-vector `-1` charge is essential; the rule must not be derived from a scalar `rho^a chi_b` projector.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-HOMOLOGICAL-RESONANCE",
+      "home": 327,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_HOMOLOGICAL_SUPPORT_FIXED_P_DEGREE_SCOPE",
+      "scope": "One-step homological operator for fixed p=6 primitive eigenvalue; monomial resonance at the specified homogeneous degree.",
+      "repair": "Retain L327 ALG: vector-output charge a-b-1 mod 6, a,b nonnegative, d=a+b>=2. For even d the charge is odd, never zero mod6; for every odd d>=3 take a=(d+1)/2,b=(d-1)/2. At d=3,5 the exact support is {(2,1)} and {(3,2),(0,5)}; this is admissible support, not all possible coefficients necessarily nonzero. Nonresonant divisor squared moduli over residues 1..5 are 1,3,4,3,1; fixed-p=6 gap only, not uniform in variable p or an analyticity/convergence theorem. Clarify 'not removable' as obstruction to elimination by the linear homological operator at that order; nonlinear interactions and residual resonant gauge may change higher coefficients, so not an all-gauge invariance assertion. Preserve separate six-step tangent-to-identity operator (all linear denominators zero), SG-5/6 and SG-19, not Phi_p=id or subgroup cancellation. NUMGEN vector conjugation charge has exact-order assumption; its first-nonlinear cyclic-average cancellation establishes only quadratic absence here, not all nonlinear jets. Owner P1-3 reported with script hash unrecorded in ledger; no replay. v6.4.19 conflation withdrawn; RID registered v6.4.24, not a new science result.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-03",
+        "A-DYAD-16",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; bounded exact residue/divisor checks and elementary parity reasoning; historical P1-3 not rerun; no new convergence or normal-form certificate.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 547,
+        "decl_text": "`[ALG]` [RID: DYAD-ALG-HOMOLOGICAL-RESONANCE] `[v6.4.20]` **Homological resonance is a separate condition.** In the one-step normal form a monomial $z^a\\bar z^b$ ($a+b\\ge2$) is resonant iff $\\lambda^a\\bar\\lambda^b=\\lambda$, i.e. $a-b-1\\equiv0\\pmod 6$. Resonant monomials occur at every odd degree and at no even degree: $z^2\\bar z$ at degree 3 ($\\lambda^2\\bar\\lambda=\\lambda$; coefficient $n_{21}$), $z^3\\bar z^2$ and $\\bar z^5$ at degree 5 ($n_{32}$, $n_{05}$; DYAD-ALG-NF6). They stay in the normal form and cannot be removed by the normalizer. For non-resonant monomials the homological divisors $\\lambda-\\lambda^a\\bar\\lambda^b=\\lambda(1-\\lambda^{a-b-1})$ have modulus $1$, $\\sqrt3$ or $2$, so no small divisors occur at any degree (`dyad_p1_math_checks.py` P1-3). `[COR]` `[v6.4.20]` The v6.4.19 sentence \"No intermediate resonance obstruction occurs\" conflated the order of $\\lambda$ with homological resonance; it is withdrawn (v6.4.20 Appendix A H-7, tag `dyad-v6.4.20`).",
+        "statement_ranges": [
+          [
+            330,
+            333
+          ],
+          [
+            369,
+            369
+          ],
+          [
+            543,
+            573
+          ],
+          [
+            1289,
+            1289
+          ],
+          [
+            1514,
+            1514
+          ],
+          [
+            1584,
+            1584
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              330,
+              333
+            ],
+            "text": "**[SG-5]** Raw $p$-step coefficients, $F_1^p$ coefficients, and normalized $p$-step coefficients are distinct objects unless a specific bridge theorem or normalization convention identifies them.  \nViolation: Equating any two of these without citing the identifying theorem.\n\n**[SG-6]** In tangent-to-identity $p$-step problems, vanishing linear homological denominators do not prove $\\Phi_p = \\text{Id}$. Gauge freedom remains until a convention or theorem is fixed.  "
+          },
+          {
+            "range": [
+              369,
+              369
+            ],
+            "text": "**[SG-19]** Normalization-object guard (v6.4.10). Three distinct operations have historically all been called \"normalization\": (i) the **archival coordinate change** $\\Phi_{\\rm archive}=\\mathrm{id}+h_4+h_{5,\\rm nr}$ (`normalize_p6_liegauge_exact.py`; preserves every raw coefficient through degree 5, $F_4\\ne0$ survives); (ii) the **log-channel projection** $G_{\\rm proj}=\\exp(\\mathscr P_{\\rm keep}\\log F_W)$, $\\mathscr P_{\\rm keep}$ the channel projector onto the retained channels (`normalize_pstep_lie.py`; a defined reduced model, not a solved conjugacy); (iii) the **polynomial conjugacy** $\\mathcal J_{\\le6}(f\\circ h-h\\circ n)=0$ with additive $h$ and the resonant monomial coefficients of each $h_n$ zero (§6.14). A \"normalized coefficient\" claim must name which operation it refers to. $G_{\\rm proj}$ is never called the normalized return. Coefficients are not transferred between operations: the standing example is the obstruction $c^{({\\rm raw},6)}_{05}-a_{05}=\\tfrac{-13+3i\\sqrt3}{576}\\ne0$ (DYAD-ALG-NF6-OBS). Finite jets ($n$, $J$) are stated as finite-order identities, never as all-orders polynomial identities; the actual maps $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact only on their proved domains.  "
+          },
+          {
+            "range": [
+              543,
+              573
+            ],
+            "text": "### §6.6 Resonant Structure and Homological Algebra — entry grades: ALG, DEF, OPEN {#sec-6-6-resonance}\n\n`[ALG]` [RID: DYAD-ALG-P6-LINEAR-ORDER] `[v6.4.20: retagged from [THM]; content stated exactly]` **$p=6$ linear order.** $\\lambda=e^{i\\pi/3}$ has order exactly six: $\\lambda^j\\ne1$ for $1\\le j\\le5$ and $\\lambda^6=1$. This concerns the linear part only; it holds for every primitive root of unity and is not a uniqueness property of $p=6$.\n\n`[ALG]` [RID: DYAD-ALG-HOMOLOGICAL-RESONANCE] `[v6.4.20]` **Homological resonance is a separate condition.** In the one-step normal form a monomial $z^a\\bar z^b$ ($a+b\\ge2$) is resonant iff $\\lambda^a\\bar\\lambda^b=\\lambda$, i.e. $a-b-1\\equiv0\\pmod 6$. Resonant monomials occur at every odd degree and at no even degree: $z^2\\bar z$ at degree 3 ($\\lambda^2\\bar\\lambda=\\lambda$; coefficient $n_{21}$), $z^3\\bar z^2$ and $\\bar z^5$ at degree 5 ($n_{32}$, $n_{05}$; DYAD-ALG-NF6). They stay in the normal form and cannot be removed by the normalizer. For non-resonant monomials the homological divisors $\\lambda-\\lambda^a\\bar\\lambda^b=\\lambda(1-\\lambda^{a-b-1})$ have modulus $1$, $\\sqrt3$ or $2$, so no small divisors occur at any degree (`dyad_p1_math_checks.py` P1-3). `[COR]` `[v6.4.20]` The v6.4.19 sentence \"No intermediate resonance obstruction occurs\" conflated the order of $\\lambda$ with homological resonance; it is withdrawn (v6.4.20 Appendix A H-7, tag `dyad-v6.4.20`).\n\n`[DEF]` `[v6.4.20: replaces the v6.4.19 [THM] \"three-tier hierarchy\"]` **Classification by $p$** (declared $K_p$ family): sub-resonant $p<6$, resonant $p=6$, super-resonant $p>6$. A naming convention, not a theorem.\n\n`[ALG]` `[v6.4.20]` `[import: RECOG v0.3.22 §6.10 | RECOG-ALG-NU3-CLOSED-FORM]` `[scope: $p\\ge5$; declared $K_p$ family; $Z$ frame; local cubic order]` **Cubic radial rate across $p$.** $\\Re\\mu_p^Z=-p\\sin^2(\\pi/p)$: $-1.7275$, $-1.5$, $-1.3178$, $-1.1716$ for $p=5,6,7,8$, tending to $-\\pi^2/p$. In the $W_p$ frame these values are multiplied by $\\tan^2(\\pi/p)$ (DYAD-ALG-KP-FRAME-SCALE, §6.9), so any comparison of decay across $p$ names its frame. The RECOG closed form has a pole at $p=3$ ($\\lambda^2+\\lambda+1=0$); $p=3,4$ are outside this import.\n\n`[OPEN]` `[v6.4.20]` A harmonic-count comparison across $p$ needs a fixed degree cutoff; none is registered. The first pure lattice harmonic $(0,p-1)$ lies at degree $p-1$ (§2 OPEN 9).\n\n`[ALG]` `[assuming: OPEN-P0 representation-phase convention]` **p=6 SU(2) period selection.** Under the OPEN-P0 convention assigning the SU(2) representation phase $e^{i\\theta m}$ ($\\theta=\\pi/3$) to spin-$j$ states, the p=6 resonance condition selects integer-spin representations:\n$$(\\lambda_{j=1/2})^6=e^{i2\\pi(1/2)}=-1\\ne1\\ \\text{(period 12)},\\quad (\\lambda_{j=1})^6=e^{i2\\pi}=1\\ \\text{(period 6)}.$$\nHalf-integer representations ($j=1/2,3/2,\\ldots$) close at $p=12$, not $p=6$. The exact dyadic fact underlying this is solely $\\lambda=e^{i\\pi/3}=e^{iF_f/2}$ (§6.2); the representation-period statement is conditional on the OPEN-P0 phase-assignment convention, not an unconditional dyadic theorem. See SG-15.\n\n`[ALG]` `[scope: structure]` **1-step resonance condition** for monomial $Z^a\\bar Z^b$ under $e^{i\\pi/3}$: resonant iff $a-b\\equiv1\\pmod{6}$.\n\n> **[Local guard SG-5 applies]**\n\nFor general $p$: replace $6$ by $p$. First pure anti-holomorphic lattice harmonic is $(0,p-1)$ at degree $p-1$. Exception: $p=5$ has a degree-4 lattice channel $(0,4)$, so degree 4 is not globally nonresonant for all $p\\ge5$.\n\n**1-step resonance table** ($p=6$ case):\n\n| Degree | 1-step resonant | 1-step non-resonant |\n|---|---|---|\n| 3 | $(2,1)$ | $(3,0),(1,2),(0,3)$ |\n| 4 | none | all |\n| 5 | $(3,2),(0,5)$ | $(5,0),(4,1),(2,3),(1,4)$ |\n\n`[ALG]` `[scope: structure]` The 6-step tangent-to-identity normalization is different: all linear denominators vanish; retained channels are determined by the Lie operator $[\\mu|Z|^2Z,\\cdot]$ and the normalization convention."
+          },
+          {
+            "range": [
+              1289,
+              1289
+            ],
+            "text": "- **RID registrations (Atlas DYAD.X4):** `DYAD-ALG-NOT-AREA-PRESERVING` (§6.1; displayed tag retagged `[THM]`→`[ALG]`, a direct Jacobian computation, content unchanged, §1 and §6.1), `DYAD-ALG-P6-LINEAR-ORDER`, `DYAD-ALG-HOMOLOGICAL-RESONANCE` (§6.6). The cubic radial rate across $p$ stays a statement-level import of `RECOG-ALG-NU3-CLOSED-FORM` without a Dyadic RID."
+          },
+          {
+            "range": [
+              1514,
+              1514
+            ],
+            "text": "| `DYAD-ALG-HOMOLOGICAL-RESONANCE` | ALG — RID new in v6.4.24 | one-step normal form at $P_1$ | §6.6 | `dyad_p1_math_checks.py` P1-3 | not recorded | exact | resonance condition and divisor moduli |"
+          },
+          {
+            "range": [
+              1584,
+              1584
+            ],
+            "text": "| `DYAD-ALG-HOMOLOGICAL-RESONANCE` | P1 (`dyad_p1_math_checks.py` P1-3) | not recorded | not recorded | — | script hash not recorded in this ledger |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 327,
+        "id": "DYAD-ALG-HOMOLOGICAL-RESONANCE",
+        "old_text": "DYAD-ALG-HOMOLOGICAL-RESONANCE ALG | one-step NF: z^az̄^b (a+b≥2) resonant iff λ^aλ̄^b=λ iff a−b−1≡0 mod 6; resonant monomials at every odd degree, none at even degree (z²z̄: n₂₁; z³z̄², z̄⁵: n₃₂, n₀₅), not removable by the normalizer; non-resonant divisors λ(1−λ^{a−b−1}) have modulus 1, √3 or 2 ⇒ no small divisors at any degree | ¬ order of λ ≡ homological resonance (that conflation is withdrawn) | cert dyad_p1_math_checks.py P1-3 | @DYAD§6.6",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          327,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          589,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 589,
+          "layer": "D2.L5",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME",
+          "text": "DYAD.X4 D-RID | one statement is used downstream without a Dyadic RID: the cubic radial rate across p (*DYAD:cubic-rate-across-p), which the owner keeps as a statement-level import of RECOG-ALG-NU3-CLOSED-FORM (owner decision, dyad-v6.4.24). The other three statements of this row have owner RIDs since v6.4.24: DYAD-ALG-NOT-AREA-PRESERVING, DYAD-ALG-P6-LINEAR-ORDER, DYAD-ALG-HOMOLOGICAL-RESONANCE."
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            1473,
+            1509
+          ],
+          "text": "**Status:** CLOSED at representation-kinematic level `[ALG]` `[assuming: ord(lambda)=p]` `[scope: formal complex vector-map monomials]`; the formerly OPEN `q=4,(0,3)` nonlinear cascade item is CLOSED-by-import from the Dyadic owner (pointer to the separate `DYAD-THM-Q403-PHASELAW` import; not graded here); universal missing-slot/reachable-basis work remains an Arithmetic-Dynamics interface target, not an NG foundational OPEN.\n\nLet `R(Z)=lambda Z`, with **`ord(lambda)=p`** (hence `lambda^p=1`), and let the cyclic action on a complex vector-map component be conjugation\n\\[\n\\mathcal C_R h := R^{-1}\\circ h\\circ R.\n\\]\nFor `M_ab=Z^a bar(Z)^b`,\n\\[\n\\mathcal C_R M_{ab}=\\lambda^{a-b-1}M_{ab}.\n\\]\nHence the vector charge is\n\\[\n\\boxed{\\chi_p(a,b)=a-b-1\\pmod p.}\n\\]\nThe residue projectors\n\\[\n\\Pi_r=\\frac1p\\sum_{j=0}^{p-1}\\lambda^{-jr}\\mathcal C_R^j\n\\]\nsatisfy\n\\[\n\\Pi_rM_{ab}=\\delta_{\\chi_p(a,b),r}M_{ab}.\n\\]\nIn particular,\n\\[\n\\boxed{\\Pi_0M_{ab}\\neq0\\iff a-b\\equiv1\\pmod p.}\n\\]\nThis is the exact representation-theoretic origin of the one-step p-resonance condition. `[COR v1.19]` The exact-order hypothesis is load-bearing: `lambda^p=1` alone is insufficient (for example `lambda=1` makes the conjugation action trivial). The output-vector `-1` charge is essential; the rule must not be derived from a scalar `rho^a chi_b` projector.\n\n`[RESULT][from: ALG]` [RID: NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE] **First-nonlinear cyclic-average theorem.** If `f=R+h_d+O(d+1)` with `h_d` the lowest nonlinear homogeneous degree, then\n\\[\n[f^p-id]_d=pR^{-1}\\Pi_0h_d.\n\\]\nTherefore nonresonant slots at the first nonlinear degree vanish before any cascade algebra is needed. For the primitive dyad, the first nonlinearity is quadratic and the `p=6` degree-2 resonant support is empty, so\n\\[\n\\boxed{[T^6-id]_2=0}\n\\]\nis a pure kinematic cancellation.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-SIXSTEP-CUBIC-JET",
+      "home": 337,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_PRIMITIVE_CUBIC_VECTOR_JET_TYPED_RADIAL_CONSEQUENCE",
+      "scope": "Cubic primitive vector jet of exact six-step T at P1, raw local W frame and Q=|W|²; distinct from scalar amplitude/phase laws and normalized jet.",
+      "repair": "Retain L337 ALG with the printed cubic primitive coefficients and M+M^T=-I. Bounded exact rational composition of rho'=rho-eta+eta³/6+O(4), eta'=rho+rho²/2+(rho³+eta³)/6+O(4), truncated at total degree 3 after each of six iterations, reproduces both printed jets including identity linear part and zero quadratic. The cubic increments factor as Delta rho_3=(8eta-7rho)Q/6 and Delta eta_3=(eta-8rho)Q/6. Their degree-four contraction with grad Q equals -Q² exactly; full raw Q change has an additional degree-five term, so only Q'=Q-Q²+O(Q^(5/2)) locally, not an exact scalar recurrence. M is multiplication by mu=-1/2-i tau in the primitive linear W frame. Preserve nonzero raw quartic and O(|W|^4) vector remainder versus conjugacy-chart O(|z|^5); no global orbit, higher-order bound, or phase-lift theorem inferred. RECOG L1156 imports jet/M identity at dyad-v6.4.23 and records unnumbered block recurrences separately at cubic-vector truncation scope; NUMGEN L2195-2211 describes its exact primitive finite-iterate L-PHASE result, not imported from the continuous truncation. Preserve separate owner C21, P5-RADIAL, and actual receiver evidence/use edges pending G4. Historical M5 same-script replay source-reported, not a second method. Session arithmetic verifies only degree<=3 and degree-four radial contraction, not full owner certificate.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-08",
+        "A-DYAD-16",
+        "A-DYAD-20",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; newly executed bounded exact BigInt rational polynomial cross-check recorded in JSON; owner M5 and receiver certificates not rerun; no independent receiving acceptance.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 577,
+        "decl_text": "`[ALG]` [RID: DYAD-ALG-SIXSTEP-CUBIC-JET] `[v6.4.20; RID registered at adoption, 21 Oct 2026; covers the jet and M+M^T=-I; owner check M5]` **6-step cubic jet** in primitive $(\\rho,\\eta)$ coordinates:",
+        "statement_ranges": [
+          [
+            318,
+            327
+          ],
+          [
+            438,
+            440
+          ],
+          [
+            575,
+            588
+          ],
+          [
+            777,
+            780
+          ],
+          [
+            787,
+            787
+          ],
+          [
+            1486,
+            1486
+          ],
+          [
+            1556,
+            1556
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              318,
+              327
+            ],
+            "text": "**[SG-1]** $Q_{\\rm true}$ is the sole primary radial observable. $Q_{\\rm euclid}$ is comparison-only and must never appear in certification claims.  \nViolation: Using $Q_{\\rm euclid}$ as a primary observable.\n\n**[SG-2]** All canonical asymptotic dyad claims use six-step sampled data: $n=6,12,\\ldots$, block index $m=n/6$.  \nViolation: Mixing step-level and block-level claims without explicit conversion.\n\n**[SG-3]** $W_{\\rm DSN}=u+iv$ is the $p=6$ primitive master analytic coordinate, derived from $(\\rho,\\eta)$. It does not replace the primitive ontology. For general $p$-resonance work use $Z_{\\rm eng}/W_{\\rm new}$ (§6.11).  \nViolation: Treating $W_{\\rm DSN}$ as a generic $p$-resonance coordinate.\n\n**[SG-4]** The exact six-step finite iterate of the primitive map is the canonical nonlinear object. Continuous Birkhoff vector fields are permitted as structural surrogates or cross-checks, not as primary extraction vehicles for new certification claims.  "
+          },
+          {
+            "range": [
+              438,
+              440
+            ],
+            "text": "`[DEF]` [RID: DYAD-DEF-PRIMITIVE-MAP] **Dyad map** (custody note §1):\n$$\\rho' = \\rho - \\sin\\eta, \\qquad \\eta' = \\eta + (e^\\rho - 1) - \\sin\\eta.$$\n$\\eta$ treated as a lifted angle; $\\eta_{\\rm wrap} = \\text{wrap}_{(-\\pi,\\pi]}(\\eta)$."
+          },
+          {
+            "range": [
+              575,
+              588
+            ],
+            "text": "### §6.7 Six-Step Cubic Jet and Complex Form — entry grades: ALG {#sec-6-7-jet}\n\n`[ALG]` [RID: DYAD-ALG-SIXSTEP-CUBIC-JET] `[v6.4.20; RID registered at adoption, 21 Oct 2026; covers the jet and M+M^T=-I; owner check M5]` **6-step cubic jet** in primitive $(\\rho,\\eta)$ coordinates:\n$$\\rho_{n+6}=\\rho+\\tfrac43\\eta^3-\\tfrac52\\rho\\eta^2+\\tfrac52\\rho^2\\eta-\\tfrac76\\rho^3+O(4),$$\n$$\\eta_{n+6}=\\eta+\\tfrac16\\eta^3-\\tfrac32\\rho\\eta^2+\\tfrac32\\rho^2\\eta-\\tfrac43\\rho^3+O(4).$$\n\nIn the linear primitive eigenframe $X=(\\Re W,\\Im W)^\\top$, $Q=\\|X\\|_2^2$: $X_{m+1}=X_m+MX_mQ_m+O(\\|X_m\\|^4)$,\n$$M=\\begin{pmatrix}-\\tfrac12&\\tfrac{2}{\\sqrt3}\\\\-\\tfrac{2}{\\sqrt3}&-\\tfrac12\\end{pmatrix},\\quad M+M^T=-I.$$\nThe identity $M+M^T=-I$ forces isotropic leading radial contraction.\n\n`[ALG]` **Complex form (raw linear $W$-frame):**\n$$W_{m+1}=W_m+\\mu|W_m|^2W_m+O(|W_m|^4),\\quad\\mu=-\\tfrac12-i\\tau,\\quad\\tau=\\tfrac{2\\sqrt3}{3}.$$\n`[COR]` `[v6.4.10]` The raw six-step jet has a nonzero quartic part (channels $(4,0),(3,1),(2,2),(1,3)$), so the remainder is $O(|W|^4)$, not $O(|W|^5)$; on the positive real ray $F_4(t)=-\\tfrac{5+25i\\sqrt3}{48}t^4$. The degree-4 term is removed only in the conjugacy chart $W=h(z,\\bar z)$, where $\\widehat F(z)=z+\\mu z^2\\bar z+O(|z|^5)$ in $z$, $q=|z|^2$ (§6.14).\n$$\\sigma=\\tfrac12+i\\tfrac{2\\sqrt3}{3},\\quad c_{21}=-\\sigma.$$"
+          },
+          {
+            "range": [
+              777,
+              780
+            ],
+            "text": "$$\\mathcal J_{\\le6}(f\\circ h-h\\circ n)=0,\\qquad \\mathcal J_{\\le6}(F_W\\circ h-h\\circ J)=0,$$\n$$h_2=-\\tfrac{1+i\\sqrt3}{12}z^2-\\tfrac13z\\bar z+\\tfrac{1-i\\sqrt3}{24}\\bar z^2\\ \\ (\\text{unique quadratic change removing }F_4\\text{; cancellation system rank 6}),\\qquad h_3\\ne0\\ (\\text{channels }(3,0),(1,2),(0,3)),$$\n$$n=\\lambda z+n_{21}z^2\\bar z+n_{32}z^3\\bar z^2+n_{05}\\bar z^5,\\quad n_{21}=\\tfrac18-\\tfrac{7i\\sqrt3}{72},\\ n_{32}=-\\tfrac5{432}+\\tfrac{23i\\sqrt3}{3888},\\ n_{05}=\\tfrac{43}{17280}-\\tfrac{227i\\sqrt3}{155520},$$\n$$J(z)=z+\\mu z^2\\bar z+a_{32}z^3\\bar z^2+a_{05}\\bar z^5,\\quad \\mu=-\\tfrac12-\\tfrac{2i\\sqrt3}{3},\\ a_{32}=-\\tfrac{97}{432}+\\tfrac{197i\\sqrt3}{324},\\ a_{05}=-\\tfrac{49}{8640}-\\tfrac{307i\\sqrt3}{25920}.$$"
+          },
+          {
+            "range": [
+              787,
+              787
+            ],
+            "text": "`[ALG]` `[v6.4.20 entry; RID registered at adoption, 21 Oct 2026]` [RID: DYAD-ALG-P5-RADIAL] **Degree-five radial part of the six-step return.** In primitive coordinates $Q(T^6x)-Q=-Q^2+P_5+O(\\|x\\|^6)$ with $P_5=\\tfrac{Q}{24}(5\\eta^3-43\\eta^2\\rho+4\\eta\\rho^2-5\\rho^3)$, $Q=\\rho^2-\\rho\\eta+\\eta^2$; the quadratic and cubic parts vanish. This registers as a result the identity used inside `DYAD-THM-PRIM-CTR` below; no statement changes. Owner check M6."
+          },
+          {
+            "range": [
+              1486,
+              1486
+            ],
+            "text": "| `DYAD-ALG-SIXSTEP-CUBIC-JET` | ALG — new in v6.4.20 | as stated at the entry | §6.7 | P2 M5 | `dyad_p2_math_checks.py` | exact rational jets | cubic order |"
+          },
+          {
+            "range": [
+              1556,
+              1556
+            ],
+            "text": "| `DYAD-ALG-SIXSTEP-CUBIC-JET` | P2, 21 Oct 2026 | r1 review, 21 Oct 2026: `dyad_p2_math_checks.py` M5 rerun from the r1 package (same script) | — | no (same-script replay, not a second method) | new RID (v6.4.20) |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 337,
+        "id": "DYAD-ALG-SIXSTEP-CUBIC-JET",
+        "old_text": "DYAD-ALG-SIXSTEP-CUBIC-JET ALG | ρ₆=ρ+4/3η³−5/2ρη²+5/2ρ²η−7/6ρ³+O(4); η₆=η+⅙η³−3/2ρη²+3/2ρ²η−4/3ρ³+O(4); i.e. Δρ₃=(8η−7ρ)Q/6, Δη₃=(η−8ρ)Q/6 (NUMGEN form; (2ρ−η)Δρ₃+(2η−ρ)Δη₃=−Q² exactly); eigenframe X=(Re W,Im W): X_{m+1}=X_m+MX_mQ_m+O(‖X‖⁴), M=[[−½,2/√3],[−2/√3,−½]], M+Mᵀ=−I (isotropic radial contraction); W(Fx)=W+μW|W|²+O(|W|⁴) | cert dyad_p2_math_checks.py M5 | >NUMGEN L-PHASE | @DYAD§6.7, NUMGEN§6.6",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          337,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            2195,
+            2211
+          ],
+          "text": "`[RESULT] [from: ALG]` [RID: NUMGEN-RESULT-N5AS1-L-PHASE] **L-PHASE CLOSED from the exact primitive six-step iterate.** Exact Taylor composition gives no quadratic `F=T^6` term and the cubic primitive-coordinate jet\n```text\nDelta rho_3 = (8 eta - 7 rho) Q / 6,\nDelta eta_3 = (eta - 8 rho) Q / 6.\n```\nIn `W`,\n```text\nW(Fx)=W+(-1/2-i tau) W |W|^2+O(|W|^4),\ntau=2 sqrt(3)/3.\n```\nTherefore, for the increasing primitive lift,\n```text\nphi_hat_(6(m+1))-phi_hat_(6m)\n = 2 pi - tau q_m + r_m,\n|r_m| <= C q_m^(3/2).\n```\nThis is an exact-primitive finite-iterate theorem, not an import from the continuous cubic-vector truncation.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            2242,
+            2246
+          ],
+          "text": "`[RESULT] [from: ALG]` **Independent verification of the closure (v1.12).** Every exact assertion re-derived with an independent expansion routine. **Additional cross-check not present in the original certificate:** the cubic angular jet contracted against `grad Q` induces at degree 4\n```text\n(2 rho - eta) Delta rho_3 + (2 eta - rho) Delta eta_3 = (Q/6)(-6Q) = -Q^2\n```\n**exactly**, independently reproducing the certified L1 radial law from an expansion computed for a different purpose — two independently derived objects agreeing with no free parameters. Corollary: `Re(c21) = -1/2` is **forced** by `Delta|W|^2 = 2 Re(c21)|W|^4 = -Q^2`, so only `Im(c21) = -tau` carries new information. Certificate: `NG_N5AS1_CLOSURE_VERIFICATION_v1.md`, `ng_n5as1_closure_verification_v1.py` / `.log` (11 assertion families, exit 0).",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            1156,
+            1156
+          ],
+          "text": "- [RID: DYAD-ALG-SIXSTEP-CUBIC-JET (jet and $M+M^\\top=-I$); the block recurrences have no separate Dyadic RID] :: $M+M^\\top=-I$, $Q_{m+1}=Q_m-Q_m^2+\\cdots$, $\\Theta_{m+1}=\\Theta_m-\\tau Q_m$ :: Dyadic §6.7–6.8 (v6.4.23; RID registered v6.4.20; quoted content present) :: $\\chi_6$ reconstruction :: cubic-vector truncation",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-THM-OPEN18",
+    "DYAD-THM-OPEN18-STEP-MONOTONE",
+    "DYAD-ALG-A1A2-LIEGAUGE",
+    "DYAD-ALG-BRIDGE-LEMMA",
+    "DYAD-ALG-KP-FRAME-SCALE",
+    "DYAD-THM-OPEN11",
+    "DYAD-ALG-NU5-P5",
+    "DYAD-ALG-GLATTICE5",
+    "DYAD-ALG-VANISH-B2",
+    "DYAD-ALG-VANISH-B3",
+    "DYAD-ALG-VANISH-B4",
+    "DYAD-ALG-B5-ALLP-NONVANISHING",
+    "DYAD-CAND-P0-DYADIC",
+    "DYAD-ALG-Q3-DEG2-CANCEL",
+    "DYAD-THM-Q403-PHASELAW",
+    "DYAD-ALG-PROTECTION-MATRIX",
+    "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+    "DYAD-ALG-NF6",
+    "DYAD-ALG-NF6-OBS",
+    "DYAD-ALG-P5-RADIAL",
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "arithmetic_crosscheck": {
+    "state": "EXECUTED_BOUNDED_EXACT_SESSION_CHECK_NOT_HISTORICAL_REPLAY",
+    "scope": "degree<=3 rational composition and degree-four radial contraction, exact sixth-root residue arithmetic; no new proof grade",
+    "language": "JavaScript (BigInt rational arithmetic)",
+    "reproduction": "function exactCheck(){\nconst eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);\nconst powers=[[1,0]];for(let i=1;i<=6;i++){const [a,b]=powers.at(-1);powers.push([-b,a+b]);}\nconst modSq=powers.slice(1,6).map(([a,b])=>(1-a)**2+(1-a)*(-b)+b*b);\nconst supports=Array.from({length:5},(_,i)=>i+2).map(d=>({degree:d,resonant:Array.from({length:d+1},(_,a)=>[a,d-a]).filter(([a,b])=>(a-b-1)%6===0)}));\nconst abs=n=>n<0n?-n:n,gcd=(a,b)=>{a=abs(a);b=abs(b);while(b){[a,b]=[b,a%b]}return a||1n},q=(n,d=1n)=>{if(d<0n){n=-n;d=-d}const k=gcd(n,d);return[n/k,d/k]},addQ=(a,b)=>q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),mulQ=(a,b)=>q(a[0]*b[0],a[1]*b[1]),mono=(a,b,n=1n,d=1n)=>new Map([[`${a},${b}`,q(n,d)]]),plus=(...ps)=>{const r=new Map;for(const p of ps)for(const[k,v]of p){const w=addQ(r.get(k)||[0n,1n],v);if(w[0])r.set(k,w);else r.delete(k)}return r},scale=(p,n,d=1n)=>new Map([...p].map(([k,v])=>[k,mulQ(v,q(n,d))]).filter(([k,v])=>v[0])),mul=(p,r,cut=3)=>{const out=new Map;for(const[k,v]of p)for(const[l,w]of r){const[a,b]=k.split(\",\").map(Number),[c,d]=l.split(\",\").map(Number);if(a+b+c+d>cut)continue;const key=`${a+c},${b+d}`,z=addQ(out.get(key)||[0n,1n],mulQ(v,w));if(z[0])out.set(key,z);else out.delete(key)}return out};\nconst x=mono(1,0),y=mono(0,1);let R=x,E=y;\nfor(let i=0;i<6;i++){const r2=mul(R,R),r3=mul(r2,R),e3=mul(mul(E,E),E);[R,E]=[plus(R,scale(E,-1n),scale(e3,1n,6n)),plus(R,scale(r2,1n,2n),scale(r3,1n,6n),scale(e3,1n,6n))];}\nconst Q=plus(mul(x,x),scale(mul(x,y),-1n),mul(y,y)),dr=scale(mul(plus(scale(y,8n),scale(x,-7n)),Q),1n,6n),de=scale(mul(plus(y,scale(x,-8n)),Q),1n,6n),dump=p=>Object.fromEntries([...p].sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>[k,`${v[0]}/${v[1]}`])),rad=plus(mul(plus(scale(x,2n),scale(y,-1n)),dr,4),mul(plus(scale(y,2n),scale(x,-1n)),de,4));\nreturn {rootPowers:powers,nonzeroDivisorModuliSquared:modSq,supports,jetR:dump(R),jetE:dump(E),radialDegree4:dump(rad),checks:{exactOrder:eq(powers[6],[1,0])&&powers.slice(1,6).every(p=>!eq(p,[1,0])),divisors:eq(modSq,[1,3,4,3,1]),supportTable:eq(supports.map(s=>s.resonant.length),[0,1,0,2,0]),jetR:eq(dump(R),dump(plus(x,dr))),jetE:eq(dump(E),dump(plus(y,de))),radial:eq(dump(rad),dump(scale(mul(Q,Q,4),-1n)))}};\n}\nconsole.log(JSON.stringify(exactCheck(),null,2));",
+    "outputs": {
+      "rootPowers": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "nonzeroDivisorModuliSquared": [
+        1,
+        3,
+        4,
+        3,
+        1
+      ],
+      "supports": [
+        {
+          "degree": 2,
+          "resonant": []
+        },
+        {
+          "degree": 3,
+          "resonant": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "degree": 4,
+          "resonant": []
+        },
+        {
+          "degree": 5,
+          "resonant": [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        },
+        {
+          "degree": 6,
+          "resonant": []
+        }
+      ],
+      "jetR": {
+        "0,3": "4/3",
+        "1,0": "1/1",
+        "1,2": "-5/2",
+        "2,1": "5/2",
+        "3,0": "-7/6"
+      },
+      "jetE": {
+        "0,1": "1/1",
+        "0,3": "1/6",
+        "1,2": "-3/2",
+        "2,1": "3/2",
+        "3,0": "-4/3"
+      },
+      "radialDegree4": {
+        "0,4": "-1/1",
+        "1,3": "2/1",
+        "2,2": "-3/1",
+        "3,1": "2/1",
+        "4,0": "-1/1"
+      },
+      "checks": {
+        "exactOrder": true,
+        "divisors": true,
+        "supportTable": true,
+        "jetR": true,
+        "jetE": true,
+        "radial": true
+      }
+    }
+  },
+  "assertions": [
+    "Pinned inventory, last shard, source, Atlas, receivers and entry blob identities",
+    "155-key inventory, exact earlier five-shard eighteen-key union (read before claim), residual137",
+    "Three disjoint registered keys and unique source/home locators and grades",
+    "Exact linear-order scope and later RID registration history",
+    "Homological fixed-p scope, tangent-to-identity distinction and P1-3 evidence limit",
+    "Exact-order/vector charge and NUMGEN consequence scope; RECOG-owned separate radial result",
+    "Primitive jet, source-reported M5 same-script replay, NUMGEN and RECOG scoped counterpart",
+    "Bounded exact arithmetic cross-check executed: all six subchecks PASS",
+    "Residual134 exact partition 43+15+1+75, OPEN18 pair retained",
+    "Unique entry anchors and no existing batch links"
+  ],
+  "limitations": [
+    "Frozen document inspection and bounded exact arithmetic check only; no source repin, new RID or owner/Atlas change.",
+    "Prior global 423/725 inherited plus three disjoint IDs; not a fresh global recount.",
+    "Exact cross-check uses degree<=3 Taylor composition in BigInt rational arithmetic and exact sixth-root integer arithmetic; not the historical B3/P1-3/M5 certificate replay, higher-order jet or native campaign. No fresh SHA256 or historical artifact authentication.",
+    "Historical receiver pins and provenance retained; no actual-use edge certified or pipe sent. Earlier AZ referral remains unsent.",
+    "No independent acceptance, applied edit, adoption, publication, merge or tag."
+  ]
+}

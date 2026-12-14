@@ -1,0 +1,962 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.43",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN10",
+  "claim": "00298",
+  "parent": "da166b25b012e71fcbca8b327b70ccdb43a35c6b",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+    },
+    "RRF": {
+      "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef"
+    },
+    "OFN": {
+      "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41"
+    },
+    "FMS": {
+      "path": "noncanonical/FMS_MODEL_SELECTION_LEDGER.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "d2e19845550758bb30532d30745c493c7f1c4a0a"
+    },
+    "RER": {
+      "path": "noncanonical/RTG_RELATIONAL_EMERGENCE_REGISTRY.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "5c0897a08da373ac1943bcd77f5781d0d293ae88"
+    },
+    "GEN": {
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2"
+    },
+    "FB13": {
+      "path": "upload/corpus-originals-20261123/DYAD_ATLAS_P1_SCIENTIFIC_CORRECTION_SESSION_v0_1.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "97a823944ca25499f13cc890d8158937637ff564"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p0_candidate_home_20261212.json",
+      "git_blob": "bcc7c784fc5f8fe4a643109f38fda7a47c709bca"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q3_deg2_cancel_home_20261212.json",
+      "git_blob": "7a0acdc186ebf0207fbd7a46749d529abe378dee"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q403_phaselaw_home_20261212.json",
+      "git_blob": "7e71ee1c6d802993f690cec140f11160951671ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_protection_matrix_home_20261212.json",
+      "git_blob": "6b53762248d4c3022117385bf5c4d19a63f5e1dc"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_export_contract_home_20261212.json",
+      "git_blob": "030a4c43e09f81923b7ae17e7419a2fa8b3557ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_home_20261212.json",
+      "git_blob": "e2fdbaa7125c1d0b8b126d2bb176479c166edb84"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_obs_home_20261212.json",
+      "git_blob": "f22398825118570a0870d3ea385bf86735adcc8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_radial_home_20261213.json",
+      "git_blob": "67a205dba0418977428135b31eb7030ffd364ae1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_prim_ctr_home_20261213.json",
+      "git_blob": "c58d5955e5fa0cffd1b17d856750e96144b6ffeb"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_inv_home_20261213.json",
+      "git_blob": "c0bf244bed791e7b4195bb3f2d7934015ae55a3a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_rem_home_20261213.json",
+      "git_blob": "1b51cf9189f691dfdf3c5a0add280d9213af98a1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_c7_sharp_home_20261213.json",
+      "git_blob": "0e14d557804a8fabb6b81a7d7a5c9868f7574180"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_deg10_home_20261213.json",
+      "git_blob": "1a11859e58869e55618272e08bc2b9338c650084"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_leading_home_20261214.json",
+      "git_blob": "b36c3e6d882afffe090bdf7f7081ab5159b59fb3"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_spiral_rem_home_20261214.json",
+      "git_blob": "5d0ba9e610dbc5d86a4164f83d794b35553c0d13"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_home_20261214.json",
+      "git_blob": "c008d3946837514ebdbccac9566fe9a61a0b53f6"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_bounds_home_20261214.json",
+      "git_blob": "9d7d86e78df8e4aafc363a2a4e5bbece6d0597f8"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_asymptotic_phase_home_20261214.json",
+      "git_blob": "cbffa0c5d879c5b7b002d65adeda65e3a2b6fa8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_primitive_phase_remainder_home_20261214.json",
+      "git_blob": "836dd9451f635e23881a19f89c333e3fc9c74805"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_sharp_rows_home_20261214.json",
+      "git_blob": "155cfe0736ad896eec89d67b7341501eeb937f9b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_remainder_home_20261214.json",
+      "git_blob": "dbbdcad321b22f5703db460a5de27a623a088c9f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_bridge_home_20261214.json",
+      "git_blob": "40d054bff24eead0df3ac3b1f92e1ed42f9f4909"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_local_involution_germ_home_20261214.json",
+      "git_blob": "3f316398174b32d34ae4713aee87738a7660db4c"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_analytic_clock_bridge_home_20261214.json",
+      "git_blob": "056bb47e40fbc85aee9d6c688bc14de65e23542d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_cent_kernel_home_20261214.json",
+      "git_blob": "a63704c38556f6acfb4bd610ffc82f2e7ecc1433"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_centralizer_home_20261214.json",
+      "git_blob": "335def13469a4996f808dacf0a2ceeb55bb4520f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_involution_unique_home_20261214.json",
+      "git_blob": "217c844a372fe297906abc511d78f1394bfb9ca4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_z6_generator_home_20261214.json",
+      "git_blob": "86fe9df7b2211f19d9815650e06636bd33e7a41a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_flat_centralizer_home_20261214.json",
+      "git_blob": "15a2f8536bad4e08cbf24f440639102721eeab1c"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_corollaries_home_20261214.json",
+      "git_blob": "d1989a8e9c2f95b3ed72b35d376e05dd0c5bca5a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_embedding_home_20261214.json",
+      "git_blob": "9c35515c4941e8042e02c7ec7b5e2d4cbb672c58"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 469,
+    "cumulative_B9_dispositions": 470,
+    "remaining_prior_identity_rows": 255,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 1,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 65,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 0,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 0,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+      "home": 433,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_SMOOTH_CHART_REFRESH_RECEIVER_LINKS",
+      "scope": "Smooth local chart at P₁ by finite cyclic averaging. No analytic or quantitative transfer.",
+      "repair": "Retain D2.L2 L433 as the only proposed home. Preserve E3–E4, the qualitative germ scope, SG-19 and B-6. Update receiver navigation to OFN v0.13 IMP-O10-07 and RRF v0.9 §2.4c I-34. At L574 separate the current RRF chart import from the older conditional reading. At L937 distinguish GEN not proving existence internally from its G-20 import. Retain the historical DYAD v6.4.22 pin there. At L1244 cite E3–E4 for the chart, F3 for conditional root uniqueness.",
+      "findings": [],
+      "evidence": "DYAD §6.17 L1056–1058, E3–E4. FB-13 provenance, separate SESSION degree-ten computation.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 1056,
+        "decl_text": "`[THM]` [RID: DYAD-THM-SMOOTH-EQUIVARIANT-CHART] `[v6.4.20; RID registered at adoption, 21 Oct 2026]` `[corollary of DYAD-THM-SMOOTH-EMBEDDING E3–E4; proof: finite-group averaging]` **Smooth equivariant chart.** Let $J$ be the $C^\\infty$ germ of E4 ($J^6=\\mathrm{id}$, $DJ(0)=A$, $JT=TJ$) and $\\Phi:=\\tfrac16\\sum_{k=0}^{5}A^{-k}J^k$. Then $\\Phi$ is a $C^\\infty$ local diffeomorphism with $\\Phi(0)=0$, $D\\Phi(0)=I$, $\\Phi\\circ J=A\\circ\\Phi$, and $N_\\Phi:=\\Phi T\\Phi^{-1}$ commutes with $A$.  ",
+        "statement_ranges": [
+          [
+            262,
+            262
+          ],
+          [
+            369,
+            369
+          ],
+          [
+            430,
+            430
+          ],
+          [
+            774,
+            781
+          ],
+          [
+            808,
+            810
+          ],
+          [
+            1050,
+            1050
+          ],
+          [
+            1056,
+            1058
+          ],
+          [
+            1108,
+            1108
+          ],
+          [
+            1113,
+            1113
+          ],
+          [
+            1262,
+            1262
+          ],
+          [
+            1523,
+            1523
+          ],
+          [
+            1593,
+            1593
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              262,
+              262
+            ],
+            "text": "(B-6) `[OPEN]` `[v6.4.13]` Does the tangent-to-identity formal sixth root $F^{1/6}=\\exp(\\tfrac16\\log F)$ converge? `[ALG]` (§6.16) Equivalent: the canonical generator $J=T\\circ F^{-1/6}$ converges; equivalent: an analytic local chart exists in which $T$ commutes exactly with $A$ (Bochner averaging). B-6 ⟺ (B-an and B-3), B-3: $F^{1/3}$ (equivalently $G=J^2$) converges. Hence B-6 ⇒ B-an, and a negative B-an answers B-6 negatively; B-an alone does not give B-6.  "
+          },
+          {
+            "range": [
+              369,
+              369
+            ],
+            "text": "**[SG-19]** Normalization-object guard (v6.4.10). Three distinct operations have historically all been called \"normalization\": (i) the **archival coordinate change** $\\Phi_{\\rm archive}=\\mathrm{id}+h_4+h_{5,\\rm nr}$ (`normalize_p6_liegauge_exact.py`; preserves every raw coefficient through degree 5, $F_4\\ne0$ survives); (ii) the **log-channel projection** $G_{\\rm proj}=\\exp(\\mathscr P_{\\rm keep}\\log F_W)$, $\\mathscr P_{\\rm keep}$ the channel projector onto the retained channels (`normalize_pstep_lie.py`; a defined reduced model, not a solved conjugacy); (iii) the **polynomial conjugacy** $\\mathcal J_{\\le6}(f\\circ h-h\\circ n)=0$ with additive $h$ and the resonant monomial coefficients of each $h_n$ zero (§6.14). A \"normalized coefficient\" claim must name which operation it refers to. $G_{\\rm proj}$ is never called the normalized return. Coefficients are not transferred between operations: the standing example is the obstruction $c^{({\\rm raw},6)}_{05}-a_{05}=\\tfrac{-13+3i\\sqrt3}{576}\\ne0$ (DYAD-ALG-NF6-OBS). Finite jets ($n$, $J$) are stated as finite-order identities, never as all-orders polynomial identities; the actual maps $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact only on their proved domains.  "
+          },
+          {
+            "range": [
+              430,
+              430
+            ],
+            "text": "| Smooth equivariant chart (§6.17, `[v6.4.20]`) | `[THM]` corollary of E4: $C^\\infty$ $\\Phi$ with $D\\Phi(0)=I$, $\\Phi J=A\\Phi$, $[\\Phi T\\Phi^{-1},A]=0$ | Analyticity; a quantitative radius; finite-chart bounds for $\\Phi$; a physical network model, carrier or $\\gamma$; a choice for Genesis C2 or OFN class C | §6.17 |"
+          },
+          {
+            "range": [
+              774,
+              781
+            ],
+            "text": "`[DEF]` **Objects.** $T(\\rho,\\eta)=(\\rho-\\sin\\eta,\\ \\eta+e^\\rho-1-\\sin\\eta)$, $F=T^6$; $\\mathcal L(\\rho,\\eta)=\\rho-\\tfrac\\eta2+i\\tfrac{\\sqrt3}{2}\\eta$ (the §1 Birkhoff frame, lifted local phase, no wrapping seam); $f=\\mathcal L T\\mathcal L^{-1}$, $F_W=f^{\\circ6}$, $Q_{\\rm prim}=|W|^2$. $\\lambda=\\tfrac{1+i\\sqrt3}{2}$ (branch fixed). Chart: $W=h(z,\\bar z)$ with $h=\\mathrm{id}+h_2+\\cdots+h_6$ the exact additive polynomial (23 nonzero coefficients incl. linear, all in $\\mathbb{Q}(i\\sqrt3)$) determined by the one-step homological equation with the **resonant monomial coefficients of each $h_n$ set to zero** (resonance $a-b-1\\equiv0\\bmod6$); complete table: `DYAD_RETURN_ENCLOSURE_P2B_v2_evidence.zip` → `DYAD_RETURN_ENCLOSURE_P2B_v2/outputs/certificate.json`, keys `jets.h_degree6`, `jets.J_through6` (hash in the installation manifest). $q=|z|^2$. Notation used below: $P:=\\mathcal J_{\\le6}F_W$; $D_{\\rm poly}:=P\\circ h-h\\circ J$; $M(s)$ the coefficient-modulus majorant of $h-\\mathrm{id}$ (DYAD-THM-NF-INV), $H(s):=s+M(s)$; $\\Psi(s):=s+(e^{as}-1-as)+(\\sinh as-as)$ with $a=\\tfrac76$, $S_0(s):=s$, $S_{j+1}(s):=\\Psi(S_j(s))$; primitive iterates $Q_m:=Q_{\\rm prim}(F^mx)$, normalized iterates $q_m:=|\\widehat F^m z|^2$ — these two sequences are **not** identified by the coordinate-comparison inequalities. Decimal values quoted in parentheses are approximations of exact rational certificate quantities. $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact maps on their proved domains; $n$, $J$ are their **finite jets**.\n\n`[ALG]` `[RID: DYAD-ALG-NF6]` **One-step polynomial normalizer and six-step normal-form jet (finite-order identities).**\n$$\\mathcal J_{\\le6}(f\\circ h-h\\circ n)=0,\\qquad \\mathcal J_{\\le6}(F_W\\circ h-h\\circ J)=0,$$\n$$h_2=-\\tfrac{1+i\\sqrt3}{12}z^2-\\tfrac13z\\bar z+\\tfrac{1-i\\sqrt3}{24}\\bar z^2\\ \\ (\\text{unique quadratic change removing }F_4\\text{; cancellation system rank 6}),\\qquad h_3\\ne0\\ (\\text{channels }(3,0),(1,2),(0,3)),$$\n$$n=\\lambda z+n_{21}z^2\\bar z+n_{32}z^3\\bar z^2+n_{05}\\bar z^5,\\quad n_{21}=\\tfrac18-\\tfrac{7i\\sqrt3}{72},\\ n_{32}=-\\tfrac5{432}+\\tfrac{23i\\sqrt3}{3888},\\ n_{05}=\\tfrac{43}{17280}-\\tfrac{227i\\sqrt3}{155520},$$\n$$J(z)=z+\\mu z^2\\bar z+a_{32}z^3\\bar z^2+a_{05}\\bar z^5,\\quad \\mu=-\\tfrac12-\\tfrac{2i\\sqrt3}{3},\\ a_{32}=-\\tfrac{97}{432}+\\tfrac{197i\\sqrt3}{324},\\ a_{05}=-\\tfrac{49}{8640}-\\tfrac{307i\\sqrt3}{25920}.$$\n$J=\\mathcal J_{\\le5}\\,n^{\\circ6}$; $\\mu=6\\bar\\lambda n_{21}$, $a_{05}=6\\bar\\lambda n_{05}$, and the $(3,2)$ relation with its second-order term is recorded at DYAD-ALG-BRIDGE-LEMMA (§6.9). Transport constraint $3\\Re n_{32}+3\\sqrt3\\,\\Im n_{32}=\\tfrac1{54}$ holds exactly. The regenerated `phi1_p6_deg5.json` from the recovered solver agrees with the independent solve on all 18 nonzero exported coefficients (to $\\sim5\\times10^{-81}$); historical byte identity of the original output file is `[OPEN]` (convention identity is established by the ledger identities above, not by the file)."
+          },
+          {
+            "range": [
+              808,
+              810
+            ],
+            "text": "`[ALG]` [RID: DYAD-ALG-NF6-DEG10] `[v6.4.11]` `[scope: fixed adopted $h_6$ of DYAD-ALG-NF6; exact Taylor computation through total degree 10]` `[provenance: Claude-checked written verification record `DYAD_CHECK_degree10_even_term_hatF.md` (25 Sep 2026, SHA-256 `dcfd808c…f4d4`), exact $\\mathbb Q(i\\sqrt3)$ engine `dyad_return_qchi_exact.py` (`e45286fa…50f6`) shared with DYAD-ART-RE-REFEREE, independent of producer/validator code; confirms the third-party PRR_RRF_REVIEW_v1 report; registered in RRF v0.8 as finding VF-1]` **Degree-ten even term of the delivered map.** For $\\widehat F=h_6^{-1}\\circ F_W\\circ h_6$ with $h_6^{-1}$ taken as the degree-ten Taylor jet of the certified local inverse ($h_6\\circ h_6^{-1}=\\mathrm{id}$ verified through degree 10): $\\mathcal J_{\\le6}\\widehat F=J$; the even homogeneous parts of degrees 2, 4, 6, 8 vanish identically; the degree-10 even part does not, with\n$$[\\widehat F]_{(5,5)}=-\\tfrac{6113}{839808}-\\tfrac{3152683}{403107840}\\,i\\sqrt3\\ne0.$$\nConsequences, at this scope only: $\\widehat F(-z)+\\widehat F(z)\\not\\equiv0$ and $\\chi_1(-z)-\\chi_1(z)\\not\\equiv0$ (identity failure, not a pointwise lower bound); $\\chi_m$, $m\\ge2$, not computed. Not affected: the formal all-order normal form (odd), the jet $J$, DYAD-THM-NF-REM, DYAD-THM-PRIM-CTR. Reading: a degree-6 truncated normalizer is not expected to preserve normal-form parity beyond its order; this is a property of the delivered chart/action pair, not of the primitive dynamics."
+          },
+          {
+            "range": [
+              1050,
+              1050
+            ],
+            "text": "`[THM]` [RID: DYAD-THM-SMOOTH-EMBEDDING] `[v6.4.18]` `[proof: Borel realization + flat conjugacy by inverse iteration + polynomial derivative bounds + Lemma F/F2/F3; scope: $C^\\infty$ local germs at $P_1$, raw frame $W$, lifted chart]` **Smooth flow embedding of the six-step return.** Let $\\widehat X=\\log F$ be the formal generator of §6.16. (E1) There are a ball $U^*=B(0,r'')$ and a $C^\\infty$ vector field $X$ near $0$ with $j^\\infty_0X=\\widehat X$ and $F=\\varphi^1_X$ on $U^*$. (E2) If $X'$ is a $C^\\infty$ field with $\\varphi^1_{X'}=F$ near $0$ and $DX'(0)=0$, then $X'=X$ as germs; in particular $X$ does not depend on the Borel realization used. (E3) For every $m\\ge1$, $K_m:=\\varphi_X^{1/m}$ is a $C^\\infty$ tangent-to-identity germ with $K_m^m=F$; it commutes with $T$ and is the unique such root (F3). (E4) $J:=T\\circ K_6^{-1}$ satisfies $J^6=\\mathrm{id}$, $DJ(0)=A$, $JT=TJ$; $R:=T^3\\circ K_2^{-1}$ is a $C^\\infty$ local involution with $DR(0)=-I$, $RT=TR$, unique by F2, and satisfies the §6.15 domain convention with $V=B\\cap R^{-1}(B)$."
+          },
+          {
+            "range": [
+              1056,
+              1058
+            ],
+            "text": "`[THM]` [RID: DYAD-THM-SMOOTH-EQUIVARIANT-CHART] `[v6.4.20; RID registered at adoption, 21 Oct 2026]` `[corollary of DYAD-THM-SMOOTH-EMBEDDING E3–E4; proof: finite-group averaging]` **Smooth equivariant chart.** Let $J$ be the $C^\\infty$ germ of E4 ($J^6=\\mathrm{id}$, $DJ(0)=A$, $JT=TJ$) and $\\Phi:=\\tfrac16\\sum_{k=0}^{5}A^{-k}J^k$. Then $\\Phi$ is a $C^\\infty$ local diffeomorphism with $\\Phi(0)=0$, $D\\Phi(0)=I$, $\\Phi\\circ J=A\\circ\\Phi$, and $N_\\Phi:=\\Phi T\\Phi^{-1}$ commutes with $A$.  \n*Proof.* $D\\Phi(0)=\\tfrac16\\sum_kA^{-k}A^k=I$, so $\\Phi$ is a local diffeomorphism. With $J^6=\\mathrm{id}$ and $A^6=I$, $\\Phi\\circ J=\\tfrac16\\sum_kA^{-k}J^{k+1}=A\\cdot\\tfrac16\\sum_kA^{-(k+1)}J^{k+1}=A\\circ\\Phi$. Then $AN_\\Phi A^{-1}=\\Phi JTJ^{-1}\\Phi^{-1}=\\Phi T\\Phi^{-1}=N_\\Phi$ since $JT=TJ$. $\\square$ (Formal sanity example of the averaging identity: `dyad_p1_math_checks.py` P1-4.)  \n**Scope.** Radius qualitative, as in E1; $\\Phi$ is a further normalization object and inherits none of the finite-chart bounds of §6.14 (SG-19); no analyticity (B-an, B-6 OPEN). **Interface.** $\\Phi$ is a real $C^\\infty$, hence $C^3$, chart meeting the hypothesis of Genesis v2.8.9 §6.3c instance C2 ($\\Phi(0)=0$, $D\\Phi(0)=I$, $\\Phi T\\Phi^{-1}$ commuting with $A$). Whether Genesis C2 or OFN class C uses it is their owners' decision. No physical model, carrier, closure condition or $\\gamma$ is selected (SG-14/15)."
+          },
+          {
+            "range": [
+              1108,
+              1108
+            ],
+            "text": "- `RTG_ONTOLOGICAL_FOUNDATIONS_v0.12` — motivational layer for the generator choice; does not derive $T$. OFN imports `DYAD-THM-PRIM-CTR` (IMP-O08-20), `DYAD-DEF-PRIMITIVE-MAP` (IMP-O08-12), `DYAD-THM-FORMAL-Z6-GENERATOR` (IMP-O10-03), Lemma F / F3 (IMP-O10-04), the OPEN 3 records (IMP-O10-05), `DYAD-THM-SMOOTH-EMBEDDING` (IMP-O10-06) and `DYAD-THM-SMOOTH-EQUIVARIANT-CHART` (IMP-O10-07); CUST-O09-01 is answered by `DYAD-DEF-PRIMITIVE-MAP`. OFN v0.12 uses the exact raw-map identity $T(-x)+T(x)=(0,2(\\cosh\\rho-1))$ (OPEN-OFN-3B frame); it follows directly from `DYAD-DEF-PRIMITIVE-MAP`."
+          },
+          {
+            "range": [
+              1113,
+              1113
+            ],
+            "text": "- `RTG_GENESIS_GEOMETRY_DSN` (v2.10, adopted 3 Nov 2026) — imports $\\mu_6$, $\\tau$, the bridge frame and protection matrix, `DYAD-ALG-NF6`, the OPEN 9 finite ledger, `DYAD-ALG-NU5-P5`, `DYAD-ALG-GLATTICE5`, `DYAD-ALG-ALIAS-PHASE`, `DYAD-ALG-A1A2-LIEGAUGE` and the conditional `DYAD-CAND-P0-DYADIC`. Genesis pins Dyadic v6.4.13 for these rows (historical proof pins; no bulk repin), except `DYAD-ALG-NU5-P5`, which it pins at `dyad-v6.4.23` (§6.11, field label). It also has a scoped import of `DYAD-THM-SMOOTH-EMBEDDING` and `DYAD-THM-SMOOTH-EQUIVARIANT-CHART` at `dyad-v6.4.22` for its §6.3c G-20 note only."
+          },
+          {
+            "range": [
+              1262,
+              1262
+            ],
+            "text": "- [RID: DYAD-ART-ATLAS-P1] `[v6.4.20; RID registered at adoption, 21 Oct 2026]` :: `build_dyad_p1.py`, `check_dyad_p1.py`, `dyad_p1_math_checks.py`; records `DYAD_ATLAS_P1_SCIENTIFIC_CORRECTION_SESSION_v0_1.md`, `DYAD_FC32_HNG_R9FREE_SESSION_v0_1.md` (project `claude/atlas/p1/`) :: P1 working-file builder, gates G0–G13, checks P1-1–P1-5; reviewer replay recorded in the P1 review :: `[ENG]`"
+          },
+          {
+            "range": [
+              1523,
+              1523
+            ],
+            "text": "| `DYAD-THM-SMOOTH-EQUIVARIANT-CHART` | THM — new in v6.4.20 | as stated at the entry | §6.17 | P1 SESSION derivation | `dyad_p1_math_checks.py` (linear part) | SymPy | $C^\\infty$ germs |"
+          },
+          {
+            "range": [
+              1593,
+              1593
+            ],
+            "text": "| `DYAD-THM-SMOOTH-EQUIVARIANT-CHART` | P1 | reviewer ACCEPT `[THM — SESSION]` (FB-13) | — | reviewer check of the averaging argument | new RID (v6.4.20); analyticity OPEN |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 433,
+        "id": "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+        "old_text": "DYAD-THM-SMOOTH-EQUIVARIANT-CHART THM | corollary of SMOOTH-EMBEDDING E3–E4 (finite-group averaging): Φ:=⅙Σ_{k=0}^5A^{−k}J^k is a C^∞ local diffeomorphism, Φ(0)=0, DΦ(0)=I, Φ∘J=A∘Φ, N_Φ=ΦTΦ⁻¹ commutes with A | sc: radius qualitative; Φ inherits none of the §6.14 finite-chart bounds (SG-19); no analyticity (B-an, B-6 OPEN) | interface: real C^∞ (hence C³) chart meeting the hypothesis of GEN §6.3c instance C2 (Φ(0)=0, DΦ(0)=I, ΦTΦ⁻¹ commuting with A); GEN v2.10 imports it for the G-20 existence note (dyad-v6.4.22 pin) (scoped, C^∞ local germs); OFN v0.11 class C uses it (IMP-O10-07: C2 exists and is used; narrow-Q6 (ii)); no physical model, carrier, closure condition or γ selected (SG-14/15) | >GEN C2, OFN class C, FMS, RRF (L5 DYAD.X1) | @DYAD§6.17",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Retain D2.L2 L433 as the only proposed home. Preserve E3–E4, the qualitative germ scope, SG-19 and B-6. Update receiver navigation to OFN v0.13 IMP-O10-07 and RRF v0.9 §2.4c I-34. At L574 separate the current RRF chart import from the older conditional reading. At L937 distinguish GEN not proving existence internally from its G-20 import. Retain the historical DYAD v6.4.22 pin there. At L1244 cite E3–E4 for the chart, F3 for conditional root uniqueness."
+      },
+      "prior_candidates": [
+        [
+          44,
+          "L0_INDEX",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          62,
+          "L0_INDEX",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          106,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          162,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          165,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          432,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          433,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          574,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          935,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          937,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1086,
+          "D4a.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1101,
+          "D4a.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1244,
+          "D4b.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 44,
+          "layer": "L0_INDEX",
+          "role": "INDEX_MENTION_NOT_HOME",
+          "text": "H1 D-STALE high — class C is real in C^∞: DYAD-THM-SMOOTH-EMBEDDING (B-∞ existence closed) gives a C^∞ J_ℤ6 commuting with T, and DYAD-THM-SMOOTH-EQUIVARIANT-CHART gives the C^∞ chart Φ with ΦTΦ⁻¹ commuting with A, so class C / GEN §6.3c instance C2 is non-vacuous in C^∞; only the analytic case (B-an, B-6) and physical realization are open. OFN v0.11 consumes both theorems (IMP-O10-06/07) with a five-row regularity table (formal family · real polynomial C1 · exactly transported C^∞ C2, used · analytic OPEN · physical OPEN), SG-19 (Φ inherits no finite-chart bounds) and a qualitative radius; GEN v2.10 §6.3c G-20 records the imported existence. The wording \"formal / real only once J realized / existence not asserted\" persists at FMS and ER-2B (F5, DYAD.X1). Fix in FMS, ER-2B."
+        },
+        {
+          "line": 62,
+          "layer": "L0_INDEX",
+          "role": "INDEX_MENTION_NOT_HOME",
+          "text": "SMOOTH-EMBEDDING / B-∞ existence, smooth equivariant chart · DYAD-THM-SMOOTH-EMBEDDING, DYAD-THM-SMOOTH-EQUIVARIANT-CHART (D2) > class C (D1), GEN C2 (D4a), RER-DYAD-FORMAL-INVOLUTION (D4a), OPEN-M-6 audit (D4b); RECOG/RRF S_h = R₀ through degree 6 (D2, D3 R-L5)"
+        },
+        {
+          "line": 106,
+          "layer": "D1.L1",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "CLASS-C DEF (RTG-OFN-DEF-TRIAD-MODEL-CONTRACT part) ≡ GEN G^N_γ (§6.3c; same declared operation, γ≡κ parameter convention) ≡ FMS \"model C\" ≡ *RRF:class-C-contract; ≠ GEN raw F_γ (§6.3b; GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO covers the raw family only, OFN IMP-O10-01 \"does not cover class C\") | F^N_κ(z)_e=N(z_e)−(κ/3)Σ_jN(z_j), N = λ-equivariant normal form (or 𝓕_{κ,Φ} in Bochner chart) | = different conditional model (reimposed additive mean feedback in transported carrier; RRF §0.3), not passive transport of the raw κ-family, not a native RRF profile, not RRF-NET-W-RAW | contract fields — regularity, one table used at every §5.5 site: all-order formal family (formal algebra and lock geometry; a formal series is not a real germ or a basin theorem) · real polynomial instance C1 (exists independently of smooth J; \"C1\" is the Genesis instance label, not differentiability) · exactly transported C^∞ instance C2, 𝓕_{κ,Φ}=(Φ⁻¹)^{×3}∘P_κ∘N_Φ^{×3}∘Φ^{×3}, exists and is used (IMP-O10-06/07 <DYAD-THM-SMOOTH-EMBEDDING, DYAD-THM-SMOOTH-EQUIVARIANT-CHART; local C^∞ hence C³; qualitative radius; no finite-chart bounds, SG-19; chart-family freedom remains) · exactly transported analytic realization OPEN (DYAD OPEN 20 B-an/B-6) · physical realization or selection OPEN (TRIAD-CLASS); clock primitive T (T⁶ derived sampling); domain local nbhd of 0; readout transported (z or Φ), raw-W readouts carry static offsets; κ values, one OFN table (§5.5.4): κ=0 decoupled reference (raw B), excluded by Q6 · κ=1 flat (raw A1 fails Q4; class C flat; narrow-Q6 (i) via GEN-THM-K3-SIXSTEP-FACTOR-NOGO) · κ=2 closure multiplier −λ on the unit circle, hyperbolic centre reduction does not apply, not a proved Q6 failure (Genesis γ∈{0,2} OPEN) · 0<κ<2, κ≠1 linear closure-mode attraction |1−κ|, the range of the stability statements, not a basin theorem · κ∉{0,1,2} the formal contract; Q6 factor exclusion only via GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO under (H_spec), μ≠0, γ∉{0,2} and RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT; registered by RRF as a reference-only model-contract row with a representation-level ψ-readout entry (rrf-v0.8.4 §6.2a, recorded by OFN v0.11; OPEN-B/E1 stays locked) | >D4a families node @OFN§5.5.4,RRF§6.2a"
+        },
+        {
+          "line": 162,
+          "layer": "D1.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT RES(from ALG) (single conclusion status since v0.11, OFN11-C03, METH v1.4 §3.4; Genesis THM premises in Depends on, no promotion) | F not locally C³-conjugate to a product of three planar maps for (i) raw F_κ, κ∈ℝ∖{0,2}; (ii) real C³ class-C germ under GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO hypotheses (C1 real polynomial reps; C2 the exactly transported 𝓕_{κ,Φ} in the real C^∞, hence C³, chart Φ of DYAD-THM-SMOOTH-EQUIVARIANT-CHART, IMP-O10-07) | key: spec DF(0)={λ,λ̄}^{×2}∪{(1−κ)λ,(1−κ)λ̄}; closure pair off unit circle for κ∉{0,2} ⇒ two neutral planar factors ⇒ (H_spec) as (1−κ)⁶≠1 ⇒ contradiction with <GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO (κ≠1) / <GEN-THM-K3-SIXSTEP-FACTOR-NOGO (κ=1) / TRANSPORTED-CHIRAL (ii) (IMP-O10-01/02) | ¬ formal series as such (G-JET), sub-C³, non-planar, closure-mode-only; ¬ distinguishes class C from third-jet equivalents (G-SEL); ¬ analytic or physical realization; GEN v2.8.9 erratum concurs @OFN§5.5.3"
+        },
+        {
+          "line": 165,
+          "layer": "D1.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*OFN:class-C-realization ALG | a real carrier for all of class C follows from one identity-tangent sixth root of F=T⁶ (≡ real J) via Bochner Φ=⅙Σ_{k=0}^5A^{−k}J^k; convergent normalizer unnecessary | in C^∞ the object exists (<DYAD-THM-SMOOTH-EMBEDDING, IMP-O10-06) and Φ is the owner's chart (<DYAD-THM-SMOOTH-EQUIVARIANT-CHART, IMP-O10-07); uniqueness of J, K_m, R in the DYAD F2/F3 sense, E2 only among generators with DX′(0)=0; analytic existence DYAD OPEN 20 B-an/B-6 (IMP-O10-04) @OFN§5.5.4"
+        },
+        {
+          "line": 432,
+          "layer": "D2.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "DYAD-THM-SMOOTH-EMBEDDING THM | sc: C^∞ germs at P₁, raw W, lifted chart | E1 ∃ C^∞ X, j^∞X=log F, F=φ¹_X on a ball; E2 unique among C^∞ generators with DX′(0)=0; E3 K_m=φ_X^{1/m} C^∞, K_m^m=F, commutes with T, unique; E4 J=T∘K₆⁻¹ (J⁶=id, DJ=A, JT=TJ), R=T³∘K₂⁻¹ (R²=id, DR=−I, RT=TR, unique, satisfies §6.15 convention) | method: Borel X_∞, flat conjugacy Φ_∞=lim G_∞^{−n}F^n (P2-b convergence N₀>2γ+4; P3-a derivative growth; P3-b/c flat-difference summation N_k=⌈2E_k+3⌉, E_ℓ=(8α+1)ℓ+2α, α=c₁/a), X=Φ_∞^*X_∞ | ¬ analyticity (B-an, B-6); ¬ quantitative radius or finite-C^k constants; ¬ uniqueness among all generators (needs DX(0)=0); F^{−n}R_∞F^n route unproved | >RRF v0.8.4 (recorded), RER v0.2 (recorded), FMS and OFN (no receipt recorded), DYAD-THM-SMOOTH-EQUIVARIANT-CHART | @DYAD§6.17"
+        },
+        {
+          "line": 574,
+          "layer": "D2.L5",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME",
+          "text": "DYAD.X1 D-LINK | DYAD-THM-SMOOTH-EQUIVARIANT-CHART (C^∞ Φ with ΦJ=AΦ, ΦTΦ⁻¹ commuting with A) is exactly GEN §6.3c instance C2's hypothesis; C2 is non-vacuous in C^∞. GEN v2.10 §6.3c records it (G-20 existence note; scoped DYAD v6.4.22 import of this RID and DYAD-THM-SMOOTH-EMBEDDING); OFN v0.11 §5.5.4 consumes it (IMP-O10-06/07; C2 in the regularity table and in narrow-Q6 (ii)); RRF v0.8.4 §6.2a records the λ-equivariant C^∞ chart as a conditional reading. Affects GEN G-20, OFN Q6, FMS \"model C\"; physical selection open, analytic version is B-6. (residual class-C staleness at FMS.M1/ER2B.Z2, F5)"
+        },
+        {
+          "line": 935,
+          "layer": "D4a.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO THM·c | real C³ germ G on ℝ⁶, G(0)=0, j³G(0)=j³G^{(n)}_γ(0) in some C³ coords (H-JET: DG=λ on 𝒞, (1−γ)λ on 𝒟; no quadratic; cubic (nw_e²w̄_e−(γ/3)Σ_jnw_j²w̄_j)_e), μ=6λ̄n≠0, γ∉{0,2}: no local C³ submersion E∘G⁶=T′∘E, d≤3; invariant under C³ conjugacy | if (H_spec) | on M^c ψ₂=0; u(f)=(μ/3)u|u|²+(2μ/3)|v|²u (same for v) identically in γ,n; Lemma S with c=−μ/3, β=2iμ/3 (c−iβ=μ/3≠0) | ¬ physical model/carrier/closure/γ (incl. class C), ¬ existence of an analytic exactly transported realization or any physical/network-level realization (the C^∞ mathematical existence is imported: DYAD-THM-SMOOTH-EQUIVARIANT-CHART, GEN v2.10 §6.3c G-20 note, scoped DYAD v6.4.22 import), ¬ formal series, ¬ sub-C³/non-planar/d≥4, ¬ γ∈{0,2} | cert d4_transported_cubic_cert.py 6/6 | ≡ FMS-10A-C p=μ/3, q=2μ/3 κ-independent (narrow Q6 via Lemma S′) | >RRF, OFN Q6, FMS | @GEN§6.3c"
+        },
+        {
+          "line": 937,
+          "layer": "D4a.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*GEN:transported-instances ALG | C1 n=n_T=⅛−i7√3/72, 6λ̄n_T=μ6≠0, polynomial, exists · C2 Φ C³, Φ(0)=0, DΦ=I, ΦTΦ⁻¹ commuting with A ⇒ N_Φ∈𝒩₃, μ=μ6 (existence of Φ not asserted by GEN; supplied in C^∞ by DYAD-THM-SMOOTH-EQUIVARIANT-CHART, D2; L5 F5) · C3 whole third-jet class | @§6.3c"
+        },
+        {
+          "line": 1086,
+          "layer": "D4a.L5",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME",
+          "text": "F5 D-STALE (ER2B.Z2, FMS.M1; ≡ DYAD.X1; high; the OFN side is fixed in v0.11, IMP-O10-06/07): \"C^∞ odd carrier existence OPEN 20 / B-∞ open / class C formal until J realized / real carrier once B-6/B-∞ answered\" contradicts DYAD-THM-SMOOTH-EMBEDDING (B-∞ existence closed) and DYAD-THM-SMOOTH-EQUIVARIANT-CHART. Correct reading: class C real in C^∞ (FMS-10B layer 3 with smooth root, Lemma F/F3), analytic (B-6) OPEN. Also makes GEN transported instance C2 non-vacuous in C^∞ — recorded by GEN v2.10 §6.3c (G-20 existence note)."
+        },
+        {
+          "line": 1101,
+          "layer": "D4a.L5",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME",
+          "text": "F29 ~ D-LINK (RER.E2 follow-up): DYAD-THM-SMOOTH-EQUIVARIANT-CHART (C^∞ chart in which T commutes with A) is not recorded in RER; it is context for RER-DYAD-FORMAL-INVOLUTION and for class C; no triad transfer (F23)."
+        },
+        {
+          "line": 1244,
+          "layer": "D4b.L5",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME",
+          "text": "OPENM.U1 D-LINK: OPEN-M's chart-dependent full-map source-coupling audit OPEN-M-6 and its downstream references (GCL-xx dispositions, DYAD-CAND-P0-DYADIC, the h₃ chart distinction) do not consider DYAD's exact C^∞ λ-equivariant chart (DYAD-THM-SMOOTH-EQUIVARIANT-CHART, SMOOTH-EMBEDDING F3)."
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+          "range": [
+            459,
+            459
+          ],
+          "text": "`[RESULT]` `[from: ALG]` [RID: RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT] [scope: real $C^3$ germs listed below; OFN custody] **Narrow-Q6 corollary.** Let $F$ be (i) a raw mean-feedback map $F_\\kappa$, $\\kappa\\in\\mathbb R\\setminus\\{0,2\\}$, or (ii) a real $C^3$ class-C germ satisfying the hypotheses of `GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO` (instance C1, the real polynomial representatives; instance C2, the exactly transported $\\mathcal F_{\\kappa,\\Phi}$ in the real $C^\\infty$, hence $C^3$, chart $\\Phi$ of `DYAD-THM-SMOOTH-EQUIVARIANT-CHART`, IMP-O10-07). Then $F$ is not locally $C^3$-conjugate to a product of three planar maps.",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+          "range": [
+            488,
+            488
+          ],
+          "text": "- **Realization.** A real carrier for the whole class follows from one object, an identity-tangent sixth root of $F=T^6$ (equivalently a real $J$), via Bochner averaging $\\Phi=\\tfrac16\\sum_{k=0}^5A^{-k}J^k$; a convergent normalizer is not needed. In $C^\\infty$ this object exists (`DYAD-THM-SMOOTH-EMBEDDING`, IMP-O10-06) and $\\Phi$ is the owner's chart (`DYAD-THM-SMOOTH-EQUIVARIANT-CHART`, IMP-O10-07); uniqueness of $J$, $K_m$ and $R$ holds in the DYAD F2/F3 sense, and E2 only among generators with $DX'(0)=0$. Analytic existence is DYAD OPEN 20 B-an/B-6 (IMP-O10-04).",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_ONTOLOGICAL_FOUNDATIONS.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "27a38c74685a9a3a9c15b9edbda052c693b59b41",
+          "range": [
+            1312,
+            1315
+          ],
+          "text": "- **IMP-O10-07** :: Smooth equivariant chart :: `RTG_DYADIC_OSCILLATOR_DSN_v6.4.24` §6.17 :: §5.5.3 (C2), §5.5.4\n  Source identity: `DYAD-THM-SMOOTH-EQUIVARIANT-CHART` (v6.4.20). Source status: `THM` (corollary of E3–E4, finite-group averaging).\n  Depends on: the $C^\\infty$ germ $J$ of IMP-O10-06; $\\Phi=\\tfrac16\\sum_{k=0}^5A^{-k}J^k$ is a $C^\\infty$ local diffeomorphism with $\\Phi(0)=0$, $D\\Phi(0)=I$, $\\Phi\\circ J=A\\circ\\Phi$, and $N_\\Phi=\\Phi T\\Phi^{-1}$ commutes with $A$. Radius qualitative; $\\Phi$ inherits none of the §6.14 finite-chart bounds (SG-19); no analyticity. The owner leaves its use to Genesis C2 and OFN class C; OFN uses it for class C (§5.5.4).\n  Verification: statement read at `dyad-v6.4.24`; no certificate rerun.",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+          "range": [
+            219,
+            219
+          ],
+          "text": "`[THM]` [import: DYAD v6.4.24 §6.17 | DYAD-THM-SMOOTH-EQUIVARIANT-CHART] [scope: real C∞ local germs at P1] For the E4 germ J the average Φ=(1/6)Σ_(k=0)^5 A^(−k)J^k is a local C∞ diffeomorphism fixing 0 with DΦ(0)=I, ΦJ=AΦ; N_Φ=ΦTΦ^(−1) commutes with A. Depends on: E3–E4 of DYAD-THM-SMOOTH-EMBEDDING, finite cyclic averaging. Qualitative radius; Φ is neither h6 nor the formal normalizer nor the archival chart. No finite-chart bounds, analyticity, physical action or new native profile. B-6 iff B-an and B-3 remains the owner analytic condition; no strictness claim.",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+          "range": [
+            437,
+            437
+          ],
+          "text": "| `regularity:` | OFN11-C02: admitted real C∞ update germs in the local continuous FMS mathematical test class; analytic distinguished subclass; formal not realized law. Q6-REG remains local C³ comparison/factor regularity and C³ is the minimum Standard C manifold regularity. Formal family; real polynomial C1 (instance label, not differentiability) exists independently of smooth J, not the exactly transported dyad. Real C∞ exactly transported C2 uses DYAD-THM-SMOOTH-EMBEDDING E3–E4 and DYAD-THM-SMOOTH-EQUIVARIANT-CHART, current DYAD v6.4.24 §6.17 (qualitative radius, chart-family freedom, no finite-chart bounds). OFN v0.13 §5.5.5: **primary realized smooth mathematical candidate family; analytic exact realization and physical selection open**. Lock surfaces, cycle-defect capacity, six-step cubic, causal interface retain `[ALG]` [provenance: OFN co-owner SESSION computation, recorded, not registered] in §5.5.4. No registration of those properties or Genesis adoption of class C inferred. Analytic exact realization conditional on OPEN20 B-6, still OPEN; physical realization not selected. |",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+          "range": [
+            545,
+            545
+          ],
+          "text": "| I-34 | DYAD v6.4.24 §6.17 \\| DYAD-THM-SMOOTH-EQUIVARIANT-CHART | Current DYAD v6.4.24 L1056: [THM] | §2.4c; use line 219; complete block and referenced domain/guard at that site | Current owner statement/contract inspected; EV-SRC-READ, EV-NOT-RERUN |",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            899,
+            901
+          ],
+          "text": "- **G-JET.** Only real \\(C^3\\) germs are covered. Formal and polynomial computations enter as exact third-jet data; no statement is made about a formal power-series map as such.\n- **G-20.** The theorem neither requires nor supplies existence of an exactly transported realization; (C2) would be vacuous without such a \\(\\Phi\\). A real \\(C^\\infty\\) \\(\\Phi\\) is imported (next item); analytic existence is open (Dyadic OPEN 20, B-an/B-6), and no physical or network-level realization is asserted. Preservation under \\(C^3\\) conjugacy is a mathematical statement about an existing diffeomorphism, not a choice of physical network representation.\n- **G-20, existence note (GC-17).** By `DYAD-THM-SMOOTH-EQUIVARIANT-CHART` (Dyadic v6.4.22; §7) a real \\(C^\\infty\\) — hence \\(C^3\\) — \\(\\Phi\\) with \\(\\Phi(0)=0\\), \\(D\\Phi(0)=I\\) and \\(\\Phi T\\Phi^{-1}\\) commuting with \\(A\\) exists, so (C2) is non-vacuous at \\(C^\\infty\\). The analytic case remains Dyadic OPEN 20 (B-an/B-6); no network-level node exchange and no physical realization follows.",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1171,
+            1171
+          ],
+          "text": "- [RID: DYAD-THM-SMOOTH-EQUIVARIANT-CHART] :: $C^\\infty$ local diffeomorphism $\\Phi$ with $\\Phi(0)=0$, $D\\Phi(0)=I$, $\\Phi\\circ J=A\\circ\\Phi$ and $\\Phi T\\Phi^{-1}$ commuting with $A$ `[scope: C^\\infty local germs at P_1]`. Frame note: Genesis uses it through the linear frame $W=\\mathcal L(\\rho,\\eta)$ of `DYAD-DEF-BRIDGE-EXPORT-CONTRACT`; a linear conjugation preserves $\\Phi(0)=0$, $D\\Phi(0)=I$ and the commutation. The analytic case (Dyadic OPEN 20 B-an/B-6) is not imported :: §6.3c G-20 note",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "noncanonical/RTG_RELATIONAL_EMERGENCE_REGISTRY.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "5c0897a08da373ac1943bcd77f5781d0d293ae88",
+          "range": [
+            917,
+            917
+          ],
+          "text": "[THM] `[import: RTG_DYADIC_OSCILLATOR_DSN_v6.4.18 §6.17, §2 OPEN 20 | RID: DYAD-THM-SMOOTH-EMBEDDING]` (r4.9; owner grade [THM] at C^∞ germ scope: C^∞ local germs at P1, raw frame W, lifted chart) OPEN 20 B-∞ existence is CLOSED at the owner (Dyadic v6.4.18). (E1) On a ball U* = B(0, r'') there is a C^∞ vector field X with j^∞X = log F and F = φ^1_X. (E2) X is unique only among C^∞ generators X' with DX'(0) = 0 (uniqueness among all C^∞ generators of F is not claimed). (E3) For every m ≥ 1, K_m = φ_X^{1/m} is the unique C^∞ tangent-to-identity root with K_m^m = F, and it commutes with T. (E4) J = T∘K_6^{-1} satisfies J^6 = id, DJ(0) = A, JT = TJ; R = T^3∘K_2^{-1} is a C^∞ local involution with DR(0) = −I and RT = TR, unique by F2, satisfying the §6.15 domain convention with V = B ∩ R^{-1}(B). The radius r'' is qualitative; no numerical radius and no finite-C^k constant is imported. The owner's proof route is Φ_∞ = lim G_∞^{-n} F^n (G_∞ the Borel time-one map, unrelated to G = J^2); the earlier route F^{-n} R_∞ F^n stays unproved. C^∞ existence is not analytic convergence: B-an and B-6 stay OPEN (lines above). Imported at owner grade from the byte-verified owner statement; the owner's proof records are not independently reviewed here. r4.8's line \"[OPEN] OPEN 20 B-∞ existence: a C^∞ local involution with DR(0) = −I commuting with T (equivalently a C^∞ tangent-to-identity square root of F).\" is superseded.",
+          "status": "CONTEXT_ONLY_NO_CHART_RECEIPT"
+        },
+        {
+          "path": "noncanonical/FMS_MODEL_SELECTION_LEDGER.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "d2e19845550758bb30532d30745c493c7f1c4a0a",
+          "range": [
+            81,
+            82
+          ],
+          "text": "| C^∞ involution commuting with T⁶ | — | exact commutation conditional on existence (DYAD v6.4.13 Lemma F/F3) | `[OWNER]`; existence OPEN 20 |\n| Existence of an analytic or C^∞ odd carrier | — | — | `[OPEN]` OPEN 20 (Problem B) |",
+          "status": "CONTEXT_ONLY_NO_CHART_RECEIPT"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "derivation": "### [THM] Owner chart and receiver boundary\n\nUse the raw linear frame W and let J denote the smooth order-six germ of E4, not the polynomial return jet of §6.14. Shrink the common domain to carry the finitely many compositions. Since DJ(0)=A and J⁶=A⁶=id,\n\n    Φ = (1/6) Σ_{k=0}^5 A^(−k) J^k,     DΦ(0)=I,     ΦJ=AΦ.\n\nThe differential follows termwise and the last identity by a cyclic shift. The inverse function theorem supplies a local smooth inverse. As JT=TJ, the conjugate N=ΦTΦ⁻¹ commutes with A. This is a local existence result. GEN v2.10 L900–901 explicitly imports the chart for C2, OFN v0.13 L1312–1315 uses it for class C, and RRF v0.9 L219 and I-34 record the theorem. No choice of network, physical exchange, γ or analytic realization follows.\n\n### [ALG] SESSION — what the average fixes\n\nSet H=Φ⁻¹, from the equivariant coordinate back to W. Since JH=HA, composing the average on the right with H gives the exact smooth identity\n\n    P(H) := (1/6) Σ A^(−k) H A^k = id.\n\nIn fact H is the only local smooth map satisfying JH=HA and P(H)=id, since those two equations imply ΦH=id. On z^a z̄^b the projection retains precisely a−b≡1 mod 6. Consequently H has no nonlinear resonant Taylor terms, whereas every term of N is resonant. This gauge is on H, not Φ.\n\nIn the one-step equation fH=HN, f the primitive in W, the new degree-d coefficients enter through (λ−λ^a λ̄^b)H_ab−N_ab, with the remaining terms fixed by lower degrees. In a resonant slot H_ab vanishes and N_ab is determined. In a nonresonant slot N_ab vanishes and the divisor is nonzero. Thus the Taylor series of H is the unique additive one-step normalizer in the §6.14 gauge, in every degree. In particular j⁶H=h₆. This is jet equality only. Neither the finite polynomial nor its inverse is identified with a smooth germ beyond the specified order.\n\nA consequence for OPEN 20: convergence of this particular full formal H is equivalent to B-6. If it converges, its analytic sum conjugates f to an A-equivariant analytic germ by equality of Taylor series. By the owner hierarchy (L262), B-6 follows. Conversely B-6 gives an analytic sixth root tangent to the identity, equal to the E3 root by F3. The average and its inverse are then analytic. This is a criterion, not a convergence decision.\n\n### [ALG] SESSION — exact source of the degree-ten even defect\n\nLet B=h₆⁻¹ F_W h₆, R=Φ F_W H=N⁶ and V=h₆⁻¹ H. Then BV=VR. Since A³=−I, R is odd. Write V=id+V₇+V₈+… and H=id+H₂+… with homogeneous subscripts. From h₆ V=H,\n\n    V₇=H₇,   V₈=H₈−DH₂ H₇.\n\nThe common first nonlinear term of B and R is the cubic g(z)=μz²z̄. Comparing degree ten in BV=VR gives\n\n    B₁₀ = DV₈ g − Dg V₈.\n\nIndeed V₇ first interacts with g at degree nine. Its degree-ten interaction would require a quartic term, absent on both sides. Quadratic products of the nonlinear corrections enter above degree ten. The unknown V₁₀ cancels and R₁₀=0. Thus the entire even defect at degree ten is determined by H₂,H₇,H₈ and g. Omitting DH₂ H₇ gives a different answer.\n\n### Exact reproduction\n\nWork modulo degree eleven. With Δu=u∘F_W−u, each application raises positive order by at least two. The finite binomial sum Σ binom(−1/6,k) Δ^k id, k=0,…,4, gives the inverse sixth root jet: on the filtered jet space the pullback is I+Δ, so the binomial polynomial is the inverse sixth power root of this operator. Equivalently substitution by the known inverse root is unipotent and its sixth power is inverse pullback, giving that same polynomial by nilpotent log/exp. Compute J, average, invert, and compare with the separately constructed B using the certificate table.\n\nAll 23 nonzero coefficients and the zero slots of h₆ agree. H₇ has five nonzero coefficients and H₈ has nine. The expression for B₁₀ matches all ten nonzero slots and the zero pure antiholomorphic slot. In particular [z⁵z̄⁵]B₁₀=−6113/839808−(3152683/403107840)i√3. The finite-chart parity defect and exact smooth equivariance are compatible. No finite radius or error bound transfers to H.",
+  "arithmetic_crosscheck": {
+    "engine": "Python exact Q(i√3)",
+    "script": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_chart_session_check_20261214.py",
+    "git_blob": "17755a5dddbb0ea75271c6f560df3c328270ef26",
+    "inputs": [
+      {
+        "path": "upload/corpus-originals-20261123/dyad_return_qchi_exact.py",
+        "git_blob": "d2c1988882a79ee86571a6bc60302b740fc988a9",
+        "sha256": "e45286fa100b2b31c4d547e8513e23f926b2bda36d31938577fa9f312ca350f6"
+      },
+      {
+        "path": "upload/dyad-sources/DYAD_RETURN_ENCLOSURE_P2B_v2_evidence.zip",
+        "git_blob": "ac305e2e0c9960c61a46e5874a6a183a2e4b4de4",
+        "sha256": "e4e2bab004d4e39b76920e486607acc34749037ae2638809a9c2117d548fdbe4"
+      }
+    ],
+    "result": {
+      "count": 32,
+      "checks": {
+        "upload/corpus-originals-20261123/dyad_return_qchi_exact.py": true,
+        "upload/dyad-sources/DYAD_RETURN_ENCLOSURE_P2B_v2_evidence.zip": true,
+        "certificate": true,
+        "fixed_gauge": true,
+        "raw_one_step_9": true,
+        "raw_return_9": true,
+        "left_inverse": true,
+        "right_inverse": true,
+        "conjugacy_10": true,
+        "jet_J": true,
+        "even_2": true,
+        "even_4": true,
+        "even_6": true,
+        "even_8": true,
+        "delta5": true,
+        "j_commutes": true,
+        "period": true,
+        "average": true,
+        "phiH": true,
+        "Hphi": true,
+        "all_23": true,
+        "projection": true,
+        "one_equivariant": true,
+        "six_equivariant": true,
+        "nf6_table": true,
+        "transition": true,
+        "order7": true,
+        "v8": true,
+        "all_degree10_slots": true,
+        "witness": true,
+        "omit_transport_rejected": true,
+        "sign_control": true
+      },
+      "representation": "[u,v] = u+v*i*sqrt(3)",
+      "H7": {
+        "0,7": [
+          "-17737/117573120",
+          "19157/39191040"
+        ],
+        "2,5": [
+          "2425/2239488",
+          "-1201/11197440"
+        ],
+        "3,4": [
+          "-8843/3359232",
+          "-115/139968"
+        ],
+        "5,2": [
+          "-13705/2239488",
+          "-6745/2239488"
+        ],
+        "6,1": [
+          "66343/8398080",
+          "4463/559872"
+        ]
+      },
+      "H8": {
+        "0,8": [
+          "266705/2257403904",
+          "-742489/2821754880"
+        ],
+        "1,7": [
+          "-1691387/705438720",
+          "-28001/78382080"
+        ],
+        "2,6": [
+          "5897083/403107840",
+          "19289/80621568"
+        ],
+        "3,5": [
+          "629503/403107840",
+          "34721/403107840"
+        ],
+        "4,4": [
+          "9767/20155392",
+          "64033/26873856"
+        ],
+        "5,3": [
+          "-5713/3149280",
+          "9905/5038848"
+        ],
+        "6,2": [
+          "2660423/806215680",
+          "-202793/806215680"
+        ],
+        "7,1": [
+          "-394601/44089920",
+          "-1028677/117573120"
+        ],
+        "8,0": [
+          "-6771739/5643509760",
+          "431677/2821754880"
+        ]
+      },
+      "V8": {
+        "0,8": [
+          "765941/11287019520",
+          "-282721/2821754880"
+        ],
+        "1,7": [
+          "-134299/100776960",
+          "34321/33592320"
+        ],
+        "2,6": [
+          "7006121/403107840",
+          "-1295837/403107840"
+        ],
+        "3,5": [
+          "-452149/403107840",
+          "78913/80621568"
+        ],
+        "4,4": [
+          "18971/40310784",
+          "13609/8957952"
+        ],
+        "5,3": [
+          "-488617/100776960",
+          "66359/50388480"
+        ],
+        "6,2": [
+          "5466199/806215680",
+          "741271/806215680"
+        ],
+        "7,1": [
+          "-1157347/100776960",
+          "-204103/33592320"
+        ],
+        "8,0": [
+          "-1007933/806215680",
+          "-4013/403107840"
+        ]
+      },
+      "degree10": {
+        "1,9": [
+          "20319857/11287019520",
+          "3187097/4232632320"
+        ],
+        "2,8": [
+          "-6984071/537477120",
+          "-1773829/161243136"
+        ],
+        "3,7": [
+          "-2536297/80621568",
+          "90151063/1209323520"
+        ],
+        "4,6": [
+          "1230991/1612431360",
+          "-1806425/967458816"
+        ],
+        "5,5": [
+          "-6113/839808",
+          "-3152683/403107840"
+        ],
+        "6,4": [
+          "7183069/403107840",
+          "-10634071/2418647040"
+        ],
+        "7,3": [
+          "-6153701/403107840",
+          "-15764263/1209323520"
+        ],
+        "8,2": [
+          "-639245/53747712",
+          "50022817/806215680"
+        ],
+        "9,1": [
+          "4037699/806215680",
+          "878309/241864704"
+        ],
+        "10,0": [
+          "-751519/4514807808",
+          "201763/2116316160"
+        ]
+      }
+    },
+    "check_count": 32
+  },
+  "limitations": "P1-4 historical script rerun UNVERIFIED. SESSION comparison only. DRAFT_REFERRAL_NOT_SENT. No analytic convergence, finite-bound transfer, independent review or adoption."
+}

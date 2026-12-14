@@ -1,0 +1,93 @@
+# Atlas v0.15 — full-text self-review, 2 December 2026
+
+**Status:** [SESSION] / NONCANONICAL preparer audit. Full text read; consolidation IN PROGRESS; NOT READY FOR INDEPENDENT RECEIVING REVIEW. Prepared by GPTATLASOWN01 under the PI-directed full-corpus audit. No Atlas edition, owner correction, review verdict, scientific adoption, merge or tag.
+
+**Parent audit:** `records/atlas/ATLAS_CORPUS_REVIEW_20261130.md`, exact pre-append PR #430 head `5779a3bcfe5f352476495e3e45bf41d0c9aeed9e`, record blob `76d88a7ff987bd94018acecc03cef7434e7d1866`. That record contains 348 proposed findings and the 18 source passes. This additive record completes its work-list item 20 (Atlas itself), which still reads targeted-only in the preserved parent record. It does not duplicate or replace that record. The original source manifest and the 348 finding rows are unchanged. The next consolidation must reconcile both records into one review package; an additional working record is not a second Atlas or a new scientific input.
+
+**Coordination:** LOG CLAIM 00017 / B16, GPTATLASOWN01; shared-ref claim commit `6b0c27fc4ea4837b3e372721b4a807a0cd216ef3`. CLDATLASOWN01 remains the ordinary refresh preparer and the independent receiving reviewer of the completed full audit. This is preparer work, not independent review of the preparer's earlier findings. No review request yet.
+
+## 1. Exact objects and reading extent
+
+| Object | Exact source | Identity / extent |
+|---|---|---|
+| Atlas | `atlas-v0.15:atlas/RTG_STATE_ATLAS.md` | Blob `76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb`; published SHA-256 `483e60034ff3bb644216c5123d28b8bca253d3ba1b72cdf68bfb0056518d02df`; 542,028 bytes, 1,540 LF lines. Full read L1–1540, including source table, L0, headlines, all seven domains D1/D2/D3/D4a/D4b/D5/D6 and the final line. |
+| Atlas Method | `atlas-method-v0.3:atlas/RTG_STATE_ATLAS_METHOD.md` | Blob `3de0961c09de0f4689e6fff826c1255b3401ced9`; published SHA-256 `a29217352d989f75310f1c5fbb5e666cb02be9bc9a7c3b67d03d6e138115509f`; full 139-line reread, §§1–7. |
+| Acceptance record | `atlas-v0.15:records/atlas/RTG_STATE_ATLAS_v0.15_RELEASE_RECORD.md` | Blob `697429465a327002b50d5a4e48babe0cfba5cd25`; full §§1–6, including exact acceptance and checker limitations. |
+| Audit freeze | `41f14723bd7dab301a1e2f541476e76eadadfa99` | `evidence/atlas/corpus_review_20261130/source_manifest.json`, blob `7e0775ed7c09acee25ab60fb7cfe7591d071769e`, unchanged. |
+
+Atlas source identity and blob are read from the live connector at the exact tag. The full SHA-256 above is the published identity matched by the earlier freeze preparer, not a new hashing execution in this pass. The v0.15 acceptance record identifies its original source snapshot as `357b963f4a8e33a2dd962952330761bda73a7c05`. The audit freeze is a later object. The five source moves already recorded in the parent audit are not retroactive errors in the v0.15 source table.
+
+Reading was contiguous in approximately 100-line blocks through EOF; the final block covered D6 and the closing line. Exact passages were then reopened for the six findings below. Targeted current source comparison for A-ATLAS-01: `recog-v0.3.27:dsn/RTG_RELATIONAL_RECOGNITION_DSN.md` L457–500, blob `a9f8fe07577fc827a78d4f8ac7b9c6de454f4846`; `gen-v2.10:dsn/RTG_GENESIS_GEOMETRY_DSN.md` L816–838, blob `400a7f27af3bc2822e8532ba98e69d662f3a6be2`. These two owner editions were already inputs of Atlas v0.15; the error is not caused by later source movement.
+
+The parent audit was reopened and the pertinent A-METH, A-OFN, A-DYAD, A-TRIAD, A-GEN, A-UVM, A-RECOG and downstream finding groups were compared for duplicate counting. This was not a completed semantic reconciliation of every one of the 348 rows. No owner certificate, Atlas builder, source extractor, structural checker, numerical campaign or new full-corpus hash census was executed in this pass.
+
+## 2. Atlas-local findings (six additional proposed audit items)
+
+These IDs are audit tracking keys, not scientific RIDs, registered L5 keys or adopted corrections. Existing source-audit findings are cross-referenced below rather than counted again.
+
+| Key | Atlas locus / class | Source-grounded finding | Proposed treatment and acceptance criterion |
+|---|---|---|---|
+| A-ATLAS-01 | D3.L2, `RECOG-ALG-SHEAR-WEIGHT-IDENTIFICATION`, L673; D-SYM / false derived equivalence | After the correct local shear formula, Atlas adds `~ ≡ programme κ-family (κ≡γ, D4a)`. RECOG §6.6a defines the isolated two-real-dimensional shear family T_k with g_k(e^ρ)=(e^{kρ}−1)/k, and explicitly identifies κ=k only with its own §6.7 shear-jet family. GEN §6.3b instead defines the six-real-dimensional mean-feedback family F_γ by subtracting γ/3 times the sum of three fixed-T edge outputs. The two parameters act on different laws; no equality or cross-family bridge is supplied. RECOG's scope guard expressly prohibits exporting these diagnostic composition objects as generator candidates to GEN/TRIAD/TDR-G. | REMOVE the added equivalence edge, not the valid RECOG claim. Retain the local κ=k dictionary and add an explicit symbol-collision distinction from γ=κ_mean-feedback. Check every outgoing use of that edge; no parameter substitution or transfer of shear invariants to a triad coupling family. This is an Atlas correction against unchanged source definitions, not an owner-theorem change. |
+| A-ATLAS-02 | D4a.L2, RER kernel coefficient summary L957; D-CONV | Atlas prints `a=1/6−i√3/9, β*=2√3/9 = raw p and −q`. Read as the stated coefficient correspondence, the second equality omits i. The same Atlas's chiral dictionary L928 gives p=1/6−i√3/9 and q=−2i√3/9; its raw cubic L927 and L5 F3 carry −iβ*. | Write the unambiguous pair `a=p; q=−iβ*` (equivalently β*=i q). Retain β* real and positive here. This local dictionary slip is distinct from A-RER-12's already counted warning that Re q=0 and β*=0 are different decoupling conditions. No new coefficient derivation or source regrading. |
+| A-ATLAS-03 | D4a.L2 `RER-E-CONJ`, L917, and heading “identity of the five formulations”; D-SCOPE | The correct E-conjugacy is followed by `⇒ every RER/ER-2B K3 record lives in GEN F₁ = raw κ=1 (A1)`. It identifies only the named raw per-step-reprojected modal map with GEN F₁ on the closure plane. ER2B-C15B and C19–C20 concern newly imposed carrier laws; C15A is passive transport on a transported domain; T6D is a comparison with a different historical diagnostic. Atlas's own L952–958 and L1012–1013 preserve these distinctions. A blanket “every ... record” goes beyond the proved conjugacy. | Restrict the conclusion to records whose actual model field is the named raw projected modal map. Keep C15A's passive conjugacy as a typed isomorphism, C15B/C19/C20 as distinct families, and T6D as a two-model comparison. Preserve both clocks and exact E/P identities. This records the concrete overbroad Atlas inference; the underlying raw/class-C boundary remains the existing A-RER-04 and A-ER2B-10/12 work, not an additional source error. |
+| A-ATLAS-04 | D4a/D4b repeated scientific heads; Method §4.4 | `*GEN:rank-obstruction` and `*GEN:cycle-average-metric` are stated in the D4a primitive-tetrahedron block and again in D4b's block-diagonal/metric block. The uniform-phase sink, plateau bridge, phase-drift law and associated phase/saturation entries likewise occur as scientific statements in both domains. These are not merely incoming references or different owner scopes; several restate the same claim under the same label. The Method already specifies typed cross-domain references with one claim home. | Build a claim-by-claim duplicate disposition table before changing text. Choose one canonical scientific home per object/claim, replace each duplicate by the prescribed typed reference, and retain every distinct use, premise, evidence limit and source locator. Candidate layout: metric-rank claims in D4b with D4a use edges; primitive phase dynamics in D4a with D4b use edges. Final placement requires review. This is the newly inventoried GEN cross-domain duplication; OFN's duplicate HOLONOMY-RANK-DIAGNOSTIC remains A-OFN-03, not counted again. |
+| A-ATLAS-05 | Proof-interior spans in L2; Method §4.7 | DYAD-THM-SMOOTH-EMBEDDING includes proof-interior iteration/derivative growth indices such as N₀, N_k and E_ℓ. Other nodes retain certificate subdivisions, intermediate margins, matrix/minor calculations or multi-step proof outlines, rather than at most a one-line method pointer. A bounded statement's actual domain, certified endpoint or constant is not automatically removable proof detail. | Inventory exact removable spans by rule §4.7, separately from scientific corrections. Keep the theorem statement, all hypotheses and statement constants, method name, certificate pointer, owner locator and current evidence limits. Relocate detailed proof/check material to its existing source or a traceable evidence record; no arbitrary size cut and no loss of scope. Do not mix this operation with a grade or formula correction. |
+| A-ATLAS-06 | `*ATLAS:checked-D1/D2/D3/D4a/D4b/D5/D6`; Method §6 | Domain-end lists aggregate historical exact, numerical and source checks, often carrying the original v0.1 execution context into v0.15. Method §6 instead requires each checked fact at its content layer with a scoped evidence pointer, not a list of passed checks. The existing “not rerun” statements correctly prevent treating them as current computations and must be preserved. | Map each fact to its content node and its actual execution receipt; distinguish exact / numerical / source consistency. Preserve execution context and EV-NOT-RERUN. Retain any unique scientific statement before removing a list. A consolidated PASS list is not a new proof source or blanket semantic validation. This is separate from the operational-queue/history findings already counted in A-OFN-24, A-DYAD-23 and A-NUMGEN-24. |
+
+### 2.1 Direct consistency checks supporting the first three findings
+
+[ALG, audit-local reasoning; no new execution] For the shear family, the phase drive changes with k:
+
+    T_k(ρ,η) = (ρ−sinη, η+g_k(e^ρ)−sinη),
+    g_k(e^ρ) = (e^{kρ}−1)/k,  g_0(e^ρ)=ρ.
+
+For mean feedback, the primitive isolated-edge law T is held fixed and the coupling changes:
+
+    (F_γ w)_e = T(w_e) − (γ/3) Σ_j T(w_j).
+
+The parameter label κ in RECOG is therefore not the κ≡γ convention of the OFN/RRF/FMS mean-feedback model. The absence of a common declared identification is enough to reject the Atlas equivalence edge; no claim that unrelated families could never admit a separately proved relation is made.
+
+For the coefficient dictionary, substituting β*=2√3/9 gives −iβ*=−2i√3/9=q, whereas −q=2i√3/9 is not β*. This is direct exact substitution into the displayed expressions, not a rerun of an owner cubic certificate.
+
+For E-conjugacy, PE=I and EP=Π_C prove the stated raw-map relation and its iterates. They do not prove an equality for a model whose unary law, addition/closure or diagnostic clock has been changed. The valid model dictionary must quantify the model, not every record in a document containing that model.
+
+## 3. Already counted source findings: Atlas read-through, not new findings
+
+This table is a consolidation queue, not a completed per-item L5 disposition and not a second count of the 348 source-audit rows.
+
+| Atlas area | Existing audit entries / observed application | Preserve and reconcile |
+|---|---|---|
+| L0 and grade grammar | A-METH-01–06,11 | Conditional theorem versus unconditional use; IA versus proof; no mechanical downgrade by weakest premise, RID prefix or total tag ordering; legitimate local identities and artifact types; RET versus FAIL. Apply the previously proposed semantics to every affected node before retiring aggregate METH/H4 diagnostics. |
+| D1 foundations / representation | A-PROG-01–07; A-OFN-03,11,15,20,24,27; A-RRF-01–12 | Actual producer state versus consumer import pin; distinct OPEN/criterion identities; reference-only FMS/RRF claims; current-source movement; one owner home; route dated receipt/adoption chronology to records while retaining live evidence boundaries. No new ontology or physical selection. |
+| D2 dyad / number genesis / DZT | A-DYAD-05,08–09,13–23; A-NUMGEN-17–24; A-DZT findings | Preserve raw/NF/readout distinctions, row hypotheses, formal/smooth/analytic split, finite DISC scopes and all-p norm theorem under Q403. The original v0.15 DZT acceptance is a scoped maintenance review, not certification of every unchanged domain. |
+| D3 recognition / history | A-RECOG-01–24; A-OFN-12 | C7 and D5B source status, actual use pins, R9-dependent versus existence-only results, raw quartic versus normalized sixfold order, finite-record versus infinite-record/readout claims. A-ATLAS-01 is additional; it does not alter the valid shear-classification theorem. |
+| D4a model families / RER / FMS | A-GEN-04–12; A-TRIAD-19–24; A-FMS-06–15; A-RER-04–15 | Raw versus passively transported versus reimposed models, complete child functional, same-vector normalization, scoped no-go hypotheses, FMS missing centre-only cubic term, RER finite-degree kernel range, and proposed formal graph completion. New SESSION deductions in the parent audit remain proposals, not adopted closures. |
+| D4b geometry / UVM | A-GEN-13–25; A-UVM-01–20 | Multiplier τ not dyadic shear τ; vector update versus covector/Hessian; singular secular poles, source/metric/clock and single-jet premises; finite-g gates; no certified physical deficit or sole physical source. Existing owner-facing scientific referrals are not silently incorporated into Atlas science. |
+| D5 discrete / graph diagnostics | A-TDRG and A-NUMGEN source passes; A-AZ-01–11 | P2 orientation decision and actual NUMGEN adoption, M4 design hold distinct from old P2 blocker; k≥1 for four-cycle existence; harmonic classification restricted to tested q; trace graph-object identity; S1 control subsets and mixture; dynamical versus static-null reading. No discrete–continuous bridge from shared numerals. |
+| D6 historical provenance | A-PREL-01–21; A-LEG-01–17 | Historical authority and effective-model scope; log-force/Hodge/SI/CHSH issues; recovered source versus historical producer; density denominator confounding; 75.2% same-number comparison not object identity; lift-objective attribution. No current-physics adoption or deletion of historical negative results. |
+
+The original source table correctly describes the older v0.15 snapshot. The audit's later OFN v0.13, NUMGEN v1.22, UVM v0.7.2, Programme v1.5 and RRF v0.9 must enter any successor through its own manifest and impact pass, not by relabeling historical imports. Later main/PR changes, including RER S2, remain declared divergence. No fresh all-source live census was performed here.
+
+## 4. What the v0.15 acceptance establishes, and what it does not
+
+The exact release record was reread. It records PI acceptance on 21 November 2026 of the displayed Atlas bytes, following review 6004985736 on `46a4105ce9f77def098186763133e715fe27d9c4`, ACCEPT SCOPED. Its scope was a DZT impact refresh: 27 anchored operations from v0.14; DZT was fully read, the other 17 unchanged owner DSNs were not reread. The record expressly says no Method §4.1 span deletion or §4.7 operation was made.
+
+Reported producer checks at that edition: sources 72 PASS; coverage 137 PASS; qualifiers 4 PASS; links 531 PASS, one documented-unresolved, two UNVERIFIED; artifacts 124 PASS, two UNVERIFIED; retired keys 162 PASS; wording 13 WARN. The remaining documented-unresolved identifier was DYAD-CAND-PHISTAR-ENTRY-PHASE; the UNVERIFIED declaration forms and artifact identities were disclosed. The 18 shared controls and 22 focused controls are recorded producer results, not newly executed here. The reviewer verified scoped identities/deltas/source fidelity but did not run the builder/checker/certificates or reread the 17 unchanged DSNs.
+
+Consequently these prior PASS counts remain valid at their documented scope. They do not establish whole-corpus semantic coverage, one-home uniqueness everywhere, absence of false equivalence edges, or completion of the present source audit. The six proposed findings do not retroactively revoke the PI's acceptance; they define a subsequent correction/maintenance agenda requiring review.
+
+## 5. Consolidation gates and continuation
+
+**Reading completion:** all 20 listed texts have now been read in full: 18 core inputs, Atlas Method v0.3 and Atlas v0.15. This is a reading milestone, not completion of the audit.
+
+**Finding accounting:** 348 unchanged source-audit rows plus six additional Atlas-local rows = 354 proposed tracking items across the parent record and this addendum. They are not 354 independently certified scientific errors; final deduplication, severity and dispositions remain open. No existing L5 key has been retired or reassigned in this pass.
+
+Next authorized work is consolidation, not another unscheduled full owner reread or an Atlas v0.16 publication:
+
+1. Reconcile all proposed rows, including the six here, with every existing L5 item. Record KEEP / REWORD / RETIRE / NEW or a reasoned OPEN / OWNER_REFERRAL. Keep source defects separate from Atlas transcription, graph typing, source movement and evidence-access changes.
+2. Complete typed item-to-home/exclusion and actual consumer-pin checks; identify false equivalences, duplicate homes and missing assumptions. Preserve separate scientific / artifact / local-key / profile / lifecycle identities. Mere token presence is not semantic coverage.
+3. Prepare the eventual change plan in separate correction and structure-only groups. Method §4.1 process/history removal, §4.4 single-home references and §4.7 proof-detail removal require explicit spans/movement and retained scope. No arbitrary size target or scientific change disguised as layout.
+4. Recheck live divergence and active owner/receiver assignments before any proposed successor. Do not treat newer drafts, accepted SESSION context or recovered bytes as governing owner science.
+5. Freeze one complete, self-contained consolidation package at an exact head and only then request CLDATLASOWN01's independent receiving review. Any Atlas edition, acceptance, merge, tag and publication remain separate PI decisions. Ordinary-refresh sequencing from LOG 00003 remains PI_PENDING.
+
+No scientific source, adopted Atlas, Method, BASELINE, pipe, owner review or adoption record was changed by this self-review. No owner campaign or structural checker was executed. The parent record/manifest remain byte-preserved; this addendum is the only audit-content addition for this pass.

@@ -1,0 +1,1032 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.9c.1",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN05",
+  "claim": "00147",
+  "parent": "211a8725c3e81754beddea34d7118dedad0a97d2",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "GEN": {
+      "tag": "gen-v2.10",
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "commit": "12bb2b399a742fd08a97b7de8e121d9f817d9b72",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+      "bytes": 169200,
+      "lines_LF": 1420,
+      "manifest_sha256": "63c3b020d9c63a43a2e5e9a43c411fad2d07dfcab33995bd928683435bb13d62",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+    "git_blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+  },
+  "D4A": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+    "git_blob": "824bf4fcb182d5900513cbbec4378db662f8f64f"
+  },
+  "D4B": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+    "git_blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed"
+  },
+  "B6": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_CLAIM_HOME_20261204.md",
+    "git_blob": "71dd7073e60ed34a5bc7f43de703d3789cacdfa8"
+  },
+  "B7a": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_NONARTIFACT_GAPS_20261204.md",
+    "git_blob": "3d37a091c1577ab63f96739972150dbe758a1424"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_gen_local_routing_20261207.json",
+    "git_blob": "57beb92b012291ed1c33e02c4abf5f8f95f57751"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_gen_remaining_result_homes_20261208.json",
+    "git_blob": "2b38cc3fdf1dd85a880ecf3651e9a9ef1debc709"
+  },
+  "scope": {
+    "selected_prior_identities": 9,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 278,
+    "cumulative_B9_dispositions": 287,
+    "remaining_prior_identity_rows": 438,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_shared_subrecords": 5,
+    "proposed_node_homes": 4,
+    "proposed_exclusions": 0,
+    "GEN_prior_rows_with_B9_dispositions": 29,
+    "GEN_remaining_lifecycle_rows": 13,
+    "GEN_remaining_import_rows": 1,
+    "GEN_remaining_artifact_rows": 16,
+    "GEN_remaining_negative_rows": 7,
+    "selected_ACTIVE": 5,
+    "selected_PARTIAL": 1,
+    "selected_CLOSED": 2,
+    "selected_diagnostic_not_task": 1
+  },
+  "records": [
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-PHASE-DIST",
+      "home": 1061,
+      "layer": "D4a.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_SCOPED_FRONTIER",
+      "scope": "**OPEN 1 — Phase distribution / cascade criterion** [RID: GEN-OPEN-PHASE-DIST]",
+      "repair": "Physical joint phase distribution remains ACTIVE: plateau, chart projection, network gluing and TDR-G policy moments. Preserve phase compatibility and weighted joint moments where amplitudes vary; reduced scalar race saturation and uniform-independent-phase sink are scoped closed subitems only. Multiplying P4 preserves scalar zeros, not a proof of vector no-injection or universal no-cascade. Retain TDR-19/TDR-24D/A/B, native TDR-T dynamics and explicit discrete-continuous bridge. No withdrawn wedge/steering premise; L1228 cross-reference, not a second frontier.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-04",
+        "A-GEN-05",
+        "A-GEN-06",
+        "A-GEN-07",
+        "A-GEN-08"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 120,
+        "decl_text": "**OPEN 1 — Phase distribution / cascade criterion** [RID: GEN-OPEN-PHASE-DIST]",
+        "statement_ranges": [
+          [
+            120,
+            134
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              120,
+              134
+            ],
+            "text": "**OPEN 1 — Phase distribution / cascade criterion** [RID: GEN-OPEN-PHASE-DIST]\n\nStatus: ACTIVE  \nQuestion: What is the physically relevant phase moment set $\\mathcal{M}_{\\rm phase}$?\n\nActive sub-items:\n- Plateau attractor phase moments: `[OPEN]`\n- Dyadic Lie-gauge projected moments: `[OPEN]`\n- Network-gluing induced moments: `[OPEN]` — constrained by the v2.2 saturation result: identical-cell network aggregation $m\\mathcal{P}_4$ cannot break the $\\mathcal{P}_4=0$ ceiling ($Q_d^* \\approx 1.13\\times10^{-2}$, ≈23% of threshold). Plateau-neighbor (HYP-A) gives zero injection; heterochronous uniform-phase spread (HYP-C) is net negative. Net cascade requires a non-$\\mathcal{P}_4$ source (routed to OPEN-GEN-II-7B).\n- TDR-G policy-induced moments: `[OPEN]` — requires OPEN TDR-19, TDR-24D/A/B, native TDR-T discrete triadic dynamics, and an explicit discrete-continuous bridge theorem. The historical Triadic wedge/phase-steering chain is not a current premise; the retained T-6m reference quarter-turn does not by itself authorize TDR-G import.\n\nClosed sub-item:\n- Uniform independent phase average: `[ALG]` ✓ — always a sink, $\\langle\\mathcal{P}_4\\rangle_{\\rm ind.phase} \\leq 0$.\n- $\\mathcal{P}_4$-only cascade within the reduced birth-race model: `[RESULT]` `[scope: reduced birth-race model]` ✓ — **impossible**. Checksum-certified (`checksum_v272.py`): the full-$\\mathcal{P}_4$ scalar race saturates at $Q_d^* \\approx 1.13\\times10^{-2}$ (shear $1.133\\times10^{-2}$, recoil $1.166\\times10^{-2}$), with control-loss value $Q_d(n_{\\rm ctrl}) \\approx 5.6\\times10^{-3}$ across the lower window $Q_{s,0}\\in[10^{-3},10^{-2}]$ (declining to $2.3\\times10^{-3}$ at $Q_{s,0}=5\\times10^{-2}$), and $\\max_{\\rm scanned}Q_d = 5.67\\times10^{-3} < Q_{d,\\rm thresh}=0.05$ over both $\\kappa$ policies. This is scoped to the reduced model, **not** a theorem over arbitrary $\\mathcal{M}_{\\rm phase}$: the question of the physically selected distribution remains open (sub-items above). Cascade requires a non-$\\mathcal{P}_4$ source (OPEN-GEN-II-7B).\n"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L3",
+        "line": 1061,
+        "id": "GEN-OPEN-PHASE-DIST",
+        "old_text": "OPEN 1 GEN-OPEN-PHASE-DIST: physical ℳ_phase; plateau moments, Lie-gauge projected moments, network-gluing (bounded by ceiling), TDR-G moments (blocked: TDR-19, TDR-24D/A/B, TDR-T stats, named bridge); OPEN 1A candidate #2 full-map/observable retest",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1061,
+          "D4a.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          1228,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 120,
+        "id": "GEN-OPEN-PHASE-DIST",
+        "status": "ACTIVE",
+        "atlas_literal_lines": [
+          1061,
+          1228
+        ],
+        "scope": "Physical phase distribution, reduced model only; L1061/1228."
+      },
+      "reference_only_loci": [
+        {
+          "line": 1228,
+          "text": "(OPEN 1 GEN-OPEN-PHASE-DIST and OPEN 5/2B: single frontier nodes in D4a.L3)",
+          "role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-PHASE-MOMENT",
+      "home": 1050,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_RESULT_AND_ACTIVE_FRONTIER",
+      "scope": "**OPEN 1A — Phase-moment reduction** [RID: GEN-OPEN-PHASE-MOMENT]",
+      "repair": "Exact registered OPEN1A result context with a distinct ACTIVE task status. Thirteen trigonometric moment functions at fixed or conditioned amplitudes; compatible planar phase support, weighted joint moments for correlated amplitudes, no independent 13-dimensional realizability claim. Leading inequality in birth gauge is not sufficient for a finite threshold; preserve nonzero leading seeded regime, zero-lever higher-order boundary, plateau candidate leading-favorable/threshold-insufficient, archival chart-only candidate #2 and full-map/observable retest OPEN. L1061 shared frontier references OPEN1A; L1055 candidate context, not a second identity. Reserve distinct PHASE-MOMENT-C2 RID.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-04",
+        "A-GEN-05",
+        "A-GEN-06",
+        "A-GEN-07",
+        "A-GEN-08"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 137,
+        "decl_text": "**OPEN 1A — Phase-moment reduction** [RID: GEN-OPEN-PHASE-MOMENT]",
+        "statement_ranges": [
+          [
+            137,
+            170
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              137,
+              170
+            ],
+            "text": "**OPEN 1A — Phase-moment reduction** [RID: GEN-OPEN-PHASE-MOMENT]\n\nStatus: ACTIVE (reduces OPEN 1 to a finite moment problem) | v2.7.4  \nResult: averaging the certified primitive $\\mathcal{P}_4$ over any phase distribution $\\mathcal{M}_{\\rm phase}$ on $(\\phi_{ds},\\phi_{dc},\\phi_{sc})$ yields $\\langle\\mathcal{P}_4\\rangle$ as a **linear form in exactly 13 trigonometric phase moments**: $\\{1, c_{dc}, c_{dc}c_{sc}, c_{dc}s_{dc}, c_{dc}s_{sc}, c_{ds}, c_{ds}c_{sc}, c_{ds}s_{ds}, c_{ds}s_{sc}, s_{dc}, s_{dc}^2, s_{ds}, s_{ds}^2\\}$. No higher moments enter. The cascade condition $\\langle\\mathcal{P}_4\\rangle>0$ is therefore a **finite linear inequality**, not a functional over arbitrary measures.\n\nLeading-order dominant lever (birth gauge $I_{sc}=0$, $\\phi_{dc}=0$; $Q_c=\\kappa^2Q_s^3$, $Q_d=bQ_s^3$): the first $d$-$s$ phase moments enter at $Q_s^3$, one order below the constant drift and all other moments ($Q_s^4$):\n$$\\langle\\mathcal{P}_4\\rangle \\sim -Q_s^3\\sqrt{b}\\left[\\tfrac18\\langle\\cos\\phi_{ds}\\rangle + \\tfrac{\\sqrt3}{16}\\langle\\sin\\phi_{ds}\\rangle\\right] + O(Q_s^4).$$\nCascade-necessary (leading order):\n$$\\boxed{\\langle\\cos\\phi_{ds}\\rangle + \\tfrac{\\sqrt3}{2}\\langle\\sin\\phi_{ds}\\rangle < 0}\\quad\\text{i.e. }\\langle\\cos(\\phi_{ds}-\\delta)\\rangle<0,\\ \\tan\\delta=\\tfrac{\\sqrt3}{2}\\ (\\delta\\approx40.9°).$$\n\n| Claim | Status |\n|---|---|\n| $\\langle\\mathcal{P}_4\\rangle$ linear in 13 phase moments | `[ALG]` |\n| Cascade condition is a finite linear moment inequality | `[RESULT]` |\n| Leading lever is the $d$-$s$ first moment (at $Q_s^3$) | `[ALG]` |\n| Criterion $\\langle\\cos\\phi_{ds}\\rangle+\\tfrac{\\sqrt3}{2}\\langle\\sin\\phi_{ds}\\rangle<0$ | `[RESULT]` `[scope: primitive $\\mathcal{P}_4$, birth gauge, leading order]` |\n\nCross-checks (artifact `open1_moment_reduction.py`): uniform independent phases give lever $0$ → sink (consistent with the certified $\\langle\\mathcal{P}_4\\rangle_{\\rm ind.phase}\\leq0$); deterministic birth-drift gives lever $<0$ (leading-favorable) but saturates (consistent with the v2.7.2 reduced-model ceiling).\n\n**Candidate #1 — plateau attractor** (artifact `open1_plateau_candidate.py`): the plateau distribution generated by the certified phase-drift law from the birth phase $\\phi_{ds}^{(1)}=\\pi+\\arctan(\\sqrt3/2)=220.9°$ gives race-averaged lever $L\\approx-1.30<0$ across all tested seeds (e.g. $Q_{s,0}=10^{-2}$: $\\langle\\cos\\phi_{ds}\\rangle=-0.6605$, $\\langle\\sin\\phi_{ds}\\rangle=-0.7437$, $L=-1.3045$). The phase drifts $\\sim0.81$ rad over the race but stays entirely inside the favorable $L<0$ half-plane ($130.9°$–$310.9°$). Verdict: leading-favorable `[RESULT]` `[scope: reduced birth-race phase dynamics]`, but threshold-insufficient in the reduced model `[FAIL]` `[scope: reduced model]` — the favorable margin is $O(Q_s^3\\sqrt{b})$, capped by the $Q_d^*\\approx1.13\\times10^{-2}$ ceiling (v2.7.2). This explains the saturation at the phase-moment level: the distribution is on the correct side, the magnitude is too small.\n\n**Candidate #2 — dyadic chart comparison** (artifact history `open1_liegauge_candidate.py`, corrected by GCL-07): the statement $h_3=0$ belongs to the **archival** coordinate change, not the adopted polynomial conjugacy. The previously quoted $O(Q^{3/2})$ phase-shift bound is therefore retained only at archival-chart scope; the general claim that the lever is gauge-class invariant is withdrawn. Supporting only: the isolated-dyad conjugacy has a leading $h_2$ shift small compared with the previously tested tolerance, but this is not the coupled-network normalizer and does not close the full-map/observable comparison. **Verdict: full map + observable retest OPEN; candidate #2 is not a closed gauge-invariance result.**\n\n**OPEN 1A candidate table (v2.8.1):**\n\n| # | Candidate | Verdict |\n|---|---|---|\n| 1 | plateau attractor | leading-favorable ($L\\approx-1.30$), threshold-insufficient |\n| 2 | dyadic chart comparison | archival $h_3=0$ scope only; full map/observable retest OPEN |\n| 3 | network-gluing | constrained no-gain (cannot beat the saturation ceiling) |\n| 4 | TDR-G policy | blocked behind OPEN TDR-19 + a named discrete–continuous bridge; any use of retained T-6m must name its fixed-direction diagnostic explicitly |\n\n**OPEN 1 remains ACTIVE.** Candidate #2 is reopened at the full-map/observable level by GCL-07, and the historical Triadic phase-steering obstruction is withdrawn by adopted v1.6 CN-05. The reduced $\\mathcal P_4$ saturation result remains valid at its declared wrapper scope, but this release does **not** claim that all phase routes are exhausted or that phase selection is globally settled. OPEN M remains the required source branch for the reduced-model cascade mechanism; broader route closure is not inferred.\n"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1050,
+        "id": "GEN-OPEN-PHASE-MOMENT",
+        "old_text": "GEN-OPEN-PHASE-MOMENT ALG/RES | ⟨𝒫₄⟩ linear in exactly 13 moments {1,c_dc,c_dcc_sc,c_dcs_dc,c_dcs_sc,c_ds,c_dsc_sc,c_dss_ds,c_dss_sc,s_dc,s_dc²,s_ds,s_ds²}; birth gauge (I_sc=0, φ_dc=0, Q_c=κ²Q_s³, Q_d=bQ_s³): ⟨𝒫₄⟩∼−Q_s³√b[⅛⟨cosφ_ds⟩+√3/16⟨sinφ_ds⟩]+O(Q_s⁴); cascade-necessary ⟨cosφ_ds⟩+(√3/2)⟨sinφ_ds⟩<0 ⇔ ⟨cos(φ_ds−δ)⟩<0, tanδ=√3/2 (δ≈40.9°) | sc: primitive 𝒫₄, birth gauge, leading order | @§2 OPEN 1A",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          72,
+          "L0_INDEX",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          1050,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1174,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1253,
+          "D4b.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 137,
+        "id": "GEN-OPEN-PHASE-MOMENT",
+        "status": "ACTIVE",
+        "atlas_literal_lines": [
+          72,
+          844,
+          1050,
+          1055,
+          1174,
+          1253
+        ],
+        "scope": "13 moments, leading lever not sufficient; L1050/1055/1061."
+      },
+      "reference_only_loci": [
+        {
+          "line": 72,
+          "text": "phase moments · GEN-OPEN-PHASE-MOMENT (13 moments) and *GEN:moment-closure (6 moments) (D4a; GEN v2.10 §6.6: the six are a coarse closure ansatz, not a basis of the 13-moment space, no map asserted)",
+          "role": "INDEX_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1174,
+          "text": "(GEN-OPEN-WPHASE, -WPHASE-GSPLIT, TRIAD T6S/T6T imports, GEN-OPEN-APEX-SLOT, -TRIAD-PHASE-IMPORT, *GEN:moment-closure, GEN-OPEN-PHASE-MOMENT, *GEN:OPEN1A-candidates: single nodes in D4a.L2; consumed here by UVM)",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1253,
+          "text": "OPENM.U10 D-GRADE: UVM-RESULT-M3A carries the compound grade [ALG/typing], and GEN-OPEN-PHASE-MOMENT / *GEN:OPEN1A-candidates carry [ALG/RES] and [RES/FAIL] (METH §8.4 unpacking; ≡ METH.M1).",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-WPHASE",
+      "home": 911,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_CONDITIONAL_ALG_AND_OPEN",
+      "scope": "**OPEN 5/2B — Face W-phase / gap functional** [RID: GEN-OPEN-WPHASE]",
+      "repair": "Keep exact unit quarter-turn W(J_Qs)/W(s)=i at s≠0 distinct from nonzero-leading-child ratio iκQ_s and κ<0 reference phase −π/2. F_face diagnostic distinct from six-step F_W. For remainder O(||s||^p), p>3, fixed nonzero κ and continuous phase branch, upper perturbation order O(Q_s^((p−3)/2)); p=5 conditional on complete child functional, p=4 raw quartic only when transmitted. No assertion of nonzero phase shift, physical residual or universal UV energy closure. L281 repeated owner heading is explicitly same RID, not second task.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-05",
+        "A-GEN-11",
+        "A-GEN-24",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 173,
+        "decl_text": "**OPEN 5/2B — Face W-phase / gap functional** [RID: GEN-OPEN-WPHASE]",
+        "statement_ranges": [
+          [
+            173,
+            207
+          ],
+          [
+            214,
+            217
+          ],
+          [
+            281,
+            285
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              173,
+              207
+            ],
+            "text": "**OPEN 5/2B — Face W-phase / gap functional** [RID: GEN-OPEN-WPHASE]\n\nStatus: ACTIVE (algebraically corrected; interpretation/UV use remains OPEN) | v2.8.5 adopted\n\n`[ALG, exact]` **Unit quarter-turn identity.**\n\\[\n\\frac{W(J_Qs)}{W(s)}=i\\qquad(s\\ne0).\n\\]\nThis is an identity for the unit \\(J_Q\\) direction; it is **not** the physical child/parent amplitude ratio.\n\n`[ALG, exact]` **Leading physical child ratio.**\n\\[\nc_0^{[3]}=\\kappa Q_sJ_Qs_*,\n\\qquad\n\\frac{W(c_0^{[3]})}{W(s_*)}=i\\kappa Q_s.\n\\]\nBoth retained reference policies have \\(\\kappa<0\\), so the leading child/parent phase is \\(-\\pi/2\\). Define the face-phase diagnostic separately from the six-step return map:\n\\[\nF_{\\rm face}^{(0)}\n=-\\frac{\\pi}{2}+\\arg\\mu_6\n=-3.550230508687\\ldots\n\\equiv2.732954798492\\ldots\\pmod{2\\pi}.\n\\]\nThe leading phase is shared by policies with the same sign of \\(\\kappa\\); the magnitude \\(|\\kappa|Q_s\\) is policy-dependent.\n\n**Remainder-order guard (GCL-06).** If\n\\[\nc(s)=\\kappa Q_sJ_Qs+r(s),\\qquad r(s)=O(\\|s\\|^p),\\quad p>3,\n\\]\nthen on a continuous local phase branch the phase perturbation is bounded by\n\\[\n\\delta\\theta=O(\\|s\\|^{p-3})=O\\!\\left(Q_s^{(p-3)/2}\\right),\n\\]\nprovided the leading child is nonzero. Thus \\(p=5\\) permits \\(O(Q_s)\\), while a raw-residual quartic transmitted into the child (\\(p=4\\)) permits \\(O(Q_s^{1/2})\\). This is an upper-order bound, not a claim of nonzero phase motion. The physical residual/child functional remains OPEN.\n"
+          },
+          {
+            "range": [
+              214,
+              217
+            ],
+            "text": "\n`[ALG]` **Specialization of `GEN-THM-DELTA-QC`.** At \\(I_{sc}=0\\) the standalone surface \\(\\Delta Q_c^{(4)}=\\tfrac13Q_c^2+\\tfrac14(I_{sc}+\\omega_{sc})^2+\\tfrac5{16}\\omega_{sc}^2\\) (§6.5) equals the gap \\(\\tfrac13Q_c^2+\\tfrac34Q_sQ_c\\) above, by the identity \\(Q_sQ_c-I_{sc}^2=\\tfrac34\\omega_{sc}^2\\) for the declared \\(B\\) (Gram determinant \\(\\tfrac34\\)), with \\(\\omega_{sc}\\) in the RTG canonical B-metric convention `[conv: RTG canonical B-metric]`, \\(I_{sc}^2+\\tfrac34\\omega_{sc}^2=Q_sQ_c\\) (Triadic §7.1, cross-convention note for T-6m §6.12, as read at `triad-v1.6.1`; the T-6d normalization \\(\\omega_{sc}^{(\\mathrm{T6d})}\\) differs and is not used here); \\(\\omega_{sc}\\) enters squared, so the index order of §6.5 does not matter. The K4-shadow form of §6.5 gives \\(\\tfrac13Q_c^2+\\tfrac5{12}Q_sQ_c\\) at \\(I_{sc}=0\\) instead. This is a consistency identity between the two certified expressions under the declared inner product, not a UV energy statement. Check: `build_gen_v2_9_stage1.py` gate GB13 (exact).\n\nThe historical free \\(F_W(\\eta_*)\\) parametrization and old unit-ratio physical reading are retained only in version history/artifact provenance. Live text uses \\(F_{\\rm face}\\) for this diagnostic to avoid collision with the Dyadic/RECOG/RRF six-step return \\(F_W\\)."
+          },
+          {
+            "range": [
+              281,
+              285
+            ],
+            "text": "**OPEN 5 / 2B — face-phase / healing-core insertion** (question carried by the `GEN-OPEN-WPHASE` record above; no second record for that RID)\n\nStatus: ACTIVE — corrected live formulation is the OPEN 5/2B block above.  \nQuestion: determine the physical UV interpretation of the typed face-phase/amplitude data after GCL-01/GCL-06; the historical free \\(F_W(\\eta_*)\\) parametrization is not a live target.\n"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 911,
+        "id": "GEN-OPEN-WPHASE",
+        "old_text": "GEN-OPEN-WPHASE ALG | W(J_Qs)/W(s)=i (unit identity, not physical ratio); child W(c₀^[3])/W(s*)=iκQ_s; κ<0 (both policies) ⇒ leading child phase −π/2 (only unit direction has +π/2); F_face^(0)=−π/2+arg μ6; remainder guard c(s)=κQ_sJ_Qs+r, r=O(‖s‖^p), p>3 ⇒ δθ=O(Q_s^{(p−3)/2}) (p=5: O(Q_s); p=4: O(Q_s^{1/2})) | magnitude |κ|Q_s policy-dependent; physical residual OPEN (GCL-06, SG-12b) | ≡ TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN | @GEN§2",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          911,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1025,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1174,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 173,
+        "id": "GEN-OPEN-WPHASE",
+        "status": "ACTIVE",
+        "atlas_literal_lines": [
+          911,
+          912,
+          1025,
+          1174
+        ],
+        "scope": "Corrected gap and remainder typing; physical interpretation OPEN. L911–912/1174."
+      },
+      "reference_only_loci": [
+        {
+          "line": 1025,
+          "text": "TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN ALG·dx PARTIAL | sc: reference initialization Φ_sc(0)=−π/2 ((μ₀,ν₀,K₀)=(0,−1,1) in T-6d convention); producer-frame ansatz ΔI_sc^(0)|birth=Q_s³(24Q_s²+8Q_s−18), turn root Q_s^turn=(2√7−1)/6≈0.71525; 0.6194 raw-reading alternative withdrawn | ¬ wedge/∼15× obstruction, ¬ physical-route closure; complete birth law need not preserve the angle | ≡ GEN-OPEN-WPHASE leading child phase −π/2 (κ<0) | art TRIAD-ART-T6M-BIRTH (session-only, no script) | @§6.12",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1174,
+          "text": "(GEN-OPEN-WPHASE, -WPHASE-GSPLIT, TRIAD T6S/T6T imports, GEN-OPEN-APEX-SLOT, -TRIAD-PHASE-IMPORT, *GEN:moment-closure, GEN-OPEN-PHASE-MOMENT, *GEN:OPEN1A-candidates: single nodes in D4a.L2; consumed here by UVM)",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-WPHASE-GSPLIT",
+      "home": 912,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "DIAGNOSTIC_ALG_WITH_OPEN_PREFIX",
+      "action": "RETAIN_DIAGNOSTIC_NOT_TASK",
+      "scope": "`[ALG diagnostic]` `[RID: GEN-OPEN-WPHASE-GSPLIT]` **OPEN 5/2B-a — gap-functional mode-split audit.** At the exact \\(I_{sc}=0\\) birth diagnostic,",
+      "repair": "At I_sc=0 under canonical B-metric omega convention, standalone gap ΔE_c=Q_c²/3+3Q_sQ_c/4. K4 shadow gives Q_c²/3+5Q_sQ_c/12, not same expression. Triadic CN-03 independent check does not reverse GEN→TRIAD proof dependence. Historic triad-v1.6.1 convention read is not a new pin; T-6d omega normalization excluded. Existing ALG diagnostic, not second OPEN task or proof of UV sufficiency/source norm/apex embedding.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-11",
+        "A-GEN-12",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 208,
+        "decl_text": "`[ALG diagnostic]` `[RID: GEN-OPEN-WPHASE-GSPLIT]` **OPEN 5/2B-a — gap-functional mode-split audit.** At the exact \\(I_{sc}=0\\) birth diagnostic,",
+        "statement_ranges": [
+          [
+            208,
+            215
+          ],
+          [
+            1269,
+            1269
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              208,
+              215
+            ],
+            "text": "`[ALG diagnostic]` `[RID: GEN-OPEN-WPHASE-GSPLIT]` **OPEN 5/2B-a — gap-functional mode-split audit.** At the exact \\(I_{sc}=0\\) birth diagnostic,\n\\[\n\\Delta\\mathcal{E}_c^{\\rm birth}\n=\\frac13Q_c^2+\\frac34Q_sQ_c.\n\\]\nTriadic v1.6 CN-03 independently checks the same sign-even specialization; the proof dependency remains Genesis \\(\\to\\) Triadic, not the reverse. The certified in-plane birth gap is therefore not a scalar function of \\(F_{\\rm face}\\) alone. This statement does not supply UV energy sufficiency, an apex embedding, or a physical source norm.\n\n`[ALG]` **Specialization of `GEN-THM-DELTA-QC`.** At \\(I_{sc}=0\\) the standalone surface \\(\\Delta Q_c^{(4)}=\\tfrac13Q_c^2+\\tfrac14(I_{sc}+\\omega_{sc})^2+\\tfrac5{16}\\omega_{sc}^2\\) (§6.5) equals the gap \\(\\tfrac13Q_c^2+\\tfrac34Q_sQ_c\\) above, by the identity \\(Q_sQ_c-I_{sc}^2=\\tfrac34\\omega_{sc}^2\\) for the declared \\(B\\) (Gram determinant \\(\\tfrac34\\)), with \\(\\omega_{sc}\\) in the RTG canonical B-metric convention `[conv: RTG canonical B-metric]`, \\(I_{sc}^2+\\tfrac34\\omega_{sc}^2=Q_sQ_c\\) (Triadic §7.1, cross-convention note for T-6m §6.12, as read at `triad-v1.6.1`; the T-6d normalization \\(\\omega_{sc}^{(\\mathrm{T6d})}\\) differs and is not used here); \\(\\omega_{sc}\\) enters squared, so the index order of §6.5 does not matter. The K4-shadow form of §6.5 gives \\(\\tfrac13Q_c^2+\\tfrac5{12}Q_sQ_c\\) at \\(I_{sc}=0\\) instead. This is a consistency identity between the two certified expressions under the declared inner product, not a UV energy statement. Check: `build_gen_v2_9_stage1.py` gate GB13 (exact)."
+          },
+          {
+            "range": [
+              1269,
+              1269
+            ],
+            "text": "- [RID: GEN-OPEN-WPHASE-GSPLIT] :: OPEN 5/2B-a gap-functional mode-split audit — $\\Delta\\mathcal{E}_c^{\\rm birth}=\\frac13Q_c^2+\\frac34Q_sQ_c$, not scalar $G(F_W)$ :: `[ALG diagnostic]` `[scope: certified in-plane birth gap; not UV energy sufficiency]`"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 912,
+        "id": "GEN-OPEN-WPHASE-GSPLIT",
+        "old_text": "GEN-OPEN-WPHASE-GSPLIT ALG·dx | at I_sc=0: ΔE_c^birth=⅓Q_c²+¾Q_sQ_c; not a scalar function of F_face | ¬ UV energy sufficiency/apex embedding/source norm | ≡ TRIAD CN-03 (P_c|_{I_sc=0}=⅓Q_c²+9/16ω_sc²=⅓Q_c²+¾Q_sQ_c via ω_sc²=4Q_sQ_c/3; sign-even) ≡ GEN-THM-DELTA-QC standalone at I_sc=0 (GEN v2.10 §2 specialization line, under the RTG canonical B-metric convention for ω_sc; not a UV energy statement) | @GEN§2",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          912,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 208,
+        "id": "GEN-OPEN-WPHASE-GSPLIT",
+        "status": "DIAGNOSTIC_ALG_WITH_OPEN_PREFIX",
+        "atlas_literal_lines": [
+          912
+        ],
+        "scope": "Named gap functional substatement, not second active task. L912."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-CHIRAL-ADMISS",
+      "home": 1040,
+      "layer": "D4a.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "CLOSED_THM",
+      "action": "ADD_EXACT_CLOSED_LIFECYCLE_POINTER",
+      "scope": "**OPEN 1C — Triad chiral admissibility surface** [RID: GEN-OPEN-CHIRAL-ADMISS]",
+      "repair": "Preserve CLOSED THM v2.2 at declared quartic model scope and failed Q_s³ safe-surface/capacity-matching route. B7a proposes D4a.L3 lifecycle pointer to existing GEN-THM-DELTA-QC L1040; B9.9b treated theorem already. No duplicate theorem and no new active task. Physical κ remains OPEN K; source-reported census PASS and independent two-route check remain separate from original proof custody.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-03",
+        "A-GEN-07",
+        "A-GEN-11",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 247,
+        "decl_text": "**OPEN 1C — Triad chiral admissibility surface** [RID: GEN-OPEN-CHIRAL-ADMISS]",
+        "statement_ranges": [
+          [
+            247,
+            254
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              247,
+              254
+            ],
+            "text": "**OPEN 1C — Triad chiral admissibility surface** [RID: GEN-OPEN-CHIRAL-ADMISS]\n\nStatus: **CLOSED `[THM]` (v2.2)**  \nQuestion (resolved): Compute $\\Delta Q_c^{(4)} = 2c^\\top B G_{3,c}(s,c,0)$ for channels $c^3$, $cs^2$, $sc^2$.  \nResult:\n$$\\Delta Q_c^{(4)}\\big|_{\\rm standalone} = \\tfrac{1}{3}Q_c^2 + \\tfrac{1}{4}(I_{sc}+\\omega_{sc})^2 + \\tfrac{5}{16}\\omega_{sc}^2 \\geq 0.$$\nChannel ledger: $[c^3]=+\\tfrac{1}{3}Q_c^2$; $[c,s^2]=+\\tfrac{1}{4}Q_sQ_c+\\tfrac{1}{2}I_{sc}\\omega_{sc}+\\tfrac{3}{8}\\omega_{sc}^2$; $[s,c^2]=0$; $[s^3]=0$.  \nVerdict: **No quartic safe surface** — $Q_{c,\\rm safe}(s^+) = C_{\\rm triad}Q_s^3$ is `[FAIL]`. The \"if yes\" branch (constant perturbative $\\kappa_{\\rm phys}$ from capacity matching) did **not** occur; OPEN K does not collapse this way. Certification: `genesis_k4_route_census.py` (PASS) + independent two-route SymPy re-derivation. Definition retained: $s^+$ is the post-fracture/post-birth longitudinal state after the chosen $\\Phi_{2\\to3}$ policy."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L3",
+        "line": 1040,
+        "id": "GEN-OPEN-CHIRAL-ADMISS",
+        "old_text": "GEN-THM-DELTA-QC THM | ΔQ_c^(4)=2cᵀBG_{3,c}(s,c,0): standalone =⅓Q_c²+¼(I_sc+ω_sc)²+5/16ω_sc²≥0; K4 shadow (d=0) =⅓Q_c²+¼(I_sc+19/24ω_sc)²+359/2304ω_sc²≥0; channels [c³]=⅓Q_c², [c,s²]=¼Q_sQ_c+½I_scω_sc+⅜ω_sc², [s,c²]=[s³]=0; RES universal chiral pump, no safe surface except c=0 (OPEN 1C CLOSED) | cert genesis_k4_route_census.py + 2-route SymPy | @§6.5",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "D4a.L3 closed lifecycle pointer to D4a.L2 L1040 GEN-THM-DELTA-QC; do not duplicate theorem"
+      },
+      "prior_candidates": [],
+      "prior_B7a": "| GEN-OPEN-CHIRAL-ADMISS | 247 | LIFECYCLE_ID | CLOSED_LIFECYCLE | D4a.L3 lifecycle pointer to L1040 | CLOSED THM v2.2 at quartic standalone/shadow declared channels; no quartic safe surface. Reference GEN-THM-DELTA-QC rather than duplicate theorem node; proposed capacity-match kappa branch failed, OPEN K remains. |",
+      "prior_B8b": {
+        "source_line": 247,
+        "id": "GEN-OPEN-CHIRAL-ADMISS",
+        "status": "CLOSED_THM",
+        "atlas_literal_lines": [],
+        "scope": "No literal Atlas ID; draft result home GEN-THM-DELTA-QC and L908. Closed capacity-matching route, physical kappa open."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-TRIAD-PHASE-IMPORT",
+      "home": 1033,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "CLOSED_PROTOCOL",
+      "action": "RETAIN_CLOSED_PROTOCOL",
+      "scope": "**OPEN 1T — Triadic phase/interface import protocol** [RID: GEN-OPEN-TRIAD-PHASE-IMPORT]",
+      "repair": "CLOSED import protocol, not physical phase theorem. Preserve actual v1.6 reconciliation source and adopted current-scope restriction; withdrawn historical wedge/x*, K=1 no-safe-basin, steering/T-6m wedge and T-6p obstruction not rescaled. Retain T-6m producer-frame quarter-turn, T-6s coefficient interval 0≤g₂≤2, T-6t labels/signs not physical embedding, T-6u typed seeds, CN-03 exactly I_sc=0. Corrected orientation/basin/global steering remain Triadic OPEN; no blanket current Triadic closure or repin.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-07",
+        "A-GEN-11",
+        "A-GEN-24"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 258,
+        "decl_text": "**OPEN 1T — Triadic phase/interface import protocol** [RID: GEN-OPEN-TRIAD-PHASE-IMPORT]",
+        "statement_ranges": [
+          [
+            258,
+            264
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              258,
+              264
+            ],
+            "text": "**OPEN 1T — Triadic phase/interface import protocol** [RID: GEN-OPEN-TRIAD-PHASE-IMPORT]\n\nStatus: **CLOSED / current import protocol (v2.8.5 adopted reconciliation)** | Source: adopted `RTG_TRIADIC_BIRTH_LIFT_DSN_v1.6`\n\nGenesis may import only adopted, currently scoped Triadic claims. The historical \\(x_*\\), \\(0^\\circ\\)–\\(5.5^\\circ\\) safety wedge, \\(K=1\\) no-safe-basin classifications, phase-steering synthesis, T-6m wedge comparison, and T-6p route-obstruction exports are **withdrawn from current Genesis use** under CN-05; they are not rescaled or replaced by a new global torsion verdict.\n\nRetained at their own scopes: the exact T-6m reference quarter-turn / producer-frame algebra; T-6s coherent-source identity with its required \\(0\\le g_2\\le2\\) coefficient interval; T-6t mode-label/sign result (not a physical transverse embedding); T-6u primitive seed diagnostics; and CN-03's positive GSPLIT consistency at exactly \\(I_{sc}=0\\). Corrected finite-\\(u/r\\) orientation flow, basin structure and global phase steering remain Triadic OPEN work (T-6r/T-6q) and are not imported here."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1033,
+        "id": "GEN-OPEN-TRIAD-PHASE-IMPORT",
+        "old_text": "GEN-OPEN-TRIAD-PHASE-IMPORT DEF (CLOSED protocol) | withdrawn from GEN use: x*, 0°–5.5° wedge, K=1 no-safe-basin, phase steering, T-6m wedge comparison, T-6p route obstruction (CN-05); retained: T-6m quarter-turn algebra, T-6s, T-6t, T-6u, CN-03 GSPLIT at I_sc=0 | @GEN§2 (SG-12)",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1033,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 258,
+        "id": "GEN-OPEN-TRIAD-PHASE-IMPORT",
+        "status": "CLOSED_PROTOCOL",
+        "atlas_literal_lines": [
+          1033
+        ],
+        "scope": "Import protocol, not phase theorem; L1033, historical wedge withdrawals."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-TETH-INTERP",
+      "home": 1062,
+      "layer": "D4a.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_SCOPED_FRONTIER",
+      "scope": "**OPEN 2 — Primitive tetrahedral $Q_d$ drift: interpretive tasks** [RID: GEN-OPEN-TETH-INTERP]",
+      "repair": "Polynomial P4 retains owner THM scope. Active invariant gauge modulo Plücker, physical phase distribution (overlap OPEN1), old scalar-law projection closure. Closed ΔQ_s shadow ALG and ΔQ_c THM substeps do not close interpretation. L1515 cross-reference only. Preserve independent coefficient/physical extraction boundaries and radial-vs-vector distinction.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-03",
+        "A-GEN-04",
+        "A-GEN-05",
+        "A-GEN-06",
+        "A-GEN-12",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 268,
+        "decl_text": "**OPEN 2 — Primitive tetrahedral $Q_d$ drift: interpretive tasks** [RID: GEN-OPEN-TETH-INTERP]",
+        "statement_ranges": [
+          [
+            268,
+            277
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              268,
+              277
+            ],
+            "text": "**OPEN 2 — Primitive tetrahedral $Q_d$ drift: interpretive tasks** [RID: GEN-OPEN-TETH-INTERP]\n\nStatus: ACTIVE | Polynomial $\\mathcal{P}_4$ is `[THM]`; projection tasks remain  \nActive sub-items:\n- Choose invariant gauge modulo Plücker identities: `[OPEN]`\n- Derive physical phase-moment distribution: `[OPEN]` (overlaps OPEN 1)\n- Test whether old scalar law is a nonuniform/projection closure: `[OPEN]`\n\nClosed sub-item:\n- Compute $\\Delta Q_s^{(4)}$, $\\Delta Q_c^{(4)}$ as needed: `[ALG verified]` / `[THM]` — done v2.2 (OPEN 1C closed; $\\Delta Q_s^{(4)}$ shadow certified, §6.5)"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L3",
+        "line": 1062,
+        "id": "GEN-OPEN-TETH-INTERP",
+        "old_text": "OPEN 2 GEN-OPEN-TETH-INTERP: invariant gauge mod Plücker; is the old scalar law a projection closure",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1062,
+          "D4a.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          1515,
+          "D6.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 268,
+        "id": "GEN-OPEN-TETH-INTERP",
+        "status": "ACTIVE",
+        "atlas_literal_lines": [
+          1062,
+          1515
+        ],
+        "scope": "Interpretive projection tasks; L1062. Polynomial retained."
+      },
+      "reference_only_loci": [
+        {
+          "line": 1515,
+          "text": "Pre-Legacy: OPEN-PL-1 kernel derivation (= OPEN-P0) · PL-2 Δω* scheme independence · PL-3 K₄ natural selection (≡ OPEN-L0L1-O7; → PRIMACY-3C; dead locator \"Genesis OPEN-GEN-TETH-SELECT\" shared with Legacy REQ-L07-06; GEN-OPEN-TETH-INTERP is unrelated Q_d drift) · PL-4 continuum limit of log force (→ OPEN-P3) · PL-5 meaning of decoherence threshold · PL-6 SU(3)-analog robustness · PL-7 coupling-proxy exponent C₁₂(α)=r^{−α}ℛ, α=1 or 2 · PL-8 Regge/LQG (= OPEN-P3) · PL-9 full SU(2) extension of kernel · PL-10 UV cutoff vs Planck · PL-11 CHSH multi-node, asymmetric noise · PL-12 gauging 4D corridors (GVT-1–4) · PL-13 Lorentzian signature and 3+1D from NS bifurcation (Post-v2 Roadmap 1A/1B \"highest priority\")",
+          "role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-P-RESONANCE",
+      "home": 1063,
+      "layer": "D4a.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "PARTIAL",
+      "action": "RETAIN_OWNER_MIRROR",
+      "scope": "**OPEN 9 — General $p$-resonance theory** [RID: GEN-OPEN-P-RESONANCE]",
+      "repair": "DYAD primary ledger historical v6.4.13 pointer. Closed imported p=5,6,7 ledgers, primary lattice cancellation, G04 reinterpretation and p=12 boundary remain at source scopes. Active universal ν5^(p), tangent-to-identity gauge/retained-channel classification, higher harmonics and Z cancellation rules. No owner transfer, current-source repin, new universal proof or duplicate DYAD frontier.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-24"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 288,
+        "decl_text": "**OPEN 9 — General $p$-resonance theory** [RID: GEN-OPEN-P-RESONANCE]",
+        "statement_ranges": [
+          [
+            288,
+            303
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              288,
+              303
+            ],
+            "text": "**OPEN 9 — General $p$-resonance theory** [RID: GEN-OPEN-P-RESONANCE]\n\nStatus: PARTIAL — see `RTG_DYADIC_OSCILLATOR_DSN_v6.4.13` for the primary ledger  \n\nClosed sub-items (imported from Dyadic):\n- $p=5,6,7$ finite one-step ledgers: `[ALG]` ✓ `[RID: DYAD-ALG-P567-LEDGER]`\n- $p=5$ primary lattice harmonic $(0,4)$ cancellation: `[ALG]` ✓ `[RID: DYAD-ALG-GLATTICE5]`\n- Exact $G_{04}(10)=0$ reinterpretation: `[ALG]` ✓\n- Cascade boundary $p=12, q=4,(0,3)$: $-13+15\\sqrt{3}/2 \\neq 0$: `[ALG]` ✓\n\nActive sub-items:\n- Universal $\\nu_5^{(p)}$ generator: `[OPEN]`\n- Universal tangent-to-identity gauge / retained-channel classification: `[OPEN]`\n- Higher lattice harmonics $(0,2p-1)$ and beyond: `[OPEN]`\n- Cancellation rules $Z_{p,d}(D)$: `[OPEN]`\n"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L3",
+        "line": 1063,
+        "id": "GEN-OPEN-P-RESONANCE",
+        "old_text": "OPEN 9 GEN-OPEN-P-RESONANCE: mirrors DYAD (D2)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1063,
+          "D4a.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 288,
+        "id": "GEN-OPEN-P-RESONANCE",
+        "status": "PARTIAL",
+        "atlas_literal_lines": [
+          1063
+        ],
+        "scope": "DYAD primary OPEN9, L1063; no ownership transfer."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-KAPPA-PHYS",
+      "home": 1060,
+      "layer": "D4a.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_PHYSICAL_SELECTION_OPEN",
+      "scope": "**OPEN K — $\\Phi_{2\\to3}$ physical birth coefficient** [RID: GEN-OPEN-KAPPA-PHYS]",
+      "repair": "Reference κ_shear=−2√3/3 (historical TRIAD v1.3) and κ_recoil=−1/2, not selected physical coefficients. Perturbative one-dimensional birth direction does not choose complete physical event/child. OPEN1C CLOSED and failed Q_s³ capacity-match branch do not select κ; no historical safety-window premise under OPEN1T. Higher-order, network/event, representation bridge or UV routes remain conditional; no universal failure or new physical selection.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-07",
+        "A-GEN-11"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 306,
+        "decl_text": "**OPEN K — $\\Phi_{2\\to3}$ physical birth coefficient** [RID: GEN-OPEN-KAPPA-PHYS]",
+        "statement_ranges": [
+          [
+            306,
+            313
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              306,
+              313
+            ],
+            "text": "**OPEN K — $\\Phi_{2\\to3}$ physical birth coefficient** [RID: GEN-OPEN-KAPPA-PHYS]\n\nStatus: ACTIVE  \nQuestion: What is the physical $\\kappa$ selecting a unique birth?\n\nReference policies: $\\kappa_{\\rm shear} = -2\\sqrt{3}/3$ `[from: RTG_TRIADIC_BIRTH_LIFT_DSN_v1.3]`; $\\kappa_{\\rm recoil} = -1/2$.  \nCurrent state: perturbative bridge gives the one-dimensional birth direction `[THM]`; physical $\\kappa$ requires post-birth admissibility rule.  \nConnection (resolved v2.2): OPEN 1C is closed — the universal chiral pump means there is **no $Q_s^3$ safe surface**, so capacity matching does **not** select $\\kappa_{\\rm phys}$. OPEN 1T now records the adopted Triadic current-use restrictions: **no safety-window premise is imported**. The physical \\(\\kappa\\)/event criterion remains OPEN and routes to the declared higher-order, network/event, representation-bridge, or UV possibilities."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L3",
+        "line": 1060,
+        "id": "GEN-OPEN-KAPPA-PHYS",
+        "old_text": "OPEN K GEN-OPEN-KAPPA-PHYS: physical κ / event criterion (higher order, network/event, representation bridge, or UV); no wedge premise",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1060,
+          "D4a.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 306,
+        "id": "GEN-OPEN-KAPPA-PHYS",
+        "status": "ACTIVE",
+        "atlas_literal_lines": [
+          1060
+        ],
+        "scope": "Physical kappa, L1060; no wedge premise."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_GEN_ids": [
+    {
+      "id": "GEN-IMPORT-P0-DYADIC",
+      "kind": "IMPORT_OR_CANDIDATE_ID"
+    },
+    {
+      "id": "GEN-OPEN-UV-LIFT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-UVJET-ALPHAF",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-APEX-SLOT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-HINDEX",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-GENII-ARCHIVE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-RESOLVENT-SOFTMODE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-SOURCE-PAIRING",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-MSPIN2-ANISO",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-FOAM-NETWORK",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-KAPPA-RTG",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-REGGE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-ART-SATURATION",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-G3D-SEED",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-DELTA-QS-SHADOW",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-JQ-PHASEDRIFT",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-OPEN-UVJET-SCOPE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-PHASE-MOMENT-C2",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-ART-REDERIV",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PURE-CHIRAL",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHI-2TO3",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-G2-CHRONO",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-P4-PRIMITIVE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHASE-AVG",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHASE-CLOSURE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-QH-NOGO",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-FACE-LIFT",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-SOURCED-JUNCTION",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-WPHASE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-REGGE-BRIDGE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-FAIL-HYP-A",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-HYP-C",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-INCOHERENT-SEEDING",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-OLD-JQ",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-SMOOTH-CHI-PARAM",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-SINGLE-NEIGHBOR-CASCADE",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 1040,
+      "old_text": "GEN-THM-DELTA-QC THM | ΔQ_c^(4)=2cᵀBG_{3,c}(s,c,0): standalone =⅓Q_c²+¼(I_sc+ω_sc)²+5/16ω_sc²≥0; K4 shadow (d=0) =⅓Q_c²+¼(I_sc+19/24ω_sc)²+359/2304ω_sc²≥0; channels [c³]=⅓Q_c², [c,s²]=¼Q_sQ_c+½I_scω_sc+⅜ω_sc², [s,c²]=[s³]=0; RES universal chiral pump, no safe surface except c=0 (OPEN 1C CLOSED) | cert genesis_k4_route_census.py + 2-route SymPy | @§6.5",
+      "action": "ADD_DISTINCT_CLOSED_LIFECYCLE_POINTER",
+      "reason": "Preserve CLOSED THM v2.2 at declared quartic model scope and failed Q_s³ safe-surface/capacity-matching route. B7a proposes D4a.L3 lifecycle pointer to existing GEN-THM-DELTA-QC L1040; B9.9b treated theorem already. No duplicate theorem and no new active task. Physical κ remains OPEN K; source-reported census PASS and independent two-route check remain separate from original proof custody."
+    },
+    {
+      "line": 1061,
+      "old_text": "OPEN 1 GEN-OPEN-PHASE-DIST: physical ℳ_phase; plateau moments, Lie-gauge projected moments, network-gluing (bounded by ceiling), TDR-G moments (blocked: TDR-19, TDR-24D/A/B, TDR-T stats, named bridge); OPEN 1A candidate #2 full-map/observable retest",
+      "action": "RETAIN_SINGLE_PHASE_FRONTIER",
+      "reason": "PHASE-MOMENT and WPHASE result context and active task status; L1228 references, no second phase-dist frontier."
+    },
+    {
+      "line": 1050,
+      "old_text": "GEN-OPEN-PHASE-MOMENT ALG/RES | ⟨𝒫₄⟩ linear in exactly 13 moments {1,c_dc,c_dcc_sc,c_dcs_dc,c_dcs_sc,c_ds,c_dsc_sc,c_dss_ds,c_dss_sc,s_dc,s_dc²,s_ds,s_ds²}; birth gauge (I_sc=0, φ_dc=0, Q_c=κ²Q_s³, Q_d=bQ_s³): ⟨𝒫₄⟩∼−Q_s³√b[⅛⟨cosφ_ds⟩+√3/16⟨sinφ_ds⟩]+O(Q_s⁴); cascade-necessary ⟨cosφ_ds⟩+(√3/2)⟨sinφ_ds⟩<0 ⇔ ⟨cos(φ_ds−δ)⟩<0, tanδ=√3/2 (δ≈40.9°) | sc: primitive 𝒫₄, birth gauge, leading order | @§2 OPEN 1A",
+      "action": "PRESERVE_PHASE_MOMENT_SCOPE",
+      "reason": "Exact registered OPEN1A result context with a distinct ACTIVE task status. Thirteen trigonometric moment functions at fixed or conditioned amplitudes; compatible planar phase support, weighted joint moments for correlated amplitudes, no independent 13-dimensional realizability claim. Leading inequality in birth gauge is not sufficient for a finite threshold; preserve nonzero leading seeded regime, zero-lever higher-order boundary, plateau candidate leading-favorable/threshold-insufficient, archival chart-only candidate #2 and full-map/observable retest OPEN. L1061 shared frontier references OPEN1A; L1055 candidate context, not a second identity. Reserve distinct PHASE-MOMENT-C2 RID."
+    },
+    {
+      "line": 1033,
+      "old_text": "GEN-OPEN-TRIAD-PHASE-IMPORT DEF (CLOSED protocol) | withdrawn from GEN use: x*, 0°–5.5° wedge, K=1 no-safe-basin, phase steering, T-6m wedge comparison, T-6p route obstruction (CN-05); retained: T-6m quarter-turn algebra, T-6s, T-6t, T-6u, CN-03 GSPLIT at I_sc=0 | @GEN§2 (SG-12)",
+      "action": "RETAIN_CLOSED_PROTOCOL",
+      "reason": "CLOSED import protocol, not physical phase theorem. Preserve actual v1.6 reconciliation source and adopted current-scope restriction; withdrawn historical wedge/x*, K=1 no-safe-basin, steering/T-6m wedge and T-6p obstruction not rescaled. Retain T-6m producer-frame quarter-turn, T-6s coefficient interval 0≤g₂≤2, T-6t labels/signs not physical embedding, T-6u typed seeds, CN-03 exactly I_sc=0. Corrected orientation/basin/global steering remain Triadic OPEN; no blanket current Triadic closure or repin."
+    }
+  ],
+  "assertions": [
+    "Eight exact pinned input blobs",
+    "Nine exact declarations in inventory order",
+    "Disjoint nine lifecycle rows, 37 remaining",
+    "Reserved remainder 13+1+16+7",
+    "Exact Atlas anchors and missing-literal lifecycle exception",
+    "B7a closed pointer and prior theorem kept separate",
+    "Exact B8b.4 normalized status match",
+    "Global previous counts and nonapplication",
+    "Reduced model and phase-moment source guards",
+    "Gap diagnostic and repeated heading boundaries",
+    "Closed/partial statuses and physical birth guard",
+    "5 active, 1 partial, 2 closed, 1 diagnostic (not active task)",
+    "All cited D4A finding keys present"
+  ],
+  "limitations": [
+    "No scientific proof, native checker, evidence authentication, applied coverage or independent review.",
+    "Normalized lifecycle statuses preserve source scope; counts are not a current global open-task census. No owner transfer, repin, physical conclusion or G4 graph acceptance.",
+    "Original 354 findings and 725 identities unchanged; prior UVM unresolved cases and manifest discrepancy survive; GEN remaining 37 identities, G3-B OPEN_PARTIAL, G8 NOT READY."
+  ]
+}

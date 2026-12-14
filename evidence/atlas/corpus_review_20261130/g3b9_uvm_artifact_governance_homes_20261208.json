@@ -1,0 +1,1137 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.8d",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN05",
+  "claim": "00141",
+  "parent": "ce0a66e1a7f3f8108f5dee4cfafa191b27d49cc7",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "UVM": {
+      "tag": "uvm-v0.7.2",
+      "path": "dsn/RTG_OPEN_M_DSN.md",
+      "commit": "085e567be4c522f4b7e62044e2755e3af9d7a9b0",
+      "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+      "bytes": 103683,
+      "lines_LF": 609,
+      "manifest_sha256": "2bd854dfd0168906159f8add900ad70c86782bc8d06b420614308959f807880f",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+    "git_blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+  },
+  "D4B": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+    "git_blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed"
+  },
+  "B7b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+    "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_uvm_local_routing_20261207.json",
+    "git_blob": "94b4c1efff0ff5cda63a30fef989e331646b0a39"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_uvm_core_homes_20261208.json",
+      "git_blob": "6952a260f2078f948ab9518e146880017a94133f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_uvm_remaining_result_homes_20261208.json",
+      "git_blob": "136d8fcab449c3447d4de9d88453a0e47ab3f757"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_uvm_lifecycle_homes_20261208.json",
+      "git_blob": "faeb724b8d42804a99dc661a9ed12f81c35ef768"
+    }
+  ],
+  "source_custody": {
+    "audit": {
+      "path": "records/uvm/UVM_S0_CUSTODY_AUDIT.md",
+      "git_blob": "6dce41a55e20cb2dbb7c068b2316369b9f29d8a4"
+    },
+    "manifest": {
+      "path": "upload/uvm-originals/SHA256SUMS.txt",
+      "git_blob": "5e117d4717a681d99297063db00e93ca3591c445"
+    },
+    "release": {
+      "path": "records/uvm/UVM_v0_7_2_RELEASE_RECORD.md",
+      "git_blob": "7236bfc7669ee5a8d3a252100af7f73e99305c5e"
+    },
+    "directory_ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "manifest_entries": 30,
+    "directory_entries": 31,
+    "unlisted": [
+      "SHA256SUMS.txt"
+    ],
+    "prior_reported_check": "31/31 OK",
+    "discrepancy": "OPEN custody-count reconciliation: frozen manifest has 30 unique entries; directory has 31 files including manifest, while S0 §2.1 reports sha256sum -c 31/31 OK and §8 says 31 files. Prior report not silently corrected; exact historical run/manifest identity and count require owner/G5 reconciliation. No fresh SHA-256 run or mismatch of individual file contents established.",
+    "verification": "Directory and manifest locator comparison only; prior S0 receipts not rerun."
+  },
+  "scope": {
+    "selected_prior_identities": 15,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 243,
+    "cumulative_B9_dispositions": 258,
+    "remaining_prior_identity_rows": 467,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_cert_references": 1,
+    "proposed_provenance_references": 14,
+    "proposed_exclusions": 0,
+    "UVM_prior_rows_with_B9_dispositions": 57,
+    "UVM_remaining_artifact_rows": 0,
+    "UVM_remaining_governance_rows": 0,
+    "primary_file_locator_rows": 13,
+    "missing_original_rows": 2,
+    "partial_phase_provenance_rows": 1,
+    "prior_B7b_literal_gap_rows": 2
+  },
+  "records": [
+    {
+      "owner": "UVM",
+      "id": "UVM-ART-EQUIV-CLASS",
+      "home": 1155,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ALG",
+      "route": "SOURCE_REPORTED_MISSING_ORIGINAL",
+      "action": "QUALIFY_EXISTING_CERT_REFERENCE_SOURCE_REPORTED_MISSING",
+      "scope": "- [RID: UVM-ART-EQUIV-CLASS] :: uvjet_equivariant_classification.py :: `[ALG]` [scope: original R1–R3, R5–R6 session certification; EV-SRC-REPORTED]. All PASS as reported in v0.7.1 §8; PI-attested audit, 23 Nov 2026. Original script and output missing; no independent replay.",
+      "repair": "R1–R3/R5–R6 PI-attested session certification; original script/output absent, no independent replay. Qualify existing cert reference; retire only obsolete pending-PI-audit clause U8.",
+      "findings": [
+        "A-UVM-04",
+        "A-UVM-13",
+        "A-UVM-20"
+      ],
+      "evidence": "Source registry, prior custody report and frozen directory/manifest inspected; no fresh execution, SHA-256 recomputation, new custody or independent review.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 496,
+        "decl_text": "- [RID: UVM-ART-EQUIV-CLASS] :: uvjet_equivariant_classification.py :: `[ALG]` [scope: original R1–R3, R5–R6 session certification; EV-SRC-REPORTED]. All PASS as reported in v0.7.1 §8; PI-attested audit, 23 Nov 2026. Original script and output missing; no independent replay.",
+        "statement_ranges": [
+          [
+            496,
+            496
+          ]
+        ],
+        "file_locators": [
+          {
+            "name": "uvjet_equivariant_classification.py",
+            "path": null,
+            "git_blob": null,
+            "bytes": null,
+            "manifest_sha256": null,
+            "locator_state": "NOT_LOCATED_IN_UVM_ORIGINALS; SOURCE_REPORTED_MISSING"
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1155,
+        "id": "UVM-ART-EQUIV-CLASS",
+        "old_text": "UVM-R1 ALG | ℤ₆ equivariance + quaternionic conjugation (j-weight −1): Π∥→Π⊥ zeroth-order couplings occur only at weights a−b≡−1 mod 6 (degrees 1,3,5); unique minimal coupling jΛz̄ (conjugation type); degree-3 z z̄² realized by q jΛ q̄ q | cert UVM-ART-EQUIV-CLASS | @UVM",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1155,
+          "D4b.L2",
+          "EVIDENCE_CONTEXT_CANDIDATE"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1251,
+          "text": "OPENM.U8 D-STALE: the UVM §6 header says R1–R6 are \"pending PI audit before any export to Genesis\"; later versions record PI audit of CAND-M-BCH and R11 but no audit status for R1/R2/R5/R6, so the header status and the record statuses disagree."
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ART-CONSTRAINT-SCOPE",
+      "home": 1146,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "HISTORICAL_CONSTRAINT_PROVENANCE",
+      "action": "ATTACH_EXACT_KEY_PROVENANCE_ONLY",
+      "scope": "- [RID: UVM-ART-CONSTRAINT-SCOPE] :: upload/uvm-originals/open_m_constraint_scope.py :: `[ENG]` [scope: historical constraint-scope audit and RESULT provenance; EV-SRC-REPORTED; not a current uniqueness certificate]. Recovered script; conditional lowering/9C limits in GEN GCL-02–04. No new execution or physical selection.",
+      "repair": "Historical constraint scope/RESULT provenance; B7b contexts L1143/1144/1146, not current uniqueness or use edge. Conditional lowering, added 9C, source and physical selection open.",
+      "findings": [
+        "A-UVM-10",
+        "A-UVM-12",
+        "A-UVM-14",
+        "A-UVM-20"
+      ],
+      "evidence": "Source registry, prior custody report and frozen directory/manifest inspected; no fresh execution, SHA-256 recomputation, new custody or independent review.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 497,
+        "decl_text": "- [RID: UVM-ART-CONSTRAINT-SCOPE] :: upload/uvm-originals/open_m_constraint_scope.py :: `[ENG]` [scope: historical constraint-scope audit and RESULT provenance; EV-SRC-REPORTED; not a current uniqueness certificate]. Recovered script; conditional lowering/9C limits in GEN GCL-02–04. No new execution or physical selection.",
+        "statement_ranges": [
+          [
+            497,
+            497
+          ]
+        ],
+        "file_locators": [
+          {
+            "name": "open_m_constraint_scope.py",
+            "path": "upload/uvm-originals/open_m_constraint_scope.py",
+            "git_blob": "da484527ce08ca199712db3705bf7901f2ba4641",
+            "bytes": 4836,
+            "manifest_sha256": "c8f4e0ecf9f438265832742767afe5cdb821046de241a431c51975e3dceaf752",
+            "locator_state": "FROZEN_DIRECTORY_LOCATED_MANIFEST_LISTED"
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1146,
+        "id": "UVM-ART-CONSTRAINT-SCOPE",
+        "old_text": "UVM-RESULT-M3B ALG | sc: conditional 9C | ‖M‖_B→2g only for large positive g; at Im w=0, ‖M‖_B/g=1,2,3 for D/g=−½,0,+½; soft branch D=−m Re w, g_soft=2m|Re w| ⇒ |D|/g=½ ⇒ the 0.024 target is not certified at g=1 | <GEN-DEF-NORM-BNATIVE | @UVM",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "owner": "UVM",
+        "artifact_id": "UVM-ART-CONSTRAINT-SCOPE",
+        "prior_source_line": 497,
+        "prior_plan": "— | Typed evidence link; preserve custody and scope",
+        "source_registration": [
+          {
+            "line": 497,
+            "text": "- [RID: UVM-ART-CONSTRAINT-SCOPE] :: upload/uvm-originals/open_m_constraint_scope.py :: `[ENG]` [scope: historical constraint-scope audit and RESULT provenance; EV-SRC-REPORTED; not a current uniqueness certificate]. Recovered script; conditional lowering/9C limits in GEN GCL-02–04. No new execution or physical selection."
+          }
+        ],
+        "source_other_id_occurrences": [],
+        "source_printed_filenames": [],
+        "tree_locator_state": "NO_EXTRACTED_FILENAME",
+        "atlas_filename_mentions": [],
+        "proposed_atlas_loci": [
+          {
+            "line": 1143,
+            "excerpt": "GEN-OPEN-SOURCE-PAIRING ALG/OPEN | the covector type of S_f is closed; S_f=Bc_f is a declared lowering, not forced by tensor type; if S_f=Bc_f the residue c_fᵀBΠ₊Bc_f=|Π₊Bc_f|²≥0 and generically ≠0 | physical lowering OPEN (9B PARTIAL, GCL-03); RET v2.4 saddle-node FAIL (the one-B form is a diagnostic) | ≡ UVM-SOURCE-TYPE ALG (under S_f=Bc_f the soft residue is PSD) | @GEN§2,§6.9"
+          },
+          {
+            "line": 1144,
+            "excerpt": "GEN-OPEN-MSPIN2-ANISO ALG CERT×2 ·c | if the extra raw-array premise KᵀB=BK holds: it holds ⇔ (M_spin2)₁₁−(M_spin2)₂₂=−2m Im w; gI fails when Im w≠0; full family M_spin2(g,D)=gI−m Im(w)σ₃+Dσ₁; K=gI+(D−m Re w)P ∈ span{I,P} (B-commutant), eigenvectors (1,1),(1,−1), soft mode at g=|D−m Re w|; INTERP: cancels the σ₃ (Im w) part of ΔM_f | ¬ premise implied by 9B; ¬ physical block admissible; one-B quadratic ≠ two-B residu"
+          },
+          {
+            "line": 1146,
+            "excerpt": "UVM-RESULT-M3B ALG | sc: conditional 9C | ‖M‖_B→2g only for large positive g; at Im w=0, ‖M‖_B/g=1,2,3 for D/g=−½,0,+½; soft branch D=−m Re w, g_soft=2m|Re w| ⇒ |D|/g=½ ⇒ the 0.024 target is not certified at g=1 | <GEN-DEF-NORM-BNATIVE | @UVM"
+          }
+        ],
+        "evidence_route": "PROVENANCE_SUPPORT",
+        "scope_note": "Historical constraint scope/RESULT provenance; recovered source-reported, not current uniqueness certificate; additional 9C/lowering conditions remain.",
+        "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+      },
+      "reference_only_loci": [
+        {
+          "line": 1143,
+          "excerpt": "GEN-OPEN-SOURCE-PAIRING ALG/OPEN | the covector type of S_f is closed; S_f=Bc_f is a declared lowering, not forced by tensor type; if S_f=Bc_f the residue c_fᵀBΠ₊Bc_f=|Π₊Bc_f|²≥0 and generically ≠0 | physical lowering OPEN (9B PARTIAL, GCL-03); RET v2.4 saddle-node FAIL (the one-B form is a diagnostic) | ≡ UVM-SOURCE-TYPE ALG (under S_f=Bc_f the soft residue is PSD) | @GEN§2,§6.9"
+        },
+        {
+          "line": 1144,
+          "excerpt": "GEN-OPEN-MSPIN2-ANISO ALG CERT×2 ·c | if the extra raw-array premise KᵀB=BK holds: it holds ⇔ (M_spin2)₁₁−(M_spin2)₂₂=−2m Im w; gI fails when Im w≠0; full family M_spin2(g,D)=gI−m Im(w)σ₃+Dσ₁; K=gI+(D−m Re w)P ∈ span{I,P} (B-commutant), eigenvectors (1,1),(1,−1), soft mode at g=|D−m Re w|; INTERP: cancels the σ₃ (Im w) part of ΔM_f | ¬ premise implied by 9B; ¬ physical block admissible; one-B quadratic ≠ two-B residu"
+        }
+      ],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ART-PHASE-CLOSE",
+      "home": 1173,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "HISTORICAL_CHART_PROVENANCE_PARTIAL_CUSTODY",
+      "action": "ATTACH_EXACT_KEY_PROVENANCE_ONLY",
+      "scope": "- [RID: UVM-ART-PHASE-CLOSE] :: upload/uvm-originals/open1_liegauge_candidate.py and ledger :: `[ENG]` [scope: historical OPEN-1 candidate #2 / archival-chart comparison; EV-SRC-REPORTED]. Numerical provenance only (R9); prior output not delivered. No full-map gauge-invariance or phase-exhaustion certificate.",
+      "repair": "Historical OPEN-1 candidate #2 and R9 numerical provenance; script located, ledger and prior output UNVERIFIED. No full-map invariance, phase exhaustion or C3 substitution.",
+      "findings": [
+        "A-UVM-15",
+        "A-UVM-16",
+        "A-UVM-20"
+      ],
+      "evidence": "Source registry, prior custody report and frozen directory/manifest inspected; no fresh execution, SHA-256 recomputation, new custody or independent review.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 498,
+        "decl_text": "- [RID: UVM-ART-PHASE-CLOSE] :: upload/uvm-originals/open1_liegauge_candidate.py and ledger :: `[ENG]` [scope: historical OPEN-1 candidate #2 / archival-chart comparison; EV-SRC-REPORTED]. Numerical provenance only (R9); prior output not delivered. No full-map gauge-invariance or phase-exhaustion certificate.",
+        "statement_ranges": [
+          [
+            498,
+            498
+          ]
+        ],
+        "file_locators": [
+          {
+            "name": "open1_liegauge_candidate.py",
+            "path": "upload/uvm-originals/open1_liegauge_candidate.py",
+            "git_blob": "905ad8a91e5dff6863a77b9263e7437ec2131b16",
+            "bytes": 2874,
+            "manifest_sha256": "5eed65587a26a01063be96cde496e93966b2594fac76932b048ba63ae4bb8bec",
+            "locator_state": "FROZEN_DIRECTORY_LOCATED_MANIFEST_LISTED"
+          }
+        ],
+        "extra_custody_gap": "Ledger identity and original output UNVERIFIED."
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1173,
+        "id": "UVM-ART-PHASE-CLOSE",
+        "old_text": "UVM-R9 COR | source-coupling gauge-class invariance withdrawn: archival h₃=0 belongs to the return-log chart; the adopted one-step conjugacy has h₃≠0 (DYAD v6.4.10, GEN GCL-07); the historical envelope 1.006×10⁻² is valid only in the archival chart (UVM-ALG-H3AUDIT) | >UVM-OPEN-H3AUDIT | ~ DYAD SMOOTH-EMBEDDING chart (OPENM.U1) | @UVM",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "owner": "UVM",
+        "artifact_id": "UVM-ART-PHASE-CLOSE",
+        "prior_source_line": 498,
+        "prior_plan": "— | Typed evidence link; preserve custody and scope",
+        "source_registration": [
+          {
+            "line": 498,
+            "text": "- [RID: UVM-ART-PHASE-CLOSE] :: upload/uvm-originals/open1_liegauge_candidate.py and ledger :: `[ENG]` [scope: historical OPEN-1 candidate #2 / archival-chart comparison; EV-SRC-REPORTED]. Numerical provenance only (R9); prior output not delivered. No full-map gauge-invariance or phase-exhaustion certificate."
+          }
+        ],
+        "source_other_id_occurrences": [],
+        "source_printed_filenames": [],
+        "tree_locator_state": "NO_EXTRACTED_FILENAME",
+        "atlas_filename_mentions": [],
+        "proposed_atlas_loci": [
+          {
+            "line": 1173,
+            "excerpt": "UVM-R9 COR | source-coupling gauge-class invariance withdrawn: archival h₃=0 belongs to the return-log chart; the adopted one-step conjugacy has h₃≠0 (DYAD v6.4.10, GEN GCL-07); the historical envelope 1.006×10⁻² is valid only in the archival chart (UVM-ALG-H3AUDIT) | >UVM-OPEN-H3AUDIT | ~ DYAD SMOOTH-EMBEDDING chart (OPENM.U1) | @UVM"
+          }
+        ],
+        "evidence_route": "HISTORICAL_ONLY",
+        "scope_note": "Archival-chart comparison and R9 numerical provenance; prior output not delivered, no full-map phase exhaustion.",
+        "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ENG-DOCLINT",
+      "home": 1206,
+      "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "DOCUMENT_VALIDATION_ONLY",
+      "action": "ATTACH_EXACT_KEY_PROVENANCE_ONLY",
+      "scope": "- [RID: UVM-ENG-DOCLINT] :: upload/uvm-originals/open_m_doc_consistency_check.py :: `[ENG]` [scope: historical document-consistency checker; EV-SRC-REPORTED]. Reported check: every result/lemma/candidate referenced in addenda, §5 or changelog has a §6 body (v0.7.1 §8). Recovered script, not rerun here; not a scientific proof.",
+      "repair": "Reported historical §6 body/pointer completeness, not scientific proof or fresh lint.",
+      "findings": [
+        "A-UVM-04",
+        "A-UVM-18",
+        "A-UVM-20"
+      ],
+      "evidence": "Source registry, prior custody report and frozen directory/manifest inspected; no fresh execution, SHA-256 recomputation, new custody or independent review.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 502,
+        "decl_text": "- [RID: UVM-ENG-DOCLINT] :: upload/uvm-originals/open_m_doc_consistency_check.py :: `[ENG]` [scope: historical document-consistency checker; EV-SRC-REPORTED]. Reported check: every result/lemma/candidate referenced in addenda, §5 or changelog has a §6 body (v0.7.1 §8). Recovered script, not rerun here; not a scientific proof.",
+        "statement_ranges": [
+          [
+            502,
+            502
+          ]
+        ],
+        "file_locators": [
+          {
+            "name": "open_m_doc_consistency_check.py",
+            "path": "upload/uvm-originals/open_m_doc_consistency_check.py",
+            "git_blob": "eba0113b047230ef45b13a69b1581843e9341393",
+            "bytes": 922,
+            "manifest_sha256": "a138d19aa2f9b4bad94319f237d50dd72713f02e11410f9d3574744fc049852e",
+            "locator_state": "FROZEN_DIRECTORY_LOCATED_MANIFEST_LISTED"
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+        "line": 1206,
+        "id": "UVM-ENG-DOCLINT",
+        "old_text": "*ATLAS:checked-D4b | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: R11 algebra (sinθ sin²(θ/2) has maximum 3√3/8 at θ=2π/3; (2/√3)(3√3/8)=¾; ¾ρr⁴≥0.024 ⇔ ρr⁴≥0.032=4/125; r⁴=Q_s²=0.01 ⇒ ρ≥3.2); R5 range endpoints 2λ/√3 and 2λ; RESULT-M-3B norm ratios 1,2,3; |D|/g=½ on the soft branch; BCH ratio sin²(θ/2)/sinθ=½tan(θ/2); 9C λ± reduces to {2g,2g/3} at D=Im w=0; 0.024=2×0.012 via ‖M‖_B→2g; Δφ_ds=Δθ_d−Δθ_s; I²+(√3ω/2)²=7/1024·Q_s⁴=Q(V_s)Q_s; R_apex=√(7/1024÷4/3)=√21/64 | numerical: R15 0.75×0.01=0.0075 consistent with the quoted σ range; δ=arctan(√3/2)≈40.89°; birth phase φ_ds^(1)=π+δ≈220.9°; L=−0.6605+(√3/2)(−0.7437)≈−1.3046; F_face^(0) value | source: |I_ds^(1)|, ω_ds^(1) consistent with Q(V_s)",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": "Proposed separate keyed owner-provenance register adjacent to existing evidence context, not part of or evidence for Atlas's historical build checks."
+      },
+      "prior_candidates": [],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ENG-INGROW",
+      "home": 1206,
+      "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "REPORTING_ONLY_MISSING_ORIGINALS",
+      "action": "ATTACH_EXACT_KEY_PROVENANCE_ONLY",
+      "scope": "- [RID: UVM-ENG-INGROW] :: esm_harmonic_report.py and EDIT_A_wiring_instructions.txt :: `[ENG]` [scope: in-growth reporting-only harmonic panel (Edit A), objective unchanged; EV-SRC-REPORTED]. The predecessor reports reproduction of the panel from triads to 4 dp (v0.6). Both originals and output missing; not independently rerun.",
+      "repair": "Edit A reporting only, objective unchanged; predecessor-reported reproduction to four decimals; both originals/output missing, no independent rerun.",
+      "findings": [
+        "A-UVM-07",
+        "A-UVM-08",
+        "A-UVM-20"
+      ],
+      "evidence": "Source registry, prior custody report and frozen directory/manifest inspected; no fresh execution, SHA-256 recomputation, new custody or independent review.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 507,
+        "decl_text": "- [RID: UVM-ENG-INGROW] :: esm_harmonic_report.py and EDIT_A_wiring_instructions.txt :: `[ENG]` [scope: in-growth reporting-only harmonic panel (Edit A), objective unchanged; EV-SRC-REPORTED]. The predecessor reports reproduction of the panel from triads to 4 dp (v0.6). Both originals and output missing; not independently rerun.",
+        "statement_ranges": [
+          [
+            507,
+            507
+          ]
+        ],
+        "file_locators": [
+          {
+            "name": "esm_harmonic_report.py",
+            "path": null,
+            "git_blob": null,
+            "bytes": null,
+            "manifest_sha256": null,
+            "locator_state": "NOT_LOCATED_IN_UVM_ORIGINALS; SOURCE_REPORTED_MISSING"
+          },
+          {
+            "name": "EDIT_A_wiring_instructions.txt",
+            "path": null,
+            "git_blob": null,
+            "bytes": null,
+            "manifest_sha256": null,
+            "locator_state": "NOT_LOCATED_IN_UVM_ORIGINALS; SOURCE_REPORTED_MISSING"
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+        "line": 1206,
+        "id": "UVM-ENG-INGROW",
+        "old_text": "*ATLAS:checked-D4b | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: R11 algebra (sinθ sin²(θ/2) has maximum 3√3/8 at θ=2π/3; (2/√3)(3√3/8)=¾; ¾ρr⁴≥0.024 ⇔ ρr⁴≥0.032=4/125; r⁴=Q_s²=0.01 ⇒ ρ≥3.2); R5 range endpoints 2λ/√3 and 2λ; RESULT-M-3B norm ratios 1,2,3; |D|/g=½ on the soft branch; BCH ratio sin²(θ/2)/sinθ=½tan(θ/2); 9C λ± reduces to {2g,2g/3} at D=Im w=0; 0.024=2×0.012 via ‖M‖_B→2g; Δφ_ds=Δθ_d−Δθ_s; I²+(√3ω/2)²=7/1024·Q_s⁴=Q(V_s)Q_s; R_apex=√(7/1024÷4/3)=√21/64 | numerical: R15 0.75×0.01=0.0075 consistent with the quoted σ range; δ=arctan(√3/2)≈40.89°; birth phase φ_ds^(1)=π+δ≈220.9°; L=−0.6605+(√3/2)(−0.7437)≈−1.3046; F_face^(0) value | source: |I_ds^(1)|, ω_ds^(1) consistent with Q(V_s)",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": "Proposed separate keyed owner-provenance register adjacent to existing evidence context, not part of or evidence for Atlas's historical build checks."
+      },
+      "prior_candidates": [],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ENG-V07-DRAFT2-VALIDATION",
+      "home": 1206,
+      "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "DOCUMENT_VALIDATION_ONLY",
+      "action": "ATTACH_EXACT_KEY_PROVENANCE_ONLY",
+      "scope": "- [RID: UVM-ENG-V07-DRAFT2-VALIDATION] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_DRAFT2_VALIDATION.txt` :: Draft-2 active-text stale-claim/type-guard checks, section/pointer checks, owner-wording checks, and R12–R15 byte-identity checks :: `[ENG]` `[scope: document validation only; no scientific certificate rerun]`. Recovered governance artifact; not rerun.",
+      "repair": "Draft-2 active-text/guard/pointer/owner wording and R12–R15 byte-identity validation only.",
+      "findings": [
+        "A-UVM-18",
+        "A-UVM-20"
+      ],
+      "evidence": "Source registry, prior custody report and frozen directory/manifest inspected; no fresh execution, SHA-256 recomputation, new custody or independent review.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 516,
+        "decl_text": "- [RID: UVM-ENG-V07-DRAFT2-VALIDATION] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_DRAFT2_VALIDATION.txt` :: Draft-2 active-text stale-claim/type-guard checks, section/pointer checks, owner-wording checks, and R12–R15 byte-identity checks :: `[ENG]` `[scope: document validation only; no scientific certificate rerun]`. Recovered governance artifact; not rerun.",
+        "statement_ranges": [
+          [
+            516,
+            516
+          ]
+        ],
+        "file_locators": [
+          {
+            "name": "RTG_OPEN_M_v0_7_DRAFT2_VALIDATION.txt",
+            "path": "upload/uvm-originals/RTG_OPEN_M_v0_7_DRAFT2_VALIDATION.txt",
+            "git_blob": "8e9c44266a8e0fa5fde020b858e67962e8648895",
+            "bytes": 1431,
+            "manifest_sha256": "fefd90079eefcd53e1a225887f31e1c6c28e79af10f1f8c1547154295b97d9a0",
+            "locator_state": "FROZEN_DIRECTORY_LOCATED_MANIFEST_LISTED"
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+        "line": 1206,
+        "id": "UVM-ENG-V07-DRAFT2-VALIDATION",
+        "old_text": "*ATLAS:checked-D4b | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: R11 algebra (sinθ sin²(θ/2) has maximum 3√3/8 at θ=2π/3; (2/√3)(3√3/8)=¾; ¾ρr⁴≥0.024 ⇔ ρr⁴≥0.032=4/125; r⁴=Q_s²=0.01 ⇒ ρ≥3.2); R5 range endpoints 2λ/√3 and 2λ; RESULT-M-3B norm ratios 1,2,3; |D|/g=½ on the soft branch; BCH ratio sin²(θ/2)/sinθ=½tan(θ/2); 9C λ± reduces to {2g,2g/3} at D=Im w=0; 0.024=2×0.012 via ‖M‖_B→2g; Δφ_ds=Δθ_d−Δθ_s; I²+(√3ω/2)²=7/1024·Q_s⁴=Q(V_s)Q_s; R_apex=√(7/1024÷4/3)=√21/64 | numerical: R15 0.75×0.01=0.0075 consistent with the quoted σ range; δ=arctan(√3/2)≈40.89°; birth phase φ_ds^(1)=π+δ≈220.9°; L=−0.6605+(√3/2)(−0.7437)≈−1.3046; F_face^(0) value | source: |I_ds^(1)|, ω_ds^(1) consistent with Q(V_s)",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": "Proposed separate keyed owner-provenance register adjacent to existing evidence context, not part of or evidence for Atlas's historical build checks."
+      },
+      "prior_candidates": [],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ENG-V07-DRAFT3-VALIDATION",
+      "home": 1206,
+      "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "DOCUMENT_VALIDATION_ONLY",
+      "action": "ATTACH_EXACT_KEY_PROVENANCE_ONLY",
+      "scope": "- [RID: UVM-ENG-V07-DRAFT3-VALIDATION] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_DRAFT3_VALIDATION.txt` :: Draft-3 second-review, stale-claim/type-guard checks, section/pointer checks, R12–R15 byte identity and interpretation-correction adjacency :: `[ENG]` `[scope: document validation only; no scientific certificate rerun]`. Recovered governance artifact; not rerun.",
+      "repair": "Draft-3 second-review, correction-adjacency and byte-identity validation; actual Draft-3 bytes remain a delivery gap.",
+      "findings": [
+        "A-UVM-18",
+        "A-UVM-20"
+      ],
+      "evidence": "Source registry, prior custody report and frozen directory/manifest inspected; no fresh execution, SHA-256 recomputation, new custody or independent review.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 517,
+        "decl_text": "- [RID: UVM-ENG-V07-DRAFT3-VALIDATION] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_DRAFT3_VALIDATION.txt` :: Draft-3 second-review, stale-claim/type-guard checks, section/pointer checks, R12–R15 byte identity and interpretation-correction adjacency :: `[ENG]` `[scope: document validation only; no scientific certificate rerun]`. Recovered governance artifact; not rerun.",
+        "statement_ranges": [
+          [
+            517,
+            517
+          ]
+        ],
+        "file_locators": [
+          {
+            "name": "RTG_OPEN_M_v0_7_DRAFT3_VALIDATION.txt",
+            "path": "upload/uvm-originals/RTG_OPEN_M_v0_7_DRAFT3_VALIDATION.txt",
+            "git_blob": "d897444b43e2088d3de0c9fb8d35503156ea184b",
+            "bytes": 2016,
+            "manifest_sha256": "d739809ed184f8261cc759b17f76ebb391c38c4efee457c6d8fe63d7ba4ccd95",
+            "locator_state": "FROZEN_DIRECTORY_LOCATED_MANIFEST_LISTED"
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+        "line": 1206,
+        "id": "UVM-ENG-V07-DRAFT3-VALIDATION",
+        "old_text": "*ATLAS:checked-D4b | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: R11 algebra (sinθ sin²(θ/2) has maximum 3√3/8 at θ=2π/3; (2/√3)(3√3/8)=¾; ¾ρr⁴≥0.024 ⇔ ρr⁴≥0.032=4/125; r⁴=Q_s²=0.01 ⇒ ρ≥3.2); R5 range endpoints 2λ/√3 and 2λ; RESULT-M-3B norm ratios 1,2,3; |D|/g=½ on the soft branch; BCH ratio sin²(θ/2)/sinθ=½tan(θ/2); 9C λ± reduces to {2g,2g/3} at D=Im w=0; 0.024=2×0.012 via ‖M‖_B→2g; Δφ_ds=Δθ_d−Δθ_s; I²+(√3ω/2)²=7/1024·Q_s⁴=Q(V_s)Q_s; R_apex=√(7/1024÷4/3)=√21/64 | numerical: R15 0.75×0.01=0.0075 consistent with the quoted σ range; δ=arctan(√3/2)≈40.89°; birth phase φ_ds^(1)=π+δ≈220.9°; L=−0.6605+(√3/2)(−0.7437)≈−1.3046; F_face^(0) value | source: |I_ds^(1)|, ω_ds^(1) consistent with Q(V_s)",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": "Proposed separate keyed owner-provenance register adjacent to existing evidence context, not part of or evidence for Atlas's historical build checks."
+      },
+      "prior_candidates": [],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ENG-V07-CHANGE-RECORD",
+      "home": 1206,
+      "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "GOVERNANCE_CHANGE_HISTORY",
+      "action": "ATTACH_EXACT_KEY_PROVENANCE_ONLY",
+      "scope": "- [RID: UVM-ENG-V07-CHANGE-RECORD] :: `upload/uvm-originals/RTG_OPEN_M_DSN_v0_7_DRAFT3_1_CHANGE_RECORD.md` :: complete v0.7 reconciliation issue/disposition record through final residue closure :: `[ENG]` `[scope: governance/provenance]`. Recovered governance artifact; not rerun.",
+      "repair": "Issue/disposition history through residue closure, not scientific closure or Atlas receiving; Draft 3.1 bytes remain a delivery gap.",
+      "findings": [
+        "A-UVM-18",
+        "A-UVM-20"
+      ],
+      "evidence": "Source registry, prior custody report and frozen directory/manifest inspected; no fresh execution, SHA-256 recomputation, new custody or independent review.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 518,
+        "decl_text": "- [RID: UVM-ENG-V07-CHANGE-RECORD] :: `upload/uvm-originals/RTG_OPEN_M_DSN_v0_7_DRAFT3_1_CHANGE_RECORD.md` :: complete v0.7 reconciliation issue/disposition record through final residue closure :: `[ENG]` `[scope: governance/provenance]`. Recovered governance artifact; not rerun.",
+        "statement_ranges": [
+          [
+            518,
+            518
+          ]
+        ],
+        "file_locators": [
+          {
+            "name": "RTG_OPEN_M_DSN_v0_7_DRAFT3_1_CHANGE_RECORD.md",
+            "path": "upload/uvm-originals/RTG_OPEN_M_DSN_v0_7_DRAFT3_1_CHANGE_RECORD.md",
+            "git_blob": "37eb5d482bc6e1a2f82028f14086d53623d77a50",
+            "bytes": 18631,
+            "manifest_sha256": "3693caddc2758d74205dc379f25a5ee6a8cd64e570eb9f8a41049dc60324a775",
+            "locator_state": "FROZEN_DIRECTORY_LOCATED_MANIFEST_LISTED"
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+        "line": 1206,
+        "id": "UVM-ENG-V07-CHANGE-RECORD",
+        "old_text": "*ATLAS:checked-D4b | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: R11 algebra (sinθ sin²(θ/2) has maximum 3√3/8 at θ=2π/3; (2/√3)(3√3/8)=¾; ¾ρr⁴≥0.024 ⇔ ρr⁴≥0.032=4/125; r⁴=Q_s²=0.01 ⇒ ρ≥3.2); R5 range endpoints 2λ/√3 and 2λ; RESULT-M-3B norm ratios 1,2,3; |D|/g=½ on the soft branch; BCH ratio sin²(θ/2)/sinθ=½tan(θ/2); 9C λ± reduces to {2g,2g/3} at D=Im w=0; 0.024=2×0.012 via ‖M‖_B→2g; Δφ_ds=Δθ_d−Δθ_s; I²+(√3ω/2)²=7/1024·Q_s⁴=Q(V_s)Q_s; R_apex=√(7/1024÷4/3)=√21/64 | numerical: R15 0.75×0.01=0.0075 consistent with the quoted σ range; δ=arctan(√3/2)≈40.89°; birth phase φ_ds^(1)=π+δ≈220.9°; L=−0.6605+(√3/2)(−0.7437)≈−1.3046; F_face^(0) value | source: |I_ds^(1)|, ω_ds^(1) consistent with Q(V_s)",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": "Proposed separate keyed owner-provenance register adjacent to existing evidence context, not part of or evidence for Atlas's historical build checks."
+      },
+      "prior_candidates": [],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ENG-V07-DRAFT31-VALIDATION",
+      "home": 1206,
+      "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "DOCUMENT_VALIDATION_ONLY",
+      "action": "ATTACH_EXACT_KEY_PROVENANCE_ONLY",
+      "scope": "- [RID: UVM-ENG-V07-DRAFT31-VALIDATION] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_DRAFT3_1_VALIDATION.txt` :: final candidate integrity, residue and R12–R15 byte-identity validation :: `[ENG]` `[scope: document validation only; no scientific certificate rerun]`. Recovered governance artifact; not rerun.",
+      "repair": "Candidate integrity/residue and R12–R15 byte identity; missing candidate bytes per S0, no recreated candidate or scientific rerun.",
+      "findings": [
+        "A-UVM-18",
+        "A-UVM-20"
+      ],
+      "evidence": "Source registry, prior custody report and frozen directory/manifest inspected; no fresh execution, SHA-256 recomputation, new custody or independent review.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 519,
+        "decl_text": "- [RID: UVM-ENG-V07-DRAFT31-VALIDATION] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_DRAFT3_1_VALIDATION.txt` :: final candidate integrity, residue and R12–R15 byte-identity validation :: `[ENG]` `[scope: document validation only; no scientific certificate rerun]`. Recovered governance artifact; not rerun.",
+        "statement_ranges": [
+          [
+            519,
+            519
+          ]
+        ],
+        "file_locators": [
+          {
+            "name": "RTG_OPEN_M_v0_7_DRAFT3_1_VALIDATION.txt",
+            "path": "upload/uvm-originals/RTG_OPEN_M_v0_7_DRAFT3_1_VALIDATION.txt",
+            "git_blob": "b43ebaa9bd26480947413e0400771046f8734416",
+            "bytes": 1273,
+            "manifest_sha256": "0a2509cf11df04395e065b2e0b7ef71a84ab7990022493a712499118dd63854f",
+            "locator_state": "FROZEN_DIRECTORY_LOCATED_MANIFEST_LISTED"
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+        "line": 1206,
+        "id": "UVM-ENG-V07-DRAFT31-VALIDATION",
+        "old_text": "*ATLAS:checked-D4b | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: R11 algebra (sinθ sin²(θ/2) has maximum 3√3/8 at θ=2π/3; (2/√3)(3√3/8)=¾; ¾ρr⁴≥0.024 ⇔ ρr⁴≥0.032=4/125; r⁴=Q_s²=0.01 ⇒ ρ≥3.2); R5 range endpoints 2λ/√3 and 2λ; RESULT-M-3B norm ratios 1,2,3; |D|/g=½ on the soft branch; BCH ratio sin²(θ/2)/sinθ=½tan(θ/2); 9C λ± reduces to {2g,2g/3} at D=Im w=0; 0.024=2×0.012 via ‖M‖_B→2g; Δφ_ds=Δθ_d−Δθ_s; I²+(√3ω/2)²=7/1024·Q_s⁴=Q(V_s)Q_s; R_apex=√(7/1024÷4/3)=√21/64 | numerical: R15 0.75×0.01=0.0075 consistent with the quoted σ range; δ=arctan(√3/2)≈40.89°; birth phase φ_ds^(1)=π+δ≈220.9°; L=−0.6605+(√3/2)(−0.7437)≈−1.3046; F_face^(0) value | source: |I_ds^(1)|, ω_ds^(1) consistent with Q(V_s)",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": "Proposed separate keyed owner-provenance register adjacent to existing evidence context, not part of or evidence for Atlas's historical build checks."
+      },
+      "prior_candidates": [],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ENG-V07-ADOPTION",
+      "home": 1206,
+      "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "HISTORICAL_ADOPTION_PROVENANCE",
+      "action": "ATTACH_EXACT_KEY_PROVENANCE_ONLY",
+      "scope": "- [RID: UVM-ENG-V07-ADOPTION] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_OWNER_ADOPTION.json` :: owner-adoption decision, accepted-candidate hash and released-file hash :: `[ENG]` `[scope: governance/provenance]`. Recovered governance artifact; not rerun.",
+      "repair": "Historical v0.7 decision and candidate/released-file hashes; missing accepted Draft 3.1 bytes per S0. No fresh adoption or authorization.",
+      "findings": [
+        "A-UVM-18",
+        "A-UVM-20"
+      ],
+      "evidence": "Source registry, prior custody report and frozen directory/manifest inspected; no fresh execution, SHA-256 recomputation, new custody or independent review.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 520,
+        "decl_text": "- [RID: UVM-ENG-V07-ADOPTION] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_OWNER_ADOPTION.json` :: owner-adoption decision, accepted-candidate hash and released-file hash :: `[ENG]` `[scope: governance/provenance]`. Recovered governance artifact; not rerun.",
+        "statement_ranges": [
+          [
+            520,
+            520
+          ]
+        ],
+        "file_locators": [
+          {
+            "name": "RTG_OPEN_M_v0_7_OWNER_ADOPTION.json",
+            "path": "upload/uvm-originals/RTG_OPEN_M_v0_7_OWNER_ADOPTION.json",
+            "git_blob": "37ccc0cb1eba9662f551cbab3761b6a79a0f79d8",
+            "bytes": 1351,
+            "manifest_sha256": "755eb3db886b7312fae5254bb57487c70aa317f7275480f9be7b87aeb2c5abae",
+            "locator_state": "FROZEN_DIRECTORY_LOCATED_MANIFEST_LISTED"
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+        "line": 1206,
+        "id": "UVM-ENG-V07-ADOPTION",
+        "old_text": "*ATLAS:checked-D4b | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: R11 algebra (sinθ sin²(θ/2) has maximum 3√3/8 at θ=2π/3; (2/√3)(3√3/8)=¾; ¾ρr⁴≥0.024 ⇔ ρr⁴≥0.032=4/125; r⁴=Q_s²=0.01 ⇒ ρ≥3.2); R5 range endpoints 2λ/√3 and 2λ; RESULT-M-3B norm ratios 1,2,3; |D|/g=½ on the soft branch; BCH ratio sin²(θ/2)/sinθ=½tan(θ/2); 9C λ± reduces to {2g,2g/3} at D=Im w=0; 0.024=2×0.012 via ‖M‖_B→2g; Δφ_ds=Δθ_d−Δθ_s; I²+(√3ω/2)²=7/1024·Q_s⁴=Q(V_s)Q_s; R_apex=√(7/1024÷4/3)=√21/64 | numerical: R15 0.75×0.01=0.0075 consistent with the quoted σ range; δ=arctan(√3/2)≈40.89°; birth phase φ_ds^(1)=π+δ≈220.9°; L=−0.6605+(√3/2)(−0.7437)≈−1.3046; F_face^(0) value | source: |I_ds^(1)|, ω_ds^(1) consistent with Q(V_s)",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": "Proposed separate keyed owner-provenance register adjacent to existing evidence context, not part of or evidence for Atlas's historical build checks."
+      },
+      "prior_candidates": [],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ENG-V07-RELEASE",
+      "home": 1206,
+      "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "HISTORICAL_RELEASE_PROVENANCE",
+      "action": "ATTACH_EXACT_KEY_PROVENANCE_ONLY",
+      "scope": "- [RID: UVM-ENG-V07-RELEASE] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_RELEASE_RECORD.md` :: human-readable owner release record and preservation boundary :: `[ENG]` `[scope: governance/provenance]`. Recovered governance artifact; not rerun.",
+      "repair": "Historical release and preservation boundary; no repin or new release.",
+      "findings": [
+        "A-UVM-18",
+        "A-UVM-20"
+      ],
+      "evidence": "Source registry, prior custody report and frozen directory/manifest inspected; no fresh execution, SHA-256 recomputation, new custody or independent review.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 521,
+        "decl_text": "- [RID: UVM-ENG-V07-RELEASE] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_RELEASE_RECORD.md` :: human-readable owner release record and preservation boundary :: `[ENG]` `[scope: governance/provenance]`. Recovered governance artifact; not rerun.",
+        "statement_ranges": [
+          [
+            521,
+            521
+          ]
+        ],
+        "file_locators": [
+          {
+            "name": "RTG_OPEN_M_v0_7_RELEASE_RECORD.md",
+            "path": "upload/uvm-originals/RTG_OPEN_M_v0_7_RELEASE_RECORD.md",
+            "git_blob": "dc067ff22791c9d0943222ede97b06865cde86e9",
+            "bytes": 2397,
+            "manifest_sha256": "5055a4f2ef0c39645bdbdf7d6295cac767d346e94e5cfa021907e00fe9164183",
+            "locator_state": "FROZEN_DIRECTORY_LOCATED_MANIFEST_LISTED"
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+        "line": 1206,
+        "id": "UVM-ENG-V07-RELEASE",
+        "old_text": "*ATLAS:checked-D4b | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: R11 algebra (sinθ sin²(θ/2) has maximum 3√3/8 at θ=2π/3; (2/√3)(3√3/8)=¾; ¾ρr⁴≥0.024 ⇔ ρr⁴≥0.032=4/125; r⁴=Q_s²=0.01 ⇒ ρ≥3.2); R5 range endpoints 2λ/√3 and 2λ; RESULT-M-3B norm ratios 1,2,3; |D|/g=½ on the soft branch; BCH ratio sin²(θ/2)/sinθ=½tan(θ/2); 9C λ± reduces to {2g,2g/3} at D=Im w=0; 0.024=2×0.012 via ‖M‖_B→2g; Δφ_ds=Δθ_d−Δθ_s; I²+(√3ω/2)²=7/1024·Q_s⁴=Q(V_s)Q_s; R_apex=√(7/1024÷4/3)=√21/64 | numerical: R15 0.75×0.01=0.0075 consistent with the quoted σ range; δ=arctan(√3/2)≈40.89°; birth phase φ_ds^(1)=π+δ≈220.9°; L=−0.6605+(√3/2)(−0.7437)≈−1.3046; F_face^(0) value | source: |I_ds^(1)|, ω_ds^(1) consistent with Q(V_s)",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": "Proposed separate keyed owner-provenance register adjacent to existing evidence context, not part of or evidence for Atlas's historical build checks."
+      },
+      "prior_candidates": [],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ENG-V071-CHANGE",
+      "home": 1206,
+      "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "GOVERNANCE_CHANGE_HISTORY",
+      "action": "ATTACH_EXACT_KEY_PROVENANCE_ONLY",
+      "scope": "- [RID: UVM-ENG-V071-CHANGE] :: `upload/uvm-originals/RTG_OPEN_M_DSN_v0_7_1_CHANGE_RECORD.md` :: v0.7.1 R15/OPEN-M-3 errata issue/disposition record, finalized from reviewed Draft 2 :: `[ENG]` `[scope: governance/provenance]`. Recovered governance artifact; not rerun.",
+      "repair": "v0.7.1 R15/OPEN-M-3 errata from reviewed Draft 2; no physical deficit or bridge closure.",
+      "findings": [
+        "A-UVM-09",
+        "A-UVM-11",
+        "A-UVM-18",
+        "A-UVM-20"
+      ],
+      "evidence": "Source registry, prior custody report and frozen directory/manifest inspected; no fresh execution, SHA-256 recomputation, new custody or independent review.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 523,
+        "decl_text": "- [RID: UVM-ENG-V071-CHANGE] :: `upload/uvm-originals/RTG_OPEN_M_DSN_v0_7_1_CHANGE_RECORD.md` :: v0.7.1 R15/OPEN-M-3 errata issue/disposition record, finalized from reviewed Draft 2 :: `[ENG]` `[scope: governance/provenance]`. Recovered governance artifact; not rerun.",
+        "statement_ranges": [
+          [
+            523,
+            523
+          ]
+        ],
+        "file_locators": [
+          {
+            "name": "RTG_OPEN_M_DSN_v0_7_1_CHANGE_RECORD.md",
+            "path": "upload/uvm-originals/RTG_OPEN_M_DSN_v0_7_1_CHANGE_RECORD.md",
+            "git_blob": "78d2e80f7bff784b5ea8be4dd245414a701324d0",
+            "bytes": 5438,
+            "manifest_sha256": "052c42e44b8a3bc065015821918503b4f65a677497cbbc36fdd69b676d95a1a7",
+            "locator_state": "FROZEN_DIRECTORY_LOCATED_MANIFEST_LISTED"
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+        "line": 1206,
+        "id": "UVM-ENG-V071-CHANGE",
+        "old_text": "*ATLAS:checked-D4b | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: R11 algebra (sinθ sin²(θ/2) has maximum 3√3/8 at θ=2π/3; (2/√3)(3√3/8)=¾; ¾ρr⁴≥0.024 ⇔ ρr⁴≥0.032=4/125; r⁴=Q_s²=0.01 ⇒ ρ≥3.2); R5 range endpoints 2λ/√3 and 2λ; RESULT-M-3B norm ratios 1,2,3; |D|/g=½ on the soft branch; BCH ratio sin²(θ/2)/sinθ=½tan(θ/2); 9C λ± reduces to {2g,2g/3} at D=Im w=0; 0.024=2×0.012 via ‖M‖_B→2g; Δφ_ds=Δθ_d−Δθ_s; I²+(√3ω/2)²=7/1024·Q_s⁴=Q(V_s)Q_s; R_apex=√(7/1024÷4/3)=√21/64 | numerical: R15 0.75×0.01=0.0075 consistent with the quoted σ range; δ=arctan(√3/2)≈40.89°; birth phase φ_ds^(1)=π+δ≈220.9°; L=−0.6605+(√3/2)(−0.7437)≈−1.3046; F_face^(0) value | source: |I_ds^(1)|, ω_ds^(1) consistent with Q(V_s)",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": "Proposed separate keyed owner-provenance register adjacent to existing evidence context, not part of or evidence for Atlas's historical build checks."
+      },
+      "prior_candidates": [],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ENG-V071-VALIDATION",
+      "home": 1206,
+      "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "DOCUMENT_VALIDATION_ONLY",
+      "action": "ATTACH_EXACT_KEY_PROVENANCE_ONLY",
+      "scope": "- [RID: UVM-ENG-V071-VALIDATION] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_1_RELEASE_VALIDATION.txt` :: release-state, stale-claim, provenance, archive-integrity and R12–R14 identity checks :: `[ENG]` `[scope: document validation only; no scientific certificate rerun]`. Recovered governance artifact; not rerun.",
+      "repair": "Release/stale-claim/provenance/archive/R12–R14 identity checks; historical reported 30/30 PASS per S0, not rerun or scientific proof.",
+      "findings": [
+        "A-UVM-18",
+        "A-UVM-20"
+      ],
+      "evidence": "Source registry, prior custody report and frozen directory/manifest inspected; no fresh execution, SHA-256 recomputation, new custody or independent review.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 524,
+        "decl_text": "- [RID: UVM-ENG-V071-VALIDATION] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_1_RELEASE_VALIDATION.txt` :: release-state, stale-claim, provenance, archive-integrity and R12–R14 identity checks :: `[ENG]` `[scope: document validation only; no scientific certificate rerun]`. Recovered governance artifact; not rerun.",
+        "statement_ranges": [
+          [
+            524,
+            524
+          ]
+        ],
+        "file_locators": [
+          {
+            "name": "RTG_OPEN_M_v0_7_1_RELEASE_VALIDATION.txt",
+            "path": "upload/uvm-originals/RTG_OPEN_M_v0_7_1_RELEASE_VALIDATION.txt",
+            "git_blob": "c5d7fc8ffdebe56a07c77db93a95c7b7d42dca9a",
+            "bytes": 1415,
+            "manifest_sha256": "5b6e0a5f11394a8308917c5cfaf9cc2f52b4fafd84d33997c9373600362fe9e8",
+            "locator_state": "FROZEN_DIRECTORY_LOCATED_MANIFEST_LISTED"
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+        "line": 1206,
+        "id": "UVM-ENG-V071-VALIDATION",
+        "old_text": "*ATLAS:checked-D4b | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: R11 algebra (sinθ sin²(θ/2) has maximum 3√3/8 at θ=2π/3; (2/√3)(3√3/8)=¾; ¾ρr⁴≥0.024 ⇔ ρr⁴≥0.032=4/125; r⁴=Q_s²=0.01 ⇒ ρ≥3.2); R5 range endpoints 2λ/√3 and 2λ; RESULT-M-3B norm ratios 1,2,3; |D|/g=½ on the soft branch; BCH ratio sin²(θ/2)/sinθ=½tan(θ/2); 9C λ± reduces to {2g,2g/3} at D=Im w=0; 0.024=2×0.012 via ‖M‖_B→2g; Δφ_ds=Δθ_d−Δθ_s; I²+(√3ω/2)²=7/1024·Q_s⁴=Q(V_s)Q_s; R_apex=√(7/1024÷4/3)=√21/64 | numerical: R15 0.75×0.01=0.0075 consistent with the quoted σ range; δ=arctan(√3/2)≈40.89°; birth phase φ_ds^(1)=π+δ≈220.9°; L=−0.6605+(√3/2)(−0.7437)≈−1.3046; F_face^(0) value | source: |I_ds^(1)|, ω_ds^(1) consistent with Q(V_s)",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": "Proposed separate keyed owner-provenance register adjacent to existing evidence context, not part of or evidence for Atlas's historical build checks."
+      },
+      "prior_candidates": [],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ENG-V071-ADOPTION",
+      "home": 1206,
+      "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "HISTORICAL_ADOPTION_PROVENANCE",
+      "action": "ATTACH_EXACT_KEY_PROVENANCE_ONLY",
+      "scope": "- [RID: UVM-ENG-V071-ADOPTION] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_1_OWNER_ADOPTION.json` :: owner-adoption decision, accepted-candidate hash and released-file hash :: `[ENG]` `[scope: governance/provenance]`. Recovered governance artifact; not rerun.",
+      "repair": "Historical decision/candidate and release identities; prior S0 comparison only, not current authorization. v0.7.2 separate.",
+      "findings": [
+        "A-UVM-18",
+        "A-UVM-20"
+      ],
+      "evidence": "Source registry, prior custody report and frozen directory/manifest inspected; no fresh execution, SHA-256 recomputation, new custody or independent review.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 525,
+        "decl_text": "- [RID: UVM-ENG-V071-ADOPTION] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_1_OWNER_ADOPTION.json` :: owner-adoption decision, accepted-candidate hash and released-file hash :: `[ENG]` `[scope: governance/provenance]`. Recovered governance artifact; not rerun.",
+        "statement_ranges": [
+          [
+            525,
+            525
+          ]
+        ],
+        "file_locators": [
+          {
+            "name": "RTG_OPEN_M_v0_7_1_OWNER_ADOPTION.json",
+            "path": "upload/uvm-originals/RTG_OPEN_M_v0_7_1_OWNER_ADOPTION.json",
+            "git_blob": "0bbbe6dcb64eb6424221cc9b279a3163752b6677",
+            "bytes": 955,
+            "manifest_sha256": "5f7072a95d3225110dc9e78e12956aeab0c6b8dec647c14e8ed6daf15ddfdfc5",
+            "locator_state": "FROZEN_DIRECTORY_LOCATED_MANIFEST_LISTED"
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+        "line": 1206,
+        "id": "UVM-ENG-V071-ADOPTION",
+        "old_text": "*ATLAS:checked-D4b | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: R11 algebra (sinθ sin²(θ/2) has maximum 3√3/8 at θ=2π/3; (2/√3)(3√3/8)=¾; ¾ρr⁴≥0.024 ⇔ ρr⁴≥0.032=4/125; r⁴=Q_s²=0.01 ⇒ ρ≥3.2); R5 range endpoints 2λ/√3 and 2λ; RESULT-M-3B norm ratios 1,2,3; |D|/g=½ on the soft branch; BCH ratio sin²(θ/2)/sinθ=½tan(θ/2); 9C λ± reduces to {2g,2g/3} at D=Im w=0; 0.024=2×0.012 via ‖M‖_B→2g; Δφ_ds=Δθ_d−Δθ_s; I²+(√3ω/2)²=7/1024·Q_s⁴=Q(V_s)Q_s; R_apex=√(7/1024÷4/3)=√21/64 | numerical: R15 0.75×0.01=0.0075 consistent with the quoted σ range; δ=arctan(√3/2)≈40.89°; birth phase φ_ds^(1)=π+δ≈220.9°; L=−0.6605+(√3/2)(−0.7437)≈−1.3046; F_face^(0) value | source: |I_ds^(1)|, ω_ds^(1) consistent with Q(V_s)",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": "Proposed separate keyed owner-provenance register adjacent to existing evidence context, not part of or evidence for Atlas's historical build checks."
+      },
+      "prior_candidates": [],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ENG-V071-RELEASE",
+      "home": 1206,
+      "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "HISTORICAL_RELEASE_PROVENANCE",
+      "action": "ATTACH_EXACT_KEY_PROVENANCE_ONLY",
+      "scope": "- [RID: UVM-ENG-V071-RELEASE] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_1_RELEASE_RECORD.md` :: human-readable owner release record and preservation boundary :: `[ENG]` `[scope: governance/provenance]`. Recovered governance artifact; not rerun.",
+      "repair": "Historical release and preservation boundary; distinct from v0.7.2 release record, not a scientific certificate.",
+      "findings": [
+        "A-UVM-18",
+        "A-UVM-20"
+      ],
+      "evidence": "Source registry, prior custody report and frozen directory/manifest inspected; no fresh execution, SHA-256 recomputation, new custody or independent review.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 526,
+        "decl_text": "- [RID: UVM-ENG-V071-RELEASE] :: `upload/uvm-originals/RTG_OPEN_M_v0_7_1_RELEASE_RECORD.md` :: human-readable owner release record and preservation boundary :: `[ENG]` `[scope: governance/provenance]`. Recovered governance artifact; not rerun.",
+        "statement_ranges": [
+          [
+            526,
+            526
+          ]
+        ],
+        "file_locators": [
+          {
+            "name": "RTG_OPEN_M_v0_7_1_RELEASE_RECORD.md",
+            "path": "upload/uvm-originals/RTG_OPEN_M_v0_7_1_RELEASE_RECORD.md",
+            "git_blob": "5bfcbd363dfadfcea414e0ca810388ba95884ba8",
+            "bytes": 1978,
+            "manifest_sha256": "f1138fe4a993f2a70933caf1799b1ed6f71afb188635ae4c711147b6d5f7d0fb",
+            "locator_state": "FROZEN_DIRECTORY_LOCATED_MANIFEST_LISTED"
+          }
+        ],
+        "extra_custody_gap": null
+      },
+      "candidate_home": {
+        "layer": "D4b.L2_PROPOSED_SEPARATE_PROVENANCE_ATTACHMENT",
+        "line": 1206,
+        "id": "UVM-ENG-V071-RELEASE",
+        "old_text": "*ATLAS:checked-D4b | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: R11 algebra (sinθ sin²(θ/2) has maximum 3√3/8 at θ=2π/3; (2/√3)(3√3/8)=¾; ¾ρr⁴≥0.024 ⇔ ρr⁴≥0.032=4/125; r⁴=Q_s²=0.01 ⇒ ρ≥3.2); R5 range endpoints 2λ/√3 and 2λ; RESULT-M-3B norm ratios 1,2,3; |D|/g=½ on the soft branch; BCH ratio sin²(θ/2)/sinθ=½tan(θ/2); 9C λ± reduces to {2g,2g/3} at D=Im w=0; 0.024=2×0.012 via ‖M‖_B→2g; Δφ_ds=Δθ_d−Δθ_s; I²+(√3ω/2)²=7/1024·Q_s⁴=Q(V_s)Q_s; R_apex=√(7/1024÷4/3)=√21/64 | numerical: R15 0.75×0.01=0.0075 consistent with the quoted σ range; δ=arctan(√3/2)≈40.89°; birth phase φ_ds^(1)=π+δ≈220.9°; L=−0.6605+(√3/2)(−0.7437)≈−1.3046; F_face^(0) value | source: |I_ds^(1)|, ω_ds^(1) consistent with Q(V_s)",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": "Proposed separate keyed owner-provenance register adjacent to existing evidence context, not part of or evidence for Atlas's historical build checks."
+      },
+      "prior_candidates": [],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_UVM_ids": [],
+  "unverified_open_ids": [
+    "UVM-NUM-CARRIER",
+    "UVM-CONV-QPAIR",
+    "UVM-LEM-RJ"
+  ],
+  "related_shared_operations": [
+    {
+      "line": 1155,
+      "old_text": "UVM-R1 ALG | ℤ₆ equivariance + quaternionic conjugation (j-weight −1): Π∥→Π⊥ zeroth-order couplings occur only at weights a−b≡−1 mod 6 (degrees 1,3,5); unique minimal coupling jΛz̄ (conjugation type); degree-3 z z̄² realized by q jΛ q̄ q | cert UVM-ART-EQUIV-CLASS | @UVM",
+      "action": "QUALIFY_EXISTING_MISSING_ORIGINAL_CERT_REFERENCE"
+    },
+    {
+      "line": 1251,
+      "old_text": "OPENM.U8 D-STALE: the UVM §6 header says R1–R6 are \"pending PI audit before any export to Genesis\"; later versions record PI audit of CAND-M-BCH and R11 but no audit status for R1/R2/R5/R6, so the header status and the record statuses disagree.",
+      "action": "RETIRE_ONLY_OBSOLETE_PENDING_PI_AUDIT_CLAUSE_KEEP_MISSING_ORIGINAL_EVIDENCE"
+    },
+    {
+      "line": 1206,
+      "old_text": "*ATLAS:checked-D4b | evidence record, not a claim; adopts nothing; owner wins on conflict | context: atlas v0.1 build checks (21 Oct 2026, sources as then read) carried forward unchanged, not rerun for v0.2 (EV-NOT-RERUN) | exact: R11 algebra (sinθ sin²(θ/2) has maximum 3√3/8 at θ=2π/3; (2/√3)(3√3/8)=¾; ¾ρr⁴≥0.024 ⇔ ρr⁴≥0.032=4/125; r⁴=Q_s²=0.01 ⇒ ρ≥3.2); R5 range endpoints 2λ/√3 and 2λ; RESULT-M-3B norm ratios 1,2,3; |D|/g=½ on the soft branch; BCH ratio sin²(θ/2)/sinθ=½tan(θ/2); 9C λ± reduces to {2g,2g/3} at D=Im w=0; 0.024=2×0.012 via ‖M‖_B→2g; Δφ_ds=Δθ_d−Δθ_s; I²+(√3ω/2)²=7/1024·Q_s⁴=Q(V_s)Q_s; R_apex=√(7/1024÷4/3)=√21/64 | numerical: R15 0.75×0.01=0.0075 consistent with the quoted σ range; δ=arctan(√3/2)≈40.89°; birth phase φ_ds^(1)=π+δ≈220.9°; L=−0.6605+(√3/2)(−0.7437)≈−1.3046; F_face^(0) value | source: |I_ds^(1)|, ω_ds^(1) consistent with Q(V_s)",
+      "action": "PROPOSE_SEPARATE_KEYED_UVM_OWNER_PROVENANCE_REGISTER",
+      "reason": "Keep twelve ENG identities separate from Atlas build checks and scientific claims; missing files and count discrepancy explicit."
+    }
+  ],
+  "assertions": [
+    "Seven direct pinned input blobs (six other pinned inputs separately verified in this turn)",
+    "15 exact registry declarations",
+    "57-row partition: 42 prior + 3 artifact + 12 governance",
+    "Exact prior remainder",
+    "Global counts and nonapplication",
+    "Two exact B7b gap rows",
+    "Exact Atlas anchor locators",
+    "Frozen manifest count 30 plus manifest itself; prior reported 31/31 mismatch preserved",
+    "Exact directory/manifest locators agree for selected files",
+    "13 primary-file locators, 2 missing-original identities",
+    "12 governance identities provenance only; missing certificate qualified",
+    "Prior three UNVERIFIED cases preserved"
+  ],
+  "limitations": [
+    "No fresh SHA-256 recomputation, proof, execution, archive recovery or custody authentication. Primary file locator count includes phase script only; ledger/output not verified.",
+    "OPEN custody-count reconciliation: frozen manifest has 30 unique entries; directory has 31 files including manifest, while S0 §2.1 reports sha256sum -c 31/31 OK and §8 says 31 files. Prior report not silently corrected; exact historical run/manifest identity and count require owner/G5 reconciliation. No fresh SHA-256 run or mismatch of individual file contents established.",
+    "No current scientific certificate, grade change, source repin, new RID, governance authority or applied coverage.",
+    "57/57 documented dispositions includes 3 earlier UNVERIFIED statement/home cases, not certified semantic closure; G4/G5/G6/G7 and corrected G0 native replay remain open. G8 NOT READY."
+  ]
+}

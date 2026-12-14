@@ -1,0 +1,1429 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.9c.2",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN05",
+  "claim": "00149",
+  "parent": "35926f946f2f594ccb8764cf8431774eb854f0ee",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "GEN": {
+      "tag": "gen-v2.10",
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "commit": "12bb2b399a742fd08a97b7de8e121d9f817d9b72",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+      "bytes": 169200,
+      "lines_LF": 1420,
+      "manifest_sha256": "63c3b020d9c63a43a2e5e9a43c411fad2d07dfcab33995bd928683435bb13d62",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+    "git_blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+  },
+  "D4A": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+    "git_blob": "824bf4fcb182d5900513cbbec4378db662f8f64f"
+  },
+  "D4B": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+    "git_blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed"
+  },
+  "B6": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_CLAIM_HOME_20261204.md",
+    "git_blob": "71dd7073e60ed34a5bc7f43de703d3789cacdfa8"
+  },
+  "B7a": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_NONARTIFACT_GAPS_20261204.md",
+    "git_blob": "3d37a091c1577ab63f96739972150dbe758a1424"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_gen_local_routing_20261207.json",
+    "git_blob": "57beb92b012291ed1c33e02c4abf5f8f95f57751"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_gen_lifecycle_phase_homes_20261208.json",
+    "git_blob": "01b12d46fca710a00ce1a85839bd787da63dc999"
+  },
+  "scope": {
+    "selected_prior_identities": 13,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 287,
+    "cumulative_B9_dispositions": 300,
+    "remaining_prior_identity_rows": 425,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_shared_subrecords": 5,
+    "proposed_node_homes": 7,
+    "proposed_exclusions": 1,
+    "GEN_prior_rows_with_B9_dispositions": 42,
+    "GEN_remaining_lifecycle_rows": 0,
+    "GEN_remaining_import_rows": 1,
+    "GEN_remaining_artifact_rows": 16,
+    "GEN_remaining_negative_rows": 7,
+    "selected_ACTIVE": 7,
+    "selected_PARTIAL": 1,
+    "selected_RETRACTED": 1,
+    "selected_CLOSED": 1,
+    "selected_RESOLVED_ARCHIVAL": 1,
+    "selected_conditional_scope": 1,
+    "selected_supporting_NUM_and_OPEN": 1
+  },
+  "records": [
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-UV-LIFT",
+      "home": 1209,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_TYPED_PHYSICAL_FRONTIER",
+      "scope": "**OPEN M — Quaternionic metric lift** [RID: GEN-OPEN-UV-LIFT]",
+      "repair": "Derive non-block-diagonal UV generator, zero-order H and first-order spin-2 block. Distinguish vector update H_map/M_map from covector source/Hessian H_cov/M_cov; C3 carrier, lifted action, common domain, lowering, metric, observable, normalization and clock remain open. Single-jet α_f=c₀|w| is HYP, not derived. HYP-B sole viable source statement restricted to reduced birth-race wrapper and prior specific FAIL cases, not a physical exclusivity result. Retain OPEN0 dependency and scoped 7B/9/9C/foam routes, not automatic physical closure. L71/L218/L1108 reference-only.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-05",
+        "A-GEN-07",
+        "A-GEN-13",
+        "A-GEN-18",
+        "A-GEN-25",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 317,
+        "decl_text": "**OPEN M — Quaternionic metric lift** [RID: GEN-OPEN-UV-LIFT]",
+        "statement_ranges": [
+          [
+            317,
+            326
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              317,
+              326
+            ],
+            "text": "**OPEN M — Quaternionic metric lift** [RID: GEN-OPEN-UV-LIFT]\n\nStatus: ACTIVE | **BLOCKS** OPEN 0  \nQuestion: Derive UV blocks $H(x)$ and $M_{\\rm spin2}(x)$ from a minimal non-block-diagonal quaternionic UV generator.\n\nActive sub-items:\n- Derive $H(x)$: zeroth-order source block $\\Pi_\\parallel \\to \\Pi_\\perp$: `[OPEN]`\n- Derive $M_{\\rm spin2}(x)$: first-order spin-2 restoring block: `[OPEN]`\n- Single-jet construction: `[HYP]` — if proved, $\\alpha_f = c_0|w|$; until then, $\\alpha_f$ and $w$ are distinct UV data.\n- **HYP-B (cascade mechanism).** The v2.2 audit (artifact-certified) establishes that, after HYP-A (plateau neighbor, zero injection) and HYP-C (heterochronous uniform-phase spread, net negative) are ruled out `[FAIL]`, an OPEN M source term $\\sigma_f$ of pure-seeding form is the sole viable cascade mechanism. The threshold $|\\alpha_f| \\geq 0.012$ is `[HYP]` (model-dependent on the reduced birth-race wrapper); deriving $\\alpha_f$ from the UV jet and confirming the bound is OPEN-GEN-II-7B."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1209,
+        "id": "GEN-OPEN-UV-LIFT",
+        "old_text": "OPEN M = GEN-OPEN-UV-LIFT | derive H(x) and M_spin2(x) from a minimal non-block-diagonal UV generator. BLOCKS: OPEN 0, OPEN-GEN-II-7B, 9-series 1b, 9C physical adoption, OPEN M-foam. Reduced target (if 9C ∧ single-jet): (‖H‖_B/g)|w|≳0.024 (see *UVM:deficit-chain). UVM sub-registry (§9 priority in brackets):",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          71,
+          "L0_INDEX",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          218,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          1108,
+          "DOMAIN_HEADER",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          1209,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 317,
+        "id": "GEN-OPEN-UV-LIFT",
+        "status": "ACTIVE",
+        "atlas_literal_lines": [
+          71,
+          218,
+          1108,
+          1209
+        ],
+        "scope": "UV lift, L1108/1209; source/metric/physical action OPEN."
+      },
+      "reference_only_loci": [
+        {
+          "line": 71,
+          "text": "UV lift · GEN-OPEN-UV-LIFT (D4b) = OPEN M parent; deficit chain *UVM:deficit-chain (D4b)",
+          "role": "INDEX_MENTION_NOT_HOME"
+        },
+        {
+          "line": 218,
+          "text": "RTG-OFN-OPEN-FRUSTRATION PARTIAL | nonintegrable loop data with curvature reading; settled: pure node-difference data integrable, node-only attributes add no edge connection; Q4 permits capacity; class-C capacity κ≠1 <NG-7B, GEN-OPEN-REGGE, GEN-OPEN-UV-LIFT",
+          "role": "SHARED_FRONTIER_MENTION"
+        },
+        {
+          "line": 1108,
+          "text": "(owners: GEN = RTG_GENESIS_GEOMETRY_DSN v2.10 (Methodology v1.4 declared with a bounded migration of inherited [RESULT] blocks, GEN.D17); UVM = RTG_OPEN_M_DSN v0.7.1 (namespace UVM-*; parent registry entry GEN-OPEN-UV-LIFT). Domain scope: quaternionic UV lift, face lift, constrained lift / 9-series, B-native norms, cascade harness and phase bridge, metric criterion, sourced junction and foam, Regge/coupling, UV source/restoring derivation, ESM harmonic-source campaigns, K_vac. Primitive K₃/K₄ algebra (A, B, J_Q, 𝒫₄, ΔQ_c, birth leading, chirality, the factor no-gos) is in D4a; edges point there.)",
+          "role": "INDEX_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-UVJET-ALPHAF",
+      "home": 1223,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_MODEL_SCOPED_THRESHOLD_TEST",
+      "scope": "**OPEN-GEN-II-7B — UV-jet amplitude and cascade threshold** [RID: GEN-OPEN-UVJET-ALPHAF]",
+      "repair": "Derive α_f from UV jet and verify/correct/reject threshold; state source convention σ_f=|α_f|(ΔE_c^(f))^p√Q_c^(f). Preserve reduced wrapper estimate 0.012, σ_min≈0.048, scoped control-loss windows and saturation values, not universal necessity/sufficiency. 0.024 conversion requires declared norm/source mapping, single-jet, additional 9C, controlled large-positive-g approximation, supplied anisotropy and state/window data. Finite-g exact spectrum, no Euclidean alternative or certified physical deficit. No automatic closure from algebra or proxy panels.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-07",
+        "A-GEN-13",
+        "A-GEN-17",
+        "A-GEN-18"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 330,
+        "decl_text": "**OPEN-GEN-II-7B — UV-jet amplitude and cascade threshold** [RID: GEN-OPEN-UVJET-ALPHAF]",
+        "statement_ranges": [
+          [
+            330,
+            356
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              330,
+              356
+            ],
+            "text": "**OPEN-GEN-II-7B — UV-jet amplitude and cascade threshold** [RID: GEN-OPEN-UVJET-ALPHAF]\n\nStatus: ACTIVE | Depends on OPEN M and OPEN-GEN-II-9  \nQuestion: Derive $\\alpha_f$ from the minimal non-block-diagonal UV jet and determine whether the cascade threshold $|\\alpha_f| \\ge 0.012$ is necessary, sufficient, or model/convention scoped.\n\nCurrent state (v2.8.5 correction): the artifact-certified reduced model has a fixed-point ceiling $Q_d^*\\approx1.13\\times10^{-2}$ (≈23% of threshold). The control-loss value is about $5.6\\times10^{-3}$ over the lower initial-state window and declines to $2.3\\times10^{-3}$ at $Q_{s,0}=5\\times10^{-2}$; it is not universal over the full wider window. A pure-seeding source of the form $\\varepsilon = \\sigma\\sqrt{Q_dQ_s}$ with $\\sigma_{\\rm min} \\approx 0.048$ closes the reduced-model gap. Translating to the OPEN M convention $\\sigma_f = |\\alpha_f|(\\Delta\\mathcal{E}_c^{(f)})^p\\sqrt{Q_c^{(f)}}$ gives the estimate $|\\alpha_f| \\gtrsim 0.012$. This is `[HYP]` `[scope: reduced wrapper estimate]`: the birth-race wrapper is a reduced numerical model, not full symbolic UV dynamics. Deriving $\\alpha_f$ from UV jet data and verifying/correcting/rejecting the bound against full UV dynamics (with the scalar-M / 9C normalization) remains open.\n\nActive sub-items:\n- Derive $\\alpha_f$ from UV jet data rather than assigning it as an independent phenomenological source: `[OPEN]`\n- Verify, correct, or reject the threshold $|\\alpha_f|\\ge0.012$ against full UV dynamics: `[OPEN]`\n- State the normalization, source-amplitude convention, and relation to $\\sigma_f = |\\alpha_f|(\\Delta\\mathcal{E}_c^{(f)})^p\\sqrt{Q_c^{(f)}}$: `[OPEN]`\n\n**Constraint scoping (corrected scope).** `[RESULT]` `[scope: certified scalar-M frame + **9C raw-array modelling HYP** + single-jet HYP]` (artifact `open_m_constraint_scope.py`): **if** the physical $M_{\\rm spin2}$ is required to satisfy the 9C raw-array $B$-self-adjointness premise, the certified frame reduces that branch of the OPEN M blocker to two UV scalars, $\\|H\\|$ and $g$. With $\\alpha_f = c_0|w|$, $c_0=\\|H\\|/\\|M\\|_{\\rm op}$:\n- $M_{\\rm spin2}$ trace-free diagonal part is fixed to $-2m\\,\\Im w$ (9C);\n- $M_{\\rm spin2}$ off-diagonal is fixed by the documented spin-2 sector (§6.7) *once that sector is instantiated with an explicit expression* (§6.7 currently names the sector but gives no closed off-diagonal formula);\n- the soft-mode physics (9A/9B/9B-tau) is $g$-covariant — the isotropic spin-2 mass $g=\\tfrac12\\mathrm{tr}\\,M_{\\rm spin2}$ only shifts the soft-pole location $\\tau_{\\rm soft}=g+\\kappa$;\n- $\\|M\\|_{\\rm op}$ is then pinned up to $g$; $B$-eigenvalues $\\lambda_\\pm=\\tfrac{2D+4g}{3}\\pm\\tfrac23\\sqrt{4D^2+4Dg+g^2+3m^2\\Im w^2}$, and $\\|M\\|_{\\rm op}\\to2g$ in the large-$g$ regime.\n\nUnder the stated 9C modelling premise, $\\|H\\|$ and $g$ are the remaining inputs in this reduced constraint-scoping branch; without that premise the physical $M_{\\rm spin2}$ family is not reduced this way. In the large-$g$ regime the cascade test collapses to a single dimensionless inequality\n$$\\left(\\frac{\\|H\\|}{g}\\right)|w| \\gtrsim 0.024 \\qquad \\text{`[large-$g$ asymptotic]` `[inherits reduced-wrapper HYP]`,}$$\nwhich uses $\\|M\\|_{\\rm op}\\to2g$ and the reduced-wrapper estimate $|\\alpha_f|\\gtrsim0.012$. The constant $0.024$ is **not** a first-principles OPEN M threshold — it is a clean target inequality for what OPEN M must eventually check. Deriving $\\|H\\|$ and $g$ requires the RTG UV completion (the jet structure) and is the irreducible OPEN M content, not attempted here.\n\n**CHECK-GEN-II-7B-NORM — RESOLVED → `[DEF]` `[scope: B-native norm convention]` (v2.7.6).** The $\\|M\\|_{\\rm op}$ in this constraint scoping is the **B-native operator norm**:\n$$\\|M\\|_B=\\max|\\lambda|,\\qquad \\det(M_{\\rm spin2}-\\lambda B)=0,$$\nidentically the spectrum of the raised endomorphism $B^{-1}M_{\\rm spin2}$ — index-consistent with the 9B $(0,2)$-Hessian calculus. For the 9C admissible family the exact $B$-spectrum is\n$$\\lambda_\\pm=\\frac{2D+4g}{3}\\pm\\frac{2}{3}\\sqrt{4D^2+4Dg+g^2+3m^2\\Im(w)^2},$$\non the large-positive-\\(g\\) branch, with limit \\(\\{2g/3,\\,2g\\}\\), hence \\(\\|M\\|_B\\to2g\\). Exact real-\\(g\\) sanity anchor: for the covariant block \\(M=gI\\), \\(\\mathrm{spec}(B^{-1}M)=\\{2g,2g/3\\}\\) and \\(\\|gI\\|_B=2|g|\\) (specializing to \\(2g\\) for \\(g\\ge0\\)), since \\(B\\)'s eigenvalues are \\(\\{3/2,1/2\\}\\). The local Euclidean block norm $\\|M\\|_E=g+\\sqrt{D^2+m^2\\Im(w)^2}\\to g$ is a *different, correctly computed object* and must not share the symbol. **Naming guard:** $\\|\\cdot\\|_B$ = B-native generalized-eigenvalue norm; $\\|\\cdot\\|_E$ = local Euclidean block norm. The cascade inequality uses $\\|\\cdot\\|_B$; the target $(\\|H\\|_B/g)|w|\\gtrsim0.024$ stands, and the transient local-Euclidean alternative ($0.012$) is withdrawn as a live reading — it was an artifact of evaluating a B-native inequality with a Euclidean norm. The large-$g$ value is asymptotic; finite-$g$ evaluations must use the exact $\\lambda_\\pm$ above (note the $4Dg$ cross-term). `[RID: GEN-DEF-NORM-BNATIVE]`"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1223,
+        "id": "GEN-OPEN-UVJET-ALPHAF",
+        "old_text": " ├ OPEN-GEN-II-7B (GEN-OPEN-UVJET-ALPHAF) | α_f from the UV jet; verify/correct/reject |α_f|≳0.012; state the normalization vs σ_f",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1223,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 330,
+        "id": "GEN-OPEN-UVJET-ALPHAF",
+        "status": "ACTIVE",
+        "atlas_literal_lines": [
+          1223
+        ],
+        "scope": "UV-jet amplitude and cascade threshold, L1223; model-dependent."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-APEX-SLOT",
+      "home": 1032,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "RETRACTED_ID_PRESERVED",
+      "action": "RETAIN_RETRACTED_ID_NONUSE",
+      "scope": "`[RETRACTED]` `[RID preserved: GEN-OPEN-APEX-SLOT]` **Former apex–UV slot identity.** The v2.8.4 `[RESULT]` identifying the Jacobi \\(d\\)-mode with a physical transverse/out-of-plane UV slot is withdrawn. In Genesis, \\(s,c,d\\) are each vectors in the same two-dimensional \\(B\\)-carrier; orthogonality of Jacobi coefficient rows is in node-label space and does not establish an additional physical state-carrier direction. The distinct \\(d\\)-mode label and its primitive seed calculations remain valid. A physical transverse/UV embedding requires an explicit enlarged carrier, metric, embedding and source map and remains `[OPEN]`.",
+      "repair": "Retain exact historical RET key: withdrawn identity of Jacobi d-mode with physical out-of-plane UV slot. Jacobi row orthogonality in label space does not enlarge the shared 2D B-carrier; d-label and primitive seed values remain. D is an operator coefficient, not geometric direction. Any new physical embedding requires enlarged carrier, metric, embedding and source map; distinct OPEN question, not reopening the withdrawn proposition. No source localization or HINDEX bound. L1174/L1216 reference only.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-11",
+        "A-GEN-13",
+        "A-GEN-18",
+        "A-GEN-24",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 380,
+        "decl_text": "`[RETRACTED]` `[RID preserved: GEN-OPEN-APEX-SLOT]` **Former apex–UV slot identity.** The v2.8.4 `[RESULT]` identifying the Jacobi \\(d\\)-mode with a physical transverse/out-of-plane UV slot is withdrawn. In Genesis, \\(s,c,d\\) are each vectors in the same two-dimensional \\(B\\)-carrier; orthogonality of Jacobi coefficient rows is in node-label space and does not establish an additional physical state-carrier direction. The distinct \\(d\\)-mode label and its primitive seed calculations remain valid. A physical transverse/UV embedding requires an explicit enlarged carrier, metric, embedding and source map and remains `[OPEN]`.",
+        "statement_ranges": [
+          [
+            380,
+            382
+          ],
+          [
+            1271,
+            1271
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              380,
+              382
+            ],
+            "text": "`[RETRACTED]` `[RID preserved: GEN-OPEN-APEX-SLOT]` **Former apex–UV slot identity.** The v2.8.4 `[RESULT]` identifying the Jacobi \\(d\\)-mode with a physical transverse/out-of-plane UV slot is withdrawn. In Genesis, \\(s,c,d\\) are each vectors in the same two-dimensional \\(B\\)-carrier; orthogonality of Jacobi coefficient rows is in node-label space and does not establish an additional physical state-carrier direction. The distinct \\(d\\)-mode label and its primitive seed calculations remain valid. A physical transverse/UV embedding requires an explicit enlarged carrier, metric, embedding and source map and remains `[OPEN]`.\n\nThe 9C off-diagonal \\(D\\) remains a differently typed operator coefficient; no geometric “in-plane versus apex” theorem is inferred from that type distinction. OPEN M remains unresolved, and no primitive seed ratio localizes the missing UV source to a proved physical slot."
+          },
+          {
+            "range": [
+              1271,
+              1271
+            ],
+            "text": "- [RID: GEN-OPEN-APEX-SLOT] :: **RETRACTED as `[RESULT]`** — former apex–UV slot identity conflated node-label Jacobi orthogonality with state-carrier geometry. Retain \\(d\\)-mode label/seed; physical transverse/UV embedding remains `[OPEN]` and requires explicit enlarged carrier/metric/source map. Historical `apex_uv_frame_map.py` retained as provenance."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1032,
+        "id": "GEN-OPEN-APEX-SLOT",
+        "old_text": "GEN-OPEN-APEX-SLOT RET | former apex–UV slot identity withdrawn: Jacobi row orthogonality is node-label space, not extra carrier direction; physical transverse embedding OPEN (enlarged carrier+metric+embedding+source map) | ≡ TRIAD CN-01 (carrier V≅ℝ² vs mode product V³; d-block retained) | @GEN§2",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1032,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1174,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1216,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 380,
+        "id": "GEN-OPEN-APEX-SLOT",
+        "status": "RETRACTED_ID_PRESERVED",
+        "atlas_literal_lines": [
+          1032,
+          1174,
+          1216
+        ],
+        "scope": "Former apex–physical UV slot identity; L1032/1216. Not an open task of same proposition; embedding remains OPEN separately."
+      },
+      "reference_only_loci": [
+        {
+          "line": 1174,
+          "text": "(GEN-OPEN-WPHASE, -WPHASE-GSPLIT, TRIAD T6S/T6T imports, GEN-OPEN-APEX-SLOT, -TRIAD-PHASE-IMPORT, *GEN:moment-closure, GEN-OPEN-PHASE-MOMENT, *GEN:OPEN1A-candidates: single nodes in D4a.L2; consumed here by UVM)",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1216,
+          "text": " ├ UVM-OPEN-APEX (OPEN-M-2G) REDEFINED [7] | any physical apex/UV relation needs a new enlarged carrier, metric, embedding and source map (≡ GEN-OPEN-APEX-SLOT)",
+          "role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-HINDEX",
+      "home": 1145,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "CLOSED_INDEX_TYPE_CONDITIONAL_LOWERING",
+      "action": "RETAIN_CLOSED_INDEX_SCOPE",
+      "scope": "**OPEN-GEN-II-HINDEX — Source-block index placement for $H$** [RID: GEN-OPEN-HINDEX]",
+      "repair": "CLOSED for index type in §6.8 scalar-M face-gauge equation, not every vector update map. Covector norm ||H||_B²=λ_max(B⁻¹HᵀB⁻¹H), H=σB double σ²; vector-reading fork is FAIL for these types, not universally invalid for vector operators. On declared covariant symmetric M, matched squared singular/eigenvalue convention and |g| anchor; keep source-to-physical lowering and actual UV source amplitude OPEN. Source-reported PI/independent checks attributed, not rerun. No new proof or physical 9C selection.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-13",
+        "A-GEN-17",
+        "A-GEN-18",
+        "A-GEN-21",
+        "A-GEN-23",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 385,
+        "decl_text": "**OPEN-GEN-II-HINDEX — Source-block index placement for $H$** [RID: GEN-OPEN-HINDEX]",
+        "statement_ranges": [
+          [
+            385,
+            411
+          ],
+          [
+            1277,
+            1277
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              385,
+              411
+            ],
+            "text": "**OPEN-GEN-II-HINDEX — Source-block index placement for $H$** [RID: GEN-OPEN-HINDEX]\n\nStatus: **CLOSED for index type (v2.7.7); physical lowering bridge conditional** | by 9B-style index-placement trace  \nResolution: under the §6.8 scalar-M face-gauge source equation, the zeroth-order source block $H$ is **covector-valued**: $S=Hx\\in\\Pi_\\perp^*$. The further identification $S_f=Bc_f$ is an admitted lowering choice whose physical uniqueness is not supplied by tensor type/covariance alone (GCL-03). The physical output amplitude therefore contracts with the **inverse** metric, $|S|^2_{B^{-1}}=S^\\top B^{-1}S$, giving $|Hx|^2_{B^{-1}}=x^\\top H^\\top B^{-1}Hx$. Relative to the input amplitude $|x|^2_B=x^\\top Bx$, the generalized eigenproblem is $H^\\top B^{-1}H\\,v=\\lambda Bv$, so the $B$-native source-block norm entering $c_0$ is\n$$\\|H\\|_B^2=\\lambda_{\\max}\\!\\left(B^{-1}H^\\top B^{-1}H\\right).$$\nChecksum: $H=\\sigma B$ (pure metric lowering) gives $B^{-1}(\\sigma B)B^{-1}(\\sigma B)=\\sigma^2 I$ — a **double** eigenvalue $\\sigma^2$, confirming norm $|\\sigma|$ with no hidden normalization fork.\n\n| Claim | Status |\n|---|---|\n| $H$ is covector-valued under the §6.8 / 9B index calculus | `[THM]` `[scope: scalar-M / face-gauge source equation]` |\n| Numerator norm is $\\lambda_{\\max}(B^{-1}H^\\top B^{-1}H)^{1/2}$ | `[DEF/ALG]` |\n| $H=\\sigma B\\Rightarrow\\|H\\|_B=\\lvert\\sigma\\rvert$ (double root $\\sigma^2$) | `[CERT checksum]` |\n| Euclidean $\\|H\\|$ | `[diagnostic only]` |\n| Vector-valued norm $B^{-1}H^\\top BH$ | `[FAIL as HINDEX norm]` unless OPEN M changes the source index — at $H=\\sigma B$ it gives eigenvalues $\\{\\tfrac94\\sigma^2,\\tfrac14\\sigma^2\\}$, exhibiting the concrete hidden fork (spurious $3/2$, $1/2$ factors) |\n\n`[CERT]` **Norm-convention unification (v2.7.7 cross-check).** On the 9C admissible family \\(M_{\\rm spin2}(g,D)\\), the HINDEX squared singular-value spectrum equals the squared \\(B\\)-native eigenvalue spectrum:\n\\[\n\\mathrm{spec}(B^{-1}M^\\top B^{-1}M)=\\{\\lambda^2:\\lambda\\in\\mathrm{spec}(B^{-1}M)\\}.\n\\]\nFor the covariant scalar block \\(M=gI\\),\n\\[\n\\mathrm{spec}(B^{-1}M)=\\{2g,2g/3\\},\\qquad\n\\mathrm{spec}(B^{-1}M^\\top B^{-1}M)=\\{4g^2,4g^2/9\\},\n\\]\nso the associated singular values are \\(\\{2|g|,2|g|/3\\}\\). Thus \\(\\|H\\|_B\\) (HINDEX) and \\(\\|M\\|_B\\) (CHECK-GEN-II-7B-NORM) use one matched \\(B\\)-native convention; \\(c_0=\\|H\\|_B/\\|M\\|_B\\) is matched-raising by construction.\n\nProvenance: trace and checksum executed by PI (`independent_hindex_trace.py`); independently re-verified including the `[FAIL]`-alternative eigenvalues and the norm-unification cross-check (`hindex_verification.py`). The norm-convention guard is lifted for objects explicitly defined with the stated lowering; numerical $\\|H\\|_B$ values may enter the $0.024$ target **provided** the source object uses this norm and the physical vector→covector bridge is separately declared. The remaining OPEN M deliverable is exactly the v2.7.5/v2.7.6 statement: derive the actual UV values of $\\|H\\|_B$ and $g$."
+          },
+          {
+            "range": [
+              1277,
+              1277
+            ],
+            "text": "- [RID: GEN-OPEN-HINDEX] :: source-block index trace for $H:\\Pi_\\parallel\\to\\Pi_\\perp$ — CLOSED (v2.7.7): covector-valued; $\\|H\\|_B^2=\\lambda_{\\max}(B^{-1}H^\\top B^{-1}H)$; $H=\\sigma B$ checksum double root $\\sigma^2$; vector-reading `[FAIL]` ($\\{9/4,1/4\\}\\sigma^2$ fork); norm unified with $\\|M\\|_B$ on admissible family :: `[THM]`/`[DEF/ALG]`/`[CERT]` `[scope: scalar-M / face-gauge source equation]` — `independent_hindex_trace.py` (PI), `hindex_verification.py` (independent re-verification, all PASS)"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1145,
+        "id": "GEN-OPEN-HINDEX",
+        "old_text": "GEN-OPEN-HINDEX THM/CERT | sc: scalar-M / face gauge | H is covector-valued under the §6.8/9B calculus; H=σB ⇒ double root σ² ⇒ ‖H‖_B=|σ|; the vector norm B⁻¹HᵀBH FAIL ({9/4,1/4}σ² fork); on the 9C family spec(B⁻¹MᵀB⁻¹M)={λ²}, so ‖H‖_B and ‖M‖_B use one convention | physical vector→covector bridge must be declared separately | cert independent_hindex_trace.py, hindex_verification.py | @GEN§2",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          883,
+          "D4a.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1029,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1145,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 385,
+        "id": "GEN-OPEN-HINDEX",
+        "status": "CLOSED_INDEX_TYPE_CONDITIONAL_LOWERING",
+        "atlas_literal_lines": [
+          883,
+          1029,
+          1145
+        ],
+        "scope": "HINDEX index trace only, L1145; physical lowering not selected."
+      },
+      "reference_only_loci": [
+        {
+          "line": 883,
+          "text": "T-6s operators | H₊=BJ_Q, H₋=−BJ_Q, H_total=(1−g₂)BJ_Q (covariant construction, not seed vector); ‖H‖_B ≡ GEN-OPEN-HINDEX norm (definition only; norm owner D4b)",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1029,
+          "text": "TRIAD-ALG-T6S-COHERENT-CONJUGATE-FAMILY ALG | J_Q facts (L1); W(J_Qs)/W(s)=i, W(c₀^[3])/W(s*)=iκQ_s; both policies leading child phase −π/2; ‖H_total‖_B=|1−g₂|; g₂∈ℝ: ‖H_total‖_B≤1 ⇔ 0≤g₂≤2 (max 1 at endpoints, 0 at g₂=1) | ¬ selection of interval; ¬ lowering; RET \"any coherent source cannot raise the norm\" | <GEN-OPEN-HINDEX (definition, D4b) | >GEN (imported as CAND), OPEN-M | @TRIAD§6.15",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-GENII-ARCHIVE",
+      "home": 1039,
+      "layer": "D4a.PROVENANCE",
+      "type": "PROPOSED_EXCLUSION",
+      "lifecycle_status": "RESOLVED_ARCHIVAL",
+      "action": "EXCLUDE_ACTIVE_SCIENCE_KEEP_PROVENANCE",
+      "scope": "**OPEN-GEN-II-ARCHIVE — Genesis II correction/rejection recovery** [RID: GEN-OPEN-GENII-ARCHIVE]",
+      "repair": "RESOLVED v2.2 historical migration patch. B7a historical/provenance pointer L1039–1054, not a theorem or active obligation. Preserve exact RID, migrated OPEN1C, seeds/shadow, corrected sign/phase, FAIL records and reduced race observations at their own homes; threshold remains HYP in 7B. Historical artifact-attachment assertion is not present complete byte custody; missing original census/other sources and prior evidence checks remain separate. Exclude only from active scientific nodes/frontier; keep historical registry pointer, provenance and G5 custody obligation.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-07",
+        "A-GEN-23",
+        "A-GEN-24"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 415,
+        "decl_text": "**OPEN-GEN-II-ARCHIVE — Genesis II correction/rejection recovery** [RID: GEN-OPEN-GENII-ARCHIVE]",
+        "statement_ranges": [
+          [
+            415,
+            427
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              415,
+              427
+            ],
+            "text": "**OPEN-GEN-II-ARCHIVE — Genesis II correction/rejection recovery** [RID: GEN-OPEN-GENII-ARCHIVE]\n\nStatus: **RESOLVED (v2.2)** | Archival/provenance patch complete  \nResolution: The May 22 Genesis II results are now artifact-attached (`genesis_k4_route_census.py` all PASS; `genesis_birth_race_model.py`) and migrated into the live ledger:\n- OPEN 1C closed `[THM]` (§1, §2, §6.5).\n- Vector apex seeding $G_{3,d}(s,c,0)$, $Q_{d,1}^{[s^3]}=\\tfrac{7}{1024}Q_s^3$, $\\Delta Q_s^{(4)}$ shadow: `[ALG verified]` (§6.5).\n- Corrected $J_Q$, birth-symmetry sign (`GEN-ALG-BIRTH-SYMMETRY-SEED`), phase-drift law: `[ALG]` (§6.6).\n- HYP-A, HYP-C, incoherent seeding, smooth-$\\chi$: established `[FAIL]` (Appendix B).\n- Saturation ceiling $Q_d^*\\approx1.13\\times10^{-2}$ and control value $Q_d(n_{\\rm ctrl})\\approx5.6\\times10^{-3}$: `[RESULT]` `[scope: reduced birth-race model]` (§6.6).\n- Cascade threshold $|\\alpha_f|\\ge0.012$: routed to OPEN-GEN-II-7B as `[HYP]`.\n\nResidual recovery item: none. SG-14 no longer gates these items; the model-dependent saturation numerics and $\\alpha_f$ threshold retain explicit scope tags pending full UV-dynamics confirmation.\n"
+          }
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "prior_B7a": "| GEN-OPEN-GENII-ARCHIVE | 415 | LIFECYCLE_ID | CLOSED_LIFECYCLE | D4a historical/provenance pointer L1039–1054 | RESOLVED v2.2 as archival/provenance patch, not assertion of present complete byte custody or universal physics. Migrated claims, rejected hypotheses and conditional reduced-model numerics remain at respective homes; alpha_f threshold HYP routed to 7B. Distinguish current custody debt. |",
+      "prior_B8b": {
+        "source_line": 415,
+        "id": "GEN-OPEN-GENII-ARCHIVE",
+        "status": "RESOLVED_ARCHIVAL",
+        "atlas_literal_lines": [],
+        "scope": "No literal Atlas ID; draft provenance-only exclusion with Appendix B and recovery record, not open scientific result."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_PROVENANCE_ONLY",
+        "reason": "RESOLVED v2.2 historical migration patch. B7a historical/provenance pointer L1039–1054, not a theorem or active obligation. Preserve exact RID, migrated OPEN1C, seeds/shadow, corrected sign/phase, FAIL records and reduced race observations at their own homes; threshold remains HYP in 7B. Historical artifact-attachment assertion is not present complete byte custody; missing original census/other sources and prior evidence checks remain separate. Exclude only from active scientific nodes/frontier; keep historical registry pointer, provenance and G5 custody obligation.",
+        "registry_reference": {
+          "range": [
+            1039,
+            1054
+          ],
+          "old_text": "*GEN:P4 THM | ΔQ_d^(4)=−Q_d²−⅛Q_sI_ds−3/32Q_sω_ds−1/27Q_cI_dc+7/108Q_cω_dc−5/12ω_dsI_ds−⅛ω_ds²−5/9ω_dcI_dc−⅙ω_dc²+1/36Q_sI_dc−7/48Q_sω_dc+1/18I_dsI_sc+7/72I_dsω_sc+⅙Q_cI_ds+⅜Q_cω_ds+⅓I_dcI_sc+¼I_dcω_sc; vanishing channels d²s, d²c, scd; torque ratios (5/12)/(1/8)=(5/9)/(1/6)=10/3; incidence (1/6)/(1/8)=4/3; RES chiral-torque engine, not scalar-capacity engine | art GEN-ART-P4-PRIMITIVE | SG-2: pure-d six-step coefficient −Q_d² (THM checksum); −½Q_d² one-step artifact FAIL; old scalar quartic law FAIL | >TRIAD T-6u, OPEN-M | @§6.5\nGEN-THM-DELTA-QC THM | ΔQ_c^(4)=2cᵀBG_{3,c}(s,c,0): standalone =⅓Q_c²+¼(I_sc+ω_sc)²+5/16ω_sc²≥0; K4 shadow (d=0) =⅓Q_c²+¼(I_sc+19/24ω_sc)²+359/2304ω_sc²≥0; channels [c³]=⅓Q_c², [c,s²]=¼Q_sQ_c+½I_scω_sc+⅜ω_sc², [s,c²]=[s³]=0; RES universal chiral pump, no safe surface except c=0 (OPEN 1C CLOSED) | cert genesis_k4_route_census.py + 2-route SymPy | @§6.5\nGEN-ALG-P4-DRIFT-IDENTITY ALG (v2.10) | sc: six-step block map Z↦L⁶Z+G₂(Z)+G₃(Z)+O(‖Z‖⁴) of §6.4, Q_d=dᵀBd, d′ the d-component of the image | Q_d(d′)−Q_d(d)=2dᵀBG_{2,d}(Z)+[2dᵀBG_{3,d}(Z)+Q_d(G_{2,d}(Z))]+O(‖Z‖⁵) (cubic term first, quartic bracket second); with L⁶=I (GEN-THM-LIN-ORDER6) and G₂=0 (§6.4) ⇒ 𝒫₄=ΔQ_d^(4)=2dᵀBG_{3,d}, and G_{3,d}(s,c,0)=½B⁻¹∇_d𝒫₄|_{d=0}; the printed ΔQ_d^(4) reproduces the printed seeds Q_{d,1}^[s³]=7/1024Q_s³, Q_{d,1}^[c³]=61/34992Q_c³ ([indep-INB] gates G7a, G7b) | d-mode analogue of GEN-THM-DELTA-QC, distinct from it | ¬ an independent certificate of the ΔQ_d^(4) coefficients (GEN-ART-P4-PRIMITIVE [custody-A]); G₂=0 rests on §6.4 (original source [custody-A], independent route there) | >TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC premise (TRIAD v1.7 still holds the import at gen-v2.8.7; F30) | atlas-checked (3 Nov 2026, by hand; records/gen/ATLAS_ADVISORY_GEN_INBOX_20261103.md §6) | @§6.5\n*GEN:NF-vs-primitive-sign THM | pure c³: NF healing −Q_c(Q_s+Q_c) vs primitive +⅓Q_c²; opposite in their constructions | ¬ passive representation change explains it (Candidate B deferred); different objects in different declared constructions, no verified passive conjugacy (GEN v2.9 wording) | @§1,§6.5\nGEN-ART-G3D-SEED ALG | G_{3,d}(s,c,0) four channels closed form; Q_d,1^[s³]=7/1024Q_s³ (leading); Q_d,1^[c³]=61/34992Q_c³ (suppressed ~Q_s⁶ at Q_c=κ²Q_s³) | ≡ TRIAD T6U values | @§6.5\nGEN-ART-DELTA-QS-SHADOW ALG | ΔQ_s^(4)|shadow=¼Q_s²+5/9Q_sQ_c−2/9I_sc²−19/36I_scω_sc; I_sc=0: ¼Q_s²+5/9Q_sQ_c; Q_s-freeze as theorem FAIL | @§6.5\nGEN-ALG-BIRTH-SYMMETRY-SEED ALG | s³-seeded apex, d₀=0: I_ds^(1)=ω_ds^(1)=−Q_s²/16 ⇒ φ_ds^(1)=π+arctan(√3/2)≈3.8553 (3rd quadrant); D_birth^[s³]=7/512Q_s³=2Q(V_s), the selected seeded-vector radial channel — distinct from the seeded-state amplitude Q(V_s)=Q_{d,1}^[s³]=7/1024Q_s³ and not by itself a demonstrated complete next-block increment | old ω=−I and second-quadrant branch FAIL (GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT) | the former §6.6 [THM] grade is a corrected claim (GEN App. B), values unchanged | ≡ TRIAD T6U I_{V_s,s} (TRIAD v1.7 imports it as [THM]; F30) | exact evaluation at seed GEN-ART-G3D-SEED; also from the printed 𝒫₄ through GEN-ALG-P4-DRIFT-IDENTITY ([indep-INB] gate G8) | >D4b phase-bridge harness (cross-reference there) | @§6.6\n\n#### phase bridge / cascade moments (GEN primitive 𝒫₄ layer; UV/network mechanisms in D4b)\n*GEN:uniform-phase-sink ALG | ⟨𝒫₄⟩_ind.phase=−Q_d²−1/12Q_dQ_s−1/9Q_dQ_c≤0; cascade needs nonuniform/birth-correlated/plateau/network moments (SG-3) | @GEN§6.6\n*GEN:moment-closure ALG·s | scalar closure needs ℳ_phase={m^C,m^S,m^CS,m^S2,m^CC_transfer,m^CS_transfer}; cascade ⇔ ⟨𝒫₄⟩>0 | GEN v2.10 §6.6: coarse closure ansatz, not a basis of the 13-moment space (no map asserted) | @§6.6\nGEN-OPEN-PHASE-MOMENT ALG/RES | ⟨𝒫₄⟩ linear in exactly 13 moments {1,c_dc,c_dcc_sc,c_dcs_dc,c_dcs_sc,c_ds,c_dsc_sc,c_dss_ds,c_dss_sc,s_dc,s_dc²,s_ds,s_ds²}; birth gauge (I_sc=0, φ_dc=0, Q_c=κ²Q_s³, Q_d=bQ_s³): ⟨𝒫₄⟩∼−Q_s³√b[⅛⟨cosφ_ds⟩+√3/16⟨sinφ_ds⟩]+O(Q_s⁴); cascade-necessary ⟨cosφ_ds⟩+(√3/2)⟨sinφ_ds⟩<0 ⇔ ⟨cos(φ_ds−δ)⟩<0, tanδ=√3/2 (δ≈40.9°) | sc: primitive 𝒫₄, birth gauge, leading order | @§2 OPEN 1A\n*GEN:plateau-bridge ALG·s | Q̇_k=−Q_k² ⇒ Q_k(t)=q_k/(1+q_kt); Φ_ab(∞)=Φ_ab(0)−(2√3/3)log(q_a/q_b); plateau maps birth phases to amplitude-ratio memory, does not randomize | <μ6 | @§6.6\nGEN-ART-JQ-PHASEDRIFT ALG | Δθ_u=(J_Qu)ᵀBG_{3,u}/Q_u (uᵀBJ_QG has wrong sign); Euclidean (√3/2)[[0,1],[−1,0]] FAIL for B | GEN-FAIL-OLD-JQ | @§6.6\n*GEN:phase-drift-law ALG | birth gauge, leading in Q_s: Δθ_s=−(19√3/2592)Q_s(16Q_s²+27); Δθ_d=−(√3/4536)Q_s(848Q_s²+783); Δφ_ds=−(√3/18144)Q_s(1264Q_s²−459); flip Q_s*=√(459/1264)≈0.603; Q_s∈(0,0.1] cascade-favorable; race drift ≈23°; RES phase coherence not the bottleneck | old law (Q_s=1, 175× error, wrong sign) FAIL (GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT) | @§6.6\nGEN-ART-SATURATION RES | sc: reduced birth-race model (genesis_birth_race_model.py, checksum_v272.py) | full-𝒫₄ race fixed point Q_d*≈1.13e−2 (shear 1.133e−2, recoil 1.166e−2) ≈23% of Q_d,thresh=0.05; control-loss Q_d(n_ctrl)≈5.6e−3 for Q_s,0∈[1e−3,1e−2], 2.3e−3 at Q_s,0=5e−2; max scanned 5.67e−3; identical-cell aggregation m𝒫₄ cannot move the 𝒫₄=0 zero ⇒ 𝒫₄-only cascade impossible in this model | ¬ theorem over arbitrary ℳ_phase; ¬ full UV | @§6.6"
+        },
+        "exact_key_required": true,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-RESOLVENT-SOFTMODE",
+      "home": 1224,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_GENERAL_RESOLVENT_FRONTIER",
+      "scope": "**OPEN-GEN-II-9 — Exact constrained resolvent and soft-mode susceptibility** [RID: GEN-OPEN-RESOLVENT-SOFTMODE]",
+      "repair": "Distinguish closed scalar-M resolvent/eigensystem/susceptibility and generic projection results from general L_C=tau_L I−ΔM_f−M_spin2 task. Inverse only off poles; sign(m) projector assignment, zero eigenvector chart and generic one-B signature exceptions remain owner referrals. Saddle-node condition ALG structure only; conditional two-B PSD under declared S_f=Bc_f does not select physical lowering, sign, energy, source, pole limiting path or establish dominance. 9C extra raw-array premise, not forced by 9B. No new theorem or count of closed scalar substeps.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-13",
+        "A-GEN-14",
+        "A-GEN-15",
+        "A-GEN-16",
+        "A-GEN-17",
+        "A-GEN-20"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 430,
+        "decl_text": "**OPEN-GEN-II-9 — Exact constrained resolvent and soft-mode susceptibility** [RID: GEN-OPEN-RESOLVENT-SOFTMODE]",
+        "statement_ranges": [
+          [
+            430,
+            459
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              430,
+              459
+            ],
+            "text": "**OPEN-GEN-II-9 — Exact constrained resolvent and soft-mode susceptibility** [RID: GEN-OPEN-RESOLVENT-SOFTMODE]\n\nStatus: ACTIVE | Absorbed from `DSN_GENESIS_II_UV_PATCH_v0.1`  \nQuestion: Does the soft mode structurally dominate the susceptibility of the constrained lift system at the saddle-node transition?\n\n`[COR]` Prior premature `[THM]` claims downgraded (see Appendix B):\n- Soft-mode resolvent singularity governs critical lift: `[THM]` → `[ALG structure]`\n- Resonance-assisted saddle-node is exact: `[THM]` → `[HYP]` → `[THM]` target\n- Projection nontriviality resolved: `[RESULT]` → `[OPEN]`\n\nClosed sub-item:\n- Exact resolvent under scalar-M ansatz $M=gI$: `[ALG]` ✓ `[scope: scalar-M ansatz]`  \n  $((\\tau-g)I - \\Delta M_f)^{-1} = ((\\tau-g)I + \\Delta M_f)/((\\tau-g)^2 - \\kappa_f^2)$\n\nClosed under scalar-M (OPEN-GEN-II-9A, v2.3 — see §6.9, artifacts `resolvent_soft_mode.py`, `chi_susceptibility.py`):\n1. Scalar-M eigendecomposition $\\lambda_\\pm=(\\tau-g)\\mp\\operatorname{sgn}(m)\\kappa_f$, $\\kappa_f=|m||w|$: `[THM]` `[scope: scalar-M ansatz]` ✓\n2. Pole–projector map with explicit $\\operatorname{sgn}(m)$ (the pole at $\\tau-g=+\\kappa_f$ carries $\\Pi_+$ for $m>0$ and $\\Pi_-$ for $m<0$; $v_+=(\\mu_1,\\mu_2-|w|)$ spans the range of $\\Pi_+$): `[ALG]` ✓; limiting-path definition of the physical soft branch: `[OPEN]`\n3. Projection nontriviality under the scalar-M ansatz — $R_{\\rm soft}\\neq0$ generically at $H_0=J_Qs_*$, both pairings (“generically”: off the residue zero set — one line for $R^{(E)}_+$, two lines for $R^{(B)}_+$ in $s_*$-space, §6.9): `[ALG]` ✓ `[scope: scalar-M ansatz]` (residue sign convention-dependent — Euclidean PSD, $B$ indefinite); beyond the scalar-M ansatz: `[OPEN]`\n4. Scalar susceptibility $\\chi_E,\\chi_B$ closed-form with soft-pole numerators: `[ALG]` ✓ `[convention-dependent numerator]`\n\nActive sub-items (in order):\n1b. General eigendecomposition of $L_{\\mathbb{C}} = \\tau I - \\Delta M_f - M_{\\rm spin2}$ once OPEN M supplies $M_{\\rm spin2}$: `[OPEN]`\n5. Saddle-node nucleation condition on $(w, \\alpha_f, \\tau, \\sigma_f)$: `[ALG structure]` — soft residue is PSD **conditional on the declared $B$-lowering $S_f=Bc_f$**; covector type is closed but the physical lowering bridge remains OPEN (9B PARTIAL). Exact value still depends on OPEN M $M_{\\rm spin2}$; not yet `[THM]`.\n\nDependencies:\n- $\\Delta M_f(w)$ — available `[ALG]` from §6.8\n- $M_{\\rm spin2}$ — `[OPEN]` under OPEN M\n- Source pairing — PARTIAL after GCL-03: covector type is closed; $S_f=Bc_f$ is a declared lowering bridge, not uniquely forced by tensor type/covariance. Conditional on that lowering, the residue is PSD. $\\tau$-coupling algebra is exact for the branch $K=\\tau I-\\Delta M_f$, while physical sign/energy-branch selection is reopened by GCL-02\n- $M_{\\rm spin2}$ anisotropy — `[OPEN-GEN-II-9C]`; diagonal splitting $-2m\\,\\Im w$ gives $B$-self-adjointness under the additional raw-array premise $K^\\top B=BK$ (`GEN-OPEN-MSPIN2-ANISO`; not required by the 9B type contract) (generalization beyond scalar-M)\n"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1224,
+        "id": "GEN-OPEN-RESOLVENT-SOFTMODE",
+        "old_text": " ├ OPEN-GEN-II-9 (GEN-OPEN-RESOLVENT-SOFTMODE) | 1b general eigendecomposition of L_ℂ=τI−ΔM_f−M_spin2; 5 saddle-node condition on (w,α_f,τ,σ_f) [ALG·s; residue PSD only if S_f=Bc_f]; sub-step 3 (projection nontriviality) closed only under the scalar-M ansatz, OPEN beyond it (scope words GEN v2.9)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1224,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 430,
+        "id": "GEN-OPEN-RESOLVENT-SOFTMODE",
+        "status": "ACTIVE",
+        "atlas_literal_lines": [
+          1224
+        ],
+        "scope": "General exact resolvent; scalar-M substeps closed, L1224."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-SOURCE-PAIRING",
+      "home": 1143,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "PARTIAL",
+      "action": "RETAIN_TYPE_CLOSED_BRIDGE_OPEN",
+      "scope": "**OPEN-GEN-II-9B — Source index type and lowering bridge** [RID: GEN-OPEN-SOURCE-PAIRING]",
+      "repair": "Covector source index type closed; physical lowering not uniquely forced by covariance. Given S_f=Bc_f, c_fᵀBΠ₊Bc_f=|Π₊Bc_f|²≥0 and generically nonzero, not physical uniqueness or one-B identity. 9B-tau printed +2aτ reconstructs for K_-; K_+ flips cross term, same determinant factor. Separate τ_L I versus τ_L B type, local multiplier vs dyadic τ; physical operator sign/energy/minimum remain OPEN. At poles require compatibility and norm. Existing module key not independent new theorem.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-13",
+        "A-GEN-14",
+        "A-GEN-15",
+        "A-GEN-16",
+        "A-GEN-17",
+        "A-GEN-20",
+        "A-GEN-21"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 462,
+        "decl_text": "**OPEN-GEN-II-9B — Source index type and lowering bridge** [RID: GEN-OPEN-SOURCE-PAIRING]",
+        "statement_ranges": [
+          [
+            462,
+            487
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              462,
+              487
+            ],
+            "text": "**OPEN-GEN-II-9B — Source index type and lowering bridge** [RID: GEN-OPEN-SOURCE-PAIRING]\n\nStatus: **PARTIAL** — covector index type closed; physical vector→covector lowering map remains OPEN after GCL-03.\n\n`[ALG]` The §6.8 stationarity equation is a covector equation: the Hessian/secular block maps the state vector to a covector and therefore \\(S_f\\) is covector-valued. This index-type conclusion is retained.\n\n`[COR]` The stronger v2.6 statement that covariance **forces** the specific lowering \\(S_f=Bc_f\\) is withdrawn. Tensor type/covariance alone do not uniquely select \\(B\\); choosing \\(B\\) as the physical lowering form requires an additional geometric/constitutive/event bridge.\n\n`[RESULT]` `[from: ALG]` **Conditional residue statement.** Given the declared lowering \\(S_f=Bc_f\\), the soft residue\n\\[\nc_f^\\top B\\Pi_+Bc_f=|\\Pi_+Bc_f|^2\\ge0\n\\]\nis PSD and generically nonzero. This remains an exact conditional algebraic result; it is not a uniqueness theorem for the lowering map.\n\n**9B-tau sign reconciliation (GCL-02).** The v2.8.4 §6.8 display used \\((\\Delta M_f+\\tau I)d_\\perp+S_f=0\\), while the documented numerator \\(+2a\\tau\\) reconstructs exactly from\n\\[\nK_-=\\tau I-\\Delta M_f.\n\\]\nFor \\(K_+=\\tau I+\\Delta M_f\\), the corresponding cross term has the opposite sign. The determinant factor alone cannot select the sign because \\(\\det(\\tau I+\\Delta)=\\det(\\tau I-\\Delta)\\). Therefore:\n\n- `[ALG]` retained: the full printed secular numerator/denominator reconstructs exactly **for** \\(K_-\\);\n- `[OPEN]`: the physical operator sign, energy branch and minimum selection must be re-derived from one typed energy/constraint equation;\n- the earlier sentence that the documented factor “fixes the physical soft branch” is withdrawn.\n\nThe \\(\\tau I\\) versus \\(\\tau B\\) multiplier-type distinction remains separate from the \\(\\pm\\Delta M_f\\) sign question.\n---"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1143,
+        "id": "GEN-OPEN-SOURCE-PAIRING",
+        "old_text": "GEN-OPEN-SOURCE-PAIRING ALG/OPEN | the covector type of S_f is closed; S_f=Bc_f is a declared lowering, not forced by tensor type; if S_f=Bc_f the residue c_fᵀBΠ₊Bc_f=|Π₊Bc_f|²≥0 and generically ≠0 | physical lowering OPEN (9B PARTIAL, GCL-03); RET v2.4 saddle-node FAIL (the one-B form is a diagnostic) | ≡ UVM-SOURCE-TYPE ALG (under S_f=Bc_f the soft residue is PSD) | @GEN§2,§6.9",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1143,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 462,
+        "id": "GEN-OPEN-SOURCE-PAIRING",
+        "status": "PARTIAL",
+        "atlas_literal_lines": [
+          1143
+        ],
+        "scope": "Covector index closed, physical lowering OPEN; L1143."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-MSPIN2-ANISO",
+      "home": 1144,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_ADDITIONAL_PREMISE",
+      "scope": "**OPEN-GEN-II-9C — conditional raw-array $B$-self-adjoint family** [RID: GEN-OPEN-MSPIN2-ANISO]",
+      "repair": "For symmetric arrays under added KᵀB=BK premise, diagonal split −2m Im w, family gI−m Im(w)σ₃+Dσ₁ and K=gI+(D−m Re w)P. Distinguish symmetric covariant Hessian and raised B-self-adjoint endomorphism; 9B typing does not impose raw-array premise. D free until actual spin-2 expression, B_* undefined and m sign unresolved. Zero of K not every constrained pole; g-domain and exact finite-g norm separate. One-B nonnegative diagnostic under added premise ≠ two-B variational residue; conditional algebra exact, physical admissibility/choice OPEN. No assertion of generic physical family or closed general 9.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-13",
+        "A-GEN-14",
+        "A-GEN-15",
+        "A-GEN-17",
+        "A-GEN-18",
+        "A-GEN-21"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 489,
+        "decl_text": "**OPEN-GEN-II-9C — conditional raw-array $B$-self-adjoint family** [RID: GEN-OPEN-MSPIN2-ANISO]",
+        "statement_ranges": [
+          [
+            489,
+            505
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              489,
+              505
+            ],
+            "text": "**OPEN-GEN-II-9C — conditional raw-array $B$-self-adjoint family** [RID: GEN-OPEN-MSPIN2-ANISO]\n\nStatus: ACTIVE | exact solution family to a declared raw-array modelling premise; physical-block selection remains OPEN M\n\n`[ALG]` `[CERT ×2]` **Conditional criterion (re-certified v2.7.6).** If one imposes the additional raw-array modelling premise $K^\\top B=BK$, then for symmetric $M_{\\rm spin2}$ it holds **iff** $(M_{\\rm spin2})_{11}-(M_{\\rm spin2})_{22}=-2m\\,\\Im w$. 9B's $(0,2)$ Hessian typing does **not** imply this premise; for any symmetric covariant Hessian $K$, the raised endomorphism $B^{-1}K$ is already $B$-self-adjoint in the correctly typed sense. Scalar $M_{\\rm spin2}=gI$ fails the additional raw-array condition when $\\Im w\\neq0$. Independently reconstructed a second time from documented §6.8 inputs only (artifact `mspin2_admissible_family.py`); the $\\tau B$-exclusion determinant cross-check independently confirms $\\mu_1=\\Re w$ and the $B$ identification.\n\n`[ALG]` **Admissible family (v2.7.6).** The complete solution space is the two-parameter family\n$$M_{\\rm spin2}(g,D) = gI - m\\,\\Im(w)\\,\\sigma_3 + D\\,\\sigma_1,$$\ni.e. forced diagonal $(g-m\\,\\Im w,\\ g+m\\,\\Im w)$, free off-diagonal $D$. Euclidean eigenvalues $g\\pm\\sqrt{D^2+m^2\\Im(w)^2}$; $B$-spectrum per CHECK-GEN-II-7B-NORM. The resulting secular operator collapses to\n$$K = gI + (D - m\\,\\Re w)\\,P,\\qquad P=\\begin{psmallmatrix}0&1\\\\1&0\\end{psmallmatrix},$$\nwith eigenvectors $(1,1)$, $(1,-1)$ shared with $B$, and soft mode at $g\\to|D-m\\,\\Re w|$. If the physical block is admissible, the OPEN-GEN-II-9 general eigendecomposition (item 1b) is closed-form immediate.\n\n`[INTERP]` **Eigenframe reading.** $B$-self-adjointness is exactly the condition that the spin-2 anisotropy cancels the $\\sigma_3$ ($\\Im w$) component of the face-lift obstruction $\\Delta M_f$, locking $K$ into the commutant algebra $\\mathrm{span}\\{I,P\\}$ of $B$. The $\\Re w$ component is not cancellable by the diagonal; it merges additively with $D$ in the off-diagonal.\n\n`[RESULT]` `[from: ALG]` `[scope: conditional raw-array premise]` **OPEN M target statement.** Any OPEN M construction that **chooses to impose the additional raw-array condition** \\(K^\\top B=BK\\) must produce diagonal split \\(-2m\\,\\Im w\\) exactly; its residual parameter content is the two scalars \\((g,D)\\), with \\(D\\) supplied by the instantiated §6.7 spin-2 sector and \\(g\\) entering the OPEN-GEN-II-7B cascade inequality. If the construction yields a different split, raw-array \\(B\\)-self-adjointness fails; this is a consistent outcome. It does not invalidate the **conditional** two-\\(B\\) PSD residue obtained when \\(S_f=Bc_f\\), and it does not physically select that lowering. The commutant simplification is forfeited; neither branch is presupposed.\n\nSignificance (corrected scope): under the additional raw-array premise, \\(\\Pi_\\pm\\) become \\(B\\)-orthogonal and the one-\\(B\\) expression \\(c_f^\\top B\\Pi_+c_f\\) is a nonnegative \\(B\\)-quadratic **diagnostic**. It is **not thereby identified** with the two-\\(B\\) variational residue \\(c_f^\\top B\\Pi_+Bc_f\\) conditional on \\(S_f=Bc_f\\), and no physical lowering map is selected. Positivity and equality of residue expressions are different statements. The off-diagonal \\((M_{\\rm spin2})_{12}=D\\) is fixed by the documented spin-2 sector (§6.7) once that sector is instantiated with an explicit expression. `[HYP]` pending OPEN M derivation of \\(M_{\\rm spin2}(x)\\). **No claim is made that the physical block lies in the admissible family.**"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1144,
+        "id": "GEN-OPEN-MSPIN2-ANISO",
+        "old_text": "GEN-OPEN-MSPIN2-ANISO ALG CERT×2 ·c | if the extra raw-array premise KᵀB=BK holds: it holds ⇔ (M_spin2)₁₁−(M_spin2)₂₂=−2m Im w; gI fails when Im w≠0; full family M_spin2(g,D)=gI−m Im(w)σ₃+Dσ₁; K=gI+(D−m Re w)P ∈ span{I,P} (B-commutant), eigenvectors (1,1),(1,−1), soft mode at g=|D−m Re w|; INTERP: cancels the σ₃ (Im w) part of ΔM_f | ¬ premise implied by 9B; ¬ physical block admissible; one-B quadratic ≠ two-B residue | cert mspin2_admissible_family.py | ≡ UVM-9C | @GEN§2,§6.9",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1144,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 489,
+        "id": "GEN-OPEN-MSPIN2-ANISO",
+        "status": "ACTIVE",
+        "atlas_literal_lines": [
+          1144
+        ],
+        "scope": "Conditional raw-array family known, physical block OPEN; L1144."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-FOAM-NETWORK",
+      "home": 1229,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_NETWORK_TASK_SCOPE",
+      "scope": "**OPEN M-foam — Network phase compatibility** [RID: GEN-OPEN-FOAM-NETWORK]",
+      "repair": "Question of coherent global phase locking, chirality-neutral averaging, boundary charges and curvature/torsion invariant of apex-correlated sourced-junction networks remains ACTIVE. Distinguish two local stationary solutions from compatible network gluing and physical minimum; local d-mode not physical source embedding. Preserve preparatory Regge/foam analysis while final coupling requires admitted metric/source/cluster. No coherent/incoherent endpoint extrapolation or new programme decision.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-05",
+        "A-GEN-07",
+        "A-GEN-08",
+        "A-GEN-19",
+        "A-GEN-20",
+        "A-GEN-25"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 509,
+        "decl_text": "**OPEN M-foam — Network phase compatibility** [RID: GEN-OPEN-FOAM-NETWORK]",
+        "statement_ranges": [
+          [
+            509,
+            512
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              509,
+              512
+            ],
+            "text": "**OPEN M-foam — Network phase compatibility** [RID: GEN-OPEN-FOAM-NETWORK]\n\nStatus: ACTIVE  \nQuestion: Do apex-correlated sourced-junction networks admit coherent global phase locking, chirality-neutral averaging, nontrivial boundary charges, or a foam curvature/torsion invariant?"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1229,
+        "id": "GEN-OPEN-FOAM-NETWORK",
+        "old_text": "OPEN M-foam (GEN-OPEN-FOAM-NETWORK) | global phase locking / chirality-neutral averaging / boundary charges / foam curvature invariant",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1229,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 509,
+        "id": "GEN-OPEN-FOAM-NETWORK",
+        "status": "ACTIVE",
+        "atlas_literal_lines": [
+          1229
+        ],
+        "scope": "Network phase compatibility, L1229."
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-KAPPA-RTG",
+      "home": 1205,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_DEPENDENT_COUPLING_OPEN",
+      "scope": "**OPEN 0 — Emergent coupling constant** [RID: GEN-OPEN-KAPPA-RTG]",
+      "repair": "Emergent κ_RTG=G_e/J_e only after nondegenerate hinge-star, smooth metric and explicit RTG-to-Regge map, with nonzero denominator in quotient domain. SG-10 prohibits free parameter or premature value; distinct κ_RTG from κ_phys, κ_f and model γ. OPEN M and OPEN0-Regge prerequisites for final physical coupling, not prohibition on preparatory dictionary/cluster work. Programme P3 scoped formal target not new adoption. L1227 frontier reference only.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-18",
+        "A-GEN-19",
+        "A-GEN-20",
+        "A-GEN-25",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 516,
+        "decl_text": "**OPEN 0 — Emergent coupling constant** [RID: GEN-OPEN-KAPPA-RTG]",
+        "statement_ranges": [
+          [
+            516,
+            519
+          ],
+          [
+            559,
+            560
+          ],
+          [
+            1138,
+            1142
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              516,
+              519
+            ],
+            "text": "**OPEN 0 — Emergent coupling constant** [RID: GEN-OPEN-KAPPA-RTG]\n\nStatus: ACTIVE | **BLOCKS** continuum gravity definition; **BLOCKED BY** OPEN M  \nQuestion: Define $\\kappa_{\\rm RTG} = \\mathcal{G}_e / J_e$ from the first nondegenerate hinge-star cluster after smooth metric branch and RTG-to-Regge map are constructed."
+          },
+          {
+            "range": [
+              559,
+              560
+            ],
+            "text": "**[SG-10]** $\\kappa_{\\rm RTG}$ cannot be defined before the smooth metric branch (OPEN M) and RTG-to-Regge map (OPEN 0-Regge) are established.  \nViolation: Asserting a value for $\\kappa_{\\rm RTG}$ before OPEN M and OPEN 0-Regge are closed."
+          },
+          {
+            "range": [
+              1138,
+              1142
+            ],
+            "text": "`[OPEN]` **Minimal curvature cluster.** Construct $\\mathcal{C}_{\\rm ref}$: closed fan around a hinge, face-adapted gluing, nonzero deficit angle, explicit RTG-to-edge-length map.\n\n`[OPEN]` **Emergent coupling.** After $\\mathcal{C}_{\\rm ref}$ and smooth metric branch: $\\kappa_{\\rm RTG} = \\mathcal{G}_e/J_e$.\n\n`[FAIL]` $\\kappa_{\\rm RTG}$ as a free parameter."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1205,
+        "id": "GEN-OPEN-KAPPA-RTG",
+        "old_text": "GEN-OPEN-KAPPA-RTG OPEN | κ_RTG=𝒢_e/J_e is defined only after 𝒞_ref and the smooth metric branch; κ_RTG as a free parameter FAIL (SG-10) | ≡ PROG P3 formal target (HYP; SG-PROG-3) | @GEN§6.11",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1205,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1227,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 516,
+        "id": "GEN-OPEN-KAPPA-RTG",
+        "status": "ACTIVE",
+        "atlas_literal_lines": [
+          1205,
+          1227
+        ],
+        "scope": "Emergent coupling, L1227; prerequisite metric and cluster."
+      },
+      "reference_only_loci": [
+        {
+          "line": 1227,
+          "text": "OPEN 0-Regge (GEN-OPEN-REGGE) → OPEN 0 (GEN-OPEN-KAPPA-RTG) | independent blocker of continuum gravity; feeds P3 (D1)",
+          "role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-REGGE",
+      "home": 1204,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "ACTIVE",
+      "action": "RETAIN_PREPARATORY_CLUSTER_CONTRACT",
+      "scope": "**OPEN 0-Regge — Minimal curvature cluster** [RID: GEN-OPEN-REGGE]",
+      "repair": "Construct minimal holonomy-consistent hinge-star C_ref: closed fan, face-adapted gluing, nonzero deficit angle, explicit RTG-to-edge-length map. Metric signature/positive-definiteness, simplex and shared-length consistency, physical bridge separately required; positive determinant alone insufficient. Independent blocker of final coupling, preparatory work permitted without declaring OPEN M closed. L218/L1227 cross-reference, no duplicating Programme P3 or adopting literature request.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-19",
+        "A-GEN-20",
+        "A-GEN-25",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 523,
+        "decl_text": "**OPEN 0-Regge — Minimal curvature cluster** [RID: GEN-OPEN-REGGE]",
+        "statement_ranges": [
+          [
+            523,
+            526
+          ],
+          [
+            559,
+            560
+          ],
+          [
+            1138,
+            1142
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              523,
+              526
+            ],
+            "text": "**OPEN 0-Regge — Minimal curvature cluster** [RID: GEN-OPEN-REGGE]\n\nStatus: ACTIVE | **BLOCKS** OPEN 0  \nQuestion: Construct the minimal holonomy-consistent hinge-star cluster $\\mathcal{C}_{\\rm ref}$ with closed fan, face-adapted gluing, nonzero deficit angle, and explicit RTG-to-edge-length map."
+          },
+          {
+            "range": [
+              559,
+              560
+            ],
+            "text": "**[SG-10]** $\\kappa_{\\rm RTG}$ cannot be defined before the smooth metric branch (OPEN M) and RTG-to-Regge map (OPEN 0-Regge) are established.  \nViolation: Asserting a value for $\\kappa_{\\rm RTG}$ before OPEN M and OPEN 0-Regge are closed."
+          },
+          {
+            "range": [
+              1138,
+              1142
+            ],
+            "text": "`[OPEN]` **Minimal curvature cluster.** Construct $\\mathcal{C}_{\\rm ref}$: closed fan around a hinge, face-adapted gluing, nonzero deficit angle, explicit RTG-to-edge-length map.\n\n`[OPEN]` **Emergent coupling.** After $\\mathcal{C}_{\\rm ref}$ and smooth metric branch: $\\kappa_{\\rm RTG} = \\mathcal{G}_e/J_e$.\n\n`[FAIL]` $\\kappa_{\\rm RTG}$ as a free parameter."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1204,
+        "id": "GEN-OPEN-REGGE",
+        "old_text": "GEN-OPEN-REGGE OPEN | minimal holonomy-consistent hinge-star cluster 𝒞_ref: closed fan, face-adapted gluing, nonzero deficit angle, explicit RTG→edge-length map; blocks OPEN 0 | >RTG-OPEN-REGGE-BRIDGE (P3, D1) | @GEN§6.11",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          218,
+          "D1.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          1204,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1227,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 523,
+        "id": "GEN-OPEN-REGGE",
+        "status": "ACTIVE",
+        "atlas_literal_lines": [
+          218,
+          1204,
+          1227
+        ],
+        "scope": "Minimal curvature cluster, L1204/1227."
+      },
+      "reference_only_loci": [
+        {
+          "line": 218,
+          "text": "RTG-OFN-OPEN-FRUSTRATION PARTIAL | nonintegrable loop data with curvature reading; settled: pure node-difference data integrable, node-only attributes add no edge connection; Q4 permits capacity; class-C capacity κ≠1 <NG-7B, GEN-OPEN-REGGE, GEN-OPEN-UV-LIFT",
+          "role": "SHARED_FRONTIER_MENTION"
+        },
+        {
+          "line": 1227,
+          "text": "OPEN 0-Regge (GEN-OPEN-REGGE) → OPEN 0 (GEN-OPEN-KAPPA-RTG) | independent blocker of continuum gravity; feeds P3 (D1)",
+          "role": "SHARED_FRONTIER_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-UVJET-SCOPE",
+      "home": 1149,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "lifecycle_status": "CONDITIONAL_RESULT_SCOPE_KEY",
+      "action": "RETAIN_CONDITIONAL_RESULT_NOT_NEW_TASK",
+      "scope": "- [RID: GEN-OPEN-UVJET-SCOPE] :: OPEN M constraint scoping — reduction to two UV scalars \\(\\{\\|H\\|,g\\}\\) is conditional on the additional 9C raw-array \\(B\\)-self-adjointness modelling premise plus the single-jet hypothesis; norm convention remains \\(B\\)-native and the 0.024 target retains reduced-wrapper scope :: `[RESULT]` `[scope: conditional on the listed 9C + single-jet premises]` — `open_m_constraint_scope.py` (historical verification retained)",
+      "repair": "Registry RESULT conditional on added 9C and single-jet; two-scalar simplification only after D supplied by instantiated §6.7 spin-2 sector and w,m,B_*, source/lowering, metric, state/window/constitutive data declared. B_* undefined/sign unknown. Norm B-native; large-positive-g requires controlled relative anisotropy, finite-g exact. 0.024 inherits reduced-wrapper HYP, not first-principles or certified deficit. No additional OPEN task or new theorem; L471/L579 references only.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-13",
+        "A-GEN-17",
+        "A-GEN-18",
+        "A-GEN-21"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1265,
+        "decl_text": "- [RID: GEN-OPEN-UVJET-SCOPE] :: OPEN M constraint scoping — reduction to two UV scalars \\(\\{\\|H\\|,g\\}\\) is conditional on the additional 9C raw-array \\(B\\)-self-adjointness modelling premise plus the single-jet hypothesis; norm convention remains \\(B\\)-native and the 0.024 target retains reduced-wrapper scope :: `[RESULT]` `[scope: conditional on the listed 9C + single-jet premises]` — `open_m_constraint_scope.py` (historical verification retained)",
+        "statement_ranges": [
+          [
+            1265,
+            1265
+          ],
+          [
+            340,
+            356
+          ],
+          [
+            1019,
+            1021
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1265,
+              1265
+            ],
+            "text": "- [RID: GEN-OPEN-UVJET-SCOPE] :: OPEN M constraint scoping — reduction to two UV scalars \\(\\{\\|H\\|,g\\}\\) is conditional on the additional 9C raw-array \\(B\\)-self-adjointness modelling premise plus the single-jet hypothesis; norm convention remains \\(B\\)-native and the 0.024 target retains reduced-wrapper scope :: `[RESULT]` `[scope: conditional on the listed 9C + single-jet premises]` — `open_m_constraint_scope.py` (historical verification retained)"
+          },
+          {
+            "range": [
+              340,
+              356
+            ],
+            "text": "- State the normalization, source-amplitude convention, and relation to $\\sigma_f = |\\alpha_f|(\\Delta\\mathcal{E}_c^{(f)})^p\\sqrt{Q_c^{(f)}}$: `[OPEN]`\n\n**Constraint scoping (corrected scope).** `[RESULT]` `[scope: certified scalar-M frame + **9C raw-array modelling HYP** + single-jet HYP]` (artifact `open_m_constraint_scope.py`): **if** the physical $M_{\\rm spin2}$ is required to satisfy the 9C raw-array $B$-self-adjointness premise, the certified frame reduces that branch of the OPEN M blocker to two UV scalars, $\\|H\\|$ and $g$. With $\\alpha_f = c_0|w|$, $c_0=\\|H\\|/\\|M\\|_{\\rm op}$:\n- $M_{\\rm spin2}$ trace-free diagonal part is fixed to $-2m\\,\\Im w$ (9C);\n- $M_{\\rm spin2}$ off-diagonal is fixed by the documented spin-2 sector (§6.7) *once that sector is instantiated with an explicit expression* (§6.7 currently names the sector but gives no closed off-diagonal formula);\n- the soft-mode physics (9A/9B/9B-tau) is $g$-covariant — the isotropic spin-2 mass $g=\\tfrac12\\mathrm{tr}\\,M_{\\rm spin2}$ only shifts the soft-pole location $\\tau_{\\rm soft}=g+\\kappa$;\n- $\\|M\\|_{\\rm op}$ is then pinned up to $g$; $B$-eigenvalues $\\lambda_\\pm=\\tfrac{2D+4g}{3}\\pm\\tfrac23\\sqrt{4D^2+4Dg+g^2+3m^2\\Im w^2}$, and $\\|M\\|_{\\rm op}\\to2g$ in the large-$g$ regime.\n\nUnder the stated 9C modelling premise, $\\|H\\|$ and $g$ are the remaining inputs in this reduced constraint-scoping branch; without that premise the physical $M_{\\rm spin2}$ family is not reduced this way. In the large-$g$ regime the cascade test collapses to a single dimensionless inequality\n$$\\left(\\frac{\\|H\\|}{g}\\right)|w| \\gtrsim 0.024 \\qquad \\text{`[large-$g$ asymptotic]` `[inherits reduced-wrapper HYP]`,}$$\nwhich uses $\\|M\\|_{\\rm op}\\to2g$ and the reduced-wrapper estimate $|\\alpha_f|\\gtrsim0.012$. The constant $0.024$ is **not** a first-principles OPEN M threshold — it is a clean target inequality for what OPEN M must eventually check. Deriving $\\|H\\|$ and $g$ requires the RTG UV completion (the jet structure) and is the irreducible OPEN M content, not attempted here.\n\n**CHECK-GEN-II-7B-NORM — RESOLVED → `[DEF]` `[scope: B-native norm convention]` (v2.7.6).** The $\\|M\\|_{\\rm op}$ in this constraint scoping is the **B-native operator norm**:\n$$\\|M\\|_B=\\max|\\lambda|,\\qquad \\det(M_{\\rm spin2}-\\lambda B)=0,$$\nidentically the spectrum of the raised endomorphism $B^{-1}M_{\\rm spin2}$ — index-consistent with the 9B $(0,2)$-Hessian calculus. For the 9C admissible family the exact $B$-spectrum is\n$$\\lambda_\\pm=\\frac{2D+4g}{3}\\pm\\frac{2}{3}\\sqrt{4D^2+4Dg+g^2+3m^2\\Im(w)^2},$$\non the large-positive-\\(g\\) branch, with limit \\(\\{2g/3,\\,2g\\}\\), hence \\(\\|M\\|_B\\to2g\\). Exact real-\\(g\\) sanity anchor: for the covariant block \\(M=gI\\), \\(\\mathrm{spec}(B^{-1}M)=\\{2g,2g/3\\}\\) and \\(\\|gI\\|_B=2|g|\\) (specializing to \\(2g\\) for \\(g\\ge0\\)), since \\(B\\)'s eigenvalues are \\(\\{3/2,1/2\\}\\). The local Euclidean block norm $\\|M\\|_E=g+\\sqrt{D^2+m^2\\Im(w)^2}\\to g$ is a *different, correctly computed object* and must not share the symbol. **Naming guard:** $\\|\\cdot\\|_B$ = B-native generalized-eigenvalue norm; $\\|\\cdot\\|_E$ = local Euclidean block norm. The cascade inequality uses $\\|\\cdot\\|_B$; the target $(\\|H\\|_B/g)|w|\\gtrsim0.024$ stands, and the transient local-Euclidean alternative ($0.012$) is withdrawn as a live reading — it was an artifact of evaluating a B-native inequality with a Euclidean norm. The large-$g$ value is asymptotic; finite-$g$ evaluations must use the exact $\\lambda_\\pm$ above (note the $4Dg$ cross-term). `[RID: GEN-DEF-NORM-BNATIVE]`"
+          },
+          {
+            "range": [
+              1019,
+              1021
+            ],
+            "text": "$$\\Delta M_f(w) = m\\begin{pmatrix}\\Im w & -\\Re w \\\\ -\\Re w & -\\Im w\\end{pmatrix}, \\quad m = 2Q_s B_*, \\quad (\\Delta M_f)^2 = \\kappa_f^2 I, \\quad \\kappa_f = |m||w|.$$\n\n`[DEF]` **Face-lift magnitude, sign and $B_*$.** $\\kappa_f:=|m||w|\\ge0$ is the face-lift magnitude. It is distinct from the triadic birth coefficient of §6.1, from $\\kappa_{\\rm phys}$ and $\\kappa_{\\rm RTG}$, and from the $\\gamma$ of §6.3b–§6.3c; no parameter identification is made. For $w\\neq0$ write $N(w)$ for the matrix above, so $\\Delta M_f=m\\,N(w)$, and $\\hat N:=N(w)/|w|$, so $\\Delta M_f=\\operatorname{sgn}(m)\\,\\kappa_f\\hat N$. $B_*$ is not defined in the current owner text and its sign is unknown; every statement below that depends on $\\operatorname{sgn}(m)$ carries that dependence explicitly. $B_*$ is not identified with any quantity of another stream."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1149,
+        "id": "GEN-OPEN-UVJET-SCOPE",
+        "old_text": "GEN-OPEN-UVJET-SCOPE RES·c | if 9C premise ∧ single-jet HYP: the OPEN M branch reduces to {‖H‖,g}; α_f=c₀^UV|w|, c₀^UV=‖H‖/‖M‖_op; soft physics is g-covariant (τ_soft=g+κ); large g: target (‖H‖_B/g)|w|≳0.024 | inherits reduced-wrapper HYP; ¬ first-principles threshold; off-diagonal D needs the instantiated §6.7 spin-2 sector (no closed formula exists) | ≡ UVM-TARGET HYP | >SG-M-7 | @GEN§2 OPEN-GEN-II-7B",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          471,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          579,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1149,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 1265,
+        "id": "GEN-OPEN-UVJET-SCOPE",
+        "status": "CONDITIONAL_RESULT_SCOPE_KEY",
+        "atlas_literal_lines": [
+          471,
+          579,
+          1149
+        ],
+        "scope": "Artifact-registry locator, not extra theorem or unconditional UV reduction; L1149."
+      },
+      "reference_only_loci": [
+        {
+          "line": 471,
+          "text": "DYAD-CAND-P0-DYADIC CAND·c | OPEN-M R11 gate: at θ_f=2π/3 factor ¾ maps cascade threshold 0.024 to ρr⁴≳0.032=4/125 (conversion ALG exact; threshold HYP inherited from OPEN-GEN-II-7B); the 0.024/4/125 target inherits five conditions: reduced birth-race wrapper, 9C raw-array premise, large-g limit ‖M‖_B→2g, state/window matching, source normalization (m=C_mh, Q_s) (OPEN-M v0.7.1 §§2,6; GEN-OPEN-UVJET-SCOPE); ×2 vs ×4 vs none transfer to ρ=hℓ/(gm) undetermined; OPEN-M R11 treats h as external (Audit-1 = UVM-RESULT-AUDIT1) | an OPEN-M calibration branch, not a deficit correction; OPEN-M records no certified deficit | ≡ one chain *UVM:deficit-chain (D4b) | @DYAD§1,§6.11–6.12 (SG-15)",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 579,
+          "text": "DYAD.X8 D-CONV | R11 gate 4/125 (DYAD-ALG-P6-FACEFLUX; DYAD-CAND-P0-DYADIC) and GEN reduced-wrapper target 0.024 are one chain (0.024·4/3=0.032); OPEN-M v0.7.1 R15: no certified deficit. One node across DYAD ↔ GEN-OPEN-UVJET-SCOPE ↔ OPEN-M R15 (≡ OPEN-M U2, D4b).",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-OPEN-PHASE-MOMENT-C2",
+      "home": 1055,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "lifecycle_status": "SUPPORTING_NUM_AND_OPEN",
+      "action": "ADD_DISTINCT_C2_SUPPORT_AND_OPEN_KEY",
+      "scope": "- [RID: GEN-OPEN-PHASE-MOMENT-C2] :: OPEN 1A candidate #2 — archival-chart $h_3=0$ phase bound retained only at that chart scope; general lever gauge-class invariance withdrawn; full map + observable retest OPEN :: `[NUM]` `[scope: supporting only]` / `[OPEN]` — historical artifacts preserved",
+      "repair": "Distinct exact registry key attached to L1055 candidate #2; historical h₃=0 chart-only NUM support, general gauge-class invariance withdrawn, full map and observable retest OPEN. Isolated dyad h₂ comparison not coupled-network normalizer. L844 RECOG proposed chart-law/R9 route and refusal of raw Lie-gauge c_theta as chart coefficient are cross-owner context, not a GEN adopted use. Preserve GCL-07, conditional model and physical phase support, no duplicate PHASE-MOMENT or repin.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-05",
+        "A-GEN-06",
+        "A-GEN-07",
+        "A-GEN-24",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatments inspected; earlier proofs/evidence retain attributed scope. No fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1267,
+        "decl_text": "- [RID: GEN-OPEN-PHASE-MOMENT-C2] :: OPEN 1A candidate #2 — archival-chart $h_3=0$ phase bound retained only at that chart scope; general lever gauge-class invariance withdrawn; full map + observable retest OPEN :: `[NUM]` `[scope: supporting only]` / `[OPEN]` — historical artifacts preserved",
+        "statement_ranges": [
+          [
+            1267,
+            1267
+          ],
+          [
+            158,
+            169
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1267,
+              1267
+            ],
+            "text": "- [RID: GEN-OPEN-PHASE-MOMENT-C2] :: OPEN 1A candidate #2 — archival-chart $h_3=0$ phase bound retained only at that chart scope; general lever gauge-class invariance withdrawn; full map + observable retest OPEN :: `[NUM]` `[scope: supporting only]` / `[OPEN]` — historical artifacts preserved"
+          },
+          {
+            "range": [
+              158,
+              169
+            ],
+            "text": "**Candidate #2 — dyadic chart comparison** (artifact history `open1_liegauge_candidate.py`, corrected by GCL-07): the statement $h_3=0$ belongs to the **archival** coordinate change, not the adopted polynomial conjugacy. The previously quoted $O(Q^{3/2})$ phase-shift bound is therefore retained only at archival-chart scope; the general claim that the lever is gauge-class invariant is withdrawn. Supporting only: the isolated-dyad conjugacy has a leading $h_2$ shift small compared with the previously tested tolerance, but this is not the coupled-network normalizer and does not close the full-map/observable comparison. **Verdict: full map + observable retest OPEN; candidate #2 is not a closed gauge-invariance result.**\n\n**OPEN 1A candidate table (v2.8.1):**\n\n| # | Candidate | Verdict |\n|---|---|---|\n| 1 | plateau attractor | leading-favorable ($L\\approx-1.30$), threshold-insufficient |\n| 2 | dyadic chart comparison | archival $h_3=0$ scope only; full map/observable retest OPEN |\n| 3 | network-gluing | constrained no-gain (cannot beat the saturation ceiling) |\n| 4 | TDR-G policy | blocked behind OPEN TDR-19 + a named discrete–continuous bridge; any use of retained T-6m must name its fixed-direction diagnostic explicitly |\n\n**OPEN 1 remains ACTIVE.** Candidate #2 is reopened at the full-map/observable level by GCL-07, and the historical Triadic phase-steering obstruction is withdrawn by adopted v1.6 CN-05. The reduced $\\mathcal P_4$ saturation result remains valid at its declared wrapper scope, but this release does **not** claim that all phase routes are exhausted or that phase selection is globally settled. OPEN M remains the required source branch for the reduced-model cascade mechanism; broader route closure is not inferred."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1055,
+        "id": "GEN-OPEN-PHASE-MOMENT-C2",
+        "old_text": "*GEN:OPEN1A-candidates RES/FAIL | #1 plateau: lever L≈−1.30 (Q_s,0=1e−2: ⟨cos⟩=−0.6605, ⟨sin⟩=−0.7437), drift 0.81 rad inside favorable half-plane 130.9°–310.9°, leading-favorable but threshold-insufficient (margin O(Q_s³√b), capped by Q_d*) · #2 dyadic chart: archival h₃=0 scope only, gauge-class invariance withdrawn, full map+observable retest OPEN (GEN-OPEN-PHASE-MOMENT-C2, NUM supporting) · #3 network gluing: no gain beyond ceiling (D4b) · #4 TDR-G: blocked (OPEN TDR-19 + named bridge) | ~ birth phase 220.9°=π+δ=φ_ds^(1) | @§2",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Distinct keyed supporting NUM and OPEN subrecord within candidate #2; no duplication of OPEN1A"
+      },
+      "prior_candidates": [
+        [
+          844,
+          "D3.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1055,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B7a": null,
+      "prior_B8b": {
+        "source_line": 1267,
+        "id": "GEN-OPEN-PHASE-MOMENT-C2",
+        "status": "SUPPORTING_NUM_AND_OPEN",
+        "atlas_literal_lines": [
+          844,
+          1055
+        ],
+        "scope": "Candidate #2 full-map/observable retest; L1055; historical chart restriction."
+      },
+      "reference_only_loci": [
+        {
+          "line": 844,
+          "text": "RECOG.R-L6 ~ D-LINK (GEN OPEN 1 / 1A #2, GEN D9) | GEN's plateau-bridge (birth phases → amplitude-ratio memory) is only the leading surrogate under RECOG's three-layer mapping; the exact single-dyad correction M(z_{b,0})−M(z_{a,0}) (q₀[c_iso+Λ₁]-type) is THM in RECOG (R9, C_z track). GEN-OPEN-PHASE-MOMENT-C2 (\"full map + observable retest OPEN\", dyadic-chart candidate on archival h₃=0 scope) could use RECOG-ALG-CHART-LAWS / RECOG-THM-R9-MEMORY in place of archival c_θ^(6). Refusal line: c_θ^(6)=−119√3/648 is not a chart quantity; the chart coefficient is +89√3/324, opposite sign ⇒ GEN's c_θ import (Lie-gauge/raw) must not enter a chart phase-moment computation. Not recorded in GEN.",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_GEN_ids": [
+    {
+      "id": "GEN-IMPORT-P0-DYADIC",
+      "kind": "IMPORT_OR_CANDIDATE_ID"
+    },
+    {
+      "id": "GEN-ART-SATURATION",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-G3D-SEED",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-DELTA-QS-SHADOW",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-JQ-PHASEDRIFT",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-REDERIV",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PURE-CHIRAL",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHI-2TO3",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-G2-CHRONO",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-P4-PRIMITIVE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHASE-AVG",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHASE-CLOSURE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-QH-NOGO",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-FACE-LIFT",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-SOURCED-JUNCTION",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-WPHASE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-REGGE-BRIDGE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-FAIL-HYP-A",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-HYP-C",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-INCOHERENT-SEEDING",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-OLD-JQ",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-SMOOTH-CHI-PARAM",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-SINGLE-NEIGHBOR-CASCADE",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 1032,
+      "old_text": "GEN-OPEN-APEX-SLOT RET | former apex–UV slot identity withdrawn: Jacobi row orthogonality is node-label space, not extra carrier direction; physical transverse embedding OPEN (enlarged carrier+metric+embedding+source map) | ≡ TRIAD CN-01 (carrier V≅ℝ² vs mode product V³; d-block retained) | @GEN§2",
+      "action": "RETAIN_EXACT_RETRACTED_ID_AND_DISTINCT_EMBEDDING_OPEN",
+      "reason": "Retain exact historical RET key: withdrawn identity of Jacobi d-mode with physical out-of-plane UV slot. Jacobi row orthogonality in label space does not enlarge the shared 2D B-carrier; d-label and primitive seed values remain. D is an operator coefficient, not geometric direction. Any new physical embedding requires enlarged carrier, metric, embedding and source map; distinct OPEN question, not reopening the withdrawn proposition. No source localization or HINDEX bound. L1174/L1216 reference only."
+    },
+    {
+      "line": 1039,
+      "old_text": "*GEN:P4 THM | ΔQ_d^(4)=−Q_d²−⅛Q_sI_ds−3/32Q_sω_ds−1/27Q_cI_dc+7/108Q_cω_dc−5/12ω_dsI_ds−⅛ω_ds²−5/9ω_dcI_dc−⅙ω_dc²+1/36Q_sI_dc−7/48Q_sω_dc+1/18I_dsI_sc+7/72I_dsω_sc+⅙Q_cI_ds+⅜Q_cω_ds+⅓I_dcI_sc+¼I_dcω_sc; vanishing channels d²s, d²c, scd; torque ratios (5/12)/(1/8)=(5/9)/(1/6)=10/3; incidence (1/6)/(1/8)=4/3; RES chiral-torque engine, not scalar-capacity engine | art GEN-ART-P4-PRIMITIVE | SG-2: pure-d six-step coefficient −Q_d² (THM checksum); −½Q_d² one-step artifact FAIL; old scalar quartic law FAIL | >TRIAD T-6u, OPEN-M | @§6.5",
+      "action": "EXCLUDE_ARCHIVAL_PATCH_FROM_ACTIVE_SCIENCE_KEEP_EXACT_PROVENANCE",
+      "reason": "RESOLVED v2.2 historical migration patch. B7a historical/provenance pointer L1039–1054, not a theorem or active obligation. Preserve exact RID, migrated OPEN1C, seeds/shadow, corrected sign/phase, FAIL records and reduced race observations at their own homes; threshold remains HYP in 7B. Historical artifact-attachment assertion is not present complete byte custody; missing original census/other sources and prior evidence checks remain separate. Exclude only from active scientific nodes/frontier; keep historical registry pointer, provenance and G5 custody obligation."
+    },
+    {
+      "line": 1055,
+      "old_text": "*GEN:OPEN1A-candidates RES/FAIL | #1 plateau: lever L≈−1.30 (Q_s,0=1e−2: ⟨cos⟩=−0.6605, ⟨sin⟩=−0.7437), drift 0.81 rad inside favorable half-plane 130.9°–310.9°, leading-favorable but threshold-insufficient (margin O(Q_s³√b), capped by Q_d*) · #2 dyadic chart: archival h₃=0 scope only, gauge-class invariance withdrawn, full map+observable retest OPEN (GEN-OPEN-PHASE-MOMENT-C2, NUM supporting) · #3 network gluing: no gain beyond ceiling (D4b) · #4 TDR-G: blocked (OPEN TDR-19 + named bridge) | ~ birth phase 220.9°=π+δ=φ_ds^(1) | @§2",
+      "action": "DISTINCT_C2_SUPPORT_AND_OPEN_KEY",
+      "reason": "Distinct exact registry key attached to L1055 candidate #2; historical h₃=0 chart-only NUM support, general gauge-class invariance withdrawn, full map and observable retest OPEN. Isolated dyad h₂ comparison not coupled-network normalizer. L844 RECOG proposed chart-law/R9 route and refusal of raw Lie-gauge c_theta as chart coefficient are cross-owner context, not a GEN adopted use. Preserve GCL-07, conditional model and physical phase support, no duplicate PHASE-MOMENT or repin."
+    },
+    {
+      "line": 1209,
+      "old_text": "OPEN M = GEN-OPEN-UV-LIFT | derive H(x) and M_spin2(x) from a minimal non-block-diagonal UV generator. BLOCKS: OPEN 0, OPEN-GEN-II-7B, 9-series 1b, 9C physical adoption, OPEN M-foam. Reduced target (if 9C ∧ single-jet): (‖H‖_B/g)|w|≳0.024 (see *UVM:deficit-chain). UVM sub-registry (§9 priority in brackets):",
+      "action": "RETAIN_PHYSICAL_PREREQUISITES_AND_CONDITIONAL_TARGET",
+      "reason": "Derive non-block-diagonal UV generator, zero-order H and first-order spin-2 block. Distinguish vector update H_map/M_map from covector source/Hessian H_cov/M_cov; C3 carrier, lifted action, common domain, lowering, metric, observable, normalization and clock remain open. Single-jet α_f=c₀|w| is HYP, not derived. HYP-B sole viable source statement restricted to reduced birth-race wrapper and prior specific FAIL cases, not a physical exclusivity result. Retain OPEN0 dependency and scoped 7B/9/9C/foam routes, not automatic physical closure. L71/L218/L1108 reference-only."
+    },
+    {
+      "line": 1227,
+      "old_text": "OPEN 0-Regge (GEN-OPEN-REGGE) → OPEN 0 (GEN-OPEN-KAPPA-RTG) | independent blocker of continuum gravity; feeds P3 (D1)",
+      "action": "PRESERVE_DISTINCT_PREPARATORY_AND_FINAL_COUPLING_TASKS",
+      "reason": "Regge and κ_RTG remain distinct; no duplication of Programme P3."
+    }
+  ],
+  "assertions": [
+    "Eight exact pinned input blobs",
+    "Thirteen exact registered source locators, including preserved RID",
+    "Exact disjoint remaining lifecycle partition",
+    "Reserved remainder 1+16+7",
+    "Exact Atlas anchors and missing-literal archival exception",
+    "B7a exact historical pointer retained",
+    "Exact B8b.4 normalized status match",
+    "Global previous counts and nonapplication",
+    "Exact source UV and archival status guards",
+    "Exact resolvent, lowering and additional-premise guards",
+    "Cluster, coupling and unknown B_* guards",
+    "Registry-only scope and C2 source guard",
+    "Seven ACTIVE and typed-home/exclusion counts",
+    "All cited D4A finding keys present"
+  ],
+  "limitations": [
+    "No scientific proof, native checker, evidence authentication, applied coverage or independent review.",
+    "Normalized lifecycle statuses preserve source scope; counts are not a current global open-task census. Archival exclusion applies only to active scientific nodes/frontier, not to identity, historical provenance or G5 custody. No owner transfer, repin, physical conclusion or G4 graph acceptance.",
+    "Original 354 findings and 725 identities unchanged; prior UVM unresolved cases and manifest discrepancy survive; GEN remaining 24 identities, G3-B OPEN_PARTIAL, G8 NOT READY."
+  ]
+}

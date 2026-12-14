@@ -1,0 +1,323 @@
+{
+  "schema": "atlas-g3-b8b-dzt-local-routing/1",
+  "status": "DRAFT_UNAPPLIED",
+  "date": "2026-12-07",
+  "preparer": "GPTATLASOWN03",
+  "claim": "00081",
+  "draft_parent": "31cc56fd475f4002d735a9dec9257ec36a63fc77",
+  "freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "inputs": {
+    "source": {
+      "path": "dsn/RTG_DYADIC_ARITHMETIC_RESONANCE_TRANSFORM_DSN.md",
+      "blob": "7411e5d8c4b897d8f8b84d91fc739248eb4544f9",
+      "tag": "dzt-v0.19",
+      "tag_commit": "5f3b2055e60957d98ad5e306872993ec92f96cb1"
+    },
+    "atlas": {
+      "path": "atlas/RTG_STATE_ATLAS.md",
+      "blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+    },
+    "inventory": {
+      "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+      "blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+    },
+    "d2": {
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md",
+      "blob": "d37ccd3a01a387894818e16c70caeb107f9f550f"
+    }
+  },
+  "checks": {
+    "description": "Exact source blob and bounded structural/locator assertions, not proof replay.",
+    "assertions": 10
+  },
+  "counts": {
+    "line_start_occurrences": 3,
+    "distinct_keys": 3,
+    "reference_ledger_rows": 1,
+    "prior_ids": 24,
+    "lifecycle_rows": 4,
+    "priority_navigation_rows": 4,
+    "guards": 8,
+    "import_locators": 8,
+    "local_exceptions": 9,
+    "appendix_rows": 5,
+    "named_history": 2,
+    "unnumbered_history": 3
+  },
+  "heads": [
+    {
+      "atlas_line": 299,
+      "slug": "*DZT:dirichlet",
+      "source_loci": "43,45–52,132",
+      "role": "KEEP_HEUR_GUARD",
+      "scope": "Secondary HEUR only; each coefficient must be defined from a typed channel object; structural absence is not zero resultant. Sign/valuation/log weight needs domain and zero policy (A-DZT-04/14). No classical-zeta implication."
+    },
+    {
+      "atlas_line": 450,
+      "slug": "*DZT:imports-dyad",
+      "source_loci": "237–258",
+      "role": "REFERENCE_LEDGER_ONLY",
+      "scope": "Not a DZT scientific node. Six DYAD scientific IDs, two artifact IDs, one unnumbered p=8/12 value row; Q403 substatements no independent RID. Dated v6.4.24 use and custody limits; G4/G5 and A-DZT-15/17. Do not equate name/short digest with original bytes."
+    },
+    {
+      "atlas_line": 454,
+      "slug": "*DZT:norm-object",
+      "source_loci": "213–219",
+      "role": "IMPORT_CONSEQUENCE",
+      "scope": "Conditional real-subfield norm well-defined rational for p=4s>=12. Distinct from registered norm-law theorem L458 and finite validation table L455. M_p real, sign not asserted; stale finite-pattern-only clause at source L213 joins A-DZT-06."
+    }
+  ],
+  "lifecycle": [
+    {
+      "source_line": 80,
+      "label": "DZT-OPEN-0A",
+      "id": "DZT-OPEN-REPRODUCTION-AUDIT",
+      "status": "CLOSED_FINITE_HORIZON",
+      "navigation_line": 73,
+      "atlas_literal_lines": [
+        555
+      ],
+      "scope": "Three diagnostic rows closed at declared horizon, not DZT-owned all-p DYAD survival."
+    },
+    {
+      "source_line": 102,
+      "label": "DZT-OPEN-B1",
+      "id": "DZT-OPEN-LOCAL-FORMAL-ZETA",
+      "status": "OPEN_LOCAL",
+      "navigation_line": 75,
+      "atlas_literal_lines": [
+        465,
+        555
+      ],
+      "scope": "Formal local object; W_m and discrimination target unspecified; no selected transform."
+    },
+    {
+      "source_line": 110,
+      "label": "DZT-OPEN-B2",
+      "id": "DZT-OPEN-ANALYTIC-ZETA",
+      "status": "OPEN_DEFERRED",
+      "navigation_line": 76,
+      "atlas_literal_lines": [
+        465,
+        555
+      ],
+      "scope": "Operator/domain/space/weight/periodic-point finiteness not specified; no launch."
+    },
+    {
+      "source_line": 117,
+      "label": "DZT-OPEN-0B-R",
+      "id": "DZT-OPEN-NORM-LAW",
+      "status": "CLOSED_CONDITIONAL_THM",
+      "navigation_line": 74,
+      "atlas_literal_lines": [
+        458,
+        555
+      ],
+      "scope": "Closed by registered norm-law conditional on DYAD Q403, sign excluded."
+    }
+  ],
+  "history": [
+    {
+      "source_line": 338,
+      "marker": "RETRACTED",
+      "id": "DZT-RETRACT-MAHLER-RESULT",
+      "atlas_route": "L453",
+      "scope": "Old RESULT grade withdrawn; exact p=12 reduced norm retained. Do not reanimate replacement HYP as active (later falsified).",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "source_line": 342,
+      "marker": "FAIL",
+      "id": "DZT-HYP-MAHLER-NEARMISS",
+      "atlas_route": "L453,456,546",
+      "scope": "Pure support-on-2 hypothesis falsified at p=40. Interpret numbers as absolute norms per L346; historical 11-point comparison scope not global uniqueness.",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "source_line": 346,
+      "marker": "SUPERSEDED",
+      "id": null,
+      "atlas_route": "L453–458",
+      "scope": "M_p=Q_p/(i zeta_p^3), not |Q_p|; table is absolute norm, sign undetermined; registered finite-case RID survives.",
+      "prior_kind": null
+    },
+    {
+      "source_line": 350,
+      "marker": "SUPERSEDED",
+      "id": null,
+      "atlas_route": "L455,457–458",
+      "scope": "Sole anomaly only on p<=64; 20 on p<=1000, next p72; general theorem now adopted. Do not infer uniqueness globally from table.",
+      "prior_kind": null
+    },
+    {
+      "source_line": 354,
+      "marker": "SUPERSEDED",
+      "id": null,
+      "atlas_route": "L458",
+      "scope": "DZT19-C01 administrative correction key, expressly no RID. Mod-4 order of L^(s-2), not quadratic-subfield explanation; q=9 is decisive counterexample to old interpretation.",
+      "prior_kind": null
+    }
+  ],
+  "guards": [
+    {
+      "source_line": 123,
+      "key": "SG-DZT-1",
+      "text": "No graph-zeta carryover. AZ Thread-C Hashimoto/Ihara/graph-zeta results do not transfer to DZT. Shared \"zeta\"/\"transfer\" vocabulary is not a bridge theorem (SG-PROG-1, SG-AZ-7).",
+      "role": "SCOPE_GUARD_NOT_NEW_RESULT"
+    },
+    {
+      "source_line": 126,
+      "key": "SG-DZT-2",
+      "text": "Continuous-only object. DZT acts on Dyadic continuous-branch observables. No TDR-G graph, $\\mathbb{Z}_N$ memory observable, or discrete defect spectrum enters without a named bridge theorem.",
+      "role": "SCOPE_GUARD_NOT_NEW_RESULT"
+    },
+    {
+      "source_line": 129,
+      "key": "SG-DZT-3",
+      "text": "Dyadic ownership. OPEN 9 coefficients, cancellations, channel polynomials, and channel-boundary results remain owned by `RTG_DYADIC_OSCILLATOR_DSN`. DZT owns only transform definitions, transform identities, diagnostics, and new consequences derived from them.",
+      "role": "SCOPE_GUARD_NOT_NEW_RESULT"
+    },
+    {
+      "source_line": 132,
+      "key": "SG-DZT-4",
+      "text": "No RH / prime mysticism. No statement may be read as bearing on the Riemann Hypothesis or classical prime distribution. Prime/composite status enters only through explicit RTG mechanisms: divisor structure, cyclic closure, subgroup charge, cyclotomic sum/divisibility, missing-slot structure, or secular-mode inclusion (mirrors SG-AZ-1/SG-AZ-2).",
+      "role": "SCOPE_GUARD_NOT_NEW_RESULT"
+    },
+    {
+      "source_line": 135,
+      "key": "SG-DZT-5",
+      "text": "No OPEN-M amplitude import. No DZT pattern closes OPEN M or supplies a UV amplitude unless it computes a named OPEN-M source object or proves a named bridge theorem.",
+      "role": "SCOPE_GUARD_NOT_NEW_RESULT"
+    },
+    {
+      "source_line": 138,
+      "key": "SG-DZT-6",
+      "text": "OPEN-P0 ceiling. All DZT results are conditional on the postulated/canonical continuous dyadic generator $T$ until OPEN-P0 closes (SG-PROG-2). No DZT object is \"physically primitive.\"",
+      "role": "SCOPE_GUARD_NOT_NEW_RESULT"
+    },
+    {
+      "source_line": 141,
+      "key": "SG-DZT-7",
+      "text": "Two-root discipline. The fixed Dyadic resonance eigenvalue $\\lambda_6=e^{i\\pi/3}$ (linearization at $P_1$, a property of $T$) and the cyclotomic root $\\zeta_p$ in $p$-step accumulation sums are distinct for all $p\\ne6$ and coincide only when explicitly specialized to $p=6$. No proof may silently substitute $\\lambda_6$ for $\\zeta_p$, or let the fixed resonance eigenvalue acquire $p$-dependence, without a derived embedding or specialization.",
+      "role": "SCOPE_GUARD_NOT_NEW_RESULT"
+    },
+    {
+      "source_line": 144,
+      "key": "SG-DZT-8",
+      "text": "No lookup-table transform. A DZT transform earns `[NUM diagnostic]` only if a transform-level structure — zero locus, resultant factorization, field norm, valuation pattern, special value, or functional relation — maps onto a certified Dyadic fact. A transform that merely re-encodes known channel labels is `[FAIL]`, even if it separates classes visually or statistically.",
+      "role": "SCOPE_GUARD_NOT_NEW_RESULT"
+    }
+  ],
+  "imports": [
+    {
+      "source_line": 239,
+      "id": "DYAD-ALG-B5-ALLP-NONVANISHING",
+      "role": "IMPORTED_SCIENTIFIC_REFERENCE",
+      "scope": "L450; declared DYAD v6.4.24 import, not DZT identity. Exact use and evidence separate G4/G5."
+    },
+    {
+      "source_line": 242,
+      "id": "DYAD-ALG-VANISH-B2",
+      "role": "IMPORTED_SCIENTIFIC_REFERENCE",
+      "scope": "L450; declared DYAD v6.4.24 import, not DZT identity. Exact use and evidence separate G4/G5."
+    },
+    {
+      "source_line": 244,
+      "id": "DYAD-ALG-VANISH-B3",
+      "role": "IMPORTED_SCIENTIFIC_REFERENCE",
+      "scope": "L450; declared DYAD v6.4.24 import, not DZT identity. Exact use and evidence separate G4/G5."
+    },
+    {
+      "source_line": 246,
+      "id": "DYAD-ALG-VANISH-B4",
+      "role": "IMPORTED_SCIENTIFIC_REFERENCE",
+      "scope": "L450; declared DYAD v6.4.24 import, not DZT identity. Exact use and evidence separate G4/G5."
+    },
+    {
+      "source_line": 250,
+      "id": "DYAD-ALG-P6-FACEFLUX",
+      "role": "IMPORTED_SCIENTIFIC_REFERENCE",
+      "scope": "L450; declared DYAD v6.4.24 import, not DZT identity. Exact use and evidence separate G4/G5."
+    },
+    {
+      "source_line": 252,
+      "id": "DYAD-THM-Q403-PHASELAW",
+      "role": "IMPORTED_SCIENTIFIC_REFERENCE",
+      "scope": "L450; declared DYAD v6.4.24 import, not DZT identity. Exact use and evidence separate G4/G5."
+    },
+    {
+      "source_line": 255,
+      "id": "DYAD-ART-Q403-EXTRACT",
+      "role": "IMPORTED_ARTIFACT_REFERENCE",
+      "scope": "L450; declared DYAD v6.4.24 import, not DZT identity. Exact use and evidence separate G4/G5."
+    },
+    {
+      "source_line": 257,
+      "id": "DYAD-ART-Q403-CERT",
+      "role": "IMPORTED_ARTIFACT_REFERENCE",
+      "scope": "L450; declared DYAD v6.4.24 import, not DZT identity. Exact use and evidence separate G4/G5."
+    }
+  ],
+  "local": [
+    {
+      "source_line": 190,
+      "label": "resultant rationality and divisibility wording",
+      "role": "OWNER_REFERRAL_JOIN",
+      "scope": "A-DZT-03: Q[x] equivalence is scoped; arbitrary coefficient-field resultants need field-specific divisibility/norm interpretation. No general equivalence promoted."
+    },
+    {
+      "source_line": 213,
+      "label": "finite-pattern-only clause",
+      "role": "STALE_SCOPE_JOIN",
+      "scope": "A-DZT-06: superseded readout beside adopted L215–219 conditional all-p absolute norm law; preserve object vs proof."
+    },
+    {
+      "source_line": 229,
+      "label": "249-point anomaly audit",
+      "role": "COUNT_GUARD_JOIN",
+      "scope": "A-DZT-07: 249 rows p=8..1000 by fours, 248 nonzero theorem cases from p=12; p=8 zero not theorem case."
+    },
+    {
+      "source_line": 231,
+      "label": "imported note correction",
+      "role": "EXISTING_CORRECTION",
+      "scope": "Not all odd prime powers; mod-4 gate and numerator factor. No revived hypothesis."
+    },
+    {
+      "source_line": 248,
+      "label": "p8 / p12 values",
+      "role": "UNNUMBERED_IMPORT",
+      "scope": "DYAD source textual claims, no fabricated owner RID; use L450 and L453."
+    },
+    {
+      "source_line": 253,
+      "label": "Q403 component names",
+      "role": "UNNUMBERED_IMPORT_SUBCLAUSES",
+      "scope": "Named parts of existing DYAD-THM-Q403-PHASELAW, not new independent owner IDs."
+    },
+    {
+      "source_line": 315,
+      "label": "old object-vs-pattern discipline",
+      "role": "HISTORY_ONLY",
+      "scope": "v0.8 provenance, not current norm-law scope."
+    },
+    {
+      "source_line": 330,
+      "label": "v0.9–v0.17",
+      "role": "NON_GOVERNING_HISTORY",
+      "scope": "No adoption record; do not restore draft IDs or infer version-lineage continuity."
+    },
+    {
+      "source_line": 354,
+      "label": "DZT19-C01",
+      "role": "ADMINISTRATIVE_KEY",
+      "scope": "Join Appendix B correction above, no scientific RID or new count."
+    }
+  ],
+  "limits": [
+    "Overlapping locator populations; no additions to original 354 findings or 725 identities.",
+    "The similarly titled AZ v0.10 DSN is a different study; governing DZT source from the frozen manifest was used.",
+    "Import rows overlap previous routing, not new edges or accepted coverage. Actual artifacts, G4/G5 and independent scientific review remain open.",
+    "No new RID, adopted edits, proof replay, source repin, merge or publication."
+  ]
+}

@@ -1,0 +1,3059 @@
+{
+ "schema": "atlas-g3-registered-candidate-index/1",
+ "owners": {
+  "TRIAD": {
+   "source": {
+    "tag": "triad-v1.7",
+    "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+    "commit": "7568941d3d30a9091af2b63a28be9abf5d916d8a",
+    "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+    "bytes": 148551,
+    "lines_LF": 1117,
+    "manifest_sha256": "506f3403628ca01d5a904f885df055d9bfbdf1ef5e474e24e83d4797c122e64a",
+    "verification": "RECOMPUTED_GIT_BLOB"
+   },
+   "items": [
+    {
+     "id": "TRIAD-ALG-T6S-COHERENT-CONJUGATE-FAMILY",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 66,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 665,
+     "prior_plan": "1029 | L1029; correct GEN consumer grade and keep conditional coherent operator",
+     "atlas_candidates": [
+      [
+       1029,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ALG-T6T-JACOBI-MODE-SIGNS",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 73,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 666,
+     "prior_plan": "1030 | L1030; label space, not physical transverse carrier; current GEN grade",
+     "atlas_candidates": [
+      [
+       1030,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 80,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 667,
+     "prior_plan": "1031, 1041, 1179 | L1031; leading four-case scope; actual GEN/UVM imports",
+     "atlas_candidates": [
+      [
+       1031,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1041,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1179,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 90,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 668,
+     "prior_plan": "911, 1025 | L1025; reference angle and producer-frame polynomial, not equal to full GEN child",
+     "atlas_candidates": [
+      [
+       911,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1025,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 101,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 669,
+     "prior_plan": "1026 | L1026; PARTIAL, no terminal event or current basin",
+     "atlas_candidates": [
+      [
+       1026,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-OPEN-T6M2",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 112,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 670,
+     "prior_plan": "— | L1067; ADD exact RID and criterion, local candidate §6.2 below",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-OPEN-T6N",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 121,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 671,
+     "prior_plan": "— | L1067; ADD exact RID, tested flip only, continuation and annihilation separate",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-OPEN-T6O",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 129,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 672,
+     "prior_plan": "— | L1067; ADD exact RID, reopened stability criterion",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-EXPORT-PROTOCOL-2",
+     "kind": "EXPORT_CONTRACT_ID",
+     "source_line": 139,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 673,
+     "prior_plan": "1034 | L1034; current export guard and actual consumer use, no scientific grade promotion",
+     "atlas_candidates": [
+      [
+       1034,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-OPEN-T6R",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 148,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 674,
+     "prior_plan": "160 | L1067; ADD exact frontier RID (only cited at L160); all C1–C6 and fibre condition",
+     "atlas_candidates": [
+      [
+       160,
+       "D1.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-OPEN-T6Q",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 166,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 675,
+     "prior_plan": "— | L1067; ADD exact RID, complete-state action not coordinate table",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ALG-T6L-NORMALIZED-TORSION-SIGN",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 206,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 676,
+     "prior_plan": "1023 | L1023; retain leading coefficient only and coercive bound",
+     "atlas_candidates": [
+      [
+       1023,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6U-APEX-SEED-DIAGNOSTIC-V16",
+     "kind": "ARTIFACT_ID",
+     "source_line": 640,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 677,
+     "prior_plan": "— | L1031 certificate by name; bundle identity/47 assertions; typed evidence link or scoped unresolved source",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ALG-T6E-ORIENTATION-NORMALIZATION",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 744,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 678,
+     "prior_plan": "1021 | L1021; retain coefficient-level identity and source verification boundary",
+     "atlas_candidates": [
+      [
+       1021,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6-ORIENTATION-NORMALIZATION-V16",
+     "kind": "ARTIFACT_ID",
+     "source_line": 745,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 679,
+     "prior_plan": "— | L1021 audit name; typed bundle reference, separate H scripts and missing outputs",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T1-K3-PUMP",
+     "kind": "ARTIFACT_ID",
+     "source_line": 919,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 680,
+     "prior_plan": "1003 | L1003; placeholder, not a proof",
+     "atlas_candidates": [
+      [
+       1003,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T2B-DIAG-BIRTH",
+     "kind": "ARTIFACT_ID",
+     "source_line": 920,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 681,
+     "prior_plan": "910 | L910/L880; placeholder, not proof",
+     "atlas_candidates": [
+      [
+       910,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T4H-ESCAPE",
+     "kind": "ARTIFACT_ID",
+     "source_line": 921,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 682,
+     "prior_plan": "1005 | L1005; proof-source placeholder and NUM scope",
+     "atlas_candidates": [
+      [
+       1005,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6A-RETURN",
+     "kind": "ARTIFACT_ID",
+     "source_line": 922,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 683,
+     "prior_plan": "1008 | L1008; placeholder, independent producer quartic check only at named axis",
+     "atlas_candidates": [
+      [
+       1008,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6C-CROSSPHASE",
+     "kind": "ARTIFACT_ID",
+     "source_line": 923,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 684,
+     "prior_plan": "— | L1011/L1021; exact recovered T6c2 source at evidence/triad/scripts",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6E-OMEGA",
+     "kind": "ARTIFACT_ID",
+     "source_line": 924,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 685,
+     "prior_plan": "— | L1021; recovered exact script now available in upload, not prior output recreation",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6G-SQUARES",
+     "kind": "ARTIFACT_ID",
+     "source_line": 925,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 686,
+     "prior_plan": "1024 | L1024; placeholder, fixed-expression algebra",
+     "atlas_candidates": [
+      [
+       1024,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6B-ODE",
+     "kind": "ARTIFACT_ID",
+     "source_line": 928,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 687,
+     "prior_plan": "— | L1010; historical test evidence, original unavailable in inspected scope",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6D-ODE",
+     "kind": "ARTIFACT_ID",
+     "source_line": 929,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 688,
+     "prior_plan": "— | L1011/L1018; historical root runs, source access unresolved",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6F-ODE",
+     "kind": "ARTIFACT_ID",
+     "source_line": 930,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 689,
+     "prior_plan": "— | L880/L1075; historical only, name-only candidate; no current numerical evidence",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6H-ODE",
+     "kind": "ARTIFACT_ID",
+     "source_line": 931,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 690,
+     "prior_plan": "— | L880/L1075; historical only, name-only candidate",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6I-MAP",
+     "kind": "ARTIFACT_ID",
+     "source_line": 932,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 691,
+     "prior_plan": "— | L1075; historical-only source link or reasoned non-live exclusion",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6J-BASIN",
+     "kind": "ARTIFACT_ID",
+     "source_line": 933,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 692,
+     "prior_plan": "— | L1075; exact recovered source, historical only",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6K-STEER",
+     "kind": "ARTIFACT_ID",
+     "source_line": 934,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 693,
+     "prior_plan": "— | L1075; historical only, no current inference",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6L-TORSION",
+     "kind": "ARTIFACT_ID",
+     "source_line": 935,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 694,
+     "prior_plan": "— | L1023; historical algebra, recovered script in evidence/triad/scripts, prior replay",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6M-BIRTH",
+     "kind": "ARTIFACT_ID",
+     "source_line": 936,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 695,
+     "prior_plan": "1025 | L1025; session-only provenance; new local calculation not original recovery",
+     "atlas_candidates": [
+      [
+       1025,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6J2-PROXY",
+     "kind": "ARTIFACT_ID",
+     "source_line": 937,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 696,
+     "prior_plan": "— | L1026; session log absent, event unresolved",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6S-CHIRALITY",
+     "kind": "ARTIFACT_ID",
+     "source_line": 942,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 697,
+     "prior_plan": "— | L1029; historical exact script now recovered, not unrestricted inequality",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6T-CHIRALITY",
+     "kind": "ARTIFACT_ID",
+     "source_line": 943,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 698,
+     "prior_plan": "— | L1030; historical exact script now recovered; 13 assertions",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ART-T6U-APEX-SOURCE",
+     "kind": "ARTIFACT_ID",
+     "source_line": 944,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 699,
+     "prior_plan": "— | L1031; historical exact script now recovered, eight checks with numerical components",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ALG-T6S-INPLANE-CHIRALITY",
+     "kind": "NEGATIVE_OR_HISTORICAL_ID",
+     "source_line": 1027,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 700,
+     "prior_plan": "— | L1075; historical superseded link to T6S successor, no duplicate live claim",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ALG-T6T-CHIRALITY-COUNT",
+     "kind": "NEGATIVE_OR_HISTORICAL_ID",
+     "source_line": 1030,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 701,
+     "prior_plan": "— | L1075; historical superseded link to T6T successor",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ALG-T6U-APEX-SOURCE",
+     "kind": "NEGATIVE_OR_HISTORICAL_ID",
+     "source_line": 1033,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 702,
+     "prior_plan": "— | L1075; historical superseded link to T6U successor",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ALG-T6M-BIRTH-OBSTRUCTION",
+     "kind": "NEGATIVE_OR_HISTORICAL_ID",
+     "source_line": 1054,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 703,
+     "prior_plan": "1075 | L1075; RET current wedge/route inference; successor reference-only",
+     "atlas_candidates": [
+      [
+       1075,
+       "D4a.L4",
+       "CONSTRAINT_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-NUM-T6J2-NO-BASIN",
+     "kind": "NEGATIVE_OR_HISTORICAL_ID",
+     "source_line": 1057,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 704,
+     "prior_plan": "1075 | L1075; RET current basin/fatal interpretation; successor excursion",
+     "atlas_candidates": [
+      [
+       1075,
+       "D4a.L4",
+       "CONSTRAINT_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-EXPORT-PROTOCOL-1",
+     "kind": "EXPORT_CONTRACT_ID",
+     "source_line": 1063,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 705,
+     "prior_plan": "1075 | L1075; superseded by protocol 2",
+     "atlas_candidates": [
+      [
+       1075,
+       "D4a.L4",
+       "CONSTRAINT_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-OPEN-T6M",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 1071,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 706,
+     "prior_plan": "— | L1025/L1075; historical module identity, narrowed PARTIAL successor",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-OPEN-T6J2",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 1072,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 707,
+     "prior_plan": "— | L1026/L1075; historical module identity, narrowed PARTIAL successor",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ALG-SAFETY-WEDGE",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 1073,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 708,
+     "prior_plan": "1075 | L1075; historical executed model, not current threshold",
+     "atlas_candidates": [
+      [
+       1075,
+       "D4a.L4",
+       "CONSTRAINT_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ALG-ISC-ATTRACTOR",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 1074,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 709,
+     "prior_plan": "1075 | L1075; historical/scoped, full stability open",
+     "atlas_candidates": [
+      [
+       1075,
+       "D4a.L4",
+       "CONSTRAINT_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "TRIAD-ALG-VERDICT",
+     "kind": "NEGATIVE_OR_HISTORICAL_ID",
+     "source_line": 1075,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 710,
+     "prior_plan": "1075 | L1075; historical phase-steering synthesis withdrawn",
+     "atlas_candidates": [
+      [
+       1075,
+       "D4a.L4",
+       "CONSTRAINT_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    }
+   ],
+   "unclassified_marker_tokens": [
+    {
+     "id": "DYAD-THM-C21",
+     "lines": [
+      788
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-ALG-BRIDGE-LEMMA",
+     "lines": [
+      789
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+     "lines": [
+      790
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-ALG-PROTECTION-MATRIX",
+     "lines": [
+      791
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-DEF-PRIMITIVE-MAP",
+     "lines": [
+      792
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "GEN-DEF-PRIMITIVE-METRIC",
+     "lines": [
+      816
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    }
+   ]
+  },
+  "GEN": {
+   "source": {
+    "tag": "gen-v2.10",
+    "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+    "commit": "12bb2b399a742fd08a97b7de8e121d9f817d9b72",
+    "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+    "bytes": 169200,
+    "lines_LF": 1420,
+    "manifest_sha256": "63c3b020d9c63a43a2e5e9a43c411fad2d07dfcab33995bd928683435bb13d62",
+    "verification": "RECOMPUTED_GIT_BLOB"
+   },
+   "items": [
+    {
+     "id": "GEN-DEF-PRIMITIVE-MAP",
+     "kind": "DEFINITION_ID",
+     "source_line": 31,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 842,
+     "prior_plan": "101, 856 | D4a L856; alias of DYAD owner, not two definitions",
+     "atlas_candidates": [
+      [
+       101,
+       "D1.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       856,
+       "D4a.L1",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-THM-LIN-ORDER6",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 34,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 843,
+     "prior_plan": "153, 261, 393, 857, 1041 | D4a L857; exact linear order, not nonlinear period",
+     "atlas_candidates": [
+      [
+       153,
+       "D1.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       261,
+       "D2.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       393,
+       "D2.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       857,
+       "D4a.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1041,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-THM-K3-PLANAR-FACTOR-NOGO",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 53,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 844,
+     "prior_plan": "929, 938 | D4a L929; retain clock/dimension/regularity",
+     "atlas_candidates": [
+      [
+       929,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       938,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-THM-K3-SIXSTEP-FACTOR-NOGO",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 55,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 845,
+     "prior_plan": "106, 162, 931, 938 | D4a L931; retain C3 all three dimensions",
+     "atlas_candidates": [
+      [
+       106,
+       "D1.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       162,
+       "D1.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       931,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       938,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 57,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 846,
+     "prior_plan": "106, 162, 246, 933 | D4a L933; retain H_spec, distinguish FMS both-clock scope",
+     "atlas_candidates": [
+      [
+       106,
+       "D1.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       162,
+       "D1.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       246,
+       "D1.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ],
+      [
+       933,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 59,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 847,
+     "prior_plan": "106, 162, 935 | D4a L935; H-JET, H-mu, H_spec and exact smooth C2",
+     "atlas_candidates": [
+      [
+       106,
+       "D1.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       162,
+       "D1.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       935,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ALG-SCALARM-RESOLVENT",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 84,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 848,
+     "prior_plan": "1140 | D4b L1140; inverse only off poles",
+     "atlas_candidates": [
+      [
+       1140,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-PHASE-DIST",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 120,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 849,
+     "prior_plan": "1061, 1228 | D4a L1061; ACTIVE, physical joint phase/amplitude distribution",
+     "atlas_candidates": [
+      [
+       1061,
+       "D4a.L3",
+       "SHARED_FRONTIER_MENTION"
+      ],
+      [
+       1228,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-PHASE-MOMENT",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 137,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 850,
+     "prior_plan": "72, 844, 1050, 1055, 1174, 1253 | D4a L1050/1055; 13 fixed-amplitude functions, physical support and leading-order guard",
+     "atlas_candidates": [
+      [
+       72,
+       "L0_INDEX",
+       "INDEX_MENTION_NOT_HOME"
+      ],
+      [
+       1050,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1174,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1253,
+       "D4b.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-WPHASE",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 173,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 851,
+     "prior_plan": "911, 912, 1025, 1174 | D4a L911; conditional negative-kappa phase, exact full phase OPEN",
+     "atlas_candidates": [
+      [
+       911,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1025,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1174,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-WPHASE-GSPLIT",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 208,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 852,
+     "prior_plan": "912 | D4a L912; scope I=0; standalone not K4-shadow",
+     "atlas_candidates": [
+      [
+       912,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-IMPORT-P0-DYADIC",
+     "kind": "IMPORT_OR_CANDIDATE_ID",
+     "source_line": 221,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 853,
+     "prior_plan": "1177 | D4b L1177; CAND, two bridge conditions, no deficit",
+     "atlas_candidates": [
+      [
+       1177,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-CHIRAL-ADMISS",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 247,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 854,
+     "prior_plan": "— | ADD exact lifecycle link to L1040; CLOSED at quartic scope",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-TRIAD-PHASE-IMPORT",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 258,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 855,
+     "prior_plan": "1033 | D4a L1033; CLOSED protocol, no physical closure",
+     "atlas_candidates": [
+      [
+       1033,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-TETH-INTERP",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 268,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 856,
+     "prior_plan": "1062, 1515 | D4a L1062; projection/gauge/physical distribution OPEN",
+     "atlas_candidates": [
+      [
+       1062,
+       "D4a.L3",
+       "SHARED_FRONTIER_MENTION"
+      ],
+      [
+       1515,
+       "D6.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-P-RESONANCE",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 288,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 857,
+     "prior_plan": "1063 | D4a L1063/D2; PARTIAL, actual DYAD proof pins",
+     "atlas_candidates": [
+      [
+       1063,
+       "D4a.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-KAPPA-PHYS",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 306,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 858,
+     "prior_plan": "1060 | D4a L1060; ACTIVE; no capacity-match selection",
+     "atlas_candidates": [
+      [
+       1060,
+       "D4a.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-UV-LIFT",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 317,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 859,
+     "prior_plan": "71, 218, 1108, 1209 | D4b L1209; ACTIVE; C3 and source/metric/clock typing",
+     "atlas_candidates": [
+      [
+       71,
+       "L0_INDEX",
+       "INDEX_MENTION_NOT_HOME"
+      ],
+      [
+       218,
+       "D1.L3",
+       "SHARED_FRONTIER_MENTION"
+      ],
+      [
+       1108,
+       "DOMAIN_HEADER",
+       "INDEX_MENTION_NOT_HOME"
+      ],
+      [
+       1209,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-UVJET-ALPHAF",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 330,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 860,
+     "prior_plan": "1223 | D4b L1223; model-dependent thresholds, full UV test OPEN",
+     "atlas_candidates": [
+      [
+       1223,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-DEF-NORM-BNATIVE",
+     "kind": "DEFINITION_ID",
+     "source_line": 356,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 861,
+     "prior_plan": "1120, 1146 | D4b L1120; covariant vs raised, finite g and asymptotic guard",
+     "atlas_candidates": [
+      [
+       1120,
+       "D4b.L1",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1146,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-CAND-APEX-T6U",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 362,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 862,
+     "prior_plan": "1031, 1034, 1179 | D4a L1031/D4b L1179; separate from source ALG",
+     "atlas_candidates": [
+      [
+       1031,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1034,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1179,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-APEX-SLOT",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 380,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 863,
+     "prior_plan": "1032, 1174, 1216 | D4a L1032; retracted RESULT, physical embedding OPEN",
+     "atlas_candidates": [
+      [
+       1032,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1174,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1216,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-HINDEX",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 385,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 864,
+     "prior_plan": "883, 1029, 1145 | D4b L1145; CLOSED index scope, physical lowering not selected",
+     "atlas_candidates": [
+      [
+       883,
+       "D4a.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1029,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1145,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-GENII-ARCHIVE",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 415,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 865,
+     "prior_plan": "— | ADD lifecycle provenance link to L1039–1054; historical RESOLVED distinct from custody gaps",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-RESOLVENT-SOFTMODE",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 430,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 866,
+     "prior_plan": "1224 | D4b L1224; beyond scalar-M and physical saddle-node OPEN",
+     "atlas_candidates": [
+      [
+       1224,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-SOURCE-PAIRING",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 462,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 867,
+     "prior_plan": "1143 | D4b L1143; PARTIAL, owner module not dedicated claim identity",
+     "atlas_candidates": [
+      [
+       1143,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-MSPIN2-ANISO",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 489,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 868,
+     "prior_plan": "1144 | D4b L1144; ACTIVE physical premise, conditional family exact",
+     "atlas_candidates": [
+      [
+       1144,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-FOAM-NETWORK",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 509,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 869,
+     "prior_plan": "1229 | D4b L1229; phase/compatibility/curvature OPEN",
+     "atlas_candidates": [
+      [
+       1229,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-KAPPA-RTG",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 516,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 870,
+     "prior_plan": "1205, 1227 | D4b L1205/1227; ACTIVE, Regge + metric and nonzero source gate",
+     "atlas_candidates": [
+      [
+       1205,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1227,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-REGGE",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 523,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 871,
+     "prior_plan": "218, 1204, 1227 | D4b L1204/1227; preparatory map/PD/signature/interface",
+     "atlas_candidates": [
+      [
+       218,
+       "D1.L3",
+       "SHARED_FRONTIER_MENTION"
+      ],
+      [
+       1204,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1227,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-DEF-PRIMITIVE-METRIC",
+     "kind": "DEFINITION_ID",
+     "source_line": 657,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 872,
+     "prior_plan": "100, 606, 858 | D4a L858; B_G and actual same-vector scope",
+     "atlas_candidates": [
+      [
+       100,
+       "D1.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       606,
+       "D3.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       858,
+       "D4a.L1",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-THM-PRIMITIVE-METRIC-INVARIANCE",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 659,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 873,
+     "prior_plan": "100, 606, 858 | D4a L858; linear invariance not full map isometry",
+     "atlas_candidates": [
+      [
+       100,
+       "D1.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       606,
+       "D3.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       858,
+       "D4a.L1",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-THM-CHIRAL-CUBIC-FACTOR-LEMMA",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 790,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 874,
+     "prior_plan": "930, 938 | D4a L930; p,q nonzero branch, not p=0",
+     "atlas_candidates": [
+      [
+       930,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       938,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-DEF-MEANFEEDBACK-FAMILY",
+     "kind": "DEFINITION_ID",
+     "source_line": 820,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 875,
+     "prior_plan": "870 | D4a L870; C/D and gamma",
+     "atlas_candidates": [
+      [
+       870,
+       "D4a.L1",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ALG-P4-DRIFT-IDENTITY",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 949,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 876,
+     "prior_plan": "1031, 1038, 1041, 1045, 1092, 1093, 1102, 1242 | D4a L1041; printed P4 identity, new independent exact reconstruction",
+     "atlas_candidates": [
+      [
+       1031,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1038,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1041,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1045,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1092,
+       "D4a.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ],
+      [
+       1093,
+       "D4a.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ],
+      [
+       1102,
+       "D4a.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ],
+      [
+       1242,
+       "D4b.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-THM-DELTA-QC",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 961,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 877,
+     "prior_plan": "908, 912, 1040, 1041 | D4a L1040; standalone and shadow positive quartic only",
+     "atlas_candidates": [
+      [
+       908,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       912,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1040,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1041,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ALG-BIRTH-SYMMETRY-SEED",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 995,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 878,
+     "prior_plan": "1045, 1092, 1102, 1198, 1242 | D4a L1045; ALG seed evaluation; TRIAD historical THM awaiting disposition",
+     "atlas_candidates": [
+      [
+       1045,
+       "D4a.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1092,
+       "D4a.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ],
+      [
+       1102,
+       "D4a.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ],
+      [
+       1198,
+       "D4b.L2",
+       "CROSS_REFERENCE_CANDIDATE"
+      ],
+      [
+       1242,
+       "D4b.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-THM-QH-NOGO",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 1006,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 879,
+     "prior_plan": "1129, 1236, 1242 | D4b L1129; no-go at declared block-diagonal lift, proof custody",
+     "atlas_candidates": [
+      [
+       1129,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1236,
+       "D4b.L4",
+       "CONSTRAINT_MENTION"
+      ],
+      [
+       1242,
+       "D4b.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-THM-SINGLE-FACE-METRIC",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 1062,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 880,
+     "prior_plan": "1133, 1236, 1242 | D4b L1133; positive determinant, actual metric proof and PD/signature pending",
+     "atlas_candidates": [
+      [
+       1133,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1236,
+       "D4b.L4",
+       "CONSTRAINT_MENTION"
+      ],
+      [
+       1242,
+       "D4b.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-THM-SOURCED-JUNCTION",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 1065,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 881,
+     "prior_plan": "48, 1134, 1236, 1242 | D4b L1134; unknown tau, two stationary solutions, no minimizer selection",
+     "atlas_candidates": [
+      [
+       48,
+       "L0_INDEX",
+       "INDEX_MENTION_NOT_HOME"
+      ],
+      [
+       1134,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1236,
+       "D4b.L4",
+       "CONSTRAINT_MENTION"
+      ],
+      [
+       1242,
+       "D4b.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-THM-SCALARM-EIGEN",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 1079,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 882,
+     "prior_plan": "1141 | D4b L1141; projector patch, generic sign exceptions",
+     "atlas_candidates": [
+      [
+       1141,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-SATURATION",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1112,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 883,
+     "prior_plan": "184, 540, 549, 1054, 1200 | D4a L1054; NUM/reduced wrapper provenance; NUMGEN pin v2.9",
+     "atlas_candidates": [
+      [
+       184,
+       "D1.L2",
+       "EVIDENCE_ID_MENTION"
+      ],
+      [
+       540,
+       "D2.L2",
+       "EVIDENCE_ID_MENTION"
+      ],
+      [
+       549,
+       "D2.L2",
+       "EVIDENCE_ID_MENTION"
+      ],
+      [
+       1054,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ],
+      [
+       1200,
+       "D4b.L2",
+       "EVIDENCE_ID_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-G3D-SEED",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1260,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 884,
+     "prior_plan": "1043, 1045, 1179 | D4a L1043; typed artifact + unnumbered result, candidate reconstruction",
+     "atlas_candidates": [
+      [
+       1043,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ],
+      [
+       1045,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ],
+      [
+       1179,
+       "D4b.L2",
+       "EVIDENCE_ID_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-DELTA-QS-SHADOW",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1261,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 885,
+     "prior_plan": "1003, 1044, 1091 | D4a L1044; artifact + local exact result, not T1 identity",
+     "atlas_candidates": [
+      [
+       1003,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ],
+      [
+       1044,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ],
+      [
+       1091,
+       "D4a.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-JQ-PHASEDRIFT",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1262,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 886,
+     "prior_plan": "1052, 1197 | D4a L1052; distinguish operator, seeded sign and drift proof",
+     "atlas_candidates": [
+      [
+       1052,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ],
+      [
+       1197,
+       "D4b.L2",
+       "EVIDENCE_ID_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-UVJET-SCOPE",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 1265,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 887,
+     "prior_plan": "471, 579, 1149 | D4b L1149; conditional branch reduction with remaining D/w/B_* input",
+     "atlas_candidates": [
+      [
+       471,
+       "D2.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       579,
+       "D2.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ],
+      [
+       1149,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-OPEN-PHASE-MOMENT-C2",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 1267,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 888,
+     "prior_plan": "844, 1055 | D4a L1055; full-map/observable retest OPEN",
+     "atlas_candidates": [
+      [
+       844,
+       "D3.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ],
+      [
+       1055,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-REDERIV",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1273,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 889,
+     "prior_plan": "— | ADD evidence link at L1138–1146; prior reproducibility not typing audit",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-PURE-CHIRAL",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1278,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 890,
+     "prior_plan": "895 | D4a L895; source custody, named pure sector",
+     "atlas_candidates": [
+      [
+       895,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-PHI-2TO3",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1279,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 891,
+     "prior_plan": "905, 1535 | D4a L905; source custody and conditional child",
+     "atlas_candidates": [
+      [
+       905,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ],
+      [
+       1535,
+       "D6.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-G2-CHRONO",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1280,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 892,
+     "prior_plan": "47, 842, 1038 | D4a L1038; independent proof and original missing separate",
+     "atlas_candidates": [
+      [
+       47,
+       "L0_INDEX",
+       "EVIDENCE_ID_MENTION"
+      ],
+      [
+       842,
+       "D3.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ],
+      [
+       1038,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-P4-PRIMITIVE",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1281,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 893,
+     "prior_plan": "865, 1039, 1041 | D4a L1039; exact independent new route scoped to candidate E,T; original identity open",
+     "atlas_candidates": [
+      [
+       865,
+       "D4a.L1",
+       "EVIDENCE_ID_MENTION"
+      ],
+      [
+       1039,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ],
+      [
+       1041,
+       "D4a.L2",
+       "EVIDENCE_ID_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-PHASE-AVG",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1282,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 894,
+     "prior_plan": "— | ADD typed evidence link to L1048; rederive fixed-amplitude average",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-PHASE-CLOSURE",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1283,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 895,
+     "prior_plan": "— | ADD typed evidence link to L1049/L1050; actual moment support/closure OPEN",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-QH-NOGO",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1284,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 896,
+     "prior_plan": "1129 | D4b L1129; proof source missing",
+     "atlas_candidates": [
+      [
+       1129,
+       "D4b.L2",
+       "EVIDENCE_ID_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-FACE-LIFT",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1285,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 897,
+     "prior_plan": "1117 | D4b L1117; algebra separate from UV derivation/B_*",
+     "atlas_candidates": [
+      [
+       1117,
+       "D4b.L1",
+       "EVIDENCE_ID_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-SOURCED-JUNCTION",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1286,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 898,
+     "prior_plan": "1134 | D4b L1134; independent algebraic proof, original missing",
+     "atlas_candidates": [
+      [
+       1134,
+       "D4b.L2",
+       "EVIDENCE_ID_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-WPHASE",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1287,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 899,
+     "prior_plan": "— | ADD historical provenance link to L911; old free parameter withdrawn",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-ART-REGGE-BRIDGE",
+     "kind": "ARTIFACT_ID",
+     "source_line": 1288,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 900,
+     "prior_plan": "— | ADD artifact scaffold link to L1204; no metric/Regge proof",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-FAIL-HYP-A",
+     "kind": "NEGATIVE_OR_HISTORICAL_ID",
+     "source_line": 1382,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 901,
+     "prior_plan": "1201 | D4b L1201; scalar-zero→vector-zero inference must be qualified/withdrawn",
+     "atlas_candidates": [
+      [
+       1201,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-FAIL-HYP-C",
+     "kind": "NEGATIVE_OR_HISTORICAL_ID",
+     "source_line": 1384,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 902,
+     "prior_plan": "1201 | D4b L1201; uniform distribution and reduced neighbor model scope",
+     "atlas_candidates": [
+      [
+       1201,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-FAIL-INCOHERENT-SEEDING",
+     "kind": "NEGATIVE_OR_HISTORICAL_ID",
+     "source_line": 1386,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 903,
+     "prior_plan": "1201 | D4b L1201; specified stochastic scaling only, no general coherence proof",
+     "atlas_candidates": [
+      [
+       1201,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-FAIL-OLD-JQ",
+     "kind": "NEGATIVE_OR_HISTORICAL_ID",
+     "source_line": 1388,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 904,
+     "prior_plan": "1052, 1197 | D4a L1052; valid scoped failure",
+     "atlas_candidates": [
+      [
+       1052,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1197,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-FAIL-SMOOTH-CHI-PARAM",
+     "kind": "NEGATIVE_OR_HISTORICAL_ID",
+     "source_line": 1390,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 905,
+     "prior_plan": "1201 | D4b L1201; model-specific claim only, no general discrete coherence theorem",
+     "atlas_candidates": [
+      [
+       1201,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT",
+     "kind": "NEGATIVE_OR_HISTORICAL_ID",
+     "source_line": 1392,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 906,
+     "prior_plan": "1045, 1053 | D4a L1045/1053; valid historical corrected signs",
+     "atlas_candidates": [
+      [
+       1045,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1053,
+       "D4a.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "GEN-FAIL-SINGLE-NEIGHBOR-CASCADE",
+     "kind": "NEGATIVE_OR_HISTORICAL_ID",
+     "source_line": 1394,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 907,
+     "prior_plan": "1201 | D4b L1201; reduced identical scalar closure only",
+     "atlas_candidates": [
+      [
+       1201,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    }
+   ],
+   "unclassified_marker_tokens": [
+    {
+     "id": "DYAD-ALG-P567-LEDGER",
+     "lines": [
+      293,
+      1160
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-ALG-GLATTICE5",
+     "lines": [
+      294,
+      1162
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-ALG-NU5-P5",
+     "lines": [
+      691,
+      1161
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-THM-C21",
+     "lines": [
+      1154
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-DEF-PRIMITIVE-MAP",
+     "lines": [
+      1155
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+     "lines": [
+      1156
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-ALG-PROTECTION-MATRIX",
+     "lines": [
+      1157
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-ALG-NF6",
+     "lines": [
+      1158
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-ALG-ALIAS-PHASE",
+     "lines": [
+      1163,
+      1210
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-ALG-A1A2-LIEGAUGE",
+     "lines": [
+      1164,
+      1211
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-THM-SMOOTH-EMBEDDING",
+     "lines": [
+      1170
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+     "lines": [
+      1171
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "TRIAD-ALG-T6S-COHERENT-CONJUGATE-FAMILY",
+     "lines": [
+      1177
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "TRIAD-ALG-T6T-JACOBI-MODE-SIGNS",
+     "lines": [
+      1178
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC",
+     "lines": [
+      1179
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    },
+    {
+     "id": "NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE",
+     "lines": [
+      1195
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    }
+   ]
+  },
+  "UVM": {
+   "source": {
+    "tag": "uvm-v0.7.2",
+    "path": "dsn/RTG_OPEN_M_DSN.md",
+    "commit": "085e567be4c522f4b7e62044e2755e3af9d7a9b0",
+    "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+    "bytes": 103683,
+    "lines_LF": 609,
+    "manifest_sha256": "2bd854dfd0168906159f8add900ad70c86782bc8d06b420614308959f807880f",
+    "verification": "RECOMPUTED_GIT_BLOB"
+   },
+   "items": [
+    {
+     "id": "UVM-OPEN-SOURCE",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 116,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 957,
+     "prior_plan": "1211 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1211,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-OPEN-W",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 119,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 958,
+     "prior_plan": "1217 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1217,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-OPEN-2B",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 122,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 959,
+     "prior_plan": "1218 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1218,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-OPEN-2C",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 125,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 960,
+     "prior_plan": "1218 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1218,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-OPEN-2D",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 128,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 961,
+     "prior_plan": "1218 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1218,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-OPEN-2E",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 131,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 962,
+     "prior_plan": "1214, 1215 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1215,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-OPEN-2E-A",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 136,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 963,
+     "prior_plan": "1214 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1214,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-OPEN-2F",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 139,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 964,
+     "prior_plan": "1187, 1218, 1246 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1187,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1218,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ],
+      [
+       1246,
+       "D4b.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-OPEN-APEX",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 142,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 965,
+     "prior_plan": "1216 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1216,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-OPEN-G",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 145,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 966,
+     "prior_plan": "1212 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1212,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-OPEN-SINGLEJET",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 148,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 967,
+     "prior_plan": "1159 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1159,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-OPEN-SECTORSELECT",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 151,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 968,
+     "prior_plan": "1160 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1160,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-OPEN-PHASELOCK",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 154,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 969,
+     "prior_plan": "1213 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1213,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-HYP-IDENT",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 157,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 970,
+     "prior_plan": "1167 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1167,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-OPEN-H3AUDIT",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 160,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 971,
+     "prior_plan": "1173, 1210 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1173,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1210,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-OPEN-OPA-LINK",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 165,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 972,
+     "prior_plan": "1219 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1219,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-OPEN-TOWER",
+     "kind": "LIFECYCLE_ID",
+     "source_line": 168,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 973,
+     "prior_plan": "1220 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1220,
+       "D4b.L3",
+       "SHARED_FRONTIER_MENTION"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ALG-SOURCE-TOWER",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 274,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 974,
+     "prior_plan": "— | Rename local head to owner RID: L1155 R1",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ALG-SPIN2-JET",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 276,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 975,
+     "prior_plan": "— | Rename local head to owner RID: L1156 R2",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-COR-R3",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 278,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 976,
+     "prior_plan": "1157, 1158 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1157,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1158,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-THM-WORDSECTOR",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 287,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 977,
+     "prior_plan": "1158, 1159 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1158,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1159,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-HYP-FRACTURE",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 291,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 978,
+     "prior_plan": "1170 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1170,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ALG-CENTRAL-WEIGHTS",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 293,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 979,
+     "prior_plan": "— | Rename local head to owner RID: L1161 central weights",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-CAND-BCH",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 295,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 980,
+     "prior_plan": "1162 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1162,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ALG-2B-ASSEMBLY",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 301,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 981,
+     "prior_plan": "1163 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1163,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-HEUR-SINGLEJET-NATURALNESS",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 306,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 982,
+     "prior_plan": "— | Rename local head to owner RID: L1169 R4",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-NUM-2D-HODGE",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 308,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 983,
+     "prior_plan": "1185 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1185,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-NUM-2E-LINT",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 312,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 984,
+     "prior_plan": "1186 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1186,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-NUM-2F-TRAJ",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 314,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 985,
+     "prior_plan": "1187, 1246 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1187,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1246,
+       "D4b.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-NUM-2F-RHO",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 319,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 986,
+     "prior_plan": "1188 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1188,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-RESULT-M3A",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 323,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 987,
+     "prior_plan": "1189, 1253 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1189,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ],
+      [
+       1253,
+       "D4b.L5",
+       "DIAGNOSTIC_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-RESULT-M3B",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 326,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 988,
+     "prior_plan": "1120, 1146 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1120,
+       "D4b.L1",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1146,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-RESULT-AUDIT1",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 330,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 989,
+     "prior_plan": "471, 1177, 1178 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       471,
+       "D2.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1177,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ],
+      [
+       1178,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-HYP-PREFRACTURE",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 332,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 990,
+     "prior_plan": "1190 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1190,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ALG-HINDEX",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 336,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 991,
+     "prior_plan": "— | Rename local head to owner RID: L1164 R5",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ALG-LOCK-EQUATION",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 338,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 992,
+     "prior_plan": "— | Rename local head to owner RID: L1165 R6",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-THM-LOCK",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 340,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 993,
+     "prior_plan": "1166 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1166,
+       "D4b.L2",
+       "NODE_HEAD_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ALG-H3AUDIT",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 343,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 994,
+     "prior_plan": "1173 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1173,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-HYP-PARAMETER-COUNT",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 346,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 995,
+     "prior_plan": "— | Rename local head to owner RID: L1168 R7",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ART-EQUIV-CLASS",
+     "kind": "ARTIFACT_ID",
+     "source_line": 496,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 996,
+     "prior_plan": "1155 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1155,
+       "D4b.L2",
+       "EVIDENCE_CONTEXT_CANDIDATE"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ART-CONSTRAINT-SCOPE",
+     "kind": "ARTIFACT_ID",
+     "source_line": 497,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 997,
+     "prior_plan": "— | Typed evidence link; preserve custody and scope",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ART-PHASE-CLOSE",
+     "kind": "ARTIFACT_ID",
+     "source_line": 498,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 998,
+     "prior_plan": "— | Typed evidence link; preserve custody and scope",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ENG-DOCLINT",
+     "kind": "GOVERNANCE_EVIDENCE_ID",
+     "source_line": 502,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 999,
+     "prior_plan": "— | Governance evidence link or reasoned exclusion from live science",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ENG-INGROW",
+     "kind": "GOVERNANCE_EVIDENCE_ID",
+     "source_line": 507,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1000,
+     "prior_plan": "— | Governance evidence link or reasoned exclusion from live science",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-NUM-CARRIER",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 508,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1001,
+     "prior_plan": "— | Typed evidence link; preserve custody and scope",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-CONV-QPAIR",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 509,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1002,
+     "prior_plan": "1158 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1158,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-LEM-RJ",
+     "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+     "source_line": 509,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1003,
+     "prior_plan": "1158 | Retain typed home; update scope per findings",
+     "atlas_candidates": [
+      [
+       1158,
+       "D4b.L2",
+       "BODY_MENTION_NOT_HOME"
+      ]
+     ],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ENG-V07-DRAFT2-VALIDATION",
+     "kind": "GOVERNANCE_EVIDENCE_ID",
+     "source_line": 516,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1004,
+     "prior_plan": "— | Governance evidence link or reasoned exclusion from live science",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ENG-V07-DRAFT3-VALIDATION",
+     "kind": "GOVERNANCE_EVIDENCE_ID",
+     "source_line": 517,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1005,
+     "prior_plan": "— | Governance evidence link or reasoned exclusion from live science",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ENG-V07-CHANGE-RECORD",
+     "kind": "GOVERNANCE_EVIDENCE_ID",
+     "source_line": 518,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1006,
+     "prior_plan": "— | Governance evidence link or reasoned exclusion from live science",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ENG-V07-DRAFT31-VALIDATION",
+     "kind": "GOVERNANCE_EVIDENCE_ID",
+     "source_line": 519,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1007,
+     "prior_plan": "— | Governance evidence link or reasoned exclusion from live science",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ENG-V07-ADOPTION",
+     "kind": "GOVERNANCE_EVIDENCE_ID",
+     "source_line": 520,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1008,
+     "prior_plan": "— | Governance evidence link or reasoned exclusion from live science",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ENG-V07-RELEASE",
+     "kind": "GOVERNANCE_EVIDENCE_ID",
+     "source_line": 521,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1009,
+     "prior_plan": "— | Governance evidence link or reasoned exclusion from live science",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ENG-V071-CHANGE",
+     "kind": "GOVERNANCE_EVIDENCE_ID",
+     "source_line": 523,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1010,
+     "prior_plan": "— | Governance evidence link or reasoned exclusion from live science",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ENG-V071-VALIDATION",
+     "kind": "GOVERNANCE_EVIDENCE_ID",
+     "source_line": 524,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1011,
+     "prior_plan": "— | Governance evidence link or reasoned exclusion from live science",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ENG-V071-ADOPTION",
+     "kind": "GOVERNANCE_EVIDENCE_ID",
+     "source_line": 525,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1012,
+     "prior_plan": "— | Governance evidence link or reasoned exclusion from live science",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    },
+    {
+     "id": "UVM-ENG-V071-RELEASE",
+     "kind": "GOVERNANCE_EVIDENCE_ID",
+     "source_line": 526,
+     "source_exact_at_locator": true,
+     "prior_audit_line": 1013,
+     "prior_plan": "— | Governance evidence link or reasoned exclusion from live science",
+     "atlas_candidates": [],
+     "semantic_state": "DRAFT_HOME_OR_EXCLUSION_REVIEW_REQUIRED"
+    }
+   ],
+   "unclassified_marker_tokens": [
+    {
+     "id": "GEN-OPEN-UV-LIFT",
+     "lines": [
+      32
+     ],
+     "state": "UNCLASSIFIED_MARKER; MAY_BE_IMPORT_EXAMPLE_HISTORY_OR_OTHER_DECLARATION"
+    }
+   ]
+  }
+ }
+}

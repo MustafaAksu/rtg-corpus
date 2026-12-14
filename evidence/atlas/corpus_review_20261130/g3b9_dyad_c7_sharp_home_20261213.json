@@ -1,0 +1,606 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.23",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN09",
+  "claim": "00253",
+  "parent": "e84906483e98cc2cebeb00d7c8cbca71fb379aa4",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+    },
+    "RECOG": {
+      "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+      "tag": "recog-v0.3.27",
+      "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p0_candidate_home_20261212.json",
+      "git_blob": "bcc7c784fc5f8fe4a643109f38fda7a47c709bca"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q3_deg2_cancel_home_20261212.json",
+      "git_blob": "7a0acdc186ebf0207fbd7a46749d529abe378dee"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q403_phaselaw_home_20261212.json",
+      "git_blob": "7e71ee1c6d802993f690cec140f11160951671ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_protection_matrix_home_20261212.json",
+      "git_blob": "6b53762248d4c3022117385bf5c4d19a63f5e1dc"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_export_contract_home_20261212.json",
+      "git_blob": "030a4c43e09f81923b7ae17e7419a2fa8b3557ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_home_20261212.json",
+      "git_blob": "e2fdbaa7125c1d0b8b126d2bb176479c166edb84"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_obs_home_20261212.json",
+      "git_blob": "f22398825118570a0870d3ea385bf86735adcc8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_radial_home_20261213.json",
+      "git_blob": "67a205dba0418977428135b31eb7030ffd364ae1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_prim_ctr_home_20261213.json",
+      "git_blob": "c58d5955e5fa0cffd1b17d856750e96144b6ffeb"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_inv_home_20261213.json",
+      "git_blob": "c0bf244bed791e7b4195bb3f2d7934015ae55a3a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_rem_home_20261213.json",
+      "git_blob": "1b51cf9189f691dfdf3c5a0add280d9213af98a1"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 449,
+    "cumulative_B9_dispositions": 450,
+    "remaining_prior_identity_rows": 275,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 1,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 45,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 20,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 0,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-THM-NF-REM-C7-SHARP",
+      "home": 366,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_VALUE_ONLY_SHARP_ROWS_AND_SCOPED_R9_IMPORT",
+      "scope": "DYAD NF-REM chart and norm. C7 only on paired closed disks 1/20 and 1/40.",
+      "repair": "Retain sole D2.L2 L366 with exact NF6 chart, value-only ceilings and separate radii. Preserve NF-REM and its derivative inputs. Keep the RECOG v0.3.27 R9 import separate from A1c drift and other adopted rows.",
+      "findings": [],
+      "evidence": "EV-SRC-READ. Hash-verified P2-B v2 replay, isolated O5 and exact comparisons.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 806,
+        "decl_text": "`[THM]` [RID: DYAD-THM-NF-REM-C7-SHARP] `[v6.4.23]` `[proof: exact-rational certificate]` `[scope: chart and norm of DYAD-THM-NF-REM; rows not mixed]` **Sharper $C_7$ rows.** $|\\widehat F(z)-J(z)|\\le C_7|z|^7$ with $C_7=85.1$ on $|z|\\le\\tfrac1{20}$ and $C_7=27.7$ on $|z|\\le\\tfrac1{40}$. *Evidence:* DYAD-ART-RE-P2B2 `outputs/certificate.json`, `profiles.enlarged`/`profiles.small`.`value_rational_upper` (exact bounds $85.0731933471\\ldots$, $27.6022209836\\ldots$; DYAD-ART-INBOX-20261030 check O5). The constants of DYAD-THM-NF-REM ($C_7=100/30$, $C_D=1000/250$) are unchanged and remain the inputs of every proof that cites them; the certificate's $C_D$ bounds were computed with $C_7=100/30$ and are not re-derived here.",
+        "statement_ranges": [
+          [
+            369,
+            370
+          ],
+          [
+            774,
+            774
+          ],
+          [
+            797,
+            806
+          ],
+          [
+            1114,
+            1114
+          ],
+          [
+            1192,
+            1192
+          ],
+          [
+            1210,
+            1210
+          ],
+          [
+            1299,
+            1299
+          ],
+          [
+            1507,
+            1507
+          ],
+          [
+            1577,
+            1577
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              369,
+              370
+            ],
+            "text": "**[SG-19]** Normalization-object guard (v6.4.10). Three distinct operations have historically all been called \"normalization\": (i) the **archival coordinate change** $\\Phi_{\\rm archive}=\\mathrm{id}+h_4+h_{5,\\rm nr}$ (`normalize_p6_liegauge_exact.py`; preserves every raw coefficient through degree 5, $F_4\\ne0$ survives); (ii) the **log-channel projection** $G_{\\rm proj}=\\exp(\\mathscr P_{\\rm keep}\\log F_W)$, $\\mathscr P_{\\rm keep}$ the channel projector onto the retained channels (`normalize_pstep_lie.py`; a defined reduced model, not a solved conjugacy); (iii) the **polynomial conjugacy** $\\mathcal J_{\\le6}(f\\circ h-h\\circ n)=0$ with additive $h$ and the resonant monomial coefficients of each $h_n$ zero (§6.14). A \"normalized coefficient\" claim must name which operation it refers to. $G_{\\rm proj}$ is never called the normalized return. Coefficients are not transferred between operations: the standing example is the obstruction $c^{({\\rm raw},6)}_{05}-a_{05}=\\tfrac{-13+3i\\sqrt3}{576}\\ne0$ (DYAD-ALG-NF6-OBS). Finite jets ($n$, $J$) are stated as finite-order identities, never as all-orders polynomial identities; the actual maps $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact only on their proved domains.  \nViolation: Calling $G_{\\rm proj}$ \"the normalized return\"; inserting raw $c_{05}$ (or $c_\\theta$, $a_1$, $a_2$, or a long-orbit backbone) into the conjugacy chart without the RECOG R11 reconciliation (final-chart ledger); writing $f\\circ h=h\\circ n$ without the $\\mathcal J_{\\le6}$ qualifier."
+          },
+          {
+            "range": [
+              774,
+              774
+            ],
+            "text": "`[DEF]` **Objects.** $T(\\rho,\\eta)=(\\rho-\\sin\\eta,\\ \\eta+e^\\rho-1-\\sin\\eta)$, $F=T^6$; $\\mathcal L(\\rho,\\eta)=\\rho-\\tfrac\\eta2+i\\tfrac{\\sqrt3}{2}\\eta$ (the §1 Birkhoff frame, lifted local phase, no wrapping seam); $f=\\mathcal L T\\mathcal L^{-1}$, $F_W=f^{\\circ6}$, $Q_{\\rm prim}=|W|^2$. $\\lambda=\\tfrac{1+i\\sqrt3}{2}$ (branch fixed). Chart: $W=h(z,\\bar z)$ with $h=\\mathrm{id}+h_2+\\cdots+h_6$ the exact additive polynomial (23 nonzero coefficients incl. linear, all in $\\mathbb{Q}(i\\sqrt3)$) determined by the one-step homological equation with the **resonant monomial coefficients of each $h_n$ set to zero** (resonance $a-b-1\\equiv0\\bmod6$); complete table: `DYAD_RETURN_ENCLOSURE_P2B_v2_evidence.zip` → `DYAD_RETURN_ENCLOSURE_P2B_v2/outputs/certificate.json`, keys `jets.h_degree6`, `jets.J_through6` (hash in the installation manifest). $q=|z|^2$. Notation used below: $P:=\\mathcal J_{\\le6}F_W$; $D_{\\rm poly}:=P\\circ h-h\\circ J$; $M(s)$ the coefficient-modulus majorant of $h-\\mathrm{id}$ (DYAD-THM-NF-INV), $H(s):=s+M(s)$; $\\Psi(s):=s+(e^{as}-1-as)+(\\sinh as-as)$ with $a=\\tfrac76$, $S_0(s):=s$, $S_{j+1}(s):=\\Psi(S_j(s))$; primitive iterates $Q_m:=Q_{\\rm prim}(F^mx)$, normalized iterates $q_m:=|\\widehat F^m z|^2$ — these two sequences are **not** identified by the coordinate-comparison inequalities. Decimal values quoted in parentheses are approximations of exact rational certificate quantities. $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact maps on their proved domains; $n$, $J$ are their **finite jets**."
+          },
+          {
+            "range": [
+              797,
+              806
+            ],
+            "text": "`[THM]` `[proof: exact vector jet to degree 9 + majorant tail from degree 10 + finite defect + differentiated conjugacy identity]` `[RID: DYAD-THM-NF-REM]` **Radius-indexed normalized remainders (first real derivative, Euclidean norm).** In the chart of DYAD-THM-NF-INV, for the exact map $\\widehat F=h^{-1}F_Wh$ and the jet $J$ of DYAD-ALG-NF6:\n\n| $\\vert z\\vert \\le$ | $\\vert \\widehat F(z)-J(z)\\vert \\le C_7\\vert z\\vert ^7$ | $\\Vert D\\widehat F(z)-DJ(z)\\Vert _2\\le C_D\\vert z\\vert ^6$ |\n|---|---|---|\n| $\\tfrac1{20}$ | $C_7=100$ (certified bound $85.0732$, rounded up) | $C_D=1000$ (certified bound $812.894$, rounded up) |\n| $\\tfrac1{40}$ | $C_7=30$ (certified bound $27.6023$, rounded up) | $C_D=250$ (certified bound $216.77$, rounded up) |\n\n`[COR]` `[v6.4.23]` The bracketed values in the table are the certificate's exact upper bounds rounded up; the earlier displays $85.07$, $27.60$ and $812.89$ were nearest-rounded and below the bounds ($216.77$ was already an outward value). Constants travel with their radius and this chart; profiles are not to be mixed. Ingredients: vector ceilings $|F_7|\\le\\tfrac{2079}{1000}|W|^7$, $|F_8|\\le\\tfrac{577}{500}|W|^8$, $|F_9|\\le\\tfrac{1763}{1000}|W|^9$; tail $|R^{\\rm prim}_{\\ge10,\\rm vec}|\\le332000|W|^{10}$ on $|W|\\le\\tfrac1{16}$; the **finite conjugacy defect** $D_{\\rm poly}$, which vanishes through degree 6 but not identically ($[D_{\\rm poly}]_{(0,7)}=\\tfrac{31}{9720}-\\tfrac{77i\\sqrt3}{19440}$), bounded by $|D_{\\rm poly}(z)|\\le C_{\\rm poly}(r)|z|^7$ for $|z|\\le r$ with $C_{\\rm poly}(\\tfrac1{20})<17$, $C_{\\rm poly}(\\tfrac1{40})<16$; all compositions enclosed in the inverse domain ($H(\\tfrac1{20})<\\tfrac1{16}$, $S_6(H(\\tfrac1{20}))<0.0653<\\tfrac9{100}$). The full tube of DYAD-THM-PRIM-CTR maps into the normalized disk: $\\tfrac{16}{15}\\max_{j\\le5}S_j(\\tfrac1{25})<\\tfrac1{20}$, so $\\widehat U_T=h^{-1}(\\mathcal L(U_T))\\subset\\{|z|<\\tfrac1{20}\\}$ is invariant under $\\widehat F$. **Normalized one-orbit contraction** `[THM]`: $0<q-\\tfrac32q^2\\le|\\widehat F(z)|^2\\le q-\\tfrac12q^2$ for $0<q\\le\\tfrac1{400}$ (rational certificate margin $\\approx0.011$ vs $\\tfrac12$), giving $q_m\\le q_0/(1+\\tfrac12q_0m)$ and $\\sum_mq_m^3\\le2q_0^2$ directly in the normalized sequence $q_m$. Weaker baseline P2-B v1 $(\\tfrac1{40};\\,8000,\\,60000)$ retained as valid. The withdrawn $(64,\\tfrac1{256},\\tfrac1{1024})$ record is listed in Appendix B (withdrawn, not falsified).\n\n`[THM]` [RID: DYAD-THM-NF-REM-C7-SHARP] `[v6.4.23]` `[proof: exact-rational certificate]` `[scope: chart and norm of DYAD-THM-NF-REM; rows not mixed]` **Sharper $C_7$ rows.** $|\\widehat F(z)-J(z)|\\le C_7|z|^7$ with $C_7=85.1$ on $|z|\\le\\tfrac1{20}$ and $C_7=27.7$ on $|z|\\le\\tfrac1{40}$. *Evidence:* DYAD-ART-RE-P2B2 `outputs/certificate.json`, `profiles.enlarged`/`profiles.small`.`value_rational_upper` (exact bounds $85.0731933471\\ldots$, $27.6022209836\\ldots$; DYAD-ART-INBOX-20261030 check O5). The constants of DYAD-THM-NF-REM ($C_7=100/30$, $C_D=1000/250$) are unchanged and remain the inputs of every proof that cites them; the certificate's $C_D$ bounds were computed with $C_7=100/30$ and are not re-derived here."
+          },
+          {
+            "range": [
+              1114,
+              1114
+            ],
+            "text": "- **Consumer (acceptance recorded): `RTG_RELATIONAL_RECOGNITION_DSN`** — `DYAD-ALG-NF6`, `DYAD-ALG-NF6-OBS`, `DYAD-THM-PRIM-CTR`, `DYAD-THM-NF-INV`, `DYAD-THM-NF-REM`; acceptance recorded from v0.3.2 and retained through v0.3.27; v0.3.27 imports `DYAD-THM-NF-REM-C7-SHARP`, `DYAD-THM-LPHASE-ROWA-BRIDGE` and `DYAD-THM-OPEN3-SPIRAL-REM` (re-check with $c'_Q=0.36916$ done by RECOG; its known-$a$ chain carries no (D5) `[assuming:]`). RECOG's own `RECOG-ALG-A1C-JET-REMAINDER-BOUNDS` ($c_J\\le0.500819$, $c_7\\le100.231$ on $q\\le\\tfrac{256}{140625}$) is not registered here; the constants of `DYAD-THM-LPHASE-ROWA-REMAINDER` are unchanged. Consumer outcomes at RECOG grades: RECOG R11 CLOSED, R10 DELIVERED/ACCEPTED, R9 CLOSED, R8 CLOSED; A1a (v0.3.22) uses the OPEN 21 remainder at the v6.4.18 pin."
+          },
+          {
+            "range": [
+              1192,
+              1192
+            ],
+            "text": "- [RID: DYAD-ART-INBOX-20261030] `[v6.4.23]` :: `evidence/dyad/scripts/dyad_inbox_20261030_owner_checks.py` (SHA-256 `21aec87c555b8b68e0ea2e84833b13fae0f1a1a63f3b1c66959805e2791649e1`) and `evidence/dyad/scripts/dyad_inbox_20261030_l902_chain.py` (`aac9996fed172a0784244a1233b0f0b946a6440afb1329a00c09f6f34e477553`); outputs `evidence/dyad/inbox-20261030/` :: O1–O3 (OPEN 18 isolation and gap closure, python-flint 256-bit), O5 ($C_7$ bounds), O6–O7 (row-A constants, FIN with the published ceilings), L1–L3 (displayed chain); controls A–D exit 1 :: evidence for DYAD-THM-OPEN18-STEP-MONOTONE, DYAD-THM-NF-REM-C7-SHARP and DYAD-THM-LPHASE-ROWA-BRIDGE at statement and constant level; OWNER-RUN"
+          },
+          {
+            "range": [
+              1210,
+              1210
+            ],
+            "text": "- [RID: DYAD-ART-RE-P2B2] :: `DYAD_RETURN_ENCLOSURE_P2B_v2_evidence.zip` :: P2-B v2 exact-rational producer (67 checks) + independent validator (73 checks), negative controls; contains the extracted P2-A v2/P2-B v1 baseline tree at `inputs/baseline/DYAD_RETURN_ENCLOSURE_P2A_v2_P2B_v1/`, including the preserved P2-A v1 proof (`P2A_v1_PROOF_PRESERVED.md`) and certificate JSON (`P2A_v1_certificate_preserved.json`); no original P2-A v1 ZIP is embedded. Exact $h$/$J$: `outputs/certificate.json` :: evidence for `[THM]` entries of §6.14 :: `[v6.4.16]` owner-measured SHA-256 `e4e2bab004d4e39b76920e486607acc34749037ae2638809a9c2117d548fdbe4` (matches the 22 Sep reviewer identity as reported); `outputs/certificate.json` `d59b0ff68b4341debf5e8a7542bf3865b63dd63e36546952db95298c2bd5c6ce`"
+          },
+          {
+            "range": [
+              1299,
+              1299
+            ],
+            "text": "- **Registrations (D2, D3):** `DYAD-THM-NF-REM-C7-SHARP` ($C_7\\le85.1$ / $27.7$) and `DYAD-THM-LPHASE-ROWA-BRIDGE` ($c_Q=0.79246$, $c'_Q=0.36916$), §6.14."
+          },
+          {
+            "range": [
+              1507,
+              1507
+            ],
+            "text": "| `DYAD-THM-NF-REM-C7-SHARP` | THM — new in v6.4.23 | chart and norm of DYAD-THM-NF-REM; rows not mixed | §6.14 | DYAD-ART-RE-P2B2 `certificate.json`; DYAD-ART-INBOX-20261030 (O5) | `e4e2bab0…dbe4` | exact rational | $C_7$ rows only |"
+          },
+          {
+            "range": [
+              1577,
+              1577
+            ],
+            "text": "| `DYAD-THM-NF-REM-C7-SHARP` | v6.4.23 (O5; P2-B v2 package rerun by the Atlas, byte-identical) | not recorded | not recorded | — | $C_D$ not sharpened |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 366,
+        "id": "DYAD-THM-NF-REM-C7-SHARP",
+        "old_text": "DYAD-THM-NF-REM-C7-SHARP THM (v6.4.23) | sc: chart and norm of DYAD-THM-NF-REM; rows not mixed | |F̂(z)−J(z)|≤C₇|z|⁷ with C₇=85.1 on |z|≤1/20 and C₇=27.7 on |z|≤1/40 (exact-rational certificate bounds 85.0731933471…, 27.6022209836…) | the DYAD-THM-NF-REM constants (C₇=100/30, C_D=1000/250) are unchanged and remain the inputs of every proof that cites them; the certificate's C_D bounds were computed with C₇=100/30 and are not re-derived | >RECOG-THM-R9-SHARPENED-ROWS-C7 (imported at recog-v0.3.27 in place of the [assuming:]; same ceilings, rows not mixed) | cert DYAD-ART-RE-P2B2, DYAD-ART-INBOX-20261030 (O5) | @DYAD§6.14",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Retain sole D2.L2 L366 with exact NF6 chart, value-only ceilings and separate radii. Preserve NF-REM and its derivative inputs. Keep the RECOG v0.3.27 R9 import separate from A1c drift and other adopted rows."
+      },
+      "prior_candidates": [
+        [
+          47,
+          "L0_INDEX",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          366,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          712,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          731,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 47,
+          "layer": "L0_INDEX",
+          "role": "INDEX_MENTION_NOT_HOME",
+          "text": "H5 D-LINK high — explicit-domain phase existence is owner science: RECOG-THM-A1A-PHASE-EXISTENCE-U proves C_D^ext on U without R9 or INF-1, and RECOG v0.3.24 adds on the same U the slip-schedule theorem RECOG-THM-A1B-SLIP-SCHEDULE-U (events = lift crossings; gaps {6,7}; digamma schedule) and the infinite-record readout RECOG-RESULT-A1C-RECORD-PHASE-READOUT (D3; NUMGEN informed, no custody change); RECOG v0.3.25 adds the known-a sharpened schedule RECOG-THM-A1C-SHARPENED-SCHEDULE, a record-only outer enclosure of (a, L, a−b, Θ₀) by an interval contractor (RECOG-ALG-A1C-JOINT-CONTRACTOR; windows, not identification, no uniqueness) and the record-fiber result (fibers on one C¹ level curve of Ψ_∞; A1c-Q1′ stays OPEN), plus the sharpened R9 rows (259.2, 1/400), (81.49, 1/1600); since v0.3.27 the known-a chain (sharpened schedule, start offset, decoder blocks, log-free envelope) rests on imported Dyadic theorem rows — DYAD-THM-LPHASE-ROWA-BRIDGE (c′_Q=0.36916, with the owner rerun of the eight A1c certificates) and DYAD-THM-OPEN3-SPIRAL-REM — and on RECOG-ALG-A1C-JET-REMAINDER-BOUNDS (c_J, c₇ bounded from DYAD-ALG-NF6 and DYAD-THM-NF-REM alone), with no [assuming:] on Dyadic proof constants; the C₇ rows import DYAD-THM-NF-REM-C7-SHARP; grades unchanged. RECOG v0.3.26 corrects the v0.3.25 asymptotic-order sentences about the closed-form majorants ([COR]; two Appendix B retractions — they hold for the corrected forms Lg_corr with the M-dependent bracket; every inequality, E'≤0.31, grade, RID and OPEN status unchanged) and adds the chart reciprocal drift RECOG-ALG-A1C-RECIPROCAL-DRIFT (adopted Dyadic rows only; log-free K_ε) and the log-free envelope RECOG-ALG-A1C-LOGFREE-ENVELOPE (E^(5)≤C(a,r)/(a+M) term by term). NUMGEN v1.21 §9.1 records the RECOG v0.3.24 A1a/A1b comparisons (RECOG-THM-A1A-RECIPROCAL-AMPLITUDE, RECOG-THM-A1A-LIFT-ALIGNMENT, RECOG-THM-A1A-PHASE-EXISTENCE-U with RECOG-RESULT-A1A-CD-AGREEMENT, RECOG-THM-A1B-SLIP-SCHEDULE-U) statement by statement as consumer-side confirmations in its acceptance matrix — independent agreement, nothing imported, custody of GAP-LOCK 1–3 and INF-1 unchanged; for GAP-LOCK 3 the agreement covers the ratio limit and the digamma schedule is not adopted; the matrix carries no consumer acceptance of the v0.3.25/v0.3.26 additions (sharpened R9 rows, decoder and fiber results, DRIFT, ENV) (15/2 typed as the per-block increment, not an L-BACKBONE constant — NUMGEN.N-B) and imports the explicit L-PHASE constant from DYAD-THM-LPHASE-ROWA-REMAINDER at §6.6 while its own L-PHASE keeps the existential tube (NUMGEN.N-A). C_D^ext is a candidate comparison source for φ*, not its owner or an established identification (NUMGEN.N-D, RECOG.R-L1b). GEN chrono-protection G₂=0 has an independent [ALG] route in GEN v2.10 §6.4 through NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE (a new proof, not a recovery of GEN-ART-G2-CHRONO, which stays [custody-A]) and a second route through RECOG-ALG-LEADING-RETURN-EQUIVARIANCE, noted only (RECOG.R-L2); explicit GAP-LOCK inequality is NUMGEN.N-E. These remaining cross-owner identifications are ~ and require their own scope checks."
+        },
+        {
+          "line": 712,
+          "layer": "D3.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "RECOG-THM-R9-MEMORY THM | sc: postulated T; exact F̂ in DYAD-ALG-NF6 chart; track C_z | 0<q₀≤q_max: M(z₀)=q₀[c_iso+Λ₁(Θ₀)]+R, |R|≤C₂q₀²; rows (never mixed): (C₂,q_max)=(517,1/400) on |z|≤1/20 (C₇=100); (163,1/1600) on |z|≤1/40 (C₇=30) | method: averaging function; no Euler–Maclaurin, no fitted backbone | <DYAD-ALG-NF6, DYAD-THM-NF-REM | >DYAD-THM-OPEN3-ASYMPTOTIC-PHASE, DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER, RECOG-THM-A1A-CD-IDENTIFICATION, OFN RF-O09-01/02, RRF §2.4/§4.1a | ¬ Λ₁q₀ as whole memory; ¬ direct use in C_W^(h) track; ¬ physical event | cert recog_cell_r9_memory_cert.py (200-bit, 7 checks) | sharpened rows (adopted rows stay in force): RECOG-ALG-R9-SUM-LEMMA Σq_m³≤(1+q₀)q₀² (within the one-orbit bound essentially sharp) ⇒ RECOG-THM-R9-SHARPENED-ROWS (C₂,q_max)=(259.2,1/400), (81.49,1/1600), incompleteness windows ×2 (K_Φ re-enclosed 258.4848 / 81.4328); RECOG-THM-R9-SHARPENED-ROWS-C7 [import: DYAD-THM-NF-REM-C7-SHARP, dyad-v6.4.23; C₇≤85.1 / 27.7, chart and norm of NF-REM, rows not mixed] (221.4, 1/400), (75.69, 1/1600); cert RECOG-ART-R9-SHARPENED-ROWS | @§1,§6.13a"
+        },
+        {
+          "line": 731,
+          "layer": "D3.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "RECOG-ALG-A1C-RECIPROCAL-DRIFT ALG (v0.3.26) | sc: x₀∈U, chart row A, block base points; adopted rows only (DYAD-ALG-NF6 μ, a₃₂, a₀₅; DYAD-THM-NF-REM C₇=100, one-orbit contraction; part-1b closed forms), no Dyadic proof constant | (i) exact first order δ_m:=q_{m+1}⁻¹−q_m⁻¹−1=−(29/216)q_m−2Re(a₀₅e^{−6iΘ_m})q_m+R_m, |R_m|≤γ₂q_m², γ₂=212.6 (2C₇=200 of it); the isotropic coefficient 1−|μ|²−2Re a₃₂=−29/216 is exact, the sixth harmonic has zero mean · (ii) centred drift sup_m|q_m⁻¹−b̃_m|≤K_ε(a), log-free, K_ε=0.7204/0.4514/0.1861 at a=625/1000/2500 (outward displays, v0.3.27 [COR]; certified 0.72030407…, 0.45131291…, 0.18603976…) (98 % from the C₇ term), for every m≥0 and every admissible b (proof table D1–D8) · (iii) exact centring identity A₁=Λ^log_M(b)+A₁′, |A₁′|≤K_εP₂′ | NUM jet-model illustration separate (NC1–NC2) | ¬ a sharper exact-map drift (needs a Dyadic bound on Re(ρ₇/z) along an orbit, or the registered ceiling C₇≤85.1 of DYAD-THM-NF-REM-C7-SHARP — not applied in v0.3.27); ¬ event, carrier or Q1′ statement | cert RECOG-ART-A1C-DRIFT-CENTERING | >RECOG-ALG-A1C-LOGFREE-ENVELOPE | @§6.13b"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "recog-v0.3.27",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            660,
+            660
+          ],
+          "text": "`[THM]` [RID: RECOG-THM-R9-SHARPENED-ROWS] [scope: as RECOG-THM-R9-MEMORY and RECOG-THM-R9-COMPARATOR-INCOMPLETENESS, per row; adopted statements only] [proof: the proof of RECOG-THM-R9-MEMORY with its last step $|R|\\le K_\\Phi\\sum_mq_m^3$ replaced by RECOG-ALG-R9-SUM-LEMMA, so $|R|\\le K_\\Phi(1+q_{\\max})q_0^2$; $C_2'$ is the four-significant-digit ceiling of the interval upper bound of $K_\\Phi(1+q_{\\max})$, with $K_\\Phi$ re-enclosed by interval arithmetic ($258.4848$, $81.4328$; the adopted ceilings $258.49/81.44$ reproduced, gate G2); nothing else in the proof changes] Both theorems hold with $(C_2,q_{\\max})=(259.2,\\tfrac1{400})$ on $|z|\\le\\tfrac1{20}$ and $(81.49,\\tfrac1{1600})$ on $|z|\\le\\tfrac1{40}$; certified incompleteness windows $q_0<|G|/259.2\\approx2.952\\times10^{-5}$, resp. $q_0<|G|/81.49\\approx9.390\\times10^{-5}$ (factors $1.995$ and $2.000$ over the adopted windows). Depends on: RECOG-THM-R9-MEMORY (statement and proof); RECOG-ALG-R9-SUM-LEMMA; DYAD-THM-NF-REM ($C_7=100$, resp. $30$, as adopted).",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "recog-v0.3.27",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            662,
+            662
+          ],
+          "text": "`[THM]` [RID: RECOG-THM-R9-SHARPENED-ROWS-C7] [scope: as RECOG-THM-R9-SHARPENED-ROWS] [import: RTG_DYADIC_OSCILLATOR_DSN_v6.4.23 §6.14 | DYAD-THM-NF-REM-C7-SHARP] ($C_7\\le85.1$ on $|z|\\le\\tfrac1{20}$ and $C_7\\le27.7$ on $|z|\\le\\tfrac1{40}$, chart and norm of DYAD-THM-NF-REM, rows not mixed; registered at v6.4.23 — the same ceilings RECOG assumed in v0.3.25–v0.3.26; v0.3.27) With these ceilings in place of the adopted $C_7=100$ / $30$, and the same proof: $(C_2,q_{\\max})=(221.4,\\tfrac1{400})$ and $(75.69,\\tfrac1{1600})$ ($K_\\Phi\\le220.8471$ / $75.6393$; certified $75.63920819\\ldots$; `[COR]` v0.3.27: outward display of the certified value; the earlier display was nearest-rounded in the unsafe direction, the certificate works with the exact interval); windows $q_0<3.456\\times10^{-5}$, resp. $q_0<1.010\\times10^{-4}$ (certified window $q_0<|G|/75.69=1.0109637\\ldots\\times10^{-4}$; `[COR]` v0.3.27: the earlier display $1.011\\times10^{-4}$ lay above the certified window; the theorem's formula and its $C_2$ row are unchanged) (factors $2.335$, $2.154$). Depends on: RECOG-THM-R9-SHARPENED-ROWS and DYAD-THM-NF-REM-C7-SHARP (the certificate's control NC2, written against the earlier displays $85.07$ / $27.60$ $+0.005$, remains conservative against the exact bounds $85.0732\\ldots$ / $27.6022\\ldots$).",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "recog-v0.3.27",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            663,
+            663
+          ],
+          "text": "**Not supplied:** any change to the adopted rows; any claim about $C_7$ beyond DYAD-THM-NF-REM and DYAD-THM-NF-REM-C7-SHARP; the B1 study-plan targets ($C_2\\le12.2$, $3.06$ — not reached, as the Stage A budget predicted; Stage C remains the route); second-order memory. Records: `records/recog/RECOG_B1_STAGEA_R9_BUDGET_SESSION_v0_1.md` (Stage A error budget, analysis record v0.2.1) and `records/recog/RECOG_B1_L1L2_PROOF_CELL_v0_1.md` (proof cell v0.1).",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "recog-v0.3.27",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            758,
+            758
+          ],
+          "text": "**Not supplied:** the smaller $c_7$ that $C_7\\le85.1$ (DYAD-THM-NF-REM-C7-SHARP) would give; any bound outside $q\\le q^*$.",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "recog-v0.3.27",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            774,
+            774
+          ],
+          "text": "**Not supplied:** a bound on the exact-map drift sharper than $K_\\epsilon$ (a Dyadic bound on $\\operatorname{Re}(\\rho_7/z)$ along an orbit would lower it, and so would the registered ceiling $C_7\\le85.1$ of DYAD-THM-NF-REM-C7-SHARP — not applied in this edition); any event, carrier or Q1′ statement (SG-R6).",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "recog-v0.3.27",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            1147,
+            1147
+          ],
+          "text": "- [RID: DYAD-THM-NF-REM] :: $C_7/C_D$ profiles $(100,1000)$ on $\\tfrac1{20}$, $(30,250)$ on $\\tfrac1{40}$; $\\widehat U_T\\subset\\{|z|<\\tfrac1{20}\\}$; normalised one-orbit contraction :: Dyadic v6.4.10 §6.14 :: R9 budget, R8 hand-over; §6.13b RECOG-THM-A1B-SLIP-SCHEDULE-U uses the ingredients only — raw-vector tail $|R^{\\rm prim}_{\\ge10,\\rm vec}|\\le332000|W|^{10}$ on $|W|\\le\\tfrac1{16}$ and the degree 7–9 vector ceilings $\\tfrac{2079}{1000},\\tfrac{577}{500},\\tfrac{1763}{1000}$ (present at `dyad-v6.4.23` §6.14; v0.3.24, claim audit v0.3.27) :: accepted; rows not mixed; certified bounds $85.0732/27.6023$ rounded up (displays corrected at v6.4.23 from $85.07/27.60$); §6.13a sharpened rows (v0.3.25): the one-orbit bound in RECOG-ALG-R9-SUM-LEMMA; the ceilings $85.1/27.7$ of RECOG-THM-R9-SHARPENED-ROWS-C7 imported from DYAD-THM-NF-REM-C7-SHARP since v0.3.27 (row below); §6.13b A1c sharpened schedule (v0.3.25): $C_7$ and the one-orbit contraction in the amplitude brackets and in $c_7^R$; §6.13b RECOG-ALG-A1C-RECIPROCAL-DRIFT (v0.3.26): $C_7$ in $\\gamma_2$ (the dominant part of $K_\\epsilon$) and the one-orbit contraction in $\\sum_jq_j^2$",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "recog-v0.3.27",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            1148,
+            1148
+          ],
+          "text": "- [RID: DYAD-THM-NF-REM-C7-SHARP] :: $|\\widehat F(z)-J(z)|\\le C_7|z|^7$ with $C_7=85.1$ on $|z|\\le\\tfrac1{20}$ and $C_7=27.7$ on $|z|\\le\\tfrac1{40}$ (exact bounds $85.0731933471\\ldots$, $27.6022209836\\ldots$); the NF-REM constants $100/30$ and $C_D=1000/250$ unchanged :: RTG_DYADIC_OSCILLATOR_DSN_v6.4.23 §6.14 (first published v6.4.23) :: §6.13a RECOG-THM-R9-SHARPENED-ROWS-C7 (v0.3.27; previously the same ceilings under `[assuming:]`) :: chart and norm of DYAD-THM-NF-REM; rows not mixed; $C_D$ not used by RECOG's B1 certificate",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "recog-v0.3.27",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            1343,
+            1343
+          ],
+          "text": "- **R3 — $C_7$ rows (separate decision):** RECOG-THM-R9-SHARPENED-ROWS-C7 imports DYAD-THM-NF-REM-C7-SHARP (the same ceilings $85.1/27.7$, registered at `dyad-v6.4.23`) instead of assuming them; stale wording updated (§6.13a, §6.13b K_ε *Not supplied*, §7 NF-REM row and new C7-SHARP row); the B1 certificate and its NC2 unchanged.",
+          "status": "REFERENCE_ONLY"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "historical_pin_checks": {
+    "dyad-v6.4.23": {
+      "git_blob": "e7d4b78737b84b3e609a139081e58dc2b43a29c6",
+      "lines": [
+        804,
+        804
+      ],
+      "matches": true
+    }
+  },
+  "derivation": "[THM] DYAD v6.4.24 §6.14 L806 matches v6.4.23 L804 verbatim. In the additive resonant-zero NF6 chart, F̂=h⁻¹F_W h is the exact map and J the finite jet. On each closed disk the bound is |F̂(z)−J(z)|≤C₇|z|⁷.\n\n| Radius | Exact upper bound v, leading digits | C₇ SHARP | Original C₇ | Original C_D |\n|---|---|---|---|---|\n| 1/20 | 85.0731933471… | 85.1 | 100 | 1000 |\n| 1/40 | 27.6022209836… | 27.7 | 30 | 250 |\n\n[ALG] The exact certificate fractions give 85.07 < v_A ≤ 85.0732 < 85.075 < 85.1 and 27.60 < v_B ≤ 27.6023 < 27.605 < 27.7. Thus the old nearest-rounded displays understate the certificate bounds. Adding 0.005 as in the receiver's NC2 comparison covers both. Failure of a smaller ceiling against this certificate does not prove that the actual remainder exceeds it. No optimality claim follows.\n\n[ALG] The two derivative bounds were computed using C₇=100 and 30. The registered SHARP result changes only the value input where explicitly imported. The stronger degree-12 proposals of G3-B9.11b.22 remain separate SESSION calculations.\n\n## Reproduction\n\n[ALG] The frozen P2-B v2 archive and certificate SHA-256 match L1210. The O5 script hash matches L1192. Fresh outputs from certify_sharpened.py (67 checks) and verify_independently.py (73 checks) matched the archived certificate and validation JSON byte for byte. The session harness passed 21/21 checks including those replay gates. It executed the owner's hash-pinned sha and d2_checks functions in isolation. All three O5 predicates passed. Control C failed only the intended 1/20 predicate. The small-row ceiling also fails against the enlarged certificate. Full fractions and control margins appear in the JSON.\n\n## Receiver boundary\n\n[THM] RECOG v0.3.27 L662–663 and L1148 replace the v0.3.25–26 assumption by the v6.4.23 import. Preserve (C₂,q_max)=(221.4,1/400) and (75.69,1/1600) and the respective strict windows q₀<3.456×10⁻⁵ and q₀<1.010×10⁻⁴. The small-row K_Φ display is 75.6393. Keep the corrected window instead of the unsafe 1.011×10⁻⁴. Atlas L731 still uses 100 in the A1c reciprocal-drift budget. No R9 recomputation or automatic propagation to that budget.",
+  "arithmetic_crosscheck": {
+    "engine": "Python Fraction, pinned producer and validator, isolated O5",
+    "script": "evidence/atlas/corpus_review_20261130/g3b9_dyad_c7_sharp_session_check_20261213.py",
+    "git_blob": "ec98a637a198a9e87bc9768217664d116ede4614",
+    "inputs": [
+      {
+        "path": "upload/dyad-sources/DYAD_RETURN_ENCLOSURE_P2B_v2_evidence.zip",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "ac305e2e0c9960c61a46e5874a6a183a2e4b4de4"
+      },
+      {
+        "path": "evidence/dyad/scripts/dyad_inbox_20261030_owner_checks.py",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "ee4e70a7d04ef96a9513d2f4ca8204f864165aa9"
+      }
+    ],
+    "result": {
+      "pass_count": 21,
+      "checks": {
+        "archive": true,
+        "owner": true,
+        "zip_crc": true,
+        "certificate": true,
+        "certify_sharpened": true,
+        "certificate.json": true,
+        "verify_independently": true,
+        "independent_validation.json": true,
+        "O5": true,
+        "control_C": true,
+        "enlarged_profile": true,
+        "enlarged_digits": true,
+        "enlarged_rounding": true,
+        "enlarged_NC2": true,
+        "enlarged_derivative": true,
+        "small_profile": true,
+        "small_digits": true,
+        "small_rounding": true,
+        "small_NC2": true,
+        "small_derivative": true,
+        "reject_swapped_small_ceiling": true
+      },
+      "runs": {
+        "certify_sharpened": [
+          "CERTIFICATE PASS 67 checks",
+          "d59b0ff68b4341debf5e8a7542bf3865b63dd63e36546952db95298c2bd5c6ce"
+        ],
+        "verify_independently": [
+          "INDEPENDENT VALIDATOR PASS 73 checks",
+          "c71d095f95e6d0a4868d85404a405919f4ce1079377585d947994e9e718014a5"
+        ]
+      },
+      "rows": {
+        "enlarged": {
+          "radius": "1/20",
+          "value": "98979011924051738992922143328436309773928548656517896440027609424098040972714016005327710083/1163457112985126830080000000000000000000000000000000000000000000000000000000000000000000000",
+          "slack": "31188390982554246885856671563690226071451343482103559972390575901959027285983994672289917/1163457112985126830080000000000000000000000000000000000000000000000000000000000000000000000",
+          "legacy_control_slack": "2101963157926076133856671563690226071451343482103559972390575901959027285983994672289917/1163457112985126830080000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "small": {
+          "radius": "1/40",
+          "value": "289257199907414667594289308332172339973528169212128580652061023439674107135104315732701238374161417836830867/10479490041002740510057035860394639360000000000000000000000000000000000000000000000000000000000000000000000",
+          "slack": "1024674228361244534290585000759170298471830787871419347938976560325892864895684267298761625838582163169133/10479490041002740510057035860394639360000000000000000000000000000000000000000000000000000000000000000000000",
+          "legacy_control_slack": "29122674465984185835166594021679559271830787871419347938976560325892864895684267298761625838582163169133/10479490041002740510057035860394639360000000000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "check_count": 21,
+    "pass": true
+  },
+  "limitations": "Historical package replay and isolated O5 only. No new independent receiving verdict, full inbox run, R9 certificate replay, artifact disposition, source repin, change to adopted constants or original-finding closure."
+}

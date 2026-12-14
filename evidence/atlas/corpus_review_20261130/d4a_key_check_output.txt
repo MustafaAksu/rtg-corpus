@@ -1,0 +1,155 @@
+[SESSION] D4a structural checks, 2026-12-03. No scientific certificate or semantic coverage verdict.
+
+$ python3 -I evidence/atlas/corpus_review_20261130/d4a_key_check.py --self-test
+test_adopted_state (__main__.Controls.test_adopted_state) ... ok
+test_bad_evidence (__main__.Controls.test_bad_evidence) ... ok
+test_duplicate_edge (__main__.Controls.test_duplicate_edge) ... ok
+test_duplicate_finding (__main__.Controls.test_duplicate_finding) ... ok
+test_duplicate_l5 (__main__.Controls.test_duplicate_l5) ... ok
+test_empty_field (__main__.Controls.test_empty_field) ... ok
+test_fenced_example_ignored (__main__.Controls.test_fenced_example_ignored) ... ok
+test_missing_edge (__main__.Controls.test_missing_edge) ... ok
+test_missing_finding (__main__.Controls.test_missing_finding) ... ok
+test_missing_l5 (__main__.Controls.test_missing_l5) ... ok
+test_missing_shared_flag (__main__.Controls.test_missing_shared_flag) ... ok
+test_unclosed_fence (__main__.Controls.test_unclosed_fence) ... ok
+test_unknown_finding (__main__.Controls.test_unknown_finding) ... ok
+test_unknown_route (__main__.Controls.test_unknown_route) ... ok
+test_unterminated_row (__main__.Controls.test_unterminated_row) ... ok
+test_valid (__main__.Controls.test_valid) ... ok
+test_wrong_line (__main__.Controls.test_wrong_line) ... ok
+test_wrong_proposal (__main__.Controls.test_wrong_proposal) ... ok
+test_wrong_shape (__main__.Controls.test_wrong_shape) ... ok
+test_wrong_shared_flag (__main__.Controls.test_wrong_shared_flag) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.010s
+
+OK
+
+$ python3 -I evidence/atlas/corpus_review_20261130/d4a_key_check.py --root .
+{
+  "catalogue_check": "PASS",
+  "edge_work_rows": 18,
+  "finding_count": 98,
+  "independent_acceptances": 0,
+  "inputs": [
+    {
+      "bytes": 26108,
+      "finding_count": 18,
+      "git_blob": "ce930f59ef365127630623f9478d2c1a17b94350",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_INITIAL_D1_D2_SNAPSHOT_20261203.md",
+      "sha256": "ad9b3d766e6ca3c127a6a8ec93208abf872c5cf582b99808c1fb41ac41db6f3f"
+    },
+    {
+      "bytes": 25730,
+      "finding_count": 55,
+      "git_blob": "3f089280811944d601b8b415da54d3cc3ca82798",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D1_20261203.md",
+      "sha256": "3442b6c2688456cef8dc8a9416ff720f90eeee1e94e44d74fe2b099acc5c0dfe"
+    },
+    {
+      "bytes": 28652,
+      "finding_count": 65,
+      "git_blob": "d37ccd3a01a387894818e16c70caeb107f9f550f",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md",
+      "sha256": "3dfd11caff1c836e6e0e3dbc271694a6434b6b981fd56787fb1b0103eb0c3db7"
+    },
+    {
+      "bytes": 19866,
+      "finding_count": 24,
+      "git_blob": "c1a2e0c844a8d4f46501174a43e5c00acf7f8ea5",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D3_20261203.md",
+      "sha256": "5b2e3a463bf617fff331d14e04f785f64badecd6d2283f6e6c843989f37752eb"
+    },
+    {
+      "bytes": 46197,
+      "finding_count": 98,
+      "git_blob": "824bf4fcb182d5900513cbbec4378db662f8f64f",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+      "sha256": "6c9b7662df8b9a2ff2ba5fef230331fab0126f45c667c371f99ba2a9765e61f6"
+    }
+  ],
+  "l5_count": 22,
+  "l5_proposals": {
+    "KEEP": 7,
+    "RETIRE": 1,
+    "REWORD": 14
+  },
+  "owner_certificate_replay": "NOT_RUN",
+  "package_treatment_union": 260,
+  "readiness": "NOT_READY",
+  "remaining_of_354": 94,
+  "schema": "atlas-d4a-keys/1",
+  "script": {
+    "bytes": 9436,
+    "git_blob": "1f9b1e44b902752dc0f5522a3fe6fdcd8203da38",
+    "sha256": "a37b0077f574e468c6bf0039ee3d41b3950ca4e18ee711500a2942810fa3774a"
+  },
+  "semantic_coverage": "NOT_TESTED",
+  "shared_d4b_keys": [
+    "A-GEN-13",
+    "A-GEN-14",
+    "A-GEN-15",
+    "A-GEN-16",
+    "A-GEN-17",
+    "A-GEN-18",
+    "A-GEN-19",
+    "A-GEN-20",
+    "A-GEN-21",
+    "A-GEN-25",
+    "A-GEN-26"
+  ],
+  "shared_d4b_status": "PENDING_D4B_LOCUS_PASS",
+  "source_census_G0": "PENDING"
+}
+
+Supplied D3 package: 14/14 listed SHA-256 and Git blob identities matched before editing.
+The original two audit records and full manifest were not supplied locally; G0 remains pending.
+
+Fresh local source-byte authentication (not proof execution):
+[
+  {
+    "key": "FMS",
+    "file": "FMS_MODEL_SELECTION_LEDGER_v0_6_4_SESSION.md",
+    "git_blob": "d2e19845550758bb30532d30745c493c7f1c4a0a",
+    "sha256": "d6313b707464da7ae016662e32fc366981cae9cc5335033129acfcce515d3984",
+    "bytes": 43516,
+    "ranges": [
+      [
+        320,
+        333
+      ]
+    ]
+  },
+  {
+    "key": "ER2B",
+    "file": "RTG_ER2B_CONSOLIDATED_STUDY_v0_3_NONCANONICAL.md",
+    "git_blob": "afbb3b87145d40049347f26cfcc9b880545cbd9d",
+    "sha256": "80669c69ada042230c36883f5f1de7a0738e637793a4d1cf4b590990da57a134",
+    "bytes": 60351,
+    "ranges": [
+      [
+        24,
+        100
+      ],
+      [
+        628,
+        671
+      ]
+    ]
+  },
+  {
+    "key": "RER",
+    "file": "RTG_RELATIONAL_EMERGENCE_REGISTRY_v0_2.md",
+    "git_blob": "5c0897a08da373ac1943bcd77f5781d0d293ae88",
+    "sha256": "58feee5ff1f16a37fc4ee029f24499928ea7439731de0a090d8794c1cbe57ad0",
+    "bytes": 222178,
+    "ranges": [
+      [
+        955,
+        985
+      ]
+    ]
+  }
+]

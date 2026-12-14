@@ -1,0 +1,915 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.7b",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN04",
+  "claim": "00126",
+  "parent": "9bb217515102bb5e6be59b533ef70b60464b774d",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "TRIAD": {
+      "tag": "triad-v1.7",
+      "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+      "commit": "7568941d3d30a9091af2b63a28be9abf5d916d8a",
+      "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+      "bytes": 148551,
+      "lines_LF": 1117,
+      "manifest_sha256": "506f3403628ca01d5a904f885df055d9bfbdf1ef5e474e24e83d4797c122e64a",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+    "git_blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+  },
+  "D4A": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+    "git_blob": "824bf4fcb182d5900513cbbec4378db662f8f64f"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_triad_local_routing_20261206.json",
+    "git_blob": "d39278e6d9a934089e89965f27c9a6bc795b9767"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_triad_result_history_homes_20261208.json",
+    "git_blob": "07a23014117daeae10e65da04fa4900fe84ebf6f"
+  },
+  "scope": {
+    "selected_prior_identities": 7,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 172,
+    "cumulative_B9_dispositions": 179,
+    "remaining_prior_identity_rows": 546,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_shared_subrecords": 5,
+    "proposed_exclusions": 2,
+    "TRIAD_prior_rows_with_B9_dispositions": 24,
+    "TRIAD_remaining_lifecycle_rows": 0,
+    "TRIAD_remaining_artifact_rows": 22
+  },
+  "records": [
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-OPEN-T6M2",
+      "home": 1067,
+      "layer": "D4a.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "ACTIVE",
+      "action": "ADD_EXACT_KEYED_FRONTIER_RECORD",
+      "scope": "Question: How do the recorded $r^1/r^2$ apex terms shift the producer-frame $\\Delta I_{sc}$ turn under the same declared ansatz?  ",
+      "repair": "Low-priority local producer-frame robustness check. Preserve r=0 turn root (2√7−1)/6 and Race-A r₀=√(7/1024)Q_s^(3/2), ϱ₀=√(7/1024)Q_s; evaluate r¹/r² terms with exactly the same ansatz. Prior A-TRIAD-13 SESSION root calculation is a proposal, not owner closure. No metric/physical seed bridge, historical x* wedge, safe-basin or physical-route conclusion.",
+      "findings": [
+        "A-TRIAD-13",
+        "A-TRIAD-14",
+        "A-TRIAD-15",
+        "A-TRIAD-24"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 112,
+        "decl_text": "**OPEN T-6m2 — Race-A apex correction to the producer-frame turn polynomial** [RID: TRIAD-OPEN-T6M2]",
+        "statement_ranges": [
+          [
+            112,
+            117
+          ],
+          [
+            528,
+            540
+          ]
+        ],
+        "status_locator": {
+          "line": 114,
+          "text": "Status: ACTIVE | low-priority local robustness check downstream of T-6m  "
+        },
+        "question_locator": {
+          "line": 115,
+          "text": "Question: How do the recorded $r^1/r^2$ apex terms shift the producer-frame $\\Delta I_{sc}$ turn under the same declared ansatz?  "
+        },
+        "closure_locator": {
+          "line": 117,
+          "text": "Closure criterion: compute and record the corrected local turn in its own producer/model convention, with no automatic comparison to historical $x_*$, no-basin, or route-closure claims."
+        },
+        "exact_lifecycle_text": [
+          {
+            "line": 112,
+            "text": "**OPEN T-6m2 — Race-A apex correction to the producer-frame turn polynomial** [RID: TRIAD-OPEN-T6M2]"
+          },
+          {
+            "line": 114,
+            "text": "Status: ACTIVE | low-priority local robustness check downstream of T-6m  "
+          },
+          {
+            "line": 115,
+            "text": "Question: How do the recorded $r^1/r^2$ apex terms shift the producer-frame $\\Delta I_{sc}$ turn under the same declared ansatz?  "
+          },
+          {
+            "line": 116,
+            "text": "Current state: At $r=0$, the retained producer-frame polynomial has $Q_s^{\\rm turn}=(2\\sqrt7-1)/6\\approx0.71525$. Race-A has $r_0=\\sqrt{7/1024}Q_s^{3/2}$ and $\\varrho_0=\\sqrt{7/1024}Q_s$. This is no longer a safety-wedge or physical-route obstruction test.  "
+          },
+          {
+            "line": 117,
+            "text": "Closure criterion: compute and record the corrected local turn in its own producer/model convention, with no automatic comparison to historical $x_*$, no-basin, or route-closure claims."
+          }
+        ],
+        "additional_scope_text": [
+          {
+            "range": [
+              528,
+              540
+            ],
+            "text": "`[ALG]` [RID: TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN] `[scope: declared reference initialization]` **Reference quarter-turn.** The diagnostic assumes\n$$\\Phi_{sc}(0)=-\\frac\\pi2,$$\nso the signed reference angle is $-90^\\circ$ independently of positive orientation-variable normalization. In the T-6d normalized root convention this corresponds to $(\\mu_0,\\nu_0,K_0)=(0,-1,1)$. The leading signed child motivates this reference angle; a complete physical birth law need not preserve it exactly.\n\n`[ALG]` `[scope: producer-frame ansatz]` **Recorded $r=0$ forcing polynomial.** Under the reference shear ansatz used by the historical producer,\n$$\\Delta I_{sc}^{(0)}\\big|_{\\rm birth}=Q_s^3(24Q_s^2+8Q_s-18),$$\nwith positive turn root\n$$Q_s^{\\rm turn}=\\frac{2\\sqrt7-1}{6}\\approx0.71525.$$\nThis algebra is retained in its producer-frame convention. The alternative $0.6194$ sensitivity reading is withdrawn as a current correction because a coherent convention conversion also transforms coefficient arguments.\n\n`[COR]` **Wedge/obstruction withdrawal.** The historical $x_*$/$5.5^\\circ$ wedge, $\\sim15\\times$ comparison, and statement that this reference input closes the continuous physical birth route are withdrawn. The orientation-normalization correction removes the basis for that comparison. No corrected finite-$u/r$ obstruction is installed here.\n\n`[OPEN]` T-6m2 may still test the apex correction to the producer-frame turn polynomial, but it no longer gates a validated safety-wedge obstruction. Physical residual, retention, event and model correspondence remain open."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L3",
+        "line": 1067,
+        "id": "TRIAD-OPEN-T6M2",
+        "old_text": "TRIAD: T6R corrected orientation model/domain — acceptance contract (TRIAD v1.7 §2; all six required): C1 carrier, metric and coefficient group (RTG-OFN-ALG-REF-CLOSURE-COMPARISON enters as an interface constraint: the K₃ reference comparison is an iso over ℝ^d, not over U(1), ℤ_N with 3|N, or ℤ; the Triadic planar carrier is real) · C2 encoding and reduction maps to (Q_s,Q_c,I_sc,Ω,r) and back · C3 full evolution including how each coefficient extends off the root (fixes f_s, f_c and the fate of D) · C4 primitive or six-step clock and phase convention · C5 event and contact predicates, event guards, regularity · C6 covariance under the declared complete-state action (T6Q); RRF and OFN model classes are interface constraints, not an identification with the physical birth carrier; only then decide whether a basin/escape calculation is meaningful; no rescaling of historical trajectories; no corrected-field trajectory campaign is decisive before the contract · T6Q coordinate sign table recorded (TRIAD v1.7 §2, ALG, coordinate bookkeeping on an identified planar pair): (s,c)↦(c,s) Q_s↔Q_c, I_sc kept, Ω negated, (μ,−ν), σ flips · (s,c)↦(−s,c) I_sc and Ω negated, (−μ,−ν), σ flips · (s,c)↦(−s,−c) all kept; K invariant under each; not a node-exchange gauge action, dynamical symmetry, carrier isomorphism or branch continuation; open: a typed action on the complete state of the chosen corrected model, intertwining with its dynamics · T6M2 Race-A apex correction to producer-frame turn r₀=√(7/1024)Q_s^{3/2}, ϱ₀=√(7/1024)Q_s (local robustness) · T6N branch switching from root contact (Ω→−Ω) and independent-orientation continuation (gates annihilation claims) · T6O full stability of r² equilibrium (reopened) · 96:1 same-object correspondence",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4a.L3 L1067; distinct keyed ACTIVE lifecycle entry",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1025,
+          "text": "TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN ALG·dx PARTIAL | sc: reference initialization Φ_sc(0)=−π/2 ((μ₀,ν₀,K₀)=(0,−1,1) in T-6d convention); producer-frame ansatz ΔI_sc^(0)|birth=Q_s³(24Q_s²+8Q_s−18), turn root Q_s^turn=(2√7−1)/6≈0.71525; 0.6194 raw-reading alternative withdrawn | ¬ wedge/∼15× obstruction, ¬ physical-route closure; complete birth law need not preserve the angle | ≡ GEN-OPEN-WPHASE leading child phase −π/2 (κ<0) | art TRIAD-ART-T6M-BIRTH (session-only, no script) | @§6.12",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1031,
+          "text": "TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC ALG | sc: leading coefficients, fixed real κ≠0 | Q(V_s)=7/1024Q_s³, Q(V_c)=61/34992Q_c³ (from V_d=½B⁻¹∇_d𝒫₄, premises G₂=0, 𝒫₄=2dᵀBG_{3,d}; GEN v2.10 prints the identity as GEN-ALG-P4-DRIFT-IDENTITY; TRIAD v1.7 §7.2 still holds its gen-v2.8.7 claim-level pin — the consumer's decision, F30); I_{V_s,s}=ω_{V_s,s}=−Q_s²/16; D_birth^[s³]=−⅛Q_sI−3/32Q_sω=7/512Q_s³=2Q(V_s) (increment diagnostic ≠ seed amplitude; 𝒫₄(s,c,0)=0 while V_d≠0); Q_{d,1}^[c³]=61/34992κ⁶Q_s⁹ (O(Q_s⁶) relative); exact trial c=κQ_sJ_Qs: Q(G_{3,d}(s,c,0))=7/1024Q_s³−(5√3κ/1728)Q_s⁴+O(Q_s⁵); R_vec=√7/(32|κ|), R_Δ=√2R_vec; four cases: shear/vec √21/64≈0.0716027452 (shortfall √2/R≈19.751), shear/Δ √42/64≈0.1012615734 (13.966), recoil/vec √7/16≈0.1653594569 (8.552), recoil/Δ √14/16≈0.2338535867 (6.047); max R=√14/16, min shortfall 16/√7>6 ((16/√7)²−36=4/7) | ¬ HINDEX ratio (R_seed≢‖H_apex‖_B/‖H_in‖_B), ¬ finite amplitude, ¬ OPEN-M closure or no-cascade verdict; B₃-isometric 1.488=√((4+√7)/3) not an established source estimate; source self-sink −Q_d² does not fix every weak seed | cert triad_t6u_apex_source_v1_6.py (47 assertions) + point-use checks | >GEN-CAND-APEX-T6U (V_s=G_{3,d}^[s³](s,0,0); R_apex=√21/64 vs Q_c^seed=4/3Q_s³ — shear policy, vector-seed reading; GEN v2.10 §8 labels the case and cites the four-case maximum √14/16; GEN imports the diagnostic at [ALG], triad-v1.7 §6.17) | @§6.17",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-OPEN-T6N",
+      "home": 1067,
+      "layer": "D4a.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "ACTIVE",
+      "action": "ADD_EXACT_KEYED_FRONTIER_RECORD",
+      "scope": "Question: Can a branch-switched continuation from the root-contact representation ($\\Omega\\to-\\Omega$) generate an admissible trajectory, and how does any independent-orientation model define its own continuation?  ",
+      "repair": "Branch-switched root-contact continuation Ω→−Ω and independent-orientation continuation are separate required model questions. Preserve the source's tested T6d2 NUM diagnostic Ẇ²<0 rejecting only the naive flip at named contact. No universal branch-switching impossibility, annihilation or event certification. A continuation requires a typed admissible state and trajectory under its own chosen model; do not import historical M_j2 event as an impact. Source has no separate closure-criterion field: preserve exact question/current-state and guard, not an invented authorized criterion.",
+      "findings": [
+        "A-TRIAD-12",
+        "A-TRIAD-19",
+        "A-TRIAD-20",
+        "A-TRIAD-24"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 121,
+        "decl_text": "**OPEN T-6n — Branch-switching continuation** [RID: TRIAD-OPEN-T6N]",
+        "statement_ranges": [
+          [
+            121,
+            125
+          ],
+          [
+            455,
+            455
+          ],
+          [
+            227,
+            228
+          ],
+          [
+            245,
+            245
+          ]
+        ],
+        "status_locator": {
+          "line": 123,
+          "text": "Status: ACTIVE  "
+        },
+        "question_locator": {
+          "line": 124,
+          "text": "Question: Can a branch-switched continuation from the root-contact representation ($\\Omega\\to-\\Omega$) generate an admissible trajectory, and how does any independent-orientation model define its own continuation?  "
+        },
+        "closure_locator": null,
+        "exact_lifecycle_text": [
+          {
+            "line": 121,
+            "text": "**OPEN T-6n — Branch-switching continuation** [RID: TRIAD-OPEN-T6N]"
+          },
+          {
+            "line": 123,
+            "text": "Status: ACTIVE  "
+          },
+          {
+            "line": 124,
+            "text": "Question: Can a branch-switched continuation from the root-contact representation ($\\Omega\\to-\\Omega$) generate an admissible trajectory, and how does any independent-orientation model define its own continuation?  "
+          },
+          {
+            "line": 125,
+            "text": "Current state: T-6d2 shows $\\dot W^2 < 0$ at contact — naive flip is rejected. A complete branch-switching theorem remains `[OPEN]`. Annihilation may not be promoted until this is resolved."
+          }
+        ],
+        "additional_scope_text": [
+          {
+            "range": [
+              455,
+              455
+            ],
+            "text": "`[NUM diagnostic]` **T-6d2 record.** $\\dot W^2<0$ at the root contact for the tested seeds; this rejects only the tested naive branch flip."
+          },
+          {
+            "range": [
+              227,
+              228
+            ],
+            "text": "**[SG-5]** T-6d2's $\\dot W^2<0$ contact diagnostic rejects only its naive branch flip; it is not a complete branch-switching or annihilation theorem.  \nViolation: promoting contact to annihilation without T-6n."
+          },
+          {
+            "range": [
+              245,
+              245
+            ],
+            "text": "**[SG-11]** Plücker/root contact is model-specific and is not annihilation. Branch continuation remains OPEN under T-6n.  "
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L3",
+        "line": 1067,
+        "id": "TRIAD-OPEN-T6N",
+        "old_text": "TRIAD: T6R corrected orientation model/domain — acceptance contract (TRIAD v1.7 §2; all six required): C1 carrier, metric and coefficient group (RTG-OFN-ALG-REF-CLOSURE-COMPARISON enters as an interface constraint: the K₃ reference comparison is an iso over ℝ^d, not over U(1), ℤ_N with 3|N, or ℤ; the Triadic planar carrier is real) · C2 encoding and reduction maps to (Q_s,Q_c,I_sc,Ω,r) and back · C3 full evolution including how each coefficient extends off the root (fixes f_s, f_c and the fate of D) · C4 primitive or six-step clock and phase convention · C5 event and contact predicates, event guards, regularity · C6 covariance under the declared complete-state action (T6Q); RRF and OFN model classes are interface constraints, not an identification with the physical birth carrier; only then decide whether a basin/escape calculation is meaningful; no rescaling of historical trajectories; no corrected-field trajectory campaign is decisive before the contract · T6Q coordinate sign table recorded (TRIAD v1.7 §2, ALG, coordinate bookkeeping on an identified planar pair): (s,c)↦(c,s) Q_s↔Q_c, I_sc kept, Ω negated, (μ,−ν), σ flips · (s,c)↦(−s,c) I_sc and Ω negated, (−μ,−ν), σ flips · (s,c)↦(−s,−c) all kept; K invariant under each; not a node-exchange gauge action, dynamical symmetry, carrier isomorphism or branch continuation; open: a typed action on the complete state of the chosen corrected model, intertwining with its dynamics · T6M2 Race-A apex correction to producer-frame turn r₀=√(7/1024)Q_s^{3/2}, ϱ₀=√(7/1024)Q_s (local robustness) · T6N branch switching from root contact (Ω→−Ω) and independent-orientation continuation (gates annihilation claims) · T6O full stability of r² equilibrium (reopened) · 96:1 same-object correspondence",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4a.L3 L1067; distinct keyed ACTIVE lifecycle entry",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1018,
+          "text": "*TRIAD:T6d-records NUM·dx | fixed-branch M_root runs hit radicand guard with positive amplitudes; T-6d2: Ẇ²<0 at root contact ⇒ naive branch flip FAIL (not branch-switching theorem) | @§6.7",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1026,
+          "text": "TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION NUM PARTIAL | sc: author-reported historical root-closed K≡1 session | torsional excursion from tested initial wedge to θ_max≈99°–101° | RET: 0/120 safe, 120/120 fatal, K̇ impact labels, 59°–60° terminal angle as Plücker impact; terminal event unresolved; ¬ proxy for interior K<1; ¬ basin theorem | @§6.13",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1074,
+          "text": "TRIAD SG-1 96 is bookkeeping · SG-2 escape threshold model-bound · SG-3 M_root/M_orient/M_j2 not interchangeable · SG-4 historical T-6f…j not corrected-model evidence · SG-5 T-6d2 rejects only naive flip · SG-6 r² equilibrium silent on full stability · SG-7 22°/5.5°/x* not current boundaries · SG-8 no no-basin theorem · SG-9 T-6m angle cannot restore wedge argument · SG-10 DYAD/GEN imports keep premises and generator firewall · SG-11 contact ≠ annihilation (T-6n) · SG-12 Ω vs ω_raw typed; never feed Δω_raw as ΔΩ · SG-13 exports only current successors · SG-14 T-6j2 excursion, not no-basin · SG-15 T-6s needs 0≤g₂≤2 and stated construction · SG-16 T-6t label/sign, not third direction · SG-17 T-6u four leading diagnostics only · SG-18 six-step block = composition, not reset; projection/averaging/reclosure separate; GEN child family ≠ raw DYAD residual",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-OPEN-T6O",
+      "home": 1067,
+      "layer": "D4a.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "ACTIVE",
+      "action": "ADD_EXACT_KEYED_FRONTIER_RECORD",
+      "scope": "Question: Does any nearby attracting continuation exist in a correctly specified full orientation/amplitude model?  ",
+      "repair": "ACTIVE after r4 correction. Retain algebraic isolated r² equilibrium in root-normalized channel; reopened full-system stability exclusion. Historical x* or old 7.8× comparison gives neither attraction nor instability. Analyze nearby continuation in explicitly typed full amplitude/orientation model, carrier, rate and finite-u/r dynamics. No full stability from channel equilibrium or sign of leading torsion. T6R model completion remains a model-level requirement for a decisive corrected trajectory campaign, not an automatic new closure rule.",
+      "findings": [
+        "A-TRIAD-12",
+        "A-TRIAD-19",
+        "A-TRIAD-20",
+        "A-TRIAD-24"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 129,
+        "decl_text": "**OPEN T-6o — Full-system stability of the isolated $r^2$ equilibrium** [RID: TRIAD-OPEN-T6O]",
+        "statement_ranges": [
+          [
+            129,
+            135
+          ],
+          [
+            230,
+            231
+          ]
+        ],
+        "status_locator": {
+          "line": 131,
+          "text": "Status: ACTIVE after r4 correction  "
+        },
+        "question_locator": {
+          "line": 134,
+          "text": "Question: Does any nearby attracting continuation exist in a correctly specified full orientation/amplitude model?  "
+        },
+        "closure_locator": {
+          "line": 135,
+          "text": "Closure criterion: analyze the equilibrium in a model whose orientation variable, carrier, rate and finite-$u/r$ dynamics are explicitly typed. No conclusion follows from the historical $x_*$ comparison."
+        },
+        "exact_lifecycle_text": [
+          {
+            "line": 129,
+            "text": "**OPEN T-6o — Full-system stability of the isolated $r^2$ equilibrium** [RID: TRIAD-OPEN-T6O]"
+          },
+          {
+            "line": 131,
+            "text": "Status: ACTIVE after r4 correction  "
+          },
+          {
+            "line": 132,
+            "text": "Retained: the isolated $r^2$ equilibrium exists algebraically in the root-normalized channel.  "
+          },
+          {
+            "line": 133,
+            "text": "`[COR]` The former closed sub-item—excluding full-system stability because $\\nu^*/\\mu^*$ lay outside the historical $x_*$ wedge—is reopened. That exclusion depended on the mis-scaled torsion threshold.  "
+          },
+          {
+            "line": 134,
+            "text": "Question: Does any nearby attracting continuation exist in a correctly specified full orientation/amplitude model?  "
+          },
+          {
+            "line": 135,
+            "text": "Closure criterion: analyze the equilibrium in a model whose orientation variable, carrier, rate and finite-$u/r$ dynamics are explicitly typed. No conclusion follows from the historical $x_*$ comparison."
+          }
+        ],
+        "additional_scope_text": [
+          {
+            "range": [
+              230,
+              231
+            ],
+            "text": "**[SG-6]** The isolated $r^2$ cross-phase equilibrium is retained algebraically. The old argument against full-system stability through $x_*$ is historical-model reasoning and is not a current corrected-dynamics proof.  \nViolation: claiming either stability or instability of the corrected full system from that isolated equilibrium alone."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L3",
+        "line": 1067,
+        "id": "TRIAD-OPEN-T6O",
+        "old_text": "TRIAD: T6R corrected orientation model/domain — acceptance contract (TRIAD v1.7 §2; all six required): C1 carrier, metric and coefficient group (RTG-OFN-ALG-REF-CLOSURE-COMPARISON enters as an interface constraint: the K₃ reference comparison is an iso over ℝ^d, not over U(1), ℤ_N with 3|N, or ℤ; the Triadic planar carrier is real) · C2 encoding and reduction maps to (Q_s,Q_c,I_sc,Ω,r) and back · C3 full evolution including how each coefficient extends off the root (fixes f_s, f_c and the fate of D) · C4 primitive or six-step clock and phase convention · C5 event and contact predicates, event guards, regularity · C6 covariance under the declared complete-state action (T6Q); RRF and OFN model classes are interface constraints, not an identification with the physical birth carrier; only then decide whether a basin/escape calculation is meaningful; no rescaling of historical trajectories; no corrected-field trajectory campaign is decisive before the contract · T6Q coordinate sign table recorded (TRIAD v1.7 §2, ALG, coordinate bookkeeping on an identified planar pair): (s,c)↦(c,s) Q_s↔Q_c, I_sc kept, Ω negated, (μ,−ν), σ flips · (s,c)↦(−s,c) I_sc and Ω negated, (−μ,−ν), σ flips · (s,c)↦(−s,−c) all kept; K invariant under each; not a node-exchange gauge action, dynamical symmetry, carrier isomorphism or branch continuation; open: a typed action on the complete state of the chosen corrected model, intertwining with its dynamics · T6M2 Race-A apex correction to producer-frame turn r₀=√(7/1024)Q_s^{3/2}, ϱ₀=√(7/1024)Q_s (local robustness) · T6N branch switching from root contact (Ω→−Ω) and independent-orientation continuation (gates annihilation claims) · T6O full stability of r² equilibrium (reopened) · 96:1 same-object correspondence",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4a.L3 L1067; distinct keyed ACTIVE lifecycle entry",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1016,
+          "text": "*TRIAD:r2-equilibrium ALG·dx | ΔI_sc^(2)=0 has an isolated root-normalized equilibrium with positive motor value (historically 5√14ω*−√42I*=(35√2/√67)√(Q_sQ_c)) | ¬ full stability/instability (7.8× wedge argument withdrawn) | @§6.5",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1023,
+          "text": "TRIAD-ALG-T6L-NORMALIZED-TORSION-SIGN ALG | r=0, I=μ√uQ_s, Ω=ν√uQ_s: B_θ^corr=[u¹](μΔΩ−νΔI)/(Q_s²√u)=3K(√3μ²+2μν+3√3ν²); θ̇/Q_s=(μΔΩ−νΔI)/(KQ_s²√u); A_θ^corr=3√3μ²+6μν+9√3ν²=3√3(μ+ν/√3)²+8√3ν²>0 for (μ,ν)≠0 (any K>0); coercive (v1.7, leading coefficient only): A_θ^corr=(μ,ν)M_θ(μ,ν)ᵀ, M_θ=[[3√3,3],[3,9√3]], eigenvalues 6√3±6 ⇒ 6(√3−1)K≤A_θ^corr≤6(√3+1)K; no sign persistence at finite u or r≠0, and no trajectory, basin or global statement, without a proved uniform remainder below 6(√3−1)K; zero polynomial 9√3x²+6x+3√3, disc −288 ⇒ no real replacement of x* at leading order | ¬ finite-u, r-dependent, global flow or basin | historical mis-scaled −3μ²+(21+5√3)μν+9√3ν² ⇒ 9√3x²+(21+5√3)x−3, x*≈0.0962741296 (not a current threshold) | @§6.9",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1075,
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-OPEN-T6R",
+      "home": 1067,
+      "layer": "D4a.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "ACTIVE",
+      "action": "ADD_EXACT_KEYED_FRONTIER_RECORD",
+      "scope": "Question: What state carrier and full corrected evolution, if any, support an independent-orientation $K<1$ diagnostic after the T-6e output-type correction?  ",
+      "repair": "All six acceptance criteria conjunctive: C1 carrier/metric/coefficient group; C2 encoding/reduction and representation; C3 full corrected off-root evolution and chosen extension; C4 clock/phase; C5 events/contact/guards/regularity; C6 complete-state covariance (T6Q). Two actual planar vectors have K=1; K<1 needs declared enlargement or diagnostic relaxation. Keep distinct off-root extensions and D fate; no rescaled historical trajectories or decisive campaign before contract. A-TRIAD-10 requires C2/C6 fibre compatibility of the actual fixed-apex producer (or retained relative-angle/attachment data), not merely a coordinate sign table; prior two-state SESSION witness challenges unqualified descent, not full-state law/axis diagnostic. Preserve OFN v0.12 reference-comparison pin at its abelian/carrier scope and RRF model-class constraints, not identity of carrier or physical action. 96:1 independently OPEN.",
+      "findings": [
+        "A-TRIAD-09",
+        "A-TRIAD-10",
+        "A-TRIAD-11",
+        "A-TRIAD-12",
+        "A-TRIAD-14",
+        "A-TRIAD-21",
+        "A-TRIAD-22",
+        "A-TRIAD-24"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 148,
+        "decl_text": "**OPEN T-6r — Corrected orientation-model/domain completion** [RID: TRIAD-OPEN-T6R]",
+        "statement_ranges": [
+          [
+            148,
+            162
+          ],
+          [
+            48,
+            48
+          ],
+          [
+            762,
+            774
+          ]
+        ],
+        "status_locator": {
+          "line": 150,
+          "text": "Status: ACTIVE  "
+        },
+        "question_locator": {
+          "line": 151,
+          "text": "Question: What state carrier and full corrected evolution, if any, support an independent-orientation $K<1$ diagnostic after the T-6e output-type correction?  "
+        },
+        "closure_locator": {
+          "line": 162,
+          "text": "Closure criterion: C1–C6 supplied and checked. Only then decide whether a new basin/escape calculation is scientifically meaningful. No rescaling of historical trajectories is permitted."
+        },
+        "exact_lifecycle_text": [
+          {
+            "line": 148,
+            "text": "**OPEN T-6r — Corrected orientation-model/domain completion** [RID: TRIAD-OPEN-T6R]"
+          },
+          {
+            "line": 150,
+            "text": "Status: ACTIVE  "
+          },
+          {
+            "line": 151,
+            "text": "Question: What state carrier and full corrected evolution, if any, support an independent-orientation $K<1$ diagnostic after the T-6e output-type correction?  "
+          },
+          {
+            "line": 152,
+            "text": "Current state: the normalization blocker is closed (§6.18). In the corrected coefficient extension $K=1$ is tangent, so the historical inward/outward sector map and no-basin programme are not current-model evidence. Two actual planar vectors satisfy the Gram identity and hence $K=1$ in the normalized convention; a physical or diagnostic $K<1$ carrier requires explicit enlargement/relaxation. The off-root extension of the §6.4 coefficients is not unique, and $f_s$, $f_c$ and the fate of $D=\\mathcal G/Q_s$ depend on it (§6.18).  "
+          },
+          {
+            "line": 153,
+            "text": "Acceptance contract (current; all six are required):"
+          },
+          {
+            "line": 154,
+            "text": "- **C1 — carrier and metric.** The state carrier, its metric and the coefficient group of the carrier. (OFN v0.12 `RTG-OFN-ALG-REF-CLOSURE-COMPARISON`: for $K_3$ the global reference comparison $\\kappa_3$, with one closure relation as reference, is an isomorphism over $\\mathbb R^d$ but not over $U(1)$, $\\mathbb Z_N$ with $3\\mid N$, or $\\mathbb Z$; a carrier that uses the count \"three node-difference edges minus one closure relation\" must declare its group. The current Triadic planar carrier is real.)"
+          },
+          {
+            "line": 155,
+            "text": "- **C2 — encoding and reduction.** The maps from the carrier to $(Q_s,Q_c,I_{sc},\\Omega,r)$ and back, with their representation."
+          },
+          {
+            "line": 156,
+            "text": "- **C3 — full evolution.** The full $(Q_s,Q_c,I_{sc},\\Omega,r)$ vector field or exact map, including how each coefficient extends off the root; this fixes $f_s$, $f_c$ and the fate of $D$."
+          },
+          {
+            "line": 157,
+            "text": "- **C4 — clock and phase convention.** Primitive or six-step clock, and the phase convention."
+          },
+          {
+            "line": 158,
+            "text": "- **C5 — events and regularity.** Event and contact predicates, event guards, and the regularity of the field."
+          },
+          {
+            "line": 159,
+            "text": "- **C6 — covariance.** Covariance under the declared complete-state action (T-6q)."
+          },
+          {
+            "line": 161,
+            "text": "RRF and OFN model classes enter as interface constraints; they do not identify the carrier with the physical Triadic birth carrier.  "
+          },
+          {
+            "line": 162,
+            "text": "Closure criterion: C1–C6 supplied and checked. Only then decide whether a new basin/escape calculation is scientifically meaningful. No rescaling of historical trajectories is permitted."
+          }
+        ],
+        "additional_scope_text": [
+          {
+            "range": [
+              48,
+              48
+            ],
+            "text": "`[DEF]` The active queue is T-6r (corrected orientation-model/domain completion), T-6q, T-6m2, T-6n and the remaining T-6o question. No corrected-field trajectory campaign is treated as scientifically decisive before the T-6r acceptance contract (§2) is met."
+          },
+          {
+            "range": [
+              762,
+              774
+            ],
+            "text": "`[ALG]` **Corrected diagnostic consequences** (formal five-variable extension of the kind used by the downstream code, $Q_c$ independent, reduced coefficient formulas retained; domain $Q_s>0$, $Q_c>0$; time is the continuous coefficient-ODE time in units of one six-step block, not the exact discrete six-step map):\n1. **Boundary tangency.** With $\\mathcal G=Q_sQ_c-I_{sc}^2-\\Omega^2$ and $K=(I_{sc}^2+\\Omega^2)/(Q_sQ_c)$, the corrected field gives $\\dot{\\mathcal G}=(f_s/Q_s)\\,\\mathcal G$ and $\\dot K=(1-K)\\,f_c/Q_c$. Hence $\\dot K=0$ on $K=1$, at all retained $r$-orders. The corrected field has no outward or inward $K=1$ sectors. The off-root extension is not unique, and $f_s$, $f_c$ depend on it. Two root-equivalent extensions of the displayed coefficients: **(a) literal** — $\\Delta Q_c^{(1)}=Q_c\\,q_1$ with the independent $Q_c$ and $q_1=6(5\\sqrt{14}\\Omega-\\sqrt{42}I_{sc})/(7\\sqrt{Q_s})$; **(b) $Q_c$-free** — the same coefficient with $Q_c$ replaced by $\\widehat Q_c=(I_{sc}^2+\\Omega^2)/Q_s$. They coincide on the root; all other displayed coefficients and $\\Delta\\Omega$ are $Q_c$-free. In (b), $f_s=\\dot Q_s$ and $f_c=\\dot Q_c$; in (a), $f_s=\\dot Q_s+rQ_sq_1$ and $f_c=\\dot Q_c-rQ_cq_1$. Tangency holds in both. Which extension the historical downstream code used cannot be checked from the repository; T-6r C3 (§2) fixes the extension for any future corrected-field work.\n2. **Large-$u$ torsion** ($r=0$, $I_{sc}=\\mu\\sqrt u\\,Q_s$, $\\Omega=\\nu\\sqrt u\\,Q_s$). The leading $u$ coefficient of $\\dot\\theta/Q_s$ is $A_\\theta^{\\rm corr}=3\\sqrt3\\mu^2+6\\mu\\nu+9\\sqrt3\\nu^2>0$ for $K=\\mu^2+\\nu^2>0$, not only at $K=1$. The corresponding scaled-numerator coefficient is $B_\\theta^{\\rm corr}=K A_\\theta^{\\rm corr}=3K(\\sqrt3\\mu^2+2\\mu\\nu+3\\sqrt3\\nu^2)$. N4a of the unchanged normalization audit certifies this numerator coefficient; §6.9 displays the angular division. The ratio polynomial $9\\sqrt3x^2+6x+3\\sqrt3$ and its discriminant $-288$ are unchanged. There is no real replacement for $x_*$ at this order.\n\n`[ALG]` `[scope: truncated coefficient ODE; diagnostic]` **Remark — $D=\\mathcal G/Q_s=Q_c(1-K)$.** In extension (b), $\\dot D=0$: $D$ is a first integral of the truncated coefficient ODE. In extension (a), $\\dot D=r\\,q_1D$: $D$ is not constant in general; it is constant on the $r^1$-free field and on special solutions such as $D\\equiv0$ ($K=1$), and in general only the sign of $D$ (equivalently, the sets $K<1$, $K=1$, $K>1$) is preserved. $D$ is a property of the truncated diagnostic field, not a conserved physical mode, and not a statement about the exact six-step map. No RID is assigned. Evidence (`EV-RUN`, preparer; `python -I -B <script>`; outputs in `evidence/triad/v1.7/`): `evidence/triad/scripts/triad_reconciliation_row1_extension_check.py` (SHA-256 `b6c02ae56a73de55a97f0805f321453bc2035cab322df0fcaea978c09f30589f`; extensions (a) and (b)) and `evidence/triad/scripts/triad_coowner_row1_row3_check.py` (SHA-256 `ab3482b7ec96d7ac25ef3113d291545e5b7ace400235680066bd0a627e66cea5`; C2–C3). The $r^1$ and $r^2$ parts of $\\Delta\\Omega$ used there are the $Q_c$-free values fixed by the Gram identity on the root, not the $H_1,H_2$ producer bytes, which are not in the repository.\n\n`[ALG]` **Historical algebra preserved.** Under the mismatched assignment, the old ratio polynomial $9\\sqrt3x^2+(21+5\\sqrt3)x-3$ and its root $x_*=0.0962741296\\ldots$ are reproduced exactly from the recovered producers. They remain valid historical algebra of the executed (mis-scaled) model. They are not a current safety threshold.\n\n`[RESULT]` `[from: ALG]` `[scope: diagnostic; corrected orientation model]` **Scope of the correction.** Numerical sector maps, safe arcs, wedge widths, basin searches and fatal/impact classifications produced with the factor 1 are records of the executed model only. They are not evidence about the corrected model, and they must not be rescaled into it. The corrected statements above do not establish stability, escape, a safe basin, a physical obstruction, or any physical K<1 carrier (two actual planar vectors always have K=1). Finite-$u$, $r$-dependent and global corrected dynamics are not computed here.\n\n`[OPEN]` **Unaffected and still open: 96:1.** Resolving the Ω/ω_raw normalization does not show that the isolated pump coefficient and the full-return healing coefficients belong to the same transported dynamical object. The recovered graph-force generator differs from the primitive sine/exponential map. The 96:1 identification stays OPEN; its status and the metric caveat are stated once in §1.\n\n`[OPEN]` **Metric-unit identification.** For the same planar vectors, $B_T=2B_G$, so $Q_T=2Q_G$, $I_T=2I_G$, $\\Omega_T=-\\sqrt3\\,\\omega_{\\rm raw}$. This is a typed planar-metric convention, not a generator, mode or event bridge, and it does not cover the lifted apex z-component. Under same-vector transport a Genesis law $Q_c^G=\\kappa^2(Q_s^G)^3$ becomes $Q_c^T=\\tfrac{\\kappa^2}{4}(Q_s^T)^3$ (shear: $\\tfrac13$, not the copied $\\tfrac43$). No reference birth law is changed by this block; the birth/mode identification is recorded as unresolved."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L3",
+        "line": 1067,
+        "id": "TRIAD-OPEN-T6R",
+        "old_text": "TRIAD: T6R corrected orientation model/domain — acceptance contract (TRIAD v1.7 §2; all six required): C1 carrier, metric and coefficient group (RTG-OFN-ALG-REF-CLOSURE-COMPARISON enters as an interface constraint: the K₃ reference comparison is an iso over ℝ^d, not over U(1), ℤ_N with 3|N, or ℤ; the Triadic planar carrier is real) · C2 encoding and reduction maps to (Q_s,Q_c,I_sc,Ω,r) and back · C3 full evolution including how each coefficient extends off the root (fixes f_s, f_c and the fate of D) · C4 primitive or six-step clock and phase convention · C5 event and contact predicates, event guards, regularity · C6 covariance under the declared complete-state action (T6Q); RRF and OFN model classes are interface constraints, not an identification with the physical birth carrier; only then decide whether a basin/escape calculation is meaningful; no rescaling of historical trajectories; no corrected-field trajectory campaign is decisive before the contract · T6Q coordinate sign table recorded (TRIAD v1.7 §2, ALG, coordinate bookkeeping on an identified planar pair): (s,c)↦(c,s) Q_s↔Q_c, I_sc kept, Ω negated, (μ,−ν), σ flips · (s,c)↦(−s,c) I_sc and Ω negated, (−μ,−ν), σ flips · (s,c)↦(−s,−c) all kept; K invariant under each; not a node-exchange gauge action, dynamical symmetry, carrier isomorphism or branch continuation; open: a typed action on the complete state of the chosen corrected model, intertwining with its dynamics · T6M2 Race-A apex correction to producer-frame turn r₀=√(7/1024)Q_s^{3/2}, ϱ₀=√(7/1024)Q_s (local robustness) · T6N branch switching from root contact (Ω→−Ω) and independent-orientation continuation (gates annihilation claims) · T6O full stability of r² equilibrium (reopened) · 96:1 same-object correspondence",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4a.L3 L1067; distinct keyed ACTIVE lifecycle entry",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          160,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 160,
+          "domain": "D1.L2",
+          "text": "RTG-OFN-ALG-REF-CLOSURE-COMPARISON RES(from ALG) (v0.12) | sc: abelian carrier group H; connected graph G for (i); cycle graph C_n with coherent orientation for (ii)–(iv); OFN custody | d:H^V→H^E, (ds)_ij=s_i−s_j; Q_node=H^V/H_diag; C₀⊆H^E closure sector (zero oriented sum around every cycle); Q_edge=H^E/H^E_diag · (i) d induces a canonical iso Q_node≅C₀ (isomorphic constructions, not the same operation) · (ii) forgetting one edge is a bijection C₀→H^{E∖{e₀}}, a lossless parametrization; on all of H^E it loses exactly the holonomy · (iii) κ_n:C₀↪H^E↠Q_edge has ker≅H[n], coker≅H/nH ⇒ iso iff multiplication by n is bijective on H; K₃: yes over ℝ^d, no over U(1) (globally 3-to-1, locally a diffeomorphism), ℤ_N with 3|N, ℤ; edge-dependent isomorphisms C₀≅Q_edge exist for every abelian H and are a different comparison · (iv) diagonal node action fixes every edge; diagonal edge action by c preserves C₀ iff nc=0; equal cardinalities do not decide (iii) | ¬ non-abelian carriers, cycles of different lengths/orientations for (iii)–(iv), geometric SO(d) reference, any physical reading of reference consumption (stays with the §2.4 [HYP] and RTG-OFN-OPEN-REF-CLOSURE) | >TRIAD-OPEN-T6R C1 (a carrier using \"three node-difference edges minus one closure relation\" declares its coefficient group; the Triadic planar carrier is real; D4a.L3) | cert ofn_ref_closure_check.py (R1–R5) | @OFN§2.4",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 160,
+          "text": "RTG-OFN-ALG-REF-CLOSURE-COMPARISON RES(from ALG) (v0.12) | sc: abelian carrier group H; connected graph G for (i); cycle graph C_n with coherent orientation for (ii)–(iv); OFN custody | d:H^V→H^E, (ds)_ij=s_i−s_j; Q_node=H^V/H_diag; C₀⊆H^E closure sector (zero oriented sum around every cycle); Q_edge=H^E/H^E_diag · (i) d induces a canonical iso Q_node≅C₀ (isomorphic constructions, not the same operation) · (ii) forgetting one edge is a bijection C₀→H^{E∖{e₀}}, a lossless parametrization; on all of H^E it loses exactly the holonomy · (iii) κ_n:C₀↪H^E↠Q_edge has ker≅H[n], coker≅H/nH ⇒ iso iff multiplication by n is bijective on H; K₃: yes over ℝ^d, no over U(1) (globally 3-to-1, locally a diffeomorphism), ℤ_N with 3|N, ℤ; edge-dependent isomorphisms C₀≅Q_edge exist for every abelian H and are a different comparison · (iv) diagonal node action fixes every edge; diagonal edge action by c preserves C₀ iff nc=0; equal cardinalities do not decide (iii) | ¬ non-abelian carriers, cycles of different lengths/orientations for (iii)–(iv), geometric SO(d) reference, any physical reading of reference consumption (stays with the §2.4 [HYP] and RTG-OFN-OPEN-REF-CLOSURE) | >TRIAD-OPEN-T6R C1 (a carrier using \"three node-difference edges minus one closure relation\" declares its coefficient group; the Triadic planar carrier is real; D4a.L3) | cert ofn_ref_closure_check.py (R1–R5) | @OFN§2.4",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1021,
+          "text": "TRIAD-ALG-T6E-ORIENTATION-NORMALIZATION ALG·dx | producer conventions (s_η=0, s_ρ=√(Q_s/2), c_η=Ω/(√3s_ρ), c_ρ=½(c_η+I/s_ρ)): Q_sQ_c−I²=Ω², ω_raw=−Ω/√3 ⇒ ΔΩ=−√3Σ_{j≤2}r^jH_j (T-6e polynomials), not factor 1; Gram identity 2ΩΔΩ=Q_cΔQ_s+Q_sΔQ_c−2IΔI forces −√3 at r⁰,r¹,r² and rejects factor 1 at every order | typed (v1.7): the Gram relation is the first-variation (degree-3) coefficient of the exact identity Δ𝒢≡0 for actual planar pairs (weights Q_s,Q_c,I,Ω 1 and r ½; every retained r^j increment homogeneous of degree 2); the exact finite increment adds the degree-4 terms ΔQ_sΔQ_c−(ΔI)²−(ΔΩ)² and Q×(next-order increments), discarded by the retained six-step expansion; a coefficient-level identity, not an exact discrete conservation law of the six-step map; RID kept | uses archived T-6a2/T-6c radial ledgers (not regenerated) | cert triad_orientation_normalization_audit.py 15/15 | @TRIAD§6.18",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1074,
+          "text": "TRIAD SG-1 96 is bookkeeping · SG-2 escape threshold model-bound · SG-3 M_root/M_orient/M_j2 not interchangeable · SG-4 historical T-6f…j not corrected-model evidence · SG-5 T-6d2 rejects only naive flip · SG-6 r² equilibrium silent on full stability · SG-7 22°/5.5°/x* not current boundaries · SG-8 no no-basin theorem · SG-9 T-6m angle cannot restore wedge argument · SG-10 DYAD/GEN imports keep premises and generator firewall · SG-11 contact ≠ annihilation (T-6n) · SG-12 Ω vs ω_raw typed; never feed Δω_raw as ΔΩ · SG-13 exports only current successors · SG-14 T-6j2 excursion, not no-basin · SG-15 T-6s needs 0≤g₂≤2 and stated construction · SG-16 T-6t label/sign, not third direction · SG-17 T-6u four leading diagnostics only · SG-18 six-step block = composition, not reset; projection/averaging/reclosure separate; GEN child family ≠ raw DYAD residual",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-OPEN-T6Q",
+      "home": 1067,
+      "layer": "D4a.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "ACTIVE",
+      "action": "ADD_EXACT_KEYED_FRONTIER_RECORD",
+      "scope": "Question: How do branch sign, folded/unfolded angle and any independent-orientation extension transform after distinguishing $\\Omega$ from $\\omega_{\\rm raw}$ and separating $M_{\\rm root}$ from $M_{\\rm orient}$?  ",
+      "repair": "Retain source's exact coordinate sign table on identified planar pair: swap exchanges Q_s/Q_c, keeps I, negates Ω and ν and flips σ; negate one vector negates I,Ω,μ,ν and flips σ; negate both keeps invariants. K invariant is bookkeeping only. Need actual complete-state action (roles/incidence, chart, clock, event variables) intertwining chosen corrected dynamics, with carrier, Ω rate, boundary and comparison observables. Keep distinction M_root/M_orient and folded/unfolded angle, no σ=−1 full-flow symmetry, node/pole physical gauge, mirrored safe sector or branch continuation. Gate S5 prior SymPy source report not rerun. C6 of T6R is linked; no extra unproved dependency or physical action selected.",
+      "findings": [
+        "A-TRIAD-10",
+        "A-TRIAD-12",
+        "A-TRIAD-19",
+        "A-TRIAD-20",
+        "A-TRIAD-24"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 166,
+        "decl_text": "**OPEN T-6q — Sign-sector and model-action table after normalization** [RID: TRIAD-OPEN-T6Q]",
+        "statement_ranges": [
+          [
+            166,
+            182
+          ],
+          [
+            170,
+            180
+          ]
+        ],
+        "status_locator": {
+          "line": 168,
+          "text": "Status: ACTIVE  "
+        },
+        "question_locator": {
+          "line": 169,
+          "text": "Question: How do branch sign, folded/unfolded angle and any independent-orientation extension transform after distinguishing $\\Omega$ from $\\omega_{\\rm raw}$ and separating $M_{\\rm root}$ from $M_{\\rm orient}$?  "
+        },
+        "closure_locator": {
+          "line": 182,
+          "text": "Closure criterion: a typed action on the complete state of the chosen corrected model, intertwining with its dynamics, together with the state carrier, $\\dot\\Omega$, boundary definition and comparison observables. Do not reuse historical sector maps by reflection alone."
+        },
+        "exact_lifecycle_text": [
+          {
+            "line": 166,
+            "text": "**OPEN T-6q — Sign-sector and model-action table after normalization** [RID: TRIAD-OPEN-T6Q]"
+          },
+          {
+            "line": 168,
+            "text": "Status: ACTIVE  "
+          },
+          {
+            "line": 169,
+            "text": "Question: How do branch sign, folded/unfolded angle and any independent-orientation extension transform after distinguishing $\\Omega$ from $\\omega_{\\rm raw}$ and separating $M_{\\rm root}$ from $M_{\\rm orient}$?  "
+          },
+          {
+            "line": 170,
+            "text": "Current state: the old mirrored-$x_*$ heuristic is historical and is not a current threshold. T-6m's reference angle remains exact, but no corrected $\\sigma=-1$ full-flow theorem is installed.  "
+          },
+          {
+            "line": 172,
+            "text": "`[ALG]` `[scope: coordinate bookkeeping on an identified planar pair]` **Coordinate sign table.** With $Q_s=s^\\top Bs$, $Q_c=c^\\top Bc$, $I_{sc}=s^\\top Bc$ and $\\omega_{\\rm raw}=-\\Omega/\\sqrt3$:"
+          },
+          {
+            "line": 174,
+            "text": "| Coordinate operation | $Q_s,Q_c$ | $I_{sc}$ | $\\Omega$ | $(\\mu,\\nu)$ | root branch label $\\sigma$ |"
+          },
+          {
+            "line": 175,
+            "text": "|---|---|---|---|---|---|"
+          },
+          {
+            "line": 176,
+            "text": "| $(s,c)\\mapsto(c,s)$ | exchanged | unchanged | negated | $(\\mu,-\\nu)$ | flips |"
+          },
+          {
+            "line": 177,
+            "text": "| $(s,c)\\mapsto(-s,c)$ | unchanged | negated | negated | $(-\\mu,-\\nu)$ | flips |"
+          },
+          {
+            "line": 178,
+            "text": "| $(s,c)\\mapsto(-s,-c)$ | unchanged | unchanged | unchanged | unchanged | unchanged |"
+          },
+          {
+            "line": 180,
+            "text": "$K$ is invariant under each operation. This is coordinate bookkeeping, not a physical action: not a node-exchange gauge action, a dynamical symmetry, a carrier isomorphism or a branch continuation. A physical node or pole action must act on the complete state (roles and incidence, chart, clock, event variables) and intertwine with the selected dynamics. T-6n's naive-flip failure and its OPEN continuation are unchanged; no mirrored witness, safe sector or branch continuation follows from the table. Check: `evidence/triad/scripts/check_triad_v1_7_stage1.py` gate S5 (exact SymPy)."
+          },
+          {
+            "line": 182,
+            "text": "Closure criterion: a typed action on the complete state of the chosen corrected model, intertwining with its dynamics, together with the state carrier, $\\dot\\Omega$, boundary definition and comparison observables. Do not reuse historical sector maps by reflection alone."
+          }
+        ],
+        "additional_scope_text": [
+          {
+            "range": [
+              170,
+              180
+            ],
+            "text": "Current state: the old mirrored-$x_*$ heuristic is historical and is not a current threshold. T-6m's reference angle remains exact, but no corrected $\\sigma=-1$ full-flow theorem is installed.  \n\n`[ALG]` `[scope: coordinate bookkeeping on an identified planar pair]` **Coordinate sign table.** With $Q_s=s^\\top Bs$, $Q_c=c^\\top Bc$, $I_{sc}=s^\\top Bc$ and $\\omega_{\\rm raw}=-\\Omega/\\sqrt3$:\n\n| Coordinate operation | $Q_s,Q_c$ | $I_{sc}$ | $\\Omega$ | $(\\mu,\\nu)$ | root branch label $\\sigma$ |\n|---|---|---|---|---|---|\n| $(s,c)\\mapsto(c,s)$ | exchanged | unchanged | negated | $(\\mu,-\\nu)$ | flips |\n| $(s,c)\\mapsto(-s,c)$ | unchanged | negated | negated | $(-\\mu,-\\nu)$ | flips |\n| $(s,c)\\mapsto(-s,-c)$ | unchanged | unchanged | unchanged | unchanged | unchanged |\n\n$K$ is invariant under each operation. This is coordinate bookkeeping, not a physical action: not a node-exchange gauge action, a dynamical symmetry, a carrier isomorphism or a branch continuation. A physical node or pole action must act on the complete state (roles and incidence, chart, clock, event variables) and intertwine with the selected dynamics. T-6n's naive-flip failure and its OPEN continuation are unchanged; no mirrored witness, safe sector or branch continuation follows from the table. Check: `evidence/triad/scripts/check_triad_v1_7_stage1.py` gate S5 (exact SymPy)."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L3",
+        "line": 1067,
+        "id": "TRIAD-OPEN-T6Q",
+        "old_text": "TRIAD: T6R corrected orientation model/domain — acceptance contract (TRIAD v1.7 §2; all six required): C1 carrier, metric and coefficient group (RTG-OFN-ALG-REF-CLOSURE-COMPARISON enters as an interface constraint: the K₃ reference comparison is an iso over ℝ^d, not over U(1), ℤ_N with 3|N, or ℤ; the Triadic planar carrier is real) · C2 encoding and reduction maps to (Q_s,Q_c,I_sc,Ω,r) and back · C3 full evolution including how each coefficient extends off the root (fixes f_s, f_c and the fate of D) · C4 primitive or six-step clock and phase convention · C5 event and contact predicates, event guards, regularity · C6 covariance under the declared complete-state action (T6Q); RRF and OFN model classes are interface constraints, not an identification with the physical birth carrier; only then decide whether a basin/escape calculation is meaningful; no rescaling of historical trajectories; no corrected-field trajectory campaign is decisive before the contract · T6Q coordinate sign table recorded (TRIAD v1.7 §2, ALG, coordinate bookkeeping on an identified planar pair): (s,c)↦(c,s) Q_s↔Q_c, I_sc kept, Ω negated, (μ,−ν), σ flips · (s,c)↦(−s,c) I_sc and Ω negated, (−μ,−ν), σ flips · (s,c)↦(−s,−c) all kept; K invariant under each; not a node-exchange gauge action, dynamical symmetry, carrier isomorphism or branch continuation; open: a typed action on the complete state of the chosen corrected model, intertwining with its dynamics · T6M2 Race-A apex correction to producer-frame turn r₀=√(7/1024)Q_s^{3/2}, ϱ₀=√(7/1024)Q_s (local robustness) · T6N branch switching from root contact (Ω→−Ω) and independent-orientation continuation (gates annihilation claims) · T6O full stability of r² equilibrium (reopened) · 96:1 same-object correspondence",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4a.L3 L1067; distinct keyed ACTIVE lifecycle entry",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1021,
+          "text": "TRIAD-ALG-T6E-ORIENTATION-NORMALIZATION ALG·dx | producer conventions (s_η=0, s_ρ=√(Q_s/2), c_η=Ω/(√3s_ρ), c_ρ=½(c_η+I/s_ρ)): Q_sQ_c−I²=Ω², ω_raw=−Ω/√3 ⇒ ΔΩ=−√3Σ_{j≤2}r^jH_j (T-6e polynomials), not factor 1; Gram identity 2ΩΔΩ=Q_cΔQ_s+Q_sΔQ_c−2IΔI forces −√3 at r⁰,r¹,r² and rejects factor 1 at every order | typed (v1.7): the Gram relation is the first-variation (degree-3) coefficient of the exact identity Δ𝒢≡0 for actual planar pairs (weights Q_s,Q_c,I,Ω 1 and r ½; every retained r^j increment homogeneous of degree 2); the exact finite increment adds the degree-4 terms ΔQ_sΔQ_c−(ΔI)²−(ΔΩ)² and Q×(next-order increments), discarded by the retained six-step expansion; a coefficient-level identity, not an exact discrete conservation law of the six-step map; RID kept | uses archived T-6a2/T-6c radial ledgers (not regenerated) | cert triad_orientation_normalization_audit.py 15/15 | @TRIAD§6.18",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1025,
+          "text": "TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN ALG·dx PARTIAL | sc: reference initialization Φ_sc(0)=−π/2 ((μ₀,ν₀,K₀)=(0,−1,1) in T-6d convention); producer-frame ansatz ΔI_sc^(0)|birth=Q_s³(24Q_s²+8Q_s−18), turn root Q_s^turn=(2√7−1)/6≈0.71525; 0.6194 raw-reading alternative withdrawn | ¬ wedge/∼15× obstruction, ¬ physical-route closure; complete birth law need not preserve the angle | ≡ GEN-OPEN-WPHASE leading child phase −π/2 (κ<0) | art TRIAD-ART-T6M-BIRTH (session-only, no script) | @§6.12",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1074,
+          "text": "TRIAD SG-1 96 is bookkeeping · SG-2 escape threshold model-bound · SG-3 M_root/M_orient/M_j2 not interchangeable · SG-4 historical T-6f…j not corrected-model evidence · SG-5 T-6d2 rejects only naive flip · SG-6 r² equilibrium silent on full stability · SG-7 22°/5.5°/x* not current boundaries · SG-8 no no-basin theorem · SG-9 T-6m angle cannot restore wedge argument · SG-10 DYAD/GEN imports keep premises and generator firewall · SG-11 contact ≠ annihilation (T-6n) · SG-12 Ω vs ω_raw typed; never feed Δω_raw as ΔΩ · SG-13 exports only current successors · SG-14 T-6j2 excursion, not no-basin · SG-15 T-6s needs 0≤g₂≤2 and stated construction · SG-16 T-6t label/sign, not third direction · SG-17 T-6u four leading diagnostics only · SG-18 six-step block = composition, not reset; projection/averaging/reclosure separate; GEN child family ≠ raw DYAD residual",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-OPEN-T6M",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "HISTORICAL_MODULE",
+      "action": "EXCLUDE_ACTIVE_LIFECYCLE_USE_RETAIN_HISTORY",
+      "scope": "- [RID: TRIAD-OPEN-T6M] — historical module-level T-6m record; current narrowed successor proposition is `TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN`.",
+      "repair": "Historical module identity only. Current narrower PARTIAL ALG reference-quarter-turn proposition survives at L1025; not the same module, not a closed physical birth route. Preserve source/old verdict, predecessor key, operative non-use of historical wedge and distinct active T6M2 obligation.",
+      "findings": [
+        "A-TRIAD-13",
+        "A-TRIAD-15",
+        "A-TRIAD-20",
+        "A-TRIAD-24"
+      ],
+      "evidence": "Frozen history and narrowed successor source records inspected; no historical run or archive identity newly authenticated.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 1071,
+        "decl_text": "- [RID: TRIAD-OPEN-T6M] — historical module-level T-6m record; current narrowed successor proposition is `TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN`.",
+        "statement_ranges": [
+          [
+            1069,
+            1069
+          ],
+          [
+            1071,
+            1071
+          ],
+          [
+            90,
+            97
+          ]
+        ],
+        "status_locator": {
+          "line": 1069,
+          "text": "`[DEF]` **Historical r3 identities retained for traceability.** The following identities remain records of their predecessor propositions/statuses and are not current permissions or current corrected-model conclusions:"
+        },
+        "successor_scope_text": "**PARTIAL T-6m — Fixed-direction reference birth audit** [RID: TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN]\n\n`Replaces:` `TRIAD-ALG-T6M-BIRTH-OBSTRUCTION` for current use. The module-level historical RID `TRIAD-OPEN-T6M` remains preserved in the base/history.\n\nStatus: **PARTIAL** `[ALG diagnostic]` `[scope: fixed-direction reference initialization $\\Phi_{sc}(0)=-\\pi/2$]`  \nRetained: the exact reference quarter-turn, $(\\mu_0,\\nu_0)=(0,-1)$ in the T-6d normalized root convention, and the recorded producer-frame $r=0$ forcing polynomial/root under its stated ansatz.  \nWithdrawn: the current safety-wedge comparison, the approximately $15\\times$ separation, and any claim that phase steering closes the physical continuous birth route. Those deductions depended on the downstream orientation-rate mismatch corrected in §6.18.  \nOpen: physical residual/retention/event identification, corrected finite-$u/r$ orientation dynamics, and T-6m2's local apex correction."
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1025,
+          "text": "TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN ALG·dx PARTIAL | sc: reference initialization Φ_sc(0)=−π/2 ((μ₀,ν₀,K₀)=(0,−1,1) in T-6d convention); producer-frame ansatz ΔI_sc^(0)|birth=Q_s³(24Q_s²+8Q_s−18), turn root Q_s^turn=(2√7−1)/6≈0.71525; 0.6194 raw-reading alternative withdrawn | ¬ wedge/∼15× obstruction, ¬ physical-route closure; complete birth law need not preserve the angle | ≡ GEN-OPEN-WPHASE leading child phase −π/2 (κ<0) | art TRIAD-ART-T6M-BIRTH (session-only, no script) | @§6.12",
+          "role": "DISTINCT_PARTIAL_SUCCESSOR_NOT_MODULE_IDENTITY"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Historical module identity only. Current narrower PARTIAL ALG reference-quarter-turn proposition survives at L1025; not the same module, not a closed physical birth route. Preserve source/old verdict, predecessor key, operative non-use of historical wedge and distinct active T6M2 obligation.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "successor": "TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN",
+        "successor_line": 1025,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-OPEN-T6J2",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "HISTORICAL_MODULE",
+      "action": "EXCLUDE_ACTIVE_LIFECYCLE_USE_RETAIN_HISTORY",
+      "scope": "- [RID: TRIAD-OPEN-T6J2] — historical module-level T-6j2 record; current narrowed successor proposition is `TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION`.",
+      "repair": "Historical module identity only. Current narrower PARTIAL NUM observation at L1026 is author-reported root-reclosed excursion; script/event log never archived. Preserve old safe/fatal/no-basin and impact withdrawal, not evidence for corrected dynamics or current permission. No restoration or inferred opposite verdict.",
+      "findings": [
+        "A-TRIAD-19",
+        "A-TRIAD-20",
+        "A-TRIAD-24"
+      ],
+      "evidence": "Frozen history and narrowed successor source records inspected; no historical run or archive identity newly authenticated.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 1072,
+        "decl_text": "- [RID: TRIAD-OPEN-T6J2] — historical module-level T-6j2 record; current narrowed successor proposition is `TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION`.",
+        "statement_ranges": [
+          [
+            1069,
+            1069
+          ],
+          [
+            1072,
+            1072
+          ],
+          [
+            101,
+            108
+          ]
+        ],
+        "status_locator": {
+          "line": 1069,
+          "text": "`[DEF]` **Historical r3 identities retained for traceability.** The following identities remain records of their predecessor propositions/statuses and are not current permissions or current corrected-model conclusions:"
+        },
+        "successor_scope_text": "**PARTIAL T-6j2 — Historical root-closed torsional excursion** [RID: TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION]\n\n`Replaces:` `TRIAD-NUM-T6J2-NO-BASIN` for current use. The historical no-basin proposition and `TRIAD-OPEN-T6J2` record remain preserved in Appendix B/history.\n\nStatus: **PARTIAL** `[NUM]` `[scope: author-reported historical root-closed session; normalization-conditional; terminal event unresolved]`  \nRetained observation: the original operator reports torsional excursions from the tested initial wedge to $\\theta_{\\max}\\approx99^\\circ$–$101^\\circ$ in the root-reclosed $K\\equiv1$ session model.  \nWithdrawn: $0/120$ safe/fatal classification, no-safe-basin conclusion, interpretation as a $K=1$ proxy for interior $K<1$ dynamics, and the reported $59^\\circ$–$60^\\circ$ terminal angle as a certified Plücker impact. The session script/event log was never archived, so the terminal event cannot be reconstructed.  \nScope: historical diagnostic evidence only; no monotone bound, basin theorem or current export permission."
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1026,
+          "text": "TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION NUM PARTIAL | sc: author-reported historical root-closed K≡1 session | torsional excursion from tested initial wedge to θ_max≈99°–101° | RET: 0/120 safe, 120/120 fatal, K̇ impact labels, 59°–60° terminal angle as Plücker impact; terminal event unresolved; ¬ proxy for interior K<1; ¬ basin theorem | @§6.13",
+          "role": "DISTINCT_PARTIAL_SUCCESSOR_NOT_MODULE_IDENTITY"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Historical module identity only. Current narrower PARTIAL NUM observation at L1026 is author-reported root-reclosed excursion; script/event log never archived. Preserve old safe/fatal/no-basin and impact withdrawal, not evidence for corrected dynamics or current permission. No restoration or inferred opposite verdict.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "successor": "TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION",
+        "successor_line": 1026,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    }
+  ],
+  "remaining_TRIAD_artifact_ids": [
+    "TRIAD-ART-T6U-APEX-SEED-DIAGNOSTIC-V16",
+    "TRIAD-ART-T6-ORIENTATION-NORMALIZATION-V16",
+    "TRIAD-ART-T1-K3-PUMP",
+    "TRIAD-ART-T2B-DIAG-BIRTH",
+    "TRIAD-ART-T4H-ESCAPE",
+    "TRIAD-ART-T6A-RETURN",
+    "TRIAD-ART-T6C-CROSSPHASE",
+    "TRIAD-ART-T6E-OMEGA",
+    "TRIAD-ART-T6G-SQUARES",
+    "TRIAD-ART-T6B-ODE",
+    "TRIAD-ART-T6D-ODE",
+    "TRIAD-ART-T6F-ODE",
+    "TRIAD-ART-T6H-ODE",
+    "TRIAD-ART-T6I-MAP",
+    "TRIAD-ART-T6J-BASIN",
+    "TRIAD-ART-T6K-STEER",
+    "TRIAD-ART-T6L-TORSION",
+    "TRIAD-ART-T6M-BIRTH",
+    "TRIAD-ART-T6J2-PROXY",
+    "TRIAD-ART-T6S-CHIRALITY",
+    "TRIAD-ART-T6T-CHIRALITY",
+    "TRIAD-ART-T6U-APEX-SOURCE"
+  ],
+  "related_shared_operations": [
+    {
+      "line": 1067,
+      "old_text": "TRIAD: T6R corrected orientation model/domain — acceptance contract (TRIAD v1.7 §2; all six required): C1 carrier, metric and coefficient group (RTG-OFN-ALG-REF-CLOSURE-COMPARISON enters as an interface constraint: the K₃ reference comparison is an iso over ℝ^d, not over U(1), ℤ_N with 3|N, or ℤ; the Triadic planar carrier is real) · C2 encoding and reduction maps to (Q_s,Q_c,I_sc,Ω,r) and back · C3 full evolution including how each coefficient extends off the root (fixes f_s, f_c and the fate of D) · C4 primitive or six-step clock and phase convention · C5 event and contact predicates, event guards, regularity · C6 covariance under the declared complete-state action (T6Q); RRF and OFN model classes are interface constraints, not an identification with the physical birth carrier; only then decide whether a basin/escape calculation is meaningful; no rescaling of historical trajectories; no corrected-field trajectory campaign is decisive before the contract · T6Q coordinate sign table recorded (TRIAD v1.7 §2, ALG, coordinate bookkeeping on an identified planar pair): (s,c)↦(c,s) Q_s↔Q_c, I_sc kept, Ω negated, (μ,−ν), σ flips · (s,c)↦(−s,c) I_sc and Ω negated, (−μ,−ν), σ flips · (s,c)↦(−s,−c) all kept; K invariant under each; not a node-exchange gauge action, dynamical symmetry, carrier isomorphism or branch continuation; open: a typed action on the complete state of the chosen corrected model, intertwining with its dynamics · T6M2 Race-A apex correction to producer-frame turn r₀=√(7/1024)Q_s^{3/2}, ϱ₀=√(7/1024)Q_s (local robustness) · T6N branch switching from root contact (Ω→−Ω) and independent-orientation continuation (gates annihilation claims) · T6O full stability of r² equilibrium (reopened) · 96:1 same-object correspondence",
+      "action": "SPLIT_FIVE_DISTINCT_ACTIVE_LIFECYCLE_SUBRECORDS",
+      "reason": "Keep exact keys, source questions and current state, four explicit criteria and T6N question/current-state/guard. T6R C1–C6 all required including C6/T6Q; A-TRIAD-10 fibre referral distinct from source criterion. Preserve independent 96:1 correspondence and no corrected campaign before T6R contract."
+    },
+    {
+      "line": 160,
+      "old_text": "RTG-OFN-ALG-REF-CLOSURE-COMPARISON RES(from ALG) (v0.12) | sc: abelian carrier group H; connected graph G for (i); cycle graph C_n with coherent orientation for (ii)–(iv); OFN custody | d:H^V→H^E, (ds)_ij=s_i−s_j; Q_node=H^V/H_diag; C₀⊆H^E closure sector (zero oriented sum around every cycle); Q_edge=H^E/H^E_diag · (i) d induces a canonical iso Q_node≅C₀ (isomorphic constructions, not the same operation) · (ii) forgetting one edge is a bijection C₀→H^{E∖{e₀}}, a lossless parametrization; on all of H^E it loses exactly the holonomy · (iii) κ_n:C₀↪H^E↠Q_edge has ker≅H[n], coker≅H/nH ⇒ iso iff multiplication by n is bijective on H; K₃: yes over ℝ^d, no over U(1) (globally 3-to-1, locally a diffeomorphism), ℤ_N with 3|N, ℤ; edge-dependent isomorphisms C₀≅Q_edge exist for every abelian H and are a different comparison · (iv) diagonal node action fixes every edge; diagonal edge action by c preserves C₀ iff nc=0; equal cardinalities do not decide (iii) | ¬ non-abelian carriers, cycles of different lengths/orientations for (iii)–(iv), geometric SO(d) reference, any physical reading of reference consumption (stays with the §2.4 [HYP] and RTG-OFN-OPEN-REF-CLOSURE) | >TRIAD-OPEN-T6R C1 (a carrier using \"three node-difference edges minus one closure relation\" declares its coefficient group; the Triadic planar carrier is real; D4a.L3) | cert ofn_ref_closure_check.py (R1–R5) | @OFN§2.4",
+      "action": "KEEP_TYPED_OFN_INTERFACE_REFERENCE",
+      "reason": "OFN mathematical comparison result remains owner home; T6R reference is not an OFN closure or a second TRIAD home."
+    },
+    {
+      "line": 1075,
+      "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+      "action": "ADD_HISTORICAL_MODULE_KEYS_WITH_SUCCESSOR_POINTERS",
+      "reason": "Retain exact historical T6M/T6J2 keys and separate narrowed PARTIAL result pointers at L1025/L1026; integrate with B9.7a history/non-use proposals without restoring previous verdicts or permissions."
+    }
+  ],
+  "assertions": [
+    "exact frozen source/Atlas identities",
+    "exact G3-A/D4A/B8b/B9.7a/entry",
+    "exact seven lifecycle keys and 22 remaining artifacts",
+    "prior B9.7a 17 disjoint keys and remaining queue",
+    "all exact source declarations/ranges and five ACTIVE statuses",
+    "four explicit criteria and T6N source question/current state without invented field",
+    "T6R exact six conjunctive criteria",
+    "T6Q exact action versus coordinate scope",
+    "retained historical keys and distinct PARTIAL successors",
+    "exact existing reference and missing-key distinction",
+    "D4A scope referrals retained",
+    "source-specific continuation and reopened stability guards",
+    "entry insertion anchors"
+  ],
+  "limitations": [
+    "Draft coverage-map precursor, not reviewed/applied semantic coverage or a native checker receipt. Seven lifecycle rows, 24/46 prior TRIAD identities across B9.7a/b; remaining 22 artifacts separate.",
+    "L1067 common proposed anchor is not an applied edit; T6N lacks a separately labelled closure-criterion field, source question/current-state/guard retained. T6R fibre/attachment requirement is a prior D4A owner referral, not an adopted new criterion.",
+    "Historical exclusions concern active lifecycle/permission only; exact old keys, history, evidence and narrower distinct PARTIAL successors retained.",
+    "No proof/evidence replay, new owner verdict, source repin, new RID, governance change or independent review; original 354 findings/725 identities and RER 18+2 unchanged. G3-B OPEN_PARTIAL; G8 NOT READY."
+  ]
+}

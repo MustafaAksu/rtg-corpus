@@ -1,0 +1,1281 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.8c",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN05",
+  "claim": "00139",
+  "parent": "f305ea74080b85fb4f8251c7c7b40fa408ec44bd",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "UVM": {
+      "tag": "uvm-v0.7.2",
+      "path": "dsn/RTG_OPEN_M_DSN.md",
+      "commit": "085e567be4c522f4b7e62044e2755e3af9d7a9b0",
+      "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+      "bytes": 103683,
+      "lines_LF": 609,
+      "manifest_sha256": "2bd854dfd0168906159f8add900ad70c86782bc8d06b420614308959f807880f",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+    "git_blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+  },
+  "D4B": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+    "git_blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_uvm_local_routing_20261207.json",
+    "git_blob": "94b4c1efff0ff5cda63a30fef989e331646b0a39"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_uvm_core_homes_20261208.json",
+      "git_blob": "6952a260f2078f948ab9518e146880017a94133f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_uvm_remaining_result_homes_20261208.json",
+      "git_blob": "136d8fcab449c3447d4de9d88453a0e47ab3f757"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 16,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 227,
+    "cumulative_B9_dispositions": 243,
+    "remaining_prior_identity_rows": 482,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_shared_subrecords": 14,
+    "proposed_node_homes": 2,
+    "proposed_exclusions": 0,
+    "UVM_prior_rows_with_B9_dispositions": 42,
+    "UVM_remaining_lifecycle_rows": 0,
+    "UVM_remaining_artifact_rows": 3,
+    "UVM_remaining_governance_rows": 12
+  },
+  "records": [
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-SOURCE",
+      "home": 1211,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "OPEN",
+      "action": "RETAIN_TYPED_FRONTIER",
+      "scope": "Source Lambda/normalization not derived.",
+      "repair": "Derive or classify a concrete UV mechanism for Lambda of the minimal antilinear source. Numerical physical source norm blocked; proxy-to-source identification and energy-to-amplitude law are separate unresolved conditions.",
+      "findings": [
+        "A-UVM-01",
+        "A-UVM-12",
+        "A-UVM-17",
+        "A-UVM-19"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 116,
+        "decl_text": "**OPEN-M-1 — Antilinear source mechanism.** [RID: UVM-OPEN-SOURCE]",
+        "statement_ranges": [
+          [
+            116,
+            117
+          ]
+        ],
+        "status_locator": null,
+        "status_note": "No explicit Status field; normalized routing label based on exact declaration/body.",
+        "exact_lifecycle_text": [
+          {
+            "line": 116,
+            "text": "**OPEN-M-1 — Antilinear source mechanism.** [RID: UVM-OPEN-SOURCE]"
+          },
+          {
+            "line": 117,
+            "text": "Derive the coupling $\\Lambda$ of the minimal source $H=\\Lambda\\cdot\\mathrm{conj}$ (§6, R1) from a concrete UV mechanism, or classify the mechanisms that can produce it. Blocking for any numerical $\\|H\\|_B$."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1211,
+        "id": "UVM-OPEN-SOURCE",
+        "old_text": " ├ UVM-OPEN-SOURCE (OPEN-M-1) [2, via R16] | derive Λ of H=Λ·conj from a UV mechanism; blocks any numerical ‖H‖_B; needs the ESM-proxy→‖H‖_B map and the E∝A² law",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4b.L3 L1211; distinct keyed lifecycle entry, not new claim",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1211,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-W",
+      "home": 1217,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "OPEN",
+      "action": "RETAIN_TYPED_FRONTIER",
+      "scope": "Physical anisotropy origin; BCH symbolic only.",
+      "repair": "Physical origin and coefficient of homogeneous cube mu sector; one deeper object may generate a separate sigma-sector word. BCH symbolic tie only; archival chart sterility is not a full-map source-selection theorem.",
+      "findings": [
+        "A-UVM-13",
+        "A-UVM-15",
+        "A-UVM-19"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 119,
+        "decl_text": "**OPEN-M-2 — Anisotropy / $w$ origin (v0.7 reconciled).** [RID: UVM-OPEN-W]",
+        "statement_ranges": [
+          [
+            119,
+            120
+          ]
+        ],
+        "status_locator": null,
+        "status_note": "No explicit Status field; normalized routing label based on exact declaration/body.",
+        "exact_lifecycle_text": [
+          {
+            "line": 119,
+            "text": "**OPEN-M-2 — Anisotropy / $w$ origin (v0.7 reconciled).** [RID: UVM-OPEN-W]"
+          },
+          {
+            "line": 120,
+            "text": "The $\\mu$-coupling lives in the classified degree-3 homogeneous cube sector $\\{q^3,\\bar q^3\\}$ (R10). The mechanism question is which physical object generates the $\\mu$-sector word, with what coefficient, and whether one deeper object also generates a distinct $\\sigma$-sector word. CAND-M-BCH remains a symbolic sector-tie candidate; its coefficient tie is not yet the physical normalization map. The earlier explanation that similarity-transport sterility followed generically from $h_3=0$ is narrowed to the archival chart (R9 correction); it is not a full-map source-selection theorem."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1217,
+        "id": "UVM-OPEN-W",
+        "old_text": " ├ UVM-OPEN-W (OPEN-M-2) | which physical object generates the μ-sector word (and a distinct σ-sector word); CAND-M-BCH is a symbolic tie only",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4b.L3 L1217; distinct keyed lifecycle entry, not new claim",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1217,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-2B",
+      "home": 1218,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "EXECUTED_ALG_PHYSICAL_OPEN",
+      "action": "SPLIT_KEYED_FRONTIER",
+      "scope": "Target/normalization, lowering, state/window bridges open.",
+      "repair": "R11 assembly and exact angular optimum in admitted frame; target 4/125 inherits wrapper estimate, single-jet, conditional 9C, large-positive-g replacement and state/window assumptions. h–ell bridge, lowering, finite-g norm and normalization open; HYP-IDENT not derived.",
+      "findings": [
+        "A-UVM-10",
+        "A-UVM-11",
+        "A-UVM-12",
+        "A-UVM-19"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 122,
+        "decl_text": "**OPEN-M-2B — BCH-seeded minimal jet assembly.** [RID: UVM-OPEN-2B]",
+        "statement_ranges": [
+          [
+            122,
+            123
+          ]
+        ],
+        "status_locator": {
+          "line": 123,
+          "text": "**Status: EXECUTED algebraically — physical normalization/target matching OPEN.** The R11 source/stiffness maps and exact $\\theta_f=2\\pi/3$ angular optimum are retained in their admitted assembly frame. The displayed $\\rho r^4\\ge4/125$ target inherits the Genesis reduced-wrapper estimate $|\\alpha_f|\\gtrsim0.012$, the single-jet hypothesis, the conditional 9C branch and the large-positive-$g$ replacement $\\|M\\|_B\\to2g$; it is not a first-principles OPEN-M threshold. The $h$–$\\ell$ bridge, physical lowering, finite-$g$ restoring norm, and state/window matching remain OPEN. R11's assembly scope and the target contract SG-M-7 (§3) apply. HYP-IDENT is not derived."
+        },
+        "status_note": "Normalized routing label; exact printed status retained.",
+        "exact_lifecycle_text": [
+          {
+            "line": 122,
+            "text": "**OPEN-M-2B — BCH-seeded minimal jet assembly.** [RID: UVM-OPEN-2B]"
+          },
+          {
+            "line": 123,
+            "text": "**Status: EXECUTED algebraically — physical normalization/target matching OPEN.** The R11 source/stiffness maps and exact $\\theta_f=2\\pi/3$ angular optimum are retained in their admitted assembly frame. The displayed $\\rho r^4\\ge4/125$ target inherits the Genesis reduced-wrapper estimate $|\\alpha_f|\\gtrsim0.012$, the single-jet hypothesis, the conditional 9C branch and the large-positive-$g$ replacement $\\|M\\|_B\\to2g$; it is not a first-principles OPEN-M threshold. The $h$–$\\ell$ bridge, physical lowering, finite-$g$ restoring norm, and state/window matching remain OPEN. R11's assembly scope and the target contract SG-M-7 (§3) apply. HYP-IDENT is not derived."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1218,
+        "id": "UVM-OPEN-2B",
+        "old_text": " ├ UVM-OPEN-2B EXECUTED algebraically, normalization/target matching OPEN · UVM-OPEN-2C EXECUTED diagnostic, no certified deficit · UVM-OPEN-2D EXECUTED NUM, physical source bridge OPEN · UVM-OPEN-2F EXECUTED NUM, R15 reinterpreted",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4b.L3 L1218; distinct keyed lifecycle entry, not new claim",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1218,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-2C",
+      "home": 1218,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "EXECUTED_DIAGNOSTIC",
+      "action": "SPLIT_KEYED_FRONTIER",
+      "scope": "No certified deficit; proxy calibration not measurement.",
+      "repair": "Cancellation requires m=C_m h and g C_m h nonzero. Measured proxy ell and declared C_m=g=1, Q_s=0.1 (window edge), not physical state or source norm. No certified 4x deficit or mismatch direction.",
+      "findings": [
+        "A-UVM-09",
+        "A-UVM-10",
+        "A-UVM-17",
+        "A-UVM-19"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 125,
+        "decl_text": "**OPEN-M-2C — Amplitude bridge estimate.** [RID: UVM-OPEN-2C]",
+        "statement_ranges": [
+          [
+            125,
+            126
+          ]
+        ],
+        "status_locator": {
+          "line": 126,
+          "text": "**Status: EXECUTED diagnostic; no certified deficit factor.** In the assembler, $m=C_mh$ makes $h$ cancel identically on $gC_mh\\ne0$, so the total quantity is $\\rho r^4=\\ell Q_s^2/(gC_m)$. The reported $0.007$–$0.008$ therefore comes from one measured **proxy statistic** $\\ell:=\\sigma(z_{\\rm centered})$ plus the declared choices $C_m=1$, scalar $g=1$, and $Q_s=0.1$; the Hodge amplitude campaign does not determine the total value. $Q_s=0.1$ is the most favorable edge of the declared primitive window $(0,0.1]$, not a selected physical state. The comparison target $0.032$ independently inherits the reduced-wrapper, single-jet, conditional-9C, large-positive-$g$ and state/window/source-normalization assumptions (§3). Outcome: the proxy diagnostic is reproducible, but neither its magnitude relative to the target nor any $\\sim4\\times$ physical source deficit is certified."
+        },
+        "status_note": "Normalized routing label; exact printed status retained.",
+        "exact_lifecycle_text": [
+          {
+            "line": 125,
+            "text": "**OPEN-M-2C — Amplitude bridge estimate.** [RID: UVM-OPEN-2C]"
+          },
+          {
+            "line": 126,
+            "text": "**Status: EXECUTED diagnostic; no certified deficit factor.** In the assembler, $m=C_mh$ makes $h$ cancel identically on $gC_mh\\ne0$, so the total quantity is $\\rho r^4=\\ell Q_s^2/(gC_m)$. The reported $0.007$–$0.008$ therefore comes from one measured **proxy statistic** $\\ell:=\\sigma(z_{\\rm centered})$ plus the declared choices $C_m=1$, scalar $g=1$, and $Q_s=0.1$; the Hodge amplitude campaign does not determine the total value. $Q_s=0.1$ is the most favorable edge of the declared primitive window $(0,0.1]$, not a selected physical state. The comparison target $0.032$ independently inherits the reduced-wrapper, single-jet, conditional-9C, large-positive-$g$ and state/window/source-normalization assumptions (§3). Outcome: the proxy diagnostic is reproducible, but neither its magnitude relative to the target nor any $\\sim4\\times$ physical source deficit is certified."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1218,
+        "id": "UVM-OPEN-2C",
+        "old_text": " ├ UVM-OPEN-2B EXECUTED algebraically, normalization/target matching OPEN · UVM-OPEN-2C EXECUTED diagnostic, no certified deficit · UVM-OPEN-2D EXECUTED NUM, physical source bridge OPEN · UVM-OPEN-2F EXECUTED NUM, R15 reinterpreted",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4b.L3 L1218; distinct keyed lifecycle entry, not new claim",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1218,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-2D",
+      "home": 1218,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "EXECUTED_NUM_BRIDGE_OPEN",
+      "action": "SPLIT_KEYED_FRONTIER",
+      "scope": "Hodge proxy not physical H.",
+      "repair": "Hodge z_h and h=z_h² are campaign proxies; physical source bridge open. Tested legal web ceiling and defect-carried RUN10 are scoped observations; null-space dimension and PREL comparison are not identification of physical source or matter.",
+      "findings": [
+        "A-UVM-05",
+        "A-UVM-08",
+        "A-UVM-17",
+        "A-UVM-19",
+        "A-UVM-20"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 128,
+        "decl_text": "**OPEN-M-2D — ESM harmonic-source-proxy identification.** [RID: UVM-OPEN-2D]",
+        "statement_ranges": [
+          [
+            128,
+            129
+          ]
+        ],
+        "status_locator": {
+          "line": 129,
+          "text": "**Status: EXECUTED NUM; physical source bridge OPEN.** Under the construction convention $h:=z_h^2$, internal harmonic frustration (Hodge $z_h$) is the ESM source proxy used by the campaign. Identifying it with the physical OPEN-M source covector/norm remains part of OPEN-M-1/R16. Reported web-ceiling in the tested packs: $\\sigma_{\\rm int}\\approx0.72$–$0.75$ for legal 2-manifold internals; the only observed $\\sigma_{\\rm int}\\ge0.8$ event (RUN10) was defect-carried (R12). The Hodge decomposition $z=z_{\\rm exact}+z_{\\rm curl}+z_{\\rm harm}$ and the defect-polish reduction of harmonic dimension (14→8) are numerical observations, not physical matter/source identifications. The reported $\\eta_{\\rm irr}$-style fractions (0.34–0.45) bracket Pre-Legacy v0.8 §1.9's 0.403 for grown $N=175$ [NUM strong in that source]; this is a cross-campaign comparison, not an equality of physical source observables."
+        },
+        "status_note": "Normalized routing label; exact printed status retained.",
+        "exact_lifecycle_text": [
+          {
+            "line": 128,
+            "text": "**OPEN-M-2D — ESM harmonic-source-proxy identification.** [RID: UVM-OPEN-2D]"
+          },
+          {
+            "line": 129,
+            "text": "**Status: EXECUTED NUM; physical source bridge OPEN.** Under the construction convention $h:=z_h^2$, internal harmonic frustration (Hodge $z_h$) is the ESM source proxy used by the campaign. Identifying it with the physical OPEN-M source covector/norm remains part of OPEN-M-1/R16. Reported web-ceiling in the tested packs: $\\sigma_{\\rm int}\\approx0.72$–$0.75$ for legal 2-manifold internals; the only observed $\\sigma_{\\rm int}\\ge0.8$ event (RUN10) was defect-carried (R12). The Hodge decomposition $z=z_{\\rm exact}+z_{\\rm curl}+z_{\\rm harm}$ and the defect-polish reduction of harmonic dimension (14→8) are numerical observations, not physical matter/source identifications. The reported $\\eta_{\\rm irr}$-style fractions (0.34–0.45) bracket Pre-Legacy v0.8 §1.9's 0.403 for grown $N=175$ [NUM strong in that source]; this is a cross-campaign comparison, not an equality of physical source observables."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1218,
+        "id": "UVM-OPEN-2D",
+        "old_text": " ├ UVM-OPEN-2B EXECUTED algebraically, normalization/target matching OPEN · UVM-OPEN-2C EXECUTED diagnostic, no certified deficit · UVM-OPEN-2D EXECUTED NUM, physical source bridge OPEN · UVM-OPEN-2F EXECUTED NUM, R15 reinterpreted",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4b.L3 L1218; distinct keyed lifecycle entry, not new claim",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1218,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-2E",
+      "home": 1215,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "ACTIVE_NUM",
+      "action": "CORRECT_PACK_SCOPED_FRONTIER",
+      "scope": "Legal enrichment; ultra/gentle distinct, neither clean A.",
+      "repair": "Retain full R13 conjunctive criterion: nm=0, localization >0.5, sigma_h,int in [0.28,0.35], density guard ~≤1.2; sigma_int≥0.8 is consequence. Correct mixed Atlas T100 values: ultra (0.2949,0.5273,nm=2,density=0.8381,sigma_int=0.7408); gentle (0.2521,0.3425,nm=0,density=1.4884,sigma_int=0.7041). Neither clean A; T103/RUN05 source-reported. Nine selected packs, not common proven ancestry or causal cleanup law; mixed weighted split.",
+      "findings": [
+        "A-UVM-07",
+        "A-UVM-08",
+        "A-UVM-19",
+        "A-UVM-20"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 131,
+        "decl_text": "**OPEN-M-2E — Legal harmonic enrichment.** [RID: UVM-OPEN-2E]",
+        "statement_ranges": [
+          [
+            131,
+            134
+          ]
+        ],
+        "status_locator": {
+          "line": 132,
+          "text": "**Status: ACTIVE NUM.** Objective: clean manifold-legal cores with elevated internal harmonic amplitude. Binding criterion (R13): nonmanifold $=0$, $L_{\\rm int}^{z_h}>0.5$, $\\sigma_{h,\\rm int}\\in[0.28,0.35]$ (0.28 empirical floor from RUN10, 0.35 conservative), density guard $E_{\\rm bnd}/E_{\\rm int}\\lesssim1.2$, with $\\sigma_{\\rm int}\\ge0.8$ as consequence, not optimized target. Panel: $\\beta_1$, dimH, $\\sigma_{h,\\rm int}$, $L_{z_h}$, $L_{\\rm sub}$, harmonic variance fraction, $\\sigma_{\\rm int}$, nonmanifold (open_m_2e_panel.py)."
+        },
+        "status_note": "Normalized routing label; exact printed status retained.",
+        "exact_lifecycle_text": [
+          {
+            "line": 131,
+            "text": "**OPEN-M-2E — Legal harmonic enrichment.** [RID: UVM-OPEN-2E]"
+          },
+          {
+            "line": 132,
+            "text": "**Status: ACTIVE NUM.** Objective: clean manifold-legal cores with elevated internal harmonic amplitude. Binding criterion (R13): nonmanifold $=0$, $L_{\\rm int}^{z_h}>0.5$, $\\sigma_{h,\\rm int}\\in[0.28,0.35]$ (0.28 empirical floor from RUN10, 0.35 conservative), density guard $E_{\\rm bnd}/E_{\\rm int}\\lesssim1.2$, with $\\sigma_{\\rm int}\\ge0.8$ as consequence, not optimized target. Panel: $\\beta_1$, dimH, $\\sigma_{h,\\rm int}$, $L_{z_h}$, $L_{\\rm sub}$, harmonic variance fraction, $\\sigma_{\\rm int}$, nonmanifold (open_m_2e_panel.py)."
+          },
+          {
+            "line": 133,
+            "text": "`[NUM]` On the PI-supplied packs, T100 ultra (T98_to_T100_2e_ultra) has $\\sigma_{h,\\rm int}=0.2949$, $L_{z_h}=0.5273$, nm=2, density=0.8381, $\\sigma_{\\rm int}=0.7408$: in-band harmonic loading and binding pass, topology and consequence fail. T100 gentle (T80_to_T100_gentle) has 0.2521, 0.3425, nm=0, density=1.4884, $\\sigma_{\\rm int}=0.7041$: no clean A-candidate in these two panels. T103 (0.282, 0.602, nm=1) and RUN05 cleanup (nm→0, loading 0.282→0.241, localization 0.602→0.410) are retained as source-reported observations, not rechecked in I-4. No new global no-candidate verdict follows."
+          },
+          {
+            "line": 134,
+            "text": "`[HYP]` HYP-2E-COUPLING remains open: the observed cleanup can reduce loading; the R14 selected-panel association is not evidence of within-run evolution or defect causality. The correlations are computed across nine stage-labelled packs from several run continuations within the recorded `seed_001/rank_2` context (n=9); a common byte-identical bootstrap state has not been established. Corridor occupancy has the larger descriptive correlation with total harmonic loading than nonmanifold count in this sample. The reported $z_h^2$-weighted split remains mixed and does not show preferential corridor concentration. See R14 and the custody audit §6."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1215,
+        "id": "UVM-OPEN-2E",
+        "old_text": " ├ UVM-OPEN-2E ACTIVE [6] | legal harmonic enrichment; near-passes T100 (0.252, L=0.527, nm=2), T103 (0.282, 0.602, nm=1); RUN05 cleanup nm→0 but 0.282→0.241, 0.602→0.410; HYP-2E-COUPLING neither confirmed nor refuted; pure-topology run only after normalization work",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4b.L3 L1215; distinct keyed lifecycle entry, not new claim",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1215,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-2E-A",
+      "home": 1214,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "OPEN_DEFINITION",
+      "action": "RETAIN_TYPED_FRONTIER",
+      "scope": "Support/projector split required; topology falsifier not resolved.",
+      "repair": "Define legal/illegal harmonic split by valid support/projector masks, not subcomplex deletion (reported dimH 14→31). Falsifier for PREFRACTURE remains open; algebraic null-space qualifier for RUN10, distinguish topology/capacity/carried localization and required owner clarification.",
+      "findings": [
+        "A-UVM-08",
+        "A-UVM-19"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 136,
+        "decl_text": "**OPEN-M-2E-a — Legal/illegal harmonic decomposition.** [RID: UVM-OPEN-2E-A]",
+        "statement_ranges": [
+          [
+            136,
+            137
+          ]
+        ],
+        "status_locator": {
+          "line": 137,
+          "text": "**Status: OPEN / definition required.** Subcomplex deletion is not a valid legal/illegal split (removing defect-touching faces un-kills cycles, inflating dimH 14→31). Candidate route: support/projector-based classification using defect-neighborhood masks (RUN10's 3.15× defect-adjacency harmonic concentration suggests it separates cleanly). **Load-bearing for HYP-M-PREFRACTURE:** this is the falsifier — can a *legal* β₁ (bulk-interior tunnel) carry the source the way illegal defects do, or is the awakening fracture necessarily nonmanifold? Until closed, RUN10's \"dimH 14\" carries the `[algebraic null-space]` qualifier."
+        },
+        "status_note": "Normalized routing label; exact printed status retained.",
+        "exact_lifecycle_text": [
+          {
+            "line": 136,
+            "text": "**OPEN-M-2E-a — Legal/illegal harmonic decomposition.** [RID: UVM-OPEN-2E-A]"
+          },
+          {
+            "line": 137,
+            "text": "**Status: OPEN / definition required.** Subcomplex deletion is not a valid legal/illegal split (removing defect-touching faces un-kills cycles, inflating dimH 14→31). Candidate route: support/projector-based classification using defect-neighborhood masks (RUN10's 3.15× defect-adjacency harmonic concentration suggests it separates cleanly). **Load-bearing for HYP-M-PREFRACTURE:** this is the falsifier — can a *legal* β₁ (bulk-interior tunnel) carry the source the way illegal defects do, or is the awakening fracture necessarily nonmanifold? Until closed, RUN10's \"dimH 14\" carries the `[algebraic null-space]` qualifier."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1214,
+        "id": "UVM-OPEN-2E-A",
+        "old_text": " ├ UVM-OPEN-2E-A OPEN [5] | legal/illegal harmonic decomposition (subcomplex deletion is invalid: inflates dimH 14→31); support/projector masks; falsifier of PREFRACTURE",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4b.L3 L1214; distinct keyed lifecycle entry, not new claim",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1214,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-2F",
+      "home": 1218,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "EXECUTED_NUM_SELECTED_PANEL_DIAGNOSTIC",
+      "action": "SPLIT_KEYED_FRONTIER",
+      "scope": "Nine selected packs; R14 result RID separate from lifecycle.",
+      "repair": "R14 selected nine-pack association and mixed weighted split; R15 conditional diagnostic, no measured physical deficit or certified SU(2) multiplier. Preserve pack-native Δω* normalization and guards. R14 result UVM-NUM-2F-TRAJ, not this lifecycle ID; L1187/L1246 stale duplicate-label clauses only, other diagnostics remain.",
+      "findings": [
+        "A-UVM-03",
+        "A-UVM-07",
+        "A-UVM-09",
+        "A-UVM-10",
+        "A-UVM-19",
+        "A-UVM-20"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 139,
+        "decl_text": "**OPEN-M-2F — Δω staircase projection of ESM packs.** [RID: UVM-OPEN-2F] *(cross-ref: Pre-Legacy dimensional ladder, Dyadic $p=6$ resonance, L0/L1/L2 Bridge)*",
+        "statement_ranges": [
+          [
+            139,
+            140
+          ]
+        ],
+        "status_locator": {
+          "line": 140,
+          "text": "**Status: EXECUTED `[NUM]`; selected-panel evidence; R15 diagnostic.** Pack-native $x_{\\rm link}$ is $\\Delta\\omega^*$-normalized (ERR-M-2F-CONV). R14 records the selected nine-pack association between corridor occupancy and harmonic loading and the $z_h^2$-weighted mixed-source split. R15 is a calibration-conditional proxy diagnostic $\\rho r^4=\\ell Q_s^2/(gC_m)$, not a measured source deficit; band-attributed gate failures are algebraic consequences of a sub-gate total because each attribution fraction satisfies $f_{\\rm band}\\le1$. No certified SU(2) amplitude multiplier is applied. Architectural ownership remains unchanged. Guards: SG-M-ESM-CAL, ERR-M-2F-CONV, ERR-M-2F-THRESH."
+        },
+        "status_note": "Normalized routing label; exact printed status retained.",
+        "exact_lifecycle_text": [
+          {
+            "line": 139,
+            "text": "**OPEN-M-2F — Δω staircase projection of ESM packs.** [RID: UVM-OPEN-2F] *(cross-ref: Pre-Legacy dimensional ladder, Dyadic $p=6$ resonance, L0/L1/L2 Bridge)*"
+          },
+          {
+            "line": 140,
+            "text": "**Status: EXECUTED `[NUM]`; selected-panel evidence; R15 diagnostic.** Pack-native $x_{\\rm link}$ is $\\Delta\\omega^*$-normalized (ERR-M-2F-CONV). R14 records the selected nine-pack association between corridor occupancy and harmonic loading and the $z_h^2$-weighted mixed-source split. R15 is a calibration-conditional proxy diagnostic $\\rho r^4=\\ell Q_s^2/(gC_m)$, not a measured source deficit; band-attributed gate failures are algebraic consequences of a sub-gate total because each attribution fraction satisfies $f_{\\rm band}\\le1$. No certified SU(2) amplitude multiplier is applied. Architectural ownership remains unchanged. Guards: SG-M-ESM-CAL, ERR-M-2F-CONV, ERR-M-2F-THRESH."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1218,
+        "id": "UVM-OPEN-2F",
+        "old_text": " ├ UVM-OPEN-2B EXECUTED algebraically, normalization/target matching OPEN · UVM-OPEN-2C EXECUTED diagnostic, no certified deficit · UVM-OPEN-2D EXECUTED NUM, physical source bridge OPEN · UVM-OPEN-2F EXECUTED NUM, R15 reinterpreted",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4b.L3 L1218; distinct keyed lifecycle entry, not new claim",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1187,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1218,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ],
+        [
+          1246,
+          "D4b.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1187,
+          "text": "UVM-NUM-2F-TRAJ (R14) NUM | sc: T80→T120 growth series, n=9 | corr(corridor fraction, σ_h,int)=+0.654; corr(nonmanifold, σ_h,int)=+0.326; corr(corridor, nonmanifold)=+0.488; clean T100 (σ_h,int=0.252, nm=0, corridor 0.302); z_h²-weighted f_4D≈0.33–0.35 (mixed); per-band ⟨|z|⟩: D3 ≈0.35 vs 4D ~3× | COR v0.7: association with corridor occupancy, not corridor localization; the \"source favours 4D vs gauge favours 3D\" tension is withdrawn | RID label UVM-OPEN-2F duplicated (L5 OPENM.U3) | @UVM",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1246,
+          "text": "OPENM.U3 D-RID: RID UVM-OPEN-2F labels both the OPEN-M-2F registry entry and the R14 result (§6 header \"[RID: UVM-OPEN-2F]\"), while the §8 artifact uses UVM-NUM-2F-TRAJ. Several §1 imports are \"RID unavailable\" (GEN §6.7 frame, block-diagonal no-go, OPEN-GEN-II-7B target, SG-6); these are GEN-side RID requests (≡ GEN.D7).",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-APEX",
+      "home": 1216,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "REDEFINED_PHYSICAL_SLOT_WITHDRAWN",
+      "action": "RETAIN_TYPED_FRONTIER",
+      "scope": "Apex slot identification withdrawn; primitive diagnostic remains.",
+      "repair": "T6t signable mode labels not a physical independent direction; T6u four primitive diagnostics with min shortfall 16/√7>6 against stipulated conditional √2 benchmark, not HINDEX, finite-amplitude or universal bound. Former slot identity withdrawn; future relation requires new enlarged carrier, metric, embedding and source map.",
+      "findings": [
+        "A-UVM-10",
+        "A-UVM-17",
+        "A-UVM-19"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 142,
+        "decl_text": "**OPEN-M-2G — Primitive apex/mode diagnostic versus physical UV source.** [RID: UVM-OPEN-APEX]",
+        "statement_ranges": [
+          [
+            142,
+            143
+          ]
+        ],
+        "status_locator": {
+          "line": 143,
+          "text": "**Status: REDEFINED / physical slot identification withdrawn.** Adopted Triadic v1.7 T-6t establishes independently signable **mode labels** in the stated Jacobi construction, not a physically independent transverse/out-of-plane source direction. T-6u retains four typed leading primitive seed diagnostics; its strongest stated comparison has minimum shortfall $16/\\sqrt7>6$ against the **stipulated conditional $\\sqrt2$ diagnostic benchmark**, and SG-17 explicitly forbids interpreting that as a HINDEX, finite-amplitude, arbitrary-$\\kappa$ or universal-source bound. Genesis v2.10 retains the result of the former apex-slot/frame-map review and the retraction of the apex–UV slot identity while retaining the $d$-mode and primitive seeds. No physical apex-source route is selected by these diagnostics. A future physical apex/UV relation would require a new explicit enlarged carrier, metric, embedding and source map; none is currently certified."
+        },
+        "status_note": "Normalized routing label; exact printed status retained.",
+        "exact_lifecycle_text": [
+          {
+            "line": 142,
+            "text": "**OPEN-M-2G — Primitive apex/mode diagnostic versus physical UV source.** [RID: UVM-OPEN-APEX]"
+          },
+          {
+            "line": 143,
+            "text": "**Status: REDEFINED / physical slot identification withdrawn.** Adopted Triadic v1.7 T-6t establishes independently signable **mode labels** in the stated Jacobi construction, not a physically independent transverse/out-of-plane source direction. T-6u retains four typed leading primitive seed diagnostics; its strongest stated comparison has minimum shortfall $16/\\sqrt7>6$ against the **stipulated conditional $\\sqrt2$ diagnostic benchmark**, and SG-17 explicitly forbids interpreting that as a HINDEX, finite-amplitude, arbitrary-$\\kappa$ or universal-source bound. Genesis v2.10 retains the result of the former apex-slot/frame-map review and the retraction of the apex–UV slot identity while retaining the $d$-mode and primitive seeds. No physical apex-source route is selected by these diagnostics. A future physical apex/UV relation would require a new explicit enlarged carrier, metric, embedding and source map; none is currently certified."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1216,
+        "id": "UVM-OPEN-APEX",
+        "old_text": " ├ UVM-OPEN-APEX (OPEN-M-2G) REDEFINED [7] | any physical apex/UV relation needs a new enlarged carrier, metric, embedding and source map (≡ GEN-OPEN-APEX-SLOT)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4b.L3 L1216; distinct keyed lifecycle entry, not new claim",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1216,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-G",
+      "home": 1212,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "PARTIAL_PHYSICAL_BRIDGE_OPEN",
+      "action": "RETAIN_TYPED_FRONTIER",
+      "scope": "Conformal vs transverse bridge open; finite-g norm scoped.",
+      "repair": "M3A DEF and owner-reported THM-3G scalar log-conformal Hessian coefficient distinct from transverse covariant g. M3B conditional finite-g norm, no justified large-g approximation at g=1. Derive/refute bridge, type exact index placement and rederive matched-state target. M3C only session proposal; no normalization shift direction.",
+      "findings": [
+        "A-UVM-06",
+        "A-UVM-10",
+        "A-UVM-11",
+        "A-UVM-19"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 145,
+        "decl_text": "**OPEN-M-3 — Isotropic spin-2 mass / stiffness bridge and finite-$g$ target.** [RID: UVM-OPEN-G]",
+        "statement_ranges": [
+          [
+            145,
+            146
+          ]
+        ],
+        "status_locator": {
+          "line": 146,
+          "text": "**Status: PARTIAL — typing and norm audit recorded; physical bridge remains OPEN.** RESULT-M-3A records the owner-reported THM-3G coefficient $K_{\\rm vac}$ as a scalar log-conformal Hessian/stiffness coefficient, while Genesis $g$ is the isotropic coefficient of the transverse covariant restoring block $M_{\\rm spin2}:V\\to V^*$; no current theorem identifies them. RESULT-M-3B shows that the $0.024$ target uses the single-jet hypothesis, conditional 9C family plus $\\|M\\|_B\\to2g$ in the large-$g$ regime, and no present bound justifies that approximation at $g=1$; the registered soft branch already gives $|D|/g=1/2$. Remaining tasks: derive or refute $K_{\\rm vac}^{(\\rm conformal)}=g^{(\\rm spin2)}$, type the exact object/index placement, and re-derive the cascade target with the exact finite-$g$ norm and matched physical state. No direction of any normalization shift is inferred."
+        },
+        "status_note": "Normalized routing label; exact printed status retained.",
+        "exact_lifecycle_text": [
+          {
+            "line": 145,
+            "text": "**OPEN-M-3 — Isotropic spin-2 mass / stiffness bridge and finite-$g$ target.** [RID: UVM-OPEN-G]"
+          },
+          {
+            "line": 146,
+            "text": "**Status: PARTIAL — typing and norm audit recorded; physical bridge remains OPEN.** RESULT-M-3A records the owner-reported THM-3G coefficient $K_{\\rm vac}$ as a scalar log-conformal Hessian/stiffness coefficient, while Genesis $g$ is the isotropic coefficient of the transverse covariant restoring block $M_{\\rm spin2}:V\\to V^*$; no current theorem identifies them. RESULT-M-3B shows that the $0.024$ target uses the single-jet hypothesis, conditional 9C family plus $\\|M\\|_B\\to2g$ in the large-$g$ regime, and no present bound justifies that approximation at $g=1$; the registered soft branch already gives $|D|/g=1/2$. Remaining tasks: derive or refute $K_{\\rm vac}^{(\\rm conformal)}=g^{(\\rm spin2)}$, type the exact object/index placement, and re-derive the cascade target with the exact finite-$g$ norm and matched physical state. No direction of any normalization shift is inferred."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1212,
+        "id": "UVM-OPEN-G",
+        "old_text": " ├ UVM-OPEN-G (OPEN-M-3) PARTIAL [3] | derive/refute K_vac^(conformal)=g^(spin2); type object/index; re-derive the cascade target with the exact finite-g norm and a matched state (OPEN-M-3C candidate, not installed)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4b.L3 L1212; distinct keyed lifecycle entry, not new claim",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1212,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-SINGLEJET",
+      "home": 1159,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "CLOSED_C_CATEGORY_SCOPED",
+      "action": "RETAIN_CLOSED_LIFECYCLE_NODE",
+      "scope": "Single term refuted only in declared constant-coefficient polynomial category; deeper origin open.",
+      "repair": "Verdict C only for one constant-coefficient polynomial term (homogeneous vs mixed word sectors). Deeper mechanism origin remains OPEN-M-2; HYP-IDENT neither derived nor falsified. Retain closed record, not active research obligation or global refutation.",
+      "findings": [
+        "A-UVM-13",
+        "A-UVM-14",
+        "A-UVM-19"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 148,
+        "decl_text": "**OPEN-M-4 — Single-jet proof or refutation.** [RID: UVM-OPEN-SINGLEJET]",
+        "statement_ranges": [
+          [
+            148,
+            149
+          ]
+        ],
+        "status_locator": {
+          "line": 149,
+          "text": "**Status: CLOSED, verdict (C), category-scoped.** Within the constant-coefficient polynomial word category, one coupling term cannot supply both $H$ and $w$. By R10, the $\\mu$-sector is the homogeneous cube sector $\\{q^3,\\bar q^3\\}$, while the $\\sigma_3$-source sector is the six mixed degree-3 words; no degree-3 word carries both. Therefore single-jet as one constant-coefficient polynomial coupling term is refuted. Mechanism-level single origin remains possible only if one deeper physical object generates two distinct word sectors/coupling insertions; that question is routed to OPEN-M-2. SG-M-2 stands; HYP-IDENT is **not derived by this category** (and not falsified)."
+        },
+        "status_note": "Normalized routing label; exact printed status retained.",
+        "exact_lifecycle_text": [
+          {
+            "line": 148,
+            "text": "**OPEN-M-4 — Single-jet proof or refutation.** [RID: UVM-OPEN-SINGLEJET]"
+          },
+          {
+            "line": 149,
+            "text": "**Status: CLOSED, verdict (C), category-scoped.** Within the constant-coefficient polynomial word category, one coupling term cannot supply both $H$ and $w$. By R10, the $\\mu$-sector is the homogeneous cube sector $\\{q^3,\\bar q^3\\}$, while the $\\sigma_3$-source sector is the six mixed degree-3 words; no degree-3 word carries both. Therefore single-jet as one constant-coefficient polynomial coupling term is refuted. Mechanism-level single origin remains possible only if one deeper physical object generates two distinct word sectors/coupling insertions; that question is routed to OPEN-M-2. SG-M-2 stands; HYP-IDENT is **not derived by this category** (and not falsified)."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1159,
+        "id": "UVM-OPEN-SINGLEJET",
+        "old_text": "UVM-OPEN-SINGLEJET (OPEN-M-4) CLOSED (C) | sc: category-scoped | one constant-coefficient polynomial term cannot supply both H and w ⇒ single-jet as one term is refuted; a deeper single origin goes to OPEN-M-2; HYP-IDENT is neither derived nor falsified | <UVM-THM-WORDSECTOR | @UVM",
+        "type": "PROPOSED_NODE",
+        "shared_parent": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1159,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-SECTORSELECT",
+      "home": 1160,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "CLOSED",
+      "action": "RETAIN_CLOSED_LIFECYCLE_NODE",
+      "scope": "Word homogeneity selector.",
+      "repair": "Closed word-homogeneity selector: homogeneous cubes select mu, mixed words sigma_3. Category-specific classification; not selection or proof of a physical mechanism.",
+      "findings": [
+        "A-UVM-13",
+        "A-UVM-19"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 151,
+        "decl_text": "**OPEN-M-4a — Sector selector.** [RID: UVM-OPEN-SECTORSELECT]",
+        "statement_ranges": [
+          [
+            151,
+            152
+          ]
+        ],
+        "status_locator": {
+          "line": 152,
+          "text": "**Status: CLOSED.** Selector label: word homogeneity. Homogeneous cubes select the $\\mu$-sector; mixed words select the $\\sigma_3$-sector."
+        },
+        "status_note": "Normalized routing label; exact printed status retained.",
+        "exact_lifecycle_text": [
+          {
+            "line": 151,
+            "text": "**OPEN-M-4a — Sector selector.** [RID: UVM-OPEN-SECTORSELECT]"
+          },
+          {
+            "line": 152,
+            "text": "**Status: CLOSED.** Selector label: word homogeneity. Homogeneous cubes select the $\\mu$-sector; mixed words select the $\\sigma_3$-sector."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1160,
+        "id": "UVM-OPEN-SECTORSELECT",
+        "old_text": "UVM-OPEN-SECTORSELECT (OPEN-M-4a) CLOSED | the selector is word homogeneity | @UVM",
+        "type": "PROPOSED_NODE",
+        "shared_parent": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1160,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-PHASELOCK",
+      "home": 1213,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "PARTIAL_PHYSICAL_9C_OPEN",
+      "action": "RETAIN_TYPED_FRONTIER",
+      "scope": "Positive-m HYP-IDENT/9C/K-minus compatibility only.",
+      "repair": "R8 and THM-M-LOCK internal algebraic compatibility only with positive-m nondegenerate HYP-IDENT, extra raw-array 9C premise and K-minus sign. 9B typing does not imply self-adjointness, physical ±ΔM_f sign/energy branch open; no unconditional minimization.",
+      "findings": [
+        "A-UVM-12",
+        "A-UVM-14",
+        "A-UVM-19"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 154,
+        "decl_text": "**OPEN-M-5 — Phase-lock / 9C compatibility check.** [RID: UVM-OPEN-PHASELOCK]",
+        "statement_ranges": [
+          [
+            154,
+            155
+          ]
+        ],
+        "status_locator": {
+          "line": 155,
+          "text": "**Status: PARTIAL — algebraic compatibility retained; physical 9C selection OPEN.** R8 remains an exact compatibility statement inside the minimal-jet/HYP-IDENT branch **if** the positive-m nondegenerate HYP-IDENT branch, additional raw-array 9C premise and the stated $K_-$ sign branch are adopted. Genesis v2.10 retains the distinction that 9B typing does not imply the raw-array $B$-self-adjointness premise and that the physical $\\pm\\Delta M_f$ sign/energy branch is open. THM-M-LOCK establishes internal compatibility of the selected algebraic branch with the weak-stiffness minimum; physical 9C admissibility remains OPEN."
+        },
+        "status_note": "Normalized routing label; exact printed status retained.",
+        "exact_lifecycle_text": [
+          {
+            "line": 154,
+            "text": "**OPEN-M-5 — Phase-lock / 9C compatibility check.** [RID: UVM-OPEN-PHASELOCK]"
+          },
+          {
+            "line": 155,
+            "text": "**Status: PARTIAL — algebraic compatibility retained; physical 9C selection OPEN.** R8 remains an exact compatibility statement inside the minimal-jet/HYP-IDENT branch **if** the positive-m nondegenerate HYP-IDENT branch, additional raw-array 9C premise and the stated $K_-$ sign branch are adopted. Genesis v2.10 retains the distinction that 9B typing does not imply the raw-array $B$-self-adjointness premise and that the physical $\\pm\\Delta M_f$ sign/energy branch is open. THM-M-LOCK establishes internal compatibility of the selected algebraic branch with the weak-stiffness minimum; physical 9C admissibility remains OPEN."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1213,
+        "id": "UVM-OPEN-PHASELOCK",
+        "old_text": " ├ UVM-OPEN-PHASELOCK (OPEN-M-5) PARTIAL [4] | physical selection of KᵀB=BK and of the ±ΔM_f branch (≡ 9C, 9B-tau)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4b.L3 L1213; distinct keyed lifecycle entry, not new claim",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1213,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-H3AUDIT",
+      "home": 1210,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "ACTIVE_C3_BLOCKED",
+      "action": "CORRECT_REFERENCE_SCOPED_FRONTIER",
+      "scope": "Full-map/source-bundle audit, GEN response required; smooth chart reference not UV action.",
+      "repair": "Full-map/source-bundle audit active; C3 blocked on Genesis; historical return-log h3=0 distinct from adopted polynomial h2,h3≠0 and selected smooth chart. Stage1 SESSION, no UV action. Lifted J_perp, structure group, dual/lowering, common domain, restoring block, observable and normalization required. Passive rechart not physical test. RRF v0.8.4 reference only, no profile/arrow, no repin; remove only obsolete unconsidered-chart clause.",
+      "findings": [
+        "A-UVM-02",
+        "A-UVM-15",
+        "A-UVM-16",
+        "A-UVM-18",
+        "A-UVM-19"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 160,
+        "decl_text": "**OPEN-M-6 — Source-coupling chart/gauge audit.** [RID: UVM-OPEN-H3AUDIT]",
+        "statement_ranges": [
+          [
+            160,
+            163
+          ]
+        ],
+        "status_locator": {
+          "line": 161,
+          "text": "`[OPEN]` **Status: full-map/source-bundle audit ACTIVE; C3 blocked on Genesis.** The archival $h_3=0$ belongs to the Lie/return-log coordinate change, not the adopted polynomial conjugacy with $h_2,h_3\\ne0$. The scoped contract and reviewed stage-1 session results are in records/uvm/UVM_OPEN_M6_SCOPE_DRAFT.md and records/uvm/UVM_OPEN_M6_STAGE1_RESULTS.md; Genesis review request: pipes/GEN/20261123-UVM-jperp-proposal-review.md (open). Stage 1 is not adopted science. C3 requires the physical lifted $J_\\perp$, admissible structure group, covector dual/lowering, common domain, restoring block, observable and source normalization. A passive rechart is not a physical test; source reimposition needs a named model contract. R9 retains only the historical archive-chart diagnostic."
+        },
+        "status_note": "Normalized routing label; exact printed status retained.",
+        "exact_lifecycle_text": [
+          {
+            "line": 160,
+            "text": "**OPEN-M-6 — Source-coupling chart/gauge audit.** [RID: UVM-OPEN-H3AUDIT]"
+          },
+          {
+            "line": 161,
+            "text": "`[OPEN]` **Status: full-map/source-bundle audit ACTIVE; C3 blocked on Genesis.** The archival $h_3=0$ belongs to the Lie/return-log coordinate change, not the adopted polynomial conjugacy with $h_2,h_3\\ne0$. The scoped contract and reviewed stage-1 session results are in records/uvm/UVM_OPEN_M6_SCOPE_DRAFT.md and records/uvm/UVM_OPEN_M6_STAGE1_RESULTS.md; Genesis review request: pipes/GEN/20261123-UVM-jperp-proposal-review.md (open). Stage 1 is not adopted science. C3 requires the physical lifted $J_\\perp$, admissible structure group, covector dual/lowering, common domain, restoring block, observable and source normalization. A passive rechart is not a physical test; source reimposition needs a named model contract. R9 retains only the historical archive-chart diagnostic."
+          },
+          {
+            "line": 162,
+            "text": "`[THM]` `[import: RTG_DYADIC_OSCILLATOR_DSN_v6.4.24 §6.17 | DYAD-THM-SMOOTH-EQUIVARIANT-CHART]` Reference-only mathematical option: for the selected dyad, the local $C^\\infty$ chart $\\Phi$ linearizes the intrinsic order-six germ $J$ and makes $\\Phi T\\Phi^{-1}$ commute with $A$; qualitative radius, no analytic existence or finite-chart bound. Depends on DYAD-THM-SMOOTH-EMBEDDING E3–E4 and the selected $T$. It supplies no UV source-bundle action and is not a premise of any UVM native result. See §7."
+          },
+          {
+            "line": 163,
+            "text": "RRF v0.8.4 §§0.3, 3, 6.2 typing reference (PI-approved reference-only scope): the UV source bundle has no registered profile or transport arrow. Its transport is [OPEN] [scope: transport]; the W-to-network bridge and OPEN-B→E1→E2 lock remain open. The polynomial NF chart, smooth chart and archival object are distinct. No new profile or physical bridge is registered."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1210,
+        "id": "UVM-OPEN-H3AUDIT",
+        "old_text": " ├ UVM-OPEN-H3AUDIT (OPEN-M-6) REOPENED [1] | full-map + observable source-coupling audit through the adopted one-step conjugacy (h₂, h₃≠0); chart-dependent (~ DYAD smooth chart, OPENM.U1)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4b.L3 L1210; distinct keyed lifecycle entry, not new claim",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1173,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1210,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1173,
+          "text": "UVM-R9 COR | source-coupling gauge-class invariance withdrawn: archival h₃=0 belongs to the return-log chart; the adopted one-step conjugacy has h₃≠0 (DYAD v6.4.10, GEN GCL-07); the historical envelope 1.006×10⁻² is valid only in the archival chart (UVM-ALG-H3AUDIT) | >UVM-OPEN-H3AUDIT | ~ DYAD SMOOTH-EMBEDDING chart (OPENM.U1) | @UVM",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-OPA-LINK",
+      "home": 1219,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "HYP",
+      "action": "RETAIN_HYPOTHESIS_FRONTIER",
+      "scope": "OPA identification needs cross-layer bridge.",
+      "repair": "Speculative two-layer identification of antilinearity and OPA orientation bit, BCH sign handle only. Actual source pin OFN v0.12; either positive result alone insufficient, separate bridge required.",
+      "findings": [
+        "A-UVM-13",
+        "A-UVM-18",
+        "A-UVM-19"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 165,
+        "decl_text": "**OPEN-M-7 — Antilinearity as orientation structure (cross-layer hypothesis).** [RID: UVM-OPEN-OPA-LINK]",
+        "statement_ranges": [
+          [
+            165,
+            166
+          ]
+        ],
+        "status_locator": null,
+        "status_note": "No explicit Status field; normalized routing label based on exact declaration/body.",
+        "exact_lifecycle_text": [
+          {
+            "line": 165,
+            "text": "**OPEN-M-7 — Antilinearity as orientation structure (cross-layer hypothesis).** [RID: UVM-OPEN-OPA-LINK]"
+          },
+          {
+            "line": 166,
+            "text": "`[HYP]` The viable UV candidates in the current minimal corridor use conjugation/antilinear structure, and CAND-M-BCH shows that transport orientation controls the sign of the sector-functional ratio. OFN v0.12's OPEN-OFN-OPA (RTG-OFN-OPEN-OPA) asks whether relational orientation is physical. Hypothesis: the antilinear/conjugation sector and OPA's physical orientation bit are the same structure seen at two layers — now with a concrete algebraic handle (the CAND-M-BCH sign bit). Any cross-layer identification requires a separate bridge; a positive OPA or UV result alone would not identify the two structures. Speculative; registered to prevent the connection being lost."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1219,
+        "id": "UVM-OPEN-OPA-LINK",
+        "old_text": " ├ UVM-OPEN-OPA-LINK (OPEN-M-7) HYP | the antilinear/conjugation sector and the OFN OPA orientation bit as one structure at two layers (the CAND-M-BCH sign bit as handle) | ≡ OFN RF-O08-11 (hypothesis only, D1)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4b.L3 L1219; distinct keyed lifecycle entry, not new claim",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1219,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-OPEN-TOWER",
+      "home": 1220,
+      "layer": "D4b.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "OPEN",
+      "action": "RETAIN_TYPED_FRONTIER",
+      "scope": "Higher tower and truncation question.",
+      "repair": "Classify degree-3/5 source-tower members and subleading anisotropy; determine principled truncation versus model choice. R1 through degree 5 only; no infinite-tower or finiteness theorem.",
+      "findings": [
+        "A-UVM-13",
+        "A-UVM-19"
+      ],
+      "evidence": "Frozen source statement/Atlas and earlier preparation records inspected; evidence claims retain owner-attributed scope. No new proof, execution or custody authentication.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 168,
+        "decl_text": "**OPEN-M-8 — Beyond the minimal jet.** [RID: UVM-OPEN-TOWER]",
+        "statement_ranges": [
+          [
+            168,
+            169
+          ]
+        ],
+        "status_locator": null,
+        "status_note": "No explicit Status field; normalized routing label based on exact declaration/body.",
+        "exact_lifecycle_text": [
+          {
+            "line": 168,
+            "text": "**OPEN-M-8 — Beyond the minimal jet.** [RID: UVM-OPEN-TOWER]"
+          },
+          {
+            "line": 169,
+            "text": "Classify the degree-3 and degree-5 source-tower members ($z\\bar z^2$; $z^5$, $z^2\\bar z^3$) and the subleading anisotropy tower; determine whether tower truncation is principled (FSP/IQP-flavored finiteness?) or a modeling choice."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L3",
+        "line": 1220,
+        "id": "UVM-OPEN-TOWER",
+        "old_text": " ├ UVM-OPEN-TOWER (OPEN-M-8) | classify the degree-3/5 source tower (zz̄²; z⁵, z²z̄³) and the anisotropy tower; is truncation principled (FSP/IQP?) or a modelling choice",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "shared_parent": "D4b.L3 L1220; distinct keyed lifecycle entry, not new claim",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1220,
+          "D4b.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_UVM_ids": [
+    {
+      "id": "UVM-ART-EQUIV-CLASS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "UVM-ART-CONSTRAINT-SCOPE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "UVM-ART-PHASE-CLOSE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "UVM-ENG-DOCLINT",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-INGROW",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-DRAFT2-VALIDATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-DRAFT3-VALIDATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-CHANGE-RECORD",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-DRAFT31-VALIDATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-ADOPTION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-RELEASE",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V071-CHANGE",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V071-VALIDATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V071-ADOPTION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V071-RELEASE",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    }
+  ],
+  "unverified_open_ids": [
+    "UVM-NUM-CARRIER",
+    "UVM-CONV-QPAIR",
+    "UVM-LEM-RJ"
+  ],
+  "related_shared_operations": [
+    {
+      "line": 1218,
+      "old_text": " ├ UVM-OPEN-2B EXECUTED algebraically, normalization/target matching OPEN · UVM-OPEN-2C EXECUTED diagnostic, no certified deficit · UVM-OPEN-2D EXECUTED NUM, physical source bridge OPEN · UVM-OPEN-2F EXECUTED NUM, R15 reinterpreted",
+      "action": "SPLIT_FOUR_DISTINCT_KEYED_LIFECYCLE_SUBRECORDS",
+      "reason": "Retain executed status and individual physical/diagnostic/selected-panel limits; no active closure from execution."
+    },
+    {
+      "line": 1215,
+      "old_text": " ├ UVM-OPEN-2E ACTIVE [6] | legal harmonic enrichment; near-passes T100 (0.252, L=0.527, nm=2), T103 (0.282, 0.602, nm=1); RUN05 cleanup nm→0 but 0.282→0.241, 0.602→0.410; HYP-2E-COUPLING neither confirmed nor refuted; pure-topology run only after normalization work",
+      "action": "CORRECT_PACK_MIXING",
+      "reason": "Retain full R13 conjunctive criterion: nm=0, localization >0.5, sigma_h,int in [0.28,0.35], density guard ~≤1.2; sigma_int≥0.8 is consequence. Correct mixed Atlas T100 values: ultra (0.2949,0.5273,nm=2,density=0.8381,sigma_int=0.7408); gentle (0.2521,0.3425,nm=0,density=1.4884,sigma_int=0.7041). Neither clean A; T103/RUN05 source-reported. Nine selected packs, not common proven ancestry or causal cleanup law; mixed weighted split."
+    },
+    {
+      "line": 1210,
+      "old_text": " ├ UVM-OPEN-H3AUDIT (OPEN-M-6) REOPENED [1] | full-map + observable source-coupling audit through the adopted one-step conjugacy (h₂, h₃≠0); chart-dependent (~ DYAD smooth chart, OPENM.U1)",
+      "action": "RETAIN_ACTIVE_C3_BLOCKED_AND_REFERENCE_ONLY",
+      "reason": "Full-map/source-bundle audit active; C3 blocked on Genesis; historical return-log h3=0 distinct from adopted polynomial h2,h3≠0 and selected smooth chart. Stage1 SESSION, no UV action. Lifted J_perp, structure group, dual/lowering, common domain, restoring block, observable and normalization required. Passive rechart not physical test. RRF v0.8.4 reference only, no profile/arrow, no repin; remove only obsolete unconsidered-chart clause."
+    },
+    {
+      "line": 1246,
+      "old_text": "OPENM.U3 D-RID: RID UVM-OPEN-2F labels both the OPEN-M-2F registry entry and the R14 result (§6 header \"[RID: UVM-OPEN-2F]\"), while the §8 artifact uses UVM-NUM-2F-TRAJ. Several §1 imports are \"RID unavailable\" (GEN §6.7 frame, block-diagonal no-go, OPEN-GEN-II-7B target, SG-6); these are GEN-side RID requests (≡ GEN.D7).",
+      "action": "RETIRE_ONLY_RESOLVED_DUPLICATE_LABEL_CLAUSE",
+      "reason": "R14 result and lifecycle distinct in frozen source; keep remaining GEN/PREL requests and evidence obligations."
+    }
+  ],
+  "assertions": [
+    "Exact eight pinned input blobs",
+    "16 distinct prior lifecycle identities",
+    "Exact owner declarations and Atlas candidate lines",
+    "B8b.7 lifecycle set/order and locator agreement",
+    "Disjoint 26 prior B9 dispositions",
+    "57-row partition (42 disposed, 15 reserved)",
+    "Global 227→243, 498→482 and zero reviewed/applied",
+    "Four shared L1218 entries and two category-closed L2 entries",
+    "T100 mixed-value locator exact",
+    "2F selected-panel status and C3/RRF reference constraints",
+    "Three UNVERIFIED prior results preserved",
+    "All cited D4B findings present"
+  ],
+  "limitations": [
+    "Preparation only. No scientific acceptance, proof, native replay, applied coverage, source repin or owner/queue status change.",
+    "Exact source status text is authoritative for this frozen reconciliation; normalized labels are navigation, not new grades.",
+    "Prior 3 explicit UNVERIFIED statement/home cases remain unresolved; artifact/governance identities reserved.",
+    "Historical source pins and D4B referrals preserved; G4 use graph, G5 evidence, G6 anchored operations and G7 live divergence remain open. No G8 readiness."
+  ]
+}

@@ -1,0 +1,852 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11c.06",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN10",
+  "claim": "00311",
+  "parent": "be373b701ce5146d5984a9cd7e7d24aa0f6e67eb",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+    },
+    "RECOG": {
+      "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846"
+    },
+    "GEN": {
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2"
+    },
+    "G_MINUS": {
+      "path": "upload/corpus-originals-20261123/open16_alias_phase.py",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "66054329af951ac1de55550bbc064d54deed01f8"
+    },
+    "FIT": {
+      "path": "upload/corpus-originals-20261123/spiral_phase_fit.py",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "f4818e3d85e810da701e83c789b984fdefc42561"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p0_candidate_home_20261212.json",
+      "git_blob": "bcc7c784fc5f8fe4a643109f38fda7a47c709bca"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q3_deg2_cancel_home_20261212.json",
+      "git_blob": "7a0acdc186ebf0207fbd7a46749d529abe378dee"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q403_phaselaw_home_20261212.json",
+      "git_blob": "7e71ee1c6d802993f690cec140f11160951671ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_protection_matrix_home_20261212.json",
+      "git_blob": "6b53762248d4c3022117385bf5c4d19a63f5e1dc"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_export_contract_home_20261212.json",
+      "git_blob": "030a4c43e09f81923b7ae17e7419a2fa8b3557ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_home_20261212.json",
+      "git_blob": "e2fdbaa7125c1d0b8b126d2bb176479c166edb84"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_obs_home_20261212.json",
+      "git_blob": "f22398825118570a0870d3ea385bf86735adcc8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_radial_home_20261213.json",
+      "git_blob": "67a205dba0418977428135b31eb7030ffd364ae1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_prim_ctr_home_20261213.json",
+      "git_blob": "c58d5955e5fa0cffd1b17d856750e96144b6ffeb"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_inv_home_20261213.json",
+      "git_blob": "c0bf244bed791e7b4195bb3f2d7934015ae55a3a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_rem_home_20261213.json",
+      "git_blob": "1b51cf9189f691dfdf3c5a0add280d9213af98a1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_c7_sharp_home_20261213.json",
+      "git_blob": "0e14d557804a8fabb6b81a7d7a5c9868f7574180"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_deg10_home_20261213.json",
+      "git_blob": "1a11859e58869e55618272e08bc2b9338c650084"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_leading_home_20261214.json",
+      "git_blob": "b36c3e6d882afffe090bdf7f7081ab5159b59fb3"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_spiral_rem_home_20261214.json",
+      "git_blob": "5d0ba9e610dbc5d86a4164f83d794b35553c0d13"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_home_20261214.json",
+      "git_blob": "c008d3946837514ebdbccac9566fe9a61a0b53f6"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_bounds_home_20261214.json",
+      "git_blob": "9d7d86e78df8e4aafc363a2a4e5bbece6d0597f8"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_asymptotic_phase_home_20261214.json",
+      "git_blob": "cbffa0c5d879c5b7b002d65adeda65e3a2b6fa8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_primitive_phase_remainder_home_20261214.json",
+      "git_blob": "836dd9451f635e23881a19f89c333e3fc9c74805"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_sharp_rows_home_20261214.json",
+      "git_blob": "155cfe0736ad896eec89d67b7341501eeb937f9b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_remainder_home_20261214.json",
+      "git_blob": "dbbdcad321b22f5703db460a5de27a623a088c9f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_bridge_home_20261214.json",
+      "git_blob": "40d054bff24eead0df3ac3b1f92e1ed42f9f4909"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_local_involution_germ_home_20261214.json",
+      "git_blob": "3f316398174b32d34ae4713aee87738a7660db4c"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_analytic_clock_bridge_home_20261214.json",
+      "git_blob": "056bb47e40fbc85aee9d6c688bc14de65e23542d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_cent_kernel_home_20261214.json",
+      "git_blob": "a63704c38556f6acfb4bd610ffc82f2e7ecc1433"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_centralizer_home_20261214.json",
+      "git_blob": "335def13469a4996f808dacf0a2ceeb55bb4520f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_involution_unique_home_20261214.json",
+      "git_blob": "217c844a372fe297906abc511d78f1394bfb9ca4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_z6_generator_home_20261214.json",
+      "git_blob": "86fe9df7b2211f19d9815650e06636bd33e7a41a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_flat_centralizer_home_20261214.json",
+      "git_blob": "15a2f8536bad4e08cbf24f440639102721eeab1c"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_corollaries_home_20261214.json",
+      "git_blob": "d1989a8e9c2f95b3ed72b35d376e05dd0c5bca5a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_embedding_home_20261214.json",
+      "git_blob": "9c35515c4941e8042e02c7ec7b5e2d4cbb672c58"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_chart_home_20261214.json",
+      "git_blob": "2fbe0f21e798e814d89b94267179ede0cd32f7e5"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open2a_home_20261214.json",
+      "git_blob": "5bda575629e6fec1f9e2f4d88b9ba8c1dff43635"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open2b_home_20261214.json",
+      "git_blob": "3273d1ef97e2931963920679411c498b42eec924"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_lifecycle_home_20261214.json",
+      "git_blob": "18830cfcfa416822d310f29fd7a5df5212f780e8"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open4_home_20261214.json",
+      "git_blob": "e163ddc8c0dfbcbb2b7301f9d41451056e925dcd"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open4b_home_20261214.json",
+      "git_blob": "dfaa00fbe6159f76a885a2907781803c9a08463f"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 475,
+    "cumulative_B9_dispositions": 476,
+    "remaining_prior_identity_rows": 249,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 0,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 71,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 0,
+    "DYAD_remaining_lifecycle_rows": 9,
+    "DYAD_remaining_export_rows": 0,
+    "DYAD_remaining_artifact_rows": 75,
+    "proposed_shared_subrecords": 1,
+    "selected_ACTIVE": 1
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-OPEN-PHASE-MATCH",
+      "home": 556,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "action": "RETAIN_STAGE_B_TRANSPORT_OPEN",
+      "scope": "Stage-B phase matching for a specified observable, window and history. OPEN 2B resolves here.",
+      "repair": "Keep the OPEN 5 target clause at L556 ACTIVE. Preserve OPEN 2B as alias only. Link L370 for strict Lie-gauge a₁,a₂ and L371 for the specific G₋ value. Do not equate the alias angle with the full fitted phase. Distinguish the projection window U from the invariant disk and ISP coordinate. Keep observable and history dependence open.",
+      "findings": [],
+      "evidence": "DYAD L169–172, OPEN 16/17, NF6 and R9. SESSION projection of the primitive radial residual.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 169,
+        "decl_text": "**OPEN 5 — Phase matching / Stage-B transport** [RID: DYAD-OPEN-PHASE-MATCH]",
+        "statement_ranges": [
+          [
+            83,
+            85
+          ],
+          [
+            138,
+            141
+          ],
+          [
+            169,
+            172
+          ],
+          [
+            279,
+            287
+          ],
+          [
+            308,
+            308
+          ],
+          [
+            318,
+            322
+          ],
+          [
+            336,
+            337
+          ],
+          [
+            347,
+            348
+          ],
+          [
+            369,
+            369
+          ],
+          [
+            631,
+            631
+          ],
+          [
+            774,
+            781
+          ],
+          [
+            814,
+            817
+          ],
+          [
+            843,
+            843
+          ],
+          [
+            859,
+            862
+          ],
+          [
+            872,
+            874
+          ],
+          [
+            1204,
+            1204
+          ],
+          [
+            1233,
+            1234
+          ],
+          [
+            1410,
+            1410
+          ],
+          [
+            1529,
+            1530
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              83,
+              85
+            ],
+            "text": "`[ALG]` `[conv: Lie strict-kernel gauge]` **OPEN 17 closed through $a_2$.** Intrinsic projection coefficients: $a_1 = 559\\sqrt{15}/4860$, $a_2 = 86775991\\sqrt{15}/755827200$. Gauge-universal projection remains `[OPEN]`. `DYAD-ALG-A1A2-LIEGAUGE`\n\n`[ALG]` **OPEN 16 partial.** Alias phase at $U=\\pi/\\tau$: $G_-(\\pi/\\tau) = 1/(1-i\\tau) = 3/7 + (2\\sqrt{3}/7)i$, $\\arg G_- = \\arctan(2\\sqrt{3}/3)$. Full $\\Pi(Q_0,U,\\mathcal{O})$ remains `[OPEN]`. `DYAD-ALG-ALIAS-PHASE`"
+          },
+          {
+            "range": [
+              138,
+              141
+            ],
+            "text": "**OPEN 2B — Low-$Q_0$ breakout-phase mechanism** [RID: DYAD-OPEN-BREAKOUT-PHASE]\n\nStatus: ALIAS of OPEN 5 `[v6.4.20]`. The identifier `DYAD-OPEN-BREAKOUT-PHASE` is kept (no rename) and resolves to OPEN 5 (`DYAD-OPEN-PHASE-MATCH`); it is not counted as a separate open item.  \nCurrent state: tracked under OPEN 5."
+          },
+          {
+            "range": [
+              169,
+              172
+            ],
+            "text": "**OPEN 5 — Phase matching / Stage-B transport** [RID: DYAD-OPEN-PHASE-MATCH]\n\nStatus: ACTIVE  \nCurrent state: Leading-order $\\Pi_0$ and $a_1,a_2$ intrinsic pieces closed under OPEN 16/17. Full $\\Pi(Q_0,\\text{window};\\text{history})$ remains `[OPEN]`."
+          },
+          {
+            "range": [
+              279,
+              287
+            ],
+            "text": "**OPEN 16 — Full projection operator $\\Pi(Q_0,U,\\mathcal{O})$** [RID: DYAD-OPEN-PROJECTION]\n\nStatus: PARTIAL  \nClosed sub-items:\n- Decomposition $\\Pi = \\Pi_0 + a_1Q_0 + \\Pi_{\\rm alias}(U,\\mathcal{O}) + a_2Q_0^2 + \\cdots$: `[ALG]` `[scope: structure]` ✓\n- Alias phase $G_-(\\pi/\\tau) = 1/(1-i\\tau)$, $\\arg G_- = \\arctan(2\\sqrt{3}/3)$: `[ALG]` ✓ [RID: DYAD-ALG-ALIAS-PHASE]\n\nActive sub-items:\n- Full observable-convention and history dependence: `[OPEN]`"
+          },
+          {
+            "range": [
+              308,
+              308
+            ],
+            "text": "- **OPEN 17** `DYAD-ALG-A1A2-LIEGAUGE` :: `[ALG]` `[conv: Lie strict-kernel gauge]` ✓ CLOSED through $a_2$ — $a_1=559\\sqrt{15}/4860$, $a_2=86775991\\sqrt{15}/755827200$."
+          },
+          {
+            "range": [
+              318,
+              322
+            ],
+            "text": "**[SG-1]** $Q_{\\rm true}$ is the sole primary radial observable. $Q_{\\rm euclid}$ is comparison-only and must never appear in certification claims.  \nViolation: Using $Q_{\\rm euclid}$ as a primary observable.\n\n**[SG-2]** All canonical asymptotic dyad claims use six-step sampled data: $n=6,12,\\ldots$, block index $m=n/6$.  \nViolation: Mixing step-level and block-level claims without explicit conversion."
+          },
+          {
+            "range": [
+              336,
+              337
+            ],
+            "text": "**[SG-7]** $C_{\\rm est}/\\kappa_{\\rm est}$ magnitude is strongly window-dependent. Fixed-parameter late-window fitting is mandatory for certification attempts.  \nViolation: Reporting $C_{\\rm est}$ without specifying the observation window."
+          },
+          {
+            "range": [
+              347,
+              348
+            ],
+            "text": "**[SG-10]** $\\Im(\\nu_5)$ is not invariant under general real-analytic residual gauge transforms `[FAIL]`. Gauge derivative $d\\Im(u_{32})/d\\lambda = -4\\sqrt{3}/3 \\ne 0$ computed exactly in the implemented diagnostic family. All $c_\\theta$ and $\\Pi(Q_0)$ results carry the Lie strict-kernel gauge convention scope.  \nViolation: Treating $\\Im(\\nu_5)$ as gauge-invariant."
+          },
+          {
+            "range": [
+              369,
+              369
+            ],
+            "text": "**[SG-19]** Normalization-object guard (v6.4.10). Three distinct operations have historically all been called \"normalization\": (i) the **archival coordinate change** $\\Phi_{\\rm archive}=\\mathrm{id}+h_4+h_{5,\\rm nr}$ (`normalize_p6_liegauge_exact.py`; preserves every raw coefficient through degree 5, $F_4\\ne0$ survives); (ii) the **log-channel projection** $G_{\\rm proj}=\\exp(\\mathscr P_{\\rm keep}\\log F_W)$, $\\mathscr P_{\\rm keep}$ the channel projector onto the retained channels (`normalize_pstep_lie.py`; a defined reduced model, not a solved conjugacy); (iii) the **polynomial conjugacy** $\\mathcal J_{\\le6}(f\\circ h-h\\circ n)=0$ with additive $h$ and the resonant monomial coefficients of each $h_n$ zero (§6.14). A \"normalized coefficient\" claim must name which operation it refers to. $G_{\\rm proj}$ is never called the normalized return. Coefficients are not transferred between operations: the standing example is the obstruction $c^{({\\rm raw},6)}_{05}-a_{05}=\\tfrac{-13+3i\\sqrt3}{576}\\ne0$ (DYAD-ALG-NF6-OBS). Finite jets ($n$, $J$) are stated as finite-order identities, never as all-orders polynomial identities; the actual maps $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact only on their proved domains.  "
+          },
+          {
+            "range": [
+              631,
+              631
+            ],
+            "text": "`[ALG]` `[conv: Lie strict-kernel gauge]` **OPEN 17 closed:** $a_1=559\\sqrt{15}/4860$, $a_2=86775991\\sqrt{15}/755827200$. `[RID: DYAD-ALG-A1A2-LIEGAUGE]`"
+          },
+          {
+            "range": [
+              774,
+              781
+            ],
+            "text": "`[DEF]` **Objects.** $T(\\rho,\\eta)=(\\rho-\\sin\\eta,\\ \\eta+e^\\rho-1-\\sin\\eta)$, $F=T^6$; $\\mathcal L(\\rho,\\eta)=\\rho-\\tfrac\\eta2+i\\tfrac{\\sqrt3}{2}\\eta$ (the §1 Birkhoff frame, lifted local phase, no wrapping seam); $f=\\mathcal L T\\mathcal L^{-1}$, $F_W=f^{\\circ6}$, $Q_{\\rm prim}=|W|^2$. $\\lambda=\\tfrac{1+i\\sqrt3}{2}$ (branch fixed). Chart: $W=h(z,\\bar z)$ with $h=\\mathrm{id}+h_2+\\cdots+h_6$ the exact additive polynomial (23 nonzero coefficients incl. linear, all in $\\mathbb{Q}(i\\sqrt3)$) determined by the one-step homological equation with the **resonant monomial coefficients of each $h_n$ set to zero** (resonance $a-b-1\\equiv0\\bmod6$); complete table: `DYAD_RETURN_ENCLOSURE_P2B_v2_evidence.zip` → `DYAD_RETURN_ENCLOSURE_P2B_v2/outputs/certificate.json`, keys `jets.h_degree6`, `jets.J_through6` (hash in the installation manifest). $q=|z|^2$. Notation used below: $P:=\\mathcal J_{\\le6}F_W$; $D_{\\rm poly}:=P\\circ h-h\\circ J$; $M(s)$ the coefficient-modulus majorant of $h-\\mathrm{id}$ (DYAD-THM-NF-INV), $H(s):=s+M(s)$; $\\Psi(s):=s+(e^{as}-1-as)+(\\sinh as-as)$ with $a=\\tfrac76$, $S_0(s):=s$, $S_{j+1}(s):=\\Psi(S_j(s))$; primitive iterates $Q_m:=Q_{\\rm prim}(F^mx)$, normalized iterates $q_m:=|\\widehat F^m z|^2$ — these two sequences are **not** identified by the coordinate-comparison inequalities. Decimal values quoted in parentheses are approximations of exact rational certificate quantities. $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact maps on their proved domains; $n$, $J$ are their **finite jets**.\n\n`[ALG]` `[RID: DYAD-ALG-NF6]` **One-step polynomial normalizer and six-step normal-form jet (finite-order identities).**\n$$\\mathcal J_{\\le6}(f\\circ h-h\\circ n)=0,\\qquad \\mathcal J_{\\le6}(F_W\\circ h-h\\circ J)=0,$$\n$$h_2=-\\tfrac{1+i\\sqrt3}{12}z^2-\\tfrac13z\\bar z+\\tfrac{1-i\\sqrt3}{24}\\bar z^2\\ \\ (\\text{unique quadratic change removing }F_4\\text{; cancellation system rank 6}),\\qquad h_3\\ne0\\ (\\text{channels }(3,0),(1,2),(0,3)),$$\n$$n=\\lambda z+n_{21}z^2\\bar z+n_{32}z^3\\bar z^2+n_{05}\\bar z^5,\\quad n_{21}=\\tfrac18-\\tfrac{7i\\sqrt3}{72},\\ n_{32}=-\\tfrac5{432}+\\tfrac{23i\\sqrt3}{3888},\\ n_{05}=\\tfrac{43}{17280}-\\tfrac{227i\\sqrt3}{155520},$$\n$$J(z)=z+\\mu z^2\\bar z+a_{32}z^3\\bar z^2+a_{05}\\bar z^5,\\quad \\mu=-\\tfrac12-\\tfrac{2i\\sqrt3}{3},\\ a_{32}=-\\tfrac{97}{432}+\\tfrac{197i\\sqrt3}{324},\\ a_{05}=-\\tfrac{49}{8640}-\\tfrac{307i\\sqrt3}{25920}.$$\n$J=\\mathcal J_{\\le5}\\,n^{\\circ6}$; $\\mu=6\\bar\\lambda n_{21}$, $a_{05}=6\\bar\\lambda n_{05}$, and the $(3,2)$ relation with its second-order term is recorded at DYAD-ALG-BRIDGE-LEMMA (§6.9). Transport constraint $3\\Re n_{32}+3\\sqrt3\\,\\Im n_{32}=\\tfrac1{54}$ holds exactly. The regenerated `phi1_p6_deg5.json` from the recovered solver agrees with the independent solve on all 18 nonzero exported coefficients (to $\\sim5\\times10^{-81}$); historical byte identity of the original output file is `[OPEN]` (convention identity is established by the ledger identities above, not by the file)."
+          },
+          {
+            "range": [
+              814,
+              817
+            ],
+            "text": "`[DEF]` `[v6.4.14]` **Fit-free spiral residual.** Frame $W=\\mathcal L(\\rho,\\eta)=\\rho-\\tfrac\\eta2+i\\tfrac{\\sqrt3}2\\eta$, $Q_{\\rm prim}=|W|^2$; chart $W=h(z,\\bar z)$ (DYAD-ALG-NF6), $q=|z|^2$; block counter $m$ for $F=T^6$, $W_m=h(z_m)$ exactly. Per-block angle increments are principal values, $\\Delta\\Theta_W=\\operatorname{Arg}(W_{m+1}/W_m)$, $\\Delta\\Theta_z=\\operatorname{Arg}(z_{m+1}/z_m)$ (the $\\approx2\\pi$ winding of the six intermediate steps is excluded). Static offsets $D_Q:=|h(z)|^2-|z|^2$ and $D_\\Theta:=\\operatorname{Arg}(h(z)/z)$ (principal; $|h(z)/z-1|<\\tfrac1{16}$ on $|z|\\le\\tfrac1{10}$ by DYAD-THM-NF-INV). Spiral residuals: $S_Q:=\\Delta Q_{\\rm prim}-\\Delta q=D_Q\\circ\\widehat F-D_Q$ (difference of **absolute** radial increments) and $S_\\Theta:=\\Delta\\Theta_W-\\Delta\\Theta_z=D_\\Theta\\circ\\widehat F-D_\\Theta$ (as real numbers on the certified domains). These are not fit residuals; no window or backbone enters.\n\n`[ALG]` [RID: DYAD-ALG-OPEN3-LEADING] `[v6.4.14]` `[scope: chart of DYAD-ALG-NF6; one F-block; leading homogeneous terms; normalized $z=re^{i\\Theta}$]` **Exact leading terms.** Only $h_2$ and $\\mu=-\\tfrac12-i\\tfrac{2\\sqrt3}3$ enter:\n$$D_3:=[D_Q]_3=2\\operatorname{Re}(\\bar zh_2)=r^3\\bigl[-\\tfrac56\\cos\\Theta+\\tfrac{\\sqrt3}6\\sin\\Theta+\\tfrac1{12}\\cos3\\Theta-\\tfrac{\\sqrt3}{12}\\sin3\\Theta\\bigr],$$"
+          },
+          {
+            "range": [
+              843,
+              843
+            ],
+            "text": "`[DEF]` `[v6.4.15]` **Lifted asymptotic phases.** For an orbit $z_m=\\widehat F^m(z_0)$ in a row disk, $W_m=h(z_m)$: $\\Theta_z(m)=\\Theta_z(0)+\\sum_{j<m}\\operatorname{Arg}(z_{j+1}/z_j)$, $\\Theta_W(m)=\\Theta_W(0)+\\sum_{j<m}\\operatorname{Arg}(W_{j+1}/W_j)$ with the tie $\\Theta_W(0):=\\Theta_z(0)+D_\\Theta(z_0)$; $\\Psi_z(m)=\\Theta_z(m)-\\tau\\log q_m$ (the $C_z$-track phase of RECOG-THM-R9-MEMORY), $\\Psi_W(m)=\\Theta_W(m)-\\tau\\log Q_m$; memories $M=\\Psi_\\infty-\\Psi_z(0)$, $M_W=\\Psi_{W,\\infty}-\\Psi_W(0)$ (independent of the initial lift). Static offset $\\Delta_0(z):=D_\\Theta(z)-\\tau\\log(1+D_Q(z)/q)$."
+          },
+          {
+            "range": [
+              859,
+              862
+            ],
+            "text": "`[THM]` `[assuming: hypotheses stated in the entry]` [RID: DYAD-THM-OPEN3-ASYMPTOTIC-PHASE] `[v6.4.15]` `[scope: orbits starting in a row disk; disks forward-invariant by NF-REM]` **Asymptotic-phase transfer.**\n- **T1 (limit equality)** `[THM]` `[assuming: RECOG-THM-R9-MEMORY]`: $|\\Psi_W(m)-\\Psi_z(m)|\\le K_0\\sqrt{q_m}\\le K_0\\sqrt{q_0/(1+\\tfrac12q_0m)}\\to0$; hence, where $\\Psi_z(m)\\to\\Psi_\\infty$ (R9, $C_z$ track, its certified rows), $\\Psi_{W,\\infty}=\\Psi_\\infty$. Not an independent existence theorem for $\\Psi_\\infty$. Leading-order rate `[ALG]`: $\\Psi_W(m)-\\Psi_\\infty=\\Delta_1(z_m)+O(q_m)$, an $O(m^{-1/2})$ spiral with logarithmically winding angle.\n- **T2 (finite-start offset)** `[THM]` `[assuming: T1]`: $M_W-M=-\\Delta_0(z_0)$, $|M_W-M+\\Delta_1(z_0)|\\le K_1q_0$, $|M_W-M|\\le K_0\\sqrt{q_0}$; the leading $-\\Delta_1(z_0)$ is $O(\\sqrt{q_0})$, nonzero, and larger than R9's $O(q_0)$ memory — the quantitative reason R9 is not read on the raw track (SG-R14).\n- **Chart-variable memory law** `[THM]` `[assuming: RECOG-THM-R9-MEMORY]`: $M_W(z_0)=-\\Delta_1(z_0)-\\Delta_2(z_0)+q_0[c_{\\rm iso}+\\Lambda_1(\\Theta_0)]+E$, $|E|\\le C_2q_0^2+K_2q_0^{3/2}$, with R9's own $C_2$ and $q_0$ windows ($517$, $\\tfrac1{400}$; $163$, $\\tfrac1{1600}$) on the matching NF-REM row; $z_0=h^{-1}(W_0)$."
+          },
+          {
+            "range": [
+              872,
+              874
+            ],
+            "text": "`[ENG]` `[v6.4.16]` **Historical fit (P0).** `spiral_phase_fit.py` fits $Q_m\\approx C/(m+\\kappa)+Am^{-3/2}\\cos(\\tau\\log m+\\varphi)$ and $\\Delta\\Theta\\approx-\\tau Q+c_\\theta Q^2+Bm^{-3/2}\\cos(\\tau\\log m+\\varphi_\\theta)$ ($C=6$ default; reference $c_\\theta^{(6)}=-119\\sqrt3/648$). Documented differences from the adopted terms: (D1) one log-harmonic, whereas $D_3$, $[S_Q]_5$ and $L_\\Theta$ carry $\\cos\\Theta,\\sin\\Theta$ and $\\cos3\\Theta,\\sin3\\Theta$, hence $k=1$ and $k=3$ along the orbit; (D2) $C=6$ is a step-index normalization, block-index data have $C=1$ (SG-2); (D3) the $c_\\theta$ reference is the archival Lie-gauge object and does not transfer (SG-19); (D4) single-window regression; the $q^2$ lattice harmonic $\\pm6$ and the $k=1$ log-period $e^{2\\pi/\\tau}=e^{\\pi\\sqrt3}$ make window amplitudes window-dependent (SG-7). The fit is not a definition of $S_Q$, $S_\\Theta$; none of its outputs is imported.\n\n`[NUM]` `[v6.4.16]` **Amplitude comparison** (illustration, not a proof input). Leading-order predictions in block index: $Q$ spiral $|A_{k=1}|=\\sqrt7/3$, $|A_{k=3}|=1/6$ (the harmonics of $D_3$); phase right-hand side $L_\\Theta+\\tau D_3$: $\\sqrt{7212}/72$, $\\sqrt{4836}/144$. On a float64 primitive orbit ($Q_0=2\\cdot10^{-3}$, blocks $m\\in[40000,52000]$), a two-harmonic least-squares fit gives $0.8714,\\ 0.1682$ (predicted $0.8819,\\ 0.1667$) and $1.1753,\\ 0.4869$ (predicted $1.1795,\\ 0.4829$). The historical one-harmonic model gives $c_\\theta\\approx-395$ with $C=1$ and is meaningless with $C=6$ (`p0_fit_comparison.json`)."
+          },
+          {
+            "range": [
+              1204,
+              1204
+            ],
+            "text": "- [RID: DYAD-ART-SPIRAL-FIT] :: `spiral_phase_fit.py` :: Branch-local OPEN 3/OPEN 5 residual-and-phase fitting :: `[ENG]` `[v6.4.16]` recovered, SHA-256 `c431c851ba81f37ffc3a37ad28d5ead216fdcd3beed5b6c29907a37f423e6b90`; documented model discrepancy (§6.14); not a definition of the OPEN 3 residual."
+          },
+          {
+            "range": [
+              1233,
+              1234
+            ],
+            "text": "- [RID: DYAD-ART-OPEN16] :: `open16_alias_phase.py` :: Exact alias phase $G_-(\\pi/\\tau)$ and $\\arg G_-$ :: `[ALG]`\n- [RID: DYAD-ART-OPEN17] :: `open17_a2.py` :: Exact $a_2=86775991\\sqrt{15}/755827200$ :: `[ALG]` `[conv: Lie gauge]`"
+          },
+          {
+            "range": [
+              1410,
+              1410
+            ],
+            "text": "| $U$ (other uses) | (i) ISP anti-correlation coordinate $U=\\tfrac{\\sqrt3}2\\rho$ (§6.4); (ii) the start/base-point set $U=\\{0<Q\\le\\tfrac1{625}\\}$ (§6.14), whose invariant six-phase tube is $U_T$ (see the $U$, $U_T$ row); (iii) the projection window $U$ of OPEN 16, $\\Pi(Q_0,U,\\mathcal O)$ | §6.4, §6.14, §2 OPEN 16 | read by section |"
+          },
+          {
+            "range": [
+              1529,
+              1530
+            ],
+            "text": "| `DYAD-ALG-A1A2-LIEGAUGE` | historical | not recorded | not recorded | not recorded | gauge-universal projection OPEN |\n| `DYAD-ALG-ALIAS-PHASE` | historical | not recorded | not recorded | not recorded | full $\\Pi$ OPEN |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 556,
+        "id": "DYAD-OPEN-PHASE-MATCH",
+        "old_text": "**dyad dynamics** DYAD-OPEN-TRANSPORT-HIGH-Q (OPEN 2A) transport for Q₀≳0.6 · DYAD-OPEN-BREAKOUT-PHASE (OPEN 2B) ≡ alias of DYAD-OPEN-PHASE-MATCH (OPEN 5) · DYAD-OPEN-MORPHOLOGY (OPEN 4) branch selection (first-block split at Q₀=4 ALG) · DYAD-OPEN-LOW-Q-TRANSITION (OPEN 4b) window-dependent Q₀*(w) (C_est/spiral alignment; historical label 'OPEN 13' ≠ current OPEN 13) · DYAD-OPEN-PHASE-MATCH (OPEN 5) full Π(Q₀,window,history) (Π₀, a₁, a₂ closed) · DYAD-OPEN-INTERMEDIATE (OPEN 6) phase-rich region Q₀≈2 (OBS) · DYAD-OPEN-P2-SADDLE (OPEN 12) PARTIAL: W^s(P₂) global geometry, later C₀ re-intersections, large-amplitude dynamics (≡ NUMGEN N-4 territory) · DYAD-OPEN-WEDGE-IA (OPEN 14), DYAD-OPEN-MICROREGIME-IA (OPEN 15) optional IA programs · DYAD-OPEN-PROJECTION (OPEN 16) full projection operator Π(Q₀,U,𝒪).",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Keep the OPEN 5 target clause at L556 ACTIVE. Preserve OPEN 2B as alias only. Link L370 for strict Lie-gauge a₁,a₂ and L371 for the specific G₋ value. Do not equate the alias angle with the full fitted phase. Distinguish the projection window U from the invariant disk and ISP coordinate. Keep observable and history dependence open."
+      },
+      "prior_candidates": [
+        [
+          556,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 370,
+          "text": "DYAD-ALG-A1A2-LIEGAUGE ALG·conv(Lie) | a₁=559√15/4860, a₂=86775991√15/755827200; gauge-universal OPEN | @DYAD§1,§6.9",
+          "role": "SUPPORT_OR_GUARD"
+        },
+        {
+          "line": 371,
+          "text": "DYAD-ALG-ALIAS-PHASE ALG | G₋(π/τ)=1/(1−iτ)=3/7+(2√3/7)i, arg=arctan(2√3/3); full Π(Q₀,U,𝒪) OPEN | @DYAD§1 (OPEN 16)",
+          "role": "SUPPORT_OR_GUARD"
+        },
+        {
+          "line": 375,
+          "text": "DYAD-ALG-OPEN3-LEADING ALG | D₃=r³[−5/6cosΘ+√3/6sinΘ+1/12cos3Θ−√3/12sin3Θ]; D_{Θ,1}=r[−√3/12cosΘ+¼sinΘ−√3/24cos3Θ−1/24sin3Θ]; [S_Q]₅=DD₃[μqz]=r⁵[11/12cosΘ−29√3/36sinΘ+⅜cos3Θ+7√3/24sin3Θ]; L_Θ=[S_Θ]₃=r³[−√3/8cosΘ−7/24sinΘ+5√3/48cos3Θ−11/48sin3Θ]; P₅(𝓛⁻¹z)=DD₃[μqz]+2qD₃; only harmonics ±1,±3; |L_Θ|≤(7+2√19)/24·q^{3/2} | S_Q≠P₅ (cross term −2qD₃) | @DYAD§6.14",
+          "role": "SUPPORT_OR_GUARD"
+        },
+        {
+          "line": 390,
+          "text": "*DYAD:historical-fit-P0 ENG/NUM | spiral_phase_fit.py differs from adopted terms (D1 one log-harmonic vs k=1,3; D2 C=6 step norm on block data; D3 archival c_θ; D4 single window); two-harmonic NUM recovers |A_{k=1}|=√7/3, |A_{k=3}|=1/6, phases √7212/72, √4836/144 within ≈1%; none of its outputs is a coefficient | @DYAD§6.14",
+          "role": "SUPPORT_OR_GUARD"
+        },
+        {
+          "line": 563,
+          "text": "**DYAD guards** SG-1 Q_true only primary observable · SG-2 six-step sampling, block index · SG-3 W is p=6 frame only · SG-4 certification from exact six-step iterate, not vector fields · SG-5 raw / F₁^p / normalized p-step distinct · SG-6 vanishing denominators ⇏ Φ_p=Id · SG-7 C_est/κ_est window-dependent; fixed-parameter late-window fits · SG-8 ISP sector tables diagnostic only · SG-9 single-block ISP isolates c₂₁ not c_θ (spiral O(√Q) dominates; chart form |S_Θ|≤0.705q^{3/2}/0.678q^{3/2}) · SG-10 Im ν₅ gauge-dependent; c_θ, Π carry Lie-gauge scope · SG-11 finite ledger ≠ universal ν₅ · SG-12 bridge gaps ≠ Lie-gauge gaps · SG-13 bridge exports only μ, τ, 4√3/3, 𝒫; E_odd diagnostic · SG-14 every dyadic result conditional on the selected generator T (RTG-OPEN-GENERATOR-SELECTION; SG-PROG-1/2): not physically primitive, inevitable or universal; exact local mathematics stays established · SG-15 P0: no definite ×2/×4 OPEN-M factor, no deficit correction · SG-16 b≤4 vanishing ALG via automatic β-mode enumeration (certificates rtg_betagraded_vanishing.py, degree_b_vanishing_cert.py; registry name degree_b_vanishing_cert_v2.py not available); b≥5 needs the same β-set certificate; never outside p≥b+2; manual path enumeration unsafe (p=3, b=3 cross path) · SG-19 three normalization operations never conflated; finite jets with 𝒥_{≤6} (≡ SG-NG-18: ray burst 37/40 ≠ raw angular mean 47/54 ≠ chart observable 245/216 ≠ long-orbit backbone; only −Q² transfers). SG-17, SG-18 unassigned. Exports: local continuous p=6, K=1 module only; importers carry [scope: conditional on the selected generator T]; convention-dependent exports carry tags; an exported μ_p or ν₃ names its frame (KP-FRAME-SCALE); never Genesis lift scale, UV data, TDR-G policy.",
+          "role": "SUPPORT_OR_GUARD"
+        },
+        {
+          "line": 711,
+          "text": "*RECOG:alias-form HEUR | 1/(1−6iτ) has the resolvent/alias form of DYAD G₋(π/τ)=1/(1−iτ) at the sixth log harmonic; structural match, not import | <DYAD-ALG-ALIAS-PHASE (reference) | @§6.13",
+          "role": "SUPPORT_OR_GUARD"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            635,
+            635
+          ],
+          "text": "`[HEUR]` The factor $1/(1-6i\\tau)$ has the same resolvent/alias form as the Dyadic OPEN 16 value $G_-(\\pi/\\tau)=1/(1-i\\tau)$, at the sixth logarithmic harmonic. Structural match generated independently here; not an import (OPEN 16's full operator is open).",
+          "status": "CONTEXT_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            643,
+            645
+          ],
+          "text": "`[THM]` [RID: RECOG-THM-R9-MEMORY] [scope: conditional on postulated $T$; exact normalised return $\\widehat F$ in the DYAD-ALG-NF6 chart; comparator track $C_z$] For $0<q_0\\le q_{\\max}$: $M(z_0)=q_0[c_{\\rm iso}+\\Lambda_1(\\Theta_0)]+R$, $|R|\\le C_2q_0^2$, with $c_{\\rm iso}=-\\tfrac{4\\sqrt3}{27}$, $\\Lambda_1(\\Theta)=\\tfrac{43\\sin6\\Theta-5611\\sqrt3\\cos6\\Theta}{1270080}$; rows (not mixed): $(C_2,q_{\\max})=(517,\\tfrac1{400})$ on $|z|\\le\\tfrac1{20}$, $(163,\\tfrac1{1600})$ on $|z|\\le\\tfrac1{40}$.\n\n*Proof.* The $q^2$-increment of $\\Psi$ is $[c_{\\rm iso}+\\Im((1-2i\\tau)a_{05}e^{-6i\\Theta})]q^2$ and $\\Delta(qg)=-(g+\\tau g')q^2+O(q^3)$; the choice of $g$ makes $g+\\tau g'$ equal to that increment (cohomological identity checked exactly), so $|\\Delta\\Phi|\\le K_\\Phi q^3$ on the row's domain, with $K_\\Phi$ built from the jet coefficients, $C_7$ (DYAD-THM-NF-REM) and four elementary remainder inequalities, all constants enclosed in Arb ($K_\\Phi\\le258.49$ / $81.44$). Forward invariance and $\\sum_mq_m^3\\le2q_0^2$ (NF-REM) give convergence of $\\Phi(z_m)$; $q_mg\\to0$ gives $\\Psi_\\infty=\\Phi(z_0)+\\sum_m\\Delta\\Phi_m$, hence $|R|\\le2K_\\Phi q_0^2=C_2q_0^2$. $\\square$ No Euler–Maclaurin step and no fitted backbone are used.",
+          "status": "CONDITIONAL_INPUT"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            1166,
+            1166
+          ],
+          "text": "- [RID: DYAD-ALG-ALIAS-PHASE] :: $G_-(\\pi/\\tau)=1/(1-i\\tau)$ :: Dyadic OPEN 16 :: §6.13 `[HEUR]` cross-reference only :: not an import of $G_-^{(6)}$",
+          "status": "CONTEXT_ONLY"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1163,
+            1163
+          ],
+          "text": "- [RID: DYAD-ALG-ALIAS-PHASE] :: Alias phase $G_-(\\pi/\\tau)=1/(1-i\\tau)$, $\\arg G_-=\\arctan(2\\sqrt{3}/3)$ :: §6.2 projection warning",
+          "status": "CONTEXT_ONLY"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1210,
+            1210
+          ],
+          "text": "- **OPEN 16 — Dyadic alias phase decomposition:** closed in `RTG_DYADIC_OSCILLATOR_DSN_v6.4.13` `[RID: DYAD-ALG-ALIAS-PHASE]`; not a local Genesis dependency.",
+          "status": "CONTEXT_ONLY"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null,
+      "lifecycle_status": "ACTIVE",
+      "shared_line_context": [
+        {
+          "id": "DYAD-OPEN-TRANSPORT-HIGH-Q",
+          "source_line": 131,
+          "status_line": 133,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-BREAKOUT-PHASE",
+          "source_line": 138,
+          "status_line": 140,
+          "owner_status_text": "Status: ALIAS of OPEN 5 `[v6.4.20]`. The identifier `DYAD-OPEN-BREAKOUT-PHASE` is kept (no rename) and resolves to OPEN 5 (`DYAD-OPEN-PHASE-MATCH`); it is not counted as a separate open item.  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-PHASE-MATCH",
+          "source_line": 169,
+          "status_line": 171,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": true
+        },
+        {
+          "id": "DYAD-OPEN-MORPHOLOGY",
+          "source_line": 155,
+          "status_line": 157,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-LOW-Q-TRANSITION",
+          "source_line": 162,
+          "status_line": 164,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-INTERMEDIATE",
+          "source_line": 176,
+          "status_line": 178,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-P2-SADDLE",
+          "source_line": 241,
+          "status_line": 243,
+          "owner_status_text": "Status: PARTIAL (v6.4.11, by consumer theorems)  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-WEDGE-IA",
+          "source_line": 291,
+          "status_line": 293,
+          "owner_status_text": "Status: ACTIVE | Optional — no longer blocking OPEN 11.",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-MICROREGIME-IA",
+          "source_line": 297,
+          "status_line": 299,
+          "owner_status_text": "Status: ACTIVE | Optional — no longer needed for scoped OPEN 11 theorem.",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-PROJECTION",
+          "source_line": 279,
+          "status_line": 281,
+          "owner_status_text": "Status: PARTIAL  ",
+          "selected": false
+        }
+      ]
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "derivation": "### Owner boundary\n\nDYAD L172 reports the leading Π₀ and intrinsic pieces closed. The archived open16_alias_phase.py gives Π₀=π−atan(√15) in its predecessor prescription. Its old a₂ OPEN label is superseded by OPEN 17 at L308 and L631, where a₁=559√15/4860 and a₂=86775991√15/755827200 in the strict Lie gauge. The OPEN 16 decomposition has structural scope. Its G₋(π/τ)=1/(1−iτ) is a specific window factor. GEN L1210 refers to that result only. RECOG L635 is a heuristic cross-reference. Neither supplies the missing Stage-B operator. The two literal OPEN 5 occurrences at Atlas L556 are an alias target and its own clause, counted once.\n\n### [ALG] SESSION — a specified phase readout\n\nConsider a fixed nonzero orbit on one certified NF6 row, conditional on R9. Index by six-step blocks m. Use primitive Q_m, a fixed finite κ and the radial residual Q_m−1/(m+κ). On M≤m≤floor(M exp(2U)), U=π/τ, τ=2√3/3, put x=log(m/M)−U. Fit the unscaled residual by m^(−3/2) Re(b exp(−iτx)) with equal weights per block and unrestricted real sine and cosine coefficients. This defines one observable, distinct from the archived grid search over κ and phase. There is no identification with the full Π.\n\nThe normalized jet gives q_next=q−q²+O(q³). Contraction and reciprocal summation give 1/q_m=m+O(log m). R9 on the restarted orbit gives Θ_z(m)=Ψ∞−τ log m+O(log m/m). By DYAD L817, Q_m=q_m+D₃(z_m)+O(q_m²). Thus for β=Ψ∞−τ(log M+U),\n\n    m^(3/2)(Q_m−1/(m+κ)) = Re(a exp(−iτx)+d exp(−3iτx)) + O(log M/√M),\n    a = (−5−i√3) exp(iβ)/6,       d = (1+i√3) exp(3iβ)/12.\n\nThe initial condition enters through Ψ∞, with the lift convention of DYAD L843. This readout retains no extra record history. The shift κ is held fixed as M grows.\n\n### Projection on a full log-period\n\nThe equal-block loss gives weight m^(−3) on the scaled signal. Since dm=m dx, its limiting normalized measure is proportional to exp(−2x) dx. Write G_k for the mean of exp(2ikτx). Direct integration gives\n\n    G_k = 2 sinh(λ_k U)/(λ_k sinh(2U)),   λ_k=−2+2ikτ,\n    G_k = 1/(1−ikτ) at U=π/τ.\n\nIn particular G₁ reproduces the owner alias factor. Multiplying the real residual by 2 exp(iτx) and averaging gives the normal equation for the leading coefficient displacement δ=b−a,\n\n    δ + G₁ conjugate(δ) = G₋₁ d + G₂ conjugate(d).\n\nThe determinant is 1−|G₁|²=4/7. Inverting gives\n\n    δ(β) = A d + B conjugate(d),\n    A=(6−8i√3)/19,       B=(51−8i√3)/133.\n\nThese equations concern the limiting projection at the moving phase β. More precisely the sampled coefficient is a+δ(β)+O(log M/√M). The normalized Gram and moment sums are Riemann sums in m/M on a fixed compact interval, with O(1/M) error uniform in β for the trigonometric part. The determinant stays bounded away from zero for large M. The orbit remainder therefore contributes at most its stated order.\n\nSince |A|=2√57/19, |B|=√57/19 and |d|=1/6, the sharp envelope is\n\n    √57/114 ≤ |δ(β)| ≤ √57/38.\n\nBoth extremes are attained as β varies because the relative phase winds six times. The lower bound concerns the leading complex coefficient displacement, not the angle or every finite M. Since |a|=√7/3 exceeds the upper bound, the relative phase is well-defined. At β=0 it lies in (0.159,0.160) rad and at β=π/6 in (−0.135,−0.134) rad. A single orbit approaches either phase modulo 2π along integer window starts: round exp((Ψ∞−β+2πj)/τ−U) to a nearest integer as j grows. Thus no constant angular correction works for all late windows of this specified fit.\n\n### Removing the leading leakage\n\nWeight each squared unscaled residual by m². This gives m^(−1) weight on the scaled signal and uniform dx in the limit. The nonconstant moments vanish over the specified full period, so the first harmonic alone recovers a up to O(log M/√M). A joint first-plus-third fit under the original weights also recovers a to that order by linear independence. Neither remedy establishes the historic fit or gauge-independent transport.\n\n### [NUM] Finite comparison\n\nFor the primitive orbit (ρ₀,η₀)=(0.04,0), κ=625, compare the complex first coefficient in one- and two-harmonic fits under the same loss. Ordinary and m²-weighted gaps respectively are\n\n| Block range | Ordinary | m² weighted |\n|---|---:|---:|\n| 256–59075 | 0.033899 | 0.00008047 |\n| 1024–236302 | 0.157333 | 0.00001497 |\n| 4096–945211 | 0.252287 | 0.00000601 |\n\nThese are floating-point illustrations. Some ordinary gaps lie outside the limiting envelope because the finite signal need not yet have the asymptotic third-harmonic amplitude. The gaps compare two fitted coefficients, not error against known orbit truth. The script also checks sampling separately on a synthetic leading profile.",
+  "arithmetic_crosscheck": {
+    "engine": "SymPy, python-flint 0.9.0, NumPy",
+    "script": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open5_session_check_20261214.py",
+    "git_blob": "aacf4441e02ac574fa8f1200005c588fff6496b0",
+    "inputs": [
+      {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+      },
+      {
+        "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846"
+      },
+      {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2"
+      },
+      {
+        "path": "upload/corpus-originals-20261123/open16_alias_phase.py",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "66054329af951ac1de55550bbc064d54deed01f8"
+      },
+      {
+        "path": "upload/corpus-originals-20261123/spiral_phase_fit.py",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "f4818e3d85e810da701e83c789b984fdefc42561"
+      }
+    ],
+    "result": {
+      "checks": [
+        "alias",
+        "determinant",
+        "direct normal equation",
+        "conjugate normal equation",
+        "radial amplitudes",
+        "lower",
+        "upper",
+        "no zero",
+        "wrong orientation rejected",
+        "kernel -2",
+        "kernel -1",
+        "kernel 1",
+        "kernel 2",
+        "phase 0",
+        "phase 1"
+      ],
+      "phase_rad": [
+        "[0.1594936929929666472851335159599172231 +/- 6.11e-38]",
+        "[-0.1345527792807722828995005525040991835 +/- 7.95e-38]"
+      ],
+      "illustrations": [
+        {
+          "start": 256,
+          "end": 59075,
+          "profile_sampling_error": 0.0006743555656327175,
+          "profile_log_error": 5.946402580967604e-05,
+          "ordinary_gap": 0.0338987956770684,
+          "log_gap": 8.046605367805955e-05,
+          "transfer_error": 0.0002973754831943693
+        },
+        {
+          "start": 1024,
+          "end": 236302,
+          "profile_sampling_error": 0.0001684237915694099,
+          "profile_log_error": 1.4884091272105305e-05,
+          "ordinary_gap": 0.1573327619421822,
+          "log_gap": 1.4970393819544125e-05,
+          "transfer_error": 0.0002141024590793261
+        },
+        {
+          "start": 4096,
+          "end": 945211,
+          "profile_sampling_error": 4.20953667985462e-05,
+          "profile_log_error": 3.72978780874397e-06,
+          "ordinary_gap": 0.2522873085979278,
+          "log_gap": 6.007172476063297e-06,
+          "transfer_error": 1.3267354320677628e-05
+        }
+      ]
+    }
+  },
+  "limitations": "DRAFT_REFERRAL_NOT_SENT. SESSION radial projection only, no full Π or general history law. No independent review, OPEN 16 disposition or owner adoption."
+}

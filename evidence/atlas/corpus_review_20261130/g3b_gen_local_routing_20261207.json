@@ -1,0 +1,871 @@
+{
+  "schema": "atlas-g3-b8b-gen-local-routing/1",
+  "status": "DRAFT_UNAPPLIED",
+  "date": "2026-12-07",
+  "preparer": "GPTATLASOWN03",
+  "claim": "00077",
+  "draft_parent": "42156e5fd34c065ce65b24c6ec7148d9a0bd1a4d",
+  "freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "inputs": {
+    "source": {
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+      "tag": "gen-v2.10"
+    },
+    "atlas": {
+      "path": "atlas/RTG_STATE_ATLAS.md",
+      "blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+      "tag": "atlas-v0.15"
+    },
+    "inventory": {
+      "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+      "blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+    },
+    "d4a": {
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+      "blob": "824bf4fcb182d5900513cbbec4378db662f8f64f"
+    },
+    "d4b": {
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+      "blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed"
+    }
+  },
+  "checks": {
+    "description": "Bounded structural and locator assertions; not native checker or scientific replay.",
+    "assertions": 15
+  },
+  "counts": {
+    "line_start_heads": 37,
+    "defining_occurrences": 40,
+    "inline_defining_occurrences": 3,
+    "unique_provisional_keys": 35,
+    "repeated_key_groups": 5,
+    "prior_gen_ids": 66,
+    "prior_lifecycle_ids": 22,
+    "primary_registry_headings": 18,
+    "additional_lifecycle_locators": 4,
+    "selected_local_other_locators": 5,
+    "appendix_rows": 25,
+    "named_appendix_rows": 9,
+    "unnumbered_appendix_rows": 16,
+    "live_rid_corrections": 2,
+    "prior_negative_ids": 7
+  },
+  "heads": [
+    {
+      "slug": "*GEN:pure-chiral",
+      "atlas_lines": [
+        895
+      ],
+      "source_loci": "700–702",
+      "kind": "KEEP_PROVISIONAL",
+      "scope": "Pure chiral projection cancels quadratics only; nonzero longitudinal background mixed terms excluded. Artifact is evidence, not owner claim identity."
+    },
+    {
+      "slug": "*GEN:antisym-channel",
+      "atlas_lines": [
+        896
+      ],
+      "source_loci": "669",
+      "kind": "KEEP_PROVISIONAL",
+      "scope": "Odd powers in the local antisymmetric parameter; no generic full-triad cancellation."
+    },
+    {
+      "slug": "*GEN:master-parity",
+      "atlas_lines": [
+        897
+      ],
+      "source_loci": "687",
+      "kind": "KEEP_PROVISIONAL",
+      "scope": "Even scalar and A³=−I; retain separately from vector-valued G2 theorem."
+    },
+    {
+      "slug": "*GEN:raw≠NF",
+      "atlas_lines": [
+        898
+      ],
+      "source_loci": "671–673",
+      "kind": "KEEP_NONIDENTIFICATION",
+      "scope": "Raw antisymmetric and normalized one-step cubic differ; neither is an untyped six-step coefficient."
+    },
+    {
+      "slug": "*GEN:healing-typed",
+      "atlas_lines": [
+        899
+      ],
+      "source_loci": "675–685",
+      "kind": "SHARED_IMPORT_CONSEQUENCE",
+      "scope": "Raw, odd projection and NF chart distinct; same cubic, nonzero raw quartic; preserve DYAD imports and remainder typing."
+    },
+    {
+      "slug": "*GEN:residual-cubic-jet",
+      "atlas_lines": [
+        900
+      ],
+      "source_loci": "704–725",
+      "kind": "SHARED_IMPORT_CONSEQUENCE",
+      "scope": "Cubic parts only in declared B/frame; physical residual not selected. No equality of full residuals."
+    },
+    {
+      "slug": "*GEN:birth-leading",
+      "atlas_lines": [
+        905
+      ],
+      "source_loci": "727–735; 199–207",
+      "kind": "KEEP_CONDITIONAL_PROVISIONAL",
+      "scope": "Leading cubic direction; complete child remainder requires stated functional and p-order; fixed nonzero kappa for phase. A-GEN-11."
+    },
+    {
+      "slug": "*GEN:policy-graphs",
+      "atlas_lines": [
+        907
+      ],
+      "source_loci": "733–735",
+      "kind": "KEEP_SCOPE",
+      "scope": "Shear/recoil homogeneous graphs; exact 16/3 ratio, not full-family amplitude or policy choice."
+    },
+    {
+      "slug": "*GEN:κ-not-selected",
+      "atlas_lines": [
+        908
+      ],
+      "source_loci": "737–743,957–963",
+      "kind": "KEEP_NEGATIVE_AND_OPEN",
+      "scope": "Constant capacity matching fails in quartic surface; physical kappa still OPEN, not general no-birth result."
+    },
+    {
+      "slug": "*GEN:λ∥",
+      "atlas_lines": [
+        909
+      ],
+      "source_loci": "743",
+      "kind": "KEEP_OPEN",
+      "scope": "Retention/subtraction/redistribution of longitudinal residual needs birth law."
+    },
+    {
+      "slug": "*GEN:K3-source-cubic",
+      "atlas_lines": [
+        927
+      ],
+      "source_loci": "749–775",
+      "kind": "SHARED_HOME_CANDIDATE",
+      "scope": "GEN rederivation of named projected model; ER2B C10 provenance not blanket adoption; network cubic coefficients distinct from dyad mu6. Keep clock and C^k hypotheses."
+    },
+    {
+      "slug": "*GEN:meanfeedback-cubic",
+      "atlas_lines": [
+        932
+      ],
+      "source_loci": "820–834",
+      "kind": "SHARED_HOME_CANDIDATE",
+      "scope": "Local C³ center manifold gamma outside {0,2}; FMS relation and all-order/formal statements need own scope. Re(p), Im(q) formulas do not supply physical selection."
+    },
+    {
+      "slug": "*GEN:H_spec-sufficient",
+      "atlas_lines": [
+        934
+      ],
+      "source_loci": "847",
+      "kind": "KEEP_CONDITIONAL_SUBHOME",
+      "scope": "Unit-circle target spectrum sufficient in allowed gamma range; gamma=1 invertibility characterization."
+    },
+    {
+      "slug": "*GEN:H_spec-necessary",
+      "atlas_lines": [
+        934
+      ],
+      "source_loci": "849",
+      "kind": "REWORD_SUBHOME",
+      "scope": "Counterexample at gamma=1 shows hypothesis cannot be dropped from blanket theorem, not logical necessity for each possible obstruction. Keep zero target counterexample."
+    },
+    {
+      "slug": "*GEN:meanfeedback-primitive",
+      "atlas_lines": [
+        934
+      ],
+      "source_loci": "851–857",
+      "kind": "KEEP_UNNUMBERED_ALG",
+      "scope": "Primitive H_prim condition and C³ only; H_prim does not imply H_spec, no family C¹ claim. A-GEN-09/10."
+    },
+    {
+      "slug": "*GEN:transported-primitive",
+      "atlas_lines": [
+        936
+      ],
+      "source_loci": "887–891",
+      "kind": "KEEP_UNNUMBERED_ALG",
+      "scope": "Explicit no RID; H-JET/H-mu/H_prim, gamma restriction, C³; not six-step corollary or exported theorem."
+    },
+    {
+      "slug": "*GEN:transported-instances",
+      "atlas_lines": [
+        937
+      ],
+      "source_loci": "893–905",
+      "kind": "SPLIT_IMPORT_AND_SCOPE",
+      "scope": "C1 polynomial existence, C2 conditional chart plus actual DYAD v6.4.22 smooth existence at L901, C3 jet class; no analytic or physical network conclusion."
+    },
+    {
+      "slug": "*GEN:rank-obstruction",
+      "atlas_lines": [
+        1037,
+        1131
+      ],
+      "source_loci": "913",
+      "kind": "SHARED_HOME_CANDIDATE",
+      "scope": "One primitive orthogonal d mode, determinant zero; distinct from cycle averaging or positive-definite UV metric."
+    },
+    {
+      "slug": "*GEN:cycle-average-metric",
+      "atlas_lines": [
+        1037,
+        1132
+      ],
+      "source_loci": "915",
+      "kind": "SHARED_HYP_CANDIDATE",
+      "scope": "HYP only, separate quaternionic branch; no 3D metric theorem."
+    },
+    {
+      "slug": "*GEN:chrono-protection",
+      "atlas_lines": [
+        1038
+      ],
+      "source_loci": "917–923",
+      "kind": "KEEP_SCOPE_EVIDENCE_SEPARATE",
+      "scope": "G2=0 THM and amplitude quartic onset; owner independent NUMGEN route ALG applies to every quadratic F2; no recovery of custody-A historical proof. G3 survival not magnitude."
+    },
+    {
+      "slug": "*GEN:P4",
+      "atlas_lines": [
+        1039
+      ],
+      "source_loci": "929–955",
+      "kind": "KEEP_PROVISIONAL",
+      "scope": "Full coefficient polynomial separate from registered GEN-ALG-P4-DRIFT-IDENTITY L949; identity does not recover original coefficient proof. Preserve exact channels and pure-d checksum; L1195 is reference only."
+    },
+    {
+      "slug": "*GEN:NF-vs-primitive-sign",
+      "atlas_lines": [
+        1042
+      ],
+      "source_loci": "965",
+      "kind": "KEEP_SCOPE",
+      "scope": "Opposite signs for distinct constructions; no verified passive conjugacy or physical sign transfer."
+    },
+    {
+      "slug": "*GEN:uniform-phase-sink",
+      "atlas_lines": [
+        1048,
+        1195
+      ],
+      "source_loci": "975–977,132",
+      "kind": "SHARED_HOME_CANDIDATE",
+      "scope": "Independent uniform phase wrapper sink. A-GEN-05: compatible planar angles and physical measures distinct; no all-distributions no-cascade."
+    },
+    {
+      "slug": "*GEN:moment-closure",
+      "atlas_lines": [
+        1049
+      ],
+      "source_loci": "979–981,137–152",
+      "kind": "KEEP_SCOPE",
+      "scope": "Six-member coarse ansatz not 13-moment basis. Fixed/conditioned amplitudes; correlated amplitudes require weighted moments, A-GEN-05/06."
+    },
+    {
+      "slug": "*GEN:plateau-bridge",
+      "atlas_lines": [
+        1051,
+        1196
+      ],
+      "source_loci": "983–987",
+      "kind": "SHARED_HOME_CANDIDATE",
+      "scope": "Leading ODE interpolation and signed phase memory only; not exact RECOG R9. Physical plateau moments remain OPEN."
+    },
+    {
+      "slug": "*GEN:phase-drift-law",
+      "atlas_lines": [
+        1053,
+        1199
+      ],
+      "source_loci": "989–1002",
+      "kind": "SHARED_HOME_CANDIDATE",
+      "scope": "Corrected J_Q and birth sign, leading formula and reduced-model numerical interpretation distinct. Old wrong-sign formula FAIL; no global threshold."
+    },
+    {
+      "slug": "*GEN:OPEN1A-candidates",
+      "atlas_lines": [
+        1055
+      ],
+      "source_loci": "154–169",
+      "kind": "SPLIT_TYPED_CASES",
+      "scope": "Four local candidates: plateau leading favorable but threshold insufficient, archival h3=0 only, reduced wrapper no-gain, TDR blocked; no exhaustive route closure."
+    },
+    {
+      "slug": "*GEN:UV-blocks-typed",
+      "atlas_lines": [
+        1130
+      ],
+      "source_loci": "1008–1014,385–413",
+      "kind": "KEEP_SCOPE_REFERRAL",
+      "scope": "Map source/operator blocks vs covector/Hessian types; no physical lowering or equality of H and M. Join A-GEN-13/26."
+    },
+    {
+      "slug": "*GEN:apex-foam",
+      "atlas_lines": [
+        1135
+      ],
+      "source_loci": "1118–1122",
+      "kind": "KEEP_SCOPE",
+      "scope": "Shared apex displacement compatibility, generic 120°/force balance rejected; neutrality HEUR."
+    },
+    {
+      "slug": "*GEN:dependency",
+      "atlas_lines": [
+        1136
+      ],
+      "source_loci": "92–112,1138–1144",
+      "kind": "SHARED_LIFECYCLE_SUMMARY",
+      "scope": "Physical final coupling order distinct from permission for preparatory Regge/foam analysis, A-GEN-25; no lifecycle closure."
+    },
+    {
+      "slug": "*GEN:secular-K−",
+      "atlas_lines": [
+        1139
+      ],
+      "source_loci": "1029–1056,1093–1102",
+      "kind": "KEEP_CONDITIONAL",
+      "scope": "Euclidean canonical face gauge; K− vs K+ sign, polynomial roots at poles require compatibility and norm; local multiplier tau distinct from dyadic tau; A-GEN-14/16."
+    },
+    {
+      "slug": "*GEN:9-downgrades",
+      "atlas_lines": [
+        1142
+      ],
+      "source_loci": "1067–1073,1087–1089,1411–1416",
+      "kind": "KEEP_HISTORICAL_GUARD",
+      "scope": "Four withdrawn/downgraded assertions; scalar-M generic residue conditional; physical saddle-node HYP and general projection/susceptibility OPEN. One-B diagnostic not physical susceptibility."
+    },
+    {
+      "slug": "*GEN:alpha-threshold",
+      "atlas_lines": [
+        1150
+      ],
+      "source_loci": "330–355,1025–1026",
+      "kind": "KEEP_HYP",
+      "scope": "Reduced wrapper only; .012 and .024 conversion requires declared source/norm/large-g premises, not universal physical threshold or deficit."
+    },
+    {
+      "slug": "*GEN:single-jet",
+      "atlas_lines": [
+        1151
+      ],
+      "source_loci": "1110,1265",
+      "kind": "KEEP_CONDITIONAL",
+      "scope": "Alpha_f=c0|w| requires actual single-jet construction and norms, otherwise independent data; no generic UV identity."
+    },
+    {
+      "slug": "*GEN:HYP-B",
+      "atlas_lines": [
+        1152
+      ],
+      "source_loci": "326,96,169",
+      "kind": "KEEP_HYP_WITH_OWNER_REFERRAL",
+      "scope": "GEN reduced model sole-source wording not global route exclusion; A-GEN-04/07/08 and UVM receiving reconciliation retained. No physical source selected."
+    }
+  ],
+  "lifecycle": [
+    {
+      "source_line": 120,
+      "id": "GEN-OPEN-PHASE-DIST",
+      "status": "ACTIVE",
+      "atlas_literal_lines": [
+        1061,
+        1228
+      ],
+      "scope": "Physical phase distribution, reduced model only; L1061/1228."
+    },
+    {
+      "source_line": 137,
+      "id": "GEN-OPEN-PHASE-MOMENT",
+      "status": "ACTIVE",
+      "atlas_literal_lines": [
+        72,
+        844,
+        1050,
+        1055,
+        1174,
+        1253
+      ],
+      "scope": "13 moments, leading lever not sufficient; L1050/1055/1061."
+    },
+    {
+      "source_line": 173,
+      "id": "GEN-OPEN-WPHASE",
+      "status": "ACTIVE",
+      "atlas_literal_lines": [
+        911,
+        912,
+        1025,
+        1174
+      ],
+      "scope": "Corrected gap and remainder typing; physical interpretation OPEN. L911–912/1174."
+    },
+    {
+      "source_line": 208,
+      "id": "GEN-OPEN-WPHASE-GSPLIT",
+      "status": "DIAGNOSTIC_ALG_WITH_OPEN_PREFIX",
+      "atlas_literal_lines": [
+        912
+      ],
+      "scope": "Named gap functional substatement, not second active task. L912."
+    },
+    {
+      "source_line": 247,
+      "id": "GEN-OPEN-CHIRAL-ADMISS",
+      "status": "CLOSED_THM",
+      "atlas_literal_lines": [],
+      "scope": "No literal Atlas ID; draft result home GEN-THM-DELTA-QC and L908. Closed capacity-matching route, physical kappa open."
+    },
+    {
+      "source_line": 258,
+      "id": "GEN-OPEN-TRIAD-PHASE-IMPORT",
+      "status": "CLOSED_PROTOCOL",
+      "atlas_literal_lines": [
+        1033
+      ],
+      "scope": "Import protocol, not phase theorem; L1033, historical wedge withdrawals."
+    },
+    {
+      "source_line": 268,
+      "id": "GEN-OPEN-TETH-INTERP",
+      "status": "ACTIVE",
+      "atlas_literal_lines": [
+        1062,
+        1515
+      ],
+      "scope": "Interpretive projection tasks; L1062. Polynomial retained."
+    },
+    {
+      "source_line": 288,
+      "id": "GEN-OPEN-P-RESONANCE",
+      "status": "PARTIAL",
+      "atlas_literal_lines": [
+        1063
+      ],
+      "scope": "DYAD primary OPEN9, L1063; no ownership transfer."
+    },
+    {
+      "source_line": 306,
+      "id": "GEN-OPEN-KAPPA-PHYS",
+      "status": "ACTIVE",
+      "atlas_literal_lines": [
+        1060
+      ],
+      "scope": "Physical kappa, L1060; no wedge premise."
+    },
+    {
+      "source_line": 317,
+      "id": "GEN-OPEN-UV-LIFT",
+      "status": "ACTIVE",
+      "atlas_literal_lines": [
+        71,
+        218,
+        1108,
+        1209
+      ],
+      "scope": "UV lift, L1108/1209; source/metric/physical action OPEN."
+    },
+    {
+      "source_line": 330,
+      "id": "GEN-OPEN-UVJET-ALPHAF",
+      "status": "ACTIVE",
+      "atlas_literal_lines": [
+        1223
+      ],
+      "scope": "UV-jet amplitude and cascade threshold, L1223; model-dependent."
+    },
+    {
+      "source_line": 380,
+      "id": "GEN-OPEN-APEX-SLOT",
+      "status": "RETRACTED_ID_PRESERVED",
+      "atlas_literal_lines": [
+        1032,
+        1174,
+        1216
+      ],
+      "scope": "Former apex–physical UV slot identity; L1032/1216. Not an open task of same proposition; embedding remains OPEN separately."
+    },
+    {
+      "source_line": 385,
+      "id": "GEN-OPEN-HINDEX",
+      "status": "CLOSED_INDEX_TYPE_CONDITIONAL_LOWERING",
+      "atlas_literal_lines": [
+        883,
+        1029,
+        1145
+      ],
+      "scope": "HINDEX index trace only, L1145; physical lowering not selected."
+    },
+    {
+      "source_line": 415,
+      "id": "GEN-OPEN-GENII-ARCHIVE",
+      "status": "RESOLVED_ARCHIVAL",
+      "atlas_literal_lines": [],
+      "scope": "No literal Atlas ID; draft provenance-only exclusion with Appendix B and recovery record, not open scientific result."
+    },
+    {
+      "source_line": 430,
+      "id": "GEN-OPEN-RESOLVENT-SOFTMODE",
+      "status": "ACTIVE",
+      "atlas_literal_lines": [
+        1224
+      ],
+      "scope": "General exact resolvent; scalar-M substeps closed, L1224."
+    },
+    {
+      "source_line": 462,
+      "id": "GEN-OPEN-SOURCE-PAIRING",
+      "status": "PARTIAL",
+      "atlas_literal_lines": [
+        1143
+      ],
+      "scope": "Covector index closed, physical lowering OPEN; L1143."
+    },
+    {
+      "source_line": 489,
+      "id": "GEN-OPEN-MSPIN2-ANISO",
+      "status": "ACTIVE",
+      "atlas_literal_lines": [
+        1144
+      ],
+      "scope": "Conditional raw-array family known, physical block OPEN; L1144."
+    },
+    {
+      "source_line": 509,
+      "id": "GEN-OPEN-FOAM-NETWORK",
+      "status": "ACTIVE",
+      "atlas_literal_lines": [
+        1229
+      ],
+      "scope": "Network phase compatibility, L1229."
+    },
+    {
+      "source_line": 516,
+      "id": "GEN-OPEN-KAPPA-RTG",
+      "status": "ACTIVE",
+      "atlas_literal_lines": [
+        1205,
+        1227
+      ],
+      "scope": "Emergent coupling, L1227; prerequisite metric and cluster."
+    },
+    {
+      "source_line": 523,
+      "id": "GEN-OPEN-REGGE",
+      "status": "ACTIVE",
+      "atlas_literal_lines": [
+        218,
+        1204,
+        1227
+      ],
+      "scope": "Minimal curvature cluster, L1204/1227."
+    },
+    {
+      "source_line": 1265,
+      "id": "GEN-OPEN-UVJET-SCOPE",
+      "status": "CONDITIONAL_RESULT_SCOPE_KEY",
+      "atlas_literal_lines": [
+        471,
+        579,
+        1149
+      ],
+      "scope": "Artifact-registry locator, not extra theorem or unconditional UV reduction; L1149."
+    },
+    {
+      "source_line": 1267,
+      "id": "GEN-OPEN-PHASE-MOMENT-C2",
+      "status": "SUPPORTING_NUM_AND_OPEN",
+      "atlas_literal_lines": [
+        844,
+        1055
+      ],
+      "scope": "Candidate #2 full-map/observable retest; L1055; historical chart restriction."
+    }
+  ],
+  "local": [
+    {
+      "source_line": 221,
+      "label": "RESULT-P0-DYADIC",
+      "role": "PRIOR_CONDITIONAL_IMPORT_ID",
+      "id": "GEN-IMPORT-P0-DYADIC",
+      "scope": "Conditional CAND at DYAD v6.4.13; not new independent theorem."
+    },
+    {
+      "source_line": 281,
+      "label": "OPEN 5 / 2B",
+      "role": "REPEATED_LOCATOR",
+      "id": "GEN-OPEN-WPHASE",
+      "scope": "Same RID as L173, no second record."
+    },
+    {
+      "source_line": 105,
+      "label": "OPEN-GEN-II-9A",
+      "role": "LOCAL_CLOSED_SUBSTEP",
+      "id": null,
+      "scope": "Scalar-M substeps only; link registered scalar-M eigendecomposition/resolvent where exact, not general 9/physical source."
+    },
+    {
+      "source_line": 476,
+      "label": "9B-tau",
+      "role": "LOCAL_CORRECTION",
+      "id": null,
+      "scope": "K− printed numerator, physical sign/energy open; A-GEN-14/16."
+    },
+    {
+      "source_line": 887,
+      "label": "transported primitive clock",
+      "role": "EXPLICIT_NO_RID",
+      "id": null,
+      "scope": "ALG C³ companion, independent of six-step scope."
+    }
+  ],
+  "appendix": [
+    {
+      "source_line": 1372,
+      "id": "GEN-ALG-BIRTH-SYMMETRY-SEED",
+      "marker": "RETRACTED",
+      "prior_kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "atlas_route": "L1045,1198; owner L995",
+      "kind": "CLAUSE_GRADE_CORRECTION",
+      "scope": "Live GEN-ALG-BIRTH-SYMMETRY-SEED retained ALG; values unchanged; old THM grade alone retracted."
+    },
+    {
+      "source_line": 1376,
+      "id": "GEN-THM-SOURCED-JUNCTION",
+      "marker": "RETRACTED",
+      "prior_kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "atlas_route": "L1134; owner L1065",
+      "kind": "CLAUSE_RETRACTION",
+      "scope": "Live GEN-THM-SOURCED-JUNCTION remains scoped; only physical-minimizer assertion withdrawn; two antipodal stationary solutions with Delta3>0."
+    },
+    {
+      "source_line": 1382,
+      "id": "GEN-FAIL-HYP-A",
+      "marker": "FAIL",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_route": "L1201",
+      "kind": "SCOPED_FAIL_OWNER_REFERRAL",
+      "scope": "HYP-A: A-GEN-04 questions radial-zero to vector-zero inference; require vector/phase equilibrium or no-injection proof. Do not decide cascade."
+    },
+    {
+      "source_line": 1384,
+      "id": "GEN-FAIL-HYP-C",
+      "marker": "FAIL",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_route": "L1201",
+      "kind": "SCOPED_FAIL",
+      "scope": "HYP-C uniform spread, reduced model; no arbitrary distribution conclusion."
+    },
+    {
+      "source_line": 1386,
+      "id": "GEN-FAIL-INCOHERENT-SEEDING",
+      "marker": "FAIL",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_route": "L1201",
+      "kind": "SCOPED_FAIL_OWNER_REFERRAL",
+      "scope": "Incoherent endpoint scaling; A-GEN-08 does not allow full coherence inferred from zero holonomy."
+    },
+    {
+      "source_line": 1388,
+      "id": "GEN-FAIL-OLD-JQ",
+      "marker": "FAIL",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_route": "L1052,1197",
+      "kind": "OPERATIVE_FAIL",
+      "scope": "Old J_Q does not satisfy B pairing; corrected J_Q convention remains."
+    },
+    {
+      "source_line": 1390,
+      "id": "GEN-FAIL-SMOOTH-CHI-PARAM",
+      "marker": "FAIL",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_route": "L1201",
+      "kind": "SCOPED_FAIL_OWNER_REFERRAL",
+      "scope": "Old smooth chi parametrization rejected; A-GEN-08 requires dynamics before excluding intermediate coherence."
+    },
+    {
+      "source_line": 1392,
+      "id": "GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT",
+      "marker": "FAIL",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_route": "L1045,1053,1199",
+      "kind": "OPERATIVE_FAIL",
+      "scope": "Wrong birth sign and old phase-drift law; corrected seed values/leading law live."
+    },
+    {
+      "source_line": 1394,
+      "id": "GEN-FAIL-SINGLE-NEIGHBOR-CASCADE",
+      "marker": "FAIL",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_route": "L1201",
+      "kind": "SCOPED_FAIL",
+      "scope": "Barrier-free injector is not physical neighbor; identical-cell scalar wrapper, A-GEN-07."
+    },
+    {
+      "source_line": 1400,
+      "id": null,
+      "marker": "FAIL",
+      "prior_kind": null,
+      "atlas_route": "L895",
+      "kind": "OPERATIVE_FAIL",
+      "scope": "Full triad quadratic cancellation not proved; mixed terms survive."
+    },
+    {
+      "source_line": 1401,
+      "id": null,
+      "marker": "FAIL",
+      "prior_kind": null,
+      "atlas_route": "L1039",
+      "kind": "OPERATIVE_FAIL",
+      "scope": "Old scalar quartic drift law has wrong pure-d coefficient; projection layer needed."
+    },
+    {
+      "source_line": 1402,
+      "id": null,
+      "marker": "FAIL",
+      "prior_kind": null,
+      "atlas_route": "L1039",
+      "kind": "OPERATIVE_FAIL",
+      "scope": "−1/2 pure-d coefficient one-step artifact, not six-step."
+    },
+    {
+      "source_line": 1403,
+      "id": null,
+      "marker": "FAIL",
+      "prior_kind": null,
+      "atlas_route": "L1048,1195",
+      "kind": "SCOPED_FAIL",
+      "scope": "Uniform independent phase average sink, not all compatible distributions."
+    },
+    {
+      "source_line": 1404,
+      "id": null,
+      "marker": "FAIL",
+      "prior_kind": null,
+      "atlas_route": "L898",
+      "kind": "OPERATIVE_FAIL",
+      "scope": "Raw antisymmetric vs NF cubic not equal."
+    },
+    {
+      "source_line": 1405,
+      "id": null,
+      "marker": "FAIL",
+      "prior_kind": null,
+      "atlas_route": "L908,1201",
+      "kind": "OPERATIVE_FAIL",
+      "scope": "No dyad-only parameter selection."
+    },
+    {
+      "source_line": 1406,
+      "id": null,
+      "marker": "FAIL",
+      "prior_kind": null,
+      "atlas_route": "GEN-THM-QH-NOGO (D4b)",
+      "kind": "OPERATIVE_FAIL",
+      "scope": "Block-diagonal extension no-go w=0 only, not all UV models."
+    },
+    {
+      "source_line": 1407,
+      "id": null,
+      "marker": "FAIL",
+      "prior_kind": null,
+      "atlas_route": "L1151,1201",
+      "kind": "OPERATIVE_FAIL",
+      "scope": "Single-jet premise required."
+    },
+    {
+      "source_line": 1408,
+      "id": null,
+      "marker": "FAIL",
+      "prior_kind": null,
+      "atlas_route": "L1135,1201",
+      "kind": "OPERATIVE_FAIL",
+      "scope": "Foam neutrality is HEUR, not theorem."
+    },
+    {
+      "source_line": 1409,
+      "id": null,
+      "marker": "FAIL",
+      "prior_kind": null,
+      "atlas_route": "L1201,1227",
+      "kind": "OPERATIVE_FAIL",
+      "scope": "Coupling not free parameter in declared program."
+    },
+    {
+      "source_line": 1410,
+      "id": null,
+      "marker": "FAIL",
+      "prior_kind": null,
+      "atlas_route": "L1135,1201",
+      "kind": "OPERATIVE_FAIL",
+      "scope": "Generic 120°/force-balance not established."
+    },
+    {
+      "source_line": 1411,
+      "id": null,
+      "marker": "RETRACTED",
+      "prior_kind": null,
+      "atlas_route": "L1142",
+      "kind": "GRADE_DOWNGRADE",
+      "scope": "Soft-mode mechanism ALG structure, not exact theorem."
+    },
+    {
+      "source_line": 1412,
+      "id": null,
+      "marker": "RETRACTED",
+      "prior_kind": null,
+      "atlas_route": "L1142",
+      "kind": "GRADE_DOWNGRADE",
+      "scope": "Saddle-node HYP; target THM, not disproved in general."
+    },
+    {
+      "source_line": 1413,
+      "id": null,
+      "marker": "RETRACTED",
+      "prior_kind": null,
+      "atlas_route": "L1142",
+      "kind": "GRADE_DOWNGRADE",
+      "scope": "General projection nontriviality OPEN; scalar-M conditional result retained."
+    },
+    {
+      "source_line": 1414,
+      "id": null,
+      "marker": "RETRACTED",
+      "prior_kind": null,
+      "atlas_route": "L1142",
+      "kind": "GRADE_DOWNGRADE",
+      "scope": "General exact scalar susceptibility OPEN; conditional scalar-M distinct."
+    },
+    {
+      "source_line": 1416,
+      "id": null,
+      "marker": "RETRACTED",
+      "prior_kind": null,
+      "atlas_route": "L1142; owner L1083–1089",
+      "kind": "WITHDRAWN_PHYSICAL_INTERPRETATION",
+      "scope": "One-B oblique diagnostic is not variational susceptibility; Euclidean/two-B PSD conditional; no universal saddle-node sign claim. A-GEN-15."
+    }
+  ],
+  "reference_only": [
+    {
+      "atlas_line": 1195,
+      "token": "*GEN:P4",
+      "target": 1039
+    }
+  ],
+  "limits": [
+    "Only line-start GEN provisional heads and explicit inline definitions on those lines; other unnumbered source statements not exhaustive.",
+    "Five repeat groups here overlap prior seven GEN duplicate-home groups; not a new independent seven-group census or closure.",
+    "All draft routes require semantic review; original 354 findings and 725 identities unchanged. No canonical change, proof replay, source repin, independent review or adoption."
+  ]
+}

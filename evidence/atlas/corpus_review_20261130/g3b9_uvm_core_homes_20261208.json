@@ -1,0 +1,1249 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.8a",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN04",
+  "claim": "00133",
+  "parent": "899d23d16c053ff63f55b63918a37cd32418d666",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "UVM": {
+      "tag": "uvm-v0.7.2",
+      "path": "dsn/RTG_OPEN_M_DSN.md",
+      "commit": "085e567be4c522f4b7e62044e2755e3af9d7a9b0",
+      "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+      "bytes": 103683,
+      "lines_LF": 609,
+      "manifest_sha256": "2bd854dfd0168906159f8add900ad70c86782bc8d06b420614308959f807880f",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+    "git_blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+  },
+  "D4B": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+    "git_blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed"
+  },
+  "B6": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_CLAIM_HOME_20261204.md",
+    "git_blob": "71dd7073e60ed34a5bc7f43de703d3789cacdfa8"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_uvm_local_routing_20261207.json",
+    "git_blob": "94b4c1efff0ff5cda63a30fef989e331646b0a39"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_triad_artifact_homes_20261208.json",
+    "git_blob": "6ce7b39f266b6964a83cad49672ebd9fca2228a3"
+  },
+  "scope": {
+    "selected_prior_identities": 14,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 201,
+    "cumulative_B9_dispositions": 215,
+    "remaining_prior_identity_rows": 510,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 14,
+    "existing_head_candidates": 7,
+    "rekey_contexts": 7,
+    "proposed_exclusions": 0,
+    "UVM_remaining_claim_rows": 12,
+    "UVM_remaining_lifecycle_rows": 16,
+    "UVM_remaining_artifact_rows": 3,
+    "UVM_remaining_governance_rows": 12
+  },
+  "records": [
+    {
+      "owner": "UVM",
+      "id": "UVM-HYP-IDENT",
+      "home": 1167,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "HYP",
+      "action": "RETAIN_HEAD_SCOPE_REPAIR",
+      "scope": "Nondegenerate positive-m lock branch m>0,r>0,w≠0; μr²=m|w|>0 is a hypothesis, not a result of R2.",
+      "repair": "Retain all three branch conditions and falsifier g_soft=2|m||Re w| in a full UV dynamics satisfying the named branch. General signed array magnitude |m||w| is not the same signed lock; no degenerate or negative-m physical branch selection. R8 remains conditional.",
+      "findings": [
+        "A-UVM-14"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 157,
+        "decl_text": "**HYP-IDENT — Minimal-jet stiffness identification.** [RID: UVM-HYP-IDENT] *(new in v0.2)*",
+        "statement_ranges": [
+          [
+            157,
+            158
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1167,
+        "id": "UVM-HYP-IDENT",
+        "old_text": "UVM-HYP-IDENT HYP | μr²=m|w| (load-bearing for THM-LOCK); falsifier: full UV dynamics in the minimal locked jet must give g_soft=2m|μ₁|, μ₁=Re w | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "prior_alias": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1167,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1165,
+          "text": "UVM-R6 ALG·c | 9C lock cos2θ=−m Im(w)/(μr²) (a conditional selection relation) | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1166,
+          "text": "UVM-THM-LOCK (R8) ALG·c | sc: minimal jet + HYP-IDENT + raw-array 9C + K₋ sign branch | under HYP-IDENT the lock becomes cos2θ=−Im w/|w|, satisfied identically by the weak-stiffness minimum φ*=arg(w)/2+π/4; D=−m Re w, K=gI−2m Re(w)P, g_soft=2m|Re w| | ¬ physical 9C selection, unique lowering, physical K₋ branch | cert thm_m_lock_certificate.py | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ALG-SOURCE-TOWER",
+      "home": 1155,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "REKEY_EXISTING_LOCAL_HEAD",
+      "scope": "Declared Z6-equivariant quaternionic vector-coordinate polynomial category, j weight −1; zeroth-order perpendicular couplings a−b≡−1 mod6, classified through degree5: 1,3,5; unique minimal monomial jΛ z̄ with free complex coefficient.",
+      "repair": "Rekey local R1, preserve degree-three q jΛ q̄ q realization and scope through degree5 only, no infinite tower classification or unique coefficient. Not physical covector action/lowering. PI-attested R1–R6 source-reported, original June certificate/output absent.",
+      "findings": [
+        "A-UVM-01",
+        "A-UVM-04",
+        "A-UVM-13",
+        "A-UVM-16"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 274,
+        "decl_text": "`[ALG]` **R1 — Source-tower classification.** [RID: UVM-ALG-SOURCE-TOWER] Z₆ equivariance + quaternionic conjugation ($j$-component weight $-1$) admits $\\Pi_\\parallel\\to\\Pi_\\perp$ zeroth-order couplings only at weights $a-b\\equiv-1\\ (\\mathrm{mod}\\ 6)$: the classified tower through degree 5 has degrees 1, 3, 5. **Unique minimal coupling: $j\\Lambda\\bar z$** (conjugation-type). Degree-3 member $z\\bar z^2$ realized by $q\\,j\\Lambda\\,\\bar q\\,q$ (consistency PASS). Scope: the declared polynomial vector-coordinate representation, not the physical covector bundle action/lowering (OPEN-M-6); the unique monomial has a free complex coefficient. Audit: PI-attested R1–R6; original certificate absent.",
+        "statement_ranges": [
+          [
+            274,
+            274
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1155,
+        "id": "UVM-ALG-SOURCE-TOWER",
+        "old_text": "UVM-R1 ALG | ℤ₆ equivariance + quaternionic conjugation (j-weight −1): Π∥→Π⊥ zeroth-order couplings occur only at weights a−b≡−1 mod 6 (degrees 1,3,5); unique minimal coupling jΛz̄ (conjugation type); degree-3 z z̄² realized by q jΛ q̄ q | cert UVM-ART-EQUIV-CLASS | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "REKEY_LOCAL_HEAD",
+        "prior_alias": "UVM-R1",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1158,
+          "text": "UVM-THM-WORDSECTOR (R10) ALG | sc: constant-coefficient polynomial word category | degree-3 single sandwiches aWb, Z₆-projected: μ-sector={q³,q̄³}; σ₃-sector = six mixed degree-3 words; no word carries both; sectors are separated by word homogeneity; sector bilinear forms have rank 2 of 16; joint (H,w) needs ≥2 sectors/insertions (two-insertion control PASS) | <UVM-CONV-QPAIR, UVM-LEM-RJ, UVM-COR-R3 | cert single_sandwich_dichotomy_certificate.py | >SG-M-9 | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ALG-SPIN2-JET",
+      "home": 1156,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "REKEY_EXISTING_LOCAL_HEAD",
+      "scope": "Minimal antilinear first-order μ z̄²ȳ gives symmetric traceless block with exact 2θ law in stated representation; magnitude |mw| distinct from signed m=2Q_s B_*; μr² magnitude only under declared convention.",
+      "repair": "Rekey R2, do not identify equivariant vector jet with physical covector restoring block. Preserve Genesis v2.10 undefined B_* and unknown sign, Q_s~r² convention; HYP-IDENT supplies separate positive-m magnitude link. PI-attested source report, original June evidence absent.",
+      "findings": [
+        "A-UVM-01",
+        "A-UVM-04",
+        "A-UVM-12",
+        "A-UVM-14",
+        "A-UVM-16"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 276,
+        "decl_text": "`[ALG]` **R2 — Spin-2 emergence.** [RID: UVM-ALG-SPIN2-JET] Minimal antilinear first-order coupling $\\mu\\bar z^2\\bar y$ (weight $-2$ tower) yields a symmetric traceless block with exact $2\\theta$ angular law — reproducing the documented face-lift structure $a(\\phi)$ from equivariance alone; $|mw|\\leftrightarrow\\mu r^2$, consistent with $m=2Q_sB_*$, $Q_s\\sim r^2$. Here $|mw|$ is sign-invariant, while $m=2Q_sB_*$ is signed; Genesis v2.10 §6.8 leaves $B_*$ undefined and its sign unknown. $\\mu r^2$ is a magnitude only under its declared convention. No physical sign or lowering is selected. Audit: PI-attested R1–R6; original certificate absent.",
+        "statement_ranges": [
+          [
+            276,
+            276
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1156,
+        "id": "UVM-ALG-SPIN2-JET",
+        "old_text": "UVM-R2 ALG | the minimal antilinear first-order coupling μz̄²ȳ (weight −2) gives a symmetric traceless block with an exact 2θ law (= face-lift a(φ)); |mw|↔μr², m=2Q_sB_*, Q_s~r² | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "REKEY_LOCAL_HEAD",
+        "prior_alias": "UVM-R2",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1167,
+          "text": "UVM-HYP-IDENT HYP | μr²=m|w| (load-bearing for THM-LOCK); falsifier: full UV dynamics in the minimal locked jet must give g_soft=2m|μ₁|, μ₁=Re w | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-COR-R3",
+      "home": 1157,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "COR; ALG/NUM split",
+      "action": "RETAIN_HEAD_SCOPE_REPAIR",
+      "scope": "Constant-coefficient polynomial word category. All two-sided quaternion coefficients: no antilinear perpendicular content through degree2 ALG. j-only dressings through degree5 absent NUM. Degree3 cube anisotropy ALG per R10.",
+      "repair": "Keep v0.2 broad no-go withdrawn, right coefficient conjugation counterexample yk=kȳ; j-only finite test not full-basis theorem. Do not equate example with still UNVERIFIED UVM-LEM-RJ full statement. Separate R10 delivered certificate from PI-attested June report; original June output absent.",
+      "findings": [
+        "A-UVM-04",
+        "A-UVM-13",
+        "A-UVM-20"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 278,
+        "decl_text": "`[COR]` `[scope: constant-coefficient polynomial word category]` **R3 — Polynomial-jet scope.** [RID: UVM-COR-R3] Polynomial quaternionic jets are not excluded as $w$-sources. A left-normalized/$j$-only argument does not cover general two-sided coefficients: right-side $j/k$ coefficient components can conjugate the $y$-letter, e.g. $yk=k\\bar y$, so general two-sided coefficients are not covered by the left-normalized/$j$-only proof class.",
+        "statement_ranges": [
+          [
+            278,
+            285
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1157,
+        "id": "UVM-COR-R3",
+        "old_text": "UVM-COR-R3 COR | (1) ALG: no antilinear perpendicular content at degrees ≤2 for any constant two-sided quaternionic coefficients; (2) NUM: absent through degree 5 for j-only dressings; (3) ALG: antilinear anisotropy appears at degree 3 exactly in the cube sector {q³,q̄³} | the v0.2 broad no-go is withdrawn (hole: yk=kȳ) | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "prior_alias": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1157,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1158,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1158,
+          "domain": "D4b.L2",
+          "text": "UVM-THM-WORDSECTOR (R10) ALG | sc: constant-coefficient polynomial word category | degree-3 single sandwiches aWb, Z₆-projected: μ-sector={q³,q̄³}; σ₃-sector = six mixed degree-3 words; no word carries both; sectors are separated by word homogeneity; sector bilinear forms have rank 2 of 16; joint (H,w) needs ≥2 sectors/insertions (two-insertion control PASS) | <UVM-CONV-QPAIR, UVM-LEM-RJ, UVM-COR-R3 | cert single_sandwich_dichotomy_certificate.py | >SG-M-9 | @UVM",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1158,
+          "text": "UVM-THM-WORDSECTOR (R10) ALG | sc: constant-coefficient polynomial word category | degree-3 single sandwiches aWb, Z₆-projected: μ-sector={q³,q̄³}; σ₃-sector = six mixed degree-3 words; no word carries both; sectors are separated by word homogeneity; sector bilinear forms have rank 2 of 16; joint (H,w) needs ≥2 sectors/insertions (two-insertion control PASS) | <UVM-CONV-QPAIR, UVM-LEM-RJ, UVM-COR-R3 | cert single_sandwich_dichotomy_certificate.py | >SG-M-9 | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-THM-WORDSECTOR",
+      "home": 1158,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_HEAD_SCOPE_REPAIR",
+      "scope": "Degree3 single sandwiches aWb with arbitrary constant two-sided quaternionic coefficients, specified Z6 projection. μ-sector homogeneous q³,q̄³; σ₃-sector six mixed words; no word carries both functionals; sector bilinear forms rank2 of16.",
+      "repair": "Keep exact word-category restriction, distinct word sectors/coupling insertions required for joint content in this category only, not two fundamental physical mechanisms or exclusion of deeper common origin. Source reports delivered all-PASS certificate/two-insertion control, no fresh replay. UVM-CONV-QPAIR and UVM-LEM-RJ remain unresolved full statement/dependency pointers per B6, not fabricated premises or new claims.",
+      "findings": [
+        "A-UVM-01",
+        "A-UVM-04",
+        "A-UVM-13",
+        "A-UVM-20"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 287,
+        "decl_text": "`[ALG]` `[scope: constant-coefficient polynomial word category; certificate: single_sandwich_dichotomy_certificate.py, all PASS]` **R10 — Word-sector dichotomy.** [RID: UVM-THM-WORDSECTOR] For degree-3 single sandwiches $a\\,W\\,b$ with arbitrary constant quaternionic two-sided coefficients, after Z₆-equivariant projection:",
+        "statement_ranges": [
+          [
+            287,
+            289
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1158,
+        "id": "UVM-THM-WORDSECTOR",
+        "old_text": "UVM-THM-WORDSECTOR (R10) ALG | sc: constant-coefficient polynomial word category | degree-3 single sandwiches aWb, Z₆-projected: μ-sector={q³,q̄³}; σ₃-sector = six mixed degree-3 words; no word carries both; sectors are separated by word homogeneity; sector bilinear forms have rank 2 of 16; joint (H,w) needs ≥2 sectors/insertions (two-insertion control PASS) | <UVM-CONV-QPAIR, UVM-LEM-RJ, UVM-COR-R3 | cert single_sandwich_dichotomy_certificate.py | >SG-M-9 | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "prior_alias": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1158,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1159,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1159,
+          "domain": "D4b.L2",
+          "text": "UVM-OPEN-SINGLEJET (OPEN-M-4) CLOSED (C) | sc: category-scoped | one constant-coefficient polynomial term cannot supply both H and w ⇒ single-jet as one term is refuted; a deeper single origin goes to OPEN-M-2; HYP-IDENT is neither derived nor falsified | <UVM-THM-WORDSECTOR | @UVM",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1157,
+          "text": "UVM-COR-R3 COR | (1) ALG: no antilinear perpendicular content at degrees ≤2 for any constant two-sided quaternionic coefficients; (2) NUM: absent through degree 5 for j-only dressings; (3) ALG: antilinear anisotropy appears at degree 3 exactly in the cube sector {q³,q̄³} | the v0.2 broad no-go is withdrawn (hole: yk=kȳ) | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1161,
+          "text": "UVM-LEM-M-CENTRAL ALG | central real weights (h=z_h², ℓ=z_log) preserve sector membership exactly; they cannot create or tie sectors ⇒ Hodge/log seed tests are sector-clean and non-discriminating | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1162,
+          "text": "UVM-CAND-BCH CAND(ALG symbolic) | sc: two-face frame; child transports {uqū, ūqu, uq̄ū}; sector-functional normalization | the BCH commutator B₂=q[q,C(q)] produces both sectors: σ₃∝sinθ_f, μ∝sin²(θ_f/2), μ/σ₃=½tan(θ_f/2); |ratio| is child-frame stable, its sign is the transport orientation; θ_f→0 gives nothing, π/2 gives source maximum, π gives pure anisotropy | ¬ physical μ/Λ, HYP-IDENT, h–ℓ bridge, cascade (SG-M-11) | cert bch_two_face_word_probe.py | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-HYP-FRACTURE",
+      "home": 1170,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "HYP",
+      "action": "RETAIN_HEAD_SCOPE_REPAIR",
+      "scope": "Proposed heterogeneous σ-source/inter-structure fracture vs homogeneous μ-anisotropy/tetrad-internal correspondence; motivation for OPEN-M-2.",
+      "repair": "Keep conditional reduced-model Genesis HYP-B relation, symbolic BCH sector tie and physical interpretation unestablished. No localization theorem, physical source or mechanism proof; use HYP grade, do not transfer algebraic word separation to physical structure.",
+      "findings": [
+        "A-UVM-13",
+        "A-UVM-17",
+        "A-UVM-19"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 291,
+        "decl_text": "`[HYP]` **HYP-M-FRACTURE — sector/structure correspondence.** [RID: UVM-HYP-FRACTURE] The $\\sigma$-sector (sources, $H$ — fracture-seeding) consists exactly of the *heterogeneous* words mixing $q$ and $\\bar q$; the $\\mu$-sector (anisotropy, $w$ — metric-bearing) is exactly *homogeneous self-composition*. Proposed correspondence: $\\sigma$-sector $\\leftrightarrow$ inter-structure (between-tetrad) fracture seeding; $\\mu$-sector $\\leftrightarrow$ tetrad-internal metric-bearing structure. Coheres with the reduced-model Genesis HYP-B route in which $\\sigma_f$ is the admitted non-$\\mathcal{P}_4$ source term; this is not a global localization theorem. A motivation for OPEN-M-2, not a mechanism proof. CAND-M-BCH gives the compass a needle — both sectors are jointly generated by inter-face non-closure, source maximal at partial alignment, pure anisotropy at orthogonality, in its symbolic sector frame.",
+        "statement_ranges": [
+          [
+            291,
+            291
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1170,
+        "id": "UVM-HYP-FRACTURE",
+        "old_text": "UVM-HYP-FRACTURE INTERP/HYP | σ-sector (heterogeneous words, H, fracture seeding) ↔ inter-tetrad fracture; μ-sector (homogeneous words, w, metric) ↔ tetrad-internal structure; compass for OPEN-M-2; coheres with *GEN:HYP-B (reduced model only) | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "prior_alias": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1170,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1158,
+          "text": "UVM-THM-WORDSECTOR (R10) ALG | sc: constant-coefficient polynomial word category | degree-3 single sandwiches aWb, Z₆-projected: μ-sector={q³,q̄³}; σ₃-sector = six mixed degree-3 words; no word carries both; sectors are separated by word homogeneity; sector bilinear forms have rank 2 of 16; joint (H,w) needs ≥2 sectors/insertions (two-insertion control PASS) | <UVM-CONV-QPAIR, UVM-LEM-RJ, UVM-COR-R3 | cert single_sandwich_dichotomy_certificate.py | >SG-M-9 | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1162,
+          "text": "UVM-CAND-BCH CAND(ALG symbolic) | sc: two-face frame; child transports {uqū, ūqu, uq̄ū}; sector-functional normalization | the BCH commutator B₂=q[q,C(q)] produces both sectors: σ₃∝sinθ_f, μ∝sin²(θ_f/2), μ/σ₃=½tan(θ_f/2); |ratio| is child-frame stable, its sign is the transport orientation; θ_f→0 gives nothing, π/2 gives source maximum, π gives pure anisotropy | ¬ physical μ/Λ, HYP-IDENT, h–ℓ bridge, cascade (SG-M-11) | cert bch_two_face_word_probe.py | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ALG-CENTRAL-WEIGHTS",
+      "home": 1161,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "REKEY_EXISTING_LOCAL_HEAD",
+      "scope": "Central real commuting scalar weights h=z_h² and ℓ=z_log preserve mixed/cube word sector membership; no cross-contamination, scaling cannot create or tie sectors.",
+      "repair": "Rekey existing central lemma, Hodge/log seed tests sector-clean by construction and non-discriminating. Distinguish BCH tie and field-level h–ℓ relation; no physical source identification or independent evidence of two mechanisms.",
+      "findings": [
+        "A-UVM-01",
+        "A-UVM-13",
+        "A-UVM-17"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 293,
+        "decl_text": "`[ALG]` **LEM-M-CENTRAL — central-weight sector preservation.** [RID: UVM-ALG-CENTRAL-WEIGHTS] Central (real, commuting) scalar weights — in particular $h=z_h^2$ and $\\ell=z_{\\log}$ — preserve word-sector membership exactly: $h\\cdot W_{\\rm mixed}\\in\\sigma_3$-sector, $\\ell\\cdot W_{\\rm cube}\\in\\mu$-sector, zero cross-contamination. Central amplitudes scale sectors; they cannot create or tie them. Consequence: the OPEN-M-2A0 Hodge/log seed tests are sector-clean by construction and non-discriminating; the discriminating content is the BCH tie and the field-level $h$–$\\ell$ relation.",
+        "statement_ranges": [
+          [
+            293,
+            293
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1161,
+        "id": "UVM-ALG-CENTRAL-WEIGHTS",
+        "old_text": "UVM-LEM-M-CENTRAL ALG | central real weights (h=z_h², ℓ=z_log) preserve sector membership exactly; they cannot create or tie sectors ⇒ Hodge/log seed tests are sector-clean and non-discriminating | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "REKEY_LOCAL_HEAD",
+        "prior_alias": "UVM-LEM-M-CENTRAL",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1158,
+          "text": "UVM-THM-WORDSECTOR (R10) ALG | sc: constant-coefficient polynomial word category | degree-3 single sandwiches aWb, Z₆-projected: μ-sector={q³,q̄³}; σ₃-sector = six mixed degree-3 words; no word carries both; sectors are separated by word homogeneity; sector bilinear forms have rank 2 of 16; joint (H,w) needs ≥2 sectors/insertions (two-insertion control PASS) | <UVM-CONV-QPAIR, UVM-LEM-RJ, UVM-COR-R3 | cert single_sandwich_dichotomy_certificate.py | >SG-M-9 | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1162,
+          "text": "UVM-CAND-BCH CAND(ALG symbolic) | sc: two-face frame; child transports {uqū, ūqu, uq̄ū}; sector-functional normalization | the BCH commutator B₂=q[q,C(q)] produces both sectors: σ₃∝sinθ_f, μ∝sin²(θ_f/2), μ/σ₃=½tan(θ_f/2); |ratio| is child-frame stable, its sign is the transport orientation; θ_f→0 gives nothing, π/2 gives source maximum, π gives pure anisotropy | ¬ physical μ/Λ, HYP-IDENT, h–ℓ bridge, cascade (SG-M-11) | cert bch_two_face_word_probe.py | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-CAND-BCH",
+      "home": 1162,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG structure; symbolic CAND; physical HYP",
+      "action": "RETAIN_HEAD_SCOPE_REPAIR",
+      "scope": "Two-face frame, three named child transports and sector-functional normalization. B₂=q[q,C(q)] and partners yield σ₃∝sinθ_f, μ∝sin²(θ_f/2), μ/σ₃=½tan(θ_f/2) where quotient defined; |ratio| stable across specified variants, sign tracks orientation.",
+      "repair": "Keep limiting cases (zero all content, π/2 source maximal, π pure anisotropy) separate from singular ratio endpoints; R10 two sector-pure expansion retained. No physical μ/Λ or HYP-IDENT, h–ℓ bridge, cascade success or OPEN M closure. Named source certificate not rerun; not a physical angle/transport selection.",
+      "findings": [
+        "A-UVM-10",
+        "A-UVM-13",
+        "A-UVM-16"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 295,
+        "decl_text": "`[ALG structure]` `[scope: symbolic candidate; physical interpretation HYP]` `[certificate: bch_two_face_word_probe.py]` **CAND-M-BCH — two-face BCH sector-tie candidate.** [RID: UVM-CAND-BCH]",
+        "statement_ranges": [
+          [
+            295,
+            299
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1162,
+        "id": "UVM-CAND-BCH",
+        "old_text": "UVM-CAND-BCH CAND(ALG symbolic) | sc: two-face frame; child transports {uqū, ūqu, uq̄ū}; sector-functional normalization | the BCH commutator B₂=q[q,C(q)] produces both sectors: σ₃∝sinθ_f, μ∝sin²(θ_f/2), μ/σ₃=½tan(θ_f/2); |ratio| is child-frame stable, its sign is the transport orientation; θ_f→0 gives nothing, π/2 gives source maximum, π gives pure anisotropy | ¬ physical μ/Λ, HYP-IDENT, h–ℓ bridge, cascade (SG-M-11) | cert bch_two_face_word_probe.py | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "prior_alias": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1162,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1158,
+          "text": "UVM-THM-WORDSECTOR (R10) ALG | sc: constant-coefficient polynomial word category | degree-3 single sandwiches aWb, Z₆-projected: μ-sector={q³,q̄³}; σ₃-sector = six mixed degree-3 words; no word carries both; sectors are separated by word homogeneity; sector bilinear forms have rank 2 of 16; joint (H,w) needs ≥2 sectors/insertions (two-insertion control PASS) | <UVM-CONV-QPAIR, UVM-LEM-RJ, UVM-COR-R3 | cert single_sandwich_dichotomy_certificate.py | >SG-M-9 | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1163,
+          "text": "UVM-ALG-2B-ASSEMBLY (R11) ALG | sc: BCH-seeded assembly; stiffness map in the R2/HYP-IDENT frame [DEF/HYP] | ‖H‖_B=(2/√3)h sinθ_f r² (χ-collapse); m|w|=ℓ sin²(θ_f/2) r²; (‖H‖_B/g)|w|=(2/√3)ρ sinθ_f sin²(θ_f/2) r⁴, ρ:=hℓ/(gm); optimum tan²(θ_f/2)=3 ⇒ θ_f=2π/3, f_max=3√3/8, prefactor ¾ ⇒ ρr⁴≥4/125 (ρ≥16/5 at Q_s=0.1); falsifier g_soft=2ℓsin²(θ_f/2)r²|cos arg w|; zero relative BCH phase ⇒ the lock is untwisted | COR v0.7.1: 4/125 inherits |α_f|≳0.012 via conditional 9C and ‖M‖_B→2g; it is not a universal gate | θ_f=2π/3 ↔ tetrahedral/OFN 120° is INTERP | ≡ DYAD-CAND-P0-DYADIC, DYAD-ALG-P6-FACEFLUX (θ_f=F_f) | cert bch_minimal_jet_assembly.py | >*UVM:deficit-chain | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ALG-2B-ASSEMBLY",
+      "home": 1163,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG conditional assembly",
+      "action": "RETAIN_HEAD_SCOPE_REPAIR",
+      "scope": "BCH-seeded assembly, real coefficient χ-collapse; ‖H‖_B=(2/√3)h sinθ_f r² in declared nonnegative norm domain; m|w|=ℓ sin²(θ_f/2)r²; nondegenerate positive-m lock branch and gm≠0. At θ_f=2π/3 angular optimum 3√3/8, prefactor3/4. Stipulated 0.024 gives ρr⁴≥4/125, at Q_s=0.1 ρ≥16/5.",
+      "repair": "Preserve hℓ/(gm), source convention, angle domain and magnitude typing outside it, g_soft expression in same branch, zero relative BCH phase consistency only. Attach all eight SG-M-7 contract rows to deficit chain L1182; approximate wrapper input stays approximate, finite-g exact norm/state/metric/clock and source normalization required, no physical operating point or measured deficit. Replace angle equivalence with DYAD-P0/faceflux by conditional comparison requiring same-state/representation bridge; 120° interpretation HEUR only. PI-audited historical assembly script delivered, not rerun.",
+      "findings": [
+        "A-UVM-10",
+        "A-UVM-11",
+        "A-UVM-12",
+        "A-UVM-14",
+        "A-UVM-16",
+        "A-UVM-17"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 301,
+        "decl_text": "`[ALG]` `[scope: BCH-seeded assembly; stiffness map in the R2/HYP-IDENT frame; nondegenerate positive-m branch for the lock]` `[certificate: bch_minimal_jet_assembly.py]` **R11 — OPEN-M-2B assembly formulas.** [RID: UVM-ALG-2B-ASSEMBLY]",
+        "statement_ranges": [
+          [
+            301,
+            304
+          ],
+          [
+            187,
+            200
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1163,
+        "id": "UVM-ALG-2B-ASSEMBLY",
+        "old_text": "UVM-ALG-2B-ASSEMBLY (R11) ALG | sc: BCH-seeded assembly; stiffness map in the R2/HYP-IDENT frame [DEF/HYP] | ‖H‖_B=(2/√3)h sinθ_f r² (χ-collapse); m|w|=ℓ sin²(θ_f/2) r²; (‖H‖_B/g)|w|=(2/√3)ρ sinθ_f sin²(θ_f/2) r⁴, ρ:=hℓ/(gm); optimum tan²(θ_f/2)=3 ⇒ θ_f=2π/3, f_max=3√3/8, prefactor ¾ ⇒ ρr⁴≥4/125 (ρ≥16/5 at Q_s=0.1); falsifier g_soft=2ℓsin²(θ_f/2)r²|cos arg w|; zero relative BCH phase ⇒ the lock is untwisted | COR v0.7.1: 4/125 inherits |α_f|≳0.012 via conditional 9C and ‖M‖_B→2g; it is not a universal gate | θ_f=2π/3 ↔ tetrahedral/OFN 120° is INTERP | ≡ DYAD-CAND-P0-DYADIC, DYAD-ALG-P6-FACEFLUX (θ_f=F_f) | cert bch_minimal_jet_assembly.py | >*UVM:deficit-chain | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "prior_alias": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1163,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1162,
+          "text": "UVM-CAND-BCH CAND(ALG symbolic) | sc: two-face frame; child transports {uqū, ūqu, uq̄ū}; sector-functional normalization | the BCH commutator B₂=q[q,C(q)] produces both sectors: σ₃∝sinθ_f, μ∝sin²(θ_f/2), μ/σ₃=½tan(θ_f/2); |ratio| is child-frame stable, its sign is the transport orientation; θ_f→0 gives nothing, π/2 gives source maximum, π gives pure anisotropy | ¬ physical μ/Λ, HYP-IDENT, h–ℓ bridge, cascade (SG-M-11) | cert bch_two_face_word_probe.py | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1166,
+          "text": "UVM-THM-LOCK (R8) ALG·c | sc: minimal jet + HYP-IDENT + raw-array 9C + K₋ sign branch | under HYP-IDENT the lock becomes cos2θ=−Im w/|w|, satisfied identically by the weak-stiffness minimum φ*=arg(w)/2+π/4; D=−m Re w, K=gI−2m Re(w)P, g_soft=2m|Re w| | ¬ physical 9C selection, unique lowering, physical K₋ branch | cert thm_m_lock_certificate.py | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1182,
+          "text": "*UVM:deficit-chain RES (atlas-unified node; owners GEN, UVM, DYAD) | 0.024 (GEN reduced-wrapper target) = 2×0.012 via ‖M‖_B→2g; ×4/3 ⇒ 0.032=4/125 (R11 prefactor ¾; DYAD-CAND-P0-DYADIC) ⇔ ρr⁴≥4/125 ⇔ ρ≥16/5 at Q_s=0.1; R15 proxy ρr⁴≈0.007–0.008; RESULT-M3B: target not certified at g=1 (|D|/g=½ on the soft branch); R16: the 2× branch is conditional on two unproved premises ⇒ **no certified numerical OPEN-M deficit factor, magnitude undetermined in either direction**; R15 is a calibration-conditional proxy diagnostic; 0.024/4/125 inherits reduced-wrapper + conditional-9C + large-g + state/window assumptions | ≡ PROG: the \"2× short\" headline is not adopted as a programme-certified deficit (D1) | ≡ DYAD X8 | SUPERSEDED readings: R15 \"~4× deficit\", R16 \"legal 2×\" | (L5 OPENM.U2)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-HEUR-SINGLEJET-NATURALNESS",
+      "home": 1169,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "HEUR",
+      "action": "REKEY_EXISTING_LOCAL_HEAD",
+      "scope": "H and w belong to conjugation sector in named algebraic setup; one antilinear tower makes single-jet hypothesis natural.",
+      "repair": "Rekey R4 to source HEUR, keep HYP stands. Weight classification does not fix higher coefficients, chart-independent physical normalization, or HYP-IDENT. PI-attested R1–R6 source report, original June evidence absent.",
+      "findings": [
+        "A-UVM-01",
+        "A-UVM-04",
+        "A-UVM-13"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 306,
+        "decl_text": "`[HEUR]` **R4 — Single-jet naturalness.** [RID: UVM-HEUR-SINGLEJET-NATURALNESS] $H$ source and $w$ anisotropy are both forced into the conjugation sector; $\\alpha_f=c_0|w|$ becomes \"one antilinear tower,\" no longer an arbitrary pairing. `[HYP]` stands. The weight classification fixes a class, not higher tower coefficients independent of chart or the physical source normalization. Audit: PI-attested R1–R6; original certificate absent.",
+        "statement_ranges": [
+          [
+            306,
+            306
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1169,
+        "id": "UVM-HEUR-SINGLEJET-NATURALNESS",
+        "old_text": "UVM-R4 INTERP | H and w are both forced into the conjugation sector ⇒ single-jet \"one antilinear tower\" (HYP stands) | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "REKEY_LOCAL_HEAD",
+        "prior_alias": "UVM-R4",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1155,
+          "text": "UVM-R1 ALG | ℤ₆ equivariance + quaternionic conjugation (j-weight −1): Π∥→Π⊥ zeroth-order couplings occur only at weights a−b≡−1 mod 6 (degrees 1,3,5); unique minimal coupling jΛz̄ (conjugation type); degree-3 z z̄² realized by q jΛ q̄ q | cert UVM-ART-EQUIV-CLASS | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1156,
+          "text": "UVM-R2 ALG | the minimal antilinear first-order coupling μz̄²ȳ (weight −2) gives a symmetric traceless block with an exact 2θ law (= face-lift a(φ)); |mw|↔μr², m=2Q_sB_*, Q_s~r² | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1167,
+          "text": "UVM-HYP-IDENT HYP | μr²=m|w| (load-bearing for THM-LOCK); falsifier: full UV dynamics in the minimal locked jet must give g_soft=2m|μ₁|, μ₁=Re w | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ALG-HINDEX",
+      "home": 1164,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG conditional physical lowering",
+      "action": "REKEY_EXISTING_LOCAL_HEAD",
+      "scope": "Declared minimal-jet same-basis arrays H=Λ conj, Λ=λe^(iχ); ‖H‖_B²=(4λ²/9)(3+2sin²χ+2|sinχ|√(sin²χ+3)), norm range [2λ/√3,2λ], λ=|Λ| not DYAD eigenvalue.",
+      "repair": "Rekey R5; preserve exact array formula and explicit input/output metrics, conditional GCL-03 physical lowering. Simultaneous covector transport is not reimposing same numerical conjugation in native orthonormal W-frame; A-UVM-12 basis/source-action referral remains. No Euclidean norm substitution, physical χ-collapse or selected source. PI-attested source report not original June certificate.",
+      "findings": [
+        "A-UVM-01",
+        "A-UVM-04",
+        "A-UVM-12",
+        "A-UVM-16"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 336,
+        "decl_text": "`[ALG]` `[scope: minimal jet; physical use conditional on declared $B$ lowering]` **R5 — HINDEX norm.** [RID: UVM-ALG-HINDEX] $H=\\Lambda\\,\\mathrm{conj}$, $\\Lambda=\\lambda e^{i\\chi}$ gives the registered $B$-native algebraic norm formula $\\|H\\|_B^2=\\tfrac{4\\lambda^2}{9}\\big(3+2\\sin^2\\chi+2|\\sin\\chi|\\sqrt{\\sin^2\\chi+3}\\big)$, range $[2\\lambda/\\sqrt3,\\ 2\\lambda]$. Genesis v2.10 OPEN-GEN-II-9B retains the covector type but makes the physical lowering $S_f=Bc_f$ conditional; therefore using this norm as the physical source normalization inherits that bridge. Here $\\lambda=|\\Lambda|$ is not Dyadic's eigenvalue. Audit: PI-attested R1–R6; original certificate absent.",
+        "statement_ranges": [
+          [
+            336,
+            336
+          ],
+          [
+            185,
+            185
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1164,
+        "id": "UVM-ALG-HINDEX",
+        "old_text": "UVM-R5 ALG | H=Λ conj, Λ=λe^{iχ}: ‖H‖_B²=(4λ²/9)(3+2sin²χ+2|sinχ|√(sin²χ+3)), range [2λ/√3, 2λ] | physical use inherits B-lowering (GCL-03) | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "REKEY_LOCAL_HEAD",
+        "prior_alias": "UVM-R5",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1163,
+          "text": "UVM-ALG-2B-ASSEMBLY (R11) ALG | sc: BCH-seeded assembly; stiffness map in the R2/HYP-IDENT frame [DEF/HYP] | ‖H‖_B=(2/√3)h sinθ_f r² (χ-collapse); m|w|=ℓ sin²(θ_f/2) r²; (‖H‖_B/g)|w|=(2/√3)ρ sinθ_f sin²(θ_f/2) r⁴, ρ:=hℓ/(gm); optimum tan²(θ_f/2)=3 ⇒ θ_f=2π/3, f_max=3√3/8, prefactor ¾ ⇒ ρr⁴≥4/125 (ρ≥16/5 at Q_s=0.1); falsifier g_soft=2ℓsin²(θ_f/2)r²|cos arg w|; zero relative BCH phase ⇒ the lock is untwisted | COR v0.7.1: 4/125 inherits |α_f|≳0.012 via conditional 9C and ‖M‖_B→2g; it is not a universal gate | θ_f=2π/3 ↔ tetrahedral/OFN 120° is INTERP | ≡ DYAD-CAND-P0-DYADIC, DYAD-ALG-P6-FACEFLUX (θ_f=F_f) | cert bch_minimal_jet_assembly.py | >*UVM:deficit-chain | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1182,
+          "text": "*UVM:deficit-chain RES (atlas-unified node; owners GEN, UVM, DYAD) | 0.024 (GEN reduced-wrapper target) = 2×0.012 via ‖M‖_B→2g; ×4/3 ⇒ 0.032=4/125 (R11 prefactor ¾; DYAD-CAND-P0-DYADIC) ⇔ ρr⁴≥4/125 ⇔ ρ≥16/5 at Q_s=0.1; R15 proxy ρr⁴≈0.007–0.008; RESULT-M3B: target not certified at g=1 (|D|/g=½ on the soft branch); R16: the 2× branch is conditional on two unproved premises ⇒ **no certified numerical OPEN-M deficit factor, magnitude undetermined in either direction**; R15 is a calibration-conditional proxy diagnostic; 0.024/4/125 inherits reduced-wrapper + conditional-9C + large-g + state/window assumptions | ≡ PROG: the \"2× short\" headline is not adopted as a programme-certified deficit (D1) | ≡ DYAD X8 | SUPERSEDED readings: R15 \"~4× deficit\", R16 \"legal 2×\" | (L5 OPENM.U2)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ALG-LOCK-EQUATION",
+      "home": 1165,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG conditional",
+      "action": "REKEY_EXISTING_LOCAL_HEAD",
+      "scope": "Minimal jet plus additional raw-array 9C B-self-adjoint premise: cos2θ=−m Im(w)/(μr²), μr²≠0, signed m.",
+      "repair": "Rekey R6; enforce cosine feasibility and declared branch/domain, equation alone assumes no positive m and does not imply physical admissibility or follow from 9B typing. R8 has separate positive-m nondegenerate HYP-IDENT, sign/energy branch and physical OPEN. PI-attested R1–R6 source report, original June evidence absent.",
+      "findings": [
+        "A-UVM-01",
+        "A-UVM-04",
+        "A-UVM-14"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 338,
+        "decl_text": "`[ALG]` `[scope: minimal jet + additional raw-array 9C premise]` **R6 — 9C lock equation / phase selection:** [RID: UVM-ALG-LOCK-EQUATION] $\\cos2\\theta=-m\\,\\Im(w)/(\\mu r^2)$ in the registered 9C algebraic branch. Genesis v2.10 states that the raw-array $B$-self-adjointness premise defining that family is additional modelling input, not a consequence of 9B typing. The equation is a conditional selection relation, not unconditional physical admissibility. The displayed equation is signed in $m$ and defined for $\\mu r^2\\ne0$; no positivity is assumed by the equation alone. Audit: PI-attested R1–R6; original certificate absent.",
+        "statement_ranges": [
+          [
+            338,
+            338
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1165,
+        "id": "UVM-ALG-LOCK-EQUATION",
+        "old_text": "UVM-R6 ALG·c | 9C lock cos2θ=−m Im(w)/(μr²) (a conditional selection relation) | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "REKEY_LOCAL_HEAD",
+        "prior_alias": "UVM-R6",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1166,
+          "text": "UVM-THM-LOCK (R8) ALG·c | sc: minimal jet + HYP-IDENT + raw-array 9C + K₋ sign branch | under HYP-IDENT the lock becomes cos2θ=−Im w/|w|, satisfied identically by the weak-stiffness minimum φ*=arg(w)/2+π/4; D=−m Re w, K=gI−2m Re(w)P, g_soft=2m|Re w| | ¬ physical 9C selection, unique lowering, physical K₋ branch | cert thm_m_lock_certificate.py | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1167,
+          "text": "UVM-HYP-IDENT HYP | μr²=m|w| (load-bearing for THM-LOCK); falsifier: full UV dynamics in the minimal locked jet must give g_soft=2m|μ₁|, μ₁=Re w | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-THM-LOCK",
+      "home": 1166,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG conditional",
+      "action": "RETAIN_HEAD_SCOPE_REPAIR",
+      "scope": "Minimal jet + nondegenerate positive m,r and w≠0 HYP-IDENT + extra 9C + K_- branch: cos2θ=−Im(w)/|w|, φ*=arg(w)/2+π/4 compatibility; D=−m Re w, K=gI−2m Re(w)P, signed eigenvalues g±2m Re w.",
+      "repair": "Retain historical THM RID but actual ALG grade. Use sign-safe g_soft=2|m||Re w| for displayed arrays, not negative-m lock-angle extension; general magnitude equality changes signed relation. No lock conclusion at degenerate points, physical lowering/9C/energy/minimum selection or constrained multiplier pole inference. Source-reported historical compatibility certificate, script delivered not rerun.",
+      "findings": [
+        "A-UVM-12",
+        "A-UVM-14",
+        "A-UVM-20"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 340,
+        "decl_text": "`[ALG]` `[scope: minimal jet + positive-m nondegenerate HYP-IDENT + additional raw-array 9C premise + K_- sign branch]` **R8 — THM-M-LOCK.** [RID: UVM-THM-LOCK] Under the stated $m>0$, $r>0$, $w\\ne0$ HYP-IDENT equality $\\mu r^2=m|w|$, the 9C lock $\\cos2\\theta=-m\\Im(w)/(\\mu r^2)$ becomes $\\cos2\\theta=-\\Im(w)/|w|$, which the documented weak-stiffness minimum $\\phi_*=\\arg(w)/2+\\pi/4$ satisfies identically. In that branch the recorded forms are $D=-m\\Re w$, $K=gI-2m\\Re(w)P$, $g_{\\rm soft}=2|m||\\Re w|$. The displayed signed arrays have eigenvalues $g\\pm2m\\Re w$, with lower eigenvalue $g-2|m\\Re w|$; the magnitude formula is valid without a positivity assumption on $m$ for these arrays. This does not extend the physical lock-angle proof to negative $m$: using $\\mu r^2=|m||w|$ would give $\\cos2\\theta=-\\operatorname{sgn}(m)\\Im(w)/|w|$, requiring its own branch check. At the degenerate points no lock-angle conclusion is asserted. Physical 9C, physical lowering, and the physical sign/energy/minimum branch remain OPEN. Evidence: historical symbolic/numerical compatibility certificate, PI-run reported; script delivered, not rerun in this release.",
+        "statement_ranges": [
+          [
+            340,
+            340
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1166,
+        "id": "UVM-THM-LOCK",
+        "old_text": "UVM-THM-LOCK (R8) ALG·c | sc: minimal jet + HYP-IDENT + raw-array 9C + K₋ sign branch | under HYP-IDENT the lock becomes cos2θ=−Im w/|w|, satisfied identically by the weak-stiffness minimum φ*=arg(w)/2+π/4; D=−m Re w, K=gI−2m Re(w)P, g_soft=2m|Re w| | ¬ physical 9C selection, unique lowering, physical K₋ branch | cert thm_m_lock_certificate.py | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "prior_alias": null,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1166,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1165,
+          "text": "UVM-R6 ALG·c | 9C lock cos2θ=−m Im(w)/(μr²) (a conditional selection relation) | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1167,
+          "text": "UVM-HYP-IDENT HYP | μr²=m|w| (load-bearing for THM-LOCK); falsifier: full UV dynamics in the minimal locked jet must give g_soft=2m|μ₁|, μ₁=Re w | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1182,
+          "text": "*UVM:deficit-chain RES (atlas-unified node; owners GEN, UVM, DYAD) | 0.024 (GEN reduced-wrapper target) = 2×0.012 via ‖M‖_B→2g; ×4/3 ⇒ 0.032=4/125 (R11 prefactor ¾; DYAD-CAND-P0-DYADIC) ⇔ ρr⁴≥4/125 ⇔ ρ≥16/5 at Q_s=0.1; R15 proxy ρr⁴≈0.007–0.008; RESULT-M3B: target not certified at g=1 (|D|/g=½ on the soft branch); R16: the 2× branch is conditional on two unproved premises ⇒ **no certified numerical OPEN-M deficit factor, magnitude undetermined in either direction**; R15 is a calibration-conditional proxy diagnostic; 0.024/4/125 inherits reduced-wrapper + conditional-9C + large-g + state/window assumptions | ≡ PROG: the \"2× short\" headline is not adopted as a programme-certified deficit (D1) | ≡ DYAD X8 | SUPERSEDED readings: R15 \"~4× deficit\", R16 \"legal 2×\" | (L5 OPENM.U2)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-HYP-PARAMETER-COUNT",
+      "home": 1168,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "HYP",
+      "action": "REKEY_EXISTING_LOCAL_HEAD",
+      "scope": "Minimal antilinear ansatz (λ,μ,g)↦(‖H‖_B,|w|,g), jet-internal w. Historical display c_χ(λ/g)(μr²/m)≳0.024, c_χ∈[2/√3,2].",
+      "repair": "Rekey R7 with HYP grade, not physical parameter-count proof; no separate R7 audit recorded. gm≠0 and positive-m HYP-IDENT branch, full eight-row SG-M-7 contract, reduced-wrapper approximate input and large-positive-g or justified finite-g norm, source/lowering/state/window/clock. No universal threshold or certified deficit.",
+      "findings": [
+        "A-UVM-01",
+        "A-UVM-10",
+        "A-UVM-11",
+        "A-UVM-12",
+        "A-UVM-14"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 346,
+        "decl_text": "`[HYP]` `[scope: minimal antilinear ansatz; reduced-wrapper large-$g$ target only]` **R7 — Parameter count.** [RID: UVM-HYP-PARAMETER-COUNT] Minimal viable jet: $(\\lambda,\\mu,g)\\mapsto(\\|H\\|_B, |w|, g)$, with $w$ jet-internal; matches the certified irreducible count. The historical cascade display $c_\\chi(\\lambda/g)(\\mu r^2/m)\\gtrsim0.024$, $c_\\chi\\in[2/\\sqrt3,2]$, inherits the UVM SG-M-7 single-jet, reduced-wrapper, conditional-9C, large-positive-$g$, state/window and source-normalization assumptions; it does not treat $0.024$ as a universal target. The display requires $gm\\ne0$ where the quotient is used; the positive-m HYP-IDENT branch must be named. Audit: no separate R7 audit recorded.",
+        "statement_ranges": [
+          [
+            346,
+            346
+          ],
+          [
+            187,
+            200
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1168,
+        "id": "UVM-HYP-PARAMETER-COUNT",
+        "old_text": "UVM-R7 INTERP/HYP | minimal viable jet (λ,μ,g)↦(‖H‖_B,|w|,g); cascade c_χ(λ/g)(μr²/m)≳0.024, c_χ∈[2/√3,2] (reduced wrapper, large g only) | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "REKEY_LOCAL_HEAD",
+        "prior_alias": "UVM-R7",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1163,
+          "text": "UVM-ALG-2B-ASSEMBLY (R11) ALG | sc: BCH-seeded assembly; stiffness map in the R2/HYP-IDENT frame [DEF/HYP] | ‖H‖_B=(2/√3)h sinθ_f r² (χ-collapse); m|w|=ℓ sin²(θ_f/2) r²; (‖H‖_B/g)|w|=(2/√3)ρ sinθ_f sin²(θ_f/2) r⁴, ρ:=hℓ/(gm); optimum tan²(θ_f/2)=3 ⇒ θ_f=2π/3, f_max=3√3/8, prefactor ¾ ⇒ ρr⁴≥4/125 (ρ≥16/5 at Q_s=0.1); falsifier g_soft=2ℓsin²(θ_f/2)r²|cos arg w|; zero relative BCH phase ⇒ the lock is untwisted | COR v0.7.1: 4/125 inherits |α_f|≳0.012 via conditional 9C and ‖M‖_B→2g; it is not a universal gate | θ_f=2π/3 ↔ tetrahedral/OFN 120° is INTERP | ≡ DYAD-CAND-P0-DYADIC, DYAD-ALG-P6-FACEFLUX (θ_f=F_f) | cert bch_minimal_jet_assembly.py | >*UVM:deficit-chain | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1164,
+          "text": "UVM-R5 ALG | H=Λ conj, Λ=λe^{iχ}: ‖H‖_B²=(4λ²/9)(3+2sin²χ+2|sinχ|√(sin²χ+3)), range [2λ/√3, 2λ] | physical use inherits B-lowering (GCL-03) | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1167,
+          "text": "UVM-HYP-IDENT HYP | μr²=m|w| (load-bearing for THM-LOCK); falsifier: full UV dynamics in the minimal locked jet must give g_soft=2m|μ₁|, μ₁=Re w | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1182,
+          "text": "*UVM:deficit-chain RES (atlas-unified node; owners GEN, UVM, DYAD) | 0.024 (GEN reduced-wrapper target) = 2×0.012 via ‖M‖_B→2g; ×4/3 ⇒ 0.032=4/125 (R11 prefactor ¾; DYAD-CAND-P0-DYADIC) ⇔ ρr⁴≥4/125 ⇔ ρ≥16/5 at Q_s=0.1; R15 proxy ρr⁴≈0.007–0.008; RESULT-M3B: target not certified at g=1 (|D|/g=½ on the soft branch); R16: the 2× branch is conditional on two unproved premises ⇒ **no certified numerical OPEN-M deficit factor, magnitude undetermined in either direction**; R15 is a calibration-conditional proxy diagnostic; 0.024/4/125 inherits reduced-wrapper + conditional-9C + large-g + state/window assumptions | ≡ PROG: the \"2× short\" headline is not adopted as a programme-certified deficit (D1) | ≡ DYAD X8 | SUPERSEDED readings: R15 \"~4× deficit\", R16 \"legal 2×\" | (L5 OPENM.U2)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_UVM_ids": [
+    {
+      "id": "UVM-OPEN-SOURCE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-W",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-2B",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-2C",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-2D",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-2E",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-2E-A",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-2F",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-APEX",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-G",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-SINGLEJET",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-SECTORSELECT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-PHASELOCK",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-H3AUDIT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-OPA-LINK",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-TOWER",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-NUM-2D-HODGE",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "UVM-NUM-2E-LINT",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "UVM-NUM-2F-TRAJ",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "UVM-NUM-2F-RHO",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "UVM-RESULT-M3A",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "UVM-RESULT-M3B",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "UVM-RESULT-AUDIT1",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "UVM-HYP-PREFRACTURE",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "UVM-ALG-H3AUDIT",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "UVM-ART-EQUIV-CLASS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "UVM-ART-CONSTRAINT-SCOPE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "UVM-ART-PHASE-CLOSE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "UVM-ENG-DOCLINT",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-INGROW",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-NUM-CARRIER",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "UVM-CONV-QPAIR",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "UVM-LEM-RJ",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-DRAFT2-VALIDATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-DRAFT3-VALIDATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-CHANGE-RECORD",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-DRAFT31-VALIDATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-ADOPTION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-RELEASE",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V071-CHANGE",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V071-VALIDATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V071-ADOPTION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V071-RELEASE",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    }
+  ],
+  "unverified_reserved": [
+    "UVM-NUM-CARRIER",
+    "UVM-CONV-QPAIR",
+    "UVM-LEM-RJ"
+  ],
+  "target_contract": {
+    "source_range": [
+      191,
+      198
+    ],
+    "rows": [
+      {
+        "line": 191,
+        "text": "| $\\lvert\\alpha_f\\rvert\\gtrsim0.012$ | Genesis v2.10 OPEN-GEN-II-7B reduced birth-race wrapper | HYP estimate; control loss varies over $Q_{s,0}\\in[10^{-3},10^{-2}]$ and up to $5\\times10^{-2}$ |"
+      },
+      {
+        "line": 192,
+        "text": "| Single-jet | $\\alpha_f=c_0\\lvert w\\rvert$, $c_0=\\|H\\|_B/\\|M\\|_B$ | HYP; not derived in the general physical category |"
+      },
+      {
+        "line": 193,
+        "text": "| Source / restoring objects | $H\\in V^*$, $M_{\\rm spin2}:V\\to V^*$; conditional $S_f=Bc_f$; common typed metric, generator and physical clock | source/lowering/normalization OPEN |"
+      },
+      {
+        "line": 194,
+        "text": "| 9C / restoring norm | added raw-array $K^\\top B=BK$, exact spectrum RESULT-M-3B; $\\|M\\|_B\\to2g$ only in large-positive-$g$ limit | physical premise OPEN; finite-$g$ use needs exact admitted norm |"
+      },
+      {
+        "line": 195,
+        "text": "| $0.024\\to4/125$ | R11's supplied target, angular optimum $3/4$ in the admitted two-face assembly | exact arithmetic, HYP physical input; no network identification |"
+      },
+      {
+        "line": 196,
+        "text": "| $Q_s=r^2=0.1$; $16/5$ | assembler evaluation at upper primitive-window edge, not a selected operating state; $Q_{s,0}$ is the wrapper's initial state | state/window matching OPEN; no equality of these states implied |"
+      },
+      {
+        "line": 197,
+        "text": "| Metric convention | RRF §3.1 records $Q_T=2Q_G$ only for identical identified planar vectors | reference-only convention comparison; UVM/GEN/TRIAD same-vector bridge absent; no factor 2 applied to 0.1 |"
+      },
+      {
+        "line": 198,
+        "text": "| $0.007$–$0.008$ | R15: $gC_mh\\ne0$, $m=C_mh$, declared $C_m=1$, scalar $g=1$, proxy $\\ell$ | diagnostic NUM; $K_{\\rm vac}\\leftrightarrow g$ and source bridge OPEN |"
+      }
+    ],
+    "proposed_anchor": 1182,
+    "application_state": "UNAPPLIED"
+  },
+  "related_shared_operations": [
+    {
+      "line": 1158,
+      "old_text": "UVM-THM-WORDSECTOR (R10) ALG | sc: constant-coefficient polynomial word category | degree-3 single sandwiches aWb, Z₆-projected: μ-sector={q³,q̄³}; σ₃-sector = six mixed degree-3 words; no word carries both; sectors are separated by word homogeneity; sector bilinear forms have rank 2 of 16; joint (H,w) needs ≥2 sectors/insertions (two-insertion control PASS) | <UVM-CONV-QPAIR, UVM-LEM-RJ, UVM-COR-R3 | cert single_sandwich_dichotomy_certificate.py | >SG-M-9 | @UVM",
+      "action": "PRESERVE_WORD_CATEGORY_AND_UNRESOLVED_DEPENDENCY_POINTERS",
+      "reason": "R10 ALG despite THM RID; exact finite polynomial category. UVM-CONV-QPAIR/UVM-LEM-RJ remain B6 UNVERIFIED statement scope, not certified inputs or new inferred claims."
+    },
+    {
+      "line": 1163,
+      "old_text": "UVM-ALG-2B-ASSEMBLY (R11) ALG | sc: BCH-seeded assembly; stiffness map in the R2/HYP-IDENT frame [DEF/HYP] | ‖H‖_B=(2/√3)h sinθ_f r² (χ-collapse); m|w|=ℓ sin²(θ_f/2) r²; (‖H‖_B/g)|w|=(2/√3)ρ sinθ_f sin²(θ_f/2) r⁴, ρ:=hℓ/(gm); optimum tan²(θ_f/2)=3 ⇒ θ_f=2π/3, f_max=3√3/8, prefactor ¾ ⇒ ρr⁴≥4/125 (ρ≥16/5 at Q_s=0.1); falsifier g_soft=2ℓsin²(θ_f/2)r²|cos arg w|; zero relative BCH phase ⇒ the lock is untwisted | COR v0.7.1: 4/125 inherits |α_f|≳0.012 via conditional 9C and ‖M‖_B→2g; it is not a universal gate | θ_f=2π/3 ↔ tetrahedral/OFN 120° is INTERP | ≡ DYAD-CAND-P0-DYADIC, DYAD-ALG-P6-FACEFLUX (θ_f=F_f) | cert bch_minimal_jet_assembly.py | >*UVM:deficit-chain | @UVM",
+      "action": "RETYPE_ASSEMBLY_AND_ANGLE_COMPARISON",
+      "reason": "Keep exact conditional optimum/threshold conversion, not physical identification with DYAD angles. Use common SG-M-7 target contract and named domain/metric/state bridge."
+    },
+    {
+      "line": 1166,
+      "old_text": "UVM-THM-LOCK (R8) ALG·c | sc: minimal jet + HYP-IDENT + raw-array 9C + K₋ sign branch | under HYP-IDENT the lock becomes cos2θ=−Im w/|w|, satisfied identically by the weak-stiffness minimum φ*=arg(w)/2+π/4; D=−m Re w, K=gI−2m Re(w)P, g_soft=2m|Re w| | ¬ physical 9C selection, unique lowering, physical K₋ branch | cert thm_m_lock_certificate.py | @UVM",
+      "action": "RESTORE_NONDEGENERATE_BRANCH_AND_SIGN_SAFE_ARRAY_MAGNITUDE",
+      "reason": "HYP-IDENT m>0,r>0,w≠0 and raw-array 9C additional premise; signed-array magnitude valid outside positive-m branch only as array algebra, no lock-angle transfer."
+    },
+    {
+      "line": 1182,
+      "old_text": "*UVM:deficit-chain RES (atlas-unified node; owners GEN, UVM, DYAD) | 0.024 (GEN reduced-wrapper target) = 2×0.012 via ‖M‖_B→2g; ×4/3 ⇒ 0.032=4/125 (R11 prefactor ¾; DYAD-CAND-P0-DYADIC) ⇔ ρr⁴≥4/125 ⇔ ρ≥16/5 at Q_s=0.1; R15 proxy ρr⁴≈0.007–0.008; RESULT-M3B: target not certified at g=1 (|D|/g=½ on the soft branch); R16: the 2× branch is conditional on two unproved premises ⇒ **no certified numerical OPEN-M deficit factor, magnitude undetermined in either direction**; R15 is a calibration-conditional proxy diagnostic; 0.024/4/125 inherits reduced-wrapper + conditional-9C + large-g + state/window assumptions | ≡ PROG: the \"2× short\" headline is not adopted as a programme-certified deficit (D1) | ≡ DYAD X8 | SUPERSEDED readings: R15 \"~4× deficit\", R16 \"legal 2×\" | (L5 OPENM.U2)",
+      "action": "ATTACH_EIGHT_EXACT_TARGET_CONTRACT_ROWS",
+      "reason": "Preserve source L191–198 contract as typed dependencies/assumptions of arithmetic, not physical threshold. R15 and M3B remainder dispositions reserved next batch; no physical deficit."
+    }
+  ],
+  "assertions": [
+    "exact frozen source/Atlas",
+    "exact G3-A/D4B/B6/B8b/B9.7c/entry",
+    "57 prior identities with 14 selected and 43 remaining",
+    "prior cumulative 201 and disjoint TRIAD batch",
+    "all exact source declarations/ranges",
+    "seven exact registered heads and seven prior local-head rekey joins",
+    "unique home anchors and related/ref loci resolve",
+    "three B6 UNVERIFIED identities reserved unadjudicated",
+    "eight exact SG-M-7 target contract rows",
+    "declared source grades and scope guards",
+    "signed branch and norm/target guards",
+    "D4B finding links and evidence boundaries",
+    "entry insertion anchors"
+  ],
+  "limitations": [
+    "Draft coverage-map precursor; not edition-specific checker input or reviewed/applied semantic coverage. 14 of 57 prior UVM identities; seven rekeys of existing local heads, seven retained registered heads; no new scientific identity.",
+    "R1–R6 PI attestation source-reported, original June certificate/output absent; delivered scripts and prior evidence are not fresh proof/execution. Three B6 UNVERIFIED keys remain reserved, not promoted.",
+    "Preserve D4B A-UVM-01–20 and B6/B8b.7, vector/covector, word category, signed branch, SG-M-7, dated consumer pins and all physical-map boundaries. No new lowering, physical selection, mechanism or numerical deficit.",
+    "No new RID, evidence replay, source repin, governance amendment, owner adoption, independent review, native checker or applied change; original 354 findings/725 identities and RER 18+2 unchanged. G3-B OPEN_PARTIAL; G8 NOT READY."
+  ]
+}

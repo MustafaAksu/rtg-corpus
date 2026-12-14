@@ -1,0 +1,952 @@
+{
+  "schema": "atlas-g3-b8b-recog-local-routing/1",
+  "status": "DRAFT_UNAPPLIED",
+  "date": "2026-12-07",
+  "preparer": "GPTATLASOWN03",
+  "claim": "00075",
+  "draft_parent": "b80ed533169fc183fd4c209858ee2665bd08bc22",
+  "freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "inputs": {
+    "source": {
+      "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+      "blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+      "tag": "recog-v0.3.27"
+    },
+    "atlas": {
+      "path": "atlas/RTG_STATE_ATLAS.md",
+      "blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+      "tag": "atlas-v0.15"
+    },
+    "method": {
+      "path": "atlas/RTG_STATE_ATLAS_METHOD.md",
+      "blob": "3de0961c09de0f4689e6fff826c1255b3401ced9"
+    },
+    "inventory": {
+      "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+      "blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+    },
+    "prior_d3": {
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D3_20261203.md",
+      "blob": "c1a2e0c844a8d4f46501174a43e5c00acf7f8ea5"
+    },
+    "pi_record": {
+      "path": "records/recog/ATLAS_ADVISORY_RECOG_v0_3_22_DISPOSITION_RECONCILIATION.md",
+      "blob": "20678c3d52929512c0f9d56afb0d3c71484ab85c"
+    }
+  },
+  "checks": {
+    "description": "Connector-side exact blob comparisons and bounded structural/locator assertions, no native checker, independent scientific review or proof replay",
+    "assertions": 14
+  },
+  "counts": {
+    "provisional_heads": 75,
+    "registry_rows": 11,
+    "active": 3,
+    "partial": 2,
+    "closed": 6,
+    "appendix_rows": 26,
+    "superseded": 21,
+    "retracted": 4,
+    "fail": 1,
+    "prior_historical_kind": 24,
+    "prior_lifecycle_kind_in_appendix": 2,
+    "prior_recog_identity_rows": 165
+  },
+  "heads": [
+    {
+      "atlas_line": 634,
+      "slug": "*RECOG:comparator-identity",
+      "source_loci": "366–369",
+      "kind": "SHARED_IMPORT_CONSEQUENCE",
+      "scope": "GEN B-metric and J_Q sign convention; preserve bar-W_a W_b vs reversed product. Not a new owner identity."
+    },
+    {
+      "atlas_line": 636,
+      "slug": "*RECOG:normalized-swap",
+      "source_loci": "372–377",
+      "kind": "KEEP_SCOPE",
+      "scope": "Pair-fixed ±1 on nonzero amplitudes; no metric maximality claim."
+    },
+    {
+      "atlas_line": 637,
+      "slug": "*RECOG:two-coordinate",
+      "source_loci": "379–381",
+      "kind": "SPLIT_ALG_HEUR",
+      "scope": "Dimensionless ratio and angle are algebraic output; ontological ordering is only HEUR/nonclaim."
+    },
+    {
+      "atlas_line": 639,
+      "slug": "*RECOG:pairwise-symmetry",
+      "source_loci": "444–448",
+      "kind": "KEEP_SCOPE",
+      "scope": "Pole-pair co-presence distinct from state-level retained comparison data; NG negative control scoped."
+    },
+    {
+      "atlas_line": 642,
+      "slug": "*RECOG:return-germ",
+      "source_loci": "385–387",
+      "kind": "KEEP_DEFINITION",
+      "scope": "Formal germ, first nonzero homogeneous jet; scale and orientation conventions; retired closed-history definition not operative."
+    },
+    {
+      "atlas_line": 643,
+      "slug": "*RECOG:p6-defect",
+      "source_loci": "387–391",
+      "kind": "IMPORT_SHARED_HOME",
+      "scope": "DYAD-THM-C21 and raw cubic result; p6 local, raw quartic nonzero."
+    },
+    {
+      "atlas_line": 644,
+      "slug": "*RECOG:remainder-by-frame",
+      "source_loci": "391–395",
+      "kind": "KEEP_SCOPE",
+      "scope": "Raw O(|W|^4), multiplier O(Q^(3/2)); post-H2 O(Q²). A-RECOG-08; no raw sixfold-first anisotropy assertion."
+    },
+    {
+      "atlas_line": 645,
+      "slug": "*RECOG:chi6",
+      "source_loci": "393–395",
+      "kind": "KEEP_SCOPE",
+      "scope": "Multiplier comparison, leading radial/phase increments only; not autonomous scalar closure."
+    },
+    {
+      "atlas_line": 646,
+      "slug": "*RECOG:no-period6",
+      "source_loci": "397",
+      "kind": "KEEP_SCOPE",
+      "scope": "Punctured sufficiently small sector, no nonzero fixed point of T^6. Existing NUMGEN textual dependency needs G4 exact resolution."
+    },
+    {
+      "atlas_line": 647,
+      "slug": "*RECOG:distinction-anchoring",
+      "source_loci": "399",
+      "kind": "KEEP_SCOPE",
+      "scope": "Zero-distinction anchored comparison, not external-origin-free torsor."
+    },
+    {
+      "atlas_line": 648,
+      "slug": "*RECOG:phase-readability",
+      "source_loci": "401",
+      "kind": "KEEP_SCOPE",
+      "scope": "Linear phase vs cubic readable defect; remainder frame-typed."
+    },
+    {
+      "atlas_line": 649,
+      "slug": "*RECOG:resonance-arithmetic",
+      "source_loci": "403",
+      "kind": "SPLIT_ALG_HEUR",
+      "scope": "Rational rotation prerequisite for tangent-to-identity return vs heuristic finite self-calibration; comparison exists at every n; no infinite k_ret claim."
+    },
+    {
+      "atlas_line": 652,
+      "slug": "*RECOG:fixed-points",
+      "source_loci": "407,409,336",
+      "kind": "SHARED_IMPORT_CONSEQUENCE",
+      "scope": "Lift and wrapped-cylinder winding classes separated. Not a full periodic inventory or equality with pole stratum."
+    },
+    {
+      "atlas_line": 653,
+      "slug": "*RECOG:pole-stratum",
+      "source_loci": "411–413,322",
+      "kind": "KEEP_SCOPE",
+      "scope": "Strict containment and pair-comparator values. No equality or independent intersection-principle evidence."
+    },
+    {
+      "atlas_line": 658,
+      "slug": "*RECOG:chart-free-invariants",
+      "source_loci": "253–255,427",
+      "kind": "KEEP_SCOPE",
+      "scope": "Rank and determinant sign intrinsic on connected chart; off-fixed-point Jacobian eigenvalue type not intrinsic."
+    },
+    {
+      "atlas_line": 659,
+      "slug": "*RECOG:loop-stratum",
+      "source_loci": "429–438,397",
+      "kind": "KEEP_SCOPE",
+      "scope": "Trace ±2 only d=1; local no-period-6 is not global periodic inventory."
+    },
+    {
+      "atlas_line": 660,
+      "slug": "*RECOG:discriminant",
+      "source_loci": "440–442",
+      "kind": "KEEP_SCOPE",
+      "scope": "Primitive-chart discriminant and second branch; registered quadrature typing separate; no conjugacy-class overreach."
+    },
+    {
+      "atlas_line": 664,
+      "slug": "*RECOG:prerequisite-ladder",
+      "source_loci": "444–448",
+      "kind": "KEEP_SCOPE",
+      "scope": "Closure for spectral stratum only; distinguish history requirement by comparator."
+    },
+    {
+      "atlas_line": 665,
+      "slug": "*RECOG:event-essence",
+      "source_loci": "450",
+      "kind": "KEEP_HEUR",
+      "scope": "Candidate structural-transition criterion, not adopted physical event."
+    },
+    {
+      "atlas_line": 669,
+      "slug": "*RECOG:twin-rank-stratum",
+      "source_loci": "454–462",
+      "kind": "KEEP_DIAGNOSTIC",
+      "scope": "Diagnostic symmetric twin only; no primitive export."
+    },
+    {
+      "atlas_line": 674,
+      "slug": "*RECOG:R5-restated",
+      "source_loci": "468–488",
+      "kind": "KEEP_CONDITIONAL",
+      "scope": "Cocycle premise; magnitude identified, composition and physical orientation open; not R5 closure."
+    },
+    {
+      "atlas_line": 678,
+      "slug": "*RECOG:shear-instances",
+      "source_loci": "492–506",
+      "kind": "SHARED_HOME_CANDIDATE",
+      "scope": "Examples under RECOG-ALG-SHEAR-JET, fixed p=6 and radial row. Do not mix K_p family."
+    },
+    {
+      "atlas_line": 679,
+      "slug": "*RECOG:mu-break",
+      "source_loci": "508",
+      "kind": "KEEP_SCOPE",
+      "scope": "Taylor coefficient difference and ratio; not plateau-memory decomposition."
+    },
+    {
+      "atlas_line": 680,
+      "slug": "*RECOG:radial-fate-law",
+      "source_loci": "510–516,350",
+      "kind": "SHARED_HOME_CANDIDATE",
+      "scope": "Cubic sign criterion; neutral not exact conservation; tanh counterexample to necessary symmetry breaking."
+    },
+    {
+      "atlas_line": 683,
+      "slug": "*RECOG:order-rigid",
+      "source_loci": "512–518",
+      "kind": "SHARED_HOME_CANDIDATE",
+      "scope": "RECOG-ALG-CUBIC-RETURN-RIGIDITY owns fixed-p shear-jet theorem; content and radial fate shear-selected."
+    },
+    {
+      "atlas_line": 684,
+      "slug": "*RECOG:twin-heuristic",
+      "source_loci": "520",
+      "kind": "KEEP_HEUR",
+      "scope": "Protected primitive vs expanding diagnostic twin; no erasure claim."
+    },
+    {
+      "atlas_line": 687,
+      "slug": "*RECOG:three-layer",
+      "source_loci": "524–532,643–647",
+      "kind": "SPLIT_RESULT_HEUR",
+      "scope": "Comparison, closure and exact R9 memory distinct; GEN plateau surrogate leading only, signed orientation retained; successive geometry is HYP."
+    },
+    {
+      "atlas_line": 688,
+      "slug": "*RECOG:three-quarters",
+      "source_loci": "532,508",
+      "kind": "KEEP_SCOPE",
+      "scope": "Local cubic angular coefficient only."
+    },
+    {
+      "atlas_line": 693,
+      "slug": "*RECOG:uncoupled-pair",
+      "source_loci": "609",
+      "kind": "KEEP_SCOPE",
+      "scope": "Raw vs chart error order; equal amplitudes only cubic phase statement, R9 memory correction separate."
+    },
+    {
+      "atlas_line": 694,
+      "slug": "*RECOG:unification",
+      "source_loci": "604–611",
+      "kind": "SHARED_HOME_CANDIDATE",
+      "scope": "Comparator algebra through degree p−2 in declared resonant frame, not all higher raw terms; vector descent caveat A-RECOG-09."
+    },
+    {
+      "atlas_line": 695,
+      "slug": "*RECOG:Kp-frame",
+      "source_loci": "558",
+      "kind": "IMPORT_SHARED_HOME",
+      "scope": "DYAD-ALG-KP-FRAME-SCALE, DYAD v6.4.23, p6 specialization only; keep consumer frame identity."
+    },
+    {
+      "atlas_line": 698,
+      "slug": "*RECOG:finite-ledger",
+      "source_loci": "568,83",
+      "kind": "KEEP_SCOPE",
+      "scope": "Exact p5,p7 entries; two historical routes not fresh execution."
+    },
+    {
+      "atlas_line": 699,
+      "slug": "*RECOG:radial-identity",
+      "source_loci": "570",
+      "kind": "SHARED_HOME_CANDIDATE",
+      "scope": "Named substatement of RECOG-ALG-NU3-CLOSED-FORM, applicable p≥5 family. Three-point argument observation is not monotonicity theorem (A-RECOG-10)."
+    },
+    {
+      "atlas_line": 700,
+      "slug": "*RECOG:p5-quartic",
+      "source_loci": "570",
+      "kind": "KEEP_COUNTERFACTUAL",
+      "scope": "Degree-4 resonant exception if cubic vanished; moot in certified family."
+    },
+    {
+      "atlas_line": 701,
+      "slug": "*RECOG:p8",
+      "source_loci": "328,566",
+      "kind": "KEEP_SCOPE",
+      "scope": "Subgroup strobe zero is not cubic silence; DYAD theorem use target to be checked G4."
+    },
+    {
+      "atlas_line": 702,
+      "slug": "*RECOG:mu_p-zero",
+      "source_loci": "327,566,570",
+      "kind": "OWNER_SCOPE_REFERRAL",
+      "scope": "Generic 'moves to degree 5' wording conflicts with p=5 conditional exception. Proposed qualify to first available higher resonant degree; no change to actual k_ret=3 for p≥5. Candidate wording issue, not newly proved claim."
+    },
+    {
+      "atlas_line": 705,
+      "slug": "*RECOG:frame-correction",
+      "source_loci": "617–623,789–793",
+      "kind": "KEEP_SCOPE",
+      "scope": "Raw coefficients and chart-native coefficients separate; retired raw-frame numbers remain non-use records."
+    },
+    {
+      "atlas_line": 709,
+      "slug": "*RECOG:comparator-incompleteness-truncated",
+      "source_loci": "631–633,665",
+      "kind": "HISTORICAL_DIAGNOSTIC",
+      "scope": "Retain historical C_z and C_W^(h) tests separately; not exact-map proof or raw-track theorem."
+    },
+    {
+      "atlas_line": 710,
+      "slug": "*RECOG:EM-kernel",
+      "source_loci": "633",
+      "kind": "KEEP_SCOPE",
+      "scope": "Euler–Maclaurin kernel identity survives retired backbone; no pointwise amplitude recurrence."
+    },
+    {
+      "atlas_line": 711,
+      "slug": "*RECOG:alias-form",
+      "source_loci": "635",
+      "kind": "KEEP_HEUR",
+      "scope": "Structural analogy, not a DYAD import of memory coefficient."
+    },
+    {
+      "atlas_line": 714,
+      "slug": "*RECOG:R9-hierarchy",
+      "source_loci": "665",
+      "kind": "LIFECYCLE_TYPED_SUMMARY",
+      "scope": "Leading ALG lattice coefficient vs exact-map finite-q0 THM with isotropic part; no duplicate result identity."
+    },
+    {
+      "atlas_line": 715,
+      "slug": "*RECOG:R9-budget",
+      "source_loci": "643–647,799",
+      "kind": "KEEP_SCOPE",
+      "scope": "Degree≥7 partial budget distinct from whole remainder C2; exact incompleteness strict witness window and chart; row identities not mixed."
+    },
+    {
+      "atlas_line": 721,
+      "slug": "*RECOG:A1a-finite-block",
+      "source_loci": "703",
+      "kind": "KEEP_INTERNAL_UNNUMBERED",
+      "scope": "Explicit internal lemma no RID; x0 in U, M≥1, lift alignment dependency."
+    },
+    {
+      "atlas_line": 728,
+      "slug": "*RECOG:A1a-NUM",
+      "source_loci": "725",
+      "kind": "EVIDENCE_ILLUSTRATION",
+      "scope": "Twelve finite float64 orbits, not proof input, not domain certificate or fresh run."
+    },
+    {
+      "atlas_line": 729,
+      "slug": "*RECOG:A1a-scope",
+      "source_loci": "707–735",
+      "kind": "KEEP_SCOPE_SUMMARY",
+      "scope": "R9-free existence vs quantitative R9-dependent chart formula; no domain extension, no token schedule."
+    },
+    {
+      "atlas_line": 739,
+      "slug": "*RECOG:refusal-line",
+      "source_loci": "633,793,1448",
+      "kind": "KEEP_NONUSE_GUARD",
+      "scope": "Raw angular mean and archival coefficients not chart inputs; not a new scientific failure."
+    },
+    {
+      "atlas_line": 740,
+      "slug": "*RECOG:comparator-tracks",
+      "source_loci": "795,286–290",
+      "kind": "KEEP_SCOPE",
+      "scope": "Native C_z and transported C_W^(h) differ; same h common realization; R9 C_z only."
+    },
+    {
+      "atlas_line": 741,
+      "slug": "*RECOG:relabeling-Sh",
+      "source_loci": "797,286–290",
+      "kind": "SPLIT_IMPORT_AND_SCOPE",
+      "scope": "Exact involution but degree-6 commutation and j^6R0; distinct smooth R, no physical pole-swap covariance. Preserve historical convention pin RRF v0.4 and current DYAD v6.4.23 use; verify G4."
+    },
+    {
+      "atlas_line": 742,
+      "slug": "*RECOG:network-guard",
+      "source_loci": "801",
+      "kind": "KEEP_NONTRANSFER_GUARD",
+      "scope": "Transported linear W-closure not sum-z closure; bridge remains open."
+    },
+    {
+      "atlas_line": 743,
+      "slug": "*RECOG:minus-z",
+      "source_loci": "349,797",
+      "kind": "KEEP_SCOPE",
+      "scope": "Formal NF/J exact, fhat6 degree-6 only, one-return bound; no delivered-map all-orders equivariance."
+    },
+    {
+      "atlas_line": 750,
+      "slug": "*RECOG:negative-half-plane",
+      "source_loci": "582,1468",
+      "kind": "KEEP_SCOPE",
+      "scope": "Only segments in rho<0; historical confinement rejected; no global branch inference from lemma."
+    },
+    {
+      "atlas_line": 751,
+      "slug": "*RECOG:two-futures",
+      "source_loci": "584–600",
+      "kind": "SHARED_HOME_CANDIDATE",
+      "scope": "Both branch THMs own proof and scope; first outward encounter only; not W^s or later hits. Summary not new claim identity."
+    },
+    {
+      "atlas_line": 752,
+      "slug": "*RECOG:oriented-excursion",
+      "source_loci": "576–580",
+      "kind": "KEEP_NUM_DERIVED",
+      "scope": "Lifted orientation, wrapped shadow not band half-width; continuous/discrete transfer open."
+    },
+    {
+      "atlas_line": 755,
+      "slug": "*RECOG:fold-consequence",
+      "source_loci": "964–976",
+      "kind": "SHARED_HOME_CANDIDATE",
+      "scope": "Registered Whitney fold; loss of local inverse uniqueness of primitive map, not ontological erasure."
+    },
+    {
+      "atlas_line": 769,
+      "slug": "*RECOG:radial≠rank-entry",
+      "source_loci": "817,835–839",
+      "kind": "KEEP_SCOPE",
+      "scope": "Universal radial access distinct from nonuniversal rank-side entry; mechanism and NUM probes distinct."
+    },
+    {
+      "atlas_line": 771,
+      "slug": "*RECOG:R7-independence",
+      "source_loci": "847–855",
+      "kind": "KEEP_SCOPE_SUMMARY",
+      "scope": "Three decided claims, no genericity, hit time/uniqueness or transversality for N=200 witness."
+    },
+    {
+      "atlas_line": 777,
+      "slug": "*RECOG:representation-safety",
+      "source_loci": "886–893",
+      "kind": "SPLIT_TYPED_CASES",
+      "scope": "Rank covariance, asymptotic phase, lattice gauge-dependent threshold, transported-section token; distinct test objects, not physical token selection."
+    },
+    {
+      "atlas_line": 780,
+      "slug": "*RECOG:F2b1-reproduction",
+      "source_loci": "921,933",
+      "kind": "EVIDENCE_NUM",
+      "scope": "Finite original campaign and corrected lift bookkeeping only; no execution this session."
+    },
+    {
+      "atlas_line": 782,
+      "slug": "*RECOG:tokenisation-consequence",
+      "source_loci": "927–929",
+      "kind": "KEEP_NUM_DERIVED",
+      "scope": "12 orbits/87 slips, chart shadow and eventwise relation finite campaign; not universal token selection."
+    },
+    {
+      "atlas_line": 783,
+      "slug": "*RECOG:tokenisation-schema",
+      "source_loci": "895–905,931",
+      "kind": "KEEP_SCOPE",
+      "scope": "Candidate schema and tested lattice vs B return word; transport of actual section necessary."
+    },
+    {
+      "atlas_line": 786,
+      "slug": "*RECOG:F2a-table",
+      "source_loci": "939–960",
+      "kind": "KEEP_SCOPE_SUMMARY",
+      "scope": "Representation table registry-relative; literal section replacement changes token rule."
+    },
+    {
+      "atlas_line": 787,
+      "slug": "*RECOG:fold-discriminator",
+      "source_loci": "984–988",
+      "kind": "KEEP_DEFINITION",
+      "scope": "Two local preimages at regular values; critical value distinct; retained post-image branch datum needs registered carrier."
+    },
+    {
+      "atlas_line": 789,
+      "slug": "*RECOG:R-E-retention",
+      "source_loci": "1007",
+      "kind": "KEEP_SCOPE_SUMMARY",
+      "scope": "R9 retention without transition, not physical event."
+    },
+    {
+      "atlas_line": 790,
+      "slug": "*RECOG:R-E-transition",
+      "source_loci": "1009",
+      "kind": "KEEP_SCOPE_SUMMARY",
+      "scope": "Fold E without registered retention; B/7-gap transported token, independent write-through unresolved."
+    },
+    {
+      "atlas_line": 792,
+      "slug": "*RECOG:criterion5-refinement",
+      "source_loci": "1023,1040",
+      "kind": "OWNER_SCOPE_REFERRAL",
+      "scope": "R_log vs R_ind definition; reconcile history horizon and reconstructibility vs write-through under A-RECOG-17. No injectivity result."
+    },
+    {
+      "atlas_line": 793,
+      "slug": "*RECOG:Btoken-Rlog",
+      "source_loci": "1015–1025",
+      "kind": "SHARED_HOME_CANDIDATE",
+      "scope": "Exact log equivalence separate from locking law. Preserve actual GAP-LOCK ALG identity vs HEUR locking reference A-RECOG-06; R_ind not established."
+    },
+    {
+      "atlas_line": 794,
+      "slug": "*RECOG:criterion-table",
+      "source_loci": "1027–1036",
+      "kind": "KEEP_SCOPE_SUMMARY",
+      "scope": "Registry-relative five-criterion classifications; coupling gap, not universal no-retention theorem."
+    },
+    {
+      "atlas_line": 795,
+      "slug": "*RECOG:F3-wellposed",
+      "source_loci": "1064–1068",
+      "kind": "KEEP_DEFINITION",
+      "scope": "Comparator fiber conditions, C0/C1/C2 ladder; full-state conditioning not event causation."
+    },
+    {
+      "atlas_line": 796,
+      "slug": "*RECOG:F3-common-driver",
+      "source_loci": "1070–1072",
+      "kind": "KEEP_SCOPE",
+      "scope": "Only certified O(q) signal; O(q²) harmonic content unresolved. No independent C0 correlation claim or all-orders symmetry."
+    },
+    {
+      "atlas_line": 797,
+      "slug": "*RECOG:C2-definition",
+      "source_loci": "1074",
+      "kind": "KEEP_DEFINITION",
+      "scope": "Registered channel decomposition, suppression and non-log condition; jump/discontinuity sufficient witness not necessary."
+    },
+    {
+      "atlas_line": 800,
+      "slug": "*RECOG:F3-outcome",
+      "source_loci": "1078–1095",
+      "kind": "SHARED_HOME_CANDIDATE",
+      "scope": "Current registered R9 mechanism lacks identified C2; C1 uncertified through O(q); carrier enlargement HYP, not universal impossibility or discrete consequence."
+    },
+    {
+      "atlas_line": 801,
+      "slug": "*RECOG:F4-ledger",
+      "source_loci": "1099–1134",
+      "kind": "KEEP_TYPED_LEDGER",
+      "scope": "Registry-relative undefined arrows, reference pins retained; no network inheritance or attachment. Actual RRF v0.9 uses handled by G4/A-RECOG-22."
+    },
+    {
+      "atlas_line": 803,
+      "slug": "*RECOG:F4-alignment",
+      "source_loci": "1136",
+      "kind": "KEEP_SCOPE_NO_IMPORT",
+      "scope": "Intersection of candidate obligations, no transfer or closure; multiplicative composition unregistered."
+    },
+    {
+      "atlas_line": 804,
+      "slug": "*RECOG:closed-modules",
+      "source_loci": "79,112,189,200,223,230",
+      "kind": "LIFECYCLE_INDEX_ONLY",
+      "scope": "Six scoped closed modules; existing lifecycle RIDs distinct from result identities."
+    },
+    {
+      "atlas_line": 818,
+      "slug": "*RECOG:event-carrier-interface",
+      "source_loci": "PI record L71–75; source 1074–1095",
+      "kind": "SESSION_PROPOSAL_NOT_OWNER_CLAIM",
+      "scope": "PI F5 research scope sufficient non-smooth/event-gated witness; necessity is test question. No F5 theorem, no owner adoption or new registered carrier."
+    }
+  ],
+  "registry": [
+    {
+      "source_line": 56,
+      "label": "R1",
+      "id": "RECOG-OPEN-RHO-PARITY",
+      "status": "PARTIAL",
+      "atlas_line": 813,
+      "scope": "Conditional swap-even exclusion; physical orientation open."
+    },
+    {
+      "source_line": 77,
+      "label": "R2",
+      "id": "RECOG-OPEN-KRET-P",
+      "status": "CLOSED",
+      "atlas_line": 804,
+      "scope": "Nonvanishing p≥5 declared family, proof custody separate."
+    },
+    {
+      "source_line": 91,
+      "label": "R3",
+      "id": "RECOG-OPEN-P2-BAND",
+      "status": "PARTIAL",
+      "atlas_line": 815,
+      "scope": "Two unstable branches scoped closed; global stable manifold open."
+    },
+    {
+      "source_line": 110,
+      "label": "R8",
+      "id": "RECOG-OPEN-P2-HET-ENTRY",
+      "status": "CLOSED",
+      "atlas_line": 804,
+      "scope": "Quadratic-cusp shell proof and certified primitive entry, old template historical."
+    },
+    {
+      "source_line": 122,
+      "label": "R4",
+      "id": "RECOG-OPEN-TYPE-CHANGE",
+      "status": "ACTIVE",
+      "atlas_line": 816,
+      "scope": "Intrinsic comparator typing and pole-stratum inventory only; global question open."
+    },
+    {
+      "source_line": 135,
+      "label": "R5",
+      "id": "RECOG-OPEN-ONESIDED-SHEAR",
+      "status": "ACTIVE",
+      "atlas_line": 814,
+      "scope": "Cocycle, weight and physical orientation separate."
+    },
+    {
+      "source_line": 153,
+      "label": "R6",
+      "id": "RECOG-OPEN-EVENT-RULE",
+      "status": "ACTIVE",
+      "atlas_line": 817,
+      "scope": "No selected physical event; Q1′ injectivity, C2 and network gates remain open."
+    },
+    {
+      "source_line": 187,
+      "label": "R9",
+      "id": "RECOG-OPEN-LATTICE-MEMORY-NF",
+      "status": "CLOSED",
+      "atlas_line": 804,
+      "scope": "Exact map, not old truncated specification; strict comparator witness window."
+    },
+    {
+      "source_line": 198,
+      "label": "R11",
+      "id": "RECOG-OPEN-QUINTIC-FRAME",
+      "status": "CLOSED",
+      "atlas_line": 804,
+      "scope": "Typed chart ledger closed; physical relabeling RRF OPEN-A."
+    },
+    {
+      "source_line": 221,
+      "label": "R10",
+      "id": "RECOG-OPEN-RETURN-ENCLOSURE",
+      "status": "CLOSED",
+      "atlas_line": 804,
+      "scope": "Delivered owner package; C7 sharp rows now separate, further refinement open (A-RECOG-02)."
+    },
+    {
+      "source_line": 228,
+      "label": "R7",
+      "id": "RECOG-OPEN-TWIN-ACCESS",
+      "status": "CLOSED",
+      "atlas_line": 804,
+      "scope": "Four subitems decided; genericity explicitly excluded."
+    }
+  ],
+  "appendix": [
+    {
+      "source_line": 1426,
+      "status": "SUPERSEDED",
+      "id": "RECOG-DEF-SPECTRAL-RECOG",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        664
+      ],
+      "scope": "Historical spectral hypothesis; return germ content not eigenvalue-only."
+    },
+    {
+      "source_line": 1428,
+      "status": "SUPERSEDED",
+      "id": "RECOG-DEF-CLOSURE-PREREQ",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        664
+      ],
+      "scope": "Universal closure prerequisite replaced by scoped ladder."
+    },
+    {
+      "source_line": 1430,
+      "status": "SUPERSEDED",
+      "id": "RECOG-ALG-QUADRATURE-GLOBAL",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        660
+      ],
+      "scope": "Second chart-dependent type-change branch; no global uniqueness."
+    },
+    {
+      "source_line": 1432,
+      "status": "SUPERSEDED",
+      "id": "RECOG-DEF-BREAK-CAUSES-HEALING",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        680
+      ],
+      "scope": "Cubic radial-fate law; symmetry breaking not necessary."
+    },
+    {
+      "source_line": 1434,
+      "status": "RETRACTED",
+      "id": "RECOG-DEF-COMPARATOR-SIGN-V01",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        634
+      ],
+      "scope": "Sign error; use corrected GEN J_Q convention."
+    },
+    {
+      "source_line": 1436,
+      "status": "RETRACTED",
+      "id": "RECOG-ALG-IM-FLOOR-V01",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        681
+      ],
+      "scope": "Explicit counterexample to old imaginary-part floor."
+    },
+    {
+      "source_line": 1438,
+      "status": "SUPERSEDED",
+      "id": "RECOG-DEF-RETURN-DEFECT-V01",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        642
+      ],
+      "scope": "Use germ definition, not exact closed-history definition."
+    },
+    {
+      "source_line": 1440,
+      "status": "SUPERSEDED",
+      "id": "RECOG-DEF-COPRESENCE-V01",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        639
+      ],
+      "scope": "Wrapped-S1 negative control not universal history absence."
+    },
+    {
+      "source_line": 1442,
+      "status": "SUPERSEDED",
+      "id": "RECOG-NUM-P2-C0-FIRST-BASIS",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        748
+      ],
+      "scope": "Historical NUM basis retained; positive first-hit THM now operative."
+    },
+    {
+      "source_line": 1444,
+      "status": "SUPERSEDED",
+      "id": "RECOG-NUM-P2-HET-NEG-CONJ",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        749
+      ],
+      "scope": "Historical NUM conjecture replaced by negative-branch THM."
+    },
+    {
+      "source_line": 1446,
+      "status": "SUPERSEDED",
+      "id": "RECOG-ALG-R8-STAGE1-LINEAR-CONE",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        746
+      ],
+      "scope": "Unregistered linear cone superseded by operative quadratic cusp."
+    },
+    {
+      "source_line": 1448,
+      "status": "SUPERSEDED",
+      "id": "RECOG-DEF-BACKBONE-V03",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        739
+      ],
+      "scope": "Old backbone invalidly transferred raw/archival coefficients; retain refusal line."
+    },
+    {
+      "source_line": 1450,
+      "status": "SUPERSEDED",
+      "id": "RECOG-DEF-R10-TEMPLATE",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        807
+      ],
+      "scope": "Historical R10 template now instantiated by DYAD enclosure and contraction."
+    },
+    {
+      "source_line": 1452,
+      "status": "SUPERSEDED",
+      "id": "RECOG-ALG-LATTICE-RAWFRAME-V03",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        705
+      ],
+      "scope": "Raw-frame lattice numbers not normalized coefficients."
+    },
+    {
+      "source_line": 1454,
+      "status": "SUPERSEDED",
+      "id": "RECOG-DEF-FIX-TWO-POINTS",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        652
+      ],
+      "scope": "Wrapped cylinder has winding fixed points; pole stratum larger."
+    },
+    {
+      "source_line": 1456,
+      "status": "SUPERSEDED",
+      "id": "RECOG-DEF-ONLY-RANK-CHARTFREE",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        658
+      ],
+      "scope": "Determinant sign also intrinsic on connected chart."
+    },
+    {
+      "source_line": 1458,
+      "status": "SUPERSEDED",
+      "id": "RECOG-DEF-PSILAT-GAUGE",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        807
+      ],
+      "scope": "Nonlinear U(1)-equivariant gauge shifts lattice phase; clock ratio distinct."
+    },
+    {
+      "source_line": 1460,
+      "status": "SUPERSEDED",
+      "id": "RECOG-DEF-RAW-REMAINDER-O5",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        644
+      ],
+      "scope": "Raw quartic nonzero; O(|W|^5) only typed projection/normal form."
+    },
+    {
+      "source_line": 1462,
+      "status": "SUPERSEDED",
+      "id": "RECOG-NUM-P2-C0-FIRST-V1",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        748
+      ],
+      "scope": "Retain numerical itinerary, correct orientation and wrapped shadow."
+    },
+    {
+      "source_line": 1464,
+      "status": "SUPERSEDED",
+      "id": "RECOG-DEF-KRET-OPEN-V021",
+      "prior_kind": "LIFECYCLE_ID",
+      "atlas_literal_lines": [
+        697
+      ],
+      "scope": "Historical lifecycle: no cubic-silent horizon in declared p≥5 family; not new OPEN."
+    },
+    {
+      "source_line": 1466,
+      "status": "SUPERSEDED",
+      "id": "RECOG-DEF-LATTICE-ONSET-EVENT",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        807
+      ],
+      "scope": "Lattice germ order is not state-space event threshold."
+    },
+    {
+      "source_line": 1468,
+      "status": "SUPERSEDED",
+      "id": "RECOG-DEF-NEGATIVE-BRANCH-CONFINED",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        750
+      ],
+      "scope": "Negative-branch confinement false; local rho<0 lemma retained."
+    },
+    {
+      "source_line": 1470,
+      "status": "SUPERSEDED",
+      "id": "RECOG-OPEN-SATURATING-SHEAR",
+      "prior_kind": "LIFECYCLE_ID",
+      "atlas_literal_lines": [
+        807
+      ],
+      "scope": "Historical lifecycle alias/supersession: R5 now one-sided shear, not saturating."
+    },
+    {
+      "source_line": 1472,
+      "status": "FAIL",
+      "id": "RECOG-FAIL-K-FROM-SADDLE",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        753,
+        808
+      ],
+      "scope": "Operative scoped FAIL: saddle spectrum alone fixes scaling, not band width."
+    },
+    {
+      "source_line": 1474,
+      "status": "RETRACTED",
+      "id": "RECOG-ALG-A1C-TAIL-HARMONICS-LIMITS-V0325",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        730,
+        808
+      ],
+      "scope": "Retract only old closed-form limits; inequalities and corrected forms remain."
+    },
+    {
+      "source_line": 1476,
+      "status": "RETRACTED",
+      "id": "RECOG-THM-A1C-SHARPENED-SCHEDULE-ORDER-V0325",
+      "prior_kind": "NEGATIVE_OR_HISTORICAL_ID",
+      "atlas_literal_lines": [
+        730,
+        808
+      ],
+      "scope": "Retract only old envelope order sentence; inequality remains, corrected and log-free successors separate."
+    }
+  ],
+  "wording_referral": {
+    "atlas_line": 702,
+    "source_lines": [
+      327,
+      566,
+      570
+    ],
+    "status": "DRAFT_CANDIDATE_OWNER_SCOPE_WORDING",
+    "proposal": "Distinguish cubic silence from subsequent possible resonant degrees; p=5 admits degree 4 in the counterfactual, while no cubic-silent horizon exists for actual p>=5 declared family. Do not amend DSN or change original finding denominator."
+  },
+  "limits": [
+    "Overlapping locator populations, not additive scientific claims or findings; original 354 findings/725 identities unchanged.",
+    "All proposed typed homes, scope wording and non-use routes unapplied; G4 exact dependency verification and G5 evidence replay/custody remain open.",
+    "No owner result registration, scientific adoption, source repin, main change, merge, or tag."
+  ]
+}

@@ -1,0 +1,749 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.19",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN09",
+  "claim": "00245",
+  "parent": "954e677d066309b0c297134dfab7bc089d849ff9",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+    },
+    "NUMGEN": {
+      "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p0_candidate_home_20261212.json",
+      "git_blob": "bcc7c784fc5f8fe4a643109f38fda7a47c709bca"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q3_deg2_cancel_home_20261212.json",
+      "git_blob": "7a0acdc186ebf0207fbd7a46749d529abe378dee"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q403_phaselaw_home_20261212.json",
+      "git_blob": "7e71ee1c6d802993f690cec140f11160951671ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_protection_matrix_home_20261212.json",
+      "git_blob": "6b53762248d4c3022117385bf5c4d19a63f5e1dc"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_export_contract_home_20261212.json",
+      "git_blob": "030a4c43e09f81923b7ae17e7419a2fa8b3557ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_home_20261212.json",
+      "git_blob": "e2fdbaa7125c1d0b8b126d2bb176479c166edb84"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_obs_home_20261212.json",
+      "git_blob": "f22398825118570a0870d3ea385bf86735adcc8d"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 445,
+    "cumulative_B9_dispositions": 446,
+    "remaining_prior_identity_rows": 279,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 1,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 41,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 24,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 0,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-P5-RADIAL",
+      "home": 340,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_PRIMITIVE_DEGREE_FIVE_RADIAL_IDENTITY_WITH_TYPED_ALIAS_AND_SCOPE_GUARDS",
+      "scope": "Selected p=6,K=1 local primitive six-step return; finite degree2–5 radial Taylor jet; exact NUMGEN alias only in matching local representative. Not p=5, full contraction/tube, NF q, averaged recurrence or physical selection.",
+      "repair": "Retain sole D2.L2 L340 ALG. For the selected p=6,K=1 primitive map T, at the local fixed-point germ with a lifted phase representative away from the seam, Q=ρ²−ρη+η². The finite Taylor identity is ΔQ=−Q²+P₅+O(‖x‖⁶), P₅=(Q/24)(5η³−43η²ρ+4ηρ²−5ρ³); degrees 1–3 vanish. P₅ is a homogeneous degree-five radial term of the six-step return, not the p=5 resonance, an autonomous scalar recurrence, a uniform angle average, or a normalized-chart coefficient. NUMGEN ΔQ₅ is exactly this polynomial in its matching local representative (actual dyad-v6.4.22 pin); NUMGEN v1.21 and v1.22 alias block identical. Preserve NUMGEN's own L1 constants and theorem scope. The historical M6 owner-run and same-script reviewer replay are recorded, not independently re-executed; the new exact session calculation is a bounded finite-jet rederivation. Keep PRIM-CTR tail, phase-uniform bounds, tube, seed, GAP-LOCK, ray/mean and normalized-chart statements as separate RIDs or typed obligations; selected-generator SG-14 and SG-19/SG-NG-18 non-transfer guard unchanged. No source repin, new use-edge acceptance, artifact disposition or physical transfer.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-08",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; exact historical DYAD .20/.22 entry match .24; NUMGEN .21/.22 alias exact match; new BigInt finite jet 12/12 gates PASS including coefficient perturbation. M6 source-reported owner and same-script replay; A1 code inspected and release receipt PASS/negative control, not rerun here. Original M6 bytes unverified.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 787,
+        "decl_text": "`[ALG]` `[v6.4.20 entry; RID registered at adoption, 21 Oct 2026]` [RID: DYAD-ALG-P5-RADIAL] **Degree-five radial part of the six-step return.** In primitive coordinates $Q(T^6x)-Q=-Q^2+P_5+O(\\|x\\|^6)$ with $P_5=\\tfrac{Q}{24}(5\\eta^3-43\\eta^2\\rho+4\\eta\\rho^2-5\\rho^3)$, $Q=\\rho^2-\\rho\\eta+\\eta^2$; the quadratic and cubic parts vanish. This registers as a result the identity used inside `DYAD-THM-PRIM-CTR` below; no statement changes. Owner check M6.",
+        "statement_ranges": [
+          [
+            47,
+            49
+          ],
+          [
+            61,
+            61
+          ],
+          [
+            360,
+            361
+          ],
+          [
+            369,
+            370
+          ],
+          [
+            774,
+            774
+          ],
+          [
+            787,
+            787
+          ],
+          [
+            789,
+            791
+          ],
+          [
+            1115,
+            1115
+          ],
+          [
+            1263,
+            1263
+          ],
+          [
+            1453,
+            1453
+          ],
+          [
+            1478,
+            1478
+          ],
+          [
+            1548,
+            1548
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              47,
+              49
+            ],
+            "text": "`[DEF]` `DYAD-DEF-PRIMITIVE-MAP` `[v6.4.11]` `[scope: the Programme's reference map (Programme Overview v1.4 §5); the selection of the generator is open (`RTG-OPEN-GENERATOR-SELECTION`, OPEN-P0)]` **Dyad map.** The primitive continuous dyadic generator is the 2D non-symplectic map\n$$\\rho' = \\rho - \\sin\\eta, \\qquad \\eta' = \\eta + (e^\\rho - 1) - \\sin\\eta.$$\n*Custody (OFN v0.9 CUST-O09-01 / REQ-O09-04):* Dyadic is the source lineage and owns this definition. Genesis uses `GEN-DEF-PRIMITIVE-MAP` for the same formula; that RID is **not** retired by this document. `[v6.4.13]` Genesis v2.8.6 (G-B02, retained in v2.8.7 §1) records it as an import/alias of DYAD-DEF-PRIMITIVE-MAP (notice N1 answered); both identifiers resolve to the identical formula and neither owner's theorem RIDs change."
+          },
+          {
+            "range": [
+              61,
+              61
+            ],
+            "text": "Local results concern germs at $P_1$ under the §6.15 domain convention unless stated otherwise. The winding inventory agrees with RECOG §6.3 (v0.3.22). Owner check: `dyad_p2_math_checks.py` M9."
+          },
+          {
+            "range": [
+              360,
+              361
+            ],
+            "text": "**[SG-14]** Programme guards SG-PROG-1 (cross-branch firewall) and SG-PROG-2 (`RTG_PROGRAMME_OVERVIEW_v1.2`) apply. `[v6.4.20]` Every dyadic result is conditional on the selected generator $T$: it is not physically primitive, inevitable or universal beyond the support of an explicit selection/universality result (`RTG-OPEN-GENERATOR-SELECTION`). Exact local mathematics stays established while physical selection is open.  \nViolation: describing a dyadic result as physically primitive, inevitable or universal without such a result."
+          },
+          {
+            "range": [
+              369,
+              370
+            ],
+            "text": "**[SG-19]** Normalization-object guard (v6.4.10). Three distinct operations have historically all been called \"normalization\": (i) the **archival coordinate change** $\\Phi_{\\rm archive}=\\mathrm{id}+h_4+h_{5,\\rm nr}$ (`normalize_p6_liegauge_exact.py`; preserves every raw coefficient through degree 5, $F_4\\ne0$ survives); (ii) the **log-channel projection** $G_{\\rm proj}=\\exp(\\mathscr P_{\\rm keep}\\log F_W)$, $\\mathscr P_{\\rm keep}$ the channel projector onto the retained channels (`normalize_pstep_lie.py`; a defined reduced model, not a solved conjugacy); (iii) the **polynomial conjugacy** $\\mathcal J_{\\le6}(f\\circ h-h\\circ n)=0$ with additive $h$ and the resonant monomial coefficients of each $h_n$ zero (§6.14). A \"normalized coefficient\" claim must name which operation it refers to. $G_{\\rm proj}$ is never called the normalized return. Coefficients are not transferred between operations: the standing example is the obstruction $c^{({\\rm raw},6)}_{05}-a_{05}=\\tfrac{-13+3i\\sqrt3}{576}\\ne0$ (DYAD-ALG-NF6-OBS). Finite jets ($n$, $J$) are stated as finite-order identities, never as all-orders polynomial identities; the actual maps $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact only on their proved domains.  \nViolation: Calling $G_{\\rm proj}$ \"the normalized return\"; inserting raw $c_{05}$ (or $c_\\theta$, $a_1$, $a_2$, or a long-orbit backbone) into the conjugacy chart without the RECOG R11 reconciliation (final-chart ledger); writing $f\\circ h=h\\circ n$ without the $\\mathcal J_{\\le6}$ qualifier."
+          },
+          {
+            "range": [
+              774,
+              774
+            ],
+            "text": "`[DEF]` **Objects.** $T(\\rho,\\eta)=(\\rho-\\sin\\eta,\\ \\eta+e^\\rho-1-\\sin\\eta)$, $F=T^6$; $\\mathcal L(\\rho,\\eta)=\\rho-\\tfrac\\eta2+i\\tfrac{\\sqrt3}{2}\\eta$ (the §1 Birkhoff frame, lifted local phase, no wrapping seam); $f=\\mathcal L T\\mathcal L^{-1}$, $F_W=f^{\\circ6}$, $Q_{\\rm prim}=|W|^2$. $\\lambda=\\tfrac{1+i\\sqrt3}{2}$ (branch fixed). Chart: $W=h(z,\\bar z)$ with $h=\\mathrm{id}+h_2+\\cdots+h_6$ the exact additive polynomial (23 nonzero coefficients incl. linear, all in $\\mathbb{Q}(i\\sqrt3)$) determined by the one-step homological equation with the **resonant monomial coefficients of each $h_n$ set to zero** (resonance $a-b-1\\equiv0\\bmod6$); complete table: `DYAD_RETURN_ENCLOSURE_P2B_v2_evidence.zip` → `DYAD_RETURN_ENCLOSURE_P2B_v2/outputs/certificate.json`, keys `jets.h_degree6`, `jets.J_through6` (hash in the installation manifest). $q=|z|^2$. Notation used below: $P:=\\mathcal J_{\\le6}F_W$; $D_{\\rm poly}:=P\\circ h-h\\circ J$; $M(s)$ the coefficient-modulus majorant of $h-\\mathrm{id}$ (DYAD-THM-NF-INV), $H(s):=s+M(s)$; $\\Psi(s):=s+(e^{as}-1-as)+(\\sinh as-as)$ with $a=\\tfrac76$, $S_0(s):=s$, $S_{j+1}(s):=\\Psi(S_j(s))$; primitive iterates $Q_m:=Q_{\\rm prim}(F^mx)$, normalized iterates $q_m:=|\\widehat F^m z|^2$ — these two sequences are **not** identified by the coordinate-comparison inequalities. Decimal values quoted in parentheses are approximations of exact rational certificate quantities. $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact maps on their proved domains; $n$, $J$ are their **finite jets**."
+          },
+          {
+            "range": [
+              787,
+              787
+            ],
+            "text": "`[ALG]` `[v6.4.20 entry; RID registered at adoption, 21 Oct 2026]` [RID: DYAD-ALG-P5-RADIAL] **Degree-five radial part of the six-step return.** In primitive coordinates $Q(T^6x)-Q=-Q^2+P_5+O(\\|x\\|^6)$ with $P_5=\\tfrac{Q}{24}(5\\eta^3-43\\eta^2\\rho+4\\eta\\rho^2-5\\rho^3)$, $Q=\\rho^2-\\rho\\eta+\\eta^2$; the quadratic and cubic parts vanish. This registers as a result the identity used inside `DYAD-THM-PRIM-CTR` below; no statement changes. Owner check M6."
+          },
+          {
+            "range": [
+              789,
+              791
+            ],
+            "text": "`[THM]` `[proof: analytic majorant + exact-rational certificate]` `[RID: DYAD-THM-PRIM-CTR]` **Primitive contraction and six-phase invariant tube.** With $P_5=\\tfrac{Q}{24}(5\\eta^3-43\\eta^2\\rho+4\\eta\\rho^2-5\\rho^3)$ and $R^{\\rm prim}_{\\ge6,\\rm rad}=Q(T^6x)-Q+Q^2-P_5$:\n$$|R^{\\rm prim}_{\\ge6,\\rm rad}(x)|\\le108\\,Q(x)^3\\quad(0\\le Q\\le\\tfrac1{400}),\\qquad 0<Q-\\tfrac32Q^2\\le Q(T^6x)\\le Q-\\tfrac12Q^2<Q\\quad(0<Q\\le\\tfrac1{400}).$$\nMethod: exact signed radial degrees $-Q^2$, $P_5$, $P_6$, $P_7$ (phase-uniform rational ceilings $|P_5|\\le\\tfrac{16931}{10000}Q^{5/2}$, $|P_6|\\le\\tfrac{6671}{5000}Q^3$, $|P_7|\\le\\tfrac{3567}{1000}Q^{7/2}$; $[W^3\\bar W^3]P_6=\\tfrac{47}{54}$, cf. §6.5), scalar majorant $\\Psi$ ($a=\\tfrac76>\\tfrac2{\\sqrt3}$), applied only from radial degree 8 ($|R^{\\rm prim}_{\\ge8}|\\le42355\\,Q^4$ on $Q\\le\\tfrac1{400}$). Tube: $U=\\{0<Q\\le\\tfrac1{625}\\}$, $U_T=\\bigcup_{j=0}^{5}T^j(U)$; $\\max_j|W(T^jx)|<\\tfrac{47}{1000}$ on $U$, so $T(U_T)\\subseteq U_T\\subset\\{0<Q<\\tfrac{2209}{10^6}\\}$; every trajectory in $U_T$ tends to $0$, no nonzero periodic orbit in $U_T$; $Q_m\\le Q_0/(1+\\tfrac12Q_0m)$, $\\sum_mQ_m^2\\le2Q_0$, $\\sum_mQ_m^3\\le2Q_0^2$. At $Q=0$ the map is fixed (strictness excluded). Weaker baseline $(1560,\\tfrac1{3600},\\tfrac1{10000})$ (P2-A v1) retained as valid. The radius is sufficient, not optimal. **NUMGEN interface** `[ALG]`: the exact seed $(\\rho,\\eta)=(\\tfrac1{100},\\tfrac1{250})$ has $Q_0=\\tfrac{19}{250000}<\\tfrac1{625}$ and is admitted to $U$ (ratio $\\tfrac{400}{19}$); this discharges its radial/tube-membership premise only, **not** the additional angular inequalities of GAP-LOCK. NUMGEN's L1 ownership is unchanged."
+          },
+          {
+            "range": [
+              1115,
+              1115
+            ],
+            "text": "- **Consumer (acceptance recorded): `RTG_NUMBER_GENESIS_DSN`** — `DYAD-THM-PRIM-CTR` (seed admitted to the tube), `DYAD-THM-Q403-PHASELAW` and `DYAD-THM-LPHASE-ROWA-REMAINDER` (adopted use at §6.6, §9.1, pin `dyad-v6.4.22`); v1.21 (adopted 26 Oct 2026); `DYAD-ALG-P5-RADIAL` recorded by NUMGEN as the owner name of its $\\Delta Q_5$. Tube membership does not certify GAP-LOCK; GAP-LOCK is NUMGEN-owned (pointer below)."
+          },
+          {
+            "range": [
+              1263,
+              1263
+            ],
+            "text": "- [RID: DYAD-ART-ATLAS-P2] `[v6.4.20; RID registered at adoption, 21 Oct 2026]` :: `build_dyad_v6_4_20_r1.py` with `p2_content.py`, `check_dyad_v6_4_20_r1.py`; r2: `build_dyad_v6_4_20_r2.py`, `check_dyad_v6_4_20_r2.py`; `dyad_p2_math_checks.py` (M1–M11), `p2_source_checks.py` (S1–S4); record `DYAD_ATLAS_P2_EDITORIAL_INTERFACE_SESSION_v0_1.md` (project `claude/atlas/p2/`) :: the v6.4.20 drafts: builders, gates, owner math and source checks; r1 and r2 packages replayed by the external reviewer (21 Oct 2026; r2: G0–G21, the r2 negative controls, M1–M11, S1–S4 with C1–C2, R1–R4 with D1–D2), as recorded at adoption :: `[ENG]`"
+          },
+          {
+            "range": [
+              1453,
+              1453
+            ],
+            "text": "`[DEF]` `[v6.4.20]` One row per result or definition identifier carried by this ledger (including those new in v6.4.20). Evidence levels are kept apart: **OWNER-RUN** (run by the Dyadic owner), **REVIEWER-REPLAYED** (rerun by an external reviewer), **REVIEWER FULL REPLAY NOT COMPLETED** (named runs a reviewer did not finish). \"not recorded\" means this ledger carries no record; an absent attachment is recorded as absent, not inferred. \"Written proof\" is the section of the entry. P2 checks M1–M11 are in `dyad_p2_math_checks.py` (OWNER-RUN, 21 Oct 2026; REVIEWER-REPLAYED from the r1 package, 21 Oct 2026 — the same script rerun, not a second method). `[v6.4.20]` (r2) **Grade rule:** the grade is the grade tag governing the identifier's canonical RID tag (the nearest grade tag before it on that line, otherwise the first after it; for a list item without a grade tag, the grade of the list's lead-in line); identifiers registered at the v6.4.20 adoption read \"— new in v6.4.20\" (in r2: \"— proposed, not adopted\"). `DYAD-CAND-FLAT-CENTRALIZER` and `DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES` carry `[THM]` since the v6.4.13 adoption decision; their identifiers were kept. **Scope rule:** the scope span of the entry, or a stated split where the entry has parts of different coverage."
+          },
+          {
+            "range": [
+              1478,
+              1478
+            ],
+            "text": "| `DYAD-ALG-P5-RADIAL` | ALG — new in v6.4.20 | as stated at the entry | §6.14 | P2 M6 | `dyad_p2_math_checks.py` | exact rational jets | degrees 2–5 |"
+          },
+          {
+            "range": [
+              1548,
+              1548
+            ],
+            "text": "| `DYAD-ALG-P5-RADIAL` | P2, 21 Oct 2026 | r1 review, 21 Oct 2026: `dyad_p2_math_checks.py` M6 rerun from the r1 package (same script) | — | no (same-script replay, not a second method) | new RID (v6.4.20) |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 340,
+        "id": "DYAD-ALG-P5-RADIAL",
+        "old_text": "DYAD-ALG-P5-RADIAL ALG | primitive coordinates: Q(T⁶x)−Q=−Q²+P₅+O(‖x‖⁶), P₅=(Q/24)(5η³−43η²ρ+4ηρ²−5ρ³); quadratic and cubic parts vanish | ≡ NUMGEN ΔQ₅ | cert dyad_p2_math_checks.py M6 | @DYAD§6.14",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          340,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          341,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          583,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 341,
+          "layer": "D2.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "DYAD-THM-PRIM-CTR THM | <DYAD-ALG-P5-RADIAL; |R^prim_{≥6,rad}|≤108Q³ and 0<Q−3/2Q²≤Q(T⁶x)≤Q−½Q²<Q on 0<Q≤1/400; ceilings |P₅|≤1.6931Q^{5/2} (true sup 1.63878, atlas-checked), |P₆|≤1.3342Q³ ([W³W̄³]P₆=47/54), |P₇|≤3.567Q^{7/2}, |R_{≥8}|≤42355Q⁴; scalar majorant Ψ(s)=s+(e^{as}−1−as)+(sinh as−as), a=7/6; tube: max_j|W(T^jx)|<47/1000 on U ⇒ T(U_T)⊆U_T⊂{Q<2209/10⁶}; all orbits→0; no nonzero periodic orbit in U_T; Q_m≤Q₀/(1+½Q₀m), ΣQ_m²≤2Q₀, ΣQ_m³≤2Q₀² | radius sufficient not optimal; baseline (1560,1/3600,1/10000) also valid; ¬ GAP-LOCK angular inequalities | >RECOG R8, RECOG-THM-A1A-RECIPROCAL-AMPLITUDE, NUMGEN (pin v6.4.18; explicit-domain corollaries), OFN IMP-O08-20 | @DYAD§6.14"
+        },
+        {
+          "line": 583,
+          "layer": "D2.L5",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME",
+          "text": "NUMGEN.N-L1 ~ D-LINK | L1 is the existential form of PRIM-CTR; ΔQ₅≡P₅ exactly — NUMGEN v1.21 names DYAD-ALG-P5-RADIAL as the Dyadic owner name at L1 (exact sympy gate A1, evidence/numgen/scripts/numgen_v1_21_stage1_checks.py); DYAD ceiling 1.6931 tighter than C5=2.14998; true sup|A|=1.63878; explicit ε_L1 (Q≤1/400) still not stated on the NUMGEN side."
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            949,
+            978
+          ],
+          "text": "\n```text\nDelta rho_4 = -(25 eta^4 - 48 eta^3 rho + 48 eta^2 rho^2\n                - 32 eta rho^3 + 15 rho^4)/24,\n\nDelta eta_4 = -(10 eta^4 - 20 eta^3 rho + 36 eta^2 rho^2\n                - 20 eta rho^3 + 25 rho^4)/24.\n```\n\nSubstituting into `Q_true(Fx)-Q_true(x)` yields the exact homogeneous radial identities\n\n```text\nDelta Q_4 = -Q_true^2,\n\nDelta Q_5 = Q_true*(5 eta^3 - 43 eta^2 rho\n                    + 4 eta rho^2 - 5 rho^3)/24.\n```\n\n*Owner alias:* `Delta Q_5` is the polynomial `P_5` of `DYAD-ALG-P5-RADIAL` (`dyad-v6.4.22` §6.14), the identity used inside DYAD-THM-PRIM-CTR. Exact equality, together with `Delta Q_4 = -Q_true^2` and vanishing degrees 1–3, is recomputed from `T` in `evidence/numgen/scripts/numgen_v1_21_stage1_checks.py` gate A1 (exact rational arithmetic; negative control fails). The L1 constants of this section are NUMGEN's; no Dyadic ceiling replaces them.\n\nTherefore\n\n```text\nQ_true(Fx)-Q_true(x)\n  = -Q_true^2\n    + Q_true*(5 eta^3 - 43 eta^2 rho + 4 eta rho^2 - 5 rho^3)/24\n    + O(||(rho,eta)||^6).\n```\n\nBecause the theorem is local, choose the neighborhood inside `|eta|<pi`; there `eta_wrap=eta`, so the primitive Taylor coordinate and the canonical wrapped `Q_true` coincide.",
+          "status": "ACTUAL_OWNER_ALIAS_AT_DYAD_6.4.22_AND_MATCHING_LOCAL_REPRESENTATIVE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            249,
+            249
+          ],
+          "text": "**[SG-NG-18] Typed-object non-conflation for radial coefficients.** `[COR v1.20]` Primitive ray burst (`37/40`, carrying the `-(5/24)Q^(5/2)` half-power term) ≠ raw fixed-radius angular mean (`47/54`) ≠ normalized-chart observable ≠ long-orbit backbone. Only the leading `-Q^2` transfers without an explicit representation/observable bridge. Source: Dyadic v6.4.10 `[DEF]` (distinct objects) and `[COR v6.4.10]` (half-power term; averaging operator). The former \"provenance unresolved upstream\" wording is withdrawn.",
+          "status": "TYPED_NONCONFLATION_GUARD"
+        },
+        {
+          "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+          "range": [
+            2156,
+            2156
+          ],
+          "text": "`[DEF]` `[v1.20.8]` `[scope: N-5A-S1-INF]` **Block-sampled primitive amplitude.** In L-BACKBONE, L-PHASE and INF-1, `q_m := Q_true(T^(6m) x)` is the primitive observable at block base point `T^(6m) x` (block index `m`, counted from the start `x`, on the declared tube). It is not the Dyadic normalized-chart variable `q = |z|^2` (SG-NG-18; answers OFN REQ-O09-03).",
+          "status": "PRIMITIVE_BLOCK_Q_NOT_NF_CHART"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "inspected_evidence": [
+    {
+      "path": "evidence/numgen/scripts/numgen_v1_21_stage1_checks.py",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "083645266a736bcb495a383871b5b948923ec97f",
+      "status": "EV-CODE_INSPECTED_NOT_RERUN",
+      "notes": "Gate A1 exact rational Taylor composition, gates and --neg exit1. Release record reports historical positive and negative runs; original recorded SHA-256 not freshly rehashed."
+    },
+    {
+      "path": "records/numgen/NUMGEN_v1_21_RELEASE_RECORD.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "886a36d0417fe2ee876996e39dfe9ad3abce3dff",
+      "status": "EV-SRC-READ_REPORTED_A1_PASS_AND_NEGATIVE_CONTROL",
+      "recorded_script_sha256": "d4aa89dfd4e718a69215a5fccf895fdac6c1287e4529d9a5de7db12fc2d70567"
+    },
+    {
+      "path": "dyad_p2_math_checks.py",
+      "status": "OWNER_M6_AND_SAME_SCRIPT_REVIEWER_REPLAY_REPORTED_ORIGINAL_BYTES_UNVERIFIED",
+      "notes": "Not located in inspected freeze evidence/dyad/scripts listing; upload/corpus-originals-20261123 root query returned 404. No claim of global absence, no archive-member check or historical replay."
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "ref": "954e677d066309b0c297134dfab7bc089d849ff9",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7",
+      "status": "PRIOR_RAY_AND_ANGULAR_MEAN_SCOPE_REFERENCE_NOT_RECOUNTED"
+    }
+  ],
+  "historical_pin_checks": [
+    {
+      "tag": "dyad-v6.4.20",
+      "git_blob": "dd1d12fdee3a4cd8ca42ff8d147f27a2c8f64d66",
+      "range": [
+        815,
+        815
+      ],
+      "status": "EXACT_DECLARATION_MATCH_CURRENT_L787"
+    },
+    {
+      "tag": "dyad-v6.4.22",
+      "git_blob": "3c300a11a6da8725a97d967d0ffececd597985d4",
+      "range": [
+        783,
+        783
+      ],
+      "status": "ACTUAL_NUMGEN_PIN_EXACT_DECLARATION_MATCH_CURRENT_L787"
+    },
+    {
+      "tag": "numgen-v1.21",
+      "git_blob": "034890c49d81e2a1a7fb4f398b7cb26cebde4158",
+      "range": [
+        958,
+        978
+      ],
+      "status": "ALIAS_BLOCK_EXACT_MATCH_CURRENT_NUMGEN_V1.22"
+    }
+  ],
+  "derivation": {
+    "map": "T(r,e)=(r-sin(e),e+exp(r)-1-sin(e)); sixfold truncated composition in Q[r,e]/(r,e)^6.",
+    "radial": "Let F=T^6=id+F3+F4+O(||x||^5), Q=r^2-re+e^2. Quadratic form gives ΔQ=∇Q·F3+∇Q·F4+O(||x||^6); F-id has no degree-two term. Exact vector fourth-order coefficients agree with NUMGEN. The new direct composition verifies both homogeneous terms.",
+    "guards": "P5 is odd; on eta=0, P5=-5rho^5/24, so opposite rays differ. Averaging, analytic remainder constants, exact contraction and physical selection not inferred."
+  },
+  "arithmetic_crosscheck": {
+    "engine": "ECMAScript BigInt exact rational, total degree <=5",
+    "script": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_radial_session_check_20261213.js",
+    "git_blob": "abfecf6ca0a55eb0f8b8d82d3eebc63ac75c7843",
+    "script_chars": 3960,
+    "result": "PASS",
+    "check_count": 12,
+    "pass": 12,
+    "scope": "finite Taylor jet of selected p=6 K=1 map; no numerical sampling, no analytic tail or contraction bound",
+    "executed_result": {
+      "engine": "ECMAScript BigInt exact rational, total degree <=5",
+      "gates": {
+        "origin_fixed": true,
+        "return_linear_identity": true,
+        "vector_quadratic_zero": true,
+        "radial_degrees_0_to_3_zero": true,
+        "radial_degree4_exact": true,
+        "radial_degree5_exact": true,
+        "full_radial_jet_exact": true,
+        "numgen_quartic_vector_exact": true,
+        "grad_Q_quartic_identity": true,
+        "positive_ray_coefficient": true,
+        "opposite_ray_sign": true,
+        "perturbed_reference_rejected": true
+      },
+      "checks": 12,
+      "pass": 12,
+      "radial4": [
+        {
+          "powers": [
+            4,
+            0
+          ],
+          "coefficient": "-1/1"
+        },
+        {
+          "powers": [
+            3,
+            1
+          ],
+          "coefficient": "2/1"
+        },
+        {
+          "powers": [
+            2,
+            2
+          ],
+          "coefficient": "-3/1"
+        },
+        {
+          "powers": [
+            1,
+            3
+          ],
+          "coefficient": "2/1"
+        },
+        {
+          "powers": [
+            0,
+            4
+          ],
+          "coefficient": "-1/1"
+        }
+      ],
+      "radial5": [
+        {
+          "powers": [
+            5,
+            0
+          ],
+          "coefficient": "-5/24"
+        },
+        {
+          "powers": [
+            4,
+            1
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "powers": [
+            3,
+            2
+          ],
+          "coefficient": "-13/6"
+        },
+        {
+          "powers": [
+            2,
+            3
+          ],
+          "coefficient": "13/6"
+        },
+        {
+          "powers": [
+            1,
+            4
+          ],
+          "coefficient": "-2/1"
+        },
+        {
+          "powers": [
+            0,
+            5
+          ],
+          "coefficient": "5/24"
+        }
+      ],
+      "vector4_rho": [
+        {
+          "powers": [
+            4,
+            0
+          ],
+          "coefficient": "-5/8"
+        },
+        {
+          "powers": [
+            3,
+            1
+          ],
+          "coefficient": "4/3"
+        },
+        {
+          "powers": [
+            2,
+            2
+          ],
+          "coefficient": "-2/1"
+        },
+        {
+          "powers": [
+            1,
+            3
+          ],
+          "coefficient": "2/1"
+        },
+        {
+          "powers": [
+            0,
+            4
+          ],
+          "coefficient": "-25/24"
+        }
+      ],
+      "vector4_eta": [
+        {
+          "powers": [
+            4,
+            0
+          ],
+          "coefficient": "-25/24"
+        },
+        {
+          "powers": [
+            3,
+            1
+          ],
+          "coefficient": "5/6"
+        },
+        {
+          "powers": [
+            2,
+            2
+          ],
+          "coefficient": "-3/2"
+        },
+        {
+          "powers": [
+            1,
+            3
+          ],
+          "coefficient": "5/6"
+        },
+        {
+          "powers": [
+            0,
+            4
+          ],
+          "coefficient": "-5/12"
+        }
+      ],
+      "scope": "finite Taylor jet of selected p=6 K=1 map; no numerical sampling, no analytic tail or contraction bound"
+    }
+  },
+  "assertions": {
+    "pinnedScience": true,
+    "claim": true,
+    "sourceBlobs": true,
+    "sourceLocator": true,
+    "home": true,
+    "priorPartition": true,
+    "historical20and22": true,
+    "numgen21alias": true,
+    "receiverPin": true,
+    "scope": true,
+    "remainingScope": true,
+    "arithmetic": true
+  },
+  "limitations": [
+    "No historical M6 or A1 execution in this session, no newly authenticated original SHA-256, no source repin, no independent acceptance, no original-finding closure.",
+    "Degree-five Taylor identity is not a finite-radius remainder certificate, full PRIM-CTR proof, GAP-LOCK proof or exact scalar recurrence. No application, owner verdict or new evidence grade.",
+    "G0 corrected native replay NOT_RUN; G4–G7 OPEN; G8 NOT_READY. Global 446/725 inherited plus one, not a fresh global recount."
+  ]
+}

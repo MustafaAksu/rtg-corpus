@@ -1,0 +1,224 @@
+PASS complete_fixture
+PASS missing_finding
+PASS duplicate_finding
+PASS unknown_finding
+PASS unknown_route
+PASS wrong_l5_disposition
+PASS wrong_l5_line
+PASS missing_edge
+PASS duplicate_edge
+PASS missing_boundary
+PASS utf8_rejected
+PASS unclosed_fence
+PASS fenced_rows_ignored
+PASS repeated_section
+PASS missing_shared_row_key
+PASS misplaced_finding
+PASS unknown_l5_key
+PASS malformed_row
+SELF_TESTS 18/18 PASS (synthetic only)
+{
+  "schema": "atlas-d2-annex-key-check/1",
+  "status": "SESSION_STRUCTURAL_ONLY",
+  "annex_sha256": "3dfd11caff1c836e6e0e3dbc271694a6434b6b981fd56787fb1b0103eb0c3db7",
+  "counts": {
+    "draft_treatment_rows": 65,
+    "l5_proposal_rows": 24,
+    "selected_edge_rows": 16,
+    "physical_l5_rows": 23,
+    "l5_proposals": {
+      "KEEP": 10,
+      "RETIRE": 3,
+      "REWORD": 11
+    }
+  },
+  "row_locators": {
+    "findings": {
+      "A-DYAD-01": 28,
+      "A-DYAD-02": 29,
+      "A-DYAD-03": 30,
+      "A-DYAD-04": 31,
+      "A-DYAD-05": 32,
+      "A-DYAD-06": 33,
+      "A-DYAD-07": 34,
+      "A-DYAD-08": 35,
+      "A-DYAD-09": 36,
+      "A-DYAD-10": 37,
+      "A-DYAD-11": 38,
+      "A-DYAD-12": 39,
+      "A-DYAD-13": 40,
+      "A-DYAD-14": 41,
+      "A-DYAD-15": 42,
+      "A-DYAD-16": 43,
+      "A-DYAD-17": 44,
+      "A-DYAD-18": 45,
+      "A-DYAD-19": 46,
+      "A-DYAD-20": 47,
+      "A-DYAD-21": 48,
+      "A-DYAD-22": 49,
+      "A-DYAD-23": 50,
+      "A-DYAD-24": 51,
+      "A-NUMGEN-01": 52,
+      "A-NUMGEN-02": 53,
+      "A-NUMGEN-03": 54,
+      "A-NUMGEN-04": 55,
+      "A-NUMGEN-05": 56,
+      "A-NUMGEN-06": 57,
+      "A-NUMGEN-07": 58,
+      "A-NUMGEN-08": 59,
+      "A-NUMGEN-09": 60,
+      "A-NUMGEN-10": 61,
+      "A-NUMGEN-11": 62,
+      "A-NUMGEN-12": 63,
+      "A-NUMGEN-13": 64,
+      "A-NUMGEN-14": 65,
+      "A-NUMGEN-15": 66,
+      "A-NUMGEN-16": 67,
+      "A-NUMGEN-17": 68,
+      "A-NUMGEN-18": 69,
+      "A-NUMGEN-19": 70,
+      "A-NUMGEN-20": 71,
+      "A-NUMGEN-21": 72,
+      "A-NUMGEN-22": 73,
+      "A-NUMGEN-23": 74,
+      "A-NUMGEN-24": 75,
+      "A-DZT-01": 76,
+      "A-DZT-02": 77,
+      "A-DZT-03": 78,
+      "A-DZT-04": 79,
+      "A-DZT-05": 80,
+      "A-DZT-06": 81,
+      "A-DZT-07": 82,
+      "A-DZT-08": 83,
+      "A-DZT-09": 84,
+      "A-DZT-10": 85,
+      "A-DZT-11": 86,
+      "A-DZT-12": 87,
+      "A-DZT-13": 88,
+      "A-DZT-14": 89,
+      "A-DZT-15": 90,
+      "A-DZT-16": 91,
+      "A-DZT-17": 92
+    },
+    "l5": {
+      "DYAD.X1": {
+        "line": 100,
+        "proposal": "REWORD"
+      },
+      "NUMGEN.N-A": {
+        "line": 101,
+        "proposal": "REWORD"
+      },
+      "DYAD.X10": {
+        "line": 102,
+        "proposal": "REWORD"
+      },
+      "NUMGEN.N-D": {
+        "line": 103,
+        "proposal": "KEEP"
+      },
+      "NUMGEN.N-B": {
+        "line": 104,
+        "proposal": "KEEP"
+      },
+      "NUMGEN.N-E": {
+        "line": 105,
+        "proposal": "REWORD"
+      },
+      "DYAD.X8": {
+        "line": 106,
+        "proposal": "REWORD"
+      },
+      "DYAD.X2": {
+        "line": 107,
+        "proposal": "KEEP"
+      },
+      "NUMGEN.N-S2": {
+        "line": 108,
+        "proposal": "KEEP"
+      },
+      "NUMGEN.N-L1": {
+        "line": 109,
+        "proposal": "REWORD"
+      },
+      "NUMGEN.N-L2": {
+        "line": 110,
+        "proposal": "KEEP"
+      },
+      "NUMGEN.N-L4": {
+        "line": 111,
+        "proposal": "KEEP"
+      },
+      "NUMGEN.N-SC1": {
+        "line": 112,
+        "proposal": "KEEP"
+      },
+      "NUMGEN.N-R1": {
+        "line": 113,
+        "proposal": "REWORD"
+      },
+      "NUMGEN.N-R2": {
+        "line": 114,
+        "proposal": "REWORD"
+      },
+      "DYAD.X4": {
+        "line": 115,
+        "proposal": "RETIRE"
+      },
+      "DYAD.X6": {
+        "line": 116,
+        "proposal": "RETIRE"
+      },
+      "NUMGEN.N-C": {
+        "line": 117,
+        "proposal": "KEEP"
+      },
+      "NUMGEN.N-F": {
+        "line": 118,
+        "proposal": "REWORD"
+      },
+      "NUMGEN.N-C1": {
+        "line": 119,
+        "proposal": "KEEP"
+      },
+      "NUMGEN.N-D1": {
+        "line": 120,
+        "proposal": "REWORD"
+      },
+      "NUMGEN.N-T1": {
+        "line": 121,
+        "proposal": "REWORD"
+      },
+      "AZ.A5": {
+        "line": 122,
+        "proposal": "KEEP"
+      },
+      "NUMGEN.N-I1": {
+        "line": 123,
+        "proposal": "RETIRE"
+      }
+    },
+    "edges": {
+      "E01": 133,
+      "E02": 134,
+      "E03": 135,
+      "E04": 136,
+      "E05": 137,
+      "E06": 138,
+      "E07": 139,
+      "E08": 140,
+      "E09": 141,
+      "E10": 142,
+      "E11": 143,
+      "E12": 144,
+      "E13": 145,
+      "E14": 146,
+      "E15": 147,
+      "E16": 148
+    }
+  },
+  "source_identity_and_semantic_coverage": "NOT_TESTED",
+  "g0_full_corpus_inventory": "NOT_EXECUTED_BY_THIS_TOOL",
+  "independent_acceptances": 0,
+  "ready_for_receiving_review": false
+}

@@ -1,0 +1,842 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.10f.2",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN06",
+  "claim": "00187",
+  "parent": "c79ed15de2c80565a0aaf54771665e29104dadf5",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "TDRG": {
+      "tag": "tdrg-v2.13",
+      "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+      "commit": "4e6bac05c2559716af8dde8d6cefafb6447447dd",
+      "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+      "bytes": 157863,
+      "lines_LF": 1199,
+      "manifest_sha256": "98b4cba5ecb30f23f9dd97be27a7896191aa514ddefc402fd129ea673f0357f6",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_discrete_historical.json",
+    "git_blob": "1562d515132d5d99a7d9a307f79dd338ed84bb86"
+  },
+  "D5": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+    "git_blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec"
+  },
+  "B7b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+    "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_engine_motif_artifact_homes_20261210.json",
+    "git_blob": "e5caac1b51563d10bbba674dc1a2299209882808"
+  },
+  "scope": {
+    "selected_prior_identities": 4,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 397,
+    "cumulative_B9_dispositions": 401,
+    "remaining_prior_identity_rows": 324,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 0,
+    "proposed_evidence_references": 4,
+    "proposed_exclusions": 0,
+    "selected_missing_original": 4,
+    "TDRG_prior_rows_with_B9_dispositions": 77,
+    "TDRG_remaining_definition_rows": 0,
+    "TDRG_remaining_claim_rows": 0,
+    "TDRG_remaining_lifecycle_rows": 0,
+    "TDRG_remaining_export_rows": 0,
+    "TDRG_remaining_artifact_rows": 4
+  },
+  "records": [
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ART-KINEMATIC-CERTS",
+      "home": 1391,
+      "layer": "D5.L5",
+      "type": "PROPOSED_EVIDENCE_REFERENCE",
+      "route": "SOURCE_REPORTED_MISSING_ORIGINAL",
+      "action": "RETAIN_EXACT_MISSING_CERTIFICATE_KEY",
+      "scope": "- [RID: TDRG-ART-KINEMATIC-CERTS] :: genesis-layer lemma certificates (LEM-REACH, LEM-NOANNIHIL, LEM-RETRIG, first-return period) :: finite exhaustive verification as reported in v2.12 (77,552 band cases, even $N\\le40$; zero failures) :: **missing** — session-certified in an earlier session; no original located. The lemmas keep their algebraic arguments in §6.5; the finite verification is `EV-SRC-REPORTED`.",
+      "repair": "Owner §8 reports earlier session certification, 77,552 band cases for even N≤40, zero failures; original script/output not located. Keep exact artifact RID at D5.G11, separately from written reachability, free non-annihilation, retrigger and first-return algebra. Preserve strict narrow-band guard, exact antipode versus band entry versus realized retrigger, relative recurrence versus absolute labelled state, source-reported finite domain and boundary convention. The reported case count is not a newly enumerated denominator or proof that each lemma used the same loop. A-TDRG-04 audit counterexample and later static checks are independent contributions, not recovery; no new finite test or result-grade change. Prior upload hash receipt suggests planned consolidation name tdrg_kinematic_certs.py, not an authenticated original filename.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-04",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen registry, written claims, related records and scoped filename search; numerical original EV-SRC-REPORTED / EV-NOT-RERUN, missing. No original byte or output authentication.",
+      "evidence_binding_state": "PENDING_G5; MISSING_ORIGINAL_NOT_AUTHENTICATED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 952,
+        "decl_text": "- [RID: TDRG-ART-KINEMATIC-CERTS] :: genesis-layer lemma certificates (LEM-REACH, LEM-NOANNIHIL, LEM-RETRIG, first-return period) :: finite exhaustive verification as reported in v2.12 (77,552 band cases, even $N\\le40$; zero failures) :: **missing** — session-certified in an earlier session; no original located. The lemmas keep their algebraic arguments in §6.5; the finite verification is `EV-SRC-REPORTED`.",
+        "statement_ranges": [
+          [
+            944,
+            944
+          ],
+          [
+            952,
+            952
+          ],
+          [
+            621,
+            640
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              944,
+              944
+            ],
+            "text": "Custody states (Methodology v1.4 §12): **placed** — in the repository, path and SHA-256; **replayed** — an output reproduced byte-for-byte from a placed input; **held** — outside the repository with SHA-256 recorded; **missing** — no original located. Held files are never reconstructed; a re-derivation is an independent contribution, not a recovery. *(hash check `records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md`.)*"
+          },
+          {
+            "range": [
+              952,
+              952
+            ],
+            "text": "- [RID: TDRG-ART-KINEMATIC-CERTS] :: genesis-layer lemma certificates (LEM-REACH, LEM-NOANNIHIL, LEM-RETRIG, first-return period) :: finite exhaustive verification as reported in v2.12 (77,552 band cases, even $N\\le40$; zero failures) :: **missing** — session-certified in an earlier session; no original located. The lemmas keep their algebraic arguments in §6.5; the finite verification is `EV-SRC-REPORTED`."
+          },
+          {
+            "range": [
+              621,
+              640
+            ],
+            "text": "`[DEF]` Two-node state: $X_n = (\\Delta_n, \\delta_{A,n}, \\delta_{B,n}) \\in \\mathbb{Z}_N^3$.\n\n`[THM]` [RID: TDRG-THM-REACHABILITY-K0] **Reachability condition** ($k=0$): interaction occurs iff $\\gcd(d, N) \\mid (N/2 - \\Delta_0)$.\n\n`[ALG]` `[NUM exhaustive: all even $N\\le40$, all $(d,\\Delta_0)$, $k$ through the narrow-band regime]` [RID: TDRG-ALG-LEM-REACH] **LEM-REACH — band-form reachability.** The free orbit $\\Delta_t=\\Delta_0+td \\bmod N$ equals the coset $\\Delta_0+g\\mathbb{Z}_N$, $g=\\gcd(d,N)$. Hence: exact antipode reachable $\\iff g\\mid(N/2-\\Delta_0)$ (the $k=0$ theorem above), and band reachable $\\iff \\mathcal{D}_k\\cap(\\Delta_0+g\\mathbb{Z}_N)\\neq\\varnothing \\iff \\operatorname{dist}_N(N/2-\\Delta_0,\\,g\\mathbb{Z}_N)\\le k$. Geometric reading (`[INTERP]`, OFN-DIST-ZN scope): a uniformly winding relation visits a regular orbit-lattice of spacing $g$ on $C_N$; reachability is lattice–arc intersection. Supersedes any \"every nontrivial orbit sweeps the band\" reading — orbits confined to non-intersecting cosets are permanent superselection sectors at $k>0$ as well.\n\n`[ALG]` `[NUM exhaustive: $N=2$–$40$, all $(\\Delta_0,d_0)$]` `[scope: free inertia between events]` [RID: TDRG-ALG-LEM-NOANNIHIL] **LEM-NOANNIHIL — no free annihilation.** With the relational dyad state $(\\Delta,d)$ and free evolution $F(\\Delta,d)=(\\Delta+d,\\,d)$, the $d$-component is invariant; therefore $F^t(\\Delta_0,d_0)=(0,0)\\iff(\\Delta_0,d_0)=(0,0)$. Every non-null dyad is non-annihilating under free evolution; annihilation, if it exists at all, is event-mediated only. Annihilation is *defined* as return to the null state $(0,0)$, not merely $\\Delta=0$: phase coincidence with nonzero relative advance is a distinct relational state. This lemma replaces the former \"trap / obstruction to annihilation\" axiom at the ontology layer (imported by `RTG_ONTOLOGICAL_FOUNDATIONS` v0.12 as IMP-O08-06).\n\n`[ALG]` `[NUM exhaustive: even $N\\le40$, $k\\le N/6$]` `[scope: isolated dyad, CONV-TICK semantics]` [RID: TDRG-ALG-LEM-RETRIG] **LEM-RETRIG — two-node retrigger / binding threshold.** For band offset $\\varepsilon=\\Delta-N/2\\in B_k=[-k,k]$, a swap maps $d\\mapsto-d$ and the next offset is $\\varepsilon'=\\varepsilon-d$. Retrigger condition: $\\varepsilon\\in B_k\\cap(B_k+d)$; a retrigger offset exists iff $|d|_c\\le2k$; all offsets retrigger iff $d=0$. If the realized impact offset lies in the overlap, the isolated dyad forms an **exact bound state of period dividing 2**, $(\\varepsilon,d)\\leftrightarrow(\\varepsilon-d,-d)$ (exact because CONV-TICK applies the swap against the snapshot with no same-tick re-advance); its least period is 2 for $d\\neq0$, and $d=0$ is a fixed point $(\\varepsilon,0)$ at which the swap fires on every tick. The retrigger band $|d|_c\\le2k<N/3$ never reaches $d\\equiv N/2$, so no other degenerate case occurs. $k$ acts as a binding threshold; binding is impact-phase dependent. `[scope: isolated two-node dynamics — see SG-11]`.\n\n`[RESULT]` `[from: THM]` Noninteracting two-node sectors are superselection sectors. **(v2.12 note:** strict superselection is a two-node statement; in $N\\ge3$ universes events change individual $\\delta$ tokens and births add relational channels, so pairwise sectors are not invariant — see LEM-SPECCONS §6.12 for the exact three-node conservation law that replaces it.)\n\n`[ALG structure]` Two-node regimes:\n\n| Regime | Condition | Behavior |\n|---|---|---|\n| Superselection | antipode unreachable | no interaction |\n| Global bounce | antipode hit exactly | reversible bounce |\n| Boundary jitter | $k>0$, band hit | localized two-step trap |\n| Retrigger bound state (period dividing 2) | $\\varepsilon\\in B_k\\cap(B_k+d)$, $|d|_c\\le2k$ | exact retrigger: a 2-cycle for $d\\neq0$, a fixed point for $d=0$ (LEM-RETRIG) |"
+          }
+        ],
+        "file_locators": [
+          {
+            "path": null,
+            "git_blob": null,
+            "bytes": null,
+            "manifest_sha256": null,
+            "locator_state": "OWNER_REPORTED_MISSING; ORIGINAL_NOT_LOCATED_IN_BOUNDED_NAME_SEARCH"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L5",
+        "line": 1391,
+        "id": "TDRG-ART-KINEMATIC-CERTS",
+        "old_text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+        "type": "PROPOSED_EVIDENCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; MISSING_ORIGINAL_NOT_AUTHENTICATED",
+        "attachment_note": "Separate full RID-keyed missing-custody attachment; no new scientific node."
+      },
+      "prior_candidates": [
+        [
+          1391,
+          "D5.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ART-SPECCONS",
+      "home": 1391,
+      "layer": "D5.L5",
+      "type": "PROPOSED_EVIDENCE_REFERENCE",
+      "route": "SOURCE_REPORTED_MISSING_ORIGINAL",
+      "action": "EXPAND_MISSING_ORIGINAL_KEY_KEEP_WRITTEN_ALG_SEPARATE",
+      "scope": "- [RID: TDRG-ART-SPECCONS] :: LEM-SPECCONS verification (signed-permutation argument; 3000 random ICs × 500 steps) :: **missing**; the algebraic argument stands in §6.12; the sampled verification is `EV-SRC-REPORTED`.",
+      "repair": "Owner reported sampled verification 3000 random ICs × 500 steps, zero violations; original unavailable. Retain exact written signed-permutation multiset proof for three-node no-birth dynamics and separate any-node birth-free algebra, gcd consequence only, identity of extended balanced tie. Do not infer sampled campaign identity, actual inspected step count, random seed, coverage of new orientation or a birth invariant. Later token-law checker, orientation census and prior audit subgroup/gcd result are distinct evidence objects, not this original sampled suite. Expand shorthand -SPECCONS at custody line L1391; retain full-dynamics invariant and relational status OPEN.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-09",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen registry, written claims, related records and scoped filename search; numerical original EV-SRC-REPORTED / EV-NOT-RERUN, missing. No original byte or output authentication.",
+      "evidence_binding_state": "PENDING_G5; MISSING_ORIGINAL_NOT_AUTHENTICATED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 953,
+        "decl_text": "- [RID: TDRG-ART-SPECCONS] :: LEM-SPECCONS verification (signed-permutation argument; 3000 random ICs × 500 steps) :: **missing**; the algebraic argument stands in §6.12; the sampled verification is `EV-SRC-REPORTED`.",
+        "statement_ranges": [
+          [
+            944,
+            944
+          ],
+          [
+            953,
+            953
+          ],
+          [
+            801,
+            807
+          ],
+          [
+            855,
+            861
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              944,
+              944
+            ],
+            "text": "Custody states (Methodology v1.4 §12): **placed** — in the repository, path and SHA-256; **replayed** — an output reproduced byte-for-byte from a placed input; **held** — outside the repository with SHA-256 recorded; **missing** — no original located. Held files are never reconstructed; a re-derivation is an independent contribution, not a recovery. *(hash check `records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md`.)*"
+          },
+          {
+            "range": [
+              953,
+              953
+            ],
+            "text": "- [RID: TDRG-ART-SPECCONS] :: LEM-SPECCONS verification (signed-permutation argument; 3000 random ICs × 500 steps) :: **missing**; the algebraic argument stands in §6.12; the sampled verification is `EV-SRC-REPORTED`."
+          },
+          {
+            "range": [
+              801,
+              807
+            ],
+            "text": "### §6.12 Three-Node Universe and BIND3 Certification `[ALG]` — mixed content (exact lemma and enumerations; numerical suites) {#sec-6-12-threenode}\n\n> **[SG-11, SG-12, SG-13 apply.]** All results in this section are scoped to the three-node, no-birth universe under `bound_symmetric` with canonical v18 conventions (CONV-TICK, CONV-P3CYC) unless stated otherwise. The enumerations and suites were run with the v18 path orientation (label-dependent at $S=0\\wedge E\\equiv N/2$; replaced by TDRG-DEF-ORIENT): their numbers carry `[conv: v18 path orientation]` and are not rerun (`EV-NOT-RERUN`; census bound in the orientation-covariance block at the end of this section). LEM-SPECCONS is unaffected (ties act as identity).\n\n`[ALG]` `[NUM: 3000 random ICs × 500 steps, zero violations]` `[scope: 3 nodes, no star blow-up]` [RID: TDRG-ALG-LEM-SPECCONS] **LEM-SPECCONS — conservation of the relational advance spectrum.** Define pairwise advances $d_{AB}=\\delta_A-\\delta_B$, $d_{BC}=\\delta_B-\\delta_C$, $d_{CA}=\\delta_C-\\delta_A$, with $d_{AB}+d_{BC}+d_{CA}\\equiv0\\pmod N$. Free advance leaves $\\delta$ unchanged; the antipodal swap acts on the difference triple as a signed transposition; the $P_3$ successor-shift acts as a cyclic permutation; balanced ties act as identity. Every event is therefore a signed permutation of the difference triple, and the multiset\n$$\\{|d_{AB}|_c,\\ |d_{BC}|_c,\\ |d_{CA}|_c\\}$$\nis **exactly conserved** — therefore, in particular, the multiset of orbit-lattice spacings $\\{\\gcd(d_{ij},N)\\}$ is conserved *(the converse fails — at $N=24$, $|d|_c=1$ and $|d|_c=5$ share $\\gcd=1$)*. Under TDRG-DEF-ORIENT the extended balanced tie also acts as identity, so the lemma holds unchanged. Geometric reading (`[INTERP]`): the three-node universe has a conserved stock of pairwise orbit-lattice spacings on $C_N$; events reassign lattices to pairs, never create, destroy, or rescale them. **Generalization**: the $n$-node birth-free statement is proved, TDRG-ALG-SPECCONS-N (§6.13), replacing the former conjecture; across star blow-up the update is exact but not determined by the spectrum (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED), and a spectrum-level invariant of the full dynamics is `[OPEN]` (SG-12)."
+          },
+          {
+            "range": [
+              855,
+              861
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-TOKEN-CENSUS-LAW] **Signed token alphabet and census law.** Let $A_0$ be the set of initial tokens, $S_0=A_0\\cup(-A_0)$, and $c_t(y)$ the number of nodes with token $y$ at tick $t$. Under TDRG-ALG-EVENT-INVENTORY: (i) $\\delta_i(t)\\in S_0$ for every node and tick, so at most $|S_0|\\le2|A_0|$ distinct tokens ever occur; (ii) a tick whose births have centre snapshot tokens $x_1,\\dots,x_m$ changes the census by $c_{t+1}(y)-c_t(y)=\\#\\{a: y\\equiv-x_a\\}$, so $c_t$ is coordinatewise non-decreasing and $\\sum_y c_t(y)=M_t$; (iii) the set of signed classes present, $\\mathcal I(X_t)=\\{[\\delta_i]_\\pm\\}$ with $[x]_\\pm=\\{x,-x\\}$, is invariant at every tick, births included: $\\mathcal I(X_t)=\\{[a]_\\pm: a\\in A_0\\}$. *Proof.* (a) and (b) leave the multiset of tokens unchanged; in (c) the centre's $x$ becomes $-x$ and the newborn adds $x$, a net gain of one $-x$; distinct centres compose; (i) follows by induction because $S_0=-S_0$. (iii): by (ii) no token count decreases, so no class disappears, and a birth adds only $-x$, whose class $[x]_\\pm$ is already present at the centre. ∎ The object is the global multiset, not node identity: the centre's own token is not conserved. Item (iii) was pointed out by the ChatGPT co-owner change-focused review (PR #250).\n\n`[ALG]` [RID: TDRG-ALG-BIRTH-SPECTRUM-INJECTION] **Birth update of the advance spectrum.** Let $C_t$ be the token multiset before the tick and $D(C)$ the multiset of $|y-y'|_c$ over unordered pairs of $C$. With births at centre snapshot tokens $x_1,\\dots,x_m$: $C_{t+1}=C_t\\uplus\\{-x_1,\\dots,-x_m\\}$ and $$D(C_{t+1})=D(C_t)\\uplus\\{|x_a+y|_c: 1\\le a\\le m,\\ y\\in C_t\\}\\uplus\\{|x_a-x_b|_c: a<b\\},$$ which adds $mM_t+\\binom m2$ entries; the token sum changes by $-\\sum_a x_a \\pmod N$. *Proof:* census law (ii) and $|{-x_a}-y|_c=|x_a+y|_c$. ∎ This is an identity of unlabelled multisets, not a list of edges at the newborn: the centre's own differences change ($|x-y|_c\\to|x+y|_c$) and the identity holds only after the centre's and the newborn's contributions are combined. Applying the one-birth form $m$ times against the pre-tick multiset would miss the newborn–newborn pairs.\n\n`[ALG]` [RID: TDRG-ALG-SPECCONS-N] **$n$-node birth-free conservation.** On any tick without a star event, for any number of nodes, the token multiset and hence $\\{|d_{ij}|_c\\}_{i<j}$ are exactly conserved. *Proof:* only events (a) and (b) occur. ∎ This proves the $n$-node generalization that LEM-SPECCONS recorded as conjectured (§6.12); for three nodes it is LEM-SPECCONS.\n\n`[ALG]` [RID: TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED] **The spectrum alone does not determine its birth update.** At $N=24$, $C=(1,3,4,5)$ and $C'=(2,4,5,6)$ have $D(C)=D(C')=\\{1,1,2,2,3,4\\}$; a birth at the centre with token $1$, respectively $2$, adds $\\{2,4,5,6\\}$, respectively $\\{4,6,7,8\\}$. Both are realised on the pinned engine with one geometry ($k=1$, post-advance $\\theta=(0,11,12,13)$, a $K_{1,3}$ at centre 0; fixture F2 of TDRG-NUM-TOKEN-LAW-CHECK). So $D_{t+1}$ is not a function of $D_t$: the update needs the centre token(s) and the census. $C'=C+1$ is a common token shift: $D$ is shift-invariant and the star map is not (imported Finding A, §7). Counterexample from the ChatGPT co-owner review (`records/tdrg/TDRG_OWNER_INBOX_DISPOSITION_20261112_claude01SKePJ.md` §7.2)."
+          }
+        ],
+        "file_locators": [
+          {
+            "path": null,
+            "git_blob": null,
+            "bytes": null,
+            "manifest_sha256": null,
+            "locator_state": "OWNER_REPORTED_MISSING; ORIGINAL_NOT_LOCATED_IN_BOUNDED_NAME_SEARCH"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L5",
+        "line": 1391,
+        "id": "TDRG-ART-SPECCONS",
+        "old_text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+        "type": "PROPOSED_EVIDENCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; MISSING_ORIGINAL_NOT_AUTHENTICATED",
+        "attachment_note": "Separate full RID-keyed missing-custody attachment; no new scientific node."
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+        "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee",
+        "row_index": 127,
+        "record": {
+          "owner": "TDRG",
+          "artifact_id": "TDRG-ART-SPECCONS",
+          "prior_source_line": 953,
+          "prior_plan": "— | Typed evidence link/custody in D5.G11; add exact identity at custody entry; preserve held/missing status",
+          "source_registration": [
+            {
+              "line": 953,
+              "text": "- [RID: TDRG-ART-SPECCONS] :: LEM-SPECCONS verification (signed-permutation argument; 3000 random ICs × 500 steps) :: **missing**; the algebraic argument stands in §6.12; the sampled verification is `EV-SRC-REPORTED`."
+            }
+          ],
+          "source_other_id_occurrences": [],
+          "source_printed_filenames": [],
+          "tree_locator_state": "NO_EXTRACTED_FILENAME",
+          "atlas_filename_mentions": [],
+          "proposed_atlas_loci": [
+            {
+              "line": 1391,
+              "excerpt": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKE"
+            }
+          ],
+          "evidence_route": "CUSTODY_GAP",
+          "scope_note": "Original sampled verification missing, written algebra separate; not reproduced.",
+          "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+        }
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ART-BIND3-N24K1",
+      "home": 1391,
+      "layer": "D5.L5",
+      "type": "PROPOSED_EVIDENCE_REFERENCE",
+      "route": "SOURCE_REPORTED_MISSING_ORIGINAL",
+      "action": "EXPAND_MISSING_ENUMERATION_KEY_DISTINGUISH_NUMGEN_REPRODUCTION",
+      "scope": "- [RID: TDRG-ART-BIND3-N24K1] :: BIND3-CYCLE-N24K1 exact enumeration (3456 post-advance ICs, both $P_3$ conventions; taxonomy, d-resolved anatomy, transfer, period spectrum) :: **missing**; the numbers are `EV-SRC-REPORTED` and carry `[conv: v18 path orientation]`.",
+      "repair": "Owner original enumeration and IC construction missing. Retain published 3456 retrigger-entry ICs (N24,k1; both P3 conventions), 3332 scatter/124 pure, reported transfer81.8%, period/preperiod summaries; 10368 one-pass control family separate. Historical v18 orientation, not rerun by owner. NUMGEN v3 status is historical incomplete reconstruction; v5 code/log read and frozen paths identified: reported cardinalities and d-multiplicities, median period138/max1638,79 lengths, median preperiod0/max830, K3=0, six dominant lengths, taxonomy 124/3332 agree. v5 reconstructed IC pairing remains not owner-verified; bond-transfer readings 2879/3456 (83.3%) vs 2826/3456 (81.8%) both computed and neither selected. No original per-seed transport map or owner classifier recovered. Later NUMGEN frozen DISC-1 panel is its own defined seed contract (same 3456 raw seeds across k0–3, no bond-transfer classifier), source reports v18 one-step equality over 331776 states per k and independent recount of22 passing seeds. v1.22 L2761 explicitly says available reproductions are not original owner artifact. Current DISC-1 finite closure distinct from older v3 blocked status; P2 re-annotation L1971 is separate (158/158 controls, DISC2 40 exposed/20 changed/124 of136 PASS, DISC1 0/22 exposed/changed, ten labels unchanged). No retrospective Census-1 admission or M4 clearance. Whole reduced-universe 4.9% exposure bound not measured original-panel exposure. No replay or newly authenticated output.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-04",
+        "A-TDRG-05",
+        "A-TDRG-10",
+        "A-TDRG-20",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen registry, written claims, related records and scoped filename search; numerical original EV-SRC-REPORTED / EV-NOT-RERUN, missing. No original byte or output authentication.",
+      "evidence_binding_state": "PENDING_G5; MISSING_ORIGINAL_NOT_AUTHENTICATED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 954,
+        "decl_text": "- [RID: TDRG-ART-BIND3-N24K1] :: BIND3-CYCLE-N24K1 exact enumeration (3456 post-advance ICs, both $P_3$ conventions; taxonomy, d-resolved anatomy, transfer, period spectrum) :: **missing**; the numbers are `EV-SRC-REPORTED` and carry `[conv: v18 path orientation]`.",
+        "statement_ranges": [
+          [
+            944,
+            944
+          ],
+          [
+            954,
+            954
+          ],
+          [
+            801,
+            821
+          ],
+          [
+            837,
+            843
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              944,
+              944
+            ],
+            "text": "Custody states (Methodology v1.4 §12): **placed** — in the repository, path and SHA-256; **replayed** — an output reproduced byte-for-byte from a placed input; **held** — outside the repository with SHA-256 recorded; **missing** — no original located. Held files are never reconstructed; a re-derivation is an independent contribution, not a recovery. *(hash check `records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md`.)*"
+          },
+          {
+            "range": [
+              954,
+              954
+            ],
+            "text": "- [RID: TDRG-ART-BIND3-N24K1] :: BIND3-CYCLE-N24K1 exact enumeration (3456 post-advance ICs, both $P_3$ conventions; taxonomy, d-resolved anatomy, transfer, period spectrum) :: **missing**; the numbers are `EV-SRC-REPORTED` and carry `[conv: v18 path orientation]`."
+          },
+          {
+            "range": [
+              801,
+              821
+            ],
+            "text": "### §6.12 Three-Node Universe and BIND3 Certification `[ALG]` — mixed content (exact lemma and enumerations; numerical suites) {#sec-6-12-threenode}\n\n> **[SG-11, SG-12, SG-13 apply.]** All results in this section are scoped to the three-node, no-birth universe under `bound_symmetric` with canonical v18 conventions (CONV-TICK, CONV-P3CYC) unless stated otherwise. The enumerations and suites were run with the v18 path orientation (label-dependent at $S=0\\wedge E\\equiv N/2$; replaced by TDRG-DEF-ORIENT): their numbers carry `[conv: v18 path orientation]` and are not rerun (`EV-NOT-RERUN`; census bound in the orientation-covariance block at the end of this section). LEM-SPECCONS is unaffected (ties act as identity).\n\n`[ALG]` `[NUM: 3000 random ICs × 500 steps, zero violations]` `[scope: 3 nodes, no star blow-up]` [RID: TDRG-ALG-LEM-SPECCONS] **LEM-SPECCONS — conservation of the relational advance spectrum.** Define pairwise advances $d_{AB}=\\delta_A-\\delta_B$, $d_{BC}=\\delta_B-\\delta_C$, $d_{CA}=\\delta_C-\\delta_A$, with $d_{AB}+d_{BC}+d_{CA}\\equiv0\\pmod N$. Free advance leaves $\\delta$ unchanged; the antipodal swap acts on the difference triple as a signed transposition; the $P_3$ successor-shift acts as a cyclic permutation; balanced ties act as identity. Every event is therefore a signed permutation of the difference triple, and the multiset\n$$\\{|d_{AB}|_c,\\ |d_{BC}|_c,\\ |d_{CA}|_c\\}$$\nis **exactly conserved** — therefore, in particular, the multiset of orbit-lattice spacings $\\{\\gcd(d_{ij},N)\\}$ is conserved *(the converse fails — at $N=24$, $|d|_c=1$ and $|d|_c=5$ share $\\gcd=1$)*. Under TDRG-DEF-ORIENT the extended balanced tie also acts as identity, so the lemma holds unchanged. Geometric reading (`[INTERP]`): the three-node universe has a conserved stock of pairwise orbit-lattice spacings on $C_N$; events reassign lattices to pairs, never create, destroy, or rescale them. **Generalization**: the $n$-node birth-free statement is proved, TDRG-ALG-SPECCONS-N (§6.13), replacing the former conjecture; across star blow-up the update is exact but not determined by the spectrum (TDRG-ALG-BIRTH-SPECTRUM-INJECTION, TDRG-ALG-BIRTH-SPECTRUM-NOT-CLOSED), and a spectrum-level invariant of the full dynamics is `[OPEN]` (SG-12).\n\n`[ALG]` `[scope: $N=24$, $k=1$, post-advance BIND3 ICs, exact cycle enumeration, 3456 ICs, both $P_3$ conventions]` `[conv: v18 path orientation]` [RID: TDRG-ALG-BIND3-CYCLE-N24K1] **BIND3-CYCLE-N24K1 — exact certification.** Exact finite-state cycle enumeration replaces all prior horizon-based BIND3 classifications (which are superseded as windowing-contaminated). A two-node period-2 dyad is **not a persistent primitive** in the three-node universe. Exact class taxonomy: multi-pair recurrent scattering cycles **96.4%**; pure AB-bound cycles **3.6%**; free and single-pair-partial cycles **0%**. Bond transfer occurs inside the exact cycle of **81.8%** of ICs. Cycle structure: median preperiod 0 (max 830); median period 138, max 1638, 79 distinct lengths (dominant: 15, 48, 357, 396, 228, 1638). $K_3$ fully defective components: **0** across all periods, consistent with narrow-band exclusion ($k<N/6$). The coarse class taxonomy is identical under both $P_3$ rotation conventions (3332/124 in each); trajectory-level outcomes are convention-sensitive, hence CONV-P3CYC.\n\n`[ALG]` `[scope: $N=24$, $k=1$]` `[conv: v18 path orientation]` **d-resolved anatomy — primary retrigger-entry family plus supplementary one-pass family.**\n\n| $d$ | $\\gcd(d,N)$ | $|d|_c$ | ICs | pure AB % | scatter % | transfer % | $\\langle f_{AB}\\rangle$ | $\\langle f_{AC/BC}\\rangle$ |\n|---|---|---|---|---|---|---|---|---|\n| ±1 | 1 | 1 | 1152×2 | 0.0 | 100.0 | 82.4 | 0.290 | 0.167 |\n| ±2 | 2 | 2 | 576×2 | 10.8 | 89.2 | 80.6 | 0.319 | 0.125 |\n| ±3 | 3 | 3 | 1728×2 | 0.0 | 100.0 | 97.9 | 0.143 | 0.140 |\n| ±4 | 4 | 4 | 1728×2 | 0.0 | 100.0 | 90.0 | 0.155 | 0.130 |\n| ±5 | 1 | 5 | 1728×2 | 0.0 | 100.0 | 97.6 | 0.139 | 0.131 |\n\nRows $|d|_c\\le2$ are retrigger-entry ICs (totaling the 3456 of the headline certification); $|d|_c\\ge3$ are one-pass supplementary ICs (10368). **The 96.4% / 3.6% BIND3-CYCLE headline percentages refer only to the $|d|_c\\le2$ retrigger-entry family. Rows $|d|_c\\ge3$ are the supplementary regeneration-control family and must not be pooled into the headline taxonomy.** Exact $\\pm d$ mirror symmetry of the class inventory holds in both families (mirror-inventory check: PASS). *(this is not node-relabelling covariance (SG-14), and the step itself is not mirror-equivariant at $P_3$ events — TDRG-ALG-MIRROR-NOT-STEP-SYMMETRY, below.)*"
+          },
+          {
+            "range": [
+              837,
+              843
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-ORIENT-ANTIPODAL-FIXTURE] `[scope: one explicit state; pinned v18 engine]` **The v2.12.13/v18 orientation is not relabelling-covariant.** $N=24$, $k=1$, $\\theta_{\\rm pre}=(0,11,12)$, $\\delta=(0,1,12)$: after the advance $\\theta=(0,12,0)$; the defect graph is the path $0$–$1$–$2$ with $S=0$ and $E=+12=N/2$ under both listings. Exchanging the endpoint labels changes the v18 outcome (it gives $\\delta'=(1,12,0)$, which is not the relabelled image of the outcome in the other labelling); under TDRG-DEF-ORIENT the event is a balanced tie and the step is equivariant (the recorded G-alternative gives $\\delta'=(12,0,1)$, also equivariant). Evidence: `evidence/tdrg/disposition/antipodal_fixture.txt` (`c47d78b9…`); checker `evidence/tdrg/scripts/check_tdrg_v2_12_14.py`, gate C10 (negative control).\n\n`[NUM]` [RID: TDRG-NUM-ORIENT-EQUIVARIANCE-N24] `[scope: N=24; three nodes exhaustive over the 331,776 gauge-reduced states (θ₀=δ₀=0) at k=1 and k=3, generators (01) and (12) of S₃; four nodes, 100,000 random (state, k∈{1,2,3}, permutation∈S₄) samples; bound_symmetric, and largest_center at four nodes; the pinned engine's own step_universe with only orient_path exchanged]` **Relabelling equivariance of the step.** Failures per generator: v18 72 / 72 at $k=1$ and 168 / 168 at $k=3$; TDRG-DEF-ORIENT 0; the G-alternative 0. Four nodes: v18 112 failures; TDRG-DEF-ORIENT and the G-alternative 0. Global phase shift: 0 failures in every variant (1/97 sample). Evidence: `evidence/tdrg/disposition/owner_relabel_equivariance_check.py` (`2f54e0fc…`), output `owner_relabel_equivariance_check_output.txt` (`a0b33690…`). A finite check, not a theorem for all $N$ or all policies.\n\n`[NUM]` `[scope: N=24, k=1, three nodes, the whole gauge-reduced state space; atlas independent check]` **Census bound for results computed under v18.** Under the v18 completion, 77 of 9,800 eventual cycles contain a listing-dependent event and 16,322 of 331,776 states (4.9 %) flow into such a cycle; under the extended tie the same universe has 9,789 eventual cycles, 66 of which contain a tie event on the stratum. Whether any of the 3,456 retrigger-entry or 10,368 one-pass BIND3 ICs reaches the stratum is not determined (the IC construction script is missing, §8). Source: `evidence/atlas/tdrg/atlas_tdrg_orientation_covariance_check.py` (`5684da96…`), results `atlas_tdrg_orientation_covariance_check.json` (`2d15b12f…`), rerun byte-identically by the owner session (owner disposition record claude01SKePJ, §5 (i)).\n\n`[NUM]` `[scope: NUMGEN DISC-2 ratified panel, 136 witnesses; atlas rerun of NUMGEN's audit verdict logic]` **DISC-2 witness effect.** 40 witnesses touch the stratum; under TDRG-DEF-ORIENT **20 of 136** records change verdict or class (for comparison: reverse completion 10, G-alternative 12); the ten admitted labels are unchanged; the 96 unexposed witnesses are unchanged by construction. DISC-1 and other panels are not covered; re-annotation is NUMGEN's."
+          }
+        ],
+        "file_locators": [
+          {
+            "path": null,
+            "git_blob": null,
+            "bytes": null,
+            "manifest_sha256": null,
+            "locator_state": "OWNER_REPORTED_MISSING; ORIGINAL_NOT_LOCATED_IN_BOUNDED_NAME_SEARCH"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L5",
+        "line": 1391,
+        "id": "TDRG-ART-BIND3-N24K1",
+        "old_text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+        "type": "PROPOSED_EVIDENCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; MISSING_ORIGINAL_NOT_AUTHENTICATED",
+        "attachment_note": "Separate full RID-keyed missing-custody attachment; no new scientific node."
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+        "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee",
+        "row_index": 128,
+        "record": {
+          "owner": "TDRG",
+          "artifact_id": "TDRG-ART-BIND3-N24K1",
+          "prior_source_line": 954,
+          "prior_plan": "— | Typed evidence link/custody in D5.G11; add exact identity at custody entry; preserve held/missing status",
+          "source_registration": [
+            {
+              "line": 954,
+              "text": "- [RID: TDRG-ART-BIND3-N24K1] :: BIND3-CYCLE-N24K1 exact enumeration (3456 post-advance ICs, both $P_3$ conventions; taxonomy, d-resolved anatomy, transfer, period spectrum) :: **missing**; the numbers are `EV-SRC-REPORTED` and carry `[conv: v18 path orientation]`."
+            }
+          ],
+          "source_other_id_occurrences": [],
+          "source_printed_filenames": [],
+          "tree_locator_state": "NO_EXTRACTED_FILENAME",
+          "atlas_filename_mentions": [],
+          "proposed_atlas_loci": [
+            {
+              "line": 1339,
+              "excerpt": "TDRG-NUM-BIND3-MEMORY-PARITY NUM strong (alias BIND3-MEMORY-PARITY; +COR; [conv: v18 path orientation]) | unstratified f_AB≈0.30 vs 0.15 claim composition-mixed; odd-advance bonds no bias (class (1,2,3): 0.154 vs 0.154); even-advance genuine: (2,2,4) 0.306 vs control 0.183; (2,3,5) 0.382 vs 0.134; (2,5,7) 0.425 vs 0.126; non-binding-entry controls f≈0.13–0.15 | FAIL BIND3-EQUIP @TDRG"
+            },
+            {
+              "line": 1341,
+              "excerpt": "TDRG-NUM-BIND3-REGEN NUM strong (alias BIND3-REGEN; [conv: v18 path orientation]) | |d_AB|_c>2k initial pairs: pure-AB 0.0%, transfer 95.2%, ⟨f_AB⟩=0.146; P₃ rotation regenerates band-reaching pairs | LEM-RETRIG bounds only pairwise-autonomous binding (SG-11) @TDRG"
+            },
+            {
+              "line": 1391,
+              "excerpt": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKE"
+            }
+          ],
+          "evidence_route": "CUSTODY_GAP",
+          "scope_note": "Original exact enumeration missing per owner, reported numbers with v18 orientation; later NUMGEN reproduction not original.",
+          "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+        }
+      },
+      "reference_only_loci": [
+        {
+          "line": 1339,
+          "text": "TDRG-NUM-BIND3-MEMORY-PARITY NUM strong (alias BIND3-MEMORY-PARITY; +COR; [conv: v18 path orientation]) | unstratified f_AB≈0.30 vs 0.15 claim composition-mixed; odd-advance bonds no bias (class (1,2,3): 0.154 vs 0.154); even-advance genuine: (2,2,4) 0.306 vs control 0.183; (2,3,5) 0.382 vs 0.134; (2,5,7) 0.425 vs 0.126; non-binding-entry controls f≈0.13–0.15 | FAIL BIND3-EQUIP @TDRG",
+          "role": "CONTEXT_NOT_ORIGINAL_EVIDENCE_BINDING"
+        },
+        {
+          "line": 1341,
+          "text": "TDRG-NUM-BIND3-REGEN NUM strong (alias BIND3-REGEN; [conv: v18 path orientation]) | |d_AB|_c>2k initial pairs: pure-AB 0.0%, transfer 95.2%, ⟨f_AB⟩=0.146; P₃ rotation regenerates band-reaching pairs | LEM-RETRIG bounds only pairwise-autonomous binding (SG-11) @TDRG",
+          "role": "CONTEXT_NOT_ORIGINAL_EVIDENCE_BINDING"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ART-BIND3-SUITE",
+      "home": 1391,
+      "layer": "D5.L5",
+      "type": "PROPOSED_EVIDENCE_REFERENCE",
+      "route": "SOURCE_REPORTED_MISSING_ORIGINAL",
+      "action": "EXPAND_MISSING_NKSCAN_KEY_PRESERVE_TARGET_SCOPE",
+      "scope": "- [RID: TDRG-ART-BIND3-SUITE] :: NKSCAN falsification suite ($k=2$ parity, spectral gate, memory stratification) :: **missing**; the numbers are `EV-SRC-REPORTED` and carry `[conv: v18 path orientation]`.",
+      "repair": "Owner original NKSCAN suite missing. Retain finite historical v18 scopes: k2 odd 0/6912, even deep and marginal classes survive at stated rates, N24,k1 9216 ICs including 4352 above threshold in27 spectrum classes and 1906 below-threshold detector-positive episodes (not IC count). Memory correction stratified odd/control absence versus even initial bond bias; no general mechanism or sufficiency claim. Transfer/regeneration numbers not pooled across 3456 primary and 10368 supplementary families. Owner three pre-registered targets executed as reported; remaining N-dependence, even memory amplitude, marginal class, general parity sufficiency and dynamical ordering OPEN. Later NUMGEN k0–3 panel and P2 checks have different predicates/denominators, not this falsification suite. Planned consolidation name bind3_nkscan_suite.py absent from bounded frozen tree name search. Preserve no birth extrapolation, no current-rule campaign claim or new launch.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-10",
+        "A-TDRG-20",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen registry, written claims, related records and scoped filename search; numerical original EV-SRC-REPORTED / EV-NOT-RERUN, missing. No original byte or output authentication.",
+      "evidence_binding_state": "PENDING_G5; MISSING_ORIGINAL_NOT_AUTHENTICATED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 955,
+        "decl_text": "- [RID: TDRG-ART-BIND3-SUITE] :: NKSCAN falsification suite ($k=2$ parity, spectral gate, memory stratification) :: **missing**; the numbers are `EV-SRC-REPORTED` and carry `[conv: v18 path orientation]`.",
+        "statement_ranges": [
+          [
+            944,
+            944
+          ],
+          [
+            955,
+            955
+          ],
+          [
+            377,
+            406
+          ],
+          [
+            801,
+            803
+          ],
+          [
+            823,
+            831
+          ],
+          [
+            837,
+            843
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              944,
+              944
+            ],
+            "text": "Custody states (Methodology v1.4 §12): **placed** — in the repository, path and SHA-256; **replayed** — an output reproduced byte-for-byte from a placed input; **held** — outside the repository with SHA-256 recorded; **missing** — no original located. Held files are never reconstructed; a re-derivation is an independent contribution, not a recovery. *(hash check `records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md`.)*"
+          },
+          {
+            "range": [
+              955,
+              955
+            ],
+            "text": "- [RID: TDRG-ART-BIND3-SUITE] :: NKSCAN falsification suite ($k=2$ parity, spectral gate, memory stratification) :: **missing**; the numbers are `EV-SRC-REPORTED` and carry `[conv: v18 path orientation]`."
+          },
+          {
+            "range": [
+              377,
+              406
+            ],
+            "text": "**OPEN-BIND3-PARITY-GEN — General spectator-lattice avoidance** [RID: TDRG-OPEN-BIND3-PARITY]\n\nStatus: ACTIVE | Substantially resolved at $N=24$, $k\\in\\{1,2\\}$  \nQuestion: Derive the general $(N,k,d)$ condition under which a third node's relative orbit-lattice avoids the defect arc of a bound dyad. Expected structure: lattice spacing and alignment versus arc width $(2k+1)$.  \nCurrent state: odd-$d$ impossibility `[ALG]` at $N=24$ (spacing-$\\{1,3\\}$ lattices cannot avoid a 3-or-5-point arc); even-$d$ survivor classes characterized (co-moving $\\delta_C=d/2$ frames + wide-sublattice cosets) `[NUM strong]`; $k=2$ falsification target executed and passed (zero odd survivors; deep even class populated). Remaining: full sufficiency characterization including both tick-parity offsets and the second-spectator constraint; generalization beyond $N=24$ (note $3\\nmid$-structure caveats).\n\n---\n\n**OPEN-BIND3-MEMORY — Residence-time mechanism** [RID: TDRG-OPEN-BIND3-MEMORY]\n\nStatus: ACTIVE  \nQuestion: Explain the persistent occupancy bias toward an initially bound **even-advance** pair in recurrent scattering cycles (BIND3-MEMORY-PARITY, §6.12), as residence-time dynamics on the conserved spectrum: how long does each pair hold each spacing between reassignment events, and why does parity protect residence?  \nConstraint: any proposed mechanism must also reproduce the **absence** of bias in odd-advance classes and in non-binding-entry controls.\n\n---\n\n**OPEN-BIND3-REGEN — $P_3$ lattice-action theorem** [RID: TDRG-OPEN-BIND3-REGEN]\n\nStatus: ACTIVE | Spectral criterion certified  \nQuestion: Derive the action of the $P_3$ successor-shift on the triple of pairwise orbit-lattices and characterize when reassignment creates a band-reaching or retrigger-compatible pair.  \nCurrent state: the conservation backbone is `[ALG]` (LEM-SPECCONS); the gate consequence is certified `[NUM strong]` at $N=24$, $k=1$ (BIND3-SPECTRAL-GATE: spectrum all-above-$2k$ ⇒ zero autonomous retrigger; detector-sane). Remaining: which *orderings* of reassignment occur dynamically (the transfer graph of §6.12 as a derived object), and the residence-time link to OPEN-BIND3-MEMORY.\n\n---\n\n**OPEN-BIND3-NKSCAN — Stratified parameter scan** [RID: TDRG-OPEN-BIND3-NKSCAN]\n\nStatus: ACTIVE | Three pre-registered targets executed in v2.12  \nQuestion: Run the $(N,k)$ scan of BIND3 class fractions stratified by $d$, $\\gcd(d,N)$, $|d|_c/(2k)$, and conserved-spectrum class, tracking even/odd parity sectors separately.  \nExecuted targets: (1) $k=2$ parity prediction — PASS (BIND3-PARITY); (2) spectral criterion on the one-pass family — PASS (BIND3-SPECTRAL-GATE); (3) memory stratification — partial demotion with structure (BIND3-MEMORY-PARITY).  \nRemaining targets: $N$-dependence of class fractions and the even-sector memory amplitude; the marginal class $|d|_c=2k$ tracked separately; **no extrapolation across star blow-up** (SG-12)."
+          },
+          {
+            "range": [
+              801,
+              803
+            ],
+            "text": "### §6.12 Three-Node Universe and BIND3 Certification `[ALG]` — mixed content (exact lemma and enumerations; numerical suites) {#sec-6-12-threenode}\n\n> **[SG-11, SG-12, SG-13 apply.]** All results in this section are scoped to the three-node, no-birth universe under `bound_symmetric` with canonical v18 conventions (CONV-TICK, CONV-P3CYC) unless stated otherwise. The enumerations and suites were run with the v18 path orientation (label-dependent at $S=0\\wedge E\\equiv N/2$; replaced by TDRG-DEF-ORIENT): their numbers carry `[conv: v18 path orientation]` and are not rerun (`EV-NOT-RERUN`; census bound in the orientation-covariance block at the end of this section). LEM-SPECCONS is unaffected (ties act as identity)."
+          },
+          {
+            "range": [
+              823,
+              831
+            ],
+            "text": "`[NUM strong]` `[scope: $N=24$, $k\\in\\{1,2\\}$, exhaustive over retrigger ICs]` [RID: TDRG-NUM-BIND3-PARITY] **BIND3-PARITY** *(replaces BIND3-KNIFE, which is `[FAIL]` `[REPLACED]` — see Appendix B)*. Pure-bound survival is controlled by **even/odd parity of the relative advance $d$, not by marginality** of the two-node retrigger band. At $k=2$: odd classes $d=\\pm1,\\pm3$ have **zero** survivors (0/6912); even classes $d=\\pm2$ (deep, 4.3%) and $d=\\pm4$ (marginal, 5.2%) both survive. Mechanism (`[ALG]` necessity, $N=24$): while the dyad executes its period-2 cycle, a spectator's relative phase advances by $2\\delta_C-d$ per two ticks; for odd $d$ this step is odd, so $\\gcd(2\\delta_C-d,24)\\in\\{1,3\\}$ and no coset can avoid a $(2k+1)$-point antipodal arc — spectator avoidance is arithmetically impossible. For even $d$, co-moving ($\\delta_C=d/2$, exactly or antipodally shifted — the largest survivor classes) and wide-sublattice (spacing $\\ge4$) spectator frames exist; all observed survivor token classes satisfy the coset-avoidance condition (zero inconsistencies). Full $(N,k,d)$ sufficiency characterization: OPEN-BIND3-PARITY-GEN.\n\n`[NUM strong]` `[scope: $N=24$, $k=1$, 9216 ICs, no-birth]` [RID: TDRG-NUM-BIND3-SPECTRAL-GATE] **BIND3-SPECTRAL-GATE.** If every spacing in the conserved advance spectrum satisfies $|d_{ij}|_c>2k$, then **no pair exhibits autonomous two-node retrigger episodes at any time** (0 violations across 4352 all-above-threshold ICs in 27 spectrum classes; detector sanity: 1906 retrigger episodes observed in below-threshold ICs). Confirms the LEM-SPECCONS consequence: no-birth three-node dynamics can reassign but not create autonomous-retrigger-compatible spacings. The gate forbids autonomous period-2 retrigger only, **not transient in-band occupancy** (SG-13).\n\n`[COR]` **BIND3-MEMORY correction + `[NUM strong]` BIND3-MEMORY-PARITY** [RID: TDRG-NUM-BIND3-MEMORY-PARITY] `[scope: $N=24$, $k=1$, even-advance initial bonds]`. The prior unstratified claim (initially bound families retain memory-biased occupancy, $\\langle f_{AB}\\rangle\\approx0.30$ vs $\\approx0.15$) was **composition-mixed**. Stratified by conserved-spectrum class: odd-advance initial bonds show **no** genuine bias (e.g. class $(1,2,3)$: $f_{AB}=0.154$ vs $f_{\\rm other}=0.154$; matches non-binding-entry control) — the odd-sector memory claim is a composition artifact. Even-advance initial bonds retain a **strong, genuine** residence-time bias within fixed spectrum classes (e.g. $(2,2,4)$: 0.306 vs control 0.183; $(2,3,5)$: 0.382 vs 0.134; $(2,5,7)$: 0.425 vs 0.126). Binding-history memory is an even-advance parity-sector effect — the same parity that controls pure-bound survival (BIND3-PARITY) confers partial occupancy protection on the non-surviving even-$d$ majority. Control: non-binding-entry ICs relax toward near-equipartition ($f_{AB}\\approx f_{AC/BC}\\approx0.13$–$0.15$). *(The earlier equipartition candidate BIND3-EQUIP is `[FAIL]` — Appendix B.)*\n\n`[NUM strong]` `[scope: $N=24$, $k=1$]` [RID: TDRG-NUM-BIND3-XFER] **BIND3-XFER — bond transfer.** Transfer of the bonded pair appears inside the exact cycle of 81.8% of retrigger-entry ICs (and 90–98% of one-pass ICs): a third node inherits the resonant token relation through $P_3$ component dynamics. Transfer is the generic mechanism of the recurrent class, not a rare side channel. Under LEM-SPECCONS this is **spectrum reassignment**, never spacing creation. Structural ($P_3$-action-level) explanation: OPEN-BIND3-REGEN.\n\n`[NUM strong]` `[scope: $N=24$, $k=1$]` [RID: TDRG-NUM-BIND3-REGEN] **BIND3-REGEN — regeneration beyond the two-node threshold.** Initial pairs with $|d_{AB}|_c>2k$ cannot bind autonomously (LEM-RETRIG), yet three-node dynamics give pure-AB cycles 0.0%, transfer 95.2%, $\\langle f_{AB}\\rangle=0.146$: third-node $P_3$ token rotation regenerates band-reaching and retrigger-compatible pairs by reassigning the conserved spectrum. The LEM-RETRIG threshold bounds only pairwise-autonomous binding, not binding or in-band occupancy in $N\\ge3$ systems (SG-11)."
+          },
+          {
+            "range": [
+              837,
+              843
+            ],
+            "text": "`[ALG]` [RID: TDRG-ALG-ORIENT-ANTIPODAL-FIXTURE] `[scope: one explicit state; pinned v18 engine]` **The v2.12.13/v18 orientation is not relabelling-covariant.** $N=24$, $k=1$, $\\theta_{\\rm pre}=(0,11,12)$, $\\delta=(0,1,12)$: after the advance $\\theta=(0,12,0)$; the defect graph is the path $0$–$1$–$2$ with $S=0$ and $E=+12=N/2$ under both listings. Exchanging the endpoint labels changes the v18 outcome (it gives $\\delta'=(1,12,0)$, which is not the relabelled image of the outcome in the other labelling); under TDRG-DEF-ORIENT the event is a balanced tie and the step is equivariant (the recorded G-alternative gives $\\delta'=(12,0,1)$, also equivariant). Evidence: `evidence/tdrg/disposition/antipodal_fixture.txt` (`c47d78b9…`); checker `evidence/tdrg/scripts/check_tdrg_v2_12_14.py`, gate C10 (negative control).\n\n`[NUM]` [RID: TDRG-NUM-ORIENT-EQUIVARIANCE-N24] `[scope: N=24; three nodes exhaustive over the 331,776 gauge-reduced states (θ₀=δ₀=0) at k=1 and k=3, generators (01) and (12) of S₃; four nodes, 100,000 random (state, k∈{1,2,3}, permutation∈S₄) samples; bound_symmetric, and largest_center at four nodes; the pinned engine's own step_universe with only orient_path exchanged]` **Relabelling equivariance of the step.** Failures per generator: v18 72 / 72 at $k=1$ and 168 / 168 at $k=3$; TDRG-DEF-ORIENT 0; the G-alternative 0. Four nodes: v18 112 failures; TDRG-DEF-ORIENT and the G-alternative 0. Global phase shift: 0 failures in every variant (1/97 sample). Evidence: `evidence/tdrg/disposition/owner_relabel_equivariance_check.py` (`2f54e0fc…`), output `owner_relabel_equivariance_check_output.txt` (`a0b33690…`). A finite check, not a theorem for all $N$ or all policies.\n\n`[NUM]` `[scope: N=24, k=1, three nodes, the whole gauge-reduced state space; atlas independent check]` **Census bound for results computed under v18.** Under the v18 completion, 77 of 9,800 eventual cycles contain a listing-dependent event and 16,322 of 331,776 states (4.9 %) flow into such a cycle; under the extended tie the same universe has 9,789 eventual cycles, 66 of which contain a tie event on the stratum. Whether any of the 3,456 retrigger-entry or 10,368 one-pass BIND3 ICs reaches the stratum is not determined (the IC construction script is missing, §8). Source: `evidence/atlas/tdrg/atlas_tdrg_orientation_covariance_check.py` (`5684da96…`), results `atlas_tdrg_orientation_covariance_check.json` (`2d15b12f…`), rerun byte-identically by the owner session (owner disposition record claude01SKePJ, §5 (i)).\n\n`[NUM]` `[scope: NUMGEN DISC-2 ratified panel, 136 witnesses; atlas rerun of NUMGEN's audit verdict logic]` **DISC-2 witness effect.** 40 witnesses touch the stratum; under TDRG-DEF-ORIENT **20 of 136** records change verdict or class (for comparison: reverse completion 10, G-alternative 12); the ten admitted labels are unchanged; the 96 unexposed witnesses are unchanged by construction. DISC-1 and other panels are not covered; re-annotation is NUMGEN's."
+          }
+        ],
+        "file_locators": [
+          {
+            "path": null,
+            "git_blob": null,
+            "bytes": null,
+            "manifest_sha256": null,
+            "locator_state": "OWNER_REPORTED_MISSING; ORIGINAL_NOT_LOCATED_IN_BOUNDED_NAME_SEARCH"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L5",
+        "line": 1391,
+        "id": "TDRG-ART-BIND3-SUITE",
+        "old_text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+        "type": "PROPOSED_EVIDENCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; MISSING_ORIGINAL_NOT_AUTHENTICATED",
+        "attachment_note": "Separate full RID-keyed missing-custody attachment; no new scientific node."
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+        "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee",
+        "row_index": 129,
+        "record": {
+          "owner": "TDRG",
+          "artifact_id": "TDRG-ART-BIND3-SUITE",
+          "prior_source_line": 955,
+          "prior_plan": "— | Typed evidence link/custody in D5.G11; add exact identity at custody entry; preserve held/missing status",
+          "source_registration": [
+            {
+              "line": 955,
+              "text": "- [RID: TDRG-ART-BIND3-SUITE] :: NKSCAN falsification suite ($k=2$ parity, spectral gate, memory stratification) :: **missing**; the numbers are `EV-SRC-REPORTED` and carry `[conv: v18 path orientation]`."
+            }
+          ],
+          "source_other_id_occurrences": [],
+          "source_printed_filenames": [],
+          "tree_locator_state": "NO_EXTRACTED_FILENAME",
+          "atlas_filename_mentions": [],
+          "proposed_atlas_loci": [
+            {
+              "line": 1374,
+              "excerpt": "BIND3: TDRG-OPEN-BIND3-PARITY (general (N,k,d) spectator-lattice avoidance; k=2 target passed) · -BIND3-MEMORY (residence-time mechanism; must reproduce absence in odd and control classes) · -BIND3-REGEN (P₃ lattice action; dynamical ordering of reassignments) · -BIND3-NKSCAN (N-dependence; marginal class |d|_c=2k separately)"
+            },
+            {
+              "line": 1391,
+              "excerpt": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKE"
+            }
+          ],
+          "evidence_route": "CUSTODY_GAP",
+          "scope_note": "Original suite missing, reported parity/spectral/memory evidence limited to v18 orientation.",
+          "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+        }
+      },
+      "reference_only_loci": [
+        {
+          "line": 1374,
+          "text": "BIND3: TDRG-OPEN-BIND3-PARITY (general (N,k,d) spectator-lattice avoidance; k=2 target passed) · -BIND3-MEMORY (residence-time mechanism; must reproduce absence in odd and control classes) · -BIND3-REGEN (P₃ lattice action; dynamical ordering of reassignments) · -BIND3-NKSCAN (N-dependence; marginal class |d|_c=2k separately)",
+          "role": "CONTEXT_NOT_ORIGINAL_EVIDENCE_BINDING"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_TDRG_ids": [
+    {
+      "id": "TDRG-ART-SESSION-SCRIPTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-V2-12-14",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-COVARIANCE-CHECKS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-TOKEN-LAW-CHECKS",
+      "kind": "ARTIFACT_ID"
+    }
+  ],
+  "filename_search": {
+    "status": "EXECUTED",
+    "tree": "485bba647ee80f66ae0494f212ef726fadff34d7",
+    "truncated": false,
+    "entries": 4291,
+    "regex": "bind3|kinematic.cert|speccons|nkscan|disc1.*(cycle|repro|audit)|disc2.*(repro|audit)|tdrg.*(lemma|reach|retrig)",
+    "match_count": 17,
+    "matches": [
+      {
+        "path": "evidence/numgen/sync_20261124/disc2_p2_audit_replay.log",
+        "git_blob": "49479542a3d03272f1b7ad5cb199e1af76b9a9c6",
+        "bytes": 1247
+      },
+      {
+        "path": "upload/numgen-records/NG_BIND3_REPRO_STATUS_v1.md",
+        "git_blob": "3d23138c72e13a347cceaae632f17f9dcbcbf3d3",
+        "bytes": 5120
+      },
+      {
+        "path": "upload/numgen-records/NG_BIND3_REPRO_STATUS_v2.md",
+        "git_blob": "1b345ec3ff58c7a50c85d4781687596378ffd854",
+        "bytes": 5084
+      },
+      {
+        "path": "upload/numgen-records/NG_BIND3_REPRO_STATUS_v3.md",
+        "git_blob": "bc70ebf19f119b4e88115d182345669118bd6742",
+        "bytes": 5161
+      },
+      {
+        "path": "upload/numgen-records/NG_DISC1_AUDIT_ITEM3_v1.md",
+        "git_blob": "28a0899b0e1f83a462ed2d97744334fd20954fe2",
+        "bytes": 3998
+      },
+      {
+        "path": "upload/numgen-records/bind3_disc1_enumeration_k0123.json",
+        "git_blob": "d04eb0bf7caf3d2ff22d402008be4fde1c79549a",
+        "bytes": 1611374
+      },
+      {
+        "path": "upload/numgen-records/bind3_enumerate_k0123_v1.py",
+        "git_blob": "42a3f6b33af7964c435b288d8bf9cec71b6c8242",
+        "bytes": 4401
+      },
+      {
+        "path": "upload/numgen-records/bind3_repro_v1.py",
+        "git_blob": "818bd85377383039b7b688562e048c7d678301e8",
+        "bytes": 4114
+      },
+      {
+        "path": "upload/numgen-records/bind3_repro_v2.log",
+        "git_blob": "d8d492413bff1110042e322bdc2307105c9e96f7",
+        "bytes": 2548
+      },
+      {
+        "path": "upload/numgen-records/bind3_repro_v2.py",
+        "git_blob": "d1fb842e0633152ab5be5d404c6d5edc56d93583",
+        "bytes": 7829
+      },
+      {
+        "path": "upload/numgen-records/bind3_repro_v3.log",
+        "git_blob": "61b14fe51e62d40c02ad3967362485a1c7355043",
+        "bytes": 2913
+      },
+      {
+        "path": "upload/numgen-records/bind3_repro_v3.py",
+        "git_blob": "bbc78d46f249ab0e71b72375f2a64f6e75a3707c",
+        "bytes": 9029
+      },
+      {
+        "path": "upload/numgen-records/bind3_repro_v5.log",
+        "git_blob": "d1a8e46d089ed442f2a8d11664279792c50c66f3",
+        "bytes": 3375
+      },
+      {
+        "path": "upload/numgen-records/bind3_repro_v5.py",
+        "git_blob": "be9113173a1152201209743f0c3c9c7a9c954c28",
+        "bytes": 11184
+      },
+      {
+        "path": "upload/numgen-records/disc2_p2_antipodal_exposure_audit_v1.log",
+        "git_blob": "49479542a3d03272f1b7ad5cb199e1af76b9a9c6",
+        "bytes": 1247
+      },
+      {
+        "path": "upload/numgen-records/disc2_p2_antipodal_exposure_audit_v1.py",
+        "git_blob": "7eb497ff91ed50ad258178233b4e475b21d894f5",
+        "bytes": 5756
+      },
+      {
+        "path": "upload/numgen-records/disc2_ratification_audit_v1.py",
+        "git_blob": "98483de1747ab962df8ea9ee466c5e5f86a5f487",
+        "bytes": 8271
+      }
+    ],
+    "planned_consolidation_names_not_located": [
+      "tdrg_kinematic_certs.py",
+      "bind3_cycle_n24k1.py",
+      "bind3_nkscan_suite.py"
+    ],
+    "limit": "Frozen tree pathname search only, no archive members, held originals, full file content search or history scan; absence of original not independently proved across all possible sources. Owner missing designation retained."
+  },
+  "related_evidence": {
+    "historical_upload_check": {
+      "path": "records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md",
+      "git_blob": "9370d1592b1edb0c0268ca79f5897b42e79be4a4",
+      "status": "READ_HISTORICAL_CUSTODY_RECORD",
+      "limit": "Proposed consolidation names not authenticated originals."
+    },
+    "numgen_v3": {
+      "path": "upload/numgen-records/NG_BIND3_REPRO_STATUS_v3.md",
+      "git_blob": "bc70ebf19f119b4e88115d182345669118bd6742",
+      "bytes": 5161,
+      "status": "EV-SRC-READ; HISTORICAL_INCOMPLETE_RECONSTRUCTION"
+    },
+    "numgen_v5": {
+      "script": {
+        "path": "upload/numgen-records/bind3_repro_v5.py",
+        "git_blob": "be9113173a1152201209743f0c3c9c7a9c954c28",
+        "bytes": 11184
+      },
+      "log": {
+        "path": "upload/numgen-records/bind3_repro_v5.log",
+        "git_blob": "d1a8e46d089ed442f2a8d11664279792c50c66f3",
+        "bytes": 3375
+      },
+      "status": "EV-SRC-READ; HISTORICAL_REPRODUCTION_REPORTED_NOT_RERUN",
+      "reported": {
+        "primary": 3456,
+        "supplementary": 10368,
+        "distinct_period_lengths": 79,
+        "median_period": 138,
+        "max_period": 1638,
+        "median_preperiod": 0,
+        "max_preperiod": 830,
+        "pure": 124,
+        "scatter": 3332,
+        "transfer_candidates": [
+          {
+            "count": 2879,
+            "percent": 83.3
+          },
+          {
+            "count": 2826,
+            "percent": 81.8
+          }
+        ],
+        "transfer_classifier_selected": false,
+        "original_seed_pairing_verified": false
+      },
+      "limit": "Reconstructed matching published summaries is not original enumeration or proof of identical per-seed trajectories."
+    },
+    "disc1": {
+      "script": {
+        "path": "upload/numgen-records/bind3_enumerate_k0123_v1.py",
+        "git_blob": "42a3f6b33af7964c435b288d8bf9cec71b6c8242",
+        "bytes": 4401
+      },
+      "output_locator_only": {
+        "path": "upload/numgen-records/bind3_disc1_enumeration_k0123.json",
+        "git_blob": "d04eb0bf7caf3d2ff22d402008be4fde1c79549a",
+        "bytes": 1611374
+      },
+      "status": "SCRIPT_READ_AND_OUTPUT_LOCATED; NOT_EXECUTED",
+      "limit": "NUMGEN frozen panel, no transfer classifier, not original owner suite."
+    },
+    "orientation_census": {
+      "script": {
+        "path": "evidence/atlas/tdrg/atlas_tdrg_orientation_covariance_check.py",
+        "git_blob": "bf79d730514c761f5c5a6c4010e766d1c0dbedb4",
+        "bytes": 10896
+      },
+      "output": {
+        "path": "evidence/atlas/tdrg/atlas_tdrg_orientation_covariance_check.json",
+        "git_blob": "c8dee86a3e02741bfc240ce75b798e881d506080",
+        "bytes": 1205
+      },
+      "status": "FROZEN_LOCATORS_AND_OWNER_STATEMENT; NOT_RERUN",
+      "limit": "Whole reduced universe, not measured original BIND3 IC exposure."
+    },
+    "numgen_source": {
+      "path": "dsn/RTG_NUMBER_GENESIS_DSN.md",
+      "tag": "numgen-v1.22",
+      "git_blob": "0972ffd8af574cc436f639640b5a371a3fca8dfa",
+      "lines": [
+        1893,
+        1971,
+        2761,
+        2836
+      ],
+      "status": "EV-SRC-READ",
+      "limit": "Owner missing explicit; current finite DISC and P2 re-annotation separate."
+    }
+  },
+  "related_shared_operations": [
+    {
+      "line": 1391,
+      "old_text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+      "action": "FOUR_DISTINCT_MISSING_RID_CUSTODY_ATTACHMENTS_KEEP_ALL_OTHER_STATES"
+    },
+    {
+      "line": 1347,
+      "old_text": "*NUMGEN:DISC-1 ALG | sc: registered finite DISC-1 panel, frozen C7B protocol; conv: pinned TDR-G v18 signed_centered∈(−N/2,N/2], declared SWAP/P3 | N=24 retrigger-entry panel (≡ BIND3-CYCLE-N24K1 3456 seeds), k∈{0,1,2,3}; core one-step identical to genesis_mode_b_mc_v18.py on all 24⁴=331776 reduced states per k (0 mismatches); k=1: 3253/3456 dual-active, all non-1 classes; 64 survive k=1→2 fence, 22 pass by interior k=3 contingency, 0 by boundary-only k=0; all 22 DISC-1D-PASS-INT: 2:1×12, 3:1×10; archetypes 2:1 (18,9)→(16,8)→(84,120), 3:1 (18,6)→(12,4)→(120,72); T4 coefficients 84−2·120=−156, 120−3·72=−96 (raw −1404=9·(−156), −576=6·(−96)) ⇒ deformation-invariant SG-NG-26 factorization excluded ⇒ DISC-1B PASS (breadth beyond 1:1), DISC-1D PASS-INT: {2,3}⊆Q_RTG^dyn | NUM·dx: P2 exposure 0/22; projection {2:1,3:1} unchanged under reverse/inert policies; TDR-G ruled the stratum a tie (TDRG-DEF-ORIENT, v2.12.14), NUMGEN's DISC-1 re-annotation is its own @NUMGEN§6.6",
+      "action": "NUMGEN_RECEIVER_SCOPE_NOT_ORIGINAL_TDRG_ARTIFACT"
+    },
+    {
+      "line": 1374,
+      "old_text": "BIND3: TDRG-OPEN-BIND3-PARITY (general (N,k,d) spectator-lattice avoidance; k=2 target passed) · -BIND3-MEMORY (residence-time mechanism; must reproduce absence in odd and control classes) · -BIND3-REGEN (P₃ lattice action; dynamical ordering of reassignments) · -BIND3-NKSCAN (N-dependence; marginal class |d|_c=2k separately)",
+      "action": "KEEP_ACTIVE_LIFECYCLE_TARGETS_NOT_RECOUNTED"
+    }
+  ],
+  "assertions": [
+    "Six exact publication input blobs",
+    "Exact frozen tree filename census: 4291 entries, 17 matched blob paths, three proposed consolidation names not located; no archive/history search",
+    "Named NUMGEN later artifacts bind to frozen tree locators; JSON is locator only",
+    "Four exact owner missing-original declarations, one exact diagnostic mention plus three shorthand custody routes at L1391",
+    "Exact remaining partition and inherited counts",
+    "Exact historical counts, panel separation, missing IC construction and not-rerun guard",
+    "Exact consolidation entry anchors",
+    "Separate preceding queries verified exact nine-shard union65, plus two export and six engine/motif identities, total73 with exact eight-ID residual.",
+    "Separate preceding reads verified TDR-G tagged/frozen equality, D5, source audit, historical hash-check record, NUMGEN v3/v5 and DISC1 script, current NUMGEN scope, and absent output paths at parent."
+  ],
+  "limitations": [
+    "No new scientific identity, proof adoption, native engine/campaign replay, re-fit, fresh SHA256, archive extraction, original recovery, applied coverage or independent review. Filename and document checks only.",
+    "Prior 397 global count inherited from exact preceding package; exact TDR-G partition rechecked. Original354 unchanged. All four originals remain missing per owner; written algebra and independent later evidence retain their original scope. Prior N720 rate-origin and UVM/GEN discrepancies retained."
+  ]
+}

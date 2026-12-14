@@ -1,0 +1,121 @@
+[SESSION] Read-only D5 preparation accounting; not scientific review.
+Preparation base: 1502afaeb918145f84a935506648a71b8cf63907
+Incoming package: 20/20 listed SHA-256 and Git-blob identities PASS.
+Local raw-download attempt: DNS resolution failed; G0 not executed.
+
+$ python d5_key_check.py --self-test
+test_alias_multiplicity_loss (__main__.Controls.test_alias_multiplicity_loss) ... ok
+test_alias_proposal_conflict (__main__.Controls.test_alias_proposal_conflict) ... ok
+test_bad_edge_basis (__main__.Controls.test_bad_edge_basis) ... ok
+test_changed_predecessor (__main__.Controls.test_changed_predecessor) ... ok
+test_duplicate_finding (__main__.Controls.test_duplicate_finding) ... ok
+test_duplicate_l5 (__main__.Controls.test_duplicate_l5) ... ok
+test_empty_detail (__main__.Controls.test_empty_detail) ... ok
+test_extra_cell (__main__.Controls.test_extra_cell) ... ok
+test_fenced_decoy (__main__.Controls.test_fenced_decoy) ... ok
+test_missing_edge (__main__.Controls.test_missing_edge) ... ok
+test_missing_finding (__main__.Controls.test_missing_finding) ... ok
+test_missing_l5 (__main__.Controls.test_missing_l5) ... ok
+test_preserved_predecessor (__main__.Controls.test_preserved_predecessor) ... ok
+test_status_promotion (__main__.Controls.test_status_promotion) ... ok
+test_unclosed_fence (__main__.Controls.test_unclosed_fence) ... ok
+test_union_duplicate (__main__.Controls.test_union_duplicate) ... ok
+test_union_missing (__main__.Controls.test_union_missing) ... ok
+test_unknown_edge (__main__.Controls.test_unknown_edge) ... ok
+test_unknown_finding (__main__.Controls.test_unknown_finding) ... ok
+test_unknown_route (__main__.Controls.test_unknown_route) ... ok
+test_unterminated_row (__main__.Controls.test_unterminated_row) ... ok
+test_valid (__main__.Controls.test_valid) ... ok
+test_valid_alias_join (__main__.Controls.test_valid_alias_join) ... ok
+test_wrong_l5_disposition (__main__.Controls.test_wrong_l5_disposition) ... ok
+test_wrong_l5_line (__main__.Controls.test_wrong_l5_line) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.004s
+
+OK
+
+$ python d5_key_check.py --root <package-root>
+{
+  "catalogue_check": "PASS",
+  "denominator_source_census": "UNVERIFIED_PENDING_G0",
+  "distinct_literal_l5_keys": 88,
+  "independent_acceptances": 0,
+  "inputs": [
+    {
+      "bytes": 26108,
+      "finding_count": 18,
+      "git_blob": "ce930f59ef365127630623f9478d2c1a17b94350",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_INITIAL_D1_D2_SNAPSHOT_20261203.md",
+      "sha256": "ad9b3d766e6ca3c127a6a8ec93208abf872c5cf582b99808c1fb41ac41db6f3f"
+    },
+    {
+      "bytes": 25730,
+      "finding_count": 55,
+      "git_blob": "3f089280811944d601b8b415da54d3cc3ca82798",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D1_20261203.md",
+      "sha256": "3442b6c2688456cef8dc8a9416ff720f90eeee1e94e44d74fe2b099acc5c0dfe"
+    },
+    {
+      "bytes": 28652,
+      "finding_count": 65,
+      "git_blob": "d37ccd3a01a387894818e16c70caeb107f9f550f",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md",
+      "sha256": "3dfd11caff1c836e6e0e3dbc271694a6434b6b981fd56787fb1b0103eb0c3db7"
+    },
+    {
+      "bytes": 19866,
+      "finding_count": 24,
+      "git_blob": "c1a2e0c844a8d4f46501174a43e5c00acf7f8ea5",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D3_20261203.md",
+      "sha256": "5b2e3a463bf617fff331d14e04f785f64badecd6d2283f6e6c843989f37752eb"
+    },
+    {
+      "bytes": 46197,
+      "finding_count": 98,
+      "git_blob": "824bf4fcb182d5900513cbbec4378db662f8f64f",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+      "sha256": "6c9b7662df8b9a2ff2ba5fef230331fab0126f45c667c371f99ba2a9765e61f6"
+    },
+    {
+      "bytes": 28115,
+      "finding_count": 20,
+      "git_blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+      "sha256": "89de4b126ef09bcf5a77122465decd4d130b66ecbf539cb3636a2e2652216b6f"
+    },
+    {
+      "bytes": 25736,
+      "finding_count": 35,
+      "git_blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+      "sha256": "75e200f0c9b65ae9f0bcdd034e64d10bc1c6873df7b97a8ebe665ddd91cc1328"
+    }
+  ],
+  "l5_domain_occurrences": 7,
+  "l5_proposals": {
+    "KEEP": 3,
+    "REWORD": 4
+  },
+  "l5_work_occurrences": 91,
+  "new_original_findings": 35,
+  "owner_certificate_replay": "NOT_RUN",
+  "package_treatment_union": 315,
+  "readiness": "NOT_READY",
+  "remaining_against_declared_354": 39,
+  "repeated_cross_domain_keys": [
+    "AZ.A5",
+    "NUMGEN.N-R1",
+    "NUMGEN.N-S2"
+  ],
+  "schema": "atlas-d5-keys/1",
+  "script": {
+    "bytes": 10339,
+    "git_blob": "a510d60aa36f28b1874538d22e06d0abb24942b0",
+    "sha256": "66ff1bd77ea5703ef6428b90c55fd6e2b9b154431c88ecb1888db0392594567f"
+  },
+  "selected_use_rows": 14,
+  "selected_use_work_rows_all_batches": 88,
+  "semantic_coverage": "NOT_TESTED",
+  "source_census_G0": "PENDING"
+}

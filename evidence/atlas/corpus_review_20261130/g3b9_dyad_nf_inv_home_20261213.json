@@ -1,0 +1,541 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.21",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN09",
+  "claim": "00249",
+  "parent": "c251a577627cbbeab75c9f87ec81948575fd3179",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+    },
+    "RECOG": {
+      "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+      "tag": "recog-v0.3.27",
+      "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p0_candidate_home_20261212.json",
+      "git_blob": "bcc7c784fc5f8fe4a643109f38fda7a47c709bca"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q3_deg2_cancel_home_20261212.json",
+      "git_blob": "7a0acdc186ebf0207fbd7a46749d529abe378dee"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q403_phaselaw_home_20261212.json",
+      "git_blob": "7e71ee1c6d802993f690cec140f11160951671ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_protection_matrix_home_20261212.json",
+      "git_blob": "6b53762248d4c3022117385bf5c4d19a63f5e1dc"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_export_contract_home_20261212.json",
+      "git_blob": "030a4c43e09f81923b7ae17e7419a2fa8b3557ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_home_20261212.json",
+      "git_blob": "e2fdbaa7125c1d0b8b126d2bb176479c166edb84"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_obs_home_20261212.json",
+      "git_blob": "f22398825118570a0870d3ea385bf86735adcc8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_radial_home_20261213.json",
+      "git_blob": "67a205dba0418977428135b31eb7030ffd364ae1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_prim_ctr_home_20261213.json",
+      "git_blob": "c58d5955e5fa0cffd1b17d856750e96144b6ffeb"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 447,
+    "cumulative_B9_dispositions": 448,
+    "remaining_prior_identity_rows": 277,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 1,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 43,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 22,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 0,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-THM-NF-INV",
+      "home": 364,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_REAL_INVERSE_CHART_AND_COMPARATOR_WITH_DISTINCT_DISKS",
+      "scope": "Selected p=6 K=1 NF6 chart, real plane, |z|≤1/10, guaranteed inverse |W|≤9/100.",
+      "repair": "Retain sole D2.L2 L364. Bind h to SG-19 (iii), NF6 additive zero-resonant gauge. Specify real Euclidean operator norm, M″(R)=368381/300000, closed source and guaranteed target disks. Q_prim∘L⁻¹∘h=|h|² is comparable to q, with no identity of observables or orbit sequences. Preserve transported primitive comparator.",
+      "findings": [],
+      "evidence": "EV-SRC-READ and SESSION exact majorant checks. No original finding closure.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 793,
+        "decl_text": "`[THM]` `[proof: majorant + contraction mapping]` `[RID: DYAD-THM-NF-INV]` **Quantitative inverse chart.** With $M(s)=\\tfrac7{12}s^2+\\tfrac{39}{500}s^3+\\tfrac{14}{125}s^4+\\tfrac{11}{250}s^5+\\tfrac1{20}s^6$ (coefficient-modulus ceilings of $h-\\mathrm{id}$; degree 2 exact), $R=\\tfrac1{10}$: $\\kappa=M'(R)=\\tfrac{358439}{3000000}<\\tfrac18$, $R-M(R)>\\tfrac9{100}$, $M(R)/R<\\tfrac1{16}$, $M''(R)=\\tfrac{368381}{300000}$. Hence $h$ is injective on $|z|\\le\\tfrac1{10}$ (segment integration, $h$ treated as a real $\\mathbb R^2$ map), $h^{-1}$ exists on $|W|\\le\\tfrac9{100}$ by the contraction $z\\mapsto W-(h(z)-z)$, $\\|Dh^{-1}\\|_2<\\tfrac87$, $\\|Dh^{-1}-I\\|_2<\\tfrac17$, and on $|z|\\le\\tfrac1{10}$",
+        "statement_ranges": [
+          [
+            369,
+            370
+          ],
+          [
+            774,
+            774
+          ],
+          [
+            793,
+            795
+          ],
+          [
+            804,
+            804
+          ],
+          [
+            1068,
+            1068
+          ],
+          [
+            1114,
+            1114
+          ],
+          [
+            1210,
+            1213
+          ],
+          [
+            1505,
+            1505
+          ],
+          [
+            1575,
+            1575
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              369,
+              370
+            ],
+            "text": "**[SG-19]** Normalization-object guard (v6.4.10). Three distinct operations have historically all been called \"normalization\": (i) the **archival coordinate change** $\\Phi_{\\rm archive}=\\mathrm{id}+h_4+h_{5,\\rm nr}$ (`normalize_p6_liegauge_exact.py`; preserves every raw coefficient through degree 5, $F_4\\ne0$ survives); (ii) the **log-channel projection** $G_{\\rm proj}=\\exp(\\mathscr P_{\\rm keep}\\log F_W)$, $\\mathscr P_{\\rm keep}$ the channel projector onto the retained channels (`normalize_pstep_lie.py`; a defined reduced model, not a solved conjugacy); (iii) the **polynomial conjugacy** $\\mathcal J_{\\le6}(f\\circ h-h\\circ n)=0$ with additive $h$ and the resonant monomial coefficients of each $h_n$ zero (§6.14). A \"normalized coefficient\" claim must name which operation it refers to. $G_{\\rm proj}$ is never called the normalized return. Coefficients are not transferred between operations: the standing example is the obstruction $c^{({\\rm raw},6)}_{05}-a_{05}=\\tfrac{-13+3i\\sqrt3}{576}\\ne0$ (DYAD-ALG-NF6-OBS). Finite jets ($n$, $J$) are stated as finite-order identities, never as all-orders polynomial identities; the actual maps $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact only on their proved domains.  \nViolation: Calling $G_{\\rm proj}$ \"the normalized return\"; inserting raw $c_{05}$ (or $c_\\theta$, $a_1$, $a_2$, or a long-orbit backbone) into the conjugacy chart without the RECOG R11 reconciliation (final-chart ledger); writing $f\\circ h=h\\circ n$ without the $\\mathcal J_{\\le6}$ qualifier."
+          },
+          {
+            "range": [
+              774,
+              774
+            ],
+            "text": "`[DEF]` **Objects.** $T(\\rho,\\eta)=(\\rho-\\sin\\eta,\\ \\eta+e^\\rho-1-\\sin\\eta)$, $F=T^6$; $\\mathcal L(\\rho,\\eta)=\\rho-\\tfrac\\eta2+i\\tfrac{\\sqrt3}{2}\\eta$ (the §1 Birkhoff frame, lifted local phase, no wrapping seam); $f=\\mathcal L T\\mathcal L^{-1}$, $F_W=f^{\\circ6}$, $Q_{\\rm prim}=|W|^2$. $\\lambda=\\tfrac{1+i\\sqrt3}{2}$ (branch fixed). Chart: $W=h(z,\\bar z)$ with $h=\\mathrm{id}+h_2+\\cdots+h_6$ the exact additive polynomial (23 nonzero coefficients incl. linear, all in $\\mathbb{Q}(i\\sqrt3)$) determined by the one-step homological equation with the **resonant monomial coefficients of each $h_n$ set to zero** (resonance $a-b-1\\equiv0\\bmod6$); complete table: `DYAD_RETURN_ENCLOSURE_P2B_v2_evidence.zip` → `DYAD_RETURN_ENCLOSURE_P2B_v2/outputs/certificate.json`, keys `jets.h_degree6`, `jets.J_through6` (hash in the installation manifest). $q=|z|^2$. Notation used below: $P:=\\mathcal J_{\\le6}F_W$; $D_{\\rm poly}:=P\\circ h-h\\circ J$; $M(s)$ the coefficient-modulus majorant of $h-\\mathrm{id}$ (DYAD-THM-NF-INV), $H(s):=s+M(s)$; $\\Psi(s):=s+(e^{as}-1-as)+(\\sinh as-as)$ with $a=\\tfrac76$, $S_0(s):=s$, $S_{j+1}(s):=\\Psi(S_j(s))$; primitive iterates $Q_m:=Q_{\\rm prim}(F^mx)$, normalized iterates $q_m:=|\\widehat F^m z|^2$ — these two sequences are **not** identified by the coordinate-comparison inequalities. Decimal values quoted in parentheses are approximations of exact rational certificate quantities. $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact maps on their proved domains; $n$, $J$ are their **finite jets**."
+          },
+          {
+            "range": [
+              793,
+              795
+            ],
+            "text": "`[THM]` `[proof: majorant + contraction mapping]` `[RID: DYAD-THM-NF-INV]` **Quantitative inverse chart.** With $M(s)=\\tfrac7{12}s^2+\\tfrac{39}{500}s^3+\\tfrac{14}{125}s^4+\\tfrac{11}{250}s^5+\\tfrac1{20}s^6$ (coefficient-modulus ceilings of $h-\\mathrm{id}$; degree 2 exact), $R=\\tfrac1{10}$: $\\kappa=M'(R)=\\tfrac{358439}{3000000}<\\tfrac18$, $R-M(R)>\\tfrac9{100}$, $M(R)/R<\\tfrac1{16}$, $M''(R)=\\tfrac{368381}{300000}$. Hence $h$ is injective on $|z|\\le\\tfrac1{10}$ (segment integration, $h$ treated as a real $\\mathbb R^2$ map), $h^{-1}$ exists on $|W|\\le\\tfrac9{100}$ by the contraction $z\\mapsto W-(h(z)-z)$, $\\|Dh^{-1}\\|_2<\\tfrac87$, $\\|Dh^{-1}-I\\|_2<\\tfrac17$, and on $|z|\\le\\tfrac1{10}$\n$$\\tfrac{15}{16}|z|\\le|h(z)|\\le\\tfrac{17}{16}|z|,\\qquad \\tfrac{225}{256}|z|^2\\le Q_{\\rm prim}\\bigl(\\mathcal L^{-1}h(z)\\bigr)\\le\\tfrac{289}{256}|z|^2 .$$\nThese are comparison inequalities; $Q_{\\rm prim}$ is **not** identified with $q=|z|^2$, and the primitive comparator transports as $\\overline{h(z_a)}\\,h(z_b)$, not $\\bar z_az_b$."
+          },
+          {
+            "range": [
+              804,
+              804
+            ],
+            "text": "`[COR]` `[v6.4.23]` The bracketed values in the table are the certificate's exact upper bounds rounded up; the earlier displays $85.07$, $27.60$ and $812.89$ were nearest-rounded and below the bounds ($216.77$ was already an outward value). Constants travel with their radius and this chart; profiles are not to be mixed. Ingredients: vector ceilings $|F_7|\\le\\tfrac{2079}{1000}|W|^7$, $|F_8|\\le\\tfrac{577}{500}|W|^8$, $|F_9|\\le\\tfrac{1763}{1000}|W|^9$; tail $|R^{\\rm prim}_{\\ge10,\\rm vec}|\\le332000|W|^{10}$ on $|W|\\le\\tfrac1{16}$; the **finite conjugacy defect** $D_{\\rm poly}$, which vanishes through degree 6 but not identically ($[D_{\\rm poly}]_{(0,7)}=\\tfrac{31}{9720}-\\tfrac{77i\\sqrt3}{19440}$), bounded by $|D_{\\rm poly}(z)|\\le C_{\\rm poly}(r)|z|^7$ for $|z|\\le r$ with $C_{\\rm poly}(\\tfrac1{20})<17$, $C_{\\rm poly}(\\tfrac1{40})<16$; all compositions enclosed in the inverse domain ($H(\\tfrac1{20})<\\tfrac1{16}$, $S_6(H(\\tfrac1{20}))<0.0653<\\tfrac9{100}$). The full tube of DYAD-THM-PRIM-CTR maps into the normalized disk: $\\tfrac{16}{15}\\max_{j\\le5}S_j(\\tfrac1{25})<\\tfrac1{20}$, so $\\widehat U_T=h^{-1}(\\mathcal L(U_T))\\subset\\{|z|<\\tfrac1{20}\\}$ is invariant under $\\widehat F$. **Normalized one-orbit contraction** `[THM]`: $0<q-\\tfrac32q^2\\le|\\widehat F(z)|^2\\le q-\\tfrac12q^2$ for $0<q\\le\\tfrac1{400}$ (rational certificate margin $\\approx0.011$ vs $\\tfrac12$), giving $q_m\\le q_0/(1+\\tfrac12q_0m)$ and $\\sum_mq_m^3\\le2q_0^2$ directly in the normalized sequence $q_m$. Weaker baseline P2-B v1 $(\\tfrac1{40};\\,8000,\\,60000)$ retained as valid. The withdrawn $(64,\\tfrac1{256},\\tfrac1{1024})$ record is listed in Appendix B (withdrawn, not falsified)."
+          },
+          {
+            "range": [
+              1068,
+              1068
+            ],
+            "text": "`[COR]` `[v6.4.20]` **Dependency structure.** The self-contained foundation of this study is derived from the postulated primitive map $T(\\rho,\\eta)$ with no upstream scientific DSN import: DYAD-ALG-NF6, DYAD-ALG-NF6-OBS, DYAD-THM-NF-INV, DYAD-THM-NF-REM, DYAD-THM-PRIM-CTR, the OPEN 3 per-block and offset results (DYAD-ALG-OPEN3-LEADING, DYAD-THM-OPEN3-SPIRAL-REM, DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS, and of DYAD-ALG-OPEN3-PHASE-OFFSET the static-offset identity and $\\Delta_1,\\Delta_2$; its primitive-memory expansion uses the R9 memory law, $c_{\\rm iso}$ and $\\Lambda_1$), DYAD-THM-LPHASE-ROWA-REMAINDER, the six-step module and the native OPEN 9 derivations, excluding the named RECOG imports. **R9-dependent layer:** T1, T2 and the chart-variable memory law (DYAD-THM-OPEN3-ASYMPTOTIC-PHASE) and DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER are `[THM]` `[assuming: RECOG-THM-R9-MEMORY]`; R9 is load-bearing for them (claim-level row below). Chain: Dyadic NF6, PRIM-CTR, NF-REM → RECOG-THM-R9-MEMORY → Dyadic T1/T2/OPEN 21 → RECOG-THM-A1A-CD-IDENTIFICATION and RECOG-THM-A1A-CD-PRIMITIVE-EXPANSION (RECOG v0.3.22). RECOG records that no A1a result is used to establish R9; the chain is acyclic. A change to R9 (statement, rows or $C_2$) reaches this document through RECOG v0.3.22 §7.3 (downstream dependents register). Custody does not move. Cross-study interpretations elsewhere (face-flux identity, OPEN-M gate conversion) use external inputs whose provenance is recorded at their entries (§6.2, §6.11, §6.12, SG-15)."
+          },
+          {
+            "range": [
+              1114,
+              1114
+            ],
+            "text": "- **Consumer (acceptance recorded): `RTG_RELATIONAL_RECOGNITION_DSN`** — `DYAD-ALG-NF6`, `DYAD-ALG-NF6-OBS`, `DYAD-THM-PRIM-CTR`, `DYAD-THM-NF-INV`, `DYAD-THM-NF-REM`; acceptance recorded from v0.3.2 and retained through v0.3.27; v0.3.27 imports `DYAD-THM-NF-REM-C7-SHARP`, `DYAD-THM-LPHASE-ROWA-BRIDGE` and `DYAD-THM-OPEN3-SPIRAL-REM` (re-check with $c'_Q=0.36916$ done by RECOG; its known-$a$ chain carries no (D5) `[assuming:]`). RECOG's own `RECOG-ALG-A1C-JET-REMAINDER-BOUNDS` ($c_J\\le0.500819$, $c_7\\le100.231$ on $q\\le\\tfrac{256}{140625}$) is not registered here; the constants of `DYAD-THM-LPHASE-ROWA-REMAINDER` are unchanged. Consumer outcomes at RECOG grades: RECOG R11 CLOSED, R10 DELIVERED/ACCEPTED, R9 CLOSED, R8 CLOSED; A1a (v0.3.22) uses the OPEN 21 remainder at the v6.4.18 pin."
+          },
+          {
+            "range": [
+              1210,
+              1213
+            ],
+            "text": "- [RID: DYAD-ART-RE-P2B2] :: `DYAD_RETURN_ENCLOSURE_P2B_v2_evidence.zip` :: P2-B v2 exact-rational producer (67 checks) + independent validator (73 checks), negative controls; contains the extracted P2-A v2/P2-B v1 baseline tree at `inputs/baseline/DYAD_RETURN_ENCLOSURE_P2A_v2_P2B_v1/`, including the preserved P2-A v1 proof (`P2A_v1_PROOF_PRESERVED.md`) and certificate JSON (`P2A_v1_certificate_preserved.json`); no original P2-A v1 ZIP is embedded. Exact $h$/$J$: `outputs/certificate.json` :: evidence for `[THM]` entries of §6.14 :: `[v6.4.16]` owner-measured SHA-256 `e4e2bab004d4e39b76920e486607acc34749037ae2638809a9c2117d548fdbe4` (matches the 22 Sep reviewer identity as reported); `outputs/certificate.json` `d59b0ff68b4341debf5e8a7542bf3865b63dd63e36546952db95298c2bd5c6ce`\n- [RID: DYAD-ART-RE-REVIEWS] :: `DYAD_RETURN_ENCLOSURE_P0_P1_REVIEW.md`, `DYAD_P2A_V2_P2B_V1_REVIEW.md`, `DYAD_P2B_V2_REVIEW.md`, `OWNER_ADOPTION_REVIEW_v1.md` :: independent reviewer records (Claude), adoption review and draft review (ChatGPT); role: review/availability metadata, not a truth grade\n- [RID: DYAD-ART-RE-REFEREE] :: `dyad_referee_p2b_v2.py` + backend `dyad_return_qchi_exact.py` :: 47 executed exit-coded checks, all passing; exact $\\mathbb{Q}(i\\sqrt3)$ reconstruction of the finite jets and normalizer (independent of producer/validator code), with binary-float modulus and 60-dps non-directed tail/domain checks. Executable-reviewer role, distinct from the exact-rational enclosure certificates; negative-control copy exits 1 :: `[ENG]`\n- [RID: DYAD-ART-RE-SUPPL] :: `DYAD_OWNER_ADOPTION_REVIEW_v1.zip` → `DYAD_OWNER_ADOPTION_REVIEW_v1/scripts/check_owner_adoption.py` (backend/referee under that archive's `sources/`) :: 45 shared-backend supplementary checks (rational square-root enclosures, exact $P^+/J^+$ ceilings, directed-rational $\\Psi$, finite-order residuals, $(3,2)$ iteration identity); not an independent reconstruction :: `[ENG]` :: `[v6.4.16]` owner-measured SHA-256 of `check_owner_adoption.py` `c04096e1cd9ab559d5997c92ad8a442fbf79d350e801e9ed01e6e6a9e19800fe` (matches the 22 Sep reviewer identity as reported)"
+          },
+          {
+            "range": [
+              1505,
+              1505
+            ],
+            "text": "| `DYAD-THM-NF-INV` | THM | as stated at the entry | §6.14 | as DYAD-THM-PRIM-CTR | v6.4.10 manifest | exact rational | $\\vert z\\vert \\le1/10$, $\\vert W\\vert \\le9/100$ |"
+          },
+          {
+            "range": [
+              1575,
+              1575
+            ],
+            "text": "| `DYAD-THM-NF-INV` | v6.4.10 | v6.4.10 independent reconstruction | not recorded | yes (referee) | — |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 364,
+        "id": "DYAD-THM-NF-INV",
+        "old_text": "DYAD-THM-NF-INV THM | M(s)=7/12s²+39/500s³+14/125s⁴+11/250s⁵+1/20s⁶, R=1/10: κ=M′(R)=358439/3000000<⅛, R−M(R)>9/100, M(R)/R<1/16; h injective on |z|≤1/10, h⁻¹ on |W|≤9/100, ‖Dh⁻¹‖<8/7, ‖Dh⁻¹−I‖<1/7; 15/16|z|≤|h(z)|≤17/16|z|; 225/256|z|²≤Q_prim≤289/256|z|² | Q_prim≠q; comparator transports as \\overline{h(z_a)}h(z_b) | @DYAD§6.14",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Retain sole D2.L2 L364. Bind h to SG-19 (iii), NF6 additive zero-resonant gauge. Specify real Euclidean operator norm, M″(R)=368381/300000, closed source and guaranteed target disks. Q_prim∘L⁻¹∘h=|h|² is comparable to q, with no identity of observables or orbit sequences. Preserve transported primitive comparator."
+      },
+      "prior_candidates": [
+        [
+          112,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          364,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          386,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          737,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 112,
+          "layer": "D1.L1",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "RRF-DYAD-NF DEF | only SG-19 operation (iii) (<DYAD-ALG-NF6); domain DYAD-THM-NF-INV / NF-REM rows unmixed, local; delivered f̂₆=h₆⁻¹fh₆ (jet n) vs formal f̂_form (only resonant z^pz̄^q, p−q≡1 mod 6, all odd degree; f̂_form(λz)=λf̂_form(z) ⇒ odd, formal); f̂₆ equivariant only through degree 6; F̂=h⁻¹F_Wh, jet J_NF odd, formal six-step NF odd, F̂ itself not odd (VF-1); native q, χ_m(z)=F̂^{∘m}(z)/z, C_z(a,b)=z̄_az_b; derived Ψ=Θ−τ log q, ℳ(z₀)=Ψ_∞−Ψ(z₀) (≡ RECOG M; ⊥ majorant M(s)); transported Q_prim=|h(z)|², C_W|_NF=\\overline{h(z_a)}h(z_b); relabel z↦−z; h₆ unique through degree 6 under zero-resonant convention (other conventions/all orders OPEN); exact covariance q(−z)=q(z), C_z(−a,−b)=C_z(a,b), C_z(−a,b)=−C_z(a,b); |χ₁(−z)−χ₁(z)|≤2C₇|z|⁶ (200|z|⁶ row A, 60|z|⁶ row B; one return; no m-uniform bound); common realisation: compare by C_z only preimages under the same h₆ of same-W-frame states in inverse domain (typing only) @RRF"
+        },
+        {
+          "line": 386,
+          "layer": "D2.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "DYAD-THM-LPHASE-ROWA-BRIDGE THM (v6.4.23) | sc: row-A disk |z|≤1/20 of the DYAD-THM-NF-INV chart, used at block base points in U; branch control (B) on U_T | (i) ALG: under (B), r=Λ₃(z)+[S_Θ−L_Θ]+τ[D_Q−D₃]+[Arg(J/z)+τq]+Arg(F̂/J) exactly, Λ₃=L_Θ+τD₃ · (ii) |D_Q|≤c_Qq^{3/2} with c_Q=0.79246 and |D_Q−D₃|≤c′_Qq² with c′_Q=0.36916 (certified exact values 0.7924576152…, 0.3691523046…; the earlier proof-outline display 0.36915 lay below the majorant) | ¬ chart coefficient transferred to NUMGEN L1 (SG-19); L-PHASE and L1 stay NUMGEN-owned | >RECOG-THM-A1C-SHARPENED-SCHEDULE, RECOG-ALG-A1C-START-OFFSET, RECOG-ALG-A1C-LOGFREE-ENVELOPE and the decoder blocks (imported at recog-v0.3.27 with c′_Q=0.36916; owner rerun of the eight A1c certificates, all gates pass) | cert DYAD-ART-LPHASE-ROWA (P-a1, P-a2), DYAD-ART-INBOX-20261030 (O6, O7) | @DYAD§6.14"
+        },
+        {
+          "line": 737,
+          "layer": "D3.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "owner package imported, not restated: <DYAD-ALG-NF6, DYAD-ALG-NF6-OBS, DYAD-THM-NF-INV, DYAD-THM-NF-REM, DYAD-THM-PRIM-CTR (consumer acceptance; consumer checks: referee harness §3 20/20, independent degree-9 reconstruction of F_W, h, J, D_poly; higher h₃..h₆ leave resonant quintic slots unchanged)"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "recog-v0.3.27",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            681,
+            681
+          ],
+          "text": "`[THM]` [import: RTG_DYADIC_OSCILLATOR_DSN_v6.4.23 §6.14 | DYAD-THM-PRIM-CTR, DYAD-THM-NF-INV] Primitive contraction on $0<Q\\le\\tfrac1{400}$ with $\\lvert P_5\\rvert\\le\\tfrac{16931}{10000}Q^{5/2}$, $\\lvert R^{\\rm prim}_{\\ge6,\\rm rad}\\rvert\\le108Q^3$; tube $U_T=\\bigcup_{j<6}T^j(U)\\subset\\{\\lvert W\\rvert<\\tfrac{47}{1000}\\}$, $T(U_T)\\subseteq U_T$; $Q_m\\le Q_0/(1+\\tfrac12Q_0m)$; $\\tfrac{15}{16}\\lvert z\\rvert\\le\\lvert h(z)\\rvert\\le\\tfrac{17}{16}\\lvert z\\rvert$ on $\\lvert z\\rvert\\le\\tfrac1{10}$. The quoted statements are present at the cited RIDs in the current source v6.4.23 (claim audit v0.3.27); the earlier G2 comparison v6.4.10 → v6.4.17 is history (`recog-v0.3.23` §7.2).",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "recog-v0.3.27",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            786,
+            786
+          ],
+          "text": "`[import: Dyadic v6.4.10 §6.14; current counterpart v6.4.23 §6.14, quoted statements present at the cited RIDs in the current source (claim audit v0.3.27)]` **Owner package (accepted).** Chart $W=h(z,\\bar z)$, $h=\\mathrm{id}+h_2+\\cdots+h_6$, resonant monomial coefficients of each $h_n$ zero (`DYAD-ALG-NF6`; 23 coefficients in $\\mathbb Q(i\\sqrt3)$, table in the P2-B v2 evidence archive); six-step jet $J(z)=z+\\mu z^2\\bar z+a_{32}z^3\\bar z^2+a_{05}\\bar z^5$, $\\mu=-\\tfrac12-\\tfrac{2i\\sqrt3}{3}$, $a_{32}=-\\tfrac{97}{432}+\\tfrac{197i\\sqrt3}{324}$, $a_{05}=-\\tfrac{49}{8640}-\\tfrac{307i\\sqrt3}{25920}=6\\bar\\lambda n_{05}$; obstruction $c_{05}^{\\rm raw}-a_{05}=\\tfrac{-13+3i\\sqrt3}{576}\\ne0$ (`DYAD-ALG-NF6-OBS`); inverse chart on $|z|\\le\\tfrac1{10}$, $|W|\\le\\tfrac9{100}$, $\\tfrac{225}{256}|z|^2\\le Q_{\\rm prim}\\le\\tfrac{289}{256}|z|^2$ (`DYAD-THM-NF-INV`); $|\\widehat F-J|\\le C_7|z|^7$, $\\|D\\widehat F-DJ\\|_2\\le C_D|z|^6$ with $(C_7,C_D)=(100,1000)$ on $|z|\\le\\tfrac1{20}$ and $(30,250)$ on $|z|\\le\\tfrac1{40}$, rows not to be mixed; $\\widehat U_T\\subset\\{|z|<\\tfrac1{20}\\}$; $0<q-\\tfrac32q^2\\le|\\widehat F(z)|^2\\le q-\\tfrac12q^2$ on $0<q\\le\\tfrac1{400}$, $\\sum q_m^3\\le2q_0^2$ (`DYAD-THM-NF-REM`); primitive contraction $(108,\\tfrac1{400},\\tfrac1{625},\\tfrac12)$ with tube $U_T$ (`DYAD-THM-PRIM-CTR`). Independent checks in this session: the referee harness §3 (20/20) and a reconstruction of the degree-9 jet, $h$, $J$, $D_{\\rm poly}$ (§8). The values $a_{32},a_{05}$ coincide with RECOG's post-$H_2$ $c_{32}^{\\rm NF},c_{05}^{\\rm NF}$ (v0.3.1): higher $h_3..h_6$ leave the resonant quintic slots unchanged.",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "recog-v0.3.27",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            939,
+            939
+          ],
+          "text": "`[ALG]` [RID: RECOG-ALG-BTOKEN-TRANSPORT] [scope: registered local diffeomorphic representation changes on their common domain, with the canonical B-section and its predicate transported] Let $\\Sigma_B^W=\\{W=t,\\ t>0\\}$ be the Number Genesis canonical section in the raw representation, with its crossing coorientation and the $\\rho>0$ side condition included in the owner predicate $E_B^W(W_n,W_{n+1})$. For the registered chart $W=h(z,\\bar z)$ (DYAD-ALG-NF6, NF-INV domain) define",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "recog-v0.3.27",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            1047,
+            1047
+          ],
+          "text": "`[ALG]` [RID: RECOG-ALG-A1C-PHASE-C1-FIBER] [scope: chart row A, $0<q_0\\le q^*=\\tfrac{256}{140625}$ (every start in $U$); conditional on DYAD-THM-NF-REM ($C_7$, $C_D$), DYAD-THM-NF-INV, DYAD-ALG-NF6 only — no R9 row and no (D5) constant] [proof: cell v0.2 §2 (Prop. 7, Cor. 8, Prop. 9); certificate RECOG-ART-A1C-Q1PRIME-FIBER] (i) $\\Psi_\\infty=\\lim_m(\\Theta_m-\\tau\\log q_m)$ is $C^1$ in $(\\lambda_0,\\Theta_0)=(\\log q_0,\\Theta_0)$ on the punctured row disk, with $|\\partial_{\\Theta_0}\\Psi_\\infty-1|\\le c_\\Psi q_0$, $c_\\Psi=11.13$ (so $\\le0.0203$ on the row), and $\\partial_{\\lambda_0}\\Psi_\\infty=-\\tau+O(q_0)$: $\\Psi_\\infty=\\Psi(z_0)+\\sum_m\\sigma(z_m)$ with $\\sigma=\\operatorname{Im}[(1-2i\\tau)\\operatorname{Log}(1+u)]$, where $(1-2i\\tau)\\mu=-\\tfrac{19}6$ is real (the normal-form coefficient is exactly the log-spiral direction), so $\\sigma=O(q^2)$ with explicit derivative ceilings, the polar Jacobian of $\\widehat F$ is $\\begin{pmatrix}1-q&0\\\\-\\tau q&1\\end{pmatrix}+O(q^2)$ and the derivative series converges uniformly (Grönwall constant $\\Xi=0.027$). (ii) Every level set $\\{\\Psi_\\infty\\equiv\\psi\\pmod{2\\pi}\\}$ in the row is one $C^1$ graph curve $\\Theta_0=\\theta_\\psi(q_0)$ (one point per circle $q_0={\\rm const}$); since the record determines $L=\\tfrac\\pi3n_0-2\\pi\\ell_0+\\Psi_{W,\\infty}$ (RECOG-RESULT-A1C-RECORD-PHASE-READOUT) and $\\Psi_{z,\\infty}=\\Psi_{W,\\infty}$, the record fiber $\\mathcal R^{-1}(\\mathcal R(x_0))\\cap U$ is contained in the single curve $\\mathcal C_\\psi$, $\\psi=L-\\tfrac\\pi3n_0$, parametrized injectively by $q_0$ — in particular it has empty interior. The fiber is a subset of the curve, not necessarily a segment: a disconnected fiber is not excluded. (iii) On $\\mathcal C_\\psi$ record equality is equality of the threshold codings of RECOG-ALG-A1C-THRESHOLD-CODING (exact reduction of Q1′ to a one-dimensional coding question). Depends on: RECOG-RESULT-A1C-RECORD-PHASE-READOUT; RECOG-THM-A1A-PHASE-EXISTENCE-ALT; the three Dyadic rows named in the scope.",
+          "status": "REFERENCE_ONLY"
+        },
+        {
+          "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+          "ref": "recog-v0.3.27",
+          "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+          "range": [
+            1146,
+            1146
+          ],
+          "text": "- [RID: DYAD-THM-NF-INV] :: inverse chart, $\\|Dh^{-1}\\|<\\tfrac87$, $\\tfrac{225}{256}|z|^2\\le Q_{\\rm prim}\\le\\tfrac{289}{256}|z|^2$, comparator transport $\\overline{h(z_a)}h(z_b)$ :: Dyadic v6.4.10 §6.14 :: §6.14 :: accepted; $q\\ne Q_{\\rm prim}$; §6.16e RECOG-ALG-A1C-PHASE-C1-FIBER (v0.3.25): row bound $q_0\\le\\tfrac{256}{140625}$ on $U$ (with NF-REM's $C_7$, $C_D$ and the NF6 chart)",
+          "status": "REFERENCE_ONLY"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "historical_pin_checks": {
+    "dyad-v6.4.10": "404 UNVERIFIED",
+    "dyad-v6.4.23": {
+      "git_blob": "e7d4b78737b84b3e609a139081e58dc2b43a29c6",
+      "lines": [
+        791,
+        793
+      ],
+      "matches": true
+    }
+  },
+  "derivation": "[ALG] Reconstruct the 23 terms of h via the pinned NF6 script. For (a+b i√3)/d enclose √(a²+3b²)/d from above on a 10⁻¹⁸ grid by integer square comparisons. Degree two sums exactly to 7/12. The degree 3–6 sums are bounded respectively by 0.077397212440191423, 0.111189715712777238, 0.043543582518867523 and 0.049387174973501203. Thus the five coefficients of M at L793 suffice.\n\n[THM] For g=h−id, a monomial of degree n has real directional derivative bounded by n|z|^(n−1) times its coefficient modulus on unit vectors, including conjugate factors. Hence ‖Dg‖₂≤κ=358439/3000000<1/8 on the convex closed disk R=1/10. Segment integration gives |h(u)−h(v)|≥(1−κ)|u−v|. For |W|≤9/100, W−g maps that disk strictly inside itself since M(R)=17769070/3000000000. Its unique fixed point gives the inverse. The real inverse function theorem applies also at target boundary points because their preimages are interior. The Neumann bounds are 1/(1−κ)<8/7 and κ/(1−κ)<1/7 for the inverse derivative and its deviation from I.\n\n[ALG] M(s)/s increases for s>0 and M(R)/R<1/16. Triangle inequalities give factors 15/16 and 17/16, including zero by continuity. Squaring yields 225/256 and 289/256. On U the lower bound implies q₀≤256/140625<1/400. No normalized contraction follows from this comparison alone. Pull back the primitive comparator as conjugate(h(z_a)) h(z_b).\n\n[ALG] [SESSION] R−M(R)=282230930/3000000000 lies strictly between 0.094 and 0.095. The initial negative test at 0.094 failed because this disk is covered. Corrected controls confirm inclusion at 0.094 and failure of this sufficient test at 0.095. Neither optimality nor failure of invertibility at 0.095 follows. Retain the adopted 0.09 target.",
+  "arithmetic_crosscheck": {
+    "engine": "Node v24.24.0 BigInt",
+    "script": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_inv_session_check_20261213.js",
+    "git_blob": "94aeceef2dd83256380995012d62e07ae5a7357a",
+    "input": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_session_check_20261212.js",
+    "result": {
+      "checks": {
+        "nf6": true,
+        "chart": true,
+        "quadratic": true,
+        "degree3": true,
+        "degree4": true,
+        "degree5": true,
+        "degree6": true,
+        "slope": true,
+        "curvature": true,
+        "cover": true,
+        "distortion": true,
+        "inverse": true,
+        "inverseDeviation": true,
+        "squares": true,
+        "entry": true,
+        "cover094": true,
+        "reject095ByThisTest": true,
+        "rejectSmallerSlope": true
+      },
+      "pass": true,
+      "upperScaled1e18Degrees3to6": [
+        "77397212440191423",
+        "111189715712777238",
+        "43543582518867523",
+        "49387174973501203"
+      ],
+      "numeratorsOver3e9": [
+        "17769070",
+        "358439000",
+        "3683810000"
+      ]
+    },
+    "check_count": 18,
+    "pass": true
+  },
+  "limitations": "RECOG v0.3.27 L786/1146 retains v6.4.10 acceptance (direct tag read 404, UNVERIFIED) and names .23 as current counterpart. Verified .23 L791–793 equals .24 L793–795. Preserve historical pins. Atlas L112/115 RRF transport does not establish network closure. No separate NF-REM, row-A, RRF or artifact disposition. No historical archive authentication, producer, validator or referee replay. Same-author calculation, no independent acceptance."
+}

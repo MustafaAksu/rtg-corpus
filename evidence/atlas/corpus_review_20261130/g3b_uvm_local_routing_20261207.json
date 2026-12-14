@@ -1,0 +1,637 @@
+{
+  "schema": "atlas-g3-b8b-uvm-local-routing/1",
+  "status": "DRAFT_UNAPPLIED",
+  "date": "2026-12-07",
+  "preparer": "GPTATLASOWN03",
+  "claim": "00083",
+  "draft_parent": "177b76c2dbd87bd7223f8dc7e34776b9ef759481",
+  "freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "inputs": {
+    "source": {
+      "path": "dsn/RTG_OPEN_M_DSN.md",
+      "blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+      "tag": "uvm-v0.7.2",
+      "tag_commit": "085e567be4c522f4b7e62044e2755e3af9d7a9b0"
+    },
+    "atlas": {
+      "path": "atlas/RTG_STATE_ATLAS.md",
+      "blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+    },
+    "inventory": {
+      "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+      "blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+    },
+    "d4b": {
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+      "blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed"
+    }
+  },
+  "checks": {
+    "description": "Exact frozen blob identity and bounded structural/locator assertions, not proof replay.",
+    "assertions": 10
+  },
+  "counts": {
+    "provisional_rows": 4,
+    "legacy_head_routes": 8,
+    "missing_literal_ids": 7,
+    "body_only_id": 1,
+    "prior_ids": 57,
+    "lifecycle_rows": 16,
+    "guards": 16,
+    "target_contract_rows": 8,
+    "local_exceptions": 9,
+    "appendix_rows": 13
+  },
+  "heads": [
+    {
+      "atlas_line": 1180,
+      "slug": "*UVM:R-CHIRALITY-RECONCILIATION",
+      "source_loci": "143,334,597–599",
+      "role": "KEEP_CONSUMER_RESULT",
+      "scope": "Owner RESULT from ALG consumer reconciliation, not a UVM-native new theorem. T6s no gain only scoped; T6t labels not physical carrier; T6u shortfall vs stipulated diagnostic benchmark not HINDEX/gate. No sole-source localization."
+    },
+    {
+      "atlas_line": 1181,
+      "slug": "*UVM:phase-side",
+      "source_loci": "89,161–163,216,603",
+      "role": "KEEP_CORRECTION_OPEN",
+      "scope": "Both phase/source routes unresolved; no restoration of historical steering obstruction. Full-map/observable comparison OPEN."
+    },
+    {
+      "atlas_line": 1182,
+      "slug": "*UVM:deficit-chain",
+      "source_loci": "123–126,187–200,301–304,319–330",
+      "role": "SHARED_HOME_CANDIDATE",
+      "scope": "GEN/UVM/DYAD typed relations, not new owner result or equality of physical objects. Stipulated arithmetic exact; physical estimate approximate, large-positive-g conditional; proxy total cancels h under nonzero conditions; no certified deficit magnitude or direction."
+    },
+    {
+      "atlas_line": 1192,
+      "slug": "*UVM:historical-negative-inventory",
+      "source_loci": "109–110,570–576",
+      "role": "HISTORY_PROVENANCE_ONLY",
+      "scope": "Then-inspected corpus, no current absence inference. Current use follows §7; exact earlier sweep artifact and complete historical coverage not reverified here."
+    }
+  ],
+  "aliases": [
+    {
+      "atlas_line": 1155,
+      "label": "UVM-R1",
+      "source_line": 274,
+      "id": "UVM-ALG-SOURCE-TOWER",
+      "grade": "ALG",
+      "role": "REKEY_EXISTING_OWNER_ID_CANDIDATE",
+      "literal_lines": [],
+      "scope": "Through degree 5 only; free complex coefficient, not physical covector action."
+    },
+    {
+      "atlas_line": 1156,
+      "label": "UVM-R2",
+      "source_line": 276,
+      "id": "UVM-ALG-SPIN2-JET",
+      "grade": "ALG",
+      "role": "REKEY_EXISTING_OWNER_ID_CANDIDATE",
+      "literal_lines": [],
+      "scope": "Signed m and magnitude distinction; no physical sign/lowering."
+    },
+    {
+      "atlas_line": 1161,
+      "label": "UVM-LEM-M-CENTRAL",
+      "source_line": 293,
+      "id": "UVM-ALG-CENTRAL-WEIGHTS",
+      "grade": "ALG",
+      "role": "REKEY_EXISTING_OWNER_ID_CANDIDATE",
+      "literal_lines": [],
+      "scope": "Central weights preserve sectors, not mechanism identification."
+    },
+    {
+      "atlas_line": 1164,
+      "label": "UVM-R5",
+      "source_line": 336,
+      "id": "UVM-ALG-HINDEX",
+      "grade": "ALG",
+      "role": "REKEY_EXISTING_OWNER_ID_CANDIDATE",
+      "literal_lines": [],
+      "scope": "Declared same-basis arrays; physical B lowering conditional, A-UVM-12."
+    },
+    {
+      "atlas_line": 1165,
+      "label": "UVM-R6",
+      "source_line": 338,
+      "id": "UVM-ALG-LOCK-EQUATION",
+      "grade": "ALG",
+      "role": "REKEY_EXISTING_OWNER_ID_CANDIDATE",
+      "literal_lines": [],
+      "scope": "Additional raw-array premise, signed m and nonzero denominator; feasibility not unconditional."
+    },
+    {
+      "atlas_line": 1168,
+      "label": "UVM-R7",
+      "source_line": 346,
+      "id": "UVM-HYP-PARAMETER-COUNT",
+      "grade": "HYP",
+      "role": "REKEY_EXISTING_OWNER_ID_CANDIDATE",
+      "literal_lines": [],
+      "scope": "Ansatz/target scope; not certified physical parameter count."
+    },
+    {
+      "atlas_line": 1169,
+      "label": "UVM-R4",
+      "source_line": 306,
+      "id": "UVM-HEUR-SINGLEJET-NATURALNESS",
+      "grade": "HEUR",
+      "role": "REKEY_EXISTING_OWNER_ID_CANDIDATE",
+      "literal_lines": [],
+      "scope": "HYP stands; word-sector constraint does not select mechanism."
+    },
+    {
+      "atlas_line": 1173,
+      "label": "UVM-R9",
+      "source_line": 343,
+      "id": "UVM-ALG-H3AUDIT",
+      "grade": "NUM",
+      "role": "REKEY_EXISTING_OWNER_ID_CANDIDATE",
+      "literal_lines": [
+        1173
+      ],
+      "scope": "Legacy ALG RID retained, actual archival NUM scope, source-reported original output unavailable; separate correction and live OPEN-M-6."
+    }
+  ],
+  "lifecycle": [
+    {
+      "source_line": 116,
+      "label": "OPEN-M-1",
+      "id": "UVM-OPEN-SOURCE",
+      "status": "OPEN",
+      "atlas_literal_lines": [
+        1211
+      ],
+      "scope": "Source Lambda/normalization not derived."
+    },
+    {
+      "source_line": 119,
+      "label": "OPEN-M-2",
+      "id": "UVM-OPEN-W",
+      "status": "OPEN",
+      "atlas_literal_lines": [
+        1217
+      ],
+      "scope": "Physical anisotropy origin; BCH symbolic only."
+    },
+    {
+      "source_line": 122,
+      "label": "OPEN-M-2B",
+      "id": "UVM-OPEN-2B",
+      "status": "EXECUTED_ALG_PHYSICAL_OPEN",
+      "atlas_literal_lines": [
+        1218
+      ],
+      "scope": "Target/normalization, lowering, state/window bridges open."
+    },
+    {
+      "source_line": 125,
+      "label": "OPEN-M-2C",
+      "id": "UVM-OPEN-2C",
+      "status": "EXECUTED_DIAGNOSTIC",
+      "atlas_literal_lines": [
+        1218
+      ],
+      "scope": "No certified deficit; proxy calibration not measurement."
+    },
+    {
+      "source_line": 128,
+      "label": "OPEN-M-2D",
+      "id": "UVM-OPEN-2D",
+      "status": "EXECUTED_NUM_BRIDGE_OPEN",
+      "atlas_literal_lines": [
+        1218
+      ],
+      "scope": "Hodge proxy not physical H."
+    },
+    {
+      "source_line": 131,
+      "label": "OPEN-M-2E",
+      "id": "UVM-OPEN-2E",
+      "status": "ACTIVE_NUM",
+      "atlas_literal_lines": [
+        1214,
+        1215
+      ],
+      "scope": "Legal enrichment; ultra/gentle distinct, neither clean A."
+    },
+    {
+      "source_line": 136,
+      "label": "OPEN-M-2E-a",
+      "id": "UVM-OPEN-2E-A",
+      "status": "OPEN_DEFINITION",
+      "atlas_literal_lines": [
+        1214
+      ],
+      "scope": "Support/projector split required; topology falsifier not resolved."
+    },
+    {
+      "source_line": 139,
+      "label": "OPEN-M-2F",
+      "id": "UVM-OPEN-2F",
+      "status": "EXECUTED_NUM_PHYSICAL_OPEN",
+      "atlas_literal_lines": [
+        1187,
+        1218,
+        1246
+      ],
+      "scope": "Nine selected packs; R14 result RID separate from lifecycle."
+    },
+    {
+      "source_line": 142,
+      "label": "OPEN-M-2G",
+      "id": "UVM-OPEN-APEX",
+      "status": "REDEFINED",
+      "atlas_literal_lines": [
+        1216
+      ],
+      "scope": "Apex slot identification withdrawn; primitive diagnostic remains."
+    },
+    {
+      "source_line": 145,
+      "label": "OPEN-M-3",
+      "id": "UVM-OPEN-G",
+      "status": "PARTIAL",
+      "atlas_literal_lines": [
+        1212
+      ],
+      "scope": "Conformal vs transverse bridge open; finite-g norm scoped."
+    },
+    {
+      "source_line": 148,
+      "label": "OPEN-M-4",
+      "id": "UVM-OPEN-SINGLEJET",
+      "status": "CLOSED_CATEGORY",
+      "atlas_literal_lines": [
+        1159
+      ],
+      "scope": "Single term refuted only in declared constant-coefficient polynomial category; deeper origin open."
+    },
+    {
+      "source_line": 151,
+      "label": "OPEN-M-4a",
+      "id": "UVM-OPEN-SECTORSELECT",
+      "status": "CLOSED_CATEGORY",
+      "atlas_literal_lines": [
+        1160
+      ],
+      "scope": "Word homogeneity selector."
+    },
+    {
+      "source_line": 154,
+      "label": "OPEN-M-5",
+      "id": "UVM-OPEN-PHASELOCK",
+      "status": "PARTIAL",
+      "atlas_literal_lines": [
+        1213
+      ],
+      "scope": "Positive-m HYP-IDENT/9C/K-minus compatibility only."
+    },
+    {
+      "source_line": 160,
+      "label": "OPEN-M-6",
+      "id": "UVM-OPEN-H3AUDIT",
+      "status": "ACTIVE_C3_BLOCKED",
+      "atlas_literal_lines": [
+        1173,
+        1210
+      ],
+      "scope": "Full-map/source-bundle audit, GEN response required; smooth chart reference not UV action."
+    },
+    {
+      "source_line": 165,
+      "label": "OPEN-M-7",
+      "id": "UVM-OPEN-OPA-LINK",
+      "status": "HYP",
+      "atlas_literal_lines": [
+        1219
+      ],
+      "scope": "OPA identification needs cross-layer bridge."
+    },
+    {
+      "source_line": 168,
+      "label": "OPEN-M-8",
+      "id": "UVM-OPEN-TOWER",
+      "status": "OPEN",
+      "atlas_literal_lines": [
+        1220
+      ],
+      "scope": "Higher tower and truncation question."
+    }
+  ],
+  "guards": [
+    {
+      "source_line": 175,
+      "key": "SG-M-1",
+      "role": "SCOPE_GUARD",
+      "text": "Dyadic data alone cannot fix $\\kappa_{\\rm phys}$, $\\alpha_f$, $w$, or the OPEN-M source normalization. Violation: deriving UV scalars/source amplitudes from dyadic coefficients without an admitted bridge."
+    },
+    {
+      "source_line": 177,
+      "key": "SG-M-2",
+      "role": "SCOPE_GUARD",
+      "text": "$\\alpha_f=c_0|w|$ requires the explicit single-jet derivation. Violation: using it as established."
+    },
+    {
+      "source_line": 179,
+      "key": "SG-M-3",
+      "role": "SCOPE_GUARD",
+      "text": "Polynomial existence is insufficient; sector selection is required (R10). Violation: inferring $w\\ne0$ from $H\\ne0$ or vice versa without the second sector."
+    },
+    {
+      "source_line": 181,
+      "key": "SG-M-4",
+      "role": "SCOPE_GUARD",
+      "text": "All branch results inherit the Programme generator-selection ceiling. No branch coefficient is thereby physically primitive."
+    },
+    {
+      "source_line": 183,
+      "key": "SG-M-5",
+      "role": "SCOPE_GUARD",
+      "text": "No discrete-branch import without a named bridge theorem (SG-PROG-1)."
+    },
+    {
+      "source_line": 185,
+      "key": "SG-M-6",
+      "role": "SCOPE_GUARD",
+      "text": "**Object/index typing precedes norm arithmetic.** The source covector type is certified, but $S_f=Bc_f$ is a conditional physical lowering bridge (Genesis GCL-03). The HINDEX/$B$-native formula may be used algebraically under that declared lowering; it is not yet a uniquely selected physical normalization. Covariant and raised endomorphism arrays are different objects. Euclidean norms must be written $\\|\\cdot\\|_E$ and do not silently enter the cascade ratio."
+    },
+    {
+      "source_line": 187,
+      "key": "SG-M-7",
+      "role": "SCOPE_GUARD",
+      "text": "**Target contract — every use of $0.024$, $4/125=0.032$ or $16/5$ inherits these conditions.** The numbers are diagnostic targets, not universal thresholds. The arithmetic conversion of an externally stipulated target is exact without proving its physical provenance."
+    },
+    {
+      "source_line": 202,
+      "key": "SG-M-8",
+      "role": "SCOPE_GUARD",
+      "text": "Equivariance classification is not mechanism derivation. The weight/word classification constrains admissible jets; it does not derive existence, magnitude or physical selection of $(\\Lambda,\\mu,g)$."
+    },
+    {
+      "source_line": 204,
+      "key": "SG-M-9",
+      "role": "SCOPE_GUARD",
+      "text": "The word-sector dichotomy is scoped to the constant-coefficient polynomial category. It does not exclude mechanism-level single origins outside that category."
+    },
+    {
+      "source_line": 206,
+      "key": "SG-M-10",
+      "role": "SCOPE_GUARD",
+      "text": "No Hookean/linearized UV amplitudes without scope. Ratio/log-frustration-native amplitudes remain preferred outside the stated small-$|z|$ window."
+    },
+    {
+      "source_line": 208,
+      "key": "SG-M-11",
+      "role": "SCOPE_GUARD",
+      "text": "CAND-M-BCH ties sector-functional coefficients only. It does not determine the physical $\\mu/\\Lambda$ ratio, $\\|H\\|_B$, $w$, HYP-IDENT, the $h\\leftrightarrow\\|H\\|_B$ bridge, or the energy-to-amplitude constitutive law."
+    },
+    {
+      "source_line": 210,
+      "key": "SG-M-12",
+      "role": "SCOPE_GUARD",
+      "text": "**Mode-label independence is not a physical apex direction or source norm.** Triadic T-6t certifies signable Jacobi mode labels, not a third physical carrier; T-6u supplies four typed primitive seed diagnostics, not a HINDEX/gate bound. Genesis has retracted the former apex–UV slot identity. Violation: using T-6t/T-6u to close, normalize or localize the UV cascade source without an explicit carrier/embedding/metric/source map."
+    },
+    {
+      "source_line": 212,
+      "key": "SG-M-13",
+      "role": "SCOPE_GUARD",
+      "text": "**9C and sign-branch conditionality.** The 9C family is exact under the additional raw-array premise $K^TB=BK$; 9B typing does not imply that premise. The printed 9B-tau numerator reconstructs for $K_-=\\tau I-\\Delta M_f$, while physical $\\pm\\Delta M_f$ sign/energy selection remains OPEN. Violation: treating R6/R8 as unconditional physical admissibility. For signed $m=2Q_sB_*$, Genesis v2.10 §6.8 leaves $B_*$ undefined and its sign unknown; $|m||w|$ is the magnitude. A positive-m lock assembly does not select a general physical sign. See R2/R6/R8/R11 and HYP-IDENT."
+    },
+    {
+      "source_line": 214,
+      "key": "SG-M-14",
+      "role": "SCOPE_GUARD",
+      "text": "**Birth/phase object typing.** The unit $J_Q$ ratio $i$ is not the physical child ratio; the leading child ratio is $i\\kappa Q_s$. Raw six-step, odd-projected and normal-form residuals are different objects; a fifth-order remainder may only be imported for the object for which it is proved. Violation: using a unit-direction identity as amplitude conservation or transporting a remainder between residuals without a bridge."
+    },
+    {
+      "source_line": 216,
+      "key": "SG-M-15",
+      "role": "SCOPE_GUARD",
+      "text": "**No historical T-6 obstruction export.** The old 5.5° wedge, $x_*$ threshold, 0/120 no-safe-basin and phase-steering route-obstruction chain came from a mis-normalized orientation-rate model and is withdrawn from current use. Violation: claiming the continuous phase/source route is closed from that historical chain or rescaling the old trajectories into the corrected model."
+    },
+    {
+      "source_line": 218,
+      "key": "SG-M-ESM-CAL",
+      "role": "SCOPE_GUARD",
+      "text": "*(v0.6, critical; unchanged)* **No hypercubic coefficients in ESM cascade calculation.** The band-attributed $\\rho$ and any ESM source-amplitude calculation use ESM-native/test-field quantities; hypercubic factors such as $3/2$ are forbidden. The tetrahedral frustrated medium does not inherit flat-lattice mapping coefficients."
+    }
+  ],
+  "target": [
+    {
+      "source_line": 191,
+      "text": "| $\\lvert\\alpha_f\\rvert\\gtrsim0.012$ | Genesis v2.10 OPEN-GEN-II-7B reduced birth-race wrapper | HYP estimate; control loss varies over $Q_{s,0}\\in[10^{-3},10^{-2}]$ and up to $5\\times10^{-2}$ |",
+      "role": "TARGET_CONTRACT_ROW",
+      "atlas_route": "L1182 shared candidate; local uses retain scope"
+    },
+    {
+      "source_line": 192,
+      "text": "| Single-jet | $\\alpha_f=c_0\\lvert w\\rvert$, $c_0=\\|H\\|_B/\\|M\\|_B$ | HYP; not derived in the general physical category |",
+      "role": "TARGET_CONTRACT_ROW",
+      "atlas_route": "L1182 shared candidate; local uses retain scope"
+    },
+    {
+      "source_line": 193,
+      "text": "| Source / restoring objects | $H\\in V^*$, $M_{\\rm spin2}:V\\to V^*$; conditional $S_f=Bc_f$; common typed metric, generator and physical clock | source/lowering/normalization OPEN |",
+      "role": "TARGET_CONTRACT_ROW",
+      "atlas_route": "L1182 shared candidate; local uses retain scope"
+    },
+    {
+      "source_line": 194,
+      "text": "| 9C / restoring norm | added raw-array $K^\\top B=BK$, exact spectrum RESULT-M-3B; $\\|M\\|_B\\to2g$ only in large-positive-$g$ limit | physical premise OPEN; finite-$g$ use needs exact admitted norm |",
+      "role": "TARGET_CONTRACT_ROW",
+      "atlas_route": "L1182 shared candidate; local uses retain scope"
+    },
+    {
+      "source_line": 195,
+      "text": "| $0.024\\to4/125$ | R11's supplied target, angular optimum $3/4$ in the admitted two-face assembly | exact arithmetic, HYP physical input; no network identification |",
+      "role": "TARGET_CONTRACT_ROW",
+      "atlas_route": "L1182 shared candidate; local uses retain scope"
+    },
+    {
+      "source_line": 196,
+      "text": "| $Q_s=r^2=0.1$; $16/5$ | assembler evaluation at upper primitive-window edge, not a selected operating state; $Q_{s,0}$ is the wrapper's initial state | state/window matching OPEN; no equality of these states implied |",
+      "role": "TARGET_CONTRACT_ROW",
+      "atlas_route": "L1182 shared candidate; local uses retain scope"
+    },
+    {
+      "source_line": 197,
+      "text": "| Metric convention | RRF §3.1 records $Q_T=2Q_G$ only for identical identified planar vectors | reference-only convention comparison; UVM/GEN/TRIAD same-vector bridge absent; no factor 2 applied to 0.1 |",
+      "role": "TARGET_CONTRACT_ROW",
+      "atlas_route": "L1182 shared candidate; local uses retain scope"
+    },
+    {
+      "source_line": 198,
+      "text": "| $0.007$–$0.008$ | R15: $gC_mh\\ne0$, $m=C_mh$, declared $C_m=1$, scalar $g=1$, proxy $\\ell$ | diagnostic NUM; $K_{\\rm vac}\\leftrightarrow g$ and source bridge OPEN |",
+      "role": "TARGET_CONTRACT_ROW",
+      "atlas_route": "L1182 shared candidate; local uses retain scope"
+    }
+  ],
+  "local": [
+    {
+      "source_line": 157,
+      "label": "HYP-IDENT",
+      "role": "PRIOR_HYP_ID",
+      "id": "UVM-HYP-IDENT",
+      "scope": "L1167; positive m,r and nonzero w; not additional lifecycle."
+    },
+    {
+      "source_line": 272,
+      "label": "PI attestation R1–R6",
+      "role": "EVIDENCE_ONLY",
+      "id": null,
+      "scope": "Source-reported attestation; original June certificate/output absent. No rerun or grade change; A-UVM-04."
+    },
+    {
+      "source_line": 309,
+      "label": "UVM-PREL-RID-QUERY",
+      "role": "UNFILED_QUERY",
+      "id": null,
+      "scope": "Heuristic PREL import; not registered claim or filed owner request; L1191 candidate use."
+    },
+    {
+      "source_line": 317,
+      "label": "Historical R14 alias",
+      "role": "ALIAS_DISAMBIGUATION",
+      "id": "UVM-NUM-2F-TRAJ",
+      "scope": "L1187 result; UVM-OPEN-2F solely lifecycle. Nine-pack rerun scope not historical ancestry."
+    },
+    {
+      "source_line": 323,
+      "label": "RESULT-M-3A",
+      "role": "EXISTING_RID_GRADE",
+      "id": "UVM-RESULT-M3A",
+      "scope": "L1189 DEF plus distinct OPEN bridge, not compound ALG/typing; source-reported THM-3G not new recovered proof."
+    },
+    {
+      "source_line": 326,
+      "label": "RESULT-M-3B",
+      "role": "EXISTING_RID_SCOPE",
+      "id": "UVM-RESULT-M3B",
+      "scope": "Conditional 9C finite-g result, not large-g or physical norm identification; L1182."
+    },
+    {
+      "source_line": 330,
+      "label": "R16",
+      "role": "EXISTING_RID_SCOPE",
+      "id": "UVM-RESULT-AUDIT1",
+      "scope": "L1178 two-premise conditional; no deficit."
+    },
+    {
+      "source_line": 343,
+      "label": "R9 legacy ALG RID",
+      "role": "EXISTING_RID_GRADE",
+      "id": "UVM-ALG-H3AUDIT",
+      "scope": "L1173 NUM archival source-reported, not ALG proof."
+    },
+    {
+      "source_line": 163,
+      "label": "RRF v0.8.4 reference",
+      "role": "REFERENCE_ONLY",
+      "id": null,
+      "scope": "No physical UV bundle profile or transport arrow; no silent v0.9 repin."
+    }
+  ],
+  "history": [
+    {
+      "source_line": 580,
+      "label": "OPEN-M-2C preregistration",
+      "marker": "SUPERSEDED",
+      "atlas_route": "L1188,1218",
+      "scope": "Historical A/B/C/D scheme and realized C/B-boundary; not new outcome."
+    },
+    {
+      "source_line": 582,
+      "label": "R14 trajectory / T100",
+      "marker": "SUPERSEDED",
+      "atlas_route": "L1187",
+      "scope": "Nine selected packs, not one ancestry; no within-run evolution claim; mixed attribution removed."
+    },
+    {
+      "source_line": 584,
+      "label": "R12 proxy / Legacy",
+      "marker": "SUPERSEDED",
+      "atlas_route": "L1185,1191",
+      "scope": "h proxy, not physical source; finite PREL observation and heuristics distinct; beta1=0 does not imply no vacuum."
+    },
+    {
+      "source_line": 586,
+      "label": "Target and sign scope",
+      "marker": "SUPERSEDED",
+      "atlas_route": "L1163–1168,1182,1188",
+      "scope": "Keep full SG-M-7 and positive/nondegenerate signed domain; no selected pole."
+    },
+    {
+      "source_line": 588,
+      "label": "R15 ~4x physical deficit",
+      "marker": "SUPERSEDED",
+      "atlas_route": "L1182,1188",
+      "scope": "Withdrawn. h cancels only with stated nonzero/calibration assumptions; no physical shortfall."
+    },
+    {
+      "source_line": 592,
+      "label": "THM-3G provenance / identity",
+      "marker": "SUPERSEDED",
+      "atlas_route": "L1189",
+      "scope": "Native source-reported conformal result; g bridge OPEN; two synthetic reruns not whole proof."
+    },
+    {
+      "source_line": 595,
+      "label": "R16 legal 2x verdict",
+      "marker": "SUPERSEDED",
+      "atlas_route": "L1178,1182",
+      "scope": "Two unproved bridge premises; energy factor not amplitude factor by itself."
+    },
+    {
+      "source_line": 597,
+      "label": "R-CHIRALITY-CLOSURE",
+      "marker": "SUPERSEDED",
+      "atlas_route": "L1180",
+      "scope": "Scoped consumer reconciliation, no exclusive source route."
+    },
+    {
+      "source_line": 599,
+      "label": "OPEN-M-2G physical apex slot",
+      "marker": "SUPERSEDED",
+      "atlas_route": "L1179–1180,1216",
+      "scope": "Same 2D carrier vs mode labels; no physical direction or universal gate shortfall."
+    },
+    {
+      "source_line": 601,
+      "label": "R9 gauge-class conclusion",
+      "marker": "SUPERSEDED",
+      "atlas_route": "L1173,1181,1210",
+      "scope": "Archival bound not full-map invariance; actual NUM scope."
+    },
+    {
+      "source_line": 603,
+      "label": "Historical T-6 obstruction imports",
+      "marker": "SUPERSEDED",
+      "atlas_route": "L1180–1181",
+      "scope": "Wedge/no-basin/steering non-use; no rescaling."
+    },
+    {
+      "source_line": 605,
+      "label": "Unit-child / fixed-F_W",
+      "marker": "SUPERSEDED",
+      "atlas_route": "L1174,1181",
+      "scope": "Unit J_Q ratio distinct from physical i kappa Q_s; leading phase conditional on sign and remainder."
+    },
+    {
+      "source_line": 607,
+      "label": "3-for-3 interpretation",
+      "marker": "SUPERSEDED",
+      "atlas_route": "L1180–1182",
+      "scope": "No replacement physical pattern; keep representation/object typing."
+    }
+  ],
+  "limits": [
+    "Overlapping locator populations, original 354 findings/725 identities unchanged. Existing A-UVM-01 and D4b routes not counted again.",
+    "No adjudication of remaining G3-B6 UNVERIFIED cases beyond selected locators; actual shared-home/exclusion review, G4/G5 and independent acceptance remain open.",
+    "Historical June certificate/output not recovered here; no proof replay or new campaign.",
+    "No new RID, adopted text edit, source repin, merge or publication."
+  ]
+}

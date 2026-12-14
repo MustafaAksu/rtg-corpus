@@ -1,0 +1,6 @@
+2026-12-03. Local runtime only.
+Initial ZIP: 3/3 expected Git blobs match the recorded afcdc661 inputs.
+Self-tests: 15/15 PASS, exit 0. Synthetic only, no owner checks.
+G0 invocation against unavailable checkout: exit 2
+INVENTORY NOT PRODUCED: Cannot read 42576ced6c0cb385e4738392e9a64465644c1cec:records/atlas/ATLAS_CORPUS_REVIEW_20261130.md: fatal: not a git repository (or any of the parent directories): .git
+No full pinned-corpus report produced. DNS access to github.com/raw.githubusercontent.com failed; connector source reading succeeded.

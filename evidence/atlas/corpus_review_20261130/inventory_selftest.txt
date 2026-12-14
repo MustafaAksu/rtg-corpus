@@ -1,0 +1,20 @@
+test_anchor_cardinality (__main__.InventoryTests.test_anchor_cardinality) ... ok
+test_blob_mismatch (__main__.InventoryTests.test_blob_mismatch) ... ok
+test_count_rejected (__main__.InventoryTests.test_count_rejected) ... ok
+test_cross_source_duplicate_rejected (__main__.InventoryTests.test_cross_source_duplicate_rejected) ... ok
+test_duplicate_rejected (__main__.InventoryTests.test_duplicate_rejected) ... ok
+test_fenced_example_excluded (__main__.InventoryTests.test_fenced_example_excluded) ... ok
+test_findings_not_references (__main__.InventoryTests.test_findings_not_references) ... ok
+test_first_batch_missing_rejected (__main__.InventoryTests.test_first_batch_missing_rejected) ... ok
+test_gap_rejected (__main__.InventoryTests.test_gap_rejected) ... ok
+test_hash_known_empty (__main__.InventoryTests.test_hash_known_empty) ... ok
+test_l5_boundaries_and_joint_keys (__main__.InventoryTests.test_l5_boundaries_and_joint_keys) ... ok
+test_malformed_row_rejected (__main__.InventoryTests.test_malformed_row_rejected) ... ok
+test_raw_line_hash (__main__.InventoryTests.test_raw_line_hash) ... ok
+test_unclosed_fence_rejected (__main__.InventoryTests.test_unclosed_fence_rejected) ... ok
+test_utf8_rejected (__main__.InventoryTests.test_utf8_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.001s
+
+OK

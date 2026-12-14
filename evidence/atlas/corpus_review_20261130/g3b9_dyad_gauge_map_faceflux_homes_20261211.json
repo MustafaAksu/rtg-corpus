@@ -1,0 +1,939 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.2",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN07",
+  "claim": "00200",
+  "parent": "3c9a61fc66fe486ec0b438d101c98c07041b4911",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "tag": "atlas-v0.15",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+  },
+  "sources": {
+    "DYAD": {
+      "tag": "dyad-v6.4.24",
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "commit": "f0af6392ed560b55aedc640bc166f0b87f612f7c",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+      "bytes": 285321,
+      "lines_LF": 1638,
+      "manifest_sha256": "10fbdacc19544596480acae03faeba076f21103a01b903a8d3305cfa8ed7bc16",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    },
+    "GEN": {
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2"
+    },
+    "AZ": {
+      "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 4,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 411,
+    "cumulative_B9_dispositions": 415,
+    "remaining_prior_identity_rows": 310,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 4,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 10,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 54,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 1,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-ALIAS-PHASE",
+      "home": 371,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_ALIAS_PHASE_CONVENTION_AND_PARTIAL_OPEN16",
+      "scope": "Exact alias factor at U=pi/tau, Lie strict-kernel projection context, partial OPEN16.",
+      "repair": "Retain L371. Rationalization with tau=2sqrt(3)/3 gives G_-=3/7+i2sqrt(3)/7 and principal argument atan(tau); it is an alias/projection quantity at the stated U, not internal chart phase, measured observable or universal projection. Carry SG-10 convention for Pi and leave full observable/history dependence OPEN. RECOG L711 is a HEUR structural match to the sixth harmonic kernel, not identity or import. GEN L1163 is a projection warning at historical DYAD v6.4.13; L1210 says not a local GEN dependency. Read 'closed' there only for alias sub-item, not whole OPEN16; clarify receiver wording if needed, no new dependency or repin.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; direct rationalization; named historical artifact source-reported; EV-NOT-RERUN.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 284,
+        "decl_text": "- Alias phase $G_-(\\pi/\\tau) = 1/(1-i\\tau)$, $\\arg G_- = \\arctan(2\\sqrt{3}/3)$: `[ALG]` ✓ [RID: DYAD-ALG-ALIAS-PHASE]",
+        "statement_ranges": [
+          [
+            71,
+            71
+          ],
+          [
+            85,
+            85
+          ],
+          [
+            279,
+            287
+          ],
+          [
+            347,
+            347
+          ],
+          [
+            1113,
+            1113
+          ],
+          [
+            1233,
+            1233
+          ],
+          [
+            1460,
+            1460
+          ],
+          [
+            1530,
+            1530
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              71,
+              71
+            ],
+            "text": "`[ALG]` **Canonical constants.** $\\tau = 2\\sqrt{3}/3$, $|\\sigma|^2 = 19/12$, $\\lambda_{\\rm DSI} = e^{\\pi\\sqrt{3}} \\approx 230.76$. Definition-ledger identities (v6.4.11, §6.3): $Q_{\\rm true}$ is the unique $A$-invariant quadratic form up to scale; $\\tau=(\\det B)^{-1/2}$; $F=T^6$ is a cubic parabolic germ."
+          },
+          {
+            "range": [
+              85,
+              85
+            ],
+            "text": "`[ALG]` **OPEN 16 partial.** Alias phase at $U=\\pi/\\tau$: $G_-(\\pi/\\tau) = 1/(1-i\\tau) = 3/7 + (2\\sqrt{3}/7)i$, $\\arg G_- = \\arctan(2\\sqrt{3}/3)$. Full $\\Pi(Q_0,U,\\mathcal{O})$ remains `[OPEN]`. `DYAD-ALG-ALIAS-PHASE`"
+          },
+          {
+            "range": [
+              279,
+              287
+            ],
+            "text": "**OPEN 16 — Full projection operator $\\Pi(Q_0,U,\\mathcal{O})$** [RID: DYAD-OPEN-PROJECTION]\n\nStatus: PARTIAL  \nClosed sub-items:\n- Decomposition $\\Pi = \\Pi_0 + a_1Q_0 + \\Pi_{\\rm alias}(U,\\mathcal{O}) + a_2Q_0^2 + \\cdots$: `[ALG]` `[scope: structure]` ✓\n- Alias phase $G_-(\\pi/\\tau) = 1/(1-i\\tau)$, $\\arg G_- = \\arctan(2\\sqrt{3}/3)$: `[ALG]` ✓ [RID: DYAD-ALG-ALIAS-PHASE]\n\nActive sub-items:\n- Full observable-convention and history dependence: `[OPEN]`"
+          },
+          {
+            "range": [
+              347,
+              347
+            ],
+            "text": "**[SG-10]** $\\Im(\\nu_5)$ is not invariant under general real-analytic residual gauge transforms `[FAIL]`. Gauge derivative $d\\Im(u_{32})/d\\lambda = -4\\sqrt{3}/3 \\ne 0$ computed exactly in the implemented diagnostic family. All $c_\\theta$ and $\\Pi(Q_0)$ results carry the Lie strict-kernel gauge convention scope.  "
+          },
+          {
+            "range": [
+              1113,
+              1113
+            ],
+            "text": "- `RTG_GENESIS_GEOMETRY_DSN` (v2.10, adopted 3 Nov 2026) — imports $\\mu_6$, $\\tau$, the bridge frame and protection matrix, `DYAD-ALG-NF6`, the OPEN 9 finite ledger, `DYAD-ALG-NU5-P5`, `DYAD-ALG-GLATTICE5`, `DYAD-ALG-ALIAS-PHASE`, `DYAD-ALG-A1A2-LIEGAUGE` and the conditional `DYAD-CAND-P0-DYADIC`. Genesis pins Dyadic v6.4.13 for these rows (historical proof pins; no bulk repin), except `DYAD-ALG-NU5-P5`, which it pins at `dyad-v6.4.23` (§6.11, field label). It also has a scoped import of `DYAD-THM-SMOOTH-EMBEDDING` and `DYAD-THM-SMOOTH-EQUIVARIANT-CHART` at `dyad-v6.4.22` for its §6.3c G-20 note only."
+          },
+          {
+            "range": [
+              1233,
+              1233
+            ],
+            "text": "- [RID: DYAD-ART-OPEN16] :: `open16_alias_phase.py` :: Exact alias phase $G_-(\\pi/\\tau)$ and $\\arg G_-$ :: `[ALG]`"
+          },
+          {
+            "range": [
+              1460,
+              1460
+            ],
+            "text": "| `DYAD-ALG-ALIAS-PHASE` | ALG | as stated at the entry | §2 | `open16_alias_phase.py` (DYAD-ART-OPEN16) | not recorded | not recorded | alias phase at $U=\\pi/\\tau$ |"
+          },
+          {
+            "range": [
+              1530,
+              1530
+            ],
+            "text": "| `DYAD-ALG-ALIAS-PHASE` | historical | not recorded | not recorded | not recorded | full $\\Pi$ OPEN |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 371,
+        "id": "DYAD-ALG-ALIAS-PHASE",
+        "old_text": "DYAD-ALG-ALIAS-PHASE ALG | G₋(π/τ)=1/(1−iτ)=3/7+(2√3/7)i, arg=arctan(2√3/3); full Π(Q₀,U,𝒪) OPEN | @DYAD§1 (OPEN 16)",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          371,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          711,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 711,
+          "layer": "D3.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*RECOG:alias-form HEUR | 1/(1−6iτ) has the resolvent/alias form of DYAD G₋(π/τ)=1/(1−iτ) at the sixth log harmonic; structural match, not import | <DYAD-ALG-ALIAS-PHASE (reference) | @§6.13"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1163,
+            1163
+          ],
+          "text": "- [RID: DYAD-ALG-ALIAS-PHASE] :: Alias phase $G_-(\\pi/\\tau)=1/(1-i\\tau)$, $\\arg G_-=\\arctan(2\\sqrt{3}/3)$ :: §6.2 projection warning",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1210,
+            1210
+          ],
+          "text": "- **OPEN 16 — Dyadic alias phase decomposition:** closed in `RTG_DYADIC_OSCILLATOR_DSN_v6.4.13` `[RID: DYAD-ALG-ALIAS-PHASE]`; not a local Genesis dependency.",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-LIEGAUGE-NORM",
+      "home": 369,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_ARCHIVED_TYPED_GAUGE_NONTRANSFER",
+      "scope": "Archival six-step Lie strict-kernel gauge, distinct from log-channel projection and adopted polynomial conjugacy.",
+      "repair": "Retain L369 as ARCHIVED owner ALG, not active NF or export authority; preserve raw coefficients, exact h4 field Q(i sqrt(3)), c_theta=-119sqrt(3)/648, and the precise archival nonresonant cubic-log meaning of h3=0. Distinguish Phi_archive (raw coefficients through degree 5 preserved, F4 survives), G_proj (reduced log-channel model, not conjugacy), and adopted additive polynomial h (h3 nonzero, resonant h coefficients zero). RECOG chart coefficient +89sqrt(3)/324 is distinct; R11 CLOSED only at its own scope, gauge-universal OPEN. Two exact h4 recomputation scripts inspected for printed expected tuples; same definitions, distinct composition engine/chart, second route not independent gauge derivation. Historical 120-dps tolerance-pruned archival producer is ENG/NUM evidence, not exact proof. No rerun or SHA256. GEN L690/L1159 archival-only not imported; RECOG L705 raw values reference, not current frame numbers. Keep A1A2 separate reserved RID.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-08",
+        "A-DYAD-16",
+        "A-DYAD-18",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ and selected EV-CODE expected tuples; source-reported exact h4 routes, archival numerical producer distinct; EV-NOT-RERUN.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 307,
+        "decl_text": "- **OPEN 13** [RID: DYAD-ALG-LIEGAUGE-NORM] :: `[ALG]` `[conv: Lie strict-kernel gauge]` ✓ ARCHIVED — Lie-gauge normalization; gauge-universal forms remain open.",
+        "statement_ranges": [
+          [
+            81,
+            83
+          ],
+          [
+            303,
+            308
+          ],
+          [
+            347,
+            347
+          ],
+          [
+            369,
+            369
+          ],
+          [
+            608,
+            629
+          ],
+          [
+            725,
+            725
+          ],
+          [
+            1198,
+            1198
+          ],
+          [
+            1470,
+            1470
+          ],
+          [
+            1540,
+            1540
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              81,
+              83
+            ],
+            "text": "`[ALG]` `[conv: Lie strict-kernel gauge]` **OPEN 13 archived.** Archival Lie-gauge 6-step object: $h_4$ exact with coefficients in $\\mathbb{Q}(i\\sqrt3)$ (real parts in $\\mathbb Q$, imaginary parts in $\\mathbb Q\\sqrt3$; exact recomputation `dyad_h4_archival_exact_check.py`, v6.4.21; second route `dyad_h4_real_route_check.py`, exact rational $T^6$ in the real chart, v6.4.22), $c_\\theta^{(6)} = -119\\sqrt{3}/648$. `[COR]` `[v6.4.10]` The historical statement \"$h_3=0$\" refers to the **non-resonant cubic part of the return logarithm** in the archival coordinate change $\\Phi_{\\rm archive}=\\mathrm{id}+h_4+h_{5,\\rm nr}$ (which preserves every raw coefficient through degree 5); it is **not** a statement about the one-step polynomial conjugacy, whose $h_3\\ne0$ (three channels, §6.14, DYAD-ALG-NF6). $c_\\theta^{(6)}$ is retained under its own convention and is not transferred to the conjugacy chart (SG-19; permanent non-transfer guard). The chart quintic phase coefficient is $+\\tfrac{89\\sqrt3}{324}$ (RECOG-ALG-CHART-LAWS); RECOG R11 is CLOSED (RECOG v0.3.2). Gauge-universal formulations remain `[OPEN]`. `DYAD-ALG-LIEGAUGE-NORM`\n\n`[ALG]` `[conv: Lie strict-kernel gauge]` **OPEN 17 closed through $a_2$.** Intrinsic projection coefficients: $a_1 = 559\\sqrt{15}/4860$, $a_2 = 86775991\\sqrt{15}/755827200$. Gauge-universal projection remains `[OPEN]`. `DYAD-ALG-A1A2-LIEGAUGE`"
+          },
+          {
+            "range": [
+              303,
+              308
+            ],
+            "text": "Closed OPENs (one-line):\n\n- **OPEN 1** `DYAD-THM-C21` :: `[THM]` ✓ CLOSED — archival proof of $c_{21}$.\n- **OPEN 11** `DYAD-THM-OPEN11` :: `[THM-ALG via IA]` ✓ CLOSED — chirality closure, T1/F1 residual-free on $(0,2]$.\n- **OPEN 13** [RID: DYAD-ALG-LIEGAUGE-NORM] :: `[ALG]` `[conv: Lie strict-kernel gauge]` ✓ ARCHIVED — Lie-gauge normalization; gauge-universal forms remain open.\n- **OPEN 17** `DYAD-ALG-A1A2-LIEGAUGE` :: `[ALG]` `[conv: Lie strict-kernel gauge]` ✓ CLOSED through $a_2$ — $a_1=559\\sqrt{15}/4860$, $a_2=86775991\\sqrt{15}/755827200$."
+          },
+          {
+            "range": [
+              347,
+              347
+            ],
+            "text": "**[SG-10]** $\\Im(\\nu_5)$ is not invariant under general real-analytic residual gauge transforms `[FAIL]`. Gauge derivative $d\\Im(u_{32})/d\\lambda = -4\\sqrt{3}/3 \\ne 0$ computed exactly in the implemented diagnostic family. All $c_\\theta$ and $\\Pi(Q_0)$ results carry the Lie strict-kernel gauge convention scope.  "
+          },
+          {
+            "range": [
+              369,
+              369
+            ],
+            "text": "**[SG-19]** Normalization-object guard (v6.4.10). Three distinct operations have historically all been called \"normalization\": (i) the **archival coordinate change** $\\Phi_{\\rm archive}=\\mathrm{id}+h_4+h_{5,\\rm nr}$ (`normalize_p6_liegauge_exact.py`; preserves every raw coefficient through degree 5, $F_4\\ne0$ survives); (ii) the **log-channel projection** $G_{\\rm proj}=\\exp(\\mathscr P_{\\rm keep}\\log F_W)$, $\\mathscr P_{\\rm keep}$ the channel projector onto the retained channels (`normalize_pstep_lie.py`; a defined reduced model, not a solved conjugacy); (iii) the **polynomial conjugacy** $\\mathcal J_{\\le6}(f\\circ h-h\\circ n)=0$ with additive $h$ and the resonant monomial coefficients of each $h_n$ zero (§6.14). A \"normalized coefficient\" claim must name which operation it refers to. $G_{\\rm proj}$ is never called the normalized return. Coefficients are not transferred between operations: the standing example is the obstruction $c^{({\\rm raw},6)}_{05}-a_{05}=\\tfrac{-13+3i\\sqrt3}{576}\\ne0$ (DYAD-ALG-NF6-OBS). Finite jets ($n$, $J$) are stated as finite-order identities, never as all-orders polynomial identities; the actual maps $\\widehat f=h^{-1}fh$, $\\widehat F=h^{-1}F_Wh$ are exact only on their proved domains.  "
+          },
+          {
+            "range": [
+              608,
+              629
+            ],
+            "text": "### §6.9 Normalization Hierarchy and Gauge — entry grades: ALG, DEF, FAIL {#sec-6-9-normalization}\n\n> **[Local guard SG-5 applies]**\n> **[Local guard SG-10 applies]**\n\n`[ALG]` `[scope: structure]` **Four-object ontology for $p$-step normalization:**\n\n| Label | Object |\n|---|---|\n| (a) | $\\nu_5^{(1\\text{-step,norm})}$ — quintic coefficient of normalized 1-step map |\n| (b) | $c_{32}^{({\\rm raw},p\\text{-step})}$ — raw $(3,2)$ coefficient of exact discrete $p$-step jet $f^p$ |\n| (c) | $\\nu_5^{(p\\text{-step,norm})}$ — $(3,2)$ coefficient of canonically normalized $p$-step map |\n| (d) | $F_1^p=(\\Phi_1^{-1}\\circ f\\circ\\Phi_1)^p$ — exact conjugation identity; bridge gap $\\Delta_p$ measures failure of $\\Phi_1$ to commute with $f^p$ |\n\nObjects (a)–(d) are distinct unless an explicit bridge theorem or normalization convention identifies them.\n\n`[FAIL]` $\\Im(\\nu_5)$ is not invariant under general real-analytic residual gauge transforms. Gauge derivative $d\\Im(u_{32})/d\\lambda = -4\\sqrt{3}/3 \\ne 0$ computed exactly.\n\n`[ALG]` `[conv: Lie strict-kernel gauge]` Canonical 6-step jet coefficients in $\\mathbb{Q}(i\\sqrt3)$ (`[v6.4.20]` field label corrected; values unchanged):\n$$c_{21}^{({\\rm raw},6\\text{-step})}=-\\tfrac12-i\\tfrac{2\\sqrt3}{3},\\quad c_{32}^{({\\rm raw},6\\text{-step})}=-\\tfrac{77}{216}+i\\tfrac{97\\sqrt3}{648},\\quad c_{05}^{({\\rm raw},6\\text{-step})}=-\\tfrac{61}{2160}-i\\tfrac{43\\sqrt3}{6480}.$$\n\n`[ALG]` `[conv: Lie strict-kernel gauge]` $c_\\theta^{(6)}=-119\\sqrt{3}/648$."
+          },
+          {
+            "range": [
+              725,
+              725
+            ],
+            "text": "None of these items depends on the Lie strict-kernel gauge. Consumers currently routing them through `DYAD-ALG-LIEGAUGE-NORM` (Genesis v2.8.5 §7; Triadic v1.6 §7.1) are notified to repin (§7 notices); `DYAD-ALG-LIEGAUGE-NORM` remains the RID of the archival Lie-gauge normalization only."
+          },
+          {
+            "range": [
+              1198,
+              1198
+            ],
+            "text": "- [RID: DYAD-ART-NORM-P6] :: `normalize_p6_liegauge_exact.py` (SHA-256 `cec918f808cbc02c53beba5f88faf1edbed830a87dac7283e6ac2511d2ec5835`, `evidence/dyad/scripts/`; its $h_4$ closed forms are confirmed exactly by `dyad_h4_archival_exact_check.py` and, by a second route (exact rational $T^6$ in the real chart), by `dyad_h4_real_route_check.py`, SHA-256 `dd06a1a20466dbe16da9c9b2e5bfe01a209decbedeed5a2c4a3ba33c783c1e6d`) :: Archival coordinate change $\\Phi_{\\rm archive}=\\mathrm{id}+h_4+h_{5,\\rm nr}$ (SG-19 operation (i)); `mp.dps=120` numerical with tolerance pruning, not exact; \"$h_3=0$\" refers to the non-resonant cubic of the return logarithm; does not zero non-resonant channels; preserves all raw coefficients through degree 5 :: role: archival coordinate change (numerical, 120-dps, tolerance-pruned); availability: repository; `[ENG]` validated behavior: reproduces the recorded raw coefficients through degree 5 on its inputs. Numerical residual tests recorded under `[NUM]` scope. `[COR]` v6.4.10: previously graded `[ALG]`; that grade described a proof the script does not perform."
+          },
+          {
+            "range": [
+              1470,
+              1470
+            ],
+            "text": "| `DYAD-ALG-LIEGAUGE-NORM` | ALG | conv: Lie strict-kernel gauge | §2 | `normalize_p6_liegauge_exact.py` (DYAD-ART-NORM-P6, `[ENG]`, 120 dps); $h_4$ field: `dyad_h4_archival_exact_check.py`, `dyad_h4_real_route_check.py` (exact) | not recorded | mpmath, tolerance-pruned; sympy and exact rationals for $h_4$ | Lie strict-kernel gauge only |"
+          },
+          {
+            "range": [
+              1540,
+              1540
+            ],
+            "text": "| `DYAD-ALG-LIEGAUGE-NORM` | historical; $h_4$ closed forms recomputed exactly (v6.4.21; second route v6.4.22) | not recorded | not recorded | second route: different composition engine and chart, same definitions | gauge-universal form OPEN |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 369,
+        "id": "DYAD-ALG-LIEGAUGE-NORM",
+        "old_text": "DYAD-ALG-LIEGAUGE-NORM ALG·conv(Lie strict-kernel) | archival six-step object: h₄ exact with coefficients in ℚ(i√3) (real parts ℚ, imaginary parts ℚ√3): h₄^(1,3)=1/3+i√3/9, h₄^(2,2)=−5/24−11i√3/24, h₄^(3,1)=−1/6−2i√3/9, h₄^(4,0)=−1/16+7i√3/144, h₄^(0,4)=0; c₂₁^(raw,6)=−½−i2√3/3, c₃₂^(raw,6)=−77/216+i97√3/648, c₀₅^(raw,6)=−61/2160−i43√3/6480; c_θ^(6)=−119√3/648; archival \"h₃=0\" = non-resonant cubic of the return log, ≠ conjugacy h₃ | ¬ transfer to the conjugacy chart (SG-19, permanent; chart quintic phase coefficient +89√3/324, RECOG-ALG-CHART-LAWS; RECOG R11 CLOSED); gauge-universal forms OPEN | cert normalize_p6_liegauge_exact.py (DYAD-ART-NORM-P6, 120-dps numerical, tolerance-pruned) + exact h₄ recomputations dyad_h4_archival_exact_check.py, dyad_h4_real_route_check.py | @DYAD§1,§6.9",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          369,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          705,
+          "D3.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 705,
+          "layer": "D3.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*RECOG:frame-correction ALG | DYAD §6.9 values c₃₂=−77/216+i97√3/648, c₀₅=−61/2160−i43√3/6480 are raw six-step coefficients (47/54=|μ|²+2Re c₃₂^raw; Im β^raw=c_θ^(6) are raw-frame identities); H₂-conjugation: zero quartic jet, μ unchanged, c₃₂^NF, c₀₅^NF=6λ̄ν₅^(1,6) (L1); cubic residual gauge cannot generate charge −5 ⇒ c₀₅^NF is the NF lattice coefficient (c₃₂ carries residual-gauge caveat); χ₆=1+μQ+(c₃₂^NF+c₀₅^NF e^{−6iΘ})Q²+…, log χ₆=μQ+(β^NF+c₀₅^NF e^{−6iΘ})Q²+…, β^NF=137/432+i89√3/324; β^raw=5/27−i119√3/648; phase-blind through O(Q), sixfold modulation at Q² | ≡ DYAD-ALG-NF6 (a₃₂,a₀₅), DYAD-ALG-LIEGAUGE-NORM (raw values) | FAIL all raw-frame lattice numbers as current (RECOG-ALG-LATTICE-RAWFRAME-V03: 𝓘_lat=0.0192569, |c₀₅|/|β|=0.0828, axes 33.69° mod 60°, −(2767+1219√3i)/317520, |Λ|≤0.010962Q₀) | cert recog_cell_d_lattice_memory_cert.py rev.4 (1–6) | @§1,§6.13"
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            690,
+            690
+          ],
+          "text": "- $p=6$: $c_\\theta^{(6)} = -119\\sqrt{3}/648$ `[conv: Lie strict-kernel gauge]` — archival reference only (`DYAD-ALG-LIEGAUGE-NORM`, not imported; §7 note); not a chart or phase-moment input. The Dyadic chart quintic phase coefficient is $+89\\sqrt3/324$ (Dyadic v6.4.22, $c_\\theta^{(6)}$ row).",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1159,
+            1159
+          ],
+          "text": "- *(v2.8.6 repin, Dyadic notice N2: these items were previously routed through `DYAD-ALG-LIEGAUGE-NORM` with `[conv: Lie strict-kernel gauge]`; that RID is now the archival Lie-gauge normalization only and is not imported here. The antisymmetric-channel theorem of §6.2 is Genesis-native and not an import.)*",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null,
+      "inspected_code": [
+        {
+          "path": "evidence/dyad/scripts/dyad_h4_archival_exact_check.py",
+          "git_blob": "a562393bc839244d25c9145f9e858bc740baca4e",
+          "range": [
+            24,
+            25
+          ],
+          "text": "claimed = {(1,3): sp.Rational(1,3)+s3/9*I, (2,2): -sp.Rational(5,24)-11*s3/24*I,\n           (3,1): -sp.Rational(1,6)-2*s3/9*I, (4,0): -sp.Rational(1,16)+7*s3/144*I, (0,4): 0}",
+          "status": "EV-CODE_NOT_EXECUTED"
+        },
+        {
+          "path": "evidence/dyad/scripts/dyad_h4_real_route_check.py",
+          "git_blob": "73534a326d43db4bd6d71118a955a1e62d4e708e",
+          "range": [
+            69,
+            70
+          ],
+          "text": "    claimed = {(1, 3): sp.Rational(1, 3) + s3 / 9 * I, (2, 2): -sp.Rational(5, 24) - 11 * s3 / 24 * I,\n               (3, 1): -sp.Rational(1, 6) - 2 * s3 / 9 * I, (4, 0): -sp.Rational(1, 16) + 7 * s3 / 144 * I, (0, 4): sp.Integer(0)}",
+          "status": "EV-CODE_NOT_EXECUTED"
+        }
+      ]
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-NOT-AREA-PRESERVING",
+      "home": 315,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_ALG_ORIENTED_DETERMINANT_SCOPE",
+      "scope": "Primitive K=1 map, oriented determinant-one locus; not global area preservation.",
+      "repair": "Retain L315 current ALG, prior THM label historical only; v6.4.24 RID registration and retag do not change statement. Differentiate directly: det DT=1+(exp(rho)-1)cos(eta). det DT=1 exactly iff rho=0 or cos(eta)=0, as oriented determinant condition. Do not equate this with the entire absolute-Jacobian |det DT|=1 locus. Witness rho=ln 2,eta=0 gives det DT=2, sufficient to exclude global area preservation; non-symplecticity permits local decay but does not prove a global Q monotonicity theorem. Q decay certified separately on named domain. Keep C0, the other two registered X4 results and RECOG-owned cross-p radial statement separate. B2 owner-run check source-reported, not replayed.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-03",
+        "A-DYAD-07"
+      ],
+      "evidence": "EV-SRC-READ; elementary Jacobian and witness reasoning; owner B2 source-reported; EV-NOT-RERUN.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 449,
+        "decl_text": "`[ALG]` [RID: DYAD-ALG-NOT-AREA-PRESERVING] Map is not globally area-preserving. The equality $\\det J=1$ holds when $(e^\\rho-1)\\cos\\eta=0$, i.e. on $\\rho=0$ or $\\cos\\eta=0$, not globally.",
+        "statement_ranges": [
+          [
+            63,
+            67
+          ],
+          [
+            438,
+            453
+          ],
+          [
+            1194,
+            1194
+          ],
+          [
+            1289,
+            1289
+          ],
+          [
+            1512,
+            1512
+          ],
+          [
+            1582,
+            1582
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              63,
+              67
+            ],
+            "text": "`[ALG]` `DYAD-ALG-NOT-AREA-PRESERVING` The map is not globally area-preserving:\n$$\\det J = 1+(e^\\rho-1)\\cos\\eta.$$\nThe equality $\\det J=1$ holds on $\\rho=0$ and on $\\cos\\eta=0$, not globally. Non-symplectic structure is the local mechanism allowing $Q_{\\rm true}$ to decay.\n\n`[ALG]` **Primary observable.** $Q_{\\rm true} = \\rho^2 - \\rho\\eta_{\\rm wrap} + \\eta_{\\rm wrap}^2 = |W_{\\rm DSN}|^2$ where $W_{\\rm DSN} = u + iv$, $u = \\rho - \\eta_{\\rm wrap}/2$, $v = (\\sqrt{3}/2)\\eta_{\\rm wrap}$. This is the $p=6$, $K=1$ Birkhoff frame. $Q_{\\rm euclid} = \\rho^2 + \\eta_{\\rm wrap}^2$ is comparison-only."
+          },
+          {
+            "range": [
+              438,
+              453
+            ],
+            "text": "`[DEF]` [RID: DYAD-DEF-PRIMITIVE-MAP] **Dyad map** (custody note §1):\n$$\\rho' = \\rho - \\sin\\eta, \\qquad \\eta' = \\eta + (e^\\rho - 1) - \\sin\\eta.$$\n$\\eta$ treated as a lifted angle; $\\eta_{\\rm wrap} = \\text{wrap}_{(-\\pi,\\pi]}(\\eta)$.\n\n`[ALG]` Fixed points: $P_1=(0,0)$ elliptic order-6; $P_2=(0,\\pi)$ hyperbolic saddle.\n\n`[DEF]` `[v6.4.20 entry]` Fixed-point scope (lifted chart; zero-winding $P_1,P_2$; winding fixed points of the wrapped cylinder): §1 table. Germs at $P_1$ follow the §6.15 domain convention.\n\n`[ALG]` **Jacobian:**\n$$J(\\rho,\\eta)=\\begin{pmatrix}1&-\\cos\\eta\\\\e^\\rho&1-\\cos\\eta\\end{pmatrix},\\qquad\\det J=1+(e^\\rho-1)\\cos\\eta.$$\n\n`[ALG]` [RID: DYAD-ALG-NOT-AREA-PRESERVING] Map is not globally area-preserving. The equality $\\det J=1$ holds when $(e^\\rho-1)\\cos\\eta=0$, i.e. on $\\rho=0$ or $\\cos\\eta=0$, not globally.\n\n`[DEF]` `[v6.4.20 entry; RID registered at adoption, 21 Oct 2026]` [RID: DYAD-DEF-CRITICAL-CURVE] **Critical curve (rank-one locus).** $C_0:=\\{\\det DT=0\\}=\\{1+(e^\\rho-1)\\cos\\eta=0\\}$. Because $|\\cos\\eta|\\le1$, this is the set described in the next entry ($\\rho\\ge\\ln2$). On $C_0$ the kernel of $DT$ is spanned by $k=(\\cos\\eta,1)$, since $DT\\,k=(0,\\det DT)$ identically; RECOG-ALG-P2-C0-WHITNEY-FOLD uses this direction. Owner check M2.\n\n`[ALG]` **Critical curve:** $C_0=\\{\\rho\\ge\\ln2,\\;\\cos\\eta=-1/(e^\\rho-1)\\}$. Map not globally invertible beyond $C_0$. $Q_{\\min}(C_0)\\approx2.9159$."
+          },
+          {
+            "range": [
+              1194,
+              1194
+            ],
+            "text": "- [RID: DYAD-ART-BRIDGE-NOTE-CHECK] `[v6.4.24]` :: `evidence/dyad/scripts/dyad_bridge_note_v1_1_check.py` (SHA-256 `a0382ceaab5c4a40c09dd2623e7c76d3f89adaa9ed1ec6713648646d75e24734`); outputs `evidence/dyad/bridge-note-v1-1/`; record `records/dyad/DYAD_UPLOAD_HASH_CHECK_20261103_BRIDGE_NOTE.md` :: exact replay (sympy) of DYAD-ART-BRIDGE-NOTE against the note text and `dyad-v6.4.23`: odd-channel identity for general $K$, $\\det\\nabla T$ (gate B2), the $p=6$ frame (B3), one-step $\\nu_3$ by an independent normal-form computation (B5), $\\mu_6$, bridge lemma for $p=5,6,7$, protection matrix, Genesis lift; five negative controls exit 1 :: evidence for DYAD-ALG-NOT-AREA-PRESERVING (B2); OWNER-RUN"
+          },
+          {
+            "range": [
+              1289,
+              1289
+            ],
+            "text": "- **RID registrations (Atlas DYAD.X4):** `DYAD-ALG-NOT-AREA-PRESERVING` (§6.1; displayed tag retagged `[THM]`→`[ALG]`, a direct Jacobian computation, content unchanged, §1 and §6.1), `DYAD-ALG-P6-LINEAR-ORDER`, `DYAD-ALG-HOMOLOGICAL-RESONANCE` (§6.6). The cubic radial rate across $p$ stays a statement-level import of `RECOG-ALG-NU3-CLOSED-FORM` without a Dyadic RID."
+          },
+          {
+            "range": [
+              1512,
+              1512
+            ],
+            "text": "| `DYAD-ALG-NOT-AREA-PRESERVING` | ALG — RID new in v6.4.24 | the map $T$, globally | §6.1 | DYAD-ART-BRIDGE-NOTE-CHECK (gate B2) | `a0382cea…4734` | exact symbolic (sympy) | Jacobian determinant identity |"
+          },
+          {
+            "range": [
+              1582,
+              1582
+            ],
+            "text": "| `DYAD-ALG-NOT-AREA-PRESERVING` | 3 Nov 2026 (bridge-note check, gate B2) | not recorded | not recorded | — | — |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 315,
+        "id": "DYAD-ALG-NOT-AREA-PRESERVING",
+        "old_text": "DYAD-ALG-NOT-AREA-PRESERVING ALG | det DT=1+(e^ρ−1)cosη; =1 only on ρ=0 or cosη=0, not globally; non-symplecticity lets Q_true decay | owner tag ALG (a direct Jacobian computation); THM in editions before v6.4.24, content unchanged | cert DYAD-ART-BRIDGE-NOTE-CHECK (gate B2; exact replay of DYAD-ART-BRIDGE-NOTE) | @DYAD§1,§6.1",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          315,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          589,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 589,
+          "layer": "D2.L5",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME",
+          "text": "DYAD.X4 D-RID | one statement is used downstream without a Dyadic RID: the cubic radial rate across p (*DYAD:cubic-rate-across-p), which the owner keeps as a statement-level import of RECOG-ALG-NU3-CLOSED-FORM (owner decision, dyad-v6.4.24). The other three statements of this row have owner RIDs since v6.4.24: DYAD-ALG-NOT-AREA-PRESERVING, DYAD-ALG-P6-LINEAR-ORDER, DYAD-ALG-HOMOLOGICAL-RESONANCE."
+        }
+      ],
+      "receiver_loci": [],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-P6-FACEFLUX",
+      "home": 322,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_EXACT_HALF_ANGLE_SEPARATE_SIGN_AND_PHYSICAL_SCOPE",
+      "scope": "p=6 SU(2) half/full-angle arithmetic and conditional R11 conversion, not physical transfer.",
+      "repair": "Retain L322: lambda=e^(i pi/3)=exp(i F_f/2), F_f=theta_f=+2pi/3, E_full/E_half=4 in declared half/full-angle square convention (Pre-Legacy input source-reported). Source §6.8 L606 safe funnel is [-2pi/3,-pi/3]; L467 and Atlas L322/L1249 coincidence must explicitly mean magnitude of negative boundary, not equality of signed angles. R11 factor 3/4 maps 0.024 to 4/125 exactly, threshold itself inherits HYP and five conditions (reduced birth-race wrapper, 9C raw array, large-g limit, state/window match, source normalization). Frozen UVM v0.7.1 records no certified deficit; later UVM notice and live divergence remain open. No h->2h or 4h, physical amplitude or growth-law choice; CAND h-transfer separately keyed and reserved. OFN 120-degree interpretation remains INTERP, not shared physical closure. AZ L528 reference-only; DZT L450 owner reference, no G4 current acceptance inferred. Keep Programme generator ceiling and GEN SG-5.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-20",
+        "A-DYAD-21"
+      ],
+      "evidence": "EV-SRC-READ; arithmetic and sign reasoning only; external Pre-Legacy input and R11 conditions retained at reported scope; no run or physical proof.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 465,
+        "decl_text": "`[ALG]` `[RID: DYAD-ALG-P6-FACEFLUX]` **K₄ face-flux connection.** The p=6 eigenvalue equals the SU(2) half-angle representative of the K₄ ESM face flux $F_f=2\\pi/3$:",
+        "statement_ranges": [
+          [
+            109,
+            109
+          ],
+          [
+            363,
+            363
+          ],
+          [
+            465,
+            467
+          ],
+          [
+            606,
+            606
+          ],
+          [
+            676,
+            676
+          ],
+          [
+            1480,
+            1480
+          ],
+          [
+            1492,
+            1492
+          ],
+          [
+            1550,
+            1550
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              109,
+              109
+            ],
+            "text": "`[ALG]` **OPEN-P0-DYADIC structural connection.** The p=6 eigenvalue is the SU(2) half-angle representative of the K₄ ESM face flux: $\\lambda=e^{i\\pi/3}=e^{iF_f/2}$, $F_f=2\\pi/3$ (Pre-Legacy §1.8). The SU(2) half/full-angle energy ratio is $E_{\\rm full}/E_{\\rm half}=F_f^2/(F_f/2)^2=4$ `[ALG]`. The OPEN-M R11 cascade-gate arithmetic conversion is `[ALG]`; the gate's physical threshold inherits OPEN-GEN-II-7B `[HYP]` status. Whether the SU(2) factor transfers to the OPEN-M source amplitude (giving $\\times2$ or $\\times4$) is `[CAND]` `[scope: conditional]`: OPEN-M R11 treats $h$ as an external amplitude (Audit-1 = OPEN-M v0.7.1 R16, `UVM-RESULT-AUDIT1`; Genesis SG-5). `[v6.4.11]` OPEN-M v0.7.1 records **no certified numerical deficit** (R15 corrected). `[v6.4.20]` The $0.024$/$4/125$ target inherits five conditions: the reduced birth-race wrapper, the 9C raw-array premise, the large-$g$ limit $\\|M\\|_B\\to2g$, state/window matching, and the source normalization ($m=C_mh$, $Q_s$) (OPEN-M v0.7.1 §§2, 6; Genesis `GEN-OPEN-UVJET-SCOPE`). So this route is an OPEN-M calibration branch, not a deficit correction. See §6.2, §6.6, §6.12, SG-15."
+          },
+          {
+            "range": [
+              363,
+              363
+            ],
+            "text": "**[SG-15]** OPEN-P0-DYADIC scope guard. The p=6 eigenvalue satisfies $\\lambda=e^{i\\pi/3}=e^{iF_f/2}$ with $F_f=2\\pi/3$ `[ALG]`, and the SU(2) half/full-angle energy ratio is $E_{\\rm full}/E_{\\rm half}=4$ `[ALG]`. However OPEN-M R11 treats $h$ as an external amplitude parameter and does not derive whether $h\\sim F_f$, $h\\sim F_f^2$, or neither. Therefore neither $h\\mapsto2h$ nor $h\\mapsto4h$ is DSN-certified, and any OPEN-M gate correction from this route is `[CAND]` `[scope: conditional]` pending the h-source bridge. `[v6.4.11]` OPEN-M v0.7.1 certifies no numerical deficit in either direction; the route is a conditional calibration branch only. Genesis SG-5 prohibits deriving $\\alpha_f$ or UV data from dyadic coefficients alone.  "
+          },
+          {
+            "range": [
+              465,
+              467
+            ],
+            "text": "`[ALG]` `[RID: DYAD-ALG-P6-FACEFLUX]` **K₄ face-flux connection.** The p=6 eigenvalue equals the SU(2) half-angle representative of the K₄ ESM face flux $F_f=2\\pi/3$:\n$$\\lambda=e^{i\\pi/3}=e^{iF_f/2}.$$\nThe OPEN-M cascade angular optimum $\\theta_f=2\\pi/3$ (OPEN-M R11 `[ALG]`) equals the face flux $F_f$ exactly; the ISP safe-funnel boundary angle $2\\pi/3$ coincides. This is an exact arithmetic identity of the p=6 eigenvalue; its physical transfer to OPEN-M source normalization is a separate question (§6.12, SG-15)."
+          },
+          {
+            "range": [
+              606,
+              606
+            ],
+            "text": "`[ALG]` `[scope: structure]` **ISP-safe funnel:** $\\mathcal{S}_{\\rm ISP}:=\\{(Q,\\Theta):Q<Q_c,\\Theta\\in[-2\\pi/3,-\\pi/3]\\}$."
+          },
+          {
+            "range": [
+              676,
+              676
+            ],
+            "text": "`[ALG]` `DYAD-ALG-P6-FACEFLUX` **p=6 / K₄ face-flux identity (OPEN-P0-DYADIC).** $\\lambda=e^{i\\pi/3}=e^{iF_f/2}$, $F_f=2\\pi/3$; $E_{\\rm full}/E_{\\rm half}=4$ `[ALG]` (Pre-Legacy §1.8). The OPEN-M R11 cascade-gate conversion is `[ALG]`: at $\\theta_f=2\\pi/3$, the factor is $3/4$, so the cascade threshold $0.024$ maps to $\\rho r^4\\gtrsim0.032=4/125$. The threshold $0.024$ itself inherits OPEN-GEN-II-7B `[HYP]` status, so the gate's physical scope is `[HYP]` `[scope: inherited]` while the conversion is exact. `[CAND]` `[scope: conditional]` **h-transfer:** OPEN-M R11 treats $h$ as an external amplitude (Audit-1: $|H|_B=hr^2$ at the optimum). `[v6.4.20: Audit-1 = OPEN-M v0.7.1 R16, UVM-RESULT-AUDIT1, a conditional calibration branch. The 0.024 threshold and its image 4/125 inherit the reduced birth-race wrapper, the 9C raw-array premise, the large-g limit, state/window matching and the source normalization (OPEN-M v0.7.1; GEN-OPEN-UVJET-SCOPE); OPEN-M records no certified numerical deficit]` Whether the SU(2) factor enters $\\rho=h\\ell/(gm)$ as $\\times2$, $\\times4$, or not at all is undetermined by OPEN-M R11 and blocked from the dyadic side by Genesis SG-5. Any OPEN-M gate correction is `[CAND]` `[scope: conditional]` pending the h-source bridge (OPEN M proper). See §6.12, SG-15. [RID: DYAD-CAND-P0-DYADIC]"
+          },
+          {
+            "range": [
+              1480,
+              1480
+            ],
+            "text": "| `DYAD-ALG-P6-FACEFLUX` | ALG | as stated at the entry | §6.2 | arithmetic identity in the entry | — | — | exact identity; external input Pre-Legacy §1.8 |"
+          },
+          {
+            "range": [
+              1492,
+              1492
+            ],
+            "text": "| `DYAD-CAND-P0-DYADIC` | CAND | conditional h-transfer (h-source bridge OPEN in OPEN-M); exact sub-results are not part of this row: face-flux identity and OPEN-M R11 factor $3/4$ under `DYAD-ALG-P6-FACEFLUX` `[ALG]`; threshold $0.024$ `[HYP]` inherited | §6.11 | none | — | — | conditional calibration branch |"
+          },
+          {
+            "range": [
+              1550,
+              1550
+            ],
+            "text": "| `DYAD-ALG-P6-FACEFLUX` | — | — | — | — | h-transfer `[CAND]` (DYAD-CAND-P0-DYADIC) |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 322,
+        "id": "DYAD-ALG-P6-FACEFLUX",
+        "old_text": "DYAD-ALG-P6-FACEFLUX ALG | λ=e^{iπ/3}=e^{iF_f/2}; OPEN-M cascade optimum θ_f=2π/3=F_f; ISP safe-funnel angle 2π/3 coincides; E_full/E_half=F_f²/(F_f/2)²=4 | ¬ physical transfer to OPEN-M source normalization (SG-15) | >GEN P0-DYADIC, AZ Thread A (OPEN-M transfer CAND) | @DYAD§6.2,§6.11",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          322,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          450,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          579,
+          "D2.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1163,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1249,
+          "D4b.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 450,
+          "layer": "D2.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "*DZT:imports-dyad (import record; no DZT claim; grades are the owner's) | DZT §7 imports from DYAD v6.4.24 by owner RID only: DYAD-THM-Q403-PHASELAW, with its parts named without separate RIDs as DYAD App F classifies them (universal direction λ^{−s}=ζ_p^{−p/4}=−i ∀4|p; reality relation f^{W̄}_{(b,a)}=conj f^W_{(a,b)}, J(f^s)=(Jf)^s, J realized by σ₋₁; leading (0,3) accumulation Σ_{k=0}^{s−1}ζ_p^{−4k}=0 (s≥2), so Q_p is the subleading remainder and Q₈=0; remainder relation σ₋₁(A_p)=ζ_p^{−6}A_p; the closed form, DZT-checked against the extractor at p=12,16,20,24,40,44,60, source-reported) · DYAD-ART-Q403-EXTRACT (Case-V values p=8–64; correspondence by content only: DZT's hashes ecdb805f…05eac2 and 14526cf1…7bec16 name files not in the repository, no byte identity) · DYAD-ART-Q403-CERT (not in the repository, not rerun) · DYAD-ALG-B5-ALLP-NONVANISHING · DYAD-ALG-VANISH-B2/B3/B4 · DYAD-ALG-P6-FACEFLUX; the p=8 and p=12 cascade values have no owner RID and are cited as text; the note labels of the dzt-v0.8 text are gone from the owner text | @DZT§7"
+        },
+        {
+          "line": 579,
+          "layer": "D2.L5",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME",
+          "text": "DYAD.X8 D-CONV | R11 gate 4/125 (DYAD-ALG-P6-FACEFLUX; DYAD-CAND-P0-DYADIC) and GEN reduced-wrapper target 0.024 are one chain (0.024·4/3=0.032); OPEN-M v0.7.1 R15: no certified deficit. One node across DYAD ↔ GEN-OPEN-UVJET-SCOPE ↔ OPEN-M R15 (≡ OPEN-M U2, D4b)."
+        },
+        {
+          "line": 1163,
+          "layer": "D4b.L2",
+          "role": "BODY_MENTION_NOT_HOME",
+          "text": "UVM-ALG-2B-ASSEMBLY (R11) ALG | sc: BCH-seeded assembly; stiffness map in the R2/HYP-IDENT frame [DEF/HYP] | ‖H‖_B=(2/√3)h sinθ_f r² (χ-collapse); m|w|=ℓ sin²(θ_f/2) r²; (‖H‖_B/g)|w|=(2/√3)ρ sinθ_f sin²(θ_f/2) r⁴, ρ:=hℓ/(gm); optimum tan²(θ_f/2)=3 ⇒ θ_f=2π/3, f_max=3√3/8, prefactor ¾ ⇒ ρr⁴≥4/125 (ρ≥16/5 at Q_s=0.1); falsifier g_soft=2ℓsin²(θ_f/2)r²|cos arg w|; zero relative BCH phase ⇒ the lock is untwisted | COR v0.7.1: 4/125 inherits |α_f|≳0.012 via conditional 9C and ‖M‖_B→2g; it is not a universal gate | θ_f=2π/3 ↔ tetrahedral/OFN 120° is INTERP | ≡ DYAD-CAND-P0-DYADIC, DYAD-ALG-P6-FACEFLUX (θ_f=F_f) | cert bch_minimal_jet_assembly.py | >*UVM:deficit-chain | @UVM"
+        },
+        {
+          "line": 1249,
+          "layer": "D4b.L5",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME",
+          "text": "OPENM.U6 ~ D-LINK: the R11 optimum θ_f=2π/3 = DYAD F_f = the OFN 120° Gram obstruction (*OFN:gram, N=3 rank 2) = the ISP safe-funnel angle (DYAD-ALG-P6-FACEFLUX). OPEN M marks the tetrahedral/OFN reading INTERP; OFN GRAM-CAP asks whether any growth rule supplies 120° vectors. A shared atlas node \"2π/3 coincidences\" with the INTERP qualifier would prevent silent promotion (cross-domain; for the master index)."
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_ARITHMETIC_RESONANCE_AND_ZETA_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "da4d9fff46c8acd60c7f510f4ad27e335032883a",
+          "range": [
+            528,
+            528
+          ],
+          "text": "- [RID: DYAD-ALG-P6-FACEFLUX] :: $p=6/K_4$ face-flux identity. The identity is exact in Dyadic, but any transfer to OPEN-M source amplitude remains a conditional candidate in the owner documents and is not a Zeta result. :: `RTG_DYADIC_OSCILLATOR_DSN` v6.4.24 §2 OPEN 9 / §6.11 (located by identifier) :: `[ALG]` (exact)",
+          "status": "REFERENCE_CONTEXT_G4_PENDING"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-THM-C21",
+    "DYAD-ALG-Q-INVARIANT-FORM",
+    "DYAD-ALG-TAU-DETB",
+    "DYAD-ALG-CUBIC-PARABOLIC",
+    "DYAD-ALG-ISP-MAPS",
+    "DYAD-ALG-QC-CRITICAL-AMPLITUDE",
+    "DYAD-ALG-RAW-ANGULAR-MEAN",
+    "DYAD-ALG-ONE-BLOCK-BURST",
+    "DYAD-ALG-P6-LINEAR-ORDER",
+    "DYAD-ALG-HOMOLOGICAL-RESONANCE",
+    "DYAD-ALG-SIXSTEP-CUBIC-JET",
+    "DYAD-THM-OPEN18",
+    "DYAD-THM-OPEN18-STEP-MONOTONE",
+    "DYAD-ALG-A1A2-LIEGAUGE",
+    "DYAD-ALG-BRIDGE-LEMMA",
+    "DYAD-ALG-KP-FRAME-SCALE",
+    "DYAD-THM-OPEN11",
+    "DYAD-ALG-NU5-P5",
+    "DYAD-ALG-GLATTICE5",
+    "DYAD-ALG-VANISH-B2",
+    "DYAD-ALG-VANISH-B3",
+    "DYAD-ALG-VANISH-B4",
+    "DYAD-ALG-B5-ALLP-NONVANISHING",
+    "DYAD-CAND-P0-DYADIC",
+    "DYAD-ALG-Q3-DEG2-CANCEL",
+    "DYAD-THM-Q403-PHASELAW",
+    "DYAD-ALG-PROTECTION-MATRIX",
+    "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+    "DYAD-ALG-NF6",
+    "DYAD-ALG-NF6-OBS",
+    "DYAD-ALG-P5-RADIAL",
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "assertions": [
+    "Pinned inventory, two prior shards, source, Atlas, receivers and entry blob identities",
+    "155-key inventory, exact six prior keys and residual149",
+    "Four disjoint registered keys and unique exact source/home locators",
+    "Alias phase distinguished from full projection, GEN warning and RECOG structural reference",
+    "Archival gauge/three operations and separate evidence routes and GEN non-import",
+    "Two h4 expected coefficient dictionaries and second-route qualification located in code; not executed",
+    "Determinant-one locus, owner retag history and bridge B2 evidence reference",
+    "Face-flux signed ISP boundary and physical-transfer guards",
+    "Residual145 exact partition 54+15+1+75",
+    "Unique entry anchors and no existing batch links"
+  ],
+  "limitations": [
+    "Frozen document and selected code inspection only; no source repin or owner/Atlas change.",
+    "Prior global 411/725 inherited plus four disjoint IDs; no fresh global recount.",
+    "No native scientific run, replay of either h4 checker, B2 or alias script, fresh SHA256, artifact authentication or independent gauge derivation.",
+    "Signed ISP boundary clarification is draft only; no physical transfer, owner disposition, new dependency or use-edge acceptance. Prior AZ scope referral remains separate and unsent.",
+    "No independent acceptance, applied edit, new RID, adoption, publication, merge or tag."
+  ]
+}

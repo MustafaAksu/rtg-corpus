@@ -1,0 +1,1054 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.8b",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN04",
+  "claim": "00135",
+  "parent": "6ba4168ef8c8603959320e359aa0169b6bb97448",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "UVM": {
+      "tag": "uvm-v0.7.2",
+      "path": "dsn/RTG_OPEN_M_DSN.md",
+      "commit": "085e567be4c522f4b7e62044e2755e3af9d7a9b0",
+      "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+      "bytes": 103683,
+      "lines_LF": 609,
+      "manifest_sha256": "2bd854dfd0168906159f8add900ad70c86782bc8d06b420614308959f807880f",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+    "git_blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+  },
+  "D4B": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+    "git_blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed"
+  },
+  "B6": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_CLAIM_HOME_20261204.md",
+    "git_blob": "71dd7073e60ed34a5bc7f43de703d3789cacdfa8"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_uvm_local_routing_20261207.json",
+    "git_blob": "94b4c1efff0ff5cda63a30fef989e331646b0a39"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_uvm_core_homes_20261208.json",
+    "git_blob": "6952a260f2078f948ab9518e146880017a94133f"
+  },
+  "scope": {
+    "selected_prior_identities": 12,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 215,
+    "cumulative_B9_dispositions": 227,
+    "remaining_prior_identity_rows": 498,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 9,
+    "existing_head_candidates": 8,
+    "rekey_contexts": 1,
+    "explicit_unverified_dispositions": 3,
+    "proposed_exclusions": 0,
+    "UVM_prior_rows_with_B9_dispositions": 26,
+    "UVM_remaining_claim_rows": 0,
+    "UVM_remaining_lifecycle_rows": 16,
+    "UVM_remaining_artifact_rows": 3,
+    "UVM_remaining_governance_rows": 12
+  },
+  "records": [
+    {
+      "owner": "UVM",
+      "id": "UVM-NUM-2D-HODGE",
+      "home": 1185,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "NUM; reported ESM 2D packs",
+      "action": "RETAIN_HEAD_SCOPE_REPAIR",
+      "scope": "Reported orthogonal Hodge decomposition to 10^-8, harmonic null-space and construction convention h=z_h². RUN10 dimH14, σ_h,int=.275, σ_int=.816; defect-adjacent .396 vs web-core .126; reported cleanup14→8, tested legal manifold pack ceiling .72–.75.",
+      "repair": "Preserve owner-reported historical numerical scope; no new run, missing RUN10/11 packs. Interpret E−rank B0−rank B1 as β1 only for stated valid chain-complex and inner-product/rank hypotheses; nonmanifold alone is not proof no Betti invariant exists. Keep null-space/capacity/carried content and physical source identification separate; no universal ceiling, matter/gate equality or vacuum absence from β1=0. Correct outdated Legacy attribution to PREL v0.8 §1.9 cooled grown N175 .403 source NUM strong; Four Pillars/Machian HEUR distinct; query not filed.",
+      "findings": [
+        "A-UVM-05",
+        "A-UVM-08",
+        "A-UVM-17",
+        "A-UVM-20"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 308,
+        "decl_text": "`[NUM]` `[scope: reported ESM 2D packs; hodge_decomposition_audit.py, harmonic_localization_invariant.py]` **R12 — RESULT-2D-HODGE: harmonic-sector structure of the ESM source proxy.** [RID: UVM-NUM-2D-HODGE] Hodge decomposition $z=z_{\\rm exact}+z_{\\rm curl}+z_{\\rm harm}$ (orthogonal to $10^{-8}$). The construction convention is $h:=z_h^2$; identifying it with the physical source $H$ or $\\|H\\|_B$ requires OPEN-M-1/R16. The harmonic null-space dimension is $E-\\mathrm{rank}\\,B_0-\\mathrm{rank}\\,B_1=\\beta_1$ of the stated 2-complex when that interpretation applies. The only reported gate-passing event (RUN10: dimH 14, $\\sigma_{h,\\rm int}=0.275$, $\\sigma_{\\rm int}=0.816$) is defect-carried: defect-adjacent internal edges carry $\\sigma_{\\rm harm}\\approx0.396$ vs web-core $\\approx0.126$ (3.15× concentration); defect-polish halves harmonic dimension (14→8) and loading. In the tested legal two-manifold packs the web-ceiling is $\\sigma_{\\rm int}\\approx0.72$–$0.75$; no universal bound is inferred. The $\\eta_{\\rm irr}$-style fractions (0.34–0.45) bracket the Pre-Legacy v0.8 §1.9 cooled-vacuum observation 0.403 (grown $N=175$, source grade NUM strong). For nonmanifold RUN10 the harmonic dimension is an algebraic null-space / illegal harmonic sector, not a clean Betti invariant (OPEN-M-2E-a). Numerical body retained at the original reported scope; this is not an identification of ESM proxy, physical matter and physical cascade gate.",
+        "statement_ranges": [
+          [
+            308,
+            310
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1185,
+        "id": "UVM-NUM-2D-HODGE",
+        "old_text": "UVM-NUM-2D-HODGE (R12) NUM | sc: ESM 2D packs | z=z_exact+z_curl+z_harm (orthogonal to 1e−8); dim H=E−rank B₀−rank B₁=β₁; RUN10 is the only gate-passing event (dimH 14, σ_h,int=0.275, σ_int=0.816), defect-carried: defect-adjacent σ_harm≈0.396 vs web-core ≈0.126 (3.15×); defect-polish dimH 14→8; web ceiling σ_int≈0.72–0.75 for legal 2-manifold internal edges; η_irr-style fractions 0.34–0.45 bracket \"Legacy 0.403\" | COR v0.7: certifies the ESM source PROXY h:=z_h² (convention), not physical H; \"source = matter = gate\" is interpretive only; RUN10 dimH is an algebraic null-space (nonmanifold) | ! \"Legacy 0.403\" is a Pre-Legacy value (*PL:cooled-vacuum, D6; L5 PREL.P2/LEGACY.Y2) | ~ Hodge decomposition ≡ PL-HODGE (D6) | cert hodge_decomposition_audit.py | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1185,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1186,
+          "text": "UVM-NUM-2E-LINT (R13) NUM | L_sub=Tr(P_intP_H)/dimH (capacity), L_int^{z_h}=‖P_int z_h‖²/‖z_h‖² (binding); RUN10 L_{z_h}=0.518, L_sub=0.313; RUN11 polished L_sub=0.339, L_{z_h}=0.228 ⇒ the gap is carried localization; 2E criterion: nm=0, L_{z_h}>0.5, σ_h,int∈[0.28,0.35], E_bnd/E_int≲1.2, with σ_int≥0.8 as a consequence | cert harmonic_localization_invariant.py, open_m_2e_panel.py | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1190,
+          "text": "UVM-HYP-PREFRACTURE HYP | the deficit may be a pre-fracture/build-stage effect; T-6t premise withdrawn; falsifier OPEN-M-2E-a (can a legal β₁ carry/awaken the source?) | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-NUM-2E-LINT",
+      "home": 1186,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "NUM; reported ESM 2D packs",
+      "action": "RETAIN_HEAD_SCOPE_REPAIR",
+      "scope": "Basis-invariant capacity Tr(P_int P_H)/dimH and carried localization ||P_int z_h||²/||z_h||². RUN10 .518 vs .313, RUN11 polished .228 vs .339. Stated 2E test: nm=0, carried localization>.5, σ_h,int∈[.28,.35], density≤1.2, σ_int≥.8 consequence.",
+      "repair": "Require declared complex, projectors, masks, inner product and nonzero denominators. Reported association not causal steering theorem. Historical panel checks .28 floor not .35 upper bound; optional prior-stage retention separate, old script SG-M-14 not present guard. I-4 three named panels not missing RUN10/11 original campaign. Legal β1 source question remains open; no new run or criterion adoption.",
+      "findings": [
+        "A-UVM-07",
+        "A-UVM-08",
+        "A-UVM-19",
+        "A-UVM-20"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 312,
+        "decl_text": "`[NUM]` `[scope: ESM 2D packs; certificate: harmonic_localization_invariant.py, open_m_2e_panel.py]` **R13 — RESULT-M-2E-LINT: invariant harmonic localization.** [RID: UVM-NUM-2E-LINT] Basis-invariant localization replaces basis-dependent per-mode diagnostics. Capacity $L_{\\rm sub}=\\mathrm{Tr}(P_{\\rm int}P_H)/\\dim H$; **binding** $L_{\\rm int}^{z_h}=\\|P_{\\rm int}z_h\\|^2/\\|z_h\\|^2$. RUN10: $L_{z_h}=0.518$, $\\sigma_{h,\\rm int}=0.275$, $\\sigma_{\\rm int}=0.816$ (carried frustration already internally localized above 0.5). RUN11 (polished): similar capacity ($L_{\\rm sub}=0.339$) but low carried localization ($L_{z_h}=0.228$) — the reported cleanup is associated with lower carried localization. The gap is *carried* localization, not subspace capacity. $L_{z_h}\\gg L_{\\rm sub}$ in RUN10 (0.518 vs 0.313): the reported RUN10 comparison shows carried localization exceeds the subspace-capacity diagnostic — so a pure-topology 2E run (provide legal interior tunnels, no amplitude reward) is the Goodhart-safe test. **2E criterion:** nm=0, $L_{z_h}>0.5$, $\\sigma_{h,\\rm int}\\in[0.28,0.35]$, density $\\le1.2$, $\\sigma_{\\rm int}\\ge0.8$ as consequence. The causal steering explanation remains a hypothesis. The original panel implements a 0.28 floor, not an upper-band check. The full stated band and the optional previous-stage retention test (called SG-M-14 in the historical script) are separate; that script label is not the present DSN birth/phase guard SG-M-14. I-4 reran the named T80 and two T100 panels, not the missing RUN10/RUN11 campaign. See §8.",
+        "statement_ranges": [
+          [
+            312,
+            312
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1186,
+        "id": "UVM-NUM-2E-LINT",
+        "old_text": "UVM-NUM-2E-LINT (R13) NUM | L_sub=Tr(P_intP_H)/dimH (capacity), L_int^{z_h}=‖P_int z_h‖²/‖z_h‖² (binding); RUN10 L_{z_h}=0.518, L_sub=0.313; RUN11 polished L_sub=0.339, L_{z_h}=0.228 ⇒ the gap is carried localization; 2E criterion: nm=0, L_{z_h}>0.5, σ_h,int∈[0.28,0.35], E_bnd/E_int≲1.2, with σ_int≥0.8 as a consequence | cert harmonic_localization_invariant.py, open_m_2e_panel.py | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1186,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1185,
+          "text": "UVM-NUM-2D-HODGE (R12) NUM | sc: ESM 2D packs | z=z_exact+z_curl+z_harm (orthogonal to 1e−8); dim H=E−rank B₀−rank B₁=β₁; RUN10 is the only gate-passing event (dimH 14, σ_h,int=0.275, σ_int=0.816), defect-carried: defect-adjacent σ_harm≈0.396 vs web-core ≈0.126 (3.15×); defect-polish dimH 14→8; web ceiling σ_int≈0.72–0.75 for legal 2-manifold internal edges; η_irr-style fractions 0.34–0.45 bracket \"Legacy 0.403\" | COR v0.7: certifies the ESM source PROXY h:=z_h² (convention), not physical H; \"source = matter = gate\" is interpretive only; RUN10 dimH is an algebraic null-space (nonmanifold) | ! \"Legacy 0.403\" is a Pre-Legacy value (*PL:cooled-vacuum, D6; L5 PREL.P2/LEGACY.Y2) | ~ Hodge decomposition ≡ PL-HODGE (D6) | cert hodge_decomposition_audit.py | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1190,
+          "text": "UVM-HYP-PREFRACTURE HYP | the deficit may be a pre-fracture/build-stage effect; T-6t premise withdrawn; falsifier OPEN-M-2E-a (can a legal β₁ carry/awaken the source?) | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-NUM-2F-TRAJ",
+      "home": 1187,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "NUM; selected nine-pack panel",
+      "action": "RETAIN_HEAD_CORRECT_ALIAS_AND_LINEAGE",
+      "scope": "Nine stage-labelled packs, seed_001/rank_2 context, distinct continuations: correlation corridor↔internal harmonic loading +.654, nonmanifold↔loading +.326, corridor↔nonmanifold +.488. T100 gentle .252 (rerun .2521), nm=0, corridor .302.",
+      "repair": "Replace single-growth-series wording by selected panel, no common byte-identical bootstrap/ancestry established; T93/T100 logs diverge at step81. Distinct T100 ultra/gentle and neither clean A candidate. Preserve weighted f4D .33–.35 and band comparisons as source-reported outside I-4 rerun, not localization/causal/statistical ranking or physical gauge-band verdict. June original input hashes absent. Retire only old duplicate-RID defect in L1246: R14=UVM-NUM-2F-TRAJ, UVM-OPEN-2F solely lifecycle. Preserve remaining identity queries, actual imported GEN IDs and dated pins.",
+      "findings": [
+        "A-UVM-03",
+        "A-UVM-07",
+        "A-UVM-18",
+        "A-UVM-20"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 314,
+        "decl_text": "`[NUM]` `[scope: selected ESM stage-labelled nine-pack panel; PI-reported historical reproduction and co-owner rerun of open_m_2f_trajectory.py on delivered files]` **R14 — RESULT-M-2F: Δω staircase / corridor-occupancy-associated mixed-band loading.** [RID: UVM-NUM-2F-TRAJ] (cross-ref Pre-Legacy §1.3/§1.4; Dyadic historical §6.6.)",
+        "statement_ranges": [
+          [
+            314,
+            317
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1187,
+        "id": "UVM-NUM-2F-TRAJ",
+        "old_text": "UVM-NUM-2F-TRAJ (R14) NUM | sc: T80→T120 growth series, n=9 | corr(corridor fraction, σ_h,int)=+0.654; corr(nonmanifold, σ_h,int)=+0.326; corr(corridor, nonmanifold)=+0.488; clean T100 (σ_h,int=0.252, nm=0, corridor 0.302); z_h²-weighted f_4D≈0.33–0.35 (mixed); per-band ⟨|z|⟩: D3 ≈0.35 vs 4D ~3× | COR v0.7: association with corridor occupancy, not corridor localization; the \"source favours 4D vs gauge favours 3D\" tension is withdrawn | RID label UVM-OPEN-2F duplicated (L5 OPENM.U3) | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1187,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1246,
+          "D4b.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1246,
+          "domain": "D4b.L5",
+          "text": "OPENM.U3 D-RID: RID UVM-OPEN-2F labels both the OPEN-M-2F registry entry and the R14 result (§6 header \"[RID: UVM-OPEN-2F]\"), while the §8 artifact uses UVM-NUM-2F-TRAJ. Several §1 imports are \"RID unavailable\" (GEN §6.7 frame, block-diagonal no-go, OPEN-GEN-II-7B target, SG-6); these are GEN-side RID requests (≡ GEN.D7).",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1246,
+          "text": "OPENM.U3 D-RID: RID UVM-OPEN-2F labels both the OPEN-M-2F registry entry and the R14 result (§6 header \"[RID: UVM-OPEN-2F]\"), while the §8 artifact uses UVM-NUM-2F-TRAJ. Several §1 imports are \"RID unavailable\" (GEN §6.7 frame, block-diagonal no-go, OPEN-GEN-II-7B target, SG-6); these are GEN-side RID requests (≡ GEN.D7).",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1218,
+          "text": " ├ UVM-OPEN-2B EXECUTED algebraically, normalization/target matching OPEN · UVM-OPEN-2C EXECUTED diagnostic, no certified deficit · UVM-OPEN-2D EXECUTED NUM, physical source bridge OPEN · UVM-OPEN-2F EXECUTED NUM, R15 reinterpreted",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-NUM-2F-RHO",
+      "home": 1188,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "NUM; calibration-conditional diagnostic",
+      "action": "RETAIN_HEAD_ADD_NONSINGULAR_SCOPE",
+      "scope": "Assembler m=C_m h, g C_m h≠0; ρr⁴=hℓr⁴/(gm)=ℓ Q_s²/(g C_m). h cancels exactly. Proxy ℓ=σ(z_centered), C_m=1,g=1,Q_s=.1 gives reported .007–.008.",
+      "repair": "Only proxy ℓ measured; C_m, scalar g, window endpoint and physical identification are inputs/unproved bridges. Nonnegative band fractions≤1 imply subordinate gate failure when total below same target, not independent evidence. Singular quotient excluded. SG-M-ESM-CAL narrow no-hypercubic-input guard not physical calibration. No ~4× deficit or mismatch direction; full SG-M-7 contract and M3A/M3B retained. Original script delivered, output unavailable, no R15 rerun.",
+      "findings": [
+        "A-UVM-09",
+        "A-UVM-10",
+        "A-UVM-11",
+        "A-UVM-17",
+        "A-UVM-20"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 319,
+        "decl_text": "`[NUM]` `[scope: calibration-conditional diagnostic; certificate: open_m_2f_rho_assembler.py]` **R15 — RESULT-M-2F-RHO: proxy-calibration assembler.** [RID: UVM-NUM-2F-RHO] Under the assembler convention $m=C_mh$ and $gC_mh\\ne0$ (in particular $gm\\ne0$),",
+        "statement_ranges": [
+          [
+            319,
+            321
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1188,
+        "id": "UVM-NUM-2F-RHO",
+        "old_text": "UVM-NUM-2F-RHO (R15) NUM·dx | m=C_mh ⇒ ρr⁴=ℓQ_s²/(gC_m), h cancels exactly; with ℓ:=σ(z_centered), C_m=1, scalar g=1, Q_s=0.1 (upper edge of window (0,0.1]) ⇒ ≈0.007–0.008; band values ρ_band=f_band ρ_total, f_band≤1 (not independent tests); SG-M-ESM-CAL holds | ¬ measures source amplitude; ¬ ~4× deficit (v0.6/v0.7 reading SUPERSEDED, archived verbatim) | >*UVM:deficit-chain | cert open_m_2f_rho_assembler.py | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1188,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1182,
+          "text": "*UVM:deficit-chain RES (atlas-unified node; owners GEN, UVM, DYAD) | 0.024 (GEN reduced-wrapper target) = 2×0.012 via ‖M‖_B→2g; ×4/3 ⇒ 0.032=4/125 (R11 prefactor ¾; DYAD-CAND-P0-DYADIC) ⇔ ρr⁴≥4/125 ⇔ ρ≥16/5 at Q_s=0.1; R15 proxy ρr⁴≈0.007–0.008; RESULT-M3B: target not certified at g=1 (|D|/g=½ on the soft branch); R16: the 2× branch is conditional on two unproved premises ⇒ **no certified numerical OPEN-M deficit factor, magnitude undetermined in either direction**; R15 is a calibration-conditional proxy diagnostic; 0.024/4/125 inherits reduced-wrapper + conditional-9C + large-g + state/window assumptions | ≡ PROG: the \"2× short\" headline is not adopted as a programme-certified deficit (D1) | ≡ DYAD X8 | SUPERSEDED readings: R15 \"~4× deficit\", R16 \"legal 2×\" | (L5 OPENM.U2)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1189,
+          "text": "UVM-RESULT-M3A RESULT [from: ALG/typing] | THM-3G (OPEN-M-native, open_m_3g_mini_protocol.py) protects the scalar log-conformal stiffness = bare K_vac (unrenormalized by relaxation in the tested topology class); K_vac=1 is the ESM energy normalization; GEN g = isotropic coefficient of the transverse covariant M_spin2:V→V*; no theorem identifies them ⇒ K_vac^(conformal)=?g^(spin2) is OPEN | provenance fix: THM-3G is not a Genesis import | <K_vac / log-force (owner PREL, D6) | D-GRADE: compound [ALG/typing] | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1146,
+          "text": "UVM-RESULT-M3B ALG | sc: conditional 9C | ‖M‖_B→2g only for large positive g; at Im w=0, ‖M‖_B/g=1,2,3 for D/g=−½,0,+½; soft branch D=−m Re w, g_soft=2m|Re w| ⇒ |D|/g=½ ⇒ the 0.024 target is not certified at g=1 | <GEN-DEF-NORM-BNATIVE | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-RESULT-M3A",
+      "home": 1189,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF + distinct OPEN bridge",
+      "action": "RETAIN_HEAD_CORRECT_GRADE",
+      "scope": "K_vac scalar log-conformal stiffness vs Genesis g isotropic coefficient of transverse covariant block V→V*. ESM K_vac=1 normalization is not a measurement of g. Coefficient bridge/index placement/normalization unresolved.",
+      "repair": "Replace compound ALG/typing label with DEF and explicitly separate OPEN bridge (not a new RID or standalone lifecycle count). Retain owner-reported THM-3G in tested topology class, original script delivered and two synthetic cases rerun according to source; prior output and complete proof/claim registration absent. No theorem identifying coefficients found, not theorem of impossibility. Remove only resolved M3A grade defect at L1253, keep GEN other grade questions. No new proof or rerun.",
+      "findings": [
+        "A-UVM-06",
+        "A-UVM-09",
+        "A-UVM-20"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 323,
+        "decl_text": "`[DEF]` **RESULT-M-3A — conformal $K_{\\rm vac}$ is not yet Genesis $g$.** [RID: UVM-RESULT-M3A] In the log-vacuum energy sector $K_{\\rm vac}$ is the scalar conformal stiffness coefficient. THM-3G is an owner-reported branch-native conformal-stiffness result in the tested topology class; the original script is delivered and its two synthetic cases were rerun, but the prior output and complete claim/proof registration remain unavailable. Its ESM normalization $K_{\\rm vac}=1$ is not a measurement of Genesis $g$. Genesis $g$ is the isotropic coefficient inside the transverse covariant restoring block $M_{\\rm spin2}:V\\to V^*$. These are different typed quantities.",
+        "statement_ranges": [
+          [
+            323,
+            324
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1189,
+        "id": "UVM-RESULT-M3A",
+        "old_text": "UVM-RESULT-M3A RESULT [from: ALG/typing] | THM-3G (OPEN-M-native, open_m_3g_mini_protocol.py) protects the scalar log-conformal stiffness = bare K_vac (unrenormalized by relaxation in the tested topology class); K_vac=1 is the ESM energy normalization; GEN g = isotropic coefficient of the transverse covariant M_spin2:V→V*; no theorem identifies them ⇒ K_vac^(conformal)=?g^(spin2) is OPEN | provenance fix: THM-3G is not a Genesis import | <K_vac / log-force (owner PREL, D6) | D-GRADE: compound [ALG/typing] | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1189,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1253,
+          "D4b.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1253,
+          "domain": "D4b.L5",
+          "text": "OPENM.U10 D-GRADE: UVM-RESULT-M3A carries the compound grade [ALG/typing], and GEN-OPEN-PHASE-MOMENT / *GEN:OPEN1A-candidates carry [ALG/RES] and [RES/FAIL] (METH §8.4 unpacking; ≡ METH.M1).",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1253,
+          "text": "OPENM.U10 D-GRADE: UVM-RESULT-M3A carries the compound grade [ALG/typing], and GEN-OPEN-PHASE-MOMENT / *GEN:OPEN1A-candidates carry [ALG/RES] and [RES/FAIL] (METH §8.4 unpacking; ≡ METH.M1).",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1188,
+          "text": "UVM-NUM-2F-RHO (R15) NUM·dx | m=C_mh ⇒ ρr⁴=ℓQ_s²/(gC_m), h cancels exactly; with ℓ:=σ(z_centered), C_m=1, scalar g=1, Q_s=0.1 (upper edge of window (0,0.1]) ⇒ ≈0.007–0.008; band values ρ_band=f_band ρ_total, f_band≤1 (not independent tests); SG-M-ESM-CAL holds | ¬ measures source amplitude; ¬ ~4× deficit (v0.6/v0.7 reading SUPERSEDED, archived verbatim) | >*UVM:deficit-chain | cert open_m_2f_rho_assembler.py | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-RESULT-M3B",
+      "home": 1146,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG; conditional 9C family",
+      "action": "RETAIN_HEAD_SCOPE_REPAIR",
+      "scope": "Exact conditional 9C spectrum λ±=(2D+4g)/3 ±(2/3)√(4D²+4Dg+g²+3m² Im(w)²). Norm tends to 2g in large-positive-g regime; require control d=D/g and u=m Im(w)/g. In positive-m nondegenerate soft branch |D|/g=1/2 at nonzero soft pole; Im w=0 gives norm/g=1,2,3 at d=−1/2,0,+1/2.",
+      "repair": "Preserve signed arrays and g_soft=2|m||Re w|; no physical pole selection. Restore exact finite-g spectrum and conditions, no assumption small |d|,|u| at g=1. Target .024 not certified there without admitted finite-g norm and state matching. Prior audit8.2A conditional pointwise relation at stipulated angle optimum ρr⁴≥(2/125) C with C=norm_B(M)/g and exact supplied .012; C state/branch dependent, approximate wrapper estimate stays approximate. Not adopted M3C; no optimizing numerator alone or physical deficit. Join full eight-row contract L1182, no fresh execution.",
+      "findings": [
+        "A-UVM-09",
+        "A-UVM-10",
+        "A-UVM-11",
+        "A-UVM-12",
+        "A-UVM-14"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 326,
+        "decl_text": "`[ALG]` `[scope: conditional 9C family]` **RESULT-M-3B — finite-$g$ norm audit.** [RID: UVM-RESULT-M3B] For the 9C family,",
+        "statement_ranges": [
+          [
+            326,
+            328
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1146,
+        "id": "UVM-RESULT-M3B",
+        "old_text": "UVM-RESULT-M3B ALG | sc: conditional 9C | ‖M‖_B→2g only for large positive g; at Im w=0, ‖M‖_B/g=1,2,3 for D/g=−½,0,+½; soft branch D=−m Re w, g_soft=2m|Re w| ⇒ |D|/g=½ ⇒ the 0.024 target is not certified at g=1 | <GEN-DEF-NORM-BNATIVE | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1120,
+          "D4b.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1146,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1120,
+          "domain": "D4b.L1",
+          "text": "GEN-DEF-NORM-BNATIVE DEF | ‖M‖_B=max|λ| over det(M−λB)=0 (=spec B⁻¹M); ‖H‖_B²=λ_max(B⁻¹HᵀB⁻¹H); Euclidean ‖·‖_E ≠ ‖·‖_B (naming guard). 9C-family B-spectrum λ±=(2D+4g)/3±(2/3)√(4D²+4Dg+g²+3m²Im(w)²); large g gives {2g/3,2g}, so ‖M‖_B→2g; ‖gI‖_B=2|g|; ‖M‖_E=g+√(D²+m²Im(w)²)→g; the local-Euclidean 0.012 alternative is withdrawn | ≡ UVM-RESULT-M3B spectrum | @GEN§2",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1120,
+          "text": "GEN-DEF-NORM-BNATIVE DEF | ‖M‖_B=max|λ| over det(M−λB)=0 (=spec B⁻¹M); ‖H‖_B²=λ_max(B⁻¹HᵀB⁻¹H); Euclidean ‖·‖_E ≠ ‖·‖_B (naming guard). 9C-family B-spectrum λ±=(2D+4g)/3±(2/3)√(4D²+4Dg+g²+3m²Im(w)²); large g gives {2g/3,2g}, so ‖M‖_B→2g; ‖gI‖_B=2|g|; ‖M‖_E=g+√(D²+m²Im(w)²)→g; the local-Euclidean 0.012 alternative is withdrawn | ≡ UVM-RESULT-M3B spectrum | @GEN§2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1166,
+          "text": "UVM-THM-LOCK (R8) ALG·c | sc: minimal jet + HYP-IDENT + raw-array 9C + K₋ sign branch | under HYP-IDENT the lock becomes cos2θ=−Im w/|w|, satisfied identically by the weak-stiffness minimum φ*=arg(w)/2+π/4; D=−m Re w, K=gI−2m Re(w)P, g_soft=2m|Re w| | ¬ physical 9C selection, unique lowering, physical K₋ branch | cert thm_m_lock_certificate.py | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1182,
+          "text": "*UVM:deficit-chain RES (atlas-unified node; owners GEN, UVM, DYAD) | 0.024 (GEN reduced-wrapper target) = 2×0.012 via ‖M‖_B→2g; ×4/3 ⇒ 0.032=4/125 (R11 prefactor ¾; DYAD-CAND-P0-DYADIC) ⇔ ρr⁴≥4/125 ⇔ ρ≥16/5 at Q_s=0.1; R15 proxy ρr⁴≈0.007–0.008; RESULT-M3B: target not certified at g=1 (|D|/g=½ on the soft branch); R16: the 2× branch is conditional on two unproved premises ⇒ **no certified numerical OPEN-M deficit factor, magnitude undetermined in either direction**; R15 is a calibration-conditional proxy diagnostic; 0.024/4/125 inherits reduced-wrapper + conditional-9C + large-g + state/window assumptions | ≡ PROG: the \"2× short\" headline is not adopted as a programme-certified deficit (D1) | ≡ DYAD X8 | SUPERSEDED readings: R15 \"~4× deficit\", R16 \"legal 2×\" | (L5 OPENM.U2)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-RESULT-AUDIT1",
+      "home": 1178,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "COR; conditional calibration",
+      "action": "RETAIN_HEAD_SCOPE_REPAIR",
+      "scope": "Two necessary premises: ESM/BCH source identified with physical ||H||_B pipeline AND explicit constitutive E∝A² for that source. Only then exact SU(2) energy ratio4 becomes amplitude ratio2.",
+      "repair": "Norm homogeneity alone does not establish constitutive law, source bridge alone insufficient. Energy ratio4 not directly an amplitude factor; conditional2/4 representation branches unadmitted. Keep GCL-08 and DYAD v6.4.24 SG-15 candidate status, distinct GEN/PREL/AZ comparisons not physical equality. No certified deficit magnitude or direction; R15/target calibration assumptions independent. Reword GEN L1177 relation as scoped conditional agreement rather than full claim identity.",
+      "findings": [
+        "A-UVM-10",
+        "A-UVM-12",
+        "A-UVM-17",
+        "A-UVM-18"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 330,
+        "decl_text": "`[COR]` **R16 — AUDIT-1-DIMENSIONAL: conditional $2\\times$ calibration branch, not a physical verdict.** [RID: UVM-RESULT-AUDIT1] The cascade test is linear in the admitted source amplitude $\\|H\\|_B$. **If** (1) the ESM/BCH source variable is identified with the physical $\\|H\\|_B$ pipeline and (2) an explicit constitutive relation establishes $E\\propto A^2$ for that source, then the exact SU(2) energy ratio $E_{\\rm full}/E_{\\rm half}=4$ maps algebraically to an amplitude ratio $A_{\\rm full}/A_{\\rm half}=2$. Norm homogeneity alone does not prove premise (2), and the source bridge does not prove premise (1). Genesis v2.8.5 GCL-08 therefore classifies the numerical “~$2\\times$ short” reading as **conditional on both bridges**. The alternative $4\\times$ energy factor is likewise not directly admissible in the amplitude-linear inequality. Dyadic v6.4.24 SG-15 retains the OPEN-M gate-correction route only as `[CAND/conditional]`. Current physical verdict: no certified numerical deficit factor exists. The conditional $2\\times$ and $4\\times$ representation branches remain unadmitted, while R15 and the target side each carry independent calibration/typing assumptions. The physical mismatch magnitude and direction are undetermined.",
+        "statement_ranges": [
+          [
+            330,
+            330
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1178,
+        "id": "UVM-RESULT-AUDIT1",
+        "old_text": "UVM-RESULT-AUDIT1 (R16) COR | conditional 2× branch: if (1) ESM/BCH source ≡ the physical ‖H‖_B pipeline and (2) an E∝A² constitutive law, then SU(2) E_full/E_half=4 ⇒ A_full/A_half=2; neither premise is proved (GCL-08); the 4× energy factor is not admissible in an amplitude-linear inequality | v0.6 \"legal 2×\" SUPERSEDED | ~ PREL E_full=4E_half (D6) | >AZ §6 (cites R15/R16 as stated; its v0.6 \"legal ×2\" sentence is withdrawn, AZ App. B) | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          471,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1177,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1178,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 471,
+          "domain": "D2.L2",
+          "text": "DYAD-CAND-P0-DYADIC CAND·c | OPEN-M R11 gate: at θ_f=2π/3 factor ¾ maps cascade threshold 0.024 to ρr⁴≳0.032=4/125 (conversion ALG exact; threshold HYP inherited from OPEN-GEN-II-7B); the 0.024/4/125 target inherits five conditions: reduced birth-race wrapper, 9C raw-array premise, large-g limit ‖M‖_B→2g, state/window matching, source normalization (m=C_mh, Q_s) (OPEN-M v0.7.1 §§2,6; GEN-OPEN-UVJET-SCOPE); ×2 vs ×4 vs none transfer to ρ=hℓ/(gm) undetermined; OPEN-M R11 treats h as external (Audit-1 = UVM-RESULT-AUDIT1) | an OPEN-M calibration branch, not a deficit correction; OPEN-M records no certified deficit | ≡ one chain *UVM:deficit-chain (D4b) | @DYAD§1,§6.11–6.12 (SG-15)",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1177,
+          "domain": "D4b.L2",
+          "text": "GEN-IMPORT-P0-DYADIC CAND | λ=e^{iF_f/2}, F_f=2π/3 (ALG exact, DYAD); E_full/E_half=4; the ×4 rescue is not certified (SG-15); RES·c: a ×2 amplitude verdict needs (1) an h↔‖H‖_B bridge ∧ (2) an energy∝amplitude² constitutive relation | <DYAD-CAND-P0-DYADIC | ≡ UVM-RESULT-AUDIT1 | @GEN§2",
+          "role": "NOT_AN_ADDITIONAL_HOME",
+          "prior_role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 471,
+          "text": "DYAD-CAND-P0-DYADIC CAND·c | OPEN-M R11 gate: at θ_f=2π/3 factor ¾ maps cascade threshold 0.024 to ρr⁴≳0.032=4/125 (conversion ALG exact; threshold HYP inherited from OPEN-GEN-II-7B); the 0.024/4/125 target inherits five conditions: reduced birth-race wrapper, 9C raw-array premise, large-g limit ‖M‖_B→2g, state/window matching, source normalization (m=C_mh, Q_s) (OPEN-M v0.7.1 §§2,6; GEN-OPEN-UVJET-SCOPE); ×2 vs ×4 vs none transfer to ρ=hℓ/(gm) undetermined; OPEN-M R11 treats h as external (Audit-1 = UVM-RESULT-AUDIT1) | an OPEN-M calibration branch, not a deficit correction; OPEN-M records no certified deficit | ≡ one chain *UVM:deficit-chain (D4b) | @DYAD§1,§6.11–6.12 (SG-15)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1177,
+          "text": "GEN-IMPORT-P0-DYADIC CAND | λ=e^{iF_f/2}, F_f=2π/3 (ALG exact, DYAD); E_full/E_half=4; the ×4 rescue is not certified (SG-15); RES·c: a ×2 amplitude verdict needs (1) an h↔‖H‖_B bridge ∧ (2) an energy∝amplitude² constitutive relation | <DYAD-CAND-P0-DYADIC | ≡ UVM-RESULT-AUDIT1 | @GEN§2",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1182,
+          "text": "*UVM:deficit-chain RES (atlas-unified node; owners GEN, UVM, DYAD) | 0.024 (GEN reduced-wrapper target) = 2×0.012 via ‖M‖_B→2g; ×4/3 ⇒ 0.032=4/125 (R11 prefactor ¾; DYAD-CAND-P0-DYADIC) ⇔ ρr⁴≥4/125 ⇔ ρ≥16/5 at Q_s=0.1; R15 proxy ρr⁴≈0.007–0.008; RESULT-M3B: target not certified at g=1 (|D|/g=½ on the soft branch); R16: the 2× branch is conditional on two unproved premises ⇒ **no certified numerical OPEN-M deficit factor, magnitude undetermined in either direction**; R15 is a calibration-conditional proxy diagnostic; 0.024/4/125 inherits reduced-wrapper + conditional-9C + large-g + state/window assumptions | ≡ PROG: the \"2× short\" headline is not adopted as a programme-certified deficit (D1) | ≡ DYAD X8 | SUPERSEDED readings: R15 \"~4× deficit\", R16 \"legal 2×\" | (L5 OPENM.U2)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-HYP-PREFRACTURE",
+      "home": 1190,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "HYP",
+      "action": "RETAIN_HEAD_SCOPE_REPAIR",
+      "scope": "Live proposed pre-fracture/build-stage interpretation; former v0.6 T6t independent physical apex premise withdrawn. T6t label signability and T6u typed leading seed diagnostic neither validate nor falsify UV mechanism.",
+      "repair": "Retain PREL v0.8 §1.9 heuristic support and reported harmonic/topological campaign, not quoted Legacy theorem. Falsifier OPEN-M-2E-a: legal β1 can carry/awaken source or requires illegal nonmanifold structure; no current mechanism/deficit established, no campaign launch. Distinguish legal-complex hypothesis from R12 null-space diagnostic and remaining topology tests.",
+      "findings": [
+        "A-UVM-05",
+        "A-UVM-08",
+        "A-UVM-17",
+        "A-UVM-19"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 332,
+        "decl_text": "`[HYP]` **HYP-M-PREFRACTURE — pre-fracture build stage (v0.7 reconciled).** [RID: UVM-HYP-PREFRACTURE] The hypothesis that the present amplitude deficit is a pre-fracture/build-stage effect remains live, but its v0.6 premise “mechanism present (T-6t apex independent)” is withdrawn. T-6t supplies mode-label signability only; T-6u supplies primitive seed diagnostics and neither validates nor falsifies the UV mechanism. The supporting evidence that remains is the harmonic/topological campaign and the Pre-Legacy v0.8 §1.9 Four Pillars and Machian heuristics (R12). The legal-$\\beta_1$ awakening proposal is UVM's own hypothesis, not a quoted Legacy theorem. **Falsifier unchanged:** OPEN-M-2E-a asks whether a *legal* $\\beta_1$ can carry/awaken the harmonic source or whether the observed awakening requires illegal nonmanifold structure. The hypothesis is neither validated nor falsified by the Triadic v1.6 notices as retained at v1.7.",
+        "statement_ranges": [
+          [
+            332,
+            332
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1190,
+        "id": "UVM-HYP-PREFRACTURE",
+        "old_text": "UVM-HYP-PREFRACTURE HYP | the deficit may be a pre-fracture/build-stage effect; T-6t premise withdrawn; falsifier OPEN-M-2E-a (can a legal β₁ carry/awaken the source?) | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "EXISTING_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1190,
+          "D4b.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1180,
+          "text": "*UVM:R-CHIRALITY-RECONCILIATION ALG | T-6s: scoped coherent no-gain only; T-6t: mode labels only; T-6u: least shortfall 16/√7>6 versus a stipulated conditional √2 benchmark (not HINDEX, not a gate, not universal); apex–UV slot identity retracted (GCL-05); CN-05 withdraws the orientation-steering chain ⇒ the v0.6 \"all chirality/apex routes closed, deficit localized to σ_f\" is retired; σ_f remains an unresolved reduced-model datum, not the sole channel | @UVM (RID unavailable)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1185,
+          "text": "UVM-NUM-2D-HODGE (R12) NUM | sc: ESM 2D packs | z=z_exact+z_curl+z_harm (orthogonal to 1e−8); dim H=E−rank B₀−rank B₁=β₁; RUN10 is the only gate-passing event (dimH 14, σ_h,int=0.275, σ_int=0.816), defect-carried: defect-adjacent σ_harm≈0.396 vs web-core ≈0.126 (3.15×); defect-polish dimH 14→8; web ceiling σ_int≈0.72–0.75 for legal 2-manifold internal edges; η_irr-style fractions 0.34–0.45 bracket \"Legacy 0.403\" | COR v0.7: certifies the ESM source PROXY h:=z_h² (convention), not physical H; \"source = matter = gate\" is interpretive only; RUN10 dimH is an algebraic null-space (nonmanifold) | ! \"Legacy 0.403\" is a Pre-Legacy value (*PL:cooled-vacuum, D6; L5 PREL.P2/LEGACY.Y2) | ~ Hodge decomposition ≡ PL-HODGE (D6) | cert hodge_decomposition_audit.py | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1186,
+          "text": "UVM-NUM-2E-LINT (R13) NUM | L_sub=Tr(P_intP_H)/dimH (capacity), L_int^{z_h}=‖P_int z_h‖²/‖z_h‖² (binding); RUN10 L_{z_h}=0.518, L_sub=0.313; RUN11 polished L_sub=0.339, L_{z_h}=0.228 ⇒ the gap is carried localization; 2E criterion: nm=0, L_{z_h}>0.5, σ_h,int∈[0.28,0.35], E_bnd/E_int≲1.2, with σ_int≥0.8 as a consequence | cert harmonic_localization_invariant.py, open_m_2e_panel.py | @UVM",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1214,
+          "text": " ├ UVM-OPEN-2E-A OPEN [5] | legal/illegal harmonic decomposition (subcomplex deletion is invalid: inflates dimH 14→31); support/projector masks; falsifier of PREFRACTURE",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-ALG-H3AUDIT",
+      "home": 1173,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "NUM; archival chart; EV-SRC-REPORTED",
+      "action": "REKEY_EXISTING_LOCAL_HEAD_SPLIT_CORRECTION_CONTEXT",
+      "scope": "Historical 1.006×10^-2 envelope in archival chart only. Source reports original certificate PASS; open1_liegauge_candidate.py delivered, prior output not recovered. Stable legacy ALG RID does not imply ALG grade.",
+      "repair": "Rekey R9 to exact RID and NUM evidence scope; preserve correction context separately (no whole-map gauge-class invariance, archival h3=0 vs one-step conjugacy h3≠0 different objects). Keep distinct UVM-OPEN-H3AUDIT lifecycle and OPEN-M-6 C3/JP1–JP7 pending; smooth dyad reference-only, prior finite-jet/all-order conditional section-equivalence SESSION not adopted UV profile or physical source transport. No original run/recovery or source selection.",
+      "findings": [
+        "A-UVM-02",
+        "A-UVM-04",
+        "A-UVM-15",
+        "A-UVM-16",
+        "A-UVM-20"
+      ],
+      "evidence": "Frozen source statement and attributed evidence limits inspected; no fresh proof, execution or artifact authentication.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 343,
+        "decl_text": "`[NUM]` `[scope: archival chart only; source-reported]` **R9 — Source-coupling chart audit.** [RID: UVM-ALG-H3AUDIT] The historical $1.006\\times10^{-2}$ envelope is source-reported evidence within the archival chart only (open1_liegauge_candidate.py delivered; prior output not recovered). The archival $h_3=0$ and one-step conjugacy $h_3\\ne0$ are different objects (DYAD SG-19); no full-map gauge-class invariance follows. Current OPEN-M-6 status, mathematical reference options and the unadopted stage-1 record are in §2. No source bundle transport, physical source selection or cascade conclusion follows from R9. Audit: original certificate PASS is EV-SRC-REPORTED; no rerun here. The legacy ALG RID is retained for continuity, not as evidence of an exact or full-map theorem. The OPEN question is UVM-OPEN-H3AUDIT (§2).",
+        "statement_ranges": [
+          [
+            343,
+            343
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1173,
+        "id": "UVM-ALG-H3AUDIT",
+        "old_text": "UVM-R9 COR | source-coupling gauge-class invariance withdrawn: archival h₃=0 belongs to the return-log chart; the adopted one-step conjugacy has h₃≠0 (DYAD v6.4.10, GEN GCL-07); the historical envelope 1.006×10⁻² is valid only in the archival chart (UVM-ALG-H3AUDIT) | >UVM-OPEN-H3AUDIT | ~ DYAD SMOOTH-EMBEDDING chart (OPENM.U1) | @UVM",
+        "type": "PROPOSED_NODE",
+        "anchor_role": "REKEY_LOCAL_HEAD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1173,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1210,
+          "text": " ├ UVM-OPEN-H3AUDIT (OPEN-M-6) REOPENED [1] | full-map + observable source-coupling audit through the adopted one-step conjugacy (h₂, h₃≠0); chart-dependent (~ DYAD smooth chart, OPENM.U1)",
+          "role": "SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-NUM-CARRIER",
+      "home": null,
+      "layer": null,
+      "type": "UNVERIFIED_STATEMENT_HOME",
+      "grade": "UNVERIFIED; source receipt only",
+      "action": "PRESERVE_IDENTITY_AND_REFER_OWNER_STATEMENT_RECOVERY",
+      "scope": "- [RID: UVM-NUM-CARRIER] :: t103_defect_carrier_test.py :: `[NUM]` [scope: per-edge harmonic-energy defect/web ratio and cleanup-fork predictor in the original v0.6 campaign; EV-SRC-REPORTED]. Script, data and original output missing. No independent reproduction or new predictor validation.",
+      "repair": "Preserve exact artifact-register receipt: t103_defect_carrier_test.py, per-edge harmonic-energy defect/web ratio and cleanup-fork predictor, original v0.6 EV-SRC-REPORTED. Script/data/original output missing. Proposed evidence registry pointer only; L1185 related R12 context not a home or evidence binding. Recover owner statement, scope, data and output; do not infer predictor result or fold into R12.",
+      "findings": [
+        "A-UVM-01",
+        "A-UVM-08",
+        "A-UVM-20"
+      ],
+      "evidence": "Exact owner receipt inspected; statement, scope and evidence binding UNVERIFIED, no proof or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 508,
+        "decl_text": "- [RID: UVM-NUM-CARRIER] :: t103_defect_carrier_test.py :: `[NUM]` [scope: per-edge harmonic-energy defect/web ratio and cleanup-fork predictor in the original v0.6 campaign; EV-SRC-REPORTED]. Script, data and original output missing. No independent reproduction or new predictor validation.",
+        "statement_ranges": [
+          [
+            508,
+            508
+          ]
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "reference_only_loci": [
+        {
+          "line": 1185,
+          "text": "UVM-NUM-2D-HODGE (R12) NUM | sc: ESM 2D packs | z=z_exact+z_curl+z_harm (orthogonal to 1e−8); dim H=E−rank B₀−rank B₁=β₁; RUN10 is the only gate-passing event (dimH 14, σ_h,int=0.275, σ_int=0.816), defect-carried: defect-adjacent σ_harm≈0.396 vs web-core ≈0.126 (3.15×); defect-polish dimH 14→8; web ceiling σ_int≈0.72–0.75 for legal 2-manifold internal edges; η_irr-style fractions 0.34–0.45 bracket \"Legacy 0.403\" | COR v0.7: certifies the ESM source PROXY h:=z_h² (convention), not physical H; \"source = matter = gate\" is interpretive only; RUN10 dimH is an algebraic null-space (nonmanifold) | ! \"Legacy 0.403\" is a Pre-Legacy value (*PL:cooled-vacuum, D6; L5 PREL.P2/LEGACY.Y2) | ~ Hodge decomposition ≡ PL-HODGE (D6) | cert hodge_decomposition_audit.py | @UVM",
+          "role": "RELATED_CONTEXT_ONLY_NOT_A_HOME"
+        }
+      ],
+      "prior_B6": "| UVM-NUM-CARRIER | 508 | none | UNVERIFIED | D4b evidence-reference candidate, no accepted home | Source L508 artifact-register receipt only: per-edge harmonic-energy defect/web ratio and cleanup-fork predictor, original v0.6 campaign, EV-SRC-REPORTED, script/data/output missing. Preserve exact identity and provenance; do not infer predictor result or fold into R12. Full result statement/home unresolved; owner source/record recovery required. |",
+      "coverage_state": "UNVERIFIED_OWNER_STATEMENT_RECOVERY_REQUIRED",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-CONV-QPAIR",
+      "home": null,
+      "layer": null,
+      "type": "UNVERIFIED_STATEMENT_HOME",
+      "grade": "UNVERIFIED; source receipt only",
+      "action": "PRESERVE_IDENTITY_AND_REFER_OWNER_STATEMENT_RECOVERY",
+      "scope": "- [RID: UVM-CONV-QPAIR] / [RID: UVM-LEM-RJ] :: upload/uvm-originals/single_sandwich_dichotomy_certificate.py :: convention lock (two implementations) and terminal right-$j$ lemma; historical PASS, PI-run reported (EV-SRC-REPORTED).",
+      "repair": "Shared certificate receipt names convention lock (two implementations), historical PI-run reported. Precise predicate/domain not stated at this RID; retain exact dependency/evidence pointer at L1158, no inferred DEF or valid claim home. Owner clarification and exact statement/scope required; preserve certificate identity as separate evidence.",
+      "findings": [
+        "A-UVM-01",
+        "A-UVM-13",
+        "A-UVM-20"
+      ],
+      "evidence": "Exact owner receipt inspected; statement, scope and evidence binding UNVERIFIED, no proof or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 509,
+        "decl_text": "- [RID: UVM-CONV-QPAIR] / [RID: UVM-LEM-RJ] :: upload/uvm-originals/single_sandwich_dichotomy_certificate.py :: convention lock (two implementations) and terminal right-$j$ lemma; historical PASS, PI-run reported (EV-SRC-REPORTED).",
+        "statement_ranges": [
+          [
+            509,
+            509
+          ]
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [
+        [
+          1158,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1158,
+          "text": "UVM-THM-WORDSECTOR (R10) ALG | sc: constant-coefficient polynomial word category | degree-3 single sandwiches aWb, Z₆-projected: μ-sector={q³,q̄³}; σ₃-sector = six mixed degree-3 words; no word carries both; sectors are separated by word homogeneity; sector bilinear forms have rank 2 of 16; joint (H,w) needs ≥2 sectors/insertions (two-insertion control PASS) | <UVM-CONV-QPAIR, UVM-LEM-RJ, UVM-COR-R3 | cert single_sandwich_dichotomy_certificate.py | >SG-M-9 | @UVM",
+          "role": "EXISTING_UNVERIFIED_DEPENDENCY_POINTER_NOT_A_HOME"
+        }
+      ],
+      "prior_B6": "| UVM-CONV-QPAIR | 509 | 1158 (D4b.L2) | UNVERIFIED | D4b.L2 L1158 dependency/evidence pointer | Source L509 labels convention lock (two implementations) in certificate receipt, historical PI-run reported. Precise convention predicate and domain not stated at this RID; keep evidence/reference only pending owner clarification. Do not invent a DEF or treat certificate name as claim. |",
+      "coverage_state": "UNVERIFIED_OWNER_STATEMENT_RECOVERY_REQUIRED",
+      "exclusion": null
+    },
+    {
+      "owner": "UVM",
+      "id": "UVM-LEM-RJ",
+      "home": null,
+      "layer": null,
+      "type": "UNVERIFIED_STATEMENT_HOME",
+      "grade": "UNVERIFIED; source receipt only",
+      "action": "PRESERVE_IDENTITY_AND_REFER_OWNER_STATEMENT_RECOVERY",
+      "scope": "- [RID: UVM-CONV-QPAIR] / [RID: UVM-LEM-RJ] :: upload/uvm-originals/single_sandwich_dichotomy_certificate.py :: convention lock (two implementations) and terminal right-$j$ lemma; historical PASS, PI-run reported (EV-SRC-REPORTED).",
+      "repair": "Shared certificate receipt names terminal right-j lemma, historical PI-run reported. Full statement and quantifiers at this RID absent; R3 example yk=kȳ cannot identify the lemma. Retain separate dependency/evidence pointer at L1158, not a certified input, result or home; obtain owner statement/scope.",
+      "findings": [
+        "A-UVM-01",
+        "A-UVM-13",
+        "A-UVM-20"
+      ],
+      "evidence": "Exact owner receipt inspected; statement, scope and evidence binding UNVERIFIED, no proof or execution.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_OPEN_M_DSN.md",
+        "tag": "uvm-v0.7.2",
+        "git_blob": "c596a6cddd38bf9cb76fedc6f1a0e2f540cea227",
+        "decl_line": 509,
+        "decl_text": "- [RID: UVM-CONV-QPAIR] / [RID: UVM-LEM-RJ] :: upload/uvm-originals/single_sandwich_dichotomy_certificate.py :: convention lock (two implementations) and terminal right-$j$ lemma; historical PASS, PI-run reported (EV-SRC-REPORTED).",
+        "statement_ranges": [
+          [
+            509,
+            509
+          ]
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [
+        [
+          1158,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1158,
+          "text": "UVM-THM-WORDSECTOR (R10) ALG | sc: constant-coefficient polynomial word category | degree-3 single sandwiches aWb, Z₆-projected: μ-sector={q³,q̄³}; σ₃-sector = six mixed degree-3 words; no word carries both; sectors are separated by word homogeneity; sector bilinear forms have rank 2 of 16; joint (H,w) needs ≥2 sectors/insertions (two-insertion control PASS) | <UVM-CONV-QPAIR, UVM-LEM-RJ, UVM-COR-R3 | cert single_sandwich_dichotomy_certificate.py | >SG-M-9 | @UVM",
+          "role": "EXISTING_UNVERIFIED_DEPENDENCY_POINTER_NOT_A_HOME"
+        }
+      ],
+      "prior_B6": "| UVM-LEM-RJ | 509 | 1158 (D4b.L2) | UNVERIFIED | D4b.L2 L1158 dependency/evidence pointer | Source L509 labels terminal right-j lemma in same receipt. Full lemma statement and quantifiers at this identity not registered in inspected text; R3 example yk=k bar y does not by itself identify lemma. Preserve dependency and reported evidence; owner statement/scope unresolved. |",
+      "coverage_state": "UNVERIFIED_OWNER_STATEMENT_RECOVERY_REQUIRED",
+      "exclusion": null
+    }
+  ],
+  "remaining_UVM_ids": [
+    {
+      "id": "UVM-OPEN-SOURCE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-W",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-2B",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-2C",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-2D",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-2E",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-2E-A",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-2F",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-APEX",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-G",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-SINGLEJET",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-SECTORSELECT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-PHASELOCK",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-H3AUDIT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-OPA-LINK",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-OPEN-TOWER",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "UVM-ART-EQUIV-CLASS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "UVM-ART-CONSTRAINT-SCOPE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "UVM-ART-PHASE-CLOSE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "UVM-ENG-DOCLINT",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-INGROW",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-DRAFT2-VALIDATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-DRAFT3-VALIDATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-CHANGE-RECORD",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-DRAFT31-VALIDATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-ADOPTION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V07-RELEASE",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V071-CHANGE",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V071-VALIDATION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V071-ADOPTION",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    },
+    {
+      "id": "UVM-ENG-V071-RELEASE",
+      "kind": "GOVERNANCE_EVIDENCE_ID"
+    }
+  ],
+  "unverified_open_ids": [
+    "UVM-NUM-CARRIER",
+    "UVM-CONV-QPAIR",
+    "UVM-LEM-RJ"
+  ],
+  "related_shared_operations": [
+    {
+      "line": 1246,
+      "old_text": "OPENM.U3 D-RID: RID UVM-OPEN-2F labels both the OPEN-M-2F registry entry and the R14 result (§6 header \"[RID: UVM-OPEN-2F]\"), while the §8 artifact uses UVM-NUM-2F-TRAJ. Several §1 imports are \"RID unavailable\" (GEN §6.7 frame, block-diagonal no-go, OPEN-GEN-II-7B target, SG-6); these are GEN-side RID requests (≡ GEN.D7).",
+      "action": "RETIRE_RESOLVED_DUPLICATE_RID_DIAGNOSTIC_ONLY",
+      "reason": "R14 exact UVM-NUM-2F-TRAJ, UVM-OPEN-2F solely lifecycle. Preserve other GEN/PREL identity queries and actual filed-state boundaries."
+    },
+    {
+      "line": 1253,
+      "old_text": "OPENM.U10 D-GRADE: UVM-RESULT-M3A carries the compound grade [ALG/typing], and GEN-OPEN-PHASE-MOMENT / *GEN:OPEN1A-candidates carry [ALG/RES] and [RES/FAIL] (METH §8.4 unpacking; ≡ METH.M1).",
+      "action": "RETIRE_M3A_COMPOUND_GRADE_DEFECT_ONLY",
+      "reason": "M3A now DEF and distinct unresolved coefficient bridge. Preserve GEN's separate grade migration; no claim that all U10/METH.M1 obligations are closed."
+    },
+    {
+      "line": 1173,
+      "old_text": "UVM-R9 COR | source-coupling gauge-class invariance withdrawn: archival h₃=0 belongs to the return-log chart; the adopted one-step conjugacy has h₃≠0 (DYAD v6.4.10, GEN GCL-07); the historical envelope 1.006×10⁻² is valid only in the archival chart (UVM-ALG-H3AUDIT) | >UVM-OPEN-H3AUDIT | ~ DYAD SMOOTH-EMBEDDING chart (OPENM.U1) | @UVM",
+      "action": "REKEY_ARCHIVAL_NUM_AND_PRESERVE_CORRECTION",
+      "reason": "Legacy ALG RID retained, actual NUM grade. Chart correction and active H3AUDIT question remain distinct. No prior output or physical gauge inference recovered."
+    },
+    {
+      "line": 1158,
+      "old_text": "UVM-THM-WORDSECTOR (R10) ALG | sc: constant-coefficient polynomial word category | degree-3 single sandwiches aWb, Z₆-projected: μ-sector={q³,q̄³}; σ₃-sector = six mixed degree-3 words; no word carries both; sectors are separated by word homogeneity; sector bilinear forms have rank 2 of 16; joint (H,w) needs ≥2 sectors/insertions (two-insertion control PASS) | <UVM-CONV-QPAIR, UVM-LEM-RJ, UVM-COR-R3 | cert single_sandwich_dichotomy_certificate.py | >SG-M-9 | @UVM",
+      "action": "MARK_TWO_UNVERIFIED_DEPENDENCY_POINTERS",
+      "reason": "CONV-QPAIR and LEM-RJ exact source receipt preserved, full statement/scope unresolved; do not invent definitions or lemma proof."
+    },
+    {
+      "line": 1182,
+      "old_text": "*UVM:deficit-chain RES (atlas-unified node; owners GEN, UVM, DYAD) | 0.024 (GEN reduced-wrapper target) = 2×0.012 via ‖M‖_B→2g; ×4/3 ⇒ 0.032=4/125 (R11 prefactor ¾; DYAD-CAND-P0-DYADIC) ⇔ ρr⁴≥4/125 ⇔ ρ≥16/5 at Q_s=0.1; R15 proxy ρr⁴≈0.007–0.008; RESULT-M3B: target not certified at g=1 (|D|/g=½ on the soft branch); R16: the 2× branch is conditional on two unproved premises ⇒ **no certified numerical OPEN-M deficit factor, magnitude undetermined in either direction**; R15 is a calibration-conditional proxy diagnostic; 0.024/4/125 inherits reduced-wrapper + conditional-9C + large-g + state/window assumptions | ≡ PROG: the \"2× short\" headline is not adopted as a programme-certified deficit (D1) | ≡ DYAD X8 | SUPERSEDED readings: R15 \"~4× deficit\", R16 \"legal 2×\" | (L5 OPENM.U2)",
+      "action": "JOIN_CONDITIONAL_M3B_R15_R16_TO_EXISTING_TARGET_CONTRACT",
+      "reason": "Keep B9.8a's eight exact SG-M-7 rows; finite-g target, proxy cancellation, signed branch and conditional energy/amplitude calibration separate. No new physical gate or deficit."
+    }
+  ],
+  "assertions": [
+    "exact frozen source/Atlas",
+    "exact G3-A/D4B/B6/B8b/B9.8a/entry",
+    "exact remaining 12 disjoint from prior14 and remaining31",
+    "exact source declarations and nonempty source ranges",
+    "eight existing exact heads and one legacy R9 rekey",
+    "nine distinct candidate homes and all scope/reference locators resolve",
+    "three B6 UNVERIFIED records retain no home or exclusion",
+    "source-specific actual grades and alias resolution",
+    "numerical lineage and evidence limitations",
+    "finite-g and calibration premises",
+    "D4B finding links and unresolved source obligations",
+    "entry insertion anchors"
+  ],
+  "limitations": [
+    "Draft coverage-map precursor; not edition-specific checker input or reviewed/applied semantic coverage. All 26 prior UVM claim/local-result rows have draft dispositions, including three unresolved statement/home cases counted as dispositions only, never as established homes or exclusions. Remaining 31 other UVM identities reserved.",
+    "R12/R13 and historical original campaigns not reproduced; I-4 scope and lineage limitations retained; R15 output, M3A complete historical registration and R9 original output unavailable. Source-reported/previous-run evidence not new authentication.",
+    "Three B6 UNVERIFIED identities require owner source/statement recovery. Preserve exact receipts and pointers, no proof or fabricated claim. Actual uses and G5 evidence binding pending.",
+    "No new RID, evidence replay, source repin, governance amendment, owner adoption, independent review, native checker or applied change; original 354 findings/725 identities and RER 18+2 unchanged. G3-B OPEN_PARTIAL; G8 NOT READY."
+  ]
+}

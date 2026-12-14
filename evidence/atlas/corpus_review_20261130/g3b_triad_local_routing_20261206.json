@@ -1,0 +1,737 @@
+{
+  "schema": "atlas-g3-b8b-triad-local-routing/1",
+  "status": "DRAFT_UNAPPLIED",
+  "date": "2026-12-06",
+  "preparer": "GPTATLASOWN03",
+  "claim": "00071",
+  "draft_parent": "41dee385a0f292bda2eda169afa628a5de51b1de",
+  "freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "inputs": {
+    "source": {
+      "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+      "blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+      "tag": "triad-v1.7"
+    },
+    "atlas": {
+      "path": "atlas/RTG_STATE_ATLAS.md",
+      "blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+      "tag": "atlas-v0.15"
+    },
+    "method": {
+      "path": "atlas/RTG_STATE_ATLAS_METHOD.md",
+      "blob": "3de0961c09de0f4689e6fff826c1255b3401ced9"
+    },
+    "inventory": {
+      "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+      "blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+    },
+    "prior_d4a": {
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+      "blob": "824bf4fcb182d5900513cbbec4378db662f8f64f"
+    }
+  },
+  "checks": {
+    "description": "Connector-side exact blob identity comparison and bounded lexical/locator assertions only; no native checker, proof or certificate replay",
+    "assertions": 9
+  },
+  "counts": {
+    "provisional_heads": 18,
+    "local_module_rows": 22,
+    "prior_history_ids": 11,
+    "unnumbered_supersession_rows": 2,
+    "negative_classification_rows": 11,
+    "head_dispositions": {
+      "KEEP_CONDITIONAL_PROVISIONAL": 1,
+      "KEEP_PROVISIONAL": 5,
+      "KEEP_SCOPE_PROVISIONAL": 4,
+      "RETAIN_SHARED_HOME_CANDIDATE": 4,
+      "REWORD_SCOPE_PROVISIONAL": 2,
+      "REWORD_EPISTEMIC_PROVISIONAL": 1,
+      "KEEP_OPERATIVE_NEGATIVE": 1
+    },
+    "module_kinds": {
+      "LOCAL_RESULT_LABEL": 11,
+      "NO_EXACT_SEPARATE_HOME_IN_SCAN": 1,
+      "LOCAL_LABEL_TO_REGISTERED_CORRECTION": 2,
+      "HISTORICAL_ONLY": 5,
+      "LOCAL_LABEL_TO_REGISTERED_SUCCESSOR": 3
+    },
+    "negative_kinds": {
+      "RETRACTION_NOT_ESTABLISHED": 3,
+      "OPERATIVE_SCOPED_NEGATIVE": 5,
+      "HISTORY_NOT_CURRENT_FAIL": 3
+    }
+  },
+  "heads": [
+    {
+      "slug": "*TRIAD:birth-remainder",
+      "atlas_line": 906,
+      "source_ranges": [
+        [
+          329,
+          332
+        ],
+        [
+          582,
+          586
+        ]
+      ],
+      "disposition": "KEEP_CONDITIONAL_PROVISIONAL",
+      "proposal": "Keep fixed nonzero kappa, negative sign for the displayed phase, p>3 child contract and witness as mathematical non-implication; GEN leading theorem is a distinct import, not a TRIAD result RID.",
+      "prior_join": "A-TRIAD-15/23; L911,1029; G4"
+    },
+    {
+      "slug": "*TRIAD:T2b",
+      "atlas_line": 910,
+      "source_ranges": [
+        [
+          189,
+          189
+        ],
+        [
+          346,
+          348
+        ]
+      ],
+      "disposition": "KEEP_PROVISIONAL",
+      "proposal": "Initial-lift-only positive result, rigid diagonal birth gauge; no physical embedding; TRIAD-ART-T2B-DIAG-BIRTH is evidence ID.",
+      "prior_join": "A-TRIAD-01/23; F13/F14"
+    },
+    {
+      "slug": "*TRIAD:T1-pump",
+      "atlas_line": 1003,
+      "source_ranges": [
+        [
+          34,
+          34
+        ],
+        [
+          336,
+          344
+        ]
+      ],
+      "disposition": "KEEP_PROVISIONAL",
+      "proposal": "Limited coefficient extraction; global K3 explosiveness not established. GEN matching coefficient is not a same-object join.",
+      "prior_join": "A-TRIAD-21/23; F11/F12/F13/F14"
+    },
+    {
+      "slug": "*TRIAD:return-coefficients",
+      "atlas_line": 1004,
+      "source_ranges": [
+        [
+          34,
+          34
+        ],
+        [
+          340,
+          344
+        ],
+        [
+          772,
+          774
+        ]
+      ],
+      "disposition": "KEEP_SCOPE_PROVISIONAL",
+      "proposal": "Historical coefficient record, exact arithmetic ratio only. Keep the 192 hypothetical example as an illustration of missing metric identification, not a second result.",
+      "prior_join": "A-TRIAD-14/21; F11/F12"
+    },
+    {
+      "slug": "*TRIAD:T4h-escape",
+      "atlas_line": 1005,
+      "source_ranges": [
+        [
+          218,
+          218
+        ],
+        [
+          350,
+          350
+        ]
+      ],
+      "disposition": "KEEP_PROVISIONAL",
+      "proposal": "Reduced Race-A numerical threshold, not general return law or pump/healing crossing; proof custody remains separate.",
+      "prior_join": "A-TRIAD-23; F13/F14"
+    },
+    {
+      "slug": "*TRIAD:apex-backreaction",
+      "atlas_line": 1006,
+      "source_ranges": [
+        [
+          354,
+          361
+        ]
+      ],
+      "disposition": "RETAIN_SHARED_HOME_CANDIDATE",
+      "proposal": "Three distinct source formulas: vertical, diagonal, phase-mapped. Preserve respective ansatz and separate statement slots within compound candidate; shared-home coverage needs review.",
+      "prior_join": "A-TRIAD-01/23"
+    },
+    {
+      "slug": "*TRIAD:C4-threshold",
+      "atlas_line": 1007,
+      "source_ranges": [
+        [
+          363,
+          363
+        ]
+      ],
+      "disposition": "KEEP_PROVISIONAL",
+      "proposal": "Stitched hybrid K3 pump + C3 sink only; no K4 theorem.",
+      "prior_join": "A-TRIAD-01/23"
+    },
+    {
+      "slug": "*TRIAD:T6a1",
+      "atlas_line": 1008,
+      "source_ranges": [
+        [
+          192,
+          192
+        ],
+        [
+          367,
+          376
+        ],
+        [
+          378,
+          381
+        ]
+      ],
+      "disposition": "REWORD_SCOPE_PROVISIONAL",
+      "proposal": "Keep coefficient D4=-32 distinct from term -32r^4. A-TRIAD-09 proposed positive-Omega orthogonal-axis guard for 961/75, not whole root carrier or net forcing; owner referral still open. One-step T6a0 not identical.",
+      "prior_join": "A-TRIAD-09/23; F13/F14"
+    },
+    {
+      "slug": "*TRIAD:T6a2",
+      "atlas_line": 1009,
+      "source_ranges": [
+        [
+          193,
+          193
+        ],
+        [
+          378,
+          381
+        ]
+      ],
+      "disposition": "KEEP_PROVISIONAL",
+      "proposal": "Orthogonal Race-A coefficient reduction, not invariant slice. Explicit join to L1014.",
+      "prior_join": "A-TRIAD-09/19/23"
+    },
+    {
+      "slug": "*TRIAD:T6b",
+      "atlas_line": 1010,
+      "source_ranges": [
+        [
+          194,
+          194
+        ],
+        [
+          383,
+          383
+        ],
+        [
+          447,
+          447
+        ]
+      ],
+      "disposition": "REWORD_EPISTEMIC_PROVISIONAL",
+      "proposal": "Change categorical no positive finite fixed point to no positive finite fixed point was found in the tested slice. Do not infer nonexistence.",
+      "prior_join": "A-TRIAD-19/23"
+    },
+    {
+      "slug": "*TRIAD:T6d-ledger",
+      "atlas_line": 1011,
+      "source_ranges": [
+        [
+          195,
+          197
+        ],
+        [
+          389,
+          419
+        ],
+        [
+          749,
+          760
+        ]
+      ],
+      "disposition": "RETAIN_SHARED_HOME_CANDIDATE",
+      "proposal": "Map four coefficient families, T6c2 mixed extraction and derived root closure explicitly; L880 holds state/event definition; distinguish ODE from exact six-step map. T6c local module not a new identity for all these formulas.",
+      "prior_join": "A-TRIAD-10/11/12/23; F13"
+    },
+    {
+      "slug": "*TRIAD:orthogonal-not-invariant",
+      "atlas_line": 1014,
+      "source_ranges": [
+        [
+          423,
+          425
+        ],
+        [
+          1106,
+          1106
+        ]
+      ],
+      "disposition": "KEEP_OPERATIVE_NEGATIVE",
+      "proposal": "FAIL at the stated M_root coefficient scope, Omega>0; not arbitrary dynamics.",
+      "prior_join": "A-TRIAD-19/20"
+    },
+    {
+      "slug": "*TRIAD:chiral-motor",
+      "atlas_line": 1015,
+      "source_ranges": [
+        [
+          404,
+          404
+        ],
+        [
+          427,
+          428
+        ]
+      ],
+      "disposition": "RETAIN_SHARED_HOME_CANDIDATE",
+      "proposal": "Same displayed coefficient as L1011; map the tunable motor interpretation as a subclaim/typed link, not a second independent algebraic identity.",
+      "prior_join": "A-TRIAD-01/23"
+    },
+    {
+      "slug": "*TRIAD:r2-equilibrium",
+      "atlas_line": 1016,
+      "source_ranges": [
+        [
+          410,
+          410
+        ],
+        [
+          430,
+          434
+        ],
+        [
+          1107,
+          1107
+        ]
+      ],
+      "disposition": "KEEP_SCOPE_PROVISIONAL",
+      "proposal": "Only isolated root-normalized channel; the 7.8x wedge rationale is historical. T6o OPEN; positive motor expression is a historical value (not a fresh replay).",
+      "prior_join": "A-TRIAD-19/20; L1067"
+    },
+    {
+      "slug": "*TRIAD:T6d-seed-classes",
+      "atlas_line": 1017,
+      "source_ranges": [
+        [
+          438,
+          449
+        ]
+      ],
+      "disposition": "KEEP_SCOPE_PROVISIONAL",
+      "proposal": "Historical loading labels and recommended sensitive seeds, not numerical evidence for corrected orientation-disk traversal.",
+      "prior_join": "A-TRIAD-09/19/23"
+    },
+    {
+      "slug": "*TRIAD:T6d-records",
+      "atlas_line": 1018,
+      "source_ranges": [
+        [
+          197,
+          198
+        ],
+        [
+          453,
+          455
+        ],
+        [
+          1108,
+          1108
+        ]
+      ],
+      "disposition": "REWORD_SCOPE_PROVISIONAL",
+      "proposal": "Historical tested root-model runs only; T6d2 rejects only tested naive flip; not a universal continuation failure. Two observations in one candidate require explicit shared-home rationale.",
+      "prior_join": "A-TRIAD-19/20; L1074,1075"
+    },
+    {
+      "slug": "*TRIAD:K1-tangency",
+      "atlas_line": 1022,
+      "source_ranges": [
+        [
+          762,
+          766
+        ],
+        [
+          770,
+          770
+        ]
+      ],
+      "disposition": "RETAIN_SHARED_HOME_CANDIDATE",
+      "proposal": "Two root-equivalent extensions, positive Qs,Qc, coefficient ODE only; D remark explicitly unnumbered at L766. Retain distinct tangency and D-evolution subclaims and regular-solution condition on sign preservation; no physical conserved mode, stability or exact map result.",
+      "prior_join": "A-TRIAD-12; L1021,1067"
+    },
+    {
+      "slug": "*TRIAD:T6g",
+      "atlas_line": 1024,
+      "source_ranges": [
+        [
+          201,
+          201
+        ],
+        [
+          475,
+          477
+        ],
+        [
+          1102,
+          1103
+        ]
+      ],
+      "disposition": "KEEP_SCOPE_PROVISIONAL",
+      "proposal": "Fixed-expression squares at the stated diagnostic scope; no corrected full-orientation flow conclusion.",
+      "prior_join": "A-TRIAD-20/23; F13/F14"
+    }
+  ],
+  "modules": [
+    {
+      "label": "T-1",
+      "source_line": 188,
+      "atlas_route": "L1003",
+      "kind": "LOCAL_RESULT_LABEL",
+      "scope": "Limited coefficient; retain non-establishment; no result RID."
+    },
+    {
+      "label": "T-2b",
+      "source_line": 189,
+      "atlas_route": "L880,910",
+      "kind": "LOCAL_RESULT_LABEL",
+      "scope": "Gauge definition and initial lift; no physical embedding."
+    },
+    {
+      "label": "T-4h",
+      "source_line": 190,
+      "atlas_route": "L1005",
+      "kind": "LOCAL_RESULT_LABEL",
+      "scope": "Reduced-model NUM."
+    },
+    {
+      "label": "T-6a0",
+      "source_line": 191,
+      "atlas_route": "L1008 (related only)",
+      "kind": "NO_EXACT_SEPARATE_HOME_IN_SCAN",
+      "scope": "One-step O(r) exposure is not six-step survival; propose separately scoped provisional subhome with owner locator §2 L191 and evidence pointer L922. Detailed producer/evidence remains G5; no promotion."
+    },
+    {
+      "label": "T-6a1",
+      "source_line": 192,
+      "atlas_route": "L1008",
+      "kind": "LOCAL_RESULT_LABEL",
+      "scope": "Six-step diagonal coefficients; keep D4/term distinction and pending sign guard."
+    },
+    {
+      "label": "T-6a2",
+      "source_line": 193,
+      "atlas_route": "L1009",
+      "kind": "LOCAL_RESULT_LABEL",
+      "scope": "Orthogonal-axis reduction."
+    },
+    {
+      "label": "T-6b",
+      "source_line": 194,
+      "atlas_route": "L1010",
+      "kind": "LOCAL_RESULT_LABEL",
+      "scope": "No positive fixed point found, not nonexistence."
+    },
+    {
+      "label": "T-6c",
+      "source_line": 195,
+      "atlas_route": "L880,1011 (shared candidate)",
+      "kind": "LOCAL_RESULT_LABEL",
+      "scope": "Generalized planar reduction; explicit source §2 L195; do not identify old omega_sc notation with raw determinant without the typed convention."
+    },
+    {
+      "label": "T-6c2",
+      "source_line": 196,
+      "atlas_route": "L1011,1021 (shared candidate)",
+      "kind": "LOCAL_RESULT_LABEL",
+      "scope": "Mixed increment extraction L407–410; L923 is an artifact, not result identity; L1021 is normalization correction, not the extraction RID."
+    },
+    {
+      "label": "T-6d",
+      "source_line": 197,
+      "atlas_route": "L880,1011,1018",
+      "kind": "LOCAL_RESULT_LABEL",
+      "scope": "Root model/state/observed runs separate."
+    },
+    {
+      "label": "T-6d2",
+      "source_line": 198,
+      "atlas_route": "L1018,1074,1075",
+      "kind": "LOCAL_RESULT_LABEL",
+      "scope": "Tested naive flip only."
+    },
+    {
+      "label": "T-6e",
+      "source_line": 199,
+      "atlas_route": "L1021",
+      "kind": "LOCAL_LABEL_TO_REGISTERED_CORRECTION",
+      "scope": "Extraction retained; exact rate correction has registered TRIAD-ALG-T6E-ORIENTATION-NORMALIZATION; no synonym equating extraction with corrected rate."
+    },
+    {
+      "label": "T-6f_v2",
+      "source_line": 200,
+      "atlas_route": "L880,1074,1075",
+      "kind": "HISTORICAL_ONLY",
+      "scope": "Executed mis-scaled trajectory; constrained-chart negative retained."
+    },
+    {
+      "label": "T-6g",
+      "source_line": 201,
+      "atlas_route": "L1024",
+      "kind": "LOCAL_RESULT_LABEL",
+      "scope": "Fixed-expression squares."
+    },
+    {
+      "label": "T-6h_v2",
+      "source_line": 202,
+      "atlas_route": "L880,1074,1075",
+      "kind": "HISTORICAL_ONLY",
+      "scope": "Historical run only."
+    },
+    {
+      "label": "T-6i/T-6i2",
+      "source_line": 203,
+      "atlas_route": "L1074,1075",
+      "kind": "HISTORICAL_ONLY",
+      "scope": "Historical sectors and arc only."
+    },
+    {
+      "label": "T-6j",
+      "source_line": 204,
+      "atlas_route": "L1074,1075",
+      "kind": "HISTORICAL_ONLY",
+      "scope": "Historical basin-search output only; distinct T6j2 registered successor."
+    },
+    {
+      "label": "T-6k/T-6k2",
+      "source_line": 205,
+      "atlas_route": "L1074,1075",
+      "kind": "HISTORICAL_ONLY",
+      "scope": "Historical steering percentages only."
+    },
+    {
+      "label": "T-6l",
+      "source_line": 206,
+      "atlas_route": "L1023,1075",
+      "kind": "LOCAL_LABEL_TO_REGISTERED_CORRECTION",
+      "scope": "Old polynomial historical; current normalized torsion RID separate."
+    },
+    {
+      "label": "T-6s",
+      "source_line": 207,
+      "atlas_route": "L1029",
+      "kind": "LOCAL_LABEL_TO_REGISTERED_SUCCESSOR",
+      "scope": "TRIAD-ALG-T6S-COHERENT-CONJUGATE-FAMILY."
+    },
+    {
+      "label": "T-6t",
+      "source_line": 208,
+      "atlas_route": "L1030",
+      "kind": "LOCAL_LABEL_TO_REGISTERED_SUCCESSOR",
+      "scope": "TRIAD-ALG-T6T-JACOBI-MODE-SIGNS."
+    },
+    {
+      "label": "T-6u",
+      "source_line": 209,
+      "atlas_route": "L1031",
+      "kind": "LOCAL_LABEL_TO_REGISTERED_SUCCESSOR",
+      "scope": "TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC."
+    }
+  ],
+  "history": [
+    {
+      "id": "TRIAD-ALG-T6S-INPLANE-CHIRALITY",
+      "source_line": 1027,
+      "successor": "TRIAD-ALG-T6S-COHERENT-CONJUGATE-FAMILY",
+      "atlas_route": "L1029",
+      "kind": "SUPERSEDED",
+      "prior_inventory": true
+    },
+    {
+      "id": "TRIAD-ALG-T6T-CHIRALITY-COUNT",
+      "source_line": 1030,
+      "successor": "TRIAD-ALG-T6T-JACOBI-MODE-SIGNS",
+      "atlas_route": "L1030",
+      "kind": "SUPERSEDED",
+      "prior_inventory": true
+    },
+    {
+      "id": "TRIAD-ALG-T6U-APEX-SOURCE",
+      "source_line": 1033,
+      "successor": "TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC",
+      "atlas_route": "L1031",
+      "kind": "SUPERSEDED",
+      "prior_inventory": true
+    },
+    {
+      "id": "TRIAD-ALG-T6M-BIRTH-OBSTRUCTION",
+      "source_line": 1054,
+      "successor": "TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN",
+      "atlas_route": "L1025",
+      "kind": "SUPERSEDED",
+      "prior_inventory": true
+    },
+    {
+      "id": "TRIAD-NUM-T6J2-NO-BASIN",
+      "source_line": 1057,
+      "successor": "TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION",
+      "atlas_route": "L1026",
+      "kind": "SUPERSEDED",
+      "prior_inventory": true
+    },
+    {
+      "id": "TRIAD-EXPORT-PROTOCOL-1",
+      "source_line": 1063,
+      "successor": "TRIAD-EXPORT-PROTOCOL-2",
+      "atlas_route": "L1034",
+      "kind": "SUPERSEDED",
+      "prior_inventory": true
+    },
+    {
+      "id": "TRIAD-OPEN-T6M",
+      "source_line": 1071,
+      "successor": "TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN",
+      "atlas_route": "L1025",
+      "kind": "HISTORICAL_MODULE",
+      "prior_inventory": true
+    },
+    {
+      "id": "TRIAD-OPEN-T6J2",
+      "source_line": 1072,
+      "successor": "TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION",
+      "atlas_route": "L1026",
+      "kind": "HISTORICAL_MODULE",
+      "prior_inventory": true
+    },
+    {
+      "id": "TRIAD-ALG-SAFETY-WEDGE",
+      "source_line": 1073,
+      "successor": null,
+      "atlas_route": "L1023,1074,1075",
+      "kind": "HISTORICAL_ONLY",
+      "prior_inventory": true
+    },
+    {
+      "id": "TRIAD-ALG-ISC-ATTRACTOR",
+      "source_line": 1074,
+      "successor": null,
+      "atlas_route": "L1016,1067,1074,1075",
+      "kind": "HISTORICAL_ONLY_STABILITY_OPEN",
+      "prior_inventory": true
+    },
+    {
+      "id": "TRIAD-ALG-VERDICT",
+      "source_line": 1075,
+      "successor": null,
+      "atlas_route": "L1074,1075",
+      "kind": "HISTORICAL_ONLY",
+      "prior_inventory": true
+    }
+  ],
+  "unnumbered_supersession": [
+    {
+      "source_line": 1060,
+      "kind": "SUPERSEDED_UNNUMBERED",
+      "label": "historical T-6l current use",
+      "successor": "TRIAD-ALG-T6L-NORMALIZED-TORSION-SIGN",
+      "atlas_route": "L1023,1075"
+    },
+    {
+      "source_line": 1066,
+      "kind": "SUPERSEDED_UNNUMBERED",
+      "label": "T-6e downstream interpretation",
+      "successor": "TRIAD-ALG-T6E-ORIENTATION-NORMALIZATION",
+      "atlas_route": "L1021,1075"
+    }
+  ],
+  "negative_verdicts": [
+    {
+      "source_line": 1101,
+      "old_line": 1085,
+      "kind": "RETRACTION_NOT_ESTABLISHED",
+      "atlas_route": "L1003,1004,1075",
+      "scope": "No current proof of falsity or dominance from ratio."
+    },
+    {
+      "source_line": 1102,
+      "old_line": 1086,
+      "kind": "RETRACTION_NOT_ESTABLISHED",
+      "atlas_route": "L1024,1075",
+      "scope": "No full K4 result; historical phase-steering reason withdrawn."
+    },
+    {
+      "source_line": 1103,
+      "old_line": 1087,
+      "kind": "RETRACTION_NOT_ESTABLISHED",
+      "atlas_route": "L1024,1075",
+      "scope": "Squares alone do not prove self-limitation; historical torsion reason withdrawn."
+    },
+    {
+      "source_line": 1104,
+      "old_line": 1088,
+      "kind": "OPERATIVE_SCOPED_NEGATIVE",
+      "atlas_route": "L880,1067,1074,1075",
+      "scope": "Contact alone is not annihilation; continuation OPEN."
+    },
+    {
+      "source_line": 1105,
+      "old_line": 1089,
+      "kind": "OPERATIVE_SCOPED_NEGATIVE",
+      "atlas_route": "L1074,1075",
+      "scope": "Constrained T6f chart only, Qc enslaved; historical model."
+    },
+    {
+      "source_line": 1106,
+      "old_line": 1090,
+      "kind": "OPERATIVE_SCOPED_NEGATIVE",
+      "atlas_route": "L1014,1075",
+      "scope": "M_root orthogonal-slice failure."
+    },
+    {
+      "source_line": 1107,
+      "old_line": 1091,
+      "kind": "HISTORY_NOT_CURRENT_FAIL",
+      "atlas_route": "L1016,1067,1074,1075",
+      "scope": "Reopen stability, not proof of stability or instability."
+    },
+    {
+      "source_line": 1108,
+      "old_line": 1092,
+      "kind": "OPERATIVE_SCOPED_NEGATIVE",
+      "atlas_route": "L1018,1074,1075",
+      "scope": "Only tested naive flip."
+    },
+    {
+      "source_line": 1109,
+      "old_line": 1093,
+      "kind": "OPERATIVE_SCOPED_NEGATIVE",
+      "atlas_route": "L1074,1075",
+      "scope": "T6f free-Qc theorem rejected at constrained-chart scope."
+    },
+    {
+      "source_line": 1110,
+      "old_line": 1094,
+      "kind": "HISTORY_NOT_CURRENT_FAIL",
+      "atlas_route": "L1074,1075",
+      "scope": "30 degree criterion unsupported as current failure; not established safety."
+    },
+    {
+      "source_line": 1111,
+      "old_line": 1095,
+      "kind": "HISTORY_NOT_CURRENT_FAIL",
+      "atlas_route": "L1074,1075",
+      "scope": "22 degree arc insufficient claim not current failure; not established escape."
+    }
+  ],
+  "limits": [
+    "Counts are separate overlapping locator populations, never additive scientific claims.",
+    "Original 354 findings, 725 prior identity rows unchanged; TRIAD 46 registered rows already included.",
+    "This is a bounded scan of exact provisional Atlas head prefix, TRIAD §2 module record list and Appendix B selected lifecycle/negative rows, not a full inventory of every unnumbered claim or definition.",
+    "Historical-only records exclude current scientific conclusions, not evidence/provenance; retain non-use guard and successor relation without exact-identity assertion.",
+    "No actual source or Atlas edits, consumer repin, new owner RID, independent scientific acceptance or semantic coverage closure."
+  ]
+}

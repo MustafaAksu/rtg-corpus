@@ -1,0 +1,576 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11b.15",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN08",
+  "claim": "00231",
+  "parent": "a90fd713269a599563e61c119f9d65044c2edc86",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+    },
+    "GEN": {
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2"
+    },
+    "TRIAD": {
+      "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p0_candidate_home_20261212.json",
+      "git_blob": "bcc7c784fc5f8fe4a643109f38fda7a47c709bca"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q3_deg2_cancel_home_20261212.json",
+      "git_blob": "7a0acdc186ebf0207fbd7a46749d529abe378dee"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q403_phaselaw_home_20261212.json",
+      "git_blob": "7e71ee1c6d802993f690cec140f11160951671ad"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 441,
+    "cumulative_B9_dispositions": 442,
+    "remaining_prior_identity_rows": 283,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 1,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 37,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 27,
+    "DYAD_remaining_lifecycle_rows": 15,
+    "DYAD_remaining_export_rows": 1,
+    "DYAD_remaining_artifact_rows": 75
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-ALG-PROTECTION-MATRIX",
+      "home": 462,
+      "layer": "D2.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "ALG",
+      "action": "RETAIN_PROTECTION_MATRIX_WITH_STATE_MULTIPLIER_AND_REMAINDER_GUARDS",
+      "scope": "Selected p=6,K=1 raw linear W eigenframe, cubic vector order, state multiplier only; not full Jacobian, exact raw return, physical lift or birth rule.",
+      "repair": "Retain sole D2.L2 L462 ALG, local selected T, p=6,K=1, primitive linear W frame X=(Re W,Im W), R^2=X^T X. P=I+R^2 M is the frozen-amplitude state multiplier of the cubic vector truncation F3(X)=PX, not the derivative of F3, the exact raw return, an area-preservation certificate or a physical lift/child rule. Raw return F_W=F3+O(R^4), with nonzero quartic; origin odd projection and named nonlinear chart have separately typed O(R^5) remainders. Do not copy the historical slow-form fifth-order remainder to a general raw pair. P^T P=(1-q+19q^2/12)I for q=R^2, while DF3=P+2MX X^T, det DF3=1-2q+19q^2/4. The 19/12 scalar term and 0<q<12/19 exact multiplier contraction interval belong only to F3, not a certified raw-return radius or raw scalar recurrence. Leading raw radial drift -q^2, O(q^(5/2)) remainder, not an exact q^3 coefficient. Preserve SG-13/14/19, no lift scale, phase convention, UV data, physical rule or Lie-gauge dependence. GEN .13 and TRIAD .23 actual ledger pins; historical .13 tag inaccessible, .23 declaration/formula matches .24. Separate bridge-contract and artifact dispositions pending.",
+      "findings": [
+        "A-DYAD-01",
+        "A-DYAD-16",
+        "A-DYAD-24"
+      ],
+      "evidence": "EV-SRC-READ; DYAD/Atlas/GEN/TRIAD tag-to-frozen Git blob matches; actual TRIAD source pin .23 declaration compared; GEN .13 ledger pin preserved, tag read 404 UNVERIFIED. Stored bridge-note replay outputs inspected, historical scripts not rerun. New local exact SymPy algebra 11/11 PASS; no independent receiving acceptance.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 703,
+        "decl_text": "`[ALG]` [RID: DYAD-ALG-PROTECTION-MATRIX] `[v6.4.11 RID assignment; content unchanged]` **$p$-step protection matrix** ($p=6$, $K=1$; linear eigenframe $X=(\\Re W,\\Im W)$, cubic order; $=I+R^2M$ with $M$ of §6.7):\n$$\\mathcal{P}_{\\rm dyad}(R^2)=\\begin{pmatrix}1-R^2/2&\\tau R^2\\\\-\\tau R^2&1-R^2/2\\end{pmatrix}.$$",
+        "statement_ranges": [
+          [
+            120,
+            120
+          ],
+          [
+            330,
+            331
+          ],
+          [
+            356,
+            361
+          ],
+          [
+            575,
+            588
+          ],
+          [
+            595,
+            598
+          ],
+          [
+            703,
+            725
+          ],
+          [
+            736,
+            741
+          ],
+          [
+            1112,
+            1113
+          ],
+          [
+            1194,
+            1194
+          ],
+          [
+            1259,
+            1259
+          ],
+          [
+            1481,
+            1481
+          ],
+          [
+            1551,
+            1551
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              120,
+              120
+            ],
+            "text": "1. **Dyad-to-triad bridge handoff** — see `dyad_triad_antisymmetric_bridge_v1_1.md`. Dyad exports $\\mu$, $\\tau$, protection matrix, shear/healing ratio $4\\sqrt{3}/3$; does not export Genesis lift scale $\\beta$ or UV parameters."
+          },
+          {
+            "range": [
+              330,
+              331
+            ],
+            "text": "**[SG-5]** Raw $p$-step coefficients, $F_1^p$ coefficients, and normalized $p$-step coefficients are distinct objects unless a specific bridge theorem or normalization convention identifies them.  \nViolation: Equating any two of these without citing the identifying theorem."
+          },
+          {
+            "range": [
+              356,
+              361
+            ],
+            "text": "**[SG-13]** The dyad-to-triad bridge exports a local $p=6$, $K=1$ module only: $\\mu$, $\\tau$, $4\\sqrt{3}/3$, and the protection matrix. It does not export Genesis lift scale $\\beta$, phase convention, or UV parameters.  \nThe separately defined odd-projected residual $E_{\\rm odd}$ of §6.12 is a mathematical diagnostic export, not a DYAD-selected physical birth rule; its identification with a consumer's fracture variable is pending. The established local cubic module remains unchanged.  \nViolation: Importing $\\beta$ or UV parameters from the dyadic study without an explicit external lift; treating $E_{\\rm odd}$ as an accepted consumer birth residual. `[v6.4.11]` Genesis v2.8.5 (GCL-06) now uses the typed residuals $E_{\\rm raw}^W$, $E_{\\rm odd}^W$, $E_{\\rm NF}$ as definitions; physical residual selection remains OPEN there.\n\n**[SG-14]** Programme guards SG-PROG-1 (cross-branch firewall) and SG-PROG-2 (`RTG_PROGRAMME_OVERVIEW_v1.2`) apply. `[v6.4.20]` Every dyadic result is conditional on the selected generator $T$: it is not physically primitive, inevitable or universal beyond the support of an explicit selection/universality result (`RTG-OPEN-GENERATOR-SELECTION`). Exact local mathematics stays established while physical selection is open.  \nViolation: describing a dyadic result as physically primitive, inevitable or universal without such a result."
+          },
+          {
+            "range": [
+              575,
+              588
+            ],
+            "text": "### §6.7 Six-Step Cubic Jet and Complex Form — entry grades: ALG {#sec-6-7-jet}\n\n`[ALG]` [RID: DYAD-ALG-SIXSTEP-CUBIC-JET] `[v6.4.20; RID registered at adoption, 21 Oct 2026; covers the jet and M+M^T=-I; owner check M5]` **6-step cubic jet** in primitive $(\\rho,\\eta)$ coordinates:\n$$\\rho_{n+6}=\\rho+\\tfrac43\\eta^3-\\tfrac52\\rho\\eta^2+\\tfrac52\\rho^2\\eta-\\tfrac76\\rho^3+O(4),$$\n$$\\eta_{n+6}=\\eta+\\tfrac16\\eta^3-\\tfrac32\\rho\\eta^2+\\tfrac32\\rho^2\\eta-\\tfrac43\\rho^3+O(4).$$\n\nIn the linear primitive eigenframe $X=(\\Re W,\\Im W)^\\top$, $Q=\\|X\\|_2^2$: $X_{m+1}=X_m+MX_mQ_m+O(\\|X_m\\|^4)$,\n$$M=\\begin{pmatrix}-\\tfrac12&\\tfrac{2}{\\sqrt3}\\\\-\\tfrac{2}{\\sqrt3}&-\\tfrac12\\end{pmatrix},\\quad M+M^T=-I.$$\nThe identity $M+M^T=-I$ forces isotropic leading radial contraction.\n\n`[ALG]` **Complex form (raw linear $W$-frame):**\n$$W_{m+1}=W_m+\\mu|W_m|^2W_m+O(|W_m|^4),\\quad\\mu=-\\tfrac12-i\\tau,\\quad\\tau=\\tfrac{2\\sqrt3}{3}.$$\n`[COR]` `[v6.4.10]` The raw six-step jet has a nonzero quartic part (channels $(4,0),(3,1),(2,2),(1,3)$), so the remainder is $O(|W|^4)$, not $O(|W|^5)$; on the positive real ray $F_4(t)=-\\tfrac{5+25i\\sqrt3}{48}t^4$. The degree-4 term is removed only in the conjugacy chart $W=h(z,\\bar z)$, where $\\widehat F(z)=z+\\mu z^2\\bar z+O(|z|^5)$ in $z$, $q=|z|^2$ (§6.14).\n$$\\sigma=\\tfrac12+i\\tfrac{2\\sqrt3}{3},\\quad c_{21}=-\\sigma.$$"
+          },
+          {
+            "range": [
+              595,
+              598
+            ],
+            "text": "`[ALG]` `[scope: structure]` **Cubic-vector truncation only.** At cubic vector order:\n$$Q_{m+1}=Q_m-Q_m^2+\\tfrac{19}{12}Q_m^3+O(Q_m^4),\\quad\\Theta_{m+1}=\\Theta_m-\\tau Q_m+O(Q_m^2).$$\n\n> The $19/12$ coefficient is the cubic-vector truncation contribution — it is not the raw fixed-radius angular-mean coefficient $47/54$ (§6.5). These are distinct objects; do not substitute one for the other."
+          },
+          {
+            "range": [
+              703,
+              725
+            ],
+            "text": "`[ALG]` [RID: DYAD-ALG-PROTECTION-MATRIX] `[v6.4.11 RID assignment; content unchanged]` **$p$-step protection matrix** ($p=6$, $K=1$; linear eigenframe $X=(\\Re W,\\Im W)$, cubic order; $=I+R^2M$ with $M$ of §6.7):\n$$\\mathcal{P}_{\\rm dyad}(R^2)=\\begin{pmatrix}1-R^2/2&\\tau R^2\\\\-\\tau R^2&1-R^2/2\\end{pmatrix}.$$\n\n### §6.12 Dyad-to-Triad Bridge Export — entry grades: ALG, DEF, CAND, OPEN {#sec-6-12-bridge}\n\n> **[Local guard SG-13 applies]**\n\n`[ALG]` The dyad-to-triad bridge exports a local $p=6$, $K=1$ module: antisymmetric primitive channels cancel even powers.\n\nCertified exports: $\\mu=-\\frac{1}{2}-i\\tau$; $\\tau=2\\sqrt{3}/3$; shear/healing ratio $4\\sqrt{3}/3$; protection matrix $\\mathcal{P}_{\\rm dyad}(R^2)$.\n\n`[DEF]` [RID: DYAD-DEF-BRIDGE-EXPORT-CONTRACT] `[v6.4.11]` **Bridge export contract.** This RID owns the *list and typing* of the dyad-to-triad exports, not a single theorem; each item keeps its own source, grade, frame and scope:\n\n| Item | Source RID / location | Grade | Frame / scope |\n|---|---|---|---|\n| primitive linear frame $W=\\mathcal L(\\rho,\\eta)=\\rho+\\omega\\eta$, $v_\\perp$ | §1, §6.14 definition of $\\mathcal L$ | `[DEF]` | lifted local; no gauge choice |\n| $\\mu=-\\tfrac12-i\\tau$ | DYAD-THM-C21 | `[THM]` | raw six-step, $p=6$, $K=1$ |\n| $\\tau=2\\sqrt3/3$ | §6.3 | `[ALG]` | constant |\n| shear/healing ratio $4\\sqrt3/3=\\vert \\Im\\mu\\vert /\\vert \\Re\\mu\\vert $ | derived from DYAD-THM-C21 | `[ALG]` | ratio of cubic coefficients; bookkeeping cross-reference (FC-DYAD-34): $(4\\sqrt3/3)^2=16/3$ equals Genesis v2.8.9 §6.3's leading homogeneous-graph ratio $Q(c_{0,\\rm shear}^{[3]})/Q(c_{0,\\rm recoil}^{[3]})$ ($\\kappa_{\\rm shear}=-2\\sqrt3/3$, $\\kappa_{\\rm recoil}=-\\tfrac12$); arithmetic identity only, selects no birth policy |\n| $\\mathcal P_{\\rm dyad}(R^2)$ | DYAD-ALG-PROTECTION-MATRIX | `[ALG]` | linear eigenframe, cubic order |\n| $\\mu_p=p\\bar\\lambda\\nu_3^{(1,p)}$ | DYAD-ALG-BRIDGE-LEMMA | `[ALG]` | normalized one-step frame |\n\nNone of these items depends on the Lie strict-kernel gauge. Consumers currently routing them through `DYAD-ALG-LIEGAUGE-NORM` (Genesis v2.8.5 §7; Triadic v1.6 §7.1) are notified to repin (§7 notices); `DYAD-ALG-LIEGAUGE-NORM` remains the RID of the archival Lie-gauge normalization only."
+          },
+          {
+            "range": [
+              736,
+              741
+            ],
+            "text": "\n`[ALG]` **Birth kinematics connection (cubic parts).** For a real parent vector $s_*$ write $w_*=\\mathcal L s_*$, $Q_s=|w_*|^2$, $J_Q=\\mathcal L^{-1}i\\mathcal L$, and $e_{\\rm odd}(s_*)=\\mathcal L^{-1}E_{\\rm odd}(\\mathcal L s_*)$. Its **cubic parts** are\n$$e^{[3]}_{\\parallel,*}=-\\tfrac12Q_s s_*,\\qquad e^{[3]}_{\\perp,*}=-\\tau Q_s J_Q s_* ,$$\nwith $\\mu_6=\\mu=-\\tfrac12-i\\tau$. A complete component expression retains its $O(\\|s_*\\|^5)$ remainder; the cubic parts are not the complete residual components. `[COR]` `[v6.4.10]` The former line \"$E_*=\\mu_6Q_ss_*+O(|s_*|^5)$\" left $E_*$ untyped; the $O(|s_*|^5)$ form holds for $E_{\\rm odd}$ and $E_{\\rm NF}$, not for $E_{\\rm raw}$.\n\n`[OPEN]` **Physical bridge / consumer acceptance.** DYAD defines $E_{\\rm odd}$ as an explicitly scoped diagnostic export. `[v6.4.11]` Genesis v2.8.5 (GCL-06; §§6.2–6.3) now records the representation-typed residuals $E_{\\rm raw}^W$, $E_{\\rm odd}^W$ and $E_{\\rm NF}$ with the same cubic jet and remainder typing as this section (raw quartic witness $F_4(t)=-\\tfrac{5+25i\\sqrt3}{48}t^4$), replacing its former untyped $E_*=F_6(s_*)-s_*$. The **definition** is therefore consumer-recorded. Selecting any of these residuals as the physical birth mechanism, or identifying it with the realized fracture residual, remains `[OPEN]` in Genesis and is not established here. The established local cubic module ($\\mu$, $\\tau$, protection matrix) and its scope are unchanged."
+          },
+          {
+            "range": [
+              1112,
+              1113
+            ],
+            "text": "- `RTG_TRIADIC_BIRTH_LIFT_DSN` (v1.7, adopted 3 Nov 2026) — §7.1 imports `DYAD-THM-C21`, `DYAD-ALG-BRIDGE-LEMMA`, `DYAD-DEF-BRIDGE-EXPORT-CONTRACT` item 1, `DYAD-ALG-PROTECTION-MATRIX` and `DYAD-DEF-PRIMITIVE-MAP`, repinned to Dyadic v6.4.23 after a claim-level re-read (N2 answered at v1.6.1). `DYAD-ALG-KP-FRAME-SCALE` and the isolated-dyad results are not imported. The odd-projected residual $E_{\\rm odd}$ (§6.12) is offered as a diagnostic export only.\n- `RTG_GENESIS_GEOMETRY_DSN` (v2.10, adopted 3 Nov 2026) — imports $\\mu_6$, $\\tau$, the bridge frame and protection matrix, `DYAD-ALG-NF6`, the OPEN 9 finite ledger, `DYAD-ALG-NU5-P5`, `DYAD-ALG-GLATTICE5`, `DYAD-ALG-ALIAS-PHASE`, `DYAD-ALG-A1A2-LIEGAUGE` and the conditional `DYAD-CAND-P0-DYADIC`. Genesis pins Dyadic v6.4.13 for these rows (historical proof pins; no bulk repin), except `DYAD-ALG-NU5-P5`, which it pins at `dyad-v6.4.23` (§6.11, field label). It also has a scoped import of `DYAD-THM-SMOOTH-EMBEDDING` and `DYAD-THM-SMOOTH-EQUIVARIANT-CHART` at `dyad-v6.4.22` for its §6.3c G-20 note only."
+          },
+          {
+            "range": [
+              1194,
+              1194
+            ],
+            "text": "- [RID: DYAD-ART-BRIDGE-NOTE-CHECK] `[v6.4.24]` :: `evidence/dyad/scripts/dyad_bridge_note_v1_1_check.py` (SHA-256 `a0382ceaab5c4a40c09dd2623e7c76d3f89adaa9ed1ec6713648646d75e24734`); outputs `evidence/dyad/bridge-note-v1-1/`; record `records/dyad/DYAD_UPLOAD_HASH_CHECK_20261103_BRIDGE_NOTE.md` :: exact replay (sympy) of DYAD-ART-BRIDGE-NOTE against the note text and `dyad-v6.4.23`: odd-channel identity for general $K$, $\\det\\nabla T$ (gate B2), the $p=6$ frame (B3), one-step $\\nu_3$ by an independent normal-form computation (B5), $\\mu_6$, bridge lemma for $p=5,6,7$, protection matrix, Genesis lift; five negative controls exit 1 :: evidence for DYAD-ALG-NOT-AREA-PRESERVING (B2); OWNER-RUN"
+          },
+          {
+            "range": [
+              1259,
+              1259
+            ],
+            "text": "- [RID: DYAD-ART-BRIDGE-NOTE] :: `upload/dyad-bridge-note/dyad_triad_antisymmetric_bridge_v1_1.md` (SHA-256 `5ddebfe46b5572761a5154a05712fbcfe4e675f912430ee7d6bfcf0d93f4e875`; `[v6.4.24]` PI-supplied 3 Nov 2026, no earlier hash on record, identified by name and content) :: Bridge note v1.1: antisymmetric odd-channel identity, $\\mu_p=p\\bar\\lambda\\nu_3^{(1,p)}$, protection matrix, Genesis lift obstruction; its §1 prints $\\Delta_cT_\\eta$ in the $K=1$ form (general $K$: $2cb+2Ke^\\rho\\sinh(ca)-2K\\cos\\eta\\sin(cb)$) :: `[ALG]`; replay DYAD-ART-BRIDGE-NOTE-CHECK"
+          },
+          {
+            "range": [
+              1481,
+              1481
+            ],
+            "text": "| `DYAD-ALG-PROTECTION-MATRIX` | ALG | as stated at the entry | §6.11 | follows from the §6.7 jet | — | — | cubic order, $p=6$, $K=1$ |"
+          },
+          {
+            "range": [
+              1551,
+              1551
+            ],
+            "text": "| `DYAD-ALG-PROTECTION-MATRIX` | P2 M5 rechecks $M$ | — | — | no | — |"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L2",
+        "line": 462,
+        "id": "DYAD-ALG-PROTECTION-MATRIX",
+        "old_text": "DYAD-ALG-PROTECTION-MATRIX ALG | 𝒫_dyad(R²)=[[1−R²/2, τR²],[−τR², 1−R²/2]]=I+R²M (p=6, K=1, cubic order) | @DYAD§6.11",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          462,
+          "D2.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 468,
+          "role": "EXPORT_LIST_REFERENCE_NOT_HOME",
+          "text": "DYAD-DEF-BRIDGE-EXPORT-CONTRACT DEF | export list with grades: frame W=𝓛(ρ,η), v⊥ (DEF); μ (THM C21); τ (ALG); shear/healing ratio 4√3/3=|Im μ|/|Re μ| (ALG); 𝒫_dyad (ALG); μ_p=pλ̄ν₃^(1,p) (ALG, frame named); none Lie-gauge dependent | not exported: Genesis lift scale β, phase convention, UV data, OPEN-M h | (4√3/3)²=16/3 = GEN §6.3 leading homogeneous-graph ratio Q(c₀,shear^[3])/Q(c₀,recoil^[3]) (κ_shear=−2√3/3, κ_recoil=−½; DYAD cross-reference, arithmetic only, selects no birth policy) | >TRIAD v1.7 §7.1 (item 1, claim-level repin to DYAD v6.4.23) and GEN v2.10 §7 (item 1, historical pin DYAD v6.4.13) | @DYAD§6.12"
+        },
+        {
+          "line": 563,
+          "role": "CONSTRAINT_MENTION_NOT_HOME",
+          "text": "**DYAD guards** SG-1 Q_true only primary observable · SG-2 six-step sampling, block index · SG-3 W is p=6 frame only · SG-4 certification from exact six-step iterate, not vector fields · SG-5 raw / F₁^p / normalized p-step distinct · SG-6 vanishing denominators ⇏ Φ_p=Id · SG-7 C_est/κ_est window-dependent; fixed-parameter late-window fits · SG-8 ISP sector tables diagnostic only · SG-9 single-block ISP isolates c₂₁ not c_θ (spiral O(√Q) dominates; chart form |S_Θ|≤0.705q^{3/2}/0.678q^{3/2}) · SG-10 Im ν₅ gauge-dependent; c_θ, Π carry Lie-gauge scope · SG-11 finite ledger ≠ universal ν₅ · SG-12 bridge gaps ≠ Lie-gauge gaps · SG-13 bridge exports only μ, τ, 4√3/3, 𝒫; E_odd diagnostic · SG-14 every dyadic result conditional on the selected generator T (RTG-OPEN-GENERATOR-SELECTION; SG-PROG-1/2): not physically primitive, inevitable or universal; exact local mathematics stays established · SG-15 P0: no definite ×2/×4 OPEN-M factor, no deficit correction · SG-16 b≤4 vanishing ALG via automatic β-mode enumeration (certificates rtg_betagraded_vanishing.py, degree_b_vanishing_cert.py; registry name degree_b_vanishing_cert_v2.py not available); b≥5 needs the same β-set certificate; never outside p≥b+2; manual path enumeration unsafe (p=3, b=3 cross path) · SG-19 three normalization operations never conflated; finite jets with 𝒥_{≤6} (≡ SG-NG-18: ray burst 37/40 ≠ raw angular mean 47/54 ≠ chart observable 245/216 ≠ long-orbit backbone; only −Q² transfers). SG-17, SG-18 unassigned. Exports: local continuous p=6, K=1 module only; importers carry [scope: conditional on the selected generator T]; convention-dependent exports carry tags; an exported μ_p or ν₃ names its frame (KP-FRAME-SCALE); never Genesis lift scale, UV data, TDR-G policy."
+        }
+      ],
+      "receiver_loci": [
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            675,
+            687
+          ],
+          "text": "`[ALG]` **Six-step leading healing law, representation-typed (GCL-06).** Let \\(\\mathcal L(\\rho,\\eta)=\\rho-\\eta/2+i(\\sqrt3/2)\\eta\\) be the primitive linear \\(W\\)-frame and \\(F_W=\\mathcal L T^6\\mathcal L^{-1}\\). Then\n\\[\nE_{\\rm odd}^{W}(w):=\\frac{F_W(w)-F_W(-w)}2-w\n=\\mu_6|w|^2w+O(|w|^5).\n\\]\nFor the adopted isolated-dyad normalizing chart \\(W=h(z,\\bar z)\\) on its declared local domain (`DYAD-ALG-NF6`),\n\\[\nE_{\\rm NF}(z):=h^{-1}F_Wh(z)-z\n=\\mu_6|z|^2z+O(|z|^5).\n\\]\nThe **raw** \\(W\\)-frame residual \\(E_{\\rm raw}^{W}(w):=F_W(w)-w\\) contains the same cubic jet plus a nonzero even quartic \\(F_4\\). These are representation-typed statements, not equality of the full residuals. The leading radial sink \\(-Q_m^2\\) is shared at quartic amplitude order; higher scalar closure is representation/direction dependent and is not used here as an exact autonomous-state theorem.\n\n`[THM]` **Master resonance parity lemma.** For any even scalar $f$: $\\sum_{j=0}^5 A^{5-j}e_\\eta f(A^jx) = 0$. Exact consequence of $A^3 = -I$.",
+          "status": "TYPED_RAW_ODD_NF_REMAINDER_CONTEXT"
+        },
+        {
+          "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+          "range": [
+            1150,
+            1159
+          ],
+          "text": "### From `RTG_DYADIC_OSCILLATOR_DSN_v6.4.13`\n\nAll imports carry `[scope: conditional on postulated continuous generator T]` and `[scope: local p=6, K=1 dyadic module]`.\n\n- [RID: DYAD-THM-C21] :: $\\mu_6 = -\\frac{1}{2}-i\\tau$, $\\tau=2\\sqrt{3}/3$; $\\lambda=e^{i\\pi/3}$; $A^3=-I$ :: §6.2 six-step healing module\n- [RID: DYAD-DEF-PRIMITIVE-MAP] :: primitive map definition (Genesis alias `GEN-DEF-PRIMITIVE-MAP`) :: §1, §6.1, §6.3a\n- [RID: DYAD-DEF-BRIDGE-EXPORT-CONTRACT] :: primitive linear frame \\(W=\\mathcal L(\\rho,\\eta)\\), $v_\\perp$ (contract item 1; no gauge choice) :: §6.2 canonical $p=6$ eigenframe\n- [RID: DYAD-ALG-PROTECTION-MATRIX] :: $p$-step protection matrix (linear eigenframe, cubic order) :: §6.2 dyadic module\n- [RID: DYAD-ALG-NF6] :: adopted isolated-dyad normalizing chart \\(h\\) :: §6.2–§6.3 \\(E_{\\rm NF}\\)\n- *(v2.8.6 repin, Dyadic notice N2: these items were previously routed through `DYAD-ALG-LIEGAUGE-NORM` with `[conv: Lie strict-kernel gauge]`; that RID is now the archival Lie-gauge normalization only and is not imported here. The antisymmetric-channel theorem of §6.2 is Genesis-native and not an import.)*",
+          "status": "ACTUAL_CONDITIONAL_IMPORT_AT_DYAD_6.4.13"
+        },
+        {
+          "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+          "range": [
+            324,
+            335
+          ],
+          "text": "\n### §6.1 Birth Kinematics and $K_3$ Order Separation `[ALG]` — mixed content {#sec-6-1-birth}\n\n`[DEF]` **Birth map.** $\\Phi_{2\\to3}$ denotes the declared continuous birth family; the complete physical event remains OPEN.\n\n`[THM]` [import: RTG_GENESIS_GEOMETRY_DSN_v2.9 §6.3 #sec-6-3-triad, one-dimensional birth theorem | RID unavailable; artifact locator `GEN-ART-PHI-2TO3`; re-read at `gen-v2.9`, statement unchanged] **Leading birth kinematics.** The admissible leading child is $c_0^{[3]}=\\kappa Q_sJ_Qs$, hence at leading order\n$$Q_c(0)=\\kappa^2Q_s^3,\\qquad u(0)=\\kappa^2Q_s^2 .$$\n`[ALG]` `[scope: conditional on the selected child functional]` `[COR]` If the selected complete child functional preserves this cubic leading term and inherits a fifth-order absolute remainder (Genesis GCL-06), then $Q_c(0)=\\kappa^2Q_s^3+O(Q_s^4)$ and $u(0)=\\kappa^2Q_s^2+O(Q_s^3)$. If a raw six-step residual quartic is retained by the child functional, only $c_0=c_0^{[3]}+O(\\|s\\|^4)$, $Q_c(0)=\\kappa^2Q_s^3+O(Q_s^{7/2})$ follow. v1.6 stated the fifth-order remainder unconditionally; that was the Genesis v2.8.4 wording, narrowed by Genesis v2.8.5 GCL-06 and retained in v2.8.6/v2.8.7.\n`[OPEN]` Physical residual and child-functional selection (Genesis GCL-06). `[COR]` T-6u's leading ratios (§6.17) and the §7.2 reference-policy leading coefficients use only $Q_c^{[\\rm lead]}$ and are unaffected. The full-child ratio and phase clauses of §6.15 and CN-02 (§7.4) do use the remainder order; they carry the $p$-dependent bounds under the same GCL-06 premise. (r1 stated that no downstream T-6 result used the remainder order; that assurance was too broad.)\n\n`[ALG]` [scope: structure] Shear reference $\\kappa=-2\\sqrt3/3$; recoil reference $\\kappa=-1/2$. No physical policy preference is selected.\n",
+          "status": "CONDITIONAL_CHILD_REMAINDER_SCOPE"
+        },
+        {
+          "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+          "range": [
+            784,
+            792
+          ],
+          "text": "### §7.1 Retained dyadic import block — historical source pins\n\nThese import records were pinned in v1.5/v1.6 to `RTG_DYADIC_OSCILLATOR_DSN_v6.4.8.1` via `dyad_triad_antisymmetric_bridge_v1_1.md`, and in v1.6.1 to v6.4.13 (SHA-256 `5958f7fe8a3e0ec94546cb7e915c5f690d09827a3d680d13a17c9d880b968542`). **v1.7 claim-level re-read (`EV-SRC-READ`, 30 Oct 2026):** each RID below is present at `dyad-v6.4.23` with the same statement, value and grade, and is repinned to Dyadic v6.4.23. `DYAD-DEF-PRIMITIVE-MAP` is still provisional there; `DYAD-DEF-BRIDGE-EXPORT-CONTRACT` item 1 and the six-item export contract are unchanged; the frame qualifier `DYAD-ALG-KP-FRAME-SCALE` (v6.4.20) is a separate RID and is not imported. Dyadic additions that concern the isolated dyad (for example `DYAD-THM-FORMAL-Z6-GENERATOR`, Lemma F and F1–F3, the OPEN 20 restructuring) are not imported. The frame/protection-matrix row no longer carries the Lie-gauge RID: Dyadic v6.4.11 `DYAD-DEF-BRIDGE-EXPORT-CONTRACT` states that none of the bridge exports depends on the Lie strict-kernel gauge. The intermediary bridge note is still not in this package. Current Dyadic SG-19 is a source of normalization discipline, not permission to identify raw, archival, projected and conjugate objects.\n\n- [RID: DYAD-THM-C21] (Dyadic v6.4.23 §6.2) :: $\\mu_6 = -\\frac{1}{2}-i\\tau$, $\\tau=2\\sqrt{3}/3$ :: birth kinematics source condition\n- [RID: DYAD-ALG-BRIDGE-LEMMA] (Dyadic v6.4.23 §6.9; general-$p$ proof cross-referenced there to RECOG-ALG-LEADING-RETURN-EQUIVARIANCE) :: one-step to $p$-step bridge lemma :: $\\kappa_{\\rm shear} = -2\\sqrt{3}/3$ reference policy\n- [RID: DYAD-DEF-BRIDGE-EXPORT-CONTRACT] item 1 (Dyadic v6.4.23 §6.12) :: primitive linear frame $W=\\mathcal L(\\rho,\\eta)$, $v_\\perp$ — no gauge choice :: fracture-state kinematics in §6.1 *(v1.6.1 repin from `DYAD-ALG-LIEGAUGE-NORM`, which remains the RID of the archival Lie-gauge normalization only)*\n- [RID: DYAD-ALG-PROTECTION-MATRIX] (Dyadic v6.4.23 §6.11) :: $\\mathcal P_{\\rm dyad}(R^2)$, linear eigenframe, cubic order :: fracture-state kinematics in §6.1 *(v1.6.1 repin, same source)*\n- [RID: DYAD-DEF-PRIMITIVE-MAP] (Dyadic v6.4.23 §1; provisional; Genesis alias `GEN-DEF-PRIMITIVE-MAP` recognized in Genesis v2.8.6 §1) :: the primitive generator $T(\\rho,\\eta)$ :: single custody source for every use of $T$ in this ledger *(v1.6.1 RID fill, Dyadic notice N1 / OFN CUST-O09-01)*",
+          "status": "ACTUAL_IMPORT_AT_DYAD_6.4.23"
+        },
+        {
+          "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+          "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+          "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+          "range": [
+            798,
+            799
+          ],
+          "text": "Inherited scope on all dyadic imports:\n- `[scope: conditional on postulated continuous generator T]` until OPEN-P0 is resolved.",
+          "status": "SELECTED_GENERATOR_SCOPE"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-DEF-BRIDGE-EXPORT-CONTRACT",
+    "DYAD-ALG-NF6",
+    "DYAD-ALG-NF6-OBS",
+    "DYAD-ALG-P5-RADIAL",
+    "DYAD-THM-PRIM-CTR",
+    "DYAD-THM-NF-INV",
+    "DYAD-THM-NF-REM",
+    "DYAD-THM-NF-REM-C7-SHARP",
+    "DYAD-ALG-NF6-DEG10",
+    "DYAD-ALG-OPEN3-LEADING",
+    "DYAD-THM-OPEN3-SPIRAL-REM",
+    "DYAD-ALG-OPEN3-PHASE-OFFSET",
+    "DYAD-THM-OPEN3-PHASE-OFFSET-BOUNDS",
+    "DYAD-THM-OPEN3-ASYMPTOTIC-PHASE",
+    "DYAD-THM-OPEN21-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-THM-OPEN21-SHARP-ROWS",
+    "DYAD-THM-LPHASE-ROWA-REMAINDER",
+    "DYAD-THM-LPHASE-ROWA-BRIDGE",
+    "DYAD-THM-LOCAL-INVOLUTION-GERM",
+    "DYAD-THM-ANALYTIC-CLOCK-BRIDGE",
+    "DYAD-ALG-CENT-KERNEL",
+    "DYAD-THM-FORMAL-CENTRALIZER",
+    "DYAD-THM-FORMAL-INVOLUTION-UNIQUE",
+    "DYAD-THM-FORMAL-Z6-GENERATOR",
+    "DYAD-CAND-FLAT-CENTRALIZER",
+    "DYAD-CAND-SMOOTH-CENTRALIZER-COROLLARIES",
+    "DYAD-THM-SMOOTH-EMBEDDING",
+    "DYAD-THM-SMOOTH-EQUIVARIANT-CHART",
+    "DYAD-OPEN-TRANSPORT-HIGH-Q",
+    "DYAD-OPEN-BREAKOUT-PHASE",
+    "DYAD-OPEN-SPIRAL-RESIDUAL",
+    "DYAD-OPEN-MORPHOLOGY",
+    "DYAD-OPEN-LOW-Q-TRANSITION",
+    "DYAD-OPEN-PHASE-MATCH",
+    "DYAD-OPEN-INTERMEDIATE",
+    "DYAD-OPEN-P-RESONANCE",
+    "DYAD-OPEN-P2-SADDLE",
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "inspected_evidence": [
+    {
+      "path": "upload/dyad-bridge-note/dyad_triad_antisymmetric_bridge_v1_1.md",
+      "git_blob": "11db25578aac51e8122959684f6541df08181e13",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "owner_artifact": "DYAD-ART-BRIDGE-NOTE",
+      "status": "EV-SRC-READ_OWNER_RECORDED_HASH",
+      "notes": "PI-supplied 2026-11-03, name/content identification, owner-recorded SHA256 5ddebfe46b5572761a5154a05712fbcfe4e675f912430ee7d6bfcf0d93f4e875; not freshly recomputed. §5 slow-form remainder; §6 frozen-amplitude vs Jacobian explicit."
+    },
+    {
+      "path": "evidence/dyad/scripts/dyad_bridge_note_v1_1_check.py",
+      "git_blob": "2034f67ab3202846bde8b4d4a644d1a0e3342ed5",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "owner_artifact": "DYAD-ART-BRIDGE-NOTE-CHECK",
+      "status": "EV-CODE_READ_NOT_RERUN",
+      "notes": "B8 exact cubic form, B9 determinant and DETMIX negative control; B5–6 one-step NF cross-check. Not a raw full-return remainder proof."
+    },
+    {
+      "path": "records/dyad/DYAD_UPLOAD_HASH_CHECK_20261103_BRIDGE_NOTE.md",
+      "git_blob": "715cd546a7ef838206fae5f993ee62a0356888d5",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "status": "EV-SRC-READ_OWNER_RUN_RECEIPT",
+      "notes": "Owner-reported exit 0 and 51 gates; five controls exit 1, DETMIX B9. No fresh historical replay."
+    },
+    {
+      "path": "evidence/dyad/bridge-note-v1-1/bridge_check.json",
+      "git_blob": "c92f65175d3977fed8f5fbdb89b43d75ec52ab8b",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "status": "STORED_OUTPUT_READ",
+      "notes": "all_pass=true, B9_detP/modulus/detF_exact/differ true, B8_channel/real_form true; exact detF polynomial recorded."
+    },
+    {
+      "path": "evidence/dyad/bridge-note-v1-1/control_DETMIX.json",
+      "git_blob": "1f68df0bcd0e218710d3485bb65e97685e5265b4",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "status": "STORED_NEGATIVE_CONTROL_READ",
+      "notes": "all_pass=false, B9_detF_exact false; expected negative control, not a new failure. No replay."
+    }
+  ],
+  "historical_pin_checks": [
+    {
+      "tag": "dyad-v6.4.23",
+      "git_blob": "e7d4b78737b84b3e609a139081e58dc2b43a29c6",
+      "range": [
+        701,
+        702
+      ],
+      "status": "DECLARATION_AND_FORMULA_MATCH_CURRENT"
+    },
+    {
+      "tag": "dyad-v6.4.13",
+      "status": "UNVERIFIED_REF_READ_404",
+      "scope": "GEN ledger explicitly pins .13; preserve pin; historical source not reverified"
+    }
+  ],
+  "derivation": {
+    "frame": "Put x=Re W=rho-eta/2, y=Im W=sqrt(3)*eta/2, v=y/sqrt(3)=eta/2. Substitute rho=x+v, eta=2v into owner §6.7 cubic jet. Exact cubic increments are (x^2+3v^2)(-x/2+2v) and (x^2+3v^2)(-2x/3-v/2), respectively in x,v. Equivalently F3(X)=X+q M X, M=[[-1/2,tau],[-tau,-1/2]], q=||X||^2, tau=2sqrt(3)/3. M+M^T=-I.",
+    "multiplier": "P(q)=I+qM; P^T P=(1-q+19q^2/12)I, so ||F3(X)||^2=q-q^2+19q^3/12. Strict amplitude contraction of this polynomial for 0<q<12/19, equality at q=12/19 and origin. This is only an algebraic cubic-truncation bound, no exact-return radius.",
+    "jacobian": "DF3(X)=P(q)+2(MX)X^T, so det DF3=1-2q+19q^2/4. Difference det P-det DF3=q-19q^2/6; at q=1/10 equals 41/600, exact negative control to equality. The derivative of the primitive T and derivative of actual T^6 are different objects. No global area-preservation or stability conclusion.",
+    "remainder": "The raw F_W=F3+O(||X||^4) has nonzero quartic (owner §6.7). Therefore ||F_W(X)||^2=q-q^2+O(q^(5/2)); 19/12 is not the raw q^3 coefficient. Odd projection at origin and named normalizer are distinct and only their qualified O(R^5) remainder statements may be used. Bridge note §5–6 refers to slow form; owner §6.12 and GEN/TRIAD narrow untyped or unconditional fifth-order use. No identification of physical residual or downstream child functional."
+  },
+  "arithmetic_crosscheck": {
+    "engine": "executed local Python/SymPy 1.14.0 in analysis runtime",
+    "code": "import sympy as S\nx,y,v,q = S.symbols('x y v q', real=True)\nrho,eta=x+v,2*v\ndR=S.Rational(4,3)*eta**3-S.Rational(5,2)*rho*eta**2+S.Rational(5,2)*rho**2*eta-S.Rational(7,6)*rho**3\ndE=S.Rational(1,6)*eta**3-S.Rational(3,2)*rho*eta**2+S.Rational(3,2)*rho**2*eta-S.Rational(4,3)*rho**3\nQ=x*x+y*y\ntau=2*S.sqrt(3)/3\nM=S.Matrix([[-S.Rational(1,2),tau],[-tau,-S.Rational(1,2)]])\nP=S.eye(2)+q*M\nX=S.Matrix([x,y])\nF=X+Q*M*X\nJ=F.jacobian(X)\nchecks={\n 'x_cubic': S.expand((dR-dE/2)-(x*x+3*v*v)*(-x/2+2*v))==0,\n 'v_cubic': S.expand(dE/2-(x*x+3*v*v)*(-S.Rational(2,3)*x-v/2))==0,\n 'symmetric': M+M.T==-S.eye(2),\n 'multiplier_norm': S.simplify(P.T*P-(1-q+S.Rational(19,12)*q*q)*S.eye(2))==S.zeros(2),\n 'multiplier_det': S.expand(P.det()-(1-q+S.Rational(19,12)*q*q))==0,\n 'derivative_chain': S.simplify(J-(P.subs(q,Q)+2*M*X*X.T))==S.zeros(2),\n 'derivative_det': S.expand(J.det()-(1-2*Q+S.Rational(19,4)*Q*Q))==0,\n 'det_mismatch_at_q_1_10': S.simplify((1-q+S.Rational(19,12)*q*q-(1-2*q+S.Rational(19,4)*q*q)).subs(q,S.Rational(1,10)))==S.Rational(41,600),\n 'cubic_norm': S.expand(F.dot(F)-(Q-Q*Q+S.Rational(19,12)*Q**3))==0,\n 'strict_multiplier_boundary': S.expand(P.det().subs(q,S.Rational(12,19)))==1,\n 'raw_ray_quartic_nonzero': (-5-25*S.I*S.sqrt(3))/48 != 0,\n}\nprint(S.__version__)\nprint(checks)\nprint('detP =',S.expand(P.det()),' detJ =',S.factor(J.det()))\nprint('detP-detJ at q=1/10:',S.Rational(41,600))\nassert all(checks.values())",
+    "stdout": "1.14.0\n{'x_cubic': True, 'v_cubic': True, 'symmetric': True, 'multiplier_norm': True, 'multiplier_det': True, 'derivative_chain': True, 'derivative_det': True, 'det_mismatch_at_q_1_10': True, 'cubic_norm': True, 'strict_multiplier_boundary': True, 'raw_ray_quartic_nonzero': True}\ndetP = 19*q**2/12 - q + 1  detJ = (19*x**4 + 38*x**2*y**2 - 8*x**2 + 19*y**4 - 8*y**2 + 4)/4\ndetP-detJ at q=1/10: 41/600",
+    "pass": true,
+    "check_count": 11,
+    "scope": "Exact algebra on owner cubic jet, state multiplier and its polynomial derivative; raw nonzero quartic witness checked, not full raw composition, historical replay or independent receiving acceptance."
+  },
+  "assertions": {
+    "pinnedScience": true,
+    "claim": true,
+    "sourceBlobs": true,
+    "sourceLocator": true,
+    "home": true,
+    "priorPartition": true,
+    "receivers": true,
+    "rawQuartic": true,
+    "exportScope": true,
+    "newPaths": true,
+    "entry": true,
+    "remainingScope": true
+  },
+  "limitations": [
+    "No historical certificate execution, freshly recomputed owner SHA256, native G0 run, original proof authentication, source repin or independent reviewer acceptance.",
+    "GEN .13 tag read 404; current receiver ledger verified, historical source UNVERIFIED. Actual .23 source declaration and formula matched; no broader edition equivalence claimed.",
+    "Bridge note historic slow-form wording not raw remainder; determinant and contraction interval only cubic polynomial. No area/stability or physical residual inference. Export contract and artifact IDs remain pending.",
+    "Global count inherited 441+1, not fresh global recount; zero independently reviewed/applied."
+  ]
+}

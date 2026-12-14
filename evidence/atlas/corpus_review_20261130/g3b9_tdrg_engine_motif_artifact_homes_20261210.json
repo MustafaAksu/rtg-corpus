@@ -1,0 +1,1989 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.10f.1",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN06",
+  "claim": "00185",
+  "parent": "7b3f51b07367734cabeddeb1313b5dab84434685",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "TDRG": {
+      "tag": "tdrg-v2.13",
+      "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+      "commit": "4e6bac05c2559716af8dde8d6cefafb6447447dd",
+      "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+      "bytes": 157863,
+      "lines_LF": 1199,
+      "manifest_sha256": "98b4cba5ecb30f23f9dd97be27a7896191aa514ddefc402fd129ea673f0357f6",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_discrete_historical.json",
+    "git_blob": "1562d515132d5d99a7d9a307f79dd338ed84bb86"
+  },
+  "D5": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+    "git_blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec"
+  },
+  "B7b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+    "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_export_contract_homes_20261210.json",
+    "git_blob": "609b1dd4773913bb3f7114e28ab6d99771f7e794"
+  },
+  "scope": {
+    "selected_prior_identities": 6,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 391,
+    "cumulative_B9_dispositions": 397,
+    "remaining_prior_identity_rows": 328,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 0,
+    "proposed_evidence_references": 4,
+    "proposed_provenance_references": 2,
+    "proposed_exclusions": 0,
+    "TDRG_prior_rows_with_B9_dispositions": 73,
+    "TDRG_remaining_definition_rows": 0,
+    "TDRG_remaining_claim_rows": 0,
+    "TDRG_remaining_lifecycle_rows": 0,
+    "TDRG_remaining_export_rows": 0,
+    "TDRG_remaining_artifact_rows": 8
+  },
+  "records": [
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ART-GENESIS-MC",
+      "home": 1391,
+      "layer": "D5.L5",
+      "type": "PROPOSED_EVIDENCE_REFERENCE",
+      "grade": "ENG",
+      "route": "ENGINEERING_SUPPORT",
+      "action": "ATTACH_HASH_IDENTIFIED_V17_ENGINE_WITH_TWO_HISTORICAL_REPLAY_LIMITS",
+      "scope": "- [RID: TDRG-ART-GENESIS-MC] :: `genesis_mode_b_mc.py` — the engine that produced the v17 motif corpus (header label \"v15.3\"; \"v17\" is the data-campaign label of the 258-field motif schema) :: three-policy Monte Carlo engine; `argparse` CLI (`--policy`, `--N`, `--k`, `--grid-N`, `--ratios`, `--T`, `--batch`, `--max-nodes`, `--seed`, `--audit-trials`, `--motif-log`, `--motif-stride`) :: `[ENG]` **placed** `upload/tdrg-records/genesis_mode_b_mc.py`, SHA-256 `4c94d8741dc43780394cc563d04be9b2ee5c9767a43a048878fc67640dafa608`; **replayed** for two v17 files (`motif_TEST_N120_k8_T1200_b3_v17.csv`, `de0f3e42…`; canonical-scan `motif_N120_k08_T5000_b20_v17.csv`, `7ef343b0…`; `evidence/tdrg/disposition/engine_replay_log.txt`); schema-consistent, not replayed, for the other placed v17 files; the held v17 files cannot be replayed here.",
+      "repair": "Engine header v15.3 versus v17 data-campaign/258-field schema label; not an interchangeable version name. Fresh SHA256 of exact fetched UTF-8 bytes with original line endings matches manifest and source full hash, frozen Git blob and byte size. Owner replay log reports byte-identical reproduction only for N120,k8 T1200,b3 and T5000,b20 at seed42 cap1000 stride1. The outputs of replay are not deposited; target files located, not freshly hashed or replayed. Other placed CSVs historically schema-consistent, not replayed; held originals unavailable. Preserve old orientation semantics, current orientation reference is a separate artifact. G5 exact run binding and custody review remain, no new scientific node or general producer proof.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-15",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen registry and named receipts; fresh SHA256 only four named scripts and v18 NUMGEN copy as recorded, tree locators and historical reports for large data. No fresh native execution or historical result authentication.",
+      "evidence_binding_state": "PENDING_G5; FILE_IDENTITY_DOES_NOT_AUTHENTICATE_HISTORICAL_RESULT",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 946,
+        "decl_text": "- [RID: TDRG-ART-GENESIS-MC] :: `genesis_mode_b_mc.py` — the engine that produced the v17 motif corpus (header label \"v15.3\"; \"v17\" is the data-campaign label of the 258-field motif schema) :: three-policy Monte Carlo engine; `argparse` CLI (`--policy`, `--N`, `--k`, `--grid-N`, `--ratios`, `--T`, `--batch`, `--max-nodes`, `--seed`, `--audit-trials`, `--motif-log`, `--motif-stride`) :: `[ENG]` **placed** `upload/tdrg-records/genesis_mode_b_mc.py`, SHA-256 `4c94d8741dc43780394cc563d04be9b2ee5c9767a43a048878fc67640dafa608`; **replayed** for two v17 files (`motif_TEST_N120_k8_T1200_b3_v17.csv`, `de0f3e42…`; canonical-scan `motif_N120_k08_T5000_b20_v17.csv`, `7ef343b0…`; `evidence/tdrg/disposition/engine_replay_log.txt`); schema-consistent, not replayed, for the other placed v17 files; the held v17 files cannot be replayed here.",
+        "statement_ranges": [
+          [
+            944,
+            944
+          ],
+          [
+            946,
+            946
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              944,
+              944
+            ],
+            "text": "Custody states (Methodology v1.4 §12): **placed** — in the repository, path and SHA-256; **replayed** — an output reproduced byte-for-byte from a placed input; **held** — outside the repository with SHA-256 recorded; **missing** — no original located. Held files are never reconstructed; a re-derivation is an independent contribution, not a recovery. *(hash check `records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md`.)*"
+          },
+          {
+            "range": [
+              946,
+              946
+            ],
+            "text": "- [RID: TDRG-ART-GENESIS-MC] :: `genesis_mode_b_mc.py` — the engine that produced the v17 motif corpus (header label \"v15.3\"; \"v17\" is the data-campaign label of the 258-field motif schema) :: three-policy Monte Carlo engine; `argparse` CLI (`--policy`, `--N`, `--k`, `--grid-N`, `--ratios`, `--T`, `--batch`, `--max-nodes`, `--seed`, `--audit-trials`, `--motif-log`, `--motif-stride`) :: `[ENG]` **placed** `upload/tdrg-records/genesis_mode_b_mc.py`, SHA-256 `4c94d8741dc43780394cc563d04be9b2ee5c9767a43a048878fc67640dafa608`; **replayed** for two v17 files (`motif_TEST_N120_k8_T1200_b3_v17.csv`, `de0f3e42…`; canonical-scan `motif_N120_k08_T5000_b20_v17.csv`, `7ef343b0…`; `evidence/tdrg/disposition/engine_replay_log.txt`); schema-consistent, not replayed, for the other placed v17 files; the held v17 files cannot be replayed here."
+          }
+        ],
+        "file_locators": [
+          {
+            "name": "genesis_mode_b_mc.py",
+            "path": "upload/tdrg-records/genesis_mode_b_mc.py",
+            "git_blob": "bbf3aa977a6d7cc70d0c91597bf0c17f938bc352",
+            "bytes": 46102,
+            "manifest_sha256": "4c94d8741dc43780394cc563d04be9b2ee5c9767a43a048878fc67640dafa608",
+            "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NO_REPLAY",
+            "recomputed_sha256": "4c94d8741dc43780394cc563d04be9b2ee5c9767a43a048878fc67640dafa608"
+          },
+          {
+            "name": "motif_TEST_N120_k8_T1200_b3_v17.csv",
+            "path": "upload/tdrg-records/motif_TEST_N120_k8_T1200_b3_v17.csv",
+            "git_blob": "e391df1e8e841703ce6d7f870220e305a797cc1c",
+            "bytes": 2357838,
+            "manifest_sha256": "de0f3e42eaeacd7655d4b29e8065ad800911f246639c454bf70c676b7ced36d9",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N120_k08_T5000_b20_v17.csv",
+            "path": "upload/tdrg-records/motif_N120_k08_T5000_b20_v17.csv",
+            "git_blob": "68005561cf54c72135611602fb48c1e08d9a02c3",
+            "bytes": 66021686,
+            "manifest_sha256": "7ef343b0c2f933151e76a8fcc88815414de3b1beb4527eeb4cdbf72725429b51",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L5",
+        "line": 1391,
+        "id": "TDRG-ART-GENESIS-MC",
+        "old_text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+        "type": "PROPOSED_EVIDENCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; FILE_IDENTITY_DOES_NOT_AUTHENTICATE_HISTORICAL_RESULT",
+        "attachment_note": "Separate exact RID-keyed custody/evidence attachment under TDRG.G11, not a new scientific node."
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+        "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee",
+        "row_index": 121,
+        "record": {
+          "owner": "TDRG",
+          "artifact_id": "TDRG-ART-GENESIS-MC",
+          "prior_source_line": 946,
+          "prior_plan": "— | Typed evidence link/custody in D5.G11; link filename readouts L1391",
+          "source_registration": [
+            {
+              "line": 946,
+              "text": "- [RID: TDRG-ART-GENESIS-MC] :: `genesis_mode_b_mc.py` — the engine that produced the v17 motif corpus (header label \"v15.3\"; \"v17\" is the data-campaign label of the 258-field motif schema) :: three-policy Monte Carlo engine; `argparse` CLI (`--policy`, `--N`, `--k`, `--grid-N`, `--ratios`, `--T`, `--batch`, `--max-nodes`, `--seed`, `--audit-trials`, `--motif-log`, `--motif-stride`) :: `[ENG]` **placed** `upload/tdrg-records/genesis_mode_b_mc.py`, SHA-256 `4c94d8741dc43780394cc563d04be9b2ee5c9767a43a048878fc67640dafa608`; **replayed** for two v17 files (`motif_TEST_N120_k8_T1200_b3_v17.csv`, `de0f3e42…`; canonical-scan `motif_N120_k08_T5000_b20_v17.csv`, `7ef343b0…`; `evidence/tdrg/disposition/engine_replay_log.txt`); schema-consistent, not replayed, for the other placed v17 files; the held v17 files cannot be replayed here."
+            }
+          ],
+          "source_other_id_occurrences": [
+            {
+              "line": 947,
+              "text": "- [RID: TDRG-ART-GENESIS-MC-V18] :: `genesis_mode_b_mc_v18.py` :: convention ground truth for v2.12 (CONV-TICK audit, CONV-P3CYC); differs from TDRG-ART-GENESIS-MC only by dense-birth-window logging (same `step_universe`, `orient_path` and event rules) :: `[ENG]` **placed** `upload/tdrg-records/genesis_mode_b_mc_v18.py`, SHA-256 `9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e` (byte-equal to the copy on `upload/numgen-records`). Its `orient_path` is the superseded completion (§6.3); the engine is not patched in v2.12.14 — the amended rule's reference implementation is TDRG-ART-ORIENT-V2-12-14.",
+              "role": "LITERAL_REFERENCE_CONTEXT_NOT_VERIFIED_BINDING"
+            }
+          ],
+          "source_printed_filenames": [
+            {
+              "printed_filename": "genesis_mode_b_mc.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-records/genesis_mode_b_mc.py",
+                  "git_blob": "bbf3aa977a6d7cc70d0c91597bf0c17f938bc352",
+                  "size": 46102
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "upload/tdrg-records/genesis_mode_b_mc.py",
+              "match_mode": "EXACT_PATH",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-records/genesis_mode_b_mc.py",
+                  "git_blob": "bbf3aa977a6d7cc70d0c91597bf0c17f938bc352",
+                  "size": 46102
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "motif_TEST_N120_k8_T1200_b3_v17.csv",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-records/motif_TEST_N120_k8_T1200_b3_v17.csv",
+                  "git_blob": "e391df1e8e841703ce6d7f870220e305a797cc1c",
+                  "size": 2357838
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "motif_N120_k08_T5000_b20_v17.csv",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-records/motif_N120_k08_T5000_b20_v17.csv",
+                  "git_blob": "68005561cf54c72135611602fb48c1e08d9a02c3",
+                  "size": 66021686
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "evidence/tdrg/disposition/engine_replay_log.txt",
+              "match_mode": "EXACT_PATH",
+              "candidates": [
+                {
+                  "path": "evidence/tdrg/disposition/engine_replay_log.txt",
+                  "git_blob": "ef064390eceee7c062aa3976b120c0e09ed9b38f",
+                  "size": 1896
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            }
+          ],
+          "tree_locator_state": "ALL_EXTRACTED_NAMES_HAVE_CANDIDATES",
+          "atlas_filename_mentions": [
+            1391
+          ],
+          "proposed_atlas_loci": [
+            {
+              "line": 1391,
+              "excerpt": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKE"
+            }
+          ],
+          "evidence_route": "ENGINEERING_SUPPORT",
+          "scope_note": "v17 campaign/engine v15.3 label, two historical replayed data files; other placed schema checked and held unavailable distinct.",
+          "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+        }
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ART-GENESIS-MC-V18",
+      "home": 1391,
+      "layer": "D5.L5",
+      "type": "PROPOSED_EVIDENCE_REFERENCE",
+      "grade": "ENG",
+      "route": "ENGINEERING_SUPPORT",
+      "action": "ATTACH_HASH_IDENTIFIED_V18_WITH_CONVENTION_BOUNDARIES",
+      "scope": "- [RID: TDRG-ART-GENESIS-MC-V18] :: `genesis_mode_b_mc_v18.py` :: convention ground truth for v2.12 (CONV-TICK audit, CONV-P3CYC); differs from TDRG-ART-GENESIS-MC only by dense-birth-window logging (same `step_universe`, `orient_path` and event rules) :: `[ENG]` **placed** `upload/tdrg-records/genesis_mode_b_mc_v18.py`, SHA-256 `9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e` (byte-equal to the copy on `upload/numgen-records`). Its `orient_path` is the superseded completion (§6.3); the engine is not patched in v2.12.14 — the amended rule's reference implementation is TDRG-ART-ORIENT-V2-12-14.",
+      "repair": "Fresh SHA256 matches source/manifest for TDRG and NUMGEN copies; identical Git blob, size and fetched text. Static comparison of eight named functions after CRLF normalization agrees with historical dense-birth-window logging distinction, including step_universe and orient_path; this is selected-function text equality, not a proof of whole-program equivalence. v18 orientation remains superseded completion at antipodal stratum, not patched by v2.12.14; reference implementation and covariance checks reserved for later artifact batch. NUMGEN DISC-1/2 original panel provenance and reproduction remain separate from TDR-G's missing BIND3 IC construction. No new replay, rerun, release or changed consumer pin.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-07",
+        "A-TDRG-20",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen registry and named receipts; fresh SHA256 only four named scripts and v18 NUMGEN copy as recorded, tree locators and historical reports for large data. No fresh native execution or historical result authentication.",
+      "evidence_binding_state": "PENDING_G5; FILE_IDENTITY_DOES_NOT_AUTHENTICATE_HISTORICAL_RESULT",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 947,
+        "decl_text": "- [RID: TDRG-ART-GENESIS-MC-V18] :: `genesis_mode_b_mc_v18.py` :: convention ground truth for v2.12 (CONV-TICK audit, CONV-P3CYC); differs from TDRG-ART-GENESIS-MC only by dense-birth-window logging (same `step_universe`, `orient_path` and event rules) :: `[ENG]` **placed** `upload/tdrg-records/genesis_mode_b_mc_v18.py`, SHA-256 `9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e` (byte-equal to the copy on `upload/numgen-records`). Its `orient_path` is the superseded completion (§6.3); the engine is not patched in v2.12.14 — the amended rule's reference implementation is TDRG-ART-ORIENT-V2-12-14.",
+        "statement_ranges": [
+          [
+            944,
+            944
+          ],
+          [
+            947,
+            947
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              944,
+              944
+            ],
+            "text": "Custody states (Methodology v1.4 §12): **placed** — in the repository, path and SHA-256; **replayed** — an output reproduced byte-for-byte from a placed input; **held** — outside the repository with SHA-256 recorded; **missing** — no original located. Held files are never reconstructed; a re-derivation is an independent contribution, not a recovery. *(hash check `records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md`.)*"
+          },
+          {
+            "range": [
+              947,
+              947
+            ],
+            "text": "- [RID: TDRG-ART-GENESIS-MC-V18] :: `genesis_mode_b_mc_v18.py` :: convention ground truth for v2.12 (CONV-TICK audit, CONV-P3CYC); differs from TDRG-ART-GENESIS-MC only by dense-birth-window logging (same `step_universe`, `orient_path` and event rules) :: `[ENG]` **placed** `upload/tdrg-records/genesis_mode_b_mc_v18.py`, SHA-256 `9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e` (byte-equal to the copy on `upload/numgen-records`). Its `orient_path` is the superseded completion (§6.3); the engine is not patched in v2.12.14 — the amended rule's reference implementation is TDRG-ART-ORIENT-V2-12-14."
+          }
+        ],
+        "file_locators": [
+          {
+            "name": "genesis_mode_b_mc_v18.py",
+            "path": "upload/tdrg-records/genesis_mode_b_mc_v18.py",
+            "git_blob": "a7446779e83a0d7822ef01abd969acfa551a43e4",
+            "bytes": 46462,
+            "manifest_sha256": "9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e",
+            "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NO_REPLAY",
+            "recomputed_sha256": "9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e"
+          },
+          {
+            "path": "upload/numgen-records/genesis_mode_b_mc_v18.py",
+            "git_blob": "a7446779e83a0d7822ef01abd969acfa551a43e4",
+            "bytes": 46462,
+            "recomputed_sha256": "9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e",
+            "manifest_sha256": "9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e",
+            "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH_AND_EXACT_TEXT_EQUAL_TO_TDRG_COPY"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L5",
+        "line": 1391,
+        "id": "TDRG-ART-GENESIS-MC-V18",
+        "old_text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+        "type": "PROPOSED_EVIDENCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; FILE_IDENTITY_DOES_NOT_AUTHENTICATE_HISTORICAL_RESULT",
+        "attachment_note": "Separate exact RID-keyed custody/evidence attachment under TDRG.G11, not a new scientific node."
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+        "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee",
+        "row_index": 122,
+        "record": {
+          "owner": "TDRG",
+          "artifact_id": "TDRG-ART-GENESIS-MC-V18",
+          "prior_source_line": 947,
+          "prior_plan": "— | Typed evidence link/custody in D5.G11; link filename readouts L1347,L1391",
+          "source_registration": [
+            {
+              "line": 947,
+              "text": "- [RID: TDRG-ART-GENESIS-MC-V18] :: `genesis_mode_b_mc_v18.py` :: convention ground truth for v2.12 (CONV-TICK audit, CONV-P3CYC); differs from TDRG-ART-GENESIS-MC only by dense-birth-window logging (same `step_universe`, `orient_path` and event rules) :: `[ENG]` **placed** `upload/tdrg-records/genesis_mode_b_mc_v18.py`, SHA-256 `9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e` (byte-equal to the copy on `upload/numgen-records`). Its `orient_path` is the superseded completion (§6.3); the engine is not patched in v2.12.14 — the amended rule's reference implementation is TDRG-ART-ORIENT-V2-12-14."
+            }
+          ],
+          "source_other_id_occurrences": [],
+          "source_printed_filenames": [
+            {
+              "printed_filename": "genesis_mode_b_mc_v18.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/numgen-records/genesis_mode_b_mc_v18.py",
+                  "git_blob": "a7446779e83a0d7822ef01abd969acfa551a43e4",
+                  "size": 46462
+                },
+                {
+                  "path": "upload/tdrg-records/genesis_mode_b_mc_v18.py",
+                  "git_blob": "a7446779e83a0d7822ef01abd969acfa551a43e4",
+                  "size": 46462
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "upload/tdrg-records/genesis_mode_b_mc_v18.py",
+              "match_mode": "EXACT_PATH",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-records/genesis_mode_b_mc_v18.py",
+                  "git_blob": "a7446779e83a0d7822ef01abd969acfa551a43e4",
+                  "size": 46462
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            }
+          ],
+          "tree_locator_state": "ALL_EXTRACTED_NAMES_HAVE_CANDIDATES",
+          "atlas_filename_mentions": [
+            1347,
+            1391
+          ],
+          "proposed_atlas_loci": [
+            {
+              "line": 1347,
+              "excerpt": "*NUMGEN:DISC-1 ALG | sc: registered finite DISC-1 panel, frozen C7B protocol; conv: pinned TDR-G v18 signed_centered∈(−N/2,N/2], declared SWAP/P3 | N=24 retrigger-entry panel (≡ BIND3-CYCLE-N24K1 3456 seeds), k∈{0,1,2,3}; core one-step identical to genesis_mode_b_mc_v18.py on all 24⁴=331776 reduced states per k (0 mismatches); k=1: 3253/3456 dual-active, all non-1 classes; 64 survive k=1→2 fence, 22 pass by interior "
+            },
+            {
+              "line": 1391,
+              "excerpt": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKE"
+            }
+          ],
+          "evidence_route": "ENGINEERING_SUPPORT",
+          "scope_note": "Dense-window logging vs v17; superseded orientation completion, not amended-rule implementation.",
+          "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+        }
+      },
+      "reference_only_loci": [
+        {
+          "line": 1347,
+          "text": "*NUMGEN:DISC-1 ALG | sc: registered finite DISC-1 panel, frozen C7B protocol; conv: pinned TDR-G v18 signed_centered∈(−N/2,N/2], declared SWAP/P3 | N=24 retrigger-entry panel (≡ BIND3-CYCLE-N24K1 3456 seeds), k∈{0,1,2,3}; core one-step identical to genesis_mode_b_mc_v18.py on all 24⁴=331776 reduced states per k (0 mismatches); k=1: 3253/3456 dual-active, all non-1 classes; 64 survive k=1→2 fence, 22 pass by interior k=3 contingency, 0 by boundary-only k=0; all 22 DISC-1D-PASS-INT: 2:1×12, 3:1×10; archetypes 2:1 (18,9)→(16,8)→(84,120), 3:1 (18,6)→(12,4)→(120,72); T4 coefficients 84−2·120=−156, 120−3·72=−96 (raw −1404=9·(−156), −576=6·(−96)) ⇒ deformation-invariant SG-NG-26 factorization excluded ⇒ DISC-1B PASS (breadth beyond 1:1), DISC-1D PASS-INT: {2,3}⊆Q_RTG^dyn | NUM·dx: P2 exposure 0/22; projection {2:1,3:1} unchanged under reverse/inert policies; TDR-G ruled the stratum a tie (TDRG-DEF-ORIENT, v2.12.14), NUMGEN's DISC-1 re-annotation is its own @NUMGEN§6.6",
+          "role": "FILENAME_OR_EVIDENCE_NAVIGATION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ART-MOTIF-V6",
+      "home": 1391,
+      "layer": "D5.L5",
+      "type": "PROPOSED_EVIDENCE_REFERENCE",
+      "grade": "ENG",
+      "route": "CUSTODY_GAP",
+      "action": "ATTACH_PLACED_SCRIPT_KEEP_MISSING_OUTPUTS_OPEN",
+      "scope": "- [RID: TDRG-ART-MOTIF-V6] :: `tdr_motif_bootstrap_v6.py` :: current canonical motif analysis script (bulk/tail split, multi-threshold $p_{\\rm tail}$, slot-volume and structural metrics, per-run CSV, DSN patch output) :: `[ENG]` **placed** `upload/tdrg-records/tdr_motif_bootstrap_v6.py`, `3ebf064d…`; its per-run CSV and DSN-patch outputs are **missing** (not identified in any upload).",
+      "repair": "Fresh SHA256 of v6 source bytes equals manifest and source prefix. Script is present, current canonical analysis reference, provides per-run CSV and DSN patch print routes; inspected named CLI/output and final_M bulk-filter loci, not executed or refitted. Owner §8 explicitly marks original per-run CSV and DSN-patch outputs missing. Source availability and current output capability do not recover those originals or authenticate a historical figure. Preserve v17/v6 range-tagged fits, run-level final_M conditioning, denominator and distinct aggregation guards; no substitution, reconstruction, or output claim. G5 historical run/output binding OPEN.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-12",
+        "A-TDRG-14",
+        "A-TDRG-15",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen registry and named receipts; fresh SHA256 only four named scripts and v18 NUMGEN copy as recorded, tree locators and historical reports for large data. No fresh native execution or historical result authentication.",
+      "evidence_binding_state": "PENDING_G5; FILE_IDENTITY_DOES_NOT_AUTHENTICATE_HISTORICAL_RESULT",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 948,
+        "decl_text": "- [RID: TDRG-ART-MOTIF-V6] :: `tdr_motif_bootstrap_v6.py` :: current canonical motif analysis script (bulk/tail split, multi-threshold $p_{\\rm tail}$, slot-volume and structural metrics, per-run CSV, DSN patch output) :: `[ENG]` **placed** `upload/tdrg-records/tdr_motif_bootstrap_v6.py`, `3ebf064d…`; its per-run CSV and DSN-patch outputs are **missing** (not identified in any upload).",
+        "statement_ranges": [
+          [
+            944,
+            944
+          ],
+          [
+            948,
+            948
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              944,
+              944
+            ],
+            "text": "Custody states (Methodology v1.4 §12): **placed** — in the repository, path and SHA-256; **replayed** — an output reproduced byte-for-byte from a placed input; **held** — outside the repository with SHA-256 recorded; **missing** — no original located. Held files are never reconstructed; a re-derivation is an independent contribution, not a recovery. *(hash check `records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md`.)*"
+          },
+          {
+            "range": [
+              948,
+              948
+            ],
+            "text": "- [RID: TDRG-ART-MOTIF-V6] :: `tdr_motif_bootstrap_v6.py` :: current canonical motif analysis script (bulk/tail split, multi-threshold $p_{\\rm tail}$, slot-volume and structural metrics, per-run CSV, DSN patch output) :: `[ENG]` **placed** `upload/tdrg-records/tdr_motif_bootstrap_v6.py`, `3ebf064d…`; its per-run CSV and DSN-patch outputs are **missing** (not identified in any upload)."
+          }
+        ],
+        "file_locators": [
+          {
+            "name": "tdr_motif_bootstrap_v6.py",
+            "path": "upload/tdrg-records/tdr_motif_bootstrap_v6.py",
+            "git_blob": "9da24a474404fe43e0d85323606979df5f6f3332",
+            "bytes": 36195,
+            "manifest_sha256": "3ebf064d9d073b3cc5372603010199fce695539236d1dd3f5e99ec684bc34ac6",
+            "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NO_REPLAY",
+            "recomputed_sha256": "3ebf064d9d073b3cc5372603010199fce695539236d1dd3f5e99ec684bc34ac6"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L5",
+        "line": 1391,
+        "id": "TDRG-ART-MOTIF-V6",
+        "old_text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+        "type": "PROPOSED_EVIDENCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; FILE_IDENTITY_DOES_NOT_AUTHENTICATE_HISTORICAL_RESULT",
+        "attachment_note": "Separate exact RID-keyed custody/evidence attachment under TDRG.G11, not a new scientific node."
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+        "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee",
+        "row_index": 123,
+        "record": {
+          "owner": "TDRG",
+          "artifact_id": "TDRG-ART-MOTIF-V6",
+          "prior_source_line": 948,
+          "prior_plan": "— | Typed evidence link/custody in D5.G11; add exact identity at custody entry; preserve held/missing status",
+          "source_registration": [
+            {
+              "line": 948,
+              "text": "- [RID: TDRG-ART-MOTIF-V6] :: `tdr_motif_bootstrap_v6.py` :: current canonical motif analysis script (bulk/tail split, multi-threshold $p_{\\rm tail}$, slot-volume and structural metrics, per-run CSV, DSN patch output) :: `[ENG]` **placed** `upload/tdrg-records/tdr_motif_bootstrap_v6.py`, `3ebf064d…`; its per-run CSV and DSN-patch outputs are **missing** (not identified in any upload)."
+            }
+          ],
+          "source_other_id_occurrences": [],
+          "source_printed_filenames": [
+            {
+              "printed_filename": "tdr_motif_bootstrap_v6.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-records/tdr_motif_bootstrap_v6.py",
+                  "git_blob": "9da24a474404fe43e0d85323606979df5f6f3332",
+                  "size": 36195
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "upload/tdrg-records/tdr_motif_bootstrap_v6.py",
+              "match_mode": "EXACT_PATH",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-records/tdr_motif_bootstrap_v6.py",
+                  "git_blob": "9da24a474404fe43e0d85323606979df5f6f3332",
+                  "size": 36195
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            }
+          ],
+          "tree_locator_state": "ALL_EXTRACTED_NAMES_HAVE_CANDIDATES",
+          "atlas_filename_mentions": [],
+          "proposed_atlas_loci": [
+            {
+              "line": 1391,
+              "excerpt": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKE"
+            }
+          ],
+          "evidence_route": "CUSTODY_GAP",
+          "scope_note": "Placed script, per-run CSV/DSN patch missing per owner; no original output inferred.",
+          "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+        }
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ART-MOTIF-V4",
+      "home": 1391,
+      "layer": "D5.L5",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "HISTORICAL_ONLY",
+      "action": "ATTACH_SUPERSEDED_SCRIPT_AND_ARCHIVAL_COMPANIONS",
+      "scope": "- [RID: TDRG-ART-MOTIF-V4] :: `tdr_motif_bootstrap_v4.py` :: superseded by v6; produced the 6-point $N^{-0.876}$ fit :: `[ENG]` archived; **placed** `upload/tdrg-records/tdr_motif_bootstrap_v4.py`, `86e77511…` (v1–v3, v5 and `tdr_motif_analysis*.py` are placed beside it).",
+      "repair": "Fresh SHA256 verifies v4 script, not a fresh six-point fit. Historical N^-0.876 fit superseded for canonical v17/v6 scaling. v1–3,v5 and three analysis companion files located explicitly instead of treating glob as an absent filename; these companions are tree locators, not freshly hashed or run. Keep old fit and exact provenance, not active canonical extrapolation or scientific exclusion by deletion.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-15",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen registry and named receipts; fresh SHA256 only four named scripts and v18 NUMGEN copy as recorded, tree locators and historical reports for large data. No fresh native execution or historical result authentication.",
+      "evidence_binding_state": "PENDING_G5; FILE_IDENTITY_DOES_NOT_AUTHENTICATE_HISTORICAL_RESULT",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 949,
+        "decl_text": "- [RID: TDRG-ART-MOTIF-V4] :: `tdr_motif_bootstrap_v4.py` :: superseded by v6; produced the 6-point $N^{-0.876}$ fit :: `[ENG]` archived; **placed** `upload/tdrg-records/tdr_motif_bootstrap_v4.py`, `86e77511…` (v1–v3, v5 and `tdr_motif_analysis*.py` are placed beside it).",
+        "statement_ranges": [
+          [
+            944,
+            944
+          ],
+          [
+            949,
+            949
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              944,
+              944
+            ],
+            "text": "Custody states (Methodology v1.4 §12): **placed** — in the repository, path and SHA-256; **replayed** — an output reproduced byte-for-byte from a placed input; **held** — outside the repository with SHA-256 recorded; **missing** — no original located. Held files are never reconstructed; a re-derivation is an independent contribution, not a recovery. *(hash check `records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md`.)*"
+          },
+          {
+            "range": [
+              949,
+              949
+            ],
+            "text": "- [RID: TDRG-ART-MOTIF-V4] :: `tdr_motif_bootstrap_v4.py` :: superseded by v6; produced the 6-point $N^{-0.876}$ fit :: `[ENG]` archived; **placed** `upload/tdrg-records/tdr_motif_bootstrap_v4.py`, `86e77511…` (v1–v3, v5 and `tdr_motif_analysis*.py` are placed beside it)."
+          }
+        ],
+        "file_locators": [
+          {
+            "name": "tdr_motif_bootstrap_v4.py",
+            "path": "upload/tdrg-records/tdr_motif_bootstrap_v4.py",
+            "git_blob": "f27d1126c37e3ce8f6921c0e11e72294a4044683",
+            "bytes": 35603,
+            "manifest_sha256": "86e77511865603e67e82fe4ccec1c8ae3f54ac3fafafe8021810a311fa6dddc5",
+            "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NO_REPLAY",
+            "recomputed_sha256": "86e77511865603e67e82fe4ccec1c8ae3f54ac3fafafe8021810a311fa6dddc5"
+          },
+          {
+            "name": "tdr_motif_analysis.py",
+            "path": "upload/tdrg-records/tdr_motif_analysis.py",
+            "git_blob": "dc4654b4a4e06a99b67dc10298f72a6a2de10659",
+            "bytes": 14620,
+            "manifest_sha256": "60a5beee61727b213c502ca3911289815c8ec0e41b00e9deb10309574a823f18",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "tdr_motif_analysis_v2.py",
+            "path": "upload/tdrg-records/tdr_motif_analysis_v2.py",
+            "git_blob": "e2c8bffbd0b0283e3d965b7e213b5fb36e99b727",
+            "bytes": 20943,
+            "manifest_sha256": "18204ddbe26e66d97b5da6bb6c4d2def6ca05c8b38e39111b10350acd6fada99",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "tdr_motif_analysis_v3.py",
+            "path": "upload/tdrg-records/tdr_motif_analysis_v3.py",
+            "git_blob": "810bd67a07480a2e2ae32d3ec4afe46c7fa05f7b",
+            "bytes": 25666,
+            "manifest_sha256": "c55392ace72547aeda3036a4f8d996cc9a86048f93be79509034aaae7b2517d8",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "tdr_motif_bootstrap_v1.py",
+            "path": "upload/tdrg-records/tdr_motif_bootstrap_v1.py",
+            "git_blob": "28a4a3a0631ca6ce885e1029ba1bbc76c2a66a3d",
+            "bytes": 23161,
+            "manifest_sha256": "63eb29e0e9da3a9cf6a9fd44760eae35e41c3fe4349d2275c17b4be0e7aac1da",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "tdr_motif_bootstrap_v2.py",
+            "path": "upload/tdrg-records/tdr_motif_bootstrap_v2.py",
+            "git_blob": "e5298dc749081ae5427d98d21d053bafd33c1566",
+            "bytes": 33521,
+            "manifest_sha256": "f26b8e791df67c6d7a4358e56d0c6337c5c51da931ebead567bfade25858b62e",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "tdr_motif_bootstrap_v3.py",
+            "path": "upload/tdrg-records/tdr_motif_bootstrap_v3.py",
+            "git_blob": "5792bbc48802367873bdcb253bd5c5c9ef2d7161",
+            "bytes": 40525,
+            "manifest_sha256": "f9208fd16796c533dcfe80ecf9fd7b9916af460c472e96124e691ff8ab1504e6",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "tdr_motif_bootstrap_v5.py",
+            "path": "upload/tdrg-records/tdr_motif_bootstrap_v5.py",
+            "git_blob": "cb8d9819fcf3c78f20407628d9492a425e0fa3e3",
+            "bytes": 34774,
+            "manifest_sha256": "faa3cb2e803a172b01b68ebad522d5343a8f5bb5142160d6f22bd0f73f65d746",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L5",
+        "line": 1391,
+        "id": "TDRG-ART-MOTIF-V4",
+        "old_text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; FILE_IDENTITY_DOES_NOT_AUTHENTICATE_HISTORICAL_RESULT",
+        "attachment_note": "Separate exact RID-keyed custody/evidence attachment under TDRG.G11, not a new scientific node."
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+        "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee",
+        "row_index": 124,
+        "record": {
+          "owner": "TDRG",
+          "artifact_id": "TDRG-ART-MOTIF-V4",
+          "prior_source_line": 949,
+          "prior_plan": "— | Typed evidence link/custody in D5.G11; add exact identity at custody entry; preserve held/missing status",
+          "source_registration": [
+            {
+              "line": 949,
+              "text": "- [RID: TDRG-ART-MOTIF-V4] :: `tdr_motif_bootstrap_v4.py` :: superseded by v6; produced the 6-point $N^{-0.876}$ fit :: `[ENG]` archived; **placed** `upload/tdrg-records/tdr_motif_bootstrap_v4.py`, `86e77511…` (v1–v3, v5 and `tdr_motif_analysis*.py` are placed beside it)."
+            }
+          ],
+          "source_other_id_occurrences": [],
+          "source_printed_filenames": [
+            {
+              "printed_filename": "tdr_motif_bootstrap_v4.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-records/tdr_motif_bootstrap_v4.py",
+                  "git_blob": "f27d1126c37e3ce8f6921c0e11e72294a4044683",
+                  "size": 35603
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "upload/tdrg-records/tdr_motif_bootstrap_v4.py",
+              "match_mode": "EXACT_PATH",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-records/tdr_motif_bootstrap_v4.py",
+                  "git_blob": "f27d1126c37e3ce8f6921c0e11e72294a4044683",
+                  "size": 35603
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            },
+            {
+              "printed_filename": "tdr_motif_analysis*.py",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [],
+              "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+            }
+          ],
+          "tree_locator_state": "SOME_EXTRACTED_NAMES_HAVE_CANDIDATES",
+          "atlas_filename_mentions": [],
+          "proposed_atlas_loci": [
+            {
+              "line": 1391,
+              "excerpt": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKE"
+            }
+          ],
+          "evidence_route": "HISTORICAL_ONLY",
+          "scope_note": "Superseded by v6, historical six-point fit only.",
+          "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+        }
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ART-MOTIF-V17-DATA",
+      "home": 1391,
+      "layer": "D5.L5",
+      "type": "PROPOSED_EVIDENCE_REFERENCE",
+      "grade": "ENG",
+      "route": "CUSTODY_GAP",
+      "action": "ATTACH_PARTIAL_CORPUS_WITH_EXACT_MEMBER_AND_COHORT_LIMITS",
+      "scope": "- [RID: TDRG-ART-MOTIF-V17-DATA] :: v17 motif log corpus :: current canonical source data for TDR-24D/F, the extended N-scaling ($N=120$–$1440$) and the N=720/722 tail diagnosis :: `[ENG]` partly **placed** (`upload/tdrg-records/`: N=120, 240, 480, 1080 at b20; N=718 and N=840 `bound_symmetric` as zip archives; TESTGRID and TEST files), partly **held** with SHA-256 in `upload/tdrg-records/SHA256SUMS_tdrg_held.txt`: N=1200 and 1440 (b50); N=720, 722, 840 and 960 (b100, T5000).",
+      "repair": "Separate 14 placed canonical/test paths (13 distinct blobs), including 4 b20 full-scan CSVs, 2 ZIP archives, 6 TESTGRID and 2 TEST files. TESTGRID N720 b5 and TEST N720 b5 are the same blob and manifest digest, not independent samples. Two ZIP member names are historical member-hash matches per 27 Oct receipt; archive content not reopened/rehashed. Six canonical v17 held CSVs remain absent as loose files in frozen directory; N840 bound_symmetric ZIP is not identified with the separately held N840 T5000 b100 CSV. Two post-edition N840 v17 CSVs, held b500 v18 and telemetry separate from registered claim evidence. Historical manifest check 48/48 and two member checks reported, not newly executed; two owner replays only. No raw-data recomputation or schema sweep this turn. Preserve exact run IDs, window/filter/denominator and legacy/current batch distinctions; prior N720 .0028 origin remains UNVERIFIED. G5 full corpus/run binding OPEN.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-15",
+        "A-TDRG-18",
+        "A-TDRG-19",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen registry and named receipts; fresh SHA256 only four named scripts and v18 NUMGEN copy as recorded, tree locators and historical reports for large data. No fresh native execution or historical result authentication.",
+      "evidence_binding_state": "PENDING_G5; FILE_IDENTITY_DOES_NOT_AUTHENTICATE_HISTORICAL_RESULT",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 950,
+        "decl_text": "- [RID: TDRG-ART-MOTIF-V17-DATA] :: v17 motif log corpus :: current canonical source data for TDR-24D/F, the extended N-scaling ($N=120$–$1440$) and the N=720/722 tail diagnosis :: `[ENG]` partly **placed** (`upload/tdrg-records/`: N=120, 240, 480, 1080 at b20; N=718 and N=840 `bound_symmetric` as zip archives; TESTGRID and TEST files), partly **held** with SHA-256 in `upload/tdrg-records/SHA256SUMS_tdrg_held.txt`: N=1200 and 1440 (b50); N=720, 722, 840 and 960 (b100, T5000).",
+        "statement_ranges": [
+          [
+            944,
+            944
+          ],
+          [
+            950,
+            950
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              944,
+              944
+            ],
+            "text": "Custody states (Methodology v1.4 §12): **placed** — in the repository, path and SHA-256; **replayed** — an output reproduced byte-for-byte from a placed input; **held** — outside the repository with SHA-256 recorded; **missing** — no original located. Held files are never reconstructed; a re-derivation is an independent contribution, not a recovery. *(hash check `records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md`.)*"
+          },
+          {
+            "range": [
+              950,
+              950
+            ],
+            "text": "- [RID: TDRG-ART-MOTIF-V17-DATA] :: v17 motif log corpus :: current canonical source data for TDR-24D/F, the extended N-scaling ($N=120$–$1440$) and the N=720/722 tail diagnosis :: `[ENG]` partly **placed** (`upload/tdrg-records/`: N=120, 240, 480, 1080 at b20; N=718 and N=840 `bound_symmetric` as zip archives; TESTGRID and TEST files), partly **held** with SHA-256 in `upload/tdrg-records/SHA256SUMS_tdrg_held.txt`: N=1200 and 1440 (b50); N=720, 722, 840 and 960 (b100, T5000)."
+          }
+        ],
+        "file_locators": [
+          {
+            "name": "motif_N1080_k72_T5000_b20_v17.csv",
+            "path": "upload/tdrg-records/motif_N1080_k72_T5000_b20_v17.csv",
+            "git_blob": "d9baf3a04dedaad6f6d334a1581b04ee3124781b",
+            "bytes": 66992513,
+            "manifest_sha256": "78410a22c82a00afe0e64074a2d4754b3916e4c35f9b7bd31faafefb45c6fa80",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N120_k08_T5000_b20_v17.csv",
+            "path": "upload/tdrg-records/motif_N120_k08_T5000_b20_v17.csv",
+            "git_blob": "68005561cf54c72135611602fb48c1e08d9a02c3",
+            "bytes": 66021686,
+            "manifest_sha256": "7ef343b0c2f933151e76a8fcc88815414de3b1beb4527eeb4cdbf72725429b51",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N240_k16_T5000_b20_v17.csv",
+            "path": "upload/tdrg-records/motif_N240_k16_T5000_b20_v17.csv",
+            "git_blob": "8f6ff1a0d181bcaa613b716ccd1a983e0e0b41ee",
+            "bytes": 64034250,
+            "manifest_sha256": "c06557416275988d00e138d13b3785adeca847460e4439a69496d6ef702c8d18",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N480_k32_T5000_b20_v17.csv",
+            "path": "upload/tdrg-records/motif_N480_k32_T5000_b20_v17.csv",
+            "git_blob": "391aab76f2a9a979673face3b07eb58884d5268b",
+            "bytes": 66132452,
+            "manifest_sha256": "fff5f54fd158d769133aa97c7617a62a6bb2f1caaece7f5d6b09854506bb8e34",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N718_k48_T5000_b100_v17.zip",
+            "path": "upload/tdrg-records/motif_N718_k48_T5000_b100_v17.zip",
+            "git_blob": "0f55ace630b864499a74e55aa81db2941748bfa3",
+            "bytes": 16050114,
+            "manifest_sha256": "0a3fd046b918e0d9ea9139b373d36dd2e7e7d15a8414af50aaac26806828c4e1",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N840_k56_bound_symmetric_b100_v17.zip",
+            "path": "upload/tdrg-records/motif_N840_k56_bound_symmetric_b100_v17.zip",
+            "git_blob": "76893598d85b4e430cae39dd227f1b7293d1e576",
+            "bytes": 16338338,
+            "manifest_sha256": "b5bfbe3a475b8028ac4bcb75c59d37842dd06bb85f34d9b1382e2371bd4f6483",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_TESTGRID_N1080_k72_T5000_b5_v17.csv",
+            "path": "upload/tdrg-records/motif_TESTGRID_N1080_k72_T5000_b5_v17.csv",
+            "git_blob": "148485cbd67fe0458624e7409a5e006785ad2828",
+            "bytes": 16701794,
+            "manifest_sha256": "9d3f26e637ebbabc5ab17ab59251c4435ed369899cd2d7f6cc26742ccb898ae5",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_TESTGRID_N120_k08_T5000_b5_v17.csv",
+            "path": "upload/tdrg-records/motif_TESTGRID_N120_k08_T5000_b5_v17.csv",
+            "git_blob": "8cf04789cf57cfddd5f4f492f59789c027ebd0df",
+            "bytes": 16418594,
+            "manifest_sha256": "587e33e405a2df136f103a2f492ade0675b344ff1d6fd09742cbefb4ea218ee1",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_TESTGRID_N240_k16_T5000_b5_v17.csv",
+            "path": "upload/tdrg-records/motif_TESTGRID_N240_k16_T5000_b5_v17.csv",
+            "git_blob": "49c25f675cfe284bc9ea66b8235fd56e76d7003f",
+            "bytes": 15949687,
+            "manifest_sha256": "925f48334e79f00e91f1602a7dade02ae572e05f6a233e5a0216245ff5b69a45",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_TESTGRID_N480_k32_T5000_b5_v17.csv",
+            "path": "upload/tdrg-records/motif_TESTGRID_N480_k32_T5000_b5_v17.csv",
+            "git_blob": "11e68e067491ad6da139fa306505e9ee6a31d287",
+            "bytes": 16494405,
+            "manifest_sha256": "38e79858816b1e8673bda5db4691951bf9f4990251612a4349ae3801257ca71a",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_TESTGRID_N720_k48_T5000_b5_v17.csv",
+            "path": "upload/tdrg-records/motif_TESTGRID_N720_k48_T5000_b5_v17.csv",
+            "git_blob": "a65fc8219919405953615d758913a9d3b43051cd",
+            "bytes": 16567274,
+            "manifest_sha256": "e68994cf2d25dc89dbe01af728c9986b0cbbebdc2eed6ef6ebe84a46bf0adc4b",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_TESTGRID_N960_k64_T5000_b5_v17.csv",
+            "path": "upload/tdrg-records/motif_TESTGRID_N960_k64_T5000_b5_v17.csv",
+            "git_blob": "48771e11d2d65e12a56ec29254256829975c5862",
+            "bytes": 16117321,
+            "manifest_sha256": "d9b4a044acb4dd3ceaabf16e5275de78c37c45a9b57ae3cd768bee7577044e3c",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_TEST_N120_k8_T1200_b3_v17.csv",
+            "path": "upload/tdrg-records/motif_TEST_N120_k8_T1200_b3_v17.csv",
+            "git_blob": "e391df1e8e841703ce6d7f870220e305a797cc1c",
+            "bytes": 2357838,
+            "manifest_sha256": "de0f3e42eaeacd7655d4b29e8065ad800911f246639c454bf70c676b7ced36d9",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_TEST_N720_k48_T5000_b5_v17.csv",
+            "path": "upload/tdrg-records/motif_TEST_N720_k48_T5000_b5_v17.csv",
+            "git_blob": "a65fc8219919405953615d758913a9d3b43051cd",
+            "bytes": 16567274,
+            "manifest_sha256": "e68994cf2d25dc89dbe01af728c9986b0cbbebdc2eed6ef6ebe84a46bf0adc4b",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L5",
+        "line": 1391,
+        "id": "TDRG-ART-MOTIF-V17-DATA",
+        "old_text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+        "type": "PROPOSED_EVIDENCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; FILE_IDENTITY_DOES_NOT_AUTHENTICATE_HISTORICAL_RESULT",
+        "attachment_note": "Separate exact RID-keyed custody/evidence attachment under TDRG.G11, not a new scientific node."
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+        "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee",
+        "row_index": 125,
+        "record": {
+          "owner": "TDRG",
+          "artifact_id": "TDRG-ART-MOTIF-V17-DATA",
+          "prior_source_line": 950,
+          "prior_plan": "— | Typed evidence link/custody in D5.G11; link filename readouts L1391",
+          "source_registration": [
+            {
+              "line": 950,
+              "text": "- [RID: TDRG-ART-MOTIF-V17-DATA] :: v17 motif log corpus :: current canonical source data for TDR-24D/F, the extended N-scaling ($N=120$–$1440$) and the N=720/722 tail diagnosis :: `[ENG]` partly **placed** (`upload/tdrg-records/`: N=120, 240, 480, 1080 at b20; N=718 and N=840 `bound_symmetric` as zip archives; TESTGRID and TEST files), partly **held** with SHA-256 in `upload/tdrg-records/SHA256SUMS_tdrg_held.txt`: N=1200 and 1440 (b50); N=720, 722, 840 and 960 (b100, T5000)."
+            }
+          ],
+          "source_other_id_occurrences": [],
+          "source_printed_filenames": [
+            {
+              "printed_filename": "upload/tdrg-records/SHA256SUMS_tdrg_held.txt",
+              "match_mode": "EXACT_PATH",
+              "candidates": [
+                {
+                  "path": "upload/tdrg-records/SHA256SUMS_tdrg_held.txt",
+                  "git_blob": "c0131cd3d6c13082a3207bd4ec3a8d6f05a152d9",
+                  "size": 5960
+                }
+              ],
+              "state": "TREE_LOCATOR_ONLY"
+            }
+          ],
+          "tree_locator_state": "ALL_EXTRACTED_NAMES_HAVE_CANDIDATES",
+          "atlas_filename_mentions": [
+            1391
+          ],
+          "proposed_atlas_loci": [
+            {
+              "line": 1391,
+              "excerpt": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKE"
+            }
+          ],
+          "evidence_route": "CUSTODY_GAP",
+          "scope_note": "Partial placed/held corpus and manifest; no complete replay or global growth conclusion.",
+          "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+        }
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-ART-MOTIF-V16-DATA",
+      "home": 1391,
+      "layer": "D5.L5",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ENG",
+      "route": "HISTORICAL_ONLY",
+      "action": "ATTACH_ARCHIVAL_PARTIAL_CORPUS_WITH_HEADER_ONLY_GUARD",
+      "scope": "- [RID: TDRG-ART-MOTIF-V16-DATA] :: v16 motif log corpus :: archive-valid for the TDR-24 factorization and the earlier v4 scaling; superseded for v17/v6 scaling :: `[ENG]` archived; partly **placed** (`upload/tdrg-records/*_v16.csv`), partly **held** (N=720 b100, two seeds; N=960 b100; hashes in the same manifest).",
+      "repair": "Thirteen loose *_v16.csv path locators, three held b100 original names (N720 two seeds, N960). Archive-valid for historical factorization and v4 scaling, superseded for v17/v6 canonical fits. N719 T5000 v16 file (811 bytes, exact blob) inspected: one CSV header line only, no observations; do not treat as a completed run or pool member with data. Other listed data rows not inspected; no inference of complete cohorts. Historical 48-field schema associated with v16.0 graph-export engine per replay receipt; inspected its header and exact locator, not fresh producer authentication. Nearby v15/unversioned/stride1 files retained separately as contextual archival candidates, not pooled by name. No reconstruction or new fit; preserve missing and held custody limits.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-12",
+        "A-TDRG-15",
+        "A-TDRG-24"
+      ],
+      "evidence": "EV-SRC-READ for frozen registry and named receipts; fresh SHA256 only four named scripts and v18 NUMGEN copy as recorded, tree locators and historical reports for large data. No fresh native execution or historical result authentication.",
+      "evidence_binding_state": "PENDING_G5; FILE_IDENTITY_DOES_NOT_AUTHENTICATE_HISTORICAL_RESULT",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 951,
+        "decl_text": "- [RID: TDRG-ART-MOTIF-V16-DATA] :: v16 motif log corpus :: archive-valid for the TDR-24 factorization and the earlier v4 scaling; superseded for v17/v6 scaling :: `[ENG]` archived; partly **placed** (`upload/tdrg-records/*_v16.csv`), partly **held** (N=720 b100, two seeds; N=960 b100; hashes in the same manifest).",
+        "statement_ranges": [
+          [
+            944,
+            944
+          ],
+          [
+            951,
+            951
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              944,
+              944
+            ],
+            "text": "Custody states (Methodology v1.4 §12): **placed** — in the repository, path and SHA-256; **replayed** — an output reproduced byte-for-byte from a placed input; **held** — outside the repository with SHA-256 recorded; **missing** — no original located. Held files are never reconstructed; a re-derivation is an independent contribution, not a recovery. *(hash check `records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md`.)*"
+          },
+          {
+            "range": [
+              951,
+              951
+            ],
+            "text": "- [RID: TDRG-ART-MOTIF-V16-DATA] :: v16 motif log corpus :: archive-valid for the TDR-24 factorization and the earlier v4 scaling; superseded for v17/v6 scaling :: `[ENG]` archived; partly **placed** (`upload/tdrg-records/*_v16.csv`), partly **held** (N=720 b100, two seeds; N=960 b100; hashes in the same manifest)."
+          }
+        ],
+        "file_locators": [
+          {
+            "name": "motif_N1080_k72_T5000_v16.csv",
+            "path": "upload/tdrg-records/motif_N1080_k72_T5000_v16.csv",
+            "git_blob": "3de392cb88891e98c5f90c90c78a50912cb66c2d",
+            "bytes": 24474130,
+            "manifest_sha256": "61a83314f341d1068bbabe7e3894dfc93dc348e2bbb3e41da7dffbb050520589",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N120_k08_T5000_v16.csv",
+            "path": "upload/tdrg-records/motif_N120_k08_T5000_v16.csv",
+            "git_blob": "2ada421eedc37c6f6f45a7dec83d2c0c0e8d3440",
+            "bytes": 23401130,
+            "manifest_sha256": "9649c551b837884263a3a9e6793dadfe8c89549e134e50e2ada454b5d058c9cf",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N120_k8_v16.csv",
+            "path": "upload/tdrg-records/motif_N120_k8_v16.csv",
+            "git_blob": "03d947c8a1b1ee4888931295191aa12a1fc8550e",
+            "bytes": 4598049,
+            "manifest_sha256": "1eec964c41aeea205b95c827fa4d93489bdf9546a299c2d3537b3a7641372271",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N240_k16_T5000_v16.csv",
+            "path": "upload/tdrg-records/motif_N240_k16_T5000_v16.csv",
+            "git_blob": "0440de49f76bfb8c73893ac8c5e9ed32730f2509",
+            "bytes": 21498160,
+            "manifest_sha256": "f8922b780a00e4afc71dc2ccae3e753f13015653bbda8c487ae6aad2a59f3309",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N240_k16_v16.csv",
+            "path": "upload/tdrg-records/motif_N240_k16_v16.csv",
+            "git_blob": "1d97682c2a72348b46bb783de524c7f951973efb",
+            "bytes": 4228359,
+            "manifest_sha256": "1a83be2ed3812941dbb7807325b4ff19df27b0fa675e3fd1e32bbb35ebe0b954",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N480_k32_T5000_v16.csv",
+            "path": "upload/tdrg-records/motif_N480_k32_T5000_v16.csv",
+            "git_blob": "8066df9687e1721622542c5386b6e378cc976d3a",
+            "bytes": 23623562,
+            "manifest_sha256": "6c3624d19cbf519c864454fe1909c5015e38abc37e230aef495ad210652cd49d",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N480_k32_v16.csv",
+            "path": "upload/tdrg-records/motif_N480_k32_v16.csv",
+            "git_blob": "56432385ce995025f5e14cf8e7fac742ab687c9f",
+            "bytes": 4665814,
+            "manifest_sha256": "aa6888bee954df10c5f47375152f5e66774dc688de940162e49a76c823072b75",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N718_k48_T5000_v16.csv",
+            "path": "upload/tdrg-records/motif_N718_k48_T5000_v16.csv",
+            "git_blob": "a5edaf2dbca19d98e7088d5710bfd1f1df7de758",
+            "bytes": 24071721,
+            "manifest_sha256": "062584a3df23857ad9e0f30859db1ffeeeb5ac661f42d78c07067ff0e2b47c5c",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N719_k48_T5000_v16.csv",
+            "path": "upload/tdrg-records/motif_N719_k48_T5000_v16.csv",
+            "git_blob": "8291895125bebfab99a68e47c0771df4506ba790",
+            "bytes": 811,
+            "manifest_sha256": "63a7750cf366eb848f372d2e3cb869bbe6de6cf2d09c2ed77d780fae1a35a29f",
+            "locator_state": "EV-SRC-READ; ONE_NONEMPTY_LINE_HEADER_ONLY; NO_DATA_ROWS; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N720_k48_T5000_v16.csv",
+            "path": "upload/tdrg-records/motif_N720_k48_T5000_v16.csv",
+            "git_blob": "5d8decb1327914750d5642f5eb08ff763c77bd47",
+            "bytes": 23995706,
+            "manifest_sha256": "a60b6ff6d90b6d2e985cd4c49176909cdbde0757588f4a196b14b0d93fa2b9df",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N720_k48_v16.csv",
+            "path": "upload/tdrg-records/motif_N720_k48_v16.csv",
+            "git_blob": "3801470746486b6c7e4c77be4424fbad1e5ffb1d",
+            "bytes": 4755770,
+            "manifest_sha256": "2074410bc10a7a621f693a8cbfb2a4f597acfc20183bd9eae74df25faad2a1aa",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N722_k48_T5000_v16.csv",
+            "path": "upload/tdrg-records/motif_N722_k48_T5000_v16.csv",
+            "git_blob": "b4d44b908be071f23e195d6b9cb80066b4cff257",
+            "bytes": 23971981,
+            "manifest_sha256": "4719f82f54335fdc2e6c7913815595c351f7baa5b3d3b30a1459254a60ccfaa7",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          {
+            "name": "motif_N960_k64_T5000_v16.csv",
+            "path": "upload/tdrg-records/motif_N960_k64_T5000_v16.csv",
+            "git_blob": "1bd185b679e24c203480b79d1ace2e29541933a2",
+            "bytes": 22100732,
+            "manifest_sha256": "e2f21f1fe9ecef7881c7dbd895f5c5c83c69dc5ca7e011aa450dbfa6d85163fd",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L5",
+        "line": 1391,
+        "id": "TDRG-ART-MOTIF-V16-DATA",
+        "old_text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; FILE_IDENTITY_DOES_NOT_AUTHENTICATE_HISTORICAL_RESULT",
+        "attachment_note": "Separate exact RID-keyed custody/evidence attachment under TDRG.G11, not a new scientific node."
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+        "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee",
+        "row_index": 126,
+        "record": {
+          "owner": "TDRG",
+          "artifact_id": "TDRG-ART-MOTIF-V16-DATA",
+          "prior_source_line": 951,
+          "prior_plan": "— | Typed evidence link/custody in D5.G11; add exact identity at custody entry; preserve held/missing status",
+          "source_registration": [
+            {
+              "line": 951,
+              "text": "- [RID: TDRG-ART-MOTIF-V16-DATA] :: v16 motif log corpus :: archive-valid for the TDR-24 factorization and the earlier v4 scaling; superseded for v17/v6 scaling :: `[ENG]` archived; partly **placed** (`upload/tdrg-records/*_v16.csv`), partly **held** (N=720 b100, two seeds; N=960 b100; hashes in the same manifest)."
+            }
+          ],
+          "source_other_id_occurrences": [],
+          "source_printed_filenames": [
+            {
+              "printed_filename": "upload/tdrg-records/*_v16.csv",
+              "match_mode": "BASENAME_CANDIDATES_ONLY",
+              "candidates": [],
+              "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+            }
+          ],
+          "tree_locator_state": "NO_EXTRACTED_NAME_HAS_CANDIDATE",
+          "atlas_filename_mentions": [],
+          "proposed_atlas_loci": [
+            {
+              "line": 1391,
+              "excerpt": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKE"
+            }
+          ],
+          "evidence_route": "HISTORICAL_ONLY",
+          "scope_note": "Historical partial placed/held corpus, superseded for v17/v6 scaling.",
+          "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+        }
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_TDRG_ids": [
+    {
+      "id": "TDRG-ART-KINEMATIC-CERTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SPECCONS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-N24K1",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-SUITE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SESSION-SCRIPTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-V2-12-14",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-COVARIANCE-CHECKS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-TOKEN-LAW-CHECKS",
+      "kind": "ARTIFACT_ID"
+    }
+  ],
+  "manifest_inventory": {
+    "path": "upload/tdrg-records/SHA256SUMS_tdrg_held.txt",
+    "git_blob": "c0131cd3d6c13082a3207bd4ec3a8d6f05a152d9",
+    "total_manifest_entries": 60,
+    "placed_direct_paths": 48,
+    "archive_members_reported": [
+      {
+        "name": "motif_N718_k48_T5000_b100_v17.csv",
+        "sha256": "ea4444867f97690d758c59430a67947f5ee7aaa7f233fe2f2f2fdb617ed99941",
+        "archive_path": "upload/tdrg-records/motif_N718_k48_T5000_b100_v17.zip",
+        "archive_blob": "0f55ace630b864499a74e55aa81db2941748bfa3",
+        "locator_state": "MEMBER_HASH_PASS_REPORTED_20261027; ARCHIVE_MEMBERS_NOT_REOPENED_THIS_TURN"
+      },
+      {
+        "name": "motif_N840_k56_bound_symmetric_b100_v17.csv",
+        "sha256": "0b7fd828918c529bfe0adab2dfb82fb77c0fa30d4c352a1c6ee4a5b5a689e2b4",
+        "archive_path": "upload/tdrg-records/motif_N840_k56_bound_symmetric_b100_v17.zip",
+        "archive_blob": "76893598d85b4e430cae39dd227f1b7293d1e576",
+        "locator_state": "MEMBER_HASH_PASS_REPORTED_20261027; ARCHIVE_MEMBERS_NOT_REOPENED_THIS_TURN"
+      }
+    ],
+    "held_names": [
+      {
+        "name": "motif_N1200_k80_T5000_b50_v17.csv",
+        "sha256": "b3b3c309325c6ee766c824f490e0a67b29da1844f6a782088d26bc462895b157",
+        "path": "upload/tdrg-records/motif_N1200_k80_T5000_b50_v17.csv",
+        "locator_state": "NOT_LOOSE_IN_FROZEN_DIRECTORY; OWNER_REPORTED_HELD; HASH_RECORDED_NOT_RECOMPUTED"
+      },
+      {
+        "name": "motif_N1440_k96_T5000_b50_v17.csv",
+        "sha256": "ae12a370b955737f310f033477d8a03eb424e6d38a8f465875746fc4e72b34d9",
+        "path": "upload/tdrg-records/motif_N1440_k96_T5000_b50_v17.csv",
+        "locator_state": "NOT_LOOSE_IN_FROZEN_DIRECTORY; OWNER_REPORTED_HELD; HASH_RECORDED_NOT_RECOMPUTED"
+      },
+      {
+        "name": "motif_N720_k48_T5000_b100_seed777_v16.csv",
+        "sha256": "4034bceb4688e5096f225f04a2b70863f3b41332ec8acf34ce8d7bd7fb30d161",
+        "path": "upload/tdrg-records/motif_N720_k48_T5000_b100_seed777_v16.csv",
+        "locator_state": "NOT_LOOSE_IN_FROZEN_DIRECTORY; OWNER_REPORTED_HELD; HASH_RECORDED_NOT_RECOMPUTED"
+      },
+      {
+        "name": "motif_N720_k48_T5000_b100_v16.csv",
+        "sha256": "8fcab750868146741cafb7297d50038e32dba79c80faa67e3a0729be2fa059ed",
+        "path": "upload/tdrg-records/motif_N720_k48_T5000_b100_v16.csv",
+        "locator_state": "NOT_LOOSE_IN_FROZEN_DIRECTORY; OWNER_REPORTED_HELD; HASH_RECORDED_NOT_RECOMPUTED"
+      },
+      {
+        "name": "motif_N720_k48_T5000_b100_v17.csv",
+        "sha256": "55673a6dbe4a9a19978c704d9dc024d09a4be60e66948de35246c4b38bee4830",
+        "path": "upload/tdrg-records/motif_N720_k48_T5000_b100_v17.csv",
+        "locator_state": "NOT_LOOSE_IN_FROZEN_DIRECTORY; OWNER_REPORTED_HELD; HASH_RECORDED_NOT_RECOMPUTED"
+      },
+      {
+        "name": "motif_N720_k48_T5000_b500_v18.csv",
+        "sha256": "e6fb21f2b2328859add13842a333c28a3f000659363f3b1039e17c42e71a3ef5",
+        "path": "upload/tdrg-records/motif_N720_k48_T5000_b500_v18.csv",
+        "locator_state": "NOT_LOOSE_IN_FROZEN_DIRECTORY; OWNER_REPORTED_HELD; HASH_RECORDED_NOT_RECOMPUTED"
+      },
+      {
+        "name": "motif_N722_k48_T5000_b100_v17.csv",
+        "sha256": "eedea5139bf63d4ece529f6ae9227938e51cd8c0285c1588945c350bc9312781",
+        "path": "upload/tdrg-records/motif_N722_k48_T5000_b100_v17.csv",
+        "locator_state": "NOT_LOOSE_IN_FROZEN_DIRECTORY; OWNER_REPORTED_HELD; HASH_RECORDED_NOT_RECOMPUTED"
+      },
+      {
+        "name": "motif_N840_k56_T5000_b100_v17.csv",
+        "sha256": "5be00e536daff440a9c54c6b1a74f55f4bb415862fa63079655f27a3270db2be",
+        "path": "upload/tdrg-records/motif_N840_k56_T5000_b100_v17.csv",
+        "locator_state": "NOT_LOOSE_IN_FROZEN_DIRECTORY; OWNER_REPORTED_HELD; HASH_RECORDED_NOT_RECOMPUTED"
+      },
+      {
+        "name": "motif_N960_k64_T5000_b100_v16.csv",
+        "sha256": "2bf6880ced8cefd91301e9161d9cd04e07bd5eab1a5eb7c93ffc775f97127d56",
+        "path": "upload/tdrg-records/motif_N960_k64_T5000_b100_v16.csv",
+        "locator_state": "NOT_LOOSE_IN_FROZEN_DIRECTORY; OWNER_REPORTED_HELD; HASH_RECORDED_NOT_RECOMPUTED"
+      },
+      {
+        "name": "motif_N960_k64_T5000_b100_v17.csv",
+        "sha256": "15d803176704f5e622d0731eb5df7307c6fa781548a64018b4f0138e15e787ae",
+        "path": "upload/tdrg-records/motif_N960_k64_T5000_b100_v17.csv",
+        "locator_state": "NOT_LOOSE_IN_FROZEN_DIRECTORY; OWNER_REPORTED_HELD; HASH_RECORDED_NOT_RECOMPUTED"
+      }
+    ],
+    "all_direct_locators": [
+      {
+        "name": "genesis_mode_b_mc - Copy.py",
+        "path": "upload/tdrg-records/genesis_mode_b_mc - Copy.py",
+        "git_blob": "465be81c1f144b6f517cd790f3fb7d9abc491dde",
+        "bytes": 22066,
+        "manifest_sha256": "0600727848786c7316269a21f03cfd783716cffd5d48ebb22621271be785f8eb",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "genesis_mode_b_mc.py",
+        "path": "upload/tdrg-records/genesis_mode_b_mc.py",
+        "git_blob": "bbf3aa977a6d7cc70d0c91597bf0c17f938bc352",
+        "bytes": 46102,
+        "manifest_sha256": "4c94d8741dc43780394cc563d04be9b2ee5c9767a43a048878fc67640dafa608",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NO_REPLAY",
+        "recomputed_sha256": "4c94d8741dc43780394cc563d04be9b2ee5c9767a43a048878fc67640dafa608"
+      },
+      {
+        "name": "genesis_mode_b_mc_graph_export.py",
+        "path": "upload/tdrg-records/genesis_mode_b_mc_graph_export.py",
+        "git_blob": "27a697847c55dae088cefd104c460e8198a2eff1",
+        "bytes": 55146,
+        "manifest_sha256": "5256c479bebd3b9654f1a0d73dd82fa03f7e980cf731427446697c079fd65041",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "genesis_mode_b_mc_telemetry.py",
+        "path": "upload/tdrg-records/genesis_mode_b_mc_telemetry.py",
+        "git_blob": "383a1329c3ddfddaec2cd64c30813aa13bd084bb",
+        "bytes": 61127,
+        "manifest_sha256": "ba99e307d8a92518aa5da74a1e0d03241670940c409a80294cd5735c2f795fc8",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "genesis_mode_b_mc_v18.py",
+        "path": "upload/tdrg-records/genesis_mode_b_mc_v18.py",
+        "git_blob": "a7446779e83a0d7822ef01abd969acfa551a43e4",
+        "bytes": 46462,
+        "manifest_sha256": "9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NO_REPLAY",
+        "recomputed_sha256": "9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e"
+      },
+      {
+        "name": "motif_N1080_k72_T5000_b20_v17.csv",
+        "path": "upload/tdrg-records/motif_N1080_k72_T5000_b20_v17.csv",
+        "git_blob": "d9baf3a04dedaad6f6d334a1581b04ee3124781b",
+        "bytes": 66992513,
+        "manifest_sha256": "78410a22c82a00afe0e64074a2d4754b3916e4c35f9b7bd31faafefb45c6fa80",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N1080_k72_T5000_v16.csv",
+        "path": "upload/tdrg-records/motif_N1080_k72_T5000_v16.csv",
+        "git_blob": "3de392cb88891e98c5f90c90c78a50912cb66c2d",
+        "bytes": 24474130,
+        "manifest_sha256": "61a83314f341d1068bbabe7e3894dfc93dc348e2bbb3e41da7dffbb050520589",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N120_k08_T5000_b20_v17.csv",
+        "path": "upload/tdrg-records/motif_N120_k08_T5000_b20_v17.csv",
+        "git_blob": "68005561cf54c72135611602fb48c1e08d9a02c3",
+        "bytes": 66021686,
+        "manifest_sha256": "7ef343b0c2f933151e76a8fcc88815414de3b1beb4527eeb4cdbf72725429b51",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N120_k08_T5000_v16.csv",
+        "path": "upload/tdrg-records/motif_N120_k08_T5000_v16.csv",
+        "git_blob": "2ada421eedc37c6f6f45a7dec83d2c0c0e8d3440",
+        "bytes": 23401130,
+        "manifest_sha256": "9649c551b837884263a3a9e6793dadfe8c89549e134e50e2ada454b5d058c9cf",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N120_k8_v16.csv",
+        "path": "upload/tdrg-records/motif_N120_k8_v16.csv",
+        "git_blob": "03d947c8a1b1ee4888931295191aa12a1fc8550e",
+        "bytes": 4598049,
+        "manifest_sha256": "1eec964c41aeea205b95c827fa4d93489bdf9546a299c2d3537b3a7641372271",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N240_k16.csv",
+        "path": "upload/tdrg-records/motif_N240_k16.csv",
+        "git_blob": "93f8c961ae45408ff654ca5e8ac111281ecbe3c8",
+        "bytes": 1923520,
+        "manifest_sha256": "37db0f01feaf806b4b1ddf79fbf98bf65ddc8e9d07716a0e6f21f943d7f8eae9",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N240_k16_T5000_b20_v17.csv",
+        "path": "upload/tdrg-records/motif_N240_k16_T5000_b20_v17.csv",
+        "git_blob": "8f6ff1a0d181bcaa613b716ccd1a983e0e0b41ee",
+        "bytes": 64034250,
+        "manifest_sha256": "c06557416275988d00e138d13b3785adeca847460e4439a69496d6ef702c8d18",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N240_k16_T5000_v16.csv",
+        "path": "upload/tdrg-records/motif_N240_k16_T5000_v16.csv",
+        "git_blob": "0440de49f76bfb8c73893ac8c5e9ed32730f2509",
+        "bytes": 21498160,
+        "manifest_sha256": "f8922b780a00e4afc71dc2ccae3e753f13015653bbda8c487ae6aad2a59f3309",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N240_k16_stride1.csv",
+        "path": "upload/tdrg-records/motif_N240_k16_stride1.csv",
+        "git_blob": "2a11f2d2431a5f1315e4336ab5b0823b580b3d5d",
+        "bytes": 3760544,
+        "manifest_sha256": "3951d9de673051f4ef23158892b127568beb96c53855c4345e7cf217c2584445",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N240_k16_v15.csv",
+        "path": "upload/tdrg-records/motif_N240_k16_v15.csv",
+        "git_blob": "69aa316298af587d839f128f78c2d8fdf8a74f90",
+        "bytes": 4058025,
+        "manifest_sha256": "242803d37988241c7096b2e93c090ff9ca2d008c6fbe8f2da48e929a6e253e54",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N240_k16_v16.csv",
+        "path": "upload/tdrg-records/motif_N240_k16_v16.csv",
+        "git_blob": "1d97682c2a72348b46bb783de524c7f951973efb",
+        "bytes": 4228359,
+        "manifest_sha256": "1a83be2ed3812941dbb7807325b4ff19df27b0fa675e3fd1e32bbb35ebe0b954",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N480_k32_T5000_b20_v17.csv",
+        "path": "upload/tdrg-records/motif_N480_k32_T5000_b20_v17.csv",
+        "git_blob": "391aab76f2a9a979673face3b07eb58884d5268b",
+        "bytes": 66132452,
+        "manifest_sha256": "fff5f54fd158d769133aa97c7617a62a6bb2f1caaece7f5d6b09854506bb8e34",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N480_k32_T5000_v16.csv",
+        "path": "upload/tdrg-records/motif_N480_k32_T5000_v16.csv",
+        "git_blob": "8066df9687e1721622542c5386b6e378cc976d3a",
+        "bytes": 23623562,
+        "manifest_sha256": "6c3624d19cbf519c864454fe1909c5015e38abc37e230aef495ad210652cd49d",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N480_k32_v16.csv",
+        "path": "upload/tdrg-records/motif_N480_k32_v16.csv",
+        "git_blob": "56432385ce995025f5e14cf8e7fac742ab687c9f",
+        "bytes": 4665814,
+        "manifest_sha256": "aa6888bee954df10c5f47375152f5e66774dc688de940162e49a76c823072b75",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N718_k48_T5000_b100_v17.zip",
+        "path": "upload/tdrg-records/motif_N718_k48_T5000_b100_v17.zip",
+        "git_blob": "0f55ace630b864499a74e55aa81db2941748bfa3",
+        "bytes": 16050114,
+        "manifest_sha256": "0a3fd046b918e0d9ea9139b373d36dd2e7e7d15a8414af50aaac26806828c4e1",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N718_k48_T5000_v16.csv",
+        "path": "upload/tdrg-records/motif_N718_k48_T5000_v16.csv",
+        "git_blob": "a5edaf2dbca19d98e7088d5710bfd1f1df7de758",
+        "bytes": 24071721,
+        "manifest_sha256": "062584a3df23857ad9e0f30859db1ffeeeb5ac661f42d78c07067ff0e2b47c5c",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N719_k48_T5000_v16.csv",
+        "path": "upload/tdrg-records/motif_N719_k48_T5000_v16.csv",
+        "git_blob": "8291895125bebfab99a68e47c0771df4506ba790",
+        "bytes": 811,
+        "manifest_sha256": "63a7750cf366eb848f372d2e3cb869bbe6de6cf2d09c2ed77d780fae1a35a29f",
+        "locator_state": "EV-SRC-READ; ONE_NONEMPTY_LINE_HEADER_ONLY; NO_DATA_ROWS; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N720_k48_T5000_v16.csv",
+        "path": "upload/tdrg-records/motif_N720_k48_T5000_v16.csv",
+        "git_blob": "5d8decb1327914750d5642f5eb08ff763c77bd47",
+        "bytes": 23995706,
+        "manifest_sha256": "a60b6ff6d90b6d2e985cd4c49176909cdbde0757588f4a196b14b0d93fa2b9df",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N720_k48_v16.csv",
+        "path": "upload/tdrg-records/motif_N720_k48_v16.csv",
+        "git_blob": "3801470746486b6c7e4c77be4424fbad1e5ffb1d",
+        "bytes": 4755770,
+        "manifest_sha256": "2074410bc10a7a621f693a8cbfb2a4f597acfc20183bd9eae74df25faad2a1aa",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N722_k48_T5000_v16.csv",
+        "path": "upload/tdrg-records/motif_N722_k48_T5000_v16.csv",
+        "git_blob": "b4d44b908be071f23e195d6b9cb80066b4cff257",
+        "bytes": 23971981,
+        "manifest_sha256": "4719f82f54335fdc2e6c7913815595c351f7baa5b3d3b30a1459254a60ccfaa7",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N840_k56_bound_symmetric_b100_v17.zip",
+        "path": "upload/tdrg-records/motif_N840_k56_bound_symmetric_b100_v17.zip",
+        "git_blob": "76893598d85b4e430cae39dd227f1b7293d1e576",
+        "bytes": 16338338,
+        "manifest_sha256": "b5bfbe3a475b8028ac4bcb75c59d37842dd06bb85f34d9b1382e2371bd4f6483",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N840_k56_largest_center_b100_v17.csv",
+        "path": "upload/tdrg-records/motif_N840_k56_largest_center_b100_v17.csv",
+        "git_blob": "8f541afe63064db986ace8e8bfa74ce3dd789874",
+        "bytes": 743430,
+        "manifest_sha256": "37ac8cf017eee73793a96f4a3b1330b5b6c07c856e837f5c342b1423ed7f04fa",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N840_sweep_b100_v17.csv",
+        "path": "upload/tdrg-records/motif_N840_sweep_b100_v17.csv",
+        "git_blob": "11dc31214310116aec06cff670b565f69d0ab23d",
+        "bytes": 397658,
+        "manifest_sha256": "8c2d038db29ec8fb41ba94912c1fa8d88cf723e00d6fb5f1e735a572c2828bf4",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N960_k64_T5000_v16.csv",
+        "path": "upload/tdrg-records/motif_N960_k64_T5000_v16.csv",
+        "git_blob": "1bd185b679e24c203480b79d1ace2e29541933a2",
+        "bytes": 22100732,
+        "manifest_sha256": "e2f21f1fe9ecef7881c7dbd895f5c5c83c69dc5ca7e011aa450dbfa6d85163fd",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_PG_N840_k56_largest_center_b100_telemetry1.csv",
+        "path": "upload/tdrg-records/motif_PG_N840_k56_largest_center_b100_telemetry1.csv",
+        "git_blob": "e79ca362d3cbdb7f874a38ecf4df0b36882f92c3",
+        "bytes": 10044906,
+        "manifest_sha256": "60c9da399d0f9d37d8d3ff71ac27c50b0727ea75fed61ae9d3c922dcb0abf9b3",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_PG_N840_k56_largest_center_b100_telemetry1.csv.manifest.jsonl",
+        "path": "upload/tdrg-records/motif_PG_N840_k56_largest_center_b100_telemetry1.csv.manifest.jsonl",
+        "git_blob": "2b71d16a06c2fc23b26d01bd419869876da66604",
+        "bytes": 16505,
+        "manifest_sha256": "7e2864c6511703bff964fe47fc2fbd1f9ee0f9b620d76f51dc2c58f42964c486",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_TESTGRID_N1080_k72_T5000_b5_v17.csv",
+        "path": "upload/tdrg-records/motif_TESTGRID_N1080_k72_T5000_b5_v17.csv",
+        "git_blob": "148485cbd67fe0458624e7409a5e006785ad2828",
+        "bytes": 16701794,
+        "manifest_sha256": "9d3f26e637ebbabc5ab17ab59251c4435ed369899cd2d7f6cc26742ccb898ae5",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_TESTGRID_N120_k08_T5000_b5_v17.csv",
+        "path": "upload/tdrg-records/motif_TESTGRID_N120_k08_T5000_b5_v17.csv",
+        "git_blob": "8cf04789cf57cfddd5f4f492f59789c027ebd0df",
+        "bytes": 16418594,
+        "manifest_sha256": "587e33e405a2df136f103a2f492ade0675b344ff1d6fd09742cbefb4ea218ee1",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_TESTGRID_N240_k16_T5000_b5_v17.csv",
+        "path": "upload/tdrg-records/motif_TESTGRID_N240_k16_T5000_b5_v17.csv",
+        "git_blob": "49c25f675cfe284bc9ea66b8235fd56e76d7003f",
+        "bytes": 15949687,
+        "manifest_sha256": "925f48334e79f00e91f1602a7dade02ae572e05f6a233e5a0216245ff5b69a45",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_TESTGRID_N480_k32_T5000_b5_v17.csv",
+        "path": "upload/tdrg-records/motif_TESTGRID_N480_k32_T5000_b5_v17.csv",
+        "git_blob": "11e68e067491ad6da139fa306505e9ee6a31d287",
+        "bytes": 16494405,
+        "manifest_sha256": "38e79858816b1e8673bda5db4691951bf9f4990251612a4349ae3801257ca71a",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_TESTGRID_N720_k48_T5000_b5_v17.csv",
+        "path": "upload/tdrg-records/motif_TESTGRID_N720_k48_T5000_b5_v17.csv",
+        "git_blob": "a65fc8219919405953615d758913a9d3b43051cd",
+        "bytes": 16567274,
+        "manifest_sha256": "e68994cf2d25dc89dbe01af728c9986b0cbbebdc2eed6ef6ebe84a46bf0adc4b",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_TESTGRID_N960_k64_T5000_b5_v17.csv",
+        "path": "upload/tdrg-records/motif_TESTGRID_N960_k64_T5000_b5_v17.csv",
+        "git_blob": "48771e11d2d65e12a56ec29254256829975c5862",
+        "bytes": 16117321,
+        "manifest_sha256": "d9b4a044acb4dd3ceaabf16e5275de78c37c45a9b57ae3cd768bee7577044e3c",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_TEST_N120_k8_T1200_b3_v17.csv",
+        "path": "upload/tdrg-records/motif_TEST_N120_k8_T1200_b3_v17.csv",
+        "git_blob": "e391df1e8e841703ce6d7f870220e305a797cc1c",
+        "bytes": 2357838,
+        "manifest_sha256": "de0f3e42eaeacd7655d4b29e8065ad800911f246639c454bf70c676b7ced36d9",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_TEST_N720_k48_T5000_b5_v17.csv",
+        "path": "upload/tdrg-records/motif_TEST_N720_k48_T5000_b5_v17.csv",
+        "git_blob": "a65fc8219919405953615d758913a9d3b43051cd",
+        "bytes": 16567274,
+        "manifest_sha256": "e68994cf2d25dc89dbe01af728c9986b0cbbebdc2eed6ef6ebe84a46bf0adc4b",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "tdr_motif_analysis.py",
+        "path": "upload/tdrg-records/tdr_motif_analysis.py",
+        "git_blob": "dc4654b4a4e06a99b67dc10298f72a6a2de10659",
+        "bytes": 14620,
+        "manifest_sha256": "60a5beee61727b213c502ca3911289815c8ec0e41b00e9deb10309574a823f18",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "tdr_motif_analysis_v2.py",
+        "path": "upload/tdrg-records/tdr_motif_analysis_v2.py",
+        "git_blob": "e2c8bffbd0b0283e3d965b7e213b5fb36e99b727",
+        "bytes": 20943,
+        "manifest_sha256": "18204ddbe26e66d97b5da6bb6c4d2def6ca05c8b38e39111b10350acd6fada99",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "tdr_motif_analysis_v3.py",
+        "path": "upload/tdrg-records/tdr_motif_analysis_v3.py",
+        "git_blob": "810bd67a07480a2e2ae32d3ec4afe46c7fa05f7b",
+        "bytes": 25666,
+        "manifest_sha256": "c55392ace72547aeda3036a4f8d996cc9a86048f93be79509034aaae7b2517d8",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "tdr_motif_bootstrap_v1.py",
+        "path": "upload/tdrg-records/tdr_motif_bootstrap_v1.py",
+        "git_blob": "28a4a3a0631ca6ce885e1029ba1bbc76c2a66a3d",
+        "bytes": 23161,
+        "manifest_sha256": "63eb29e0e9da3a9cf6a9fd44760eae35e41c3fe4349d2275c17b4be0e7aac1da",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "tdr_motif_bootstrap_v2.py",
+        "path": "upload/tdrg-records/tdr_motif_bootstrap_v2.py",
+        "git_blob": "e5298dc749081ae5427d98d21d053bafd33c1566",
+        "bytes": 33521,
+        "manifest_sha256": "f26b8e791df67c6d7a4358e56d0c6337c5c51da931ebead567bfade25858b62e",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "tdr_motif_bootstrap_v3.py",
+        "path": "upload/tdrg-records/tdr_motif_bootstrap_v3.py",
+        "git_blob": "5792bbc48802367873bdcb253bd5c5c9ef2d7161",
+        "bytes": 40525,
+        "manifest_sha256": "f9208fd16796c533dcfe80ecf9fd7b9916af460c472e96124e691ff8ab1504e6",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "tdr_motif_bootstrap_v4.py",
+        "path": "upload/tdrg-records/tdr_motif_bootstrap_v4.py",
+        "git_blob": "f27d1126c37e3ce8f6921c0e11e72294a4044683",
+        "bytes": 35603,
+        "manifest_sha256": "86e77511865603e67e82fe4ccec1c8ae3f54ac3fafafe8021810a311fa6dddc5",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NO_REPLAY",
+        "recomputed_sha256": "86e77511865603e67e82fe4ccec1c8ae3f54ac3fafafe8021810a311fa6dddc5"
+      },
+      {
+        "name": "tdr_motif_bootstrap_v5.py",
+        "path": "upload/tdrg-records/tdr_motif_bootstrap_v5.py",
+        "git_blob": "cb8d9819fcf3c78f20407628d9492a425e0fa3e3",
+        "bytes": 34774,
+        "manifest_sha256": "faa3cb2e803a172b01b68ebad522d5343a8f5bb5142160d6f22bd0f73f65d746",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "tdr_motif_bootstrap_v6.py",
+        "path": "upload/tdrg-records/tdr_motif_bootstrap_v6.py",
+        "git_blob": "9da24a474404fe43e0d85323606979df5f6f3332",
+        "bytes": 36195,
+        "manifest_sha256": "3ebf064d9d073b3cc5372603010199fce695539236d1dd3f5e99ec684bc34ac6",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NO_REPLAY",
+        "recomputed_sha256": "3ebf064d9d073b3cc5372603010199fce695539236d1dd3f5e99ec684bc34ac6"
+      }
+    ],
+    "verification": "Exact directory/name partition this turn; 48/48 hashes and two ZIP member hashes were historical reported checks, not rerun here."
+  },
+  "fresh_sha256_check": {
+    "status": "EXECUTED",
+    "method": "SHA-256 over UTF-8 encoding of fetched exact text preserving CRLF; byte lengths equal frozen tree sizes; standard empty, abc and long abcdbc...nopq known vectors matched. No code execution of inspected scripts.",
+    "files": [
+      {
+        "name": "genesis_mode_b_mc.py",
+        "path": "upload/tdrg-records/genesis_mode_b_mc.py",
+        "git_blob": "bbf3aa977a6d7cc70d0c91597bf0c17f938bc352",
+        "bytes": 46102,
+        "manifest_sha256": "4c94d8741dc43780394cc563d04be9b2ee5c9767a43a048878fc67640dafa608",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NO_REPLAY",
+        "recomputed_sha256": "4c94d8741dc43780394cc563d04be9b2ee5c9767a43a048878fc67640dafa608"
+      },
+      {
+        "name": "genesis_mode_b_mc_v18.py",
+        "path": "upload/tdrg-records/genesis_mode_b_mc_v18.py",
+        "git_blob": "a7446779e83a0d7822ef01abd969acfa551a43e4",
+        "bytes": 46462,
+        "manifest_sha256": "9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NO_REPLAY",
+        "recomputed_sha256": "9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e"
+      },
+      {
+        "name": "tdr_motif_bootstrap_v6.py",
+        "path": "upload/tdrg-records/tdr_motif_bootstrap_v6.py",
+        "git_blob": "9da24a474404fe43e0d85323606979df5f6f3332",
+        "bytes": 36195,
+        "manifest_sha256": "3ebf064d9d073b3cc5372603010199fce695539236d1dd3f5e99ec684bc34ac6",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NO_REPLAY",
+        "recomputed_sha256": "3ebf064d9d073b3cc5372603010199fce695539236d1dd3f5e99ec684bc34ac6"
+      },
+      {
+        "name": "tdr_motif_bootstrap_v4.py",
+        "path": "upload/tdrg-records/tdr_motif_bootstrap_v4.py",
+        "git_blob": "f27d1126c37e3ce8f6921c0e11e72294a4044683",
+        "bytes": 35603,
+        "manifest_sha256": "86e77511865603e67e82fe4ccec1c8ae3f54ac3fafafe8021810a311fa6dddc5",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH; NO_REPLAY",
+        "recomputed_sha256": "86e77511865603e67e82fe4ccec1c8ae3f54ac3fafafe8021810a311fa6dddc5"
+      },
+      {
+        "path": "upload/numgen-records/genesis_mode_b_mc_v18.py",
+        "git_blob": "a7446779e83a0d7822ef01abd969acfa551a43e4",
+        "bytes": 46462,
+        "recomputed_sha256": "9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e",
+        "manifest_sha256": "9d787b435c42fd2024c81e614e3c6e3e076dc2bd30ad1e7e286ada8e6dfe675e",
+        "locator_state": "EV-BYTES/EV-HASH; FRESH_SHA256_MATCH_AND_EXACT_TEXT_EQUAL_TO_TDRG_COPY"
+      }
+    ],
+    "unique_script_blobs": 4,
+    "paths": 5,
+    "matches": 5,
+    "mismatches": 0
+  },
+  "selected_function_comparison": {
+    "status": "EXECUTED",
+    "method": "Extract eight named function text blocks, normalize CRLF to LF, compare exact strings in both placed engines",
+    "functions": [
+      {
+        "name": "star_centers",
+        "equal": true
+      },
+      {
+        "name": "classify_component",
+        "equal": true
+      },
+      {
+        "name": "orient_path",
+        "equal": true
+      },
+      {
+        "name": "apply_single_edge_swap",
+        "equal": true
+      },
+      {
+        "name": "apply_path_cycle",
+        "equal": true
+      },
+      {
+        "name": "blow_up_star_with_snapshot",
+        "equal": true
+      },
+      {
+        "name": "step_universe",
+        "equal": true
+      },
+      {
+        "name": "choose_largest_center",
+        "equal": true
+      }
+    ],
+    "limit": "Selected text equality only; no full-program equivalence proof or engine run."
+  },
+  "historical_receipts": {
+    "replay": {
+      "path": "evidence/tdrg/disposition/engine_replay_log.txt",
+      "git_blob": "ef064390eceee7c062aa3976b120c0e09ed9b38f",
+      "status": "HISTORICAL_OWNER_EV_RUN_REPORTED_AND_LOG_READ; NOT_RERUN_THIS_TURN",
+      "date": "2026-10-27",
+      "engine_sha256": "4c94d8741dc43780394cc563d04be9b2ee5c9767a43a048878fc67640dafa608",
+      "outputs": [
+        {
+          "target": {
+            "name": "motif_TEST_N120_k8_T1200_b3_v17.csv",
+            "path": "upload/tdrg-records/motif_TEST_N120_k8_T1200_b3_v17.csv",
+            "git_blob": "e391df1e8e841703ce6d7f870220e305a797cc1c",
+            "bytes": 2357838,
+            "manifest_sha256": "de0f3e42eaeacd7655d4b29e8065ad800911f246639c454bf70c676b7ced36d9",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          "command": "python3 genesis_mode_b_mc.py --policy bound_symmetric --N 120 --k 8 --T 1200 --batch 3 --max-nodes 1000 --seed 42 --motif-log rep_42.csv --motif-stride 1",
+          "historical_comparison": "BYTE-IDENTICAL"
+        },
+        {
+          "target": {
+            "name": "motif_N120_k08_T5000_b20_v17.csv",
+            "path": "upload/tdrg-records/motif_N120_k08_T5000_b20_v17.csv",
+            "git_blob": "68005561cf54c72135611602fb48c1e08d9a02c3",
+            "bytes": 66021686,
+            "manifest_sha256": "7ef343b0c2f933151e76a8fcc88815414de3b1beb4527eeb4cdbf72725429b51",
+            "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+          },
+          "command": "python3 genesis_mode_b_mc.py --policy bound_symmetric --N 120 --k 8 --T 5000 --batch 20 --max-nodes 1000 --seed 42 --motif-log rep_N120_b20.csv --motif-stride 1",
+          "historical_comparison": "BYTE-IDENTICAL"
+        }
+      ],
+      "limit": "Replay outputs not committed; historical log reports two exact comparisons only. Other placed schema checks not producer authentication. No target data hash, replay or schema sweep executed this turn."
+    },
+    "audit": {
+      "path": "records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md",
+      "git_blob": "9370d1592b1edb0c0268ca79f5897b42e79be4a4",
+      "status": "HISTORICAL_ATLAS_HASH_RECEIPT_READ; 48/48 DIRECT_PLUS_TWO_MEMBER_MATCHES_REPORTED",
+      "historical_branch": "missing-files",
+      "historical_head": "07df334df081a4f8ae81cc1fd6f04e179996525d",
+      "limit": "Not fresh large-file or archive-member authentication; current path census checked separately."
+    },
+    "graph_export": {
+      "path": "upload/tdrg-records/genesis_mode_b_mc_graph_export.py",
+      "git_blob": "27a697847c55dae088cefd104c460e8198a2eff1",
+      "header": "v16.0: CLI + motif logging + final graph JSON export",
+      "scope": "Header read, v16 schema relation historical report, not rerun"
+    }
+  },
+  "dataset_guards": {
+    "v17_registered_path_count": 14,
+    "v17_registered_distinct_blobs": 13,
+    "v17_held_count": 6,
+    "duplicate_test_paths": [
+      {
+        "name": "motif_TESTGRID_N720_k48_T5000_b5_v17.csv",
+        "path": "upload/tdrg-records/motif_TESTGRID_N720_k48_T5000_b5_v17.csv",
+        "git_blob": "a65fc8219919405953615d758913a9d3b43051cd",
+        "bytes": 16567274,
+        "manifest_sha256": "e68994cf2d25dc89dbe01af728c9986b0cbbebdc2eed6ef6ebe84a46bf0adc4b",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_TEST_N720_k48_T5000_b5_v17.csv",
+        "path": "upload/tdrg-records/motif_TEST_N720_k48_T5000_b5_v17.csv",
+        "git_blob": "a65fc8219919405953615d758913a9d3b43051cd",
+        "bytes": 16567274,
+        "manifest_sha256": "e68994cf2d25dc89dbe01af728c9986b0cbbebdc2eed6ef6ebe84a46bf0adc4b",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      }
+    ],
+    "v16_path_count": 13,
+    "v16_held_count": 3,
+    "header_only": {
+      "name": "motif_N719_k48_T5000_v16.csv",
+      "path": "upload/tdrg-records/motif_N719_k48_T5000_v16.csv",
+      "git_blob": "8291895125bebfab99a68e47c0771df4506ba790",
+      "bytes": 811,
+      "manifest_sha256": "63a7750cf366eb848f372d2e3cb869bbe6de6cf2d09c2ed77d780fae1a35a29f",
+      "locator_state": "EV-SRC-READ; ONE_NONEMPTY_LINE_HEADER_ONLY; NO_DATA_ROWS; NOT_FRESH_HASHED"
+    },
+    "post_edition_v17": [
+      {
+        "name": "motif_N840_k56_largest_center_b100_v17.csv",
+        "path": "upload/tdrg-records/motif_N840_k56_largest_center_b100_v17.csv",
+        "git_blob": "8f541afe63064db986ace8e8bfa74ce3dd789874",
+        "bytes": 743430,
+        "manifest_sha256": "37ac8cf017eee73793a96f4a3b1330b5b6c07c856e837f5c342b1423ed7f04fa",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N840_sweep_b100_v17.csv",
+        "path": "upload/tdrg-records/motif_N840_sweep_b100_v17.csv",
+        "git_blob": "11dc31214310116aec06cff670b565f69d0ab23d",
+        "bytes": 397658,
+        "manifest_sha256": "8c2d038db29ec8fb41ba94912c1fa8d88cf723e00d6fb5f1e735a572c2828bf4",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      }
+    ],
+    "post_edition_v18_held": [
+      {
+        "name": "motif_N720_k48_T5000_b500_v18.csv",
+        "sha256": "e6fb21f2b2328859add13842a333c28a3f000659363f3b1039e17c42e71a3ef5",
+        "path": "upload/tdrg-records/motif_N720_k48_T5000_b500_v18.csv",
+        "locator_state": "NOT_LOOSE_IN_FROZEN_DIRECTORY; OWNER_REPORTED_HELD; HASH_RECORDED_NOT_RECOMPUTED"
+      }
+    ],
+    "post_edition_telemetry": [
+      {
+        "name": "genesis_mode_b_mc_telemetry.py",
+        "path": "upload/tdrg-records/genesis_mode_b_mc_telemetry.py",
+        "git_blob": "383a1329c3ddfddaec2cd64c30813aa13bd084bb",
+        "bytes": 61127,
+        "manifest_sha256": "ba99e307d8a92518aa5da74a1e0d03241670940c409a80294cd5735c2f795fc8",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_PG_N840_k56_largest_center_b100_telemetry1.csv",
+        "path": "upload/tdrg-records/motif_PG_N840_k56_largest_center_b100_telemetry1.csv",
+        "git_blob": "e79ca362d3cbdb7f874a38ecf4df0b36882f92c3",
+        "bytes": 10044906,
+        "manifest_sha256": "60c9da399d0f9d37d8d3ff71ac27c50b0727ea75fed61ae9d3c922dcb0abf9b3",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_PG_N840_k56_largest_center_b100_telemetry1.csv.manifest.jsonl",
+        "path": "upload/tdrg-records/motif_PG_N840_k56_largest_center_b100_telemetry1.csv.manifest.jsonl",
+        "git_blob": "2b71d16a06c2fc23b26d01bd419869876da66604",
+        "bytes": 16505,
+        "manifest_sha256": "7e2864c6511703bff964fe47fc2fbd1f9ee0f9b620d76f51dc2c58f42964c486",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      }
+    ],
+    "historical_adjacent_files": [
+      {
+        "name": "motif_N240_k16.csv",
+        "path": "upload/tdrg-records/motif_N240_k16.csv",
+        "git_blob": "93f8c961ae45408ff654ca5e8ac111281ecbe3c8",
+        "bytes": 1923520,
+        "manifest_sha256": "37db0f01feaf806b4b1ddf79fbf98bf65ddc8e9d07716a0e6f21f943d7f8eae9",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N240_k16_stride1.csv",
+        "path": "upload/tdrg-records/motif_N240_k16_stride1.csv",
+        "git_blob": "2a11f2d2431a5f1315e4336ab5b0823b580b3d5d",
+        "bytes": 3760544,
+        "manifest_sha256": "3951d9de673051f4ef23158892b127568beb96c53855c4345e7cf217c2584445",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      },
+      {
+        "name": "motif_N240_k16_v15.csv",
+        "path": "upload/tdrg-records/motif_N240_k16_v15.csv",
+        "git_blob": "69aa316298af587d839f128f78c2d8fdf8a74f90",
+        "bytes": 4058025,
+        "manifest_sha256": "242803d37988241c7096b2e93c090ff9ca2d008c6fbe8f2da48e929a6e253e54",
+        "locator_state": "TREE_LOCATED; NOT_FRESH_HASHED"
+      }
+    ],
+    "limit": "Path/identity accounting, not unique-run or observation count; no data cohort inference. No new fit or raw corpus authentication."
+  },
+  "related_shared_operations": [
+    {
+      "line": 1391,
+      "old_text": "TDRG.G11 D-PROOF (b)/(a) (evidence custody, §8): placed — genesis_mode_b_mc.py 4c94d874… (engine label \"v15.3\"; \"v17\" is the data-campaign label; replay-verified producer for two v17 files, schema-consistent for the other placed ones), genesis_mode_b_mc_v18.py 9d787b43… (byte-equal to NUMGEN's copy; same orient_path), tdr_motif_bootstrap v1–v6, analysis scripts, the token-law checks with their fixtures (TDRG-ART-TOKEN-LAW-CHECKS, evidence/tdrg/inbox_20261112/), the TDR-24/25/26 session scripts (upload/tdrg-session-scripts, 17 files); partly placed / held with hashes — the v17 and v16 motif corpora (ten files >100 MB on the PI's machine, SHA-256 in SHA256SUMS_tdrg_held.txt); missing — the four session-certified suites TDRG-ART-KINEMATIC-CERTS, -SPECCONS, -BIND3-N24K1, -BIND3-SUITE and the v6 per-run CSV / DSN-patch outputs (custody (a); a re-derivation would be an independent contribution). Hash check records/tdrg/TDRG_UPLOAD_HASH_CHECK_20261027.md.",
+      "action": "SIX_RID_KEYED_ATTACHMENTS_PRESERVE_ALL_PRIOR_CUSTODY_GUARDS"
+    },
+    {
+      "line": 1347,
+      "old_text": "*NUMGEN:DISC-1 ALG | sc: registered finite DISC-1 panel, frozen C7B protocol; conv: pinned TDR-G v18 signed_centered∈(−N/2,N/2], declared SWAP/P3 | N=24 retrigger-entry panel (≡ BIND3-CYCLE-N24K1 3456 seeds), k∈{0,1,2,3}; core one-step identical to genesis_mode_b_mc_v18.py on all 24⁴=331776 reduced states per k (0 mismatches); k=1: 3253/3456 dual-active, all non-1 classes; 64 survive k=1→2 fence, 22 pass by interior k=3 contingency, 0 by boundary-only k=0; all 22 DISC-1D-PASS-INT: 2:1×12, 3:1×10; archetypes 2:1 (18,9)→(16,8)→(84,120), 3:1 (18,6)→(12,4)→(120,72); T4 coefficients 84−2·120=−156, 120−3·72=−96 (raw −1404=9·(−156), −576=6·(−96)) ⇒ deformation-invariant SG-NG-26 factorization excluded ⇒ DISC-1B PASS (breadth beyond 1:1), DISC-1D PASS-INT: {2,3}⊆Q_RTG^dyn | NUM·dx: P2 exposure 0/22; projection {2:1,3:1} unchanged under reverse/inert policies; TDR-G ruled the stratum a tie (TDRG-DEF-ORIENT, v2.12.14), NUMGEN's DISC-1 re-annotation is its own @NUMGEN§6.6",
+      "action": "NUMGEN_HISTORICAL_RECEIVER_SCOPE_SEPARATE_FROM_TDRG_CUSTODY"
+    }
+  ],
+  "assertions": [
+    "Seven pinned input blobs and frozen directory returned",
+    "Manifest partition 60=48 placed paths+2 historical ZIP members+10 held names; no fresh large-file hash",
+    "Earlier executed four-script SHA256 receipts bind to exact frozen tree sizes/blobs and manifest hashes",
+    "Separate v17 canonical/test path locators, post-edition files and v16 archival/held groups",
+    "Exact duplicate N720 test blobs and N719 header-only file identity from inspected content",
+    "Six exact registered artifact declarations, absent literal homes and B7b D5.G11 attachment routes",
+    "Exact remaining partition and inherited global counts",
+    "Source custody/replay/revision/post-edition guards",
+    "Exact consolidation entry anchors",
+    "Separate preceding query in this turn verified 81 unique IDs, nine-shard exact union65, residual16; the exact last export shard contains both residual export keys and current residual14. Union67 established without recounting.",
+    "Separate preceding reads verified TDR-G tagged/frozen equality, D5, historical hash and replay receipts, exact prior B7b locators and absent output paths at parent.",
+    "Fresh SHA256 checks and eight normalized function comparisons executed in separate preceding call; 5/5 paths match, four unique blobs, both v18 copies equal; exact sizes checked.",
+    "Separate preceding read confirmed N719 file has one nonempty CSV header line; no data rows. Historical corpus manifest reconciliation and duplicate blob pair checked."
+  ],
+  "limitations": [
+    "No new scientific identity, proof adoption, native engine/campaign replay, re-fit, historical execution authentication, archive extraction, large CSV/ZIP hashing, applied coverage or independent review. Fresh hash verification limited to named script bytes and duplicate v18 copy.",
+    "Prior 391 global count inherited from exact preceding package; exact TDR-G partition rechecked. Original354 unchanged. V6 original outputs, held raw corpora and remaining eight artifact identities unresolved; prior BIND3 missing originals, N720 rate-origin and UVM/GEN discrepancies retained."
+  ]
+}

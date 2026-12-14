@@ -1,0 +1,113 @@
+D4b preparation structural execution — 2026-12-03
+Base: fcd28eb658d8a46ed3b2aeaacd1fcb369fc77540
+Incoming cumulative package:17/17 listed SHA-256 and Git-blob identities match.
+Incoming ZIP SHA-256: 16569d3c2d971ac59787f18c99cac806de840caa89ff150c83bbfce76bf3296e
+No scientific proof, owner certificate, semantic coverage or original-source census asserted.
+G0 remains EXECUTION_BLOCKED/PENDING; G8 NOT READY.
+
+$ python3 -I evidence/atlas/corpus_review_20261130/d4b_key_check.py --self-test
+test_accepted_shared (__main__.Controls.test_accepted_shared) ... ok
+test_adopted_state (__main__.Controls.test_adopted_state) ... ok
+test_bad_evidence (__main__.Controls.test_bad_evidence) ... ok
+test_cross_batch_duplicate (__main__.Controls.test_cross_batch_duplicate) ... ok
+test_duplicate_contract (__main__.Controls.test_duplicate_contract) ... ok
+test_duplicate_finding (__main__.Controls.test_duplicate_finding) ... ok
+test_duplicate_l5 (__main__.Controls.test_duplicate_l5) ... ok
+test_empty_field (__main__.Controls.test_empty_field) ... ok
+test_fenced_example_ignored (__main__.Controls.test_fenced_example_ignored) ... ok
+test_missing_contract (__main__.Controls.test_missing_contract) ... ok
+test_missing_edge (__main__.Controls.test_missing_edge) ... ok
+test_missing_finding (__main__.Controls.test_missing_finding) ... ok
+test_missing_l5 (__main__.Controls.test_missing_l5) ... ok
+test_missing_shared (__main__.Controls.test_missing_shared) ... ok
+test_preservation_guard (__main__.Controls.test_preservation_guard) ... ok
+test_recounted_shared (__main__.Controls.test_recounted_shared) ... ok
+test_shared_count_is_zero (__main__.Controls.test_shared_count_is_zero) ... ok
+test_unclosed_fence (__main__.Controls.test_unclosed_fence) ... ok
+test_unknown_finding (__main__.Controls.test_unknown_finding) ... ok
+test_unknown_route (__main__.Controls.test_unknown_route) ... ok
+test_unterminated_row (__main__.Controls.test_unterminated_row) ... ok
+test_valid (__main__.Controls.test_valid) ... ok
+test_wrong_l5_line (__main__.Controls.test_wrong_l5_line) ... ok
+test_wrong_l5_proposal (__main__.Controls.test_wrong_l5_proposal) ... ok
+test_wrong_shape (__main__.Controls.test_wrong_shape) ... ok
+test_wrong_shared_original (__main__.Controls.test_wrong_shared_original) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.011s
+
+OK
+
+$ python3 -I evidence/atlas/corpus_review_20261130/d4b_key_check.py --root .
+{
+  "catalogue_check": "PASS",
+  "edge_work_rows": 14,
+  "independent_acceptances": 0,
+  "inputs": [
+    {
+      "bytes": 26108,
+      "finding_count": 18,
+      "git_blob": "ce930f59ef365127630623f9478d2c1a17b94350",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_INITIAL_D1_D2_SNAPSHOT_20261203.md",
+      "sha256": "ad9b3d766e6ca3c127a6a8ec93208abf872c5cf582b99808c1fb41ac41db6f3f"
+    },
+    {
+      "bytes": 25730,
+      "finding_count": 55,
+      "git_blob": "3f089280811944d601b8b415da54d3cc3ca82798",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D1_20261203.md",
+      "sha256": "3442b6c2688456cef8dc8a9416ff720f90eeee1e94e44d74fe2b099acc5c0dfe"
+    },
+    {
+      "bytes": 28652,
+      "finding_count": 65,
+      "git_blob": "d37ccd3a01a387894818e16c70caeb107f9f550f",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D2_20261203.md",
+      "sha256": "3dfd11caff1c836e6e0e3dbc271694a6434b6b981fd56787fb1b0103eb0c3db7"
+    },
+    {
+      "bytes": 19866,
+      "finding_count": 24,
+      "git_blob": "c1a2e0c844a8d4f46501174a43e5c00acf7f8ea5",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D3_20261203.md",
+      "sha256": "5b2e3a463bf617fff331d14e04f785f64badecd6d2283f6e6c843989f37752eb"
+    },
+    {
+      "bytes": 46197,
+      "finding_count": 98,
+      "git_blob": "824bf4fcb182d5900513cbbec4378db662f8f64f",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+      "sha256": "6c9b7662df8b9a2ff2ba5fef230331fab0126f45c667c371f99ba2a9765e61f6"
+    },
+    {
+      "bytes": 28115,
+      "finding_count": 20,
+      "git_blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed",
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+      "sha256": "89de4b126ef09bcf5a77122465decd4d130b66ecbf539cb3636a2e2652216b6f"
+    }
+  ],
+  "l5_count": 16,
+  "l5_proposals": {
+    "KEEP": 4,
+    "RETIRE": 2,
+    "REWORD": 10
+  },
+  "new_original_findings": 20,
+  "owner_certificate_replay": "NOT_RUN",
+  "package_treatment_union": 280,
+  "readiness": "NOT_READY",
+  "remaining_of_354": 74,
+  "schema": "atlas-d4b-keys/1",
+  "script": {
+    "bytes": 11212,
+    "git_blob": "aef597e24810fb02d1b8b6c350985c8ddcf57a86",
+    "sha256": "9cb8dfd023360c739b947531b3dd7f48e8267fb6013706e43ba927e49dd936ab"
+  },
+  "semantic_coverage": "NOT_TESTED",
+  "shared_gen_loci": 11,
+  "shared_new_finding_count": 0,
+  "shared_status": "DRAFT_LOCUS_NOT_ACCEPTANCE",
+  "source_census_G0": "PENDING",
+  "target_contract_rows": 8
+}

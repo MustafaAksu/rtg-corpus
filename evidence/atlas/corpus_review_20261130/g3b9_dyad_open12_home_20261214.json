@@ -1,0 +1,3097 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.11c.09",
+  "status": "DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN10",
+  "claim": "00317",
+  "parent": "658b557f46ecb7085f104aa8ff4d5cdd238c187b",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "tag": "atlas-v0.15"
+  },
+  "sources": {
+    "DYAD": {
+      "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+    },
+    "RECOG": {
+      "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+      "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+      "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+      "lines": [
+        [
+          93,
+          106
+        ],
+        [
+          583,
+          585
+        ],
+        [
+          596,
+          600
+        ],
+        [
+          964,
+          973
+        ]
+      ],
+      "role": "comparison only, no RECOG disposition"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_continuous.json",
+    "git_blob": "36c5ba77306a2baf3190f8746985e761c370c4b9"
+  },
+  "prior_B9": [
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_definition_homes_20261211.json",
+      "git_blob": "8644285a0604c7dcf64d37c22521c7b58540b8f1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_resonance_core_homes_20261211.json",
+      "git_blob": "c4882e5ff0d6b54b0ecd047a16343ffa073d1fb2"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_gauge_map_faceflux_homes_20261211.json",
+      "git_blob": "da20cc84337d05236c09a2c32ee9c9557b9f7508"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_core_return_invariant_homes_20261211.json",
+      "git_blob": "6cb38af82446db1665dd618743a6b62bfefd0884"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_isp_radial_homes_20261211.json",
+      "git_blob": "5b541c2a99e68ce485e439b7b28336bb7d2454c7"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_homological_jet_homes_20261211.json",
+      "git_blob": "8c951229155c90dbe52ccfbbc4f8321be963f791"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open18_homes_20261211.json",
+      "git_blob": "c0279d341d398700e635bddcfcf1c9300e6c9d6f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_frame_gauge_homes_20261211.json",
+      "git_blob": "bd3e37efb41b840e28c041fa9247430a9872338d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open11_home_20261211.json",
+      "git_blob": "4f1c0ffe8be515bebb16f286a4fdf9fc994b79b4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_nu5_lattice_homes_20261211.json",
+      "git_blob": "e19fbc9a98ee0b58e08e2046a48ffa2adbd26529"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b234_vanishing_homes_20261212.json",
+      "git_blob": "0f1afe24b3dce69fa3ac6392f5152bd519a7f756"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_b5_allp_home_20261212.json",
+      "git_blob": "c4f14a126c95367208d2d577d63107f4bfad727b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p0_candidate_home_20261212.json",
+      "git_blob": "bcc7c784fc5f8fe4a643109f38fda7a47c709bca"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q3_deg2_cancel_home_20261212.json",
+      "git_blob": "7a0acdc186ebf0207fbd7a46749d529abe378dee"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_q403_phaselaw_home_20261212.json",
+      "git_blob": "7e71ee1c6d802993f690cec140f11160951671ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_protection_matrix_home_20261212.json",
+      "git_blob": "6b53762248d4c3022117385bf5c4d19a63f5e1dc"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_bridge_export_contract_home_20261212.json",
+      "git_blob": "030a4c43e09f81923b7ae17e7419a2fa8b3557ad"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_home_20261212.json",
+      "git_blob": "e2fdbaa7125c1d0b8b126d2bb176479c166edb84"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_obs_home_20261212.json",
+      "git_blob": "f22398825118570a0870d3ea385bf86735adcc8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_p5_radial_home_20261213.json",
+      "git_blob": "67a205dba0418977428135b31eb7030ffd364ae1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_prim_ctr_home_20261213.json",
+      "git_blob": "c58d5955e5fa0cffd1b17d856750e96144b6ffeb"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_inv_home_20261213.json",
+      "git_blob": "c0bf244bed791e7b4195bb3f2d7934015ae55a3a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf_rem_home_20261213.json",
+      "git_blob": "1b51cf9189f691dfdf3c5a0add280d9213af98a1"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_c7_sharp_home_20261213.json",
+      "git_blob": "0e14d557804a8fabb6b81a7d7a5c9868f7574180"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_nf6_deg10_home_20261213.json",
+      "git_blob": "1a11859e58869e55618272e08bc2b9338c650084"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_leading_home_20261214.json",
+      "git_blob": "b36c3e6d882afffe090bdf7f7081ab5159b59fb3"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_spiral_rem_home_20261214.json",
+      "git_blob": "5d0ba9e610dbc5d86a4164f83d794b35553c0d13"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_home_20261214.json",
+      "git_blob": "c008d3946837514ebdbccac9566fe9a61a0b53f6"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_phase_offset_bounds_home_20261214.json",
+      "git_blob": "9d7d86e78df8e4aafc363a2a4e5bbece6d0597f8"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_asymptotic_phase_home_20261214.json",
+      "git_blob": "cbffa0c5d879c5b7b002d65adeda65e3a2b6fa8d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_primitive_phase_remainder_home_20261214.json",
+      "git_blob": "836dd9451f635e23881a19f89c333e3fc9c74805"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open21_sharp_rows_home_20261214.json",
+      "git_blob": "155cfe0736ad896eec89d67b7341501eeb937f9b"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_remainder_home_20261214.json",
+      "git_blob": "dbbdcad321b22f5703db460a5de27a623a088c9f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_lphase_rowa_bridge_home_20261214.json",
+      "git_blob": "40d054bff24eead0df3ac3b1f92e1ed42f9f4909"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_local_involution_germ_home_20261214.json",
+      "git_blob": "3f316398174b32d34ae4713aee87738a7660db4c"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_analytic_clock_bridge_home_20261214.json",
+      "git_blob": "056bb47e40fbc85aee9d6c688bc14de65e23542d"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_cent_kernel_home_20261214.json",
+      "git_blob": "a63704c38556f6acfb4bd610ffc82f2e7ecc1433"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_centralizer_home_20261214.json",
+      "git_blob": "335def13469a4996f808dacf0a2ceeb55bb4520f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_involution_unique_home_20261214.json",
+      "git_blob": "217c844a372fe297906abc511d78f1394bfb9ca4"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_formal_z6_generator_home_20261214.json",
+      "git_blob": "86fe9df7b2211f19d9815650e06636bd33e7a41a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_flat_centralizer_home_20261214.json",
+      "git_blob": "15a2f8536bad4e08cbf24f440639102721eeab1c"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_corollaries_home_20261214.json",
+      "git_blob": "d1989a8e9c2f95b3ed72b35d376e05dd0c5bca5a"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_embedding_home_20261214.json",
+      "git_blob": "9c35515c4941e8042e02c7ec7b5e2d4cbb672c58"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_smooth_chart_home_20261214.json",
+      "git_blob": "2fbe0f21e798e814d89b94267179ede0cd32f7e5"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open2a_home_20261214.json",
+      "git_blob": "5bda575629e6fec1f9e2f4d88b9ba8c1dff43635"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open2b_home_20261214.json",
+      "git_blob": "3273d1ef97e2931963920679411c498b42eec924"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open3_lifecycle_home_20261214.json",
+      "git_blob": "18830cfcfa416822d310f29fd7a5df5212f780e8"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open4_home_20261214.json",
+      "git_blob": "e163ddc8c0dfbcbb2b7301f9d41451056e925dcd"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open4b_home_20261214.json",
+      "git_blob": "dfaa00fbe6159f76a885a2907781803c9a08463f"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open5_home_20261214.json",
+      "git_blob": "2673a5f6f966fe7db3e5f551cbea3b0c8a1100eb"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open6_home_20261214.json",
+      "git_blob": "7cac713c96fb1146799c577c02f5ecf551397d46"
+    },
+    {
+      "path": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open9_home_20261214.json",
+      "git_blob": "ce899521606d83ab2915bf4bdf0f014fa3f77f6c"
+    }
+  ],
+  "scope": {
+    "selected_prior_identities": 1,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 478,
+    "cumulative_B9_dispositions": 479,
+    "remaining_prior_identity_rows": 246,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 0,
+    "proposed_exclusions": 0,
+    "DYAD_prior_rows_with_B9_dispositions": 74,
+    "DYAD_remaining_definition_rows": 0,
+    "DYAD_remaining_claim_rows": 0,
+    "DYAD_remaining_lifecycle_rows": 6,
+    "DYAD_remaining_export_rows": 0,
+    "DYAD_remaining_artifact_rows": 75,
+    "proposed_shared_subrecords": 1,
+    "selected_PARTIAL": 1
+  },
+  "records": [
+    {
+      "owner": "DYAD",
+      "id": "DYAD-OPEN-P2-SADDLE",
+      "home": 556,
+      "layer": "D2.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "action": "RETAIN_PARTIAL_P2_SADDLE",
+      "scope": "Positive unstable branch of the lifted primitive map through the stated finite outward endpoint.",
+      "repair": "Retain OPEN 12 PARTIAL at D2.L3 L556. Preserve RECOG ownership of the imported negative branch and first encounter. Separate existence of later encounters from their global classification. The stable set and general large-amplitude dynamics remain open.",
+      "findings": [],
+      "evidence": "DYAD L241–244 and L438–455. RECOG R3, first encounter and Whitney criterion. Separate SESSION cover.",
+      "kind": "LIFECYCLE_ID",
+      "source": {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "tag": "dyad-v6.4.24",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3",
+        "decl_line": 241,
+        "decl_text": "**OPEN 12 — $P_2$ saddle manifold and large-amplitude dynamics** [RID: DYAD-OPEN-P2-SADDLE]",
+        "statement_ranges": [
+          [
+            51,
+            59
+          ],
+          [
+            241,
+            244
+          ],
+          [
+            438,
+            455
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              51,
+              59
+            ],
+            "text": "`[ALG]` Fixed points: $P_1=(0,0)$ elliptic order-6; $P_2=(0,\\pi)$ hyperbolic saddle.\n\n`[ALG]` `[v6.4.20]` **Fixed-point scope.**\n\n| Chart | Fixed points of $T$ | Note |\n|---|---|---|\n| Lifted chart $(\\rho,\\eta)\\in\\mathbb R^2$ | $\\{(0,m\\pi):m\\in\\mathbb Z\\}$ | lifts of $P_1$ ($m$ even) and $P_2$ ($m$ odd) |\n| Wrapped cylinder ($\\eta$ mod $2\\pi$), zero winding | $P_1=(0,0)$, $P_2=(0,\\pi)$ | the fixed points used in §6 |\n| Wrapped cylinder, winding $k\\ge1$ | $(\\log(1+2\\pi k),0)$ and $(\\log(1+2\\pi k),\\pi)$ | on the lift $T$ adds $2\\pi k$ to $\\eta$, so these are not fixed in the lifted chart |"
+          },
+          {
+            "range": [
+              241,
+              244
+            ],
+            "text": "**OPEN 12 — $P_2$ saddle manifold and large-amplitude dynamics** [RID: DYAD-OPEN-P2-SADDLE]\n\nStatus: PARTIAL (v6.4.11, by consumer theorems)  \nCurrent state: `[THM]` `[import: RECOG v0.3.20 §2 R8, §6.11 | RECOG-THM-P2-HET]` $W^u_-(P_2)\\setminus\\{P_2\\}\\subset\\mathcal B(P_1)$, with entry into the DYAD-THM-PRIM-CTR tube. `[THM]` `[import: RECOG-THM-P2-C0-FIRST]` the first outward encounter of $W^u_+(P_2)$ with $C_0$ is unique and transverse, $2.03334<\\rho_*<2.03342$. Owner: RECOG; Dyadic has not rerun these certificates. Remaining `[OPEN]`: global geometry of $W^s(P_2)$, later re-intersections with $C_0$, large-amplitude dynamics."
+          },
+          {
+            "range": [
+              438,
+              455
+            ],
+            "text": "`[DEF]` [RID: DYAD-DEF-PRIMITIVE-MAP] **Dyad map** (custody note §1):\n$$\\rho' = \\rho - \\sin\\eta, \\qquad \\eta' = \\eta + (e^\\rho - 1) - \\sin\\eta.$$\n$\\eta$ treated as a lifted angle; $\\eta_{\\rm wrap} = \\text{wrap}_{(-\\pi,\\pi]}(\\eta)$.\n\n`[ALG]` Fixed points: $P_1=(0,0)$ elliptic order-6; $P_2=(0,\\pi)$ hyperbolic saddle.\n\n`[DEF]` `[v6.4.20 entry]` Fixed-point scope (lifted chart; zero-winding $P_1,P_2$; winding fixed points of the wrapped cylinder): §1 table. Germs at $P_1$ follow the §6.15 domain convention.\n\n`[ALG]` **Jacobian:**\n$$J(\\rho,\\eta)=\\begin{pmatrix}1&-\\cos\\eta\\\\e^\\rho&1-\\cos\\eta\\end{pmatrix},\\qquad\\det J=1+(e^\\rho-1)\\cos\\eta.$$\n\n`[ALG]` [RID: DYAD-ALG-NOT-AREA-PRESERVING] Map is not globally area-preserving. The equality $\\det J=1$ holds when $(e^\\rho-1)\\cos\\eta=0$, i.e. on $\\rho=0$ or $\\cos\\eta=0$, not globally.\n\n`[DEF]` `[v6.4.20 entry; RID registered at adoption, 21 Oct 2026]` [RID: DYAD-DEF-CRITICAL-CURVE] **Critical curve (rank-one locus).** $C_0:=\\{\\det DT=0\\}=\\{1+(e^\\rho-1)\\cos\\eta=0\\}$. Because $|\\cos\\eta|\\le1$, this is the set described in the next entry ($\\rho\\ge\\ln2$). On $C_0$ the kernel of $DT$ is spanned by $k=(\\cos\\eta,1)$, since $DT\\,k=(0,\\det DT)$ identically; RECOG-ALG-P2-C0-WHITNEY-FOLD uses this direction. Owner check M2.\n\n`[ALG]` **Critical curve:** $C_0=\\{\\rho\\ge\\ln2,\\;\\cos\\eta=-1/(e^\\rho-1)\\}$. Map not globally invertible beyond $C_0$. $Q_{\\min}(C_0)\\approx2.9159$.\n\n`[ALG]` **$P_2$ saddle:** $\\lambda_+=\\phi^2\\approx2.618$, $\\lambda_-=\\phi^{-2}\\approx0.382$; escape law $T_{\\rm escape}\\approx\\ln(1/\\varepsilon)/\\ln(\\phi^2)$."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L3",
+        "line": 556,
+        "id": "DYAD-OPEN-P2-SADDLE",
+        "old_text": "**dyad dynamics** DYAD-OPEN-TRANSPORT-HIGH-Q (OPEN 2A) transport for Q₀≳0.6 · DYAD-OPEN-BREAKOUT-PHASE (OPEN 2B) ≡ alias of DYAD-OPEN-PHASE-MATCH (OPEN 5) · DYAD-OPEN-MORPHOLOGY (OPEN 4) branch selection (first-block split at Q₀=4 ALG) · DYAD-OPEN-LOW-Q-TRANSITION (OPEN 4b) window-dependent Q₀*(w) (C_est/spiral alignment; historical label 'OPEN 13' ≠ current OPEN 13) · DYAD-OPEN-PHASE-MATCH (OPEN 5) full Π(Q₀,window,history) (Π₀, a₁, a₂ closed) · DYAD-OPEN-INTERMEDIATE (OPEN 6) phase-rich region Q₀≈2 (OBS) · DYAD-OPEN-P2-SADDLE (OPEN 12) PARTIAL: W^s(P₂) global geometry, later C₀ re-intersections, large-amplitude dynamics (≡ NUMGEN N-4 territory) · DYAD-OPEN-WEDGE-IA (OPEN 14), DYAD-OPEN-MICROREGIME-IA (OPEN 15) optional IA programs · DYAD-OPEN-PROJECTION (OPEN 16) full projection operator Π(Q₀,U,𝒪).",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Retain OPEN 12 PARTIAL at D2.L3 L556. Preserve RECOG ownership of the imported negative branch and first encounter. Separate existence of later encounters from their global classification. The stable set and general large-amplitude dynamics remain open."
+      },
+      "prior_candidates": [
+        [
+          556,
+          "D2.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "receiver_loci": [],
+      "coverage_state": "PENDING_G4_G5_G6_G7_AND_INDEPENDENT_REVIEW",
+      "exclusion": null,
+      "lifecycle_status": "PARTIAL",
+      "shared_line_context": [
+        {
+          "id": "DYAD-OPEN-TRANSPORT-HIGH-Q",
+          "source_line": 131,
+          "status_line": 133,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-BREAKOUT-PHASE",
+          "source_line": 138,
+          "status_line": 140,
+          "owner_status_text": "Status: ALIAS of OPEN 5 `[v6.4.20]`. The identifier `DYAD-OPEN-BREAKOUT-PHASE` is kept (no rename) and resolves to OPEN 5 (`DYAD-OPEN-PHASE-MATCH`); it is not counted as a separate open item.  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-PHASE-MATCH",
+          "source_line": 169,
+          "status_line": 171,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-MORPHOLOGY",
+          "source_line": 155,
+          "status_line": 157,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-LOW-Q-TRANSITION",
+          "source_line": 162,
+          "status_line": 164,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-INTERMEDIATE",
+          "source_line": 176,
+          "status_line": 178,
+          "owner_status_text": "Status: ACTIVE  ",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-P2-SADDLE",
+          "source_line": 241,
+          "status_line": 243,
+          "owner_status_text": "Status: PARTIAL (v6.4.11, by consumer theorems)  ",
+          "selected": true
+        },
+        {
+          "id": "DYAD-OPEN-WEDGE-IA",
+          "source_line": 291,
+          "status_line": 293,
+          "owner_status_text": "Status: ACTIVE | Optional — no longer blocking OPEN 11.",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-MICROREGIME-IA",
+          "source_line": 297,
+          "status_line": 299,
+          "owner_status_text": "Status: ACTIVE | Optional — no longer needed for scoped OPEN 11 theorem.",
+          "selected": false
+        },
+        {
+          "id": "DYAD-OPEN-PROJECTION",
+          "source_line": 279,
+          "status_line": 281,
+          "owner_status_text": "Status: PARTIAL  ",
+          "selected": false
+        }
+      ]
+    }
+  ],
+  "remaining_DYAD_ids": [
+    "DYAD-OPEN-FORMAL-CENTRALIZER",
+    "DYAD-OPEN-INVOLUTION-REALIZATION",
+    "DYAD-OPEN-PRIMITIVE-PHASE-REMAINDER",
+    "DYAD-OPEN-PROJECTION",
+    "DYAD-OPEN-WEDGE-IA",
+    "DYAD-OPEN-MICROREGIME-IA",
+    "DYAD-ART-IA-CERT-FIXED",
+    "DYAD-ART-IA-BULK",
+    "DYAD-ART-STRIP1",
+    "DYAD-ART-STRIP2",
+    "DYAD-ART-QMAX",
+    "DYAD-ART-T1-TAYLOR",
+    "DYAD-ART-T1-SIGN",
+    "DYAD-ART-T2-BOUND",
+    "DYAD-ART-OPEN18",
+    "DYAD-ART-INBOX-20261030",
+    "DYAD-ART-OPEN21-SHARP-ROWS",
+    "DYAD-ART-BRIDGE-NOTE-CHECK",
+    "DYAD-ART-OPEN20-AN-PILOT",
+    "DYAD-ART-NORM-P6",
+    "DYAD-ART-HOM-P6",
+    "DYAD-ART-ACCUM-P56",
+    "DYAD-ART-NORM-PSTEP",
+    "DYAD-ART-GAUGE-BRIDGE",
+    "DYAD-ART-BLOCK-CSV",
+    "DYAD-ART-SPIRAL-FIT",
+    "DYAD-ART-JET6",
+    "DYAD-ART-JET1",
+    "DYAD-ART-RE-P0P1",
+    "DYAD-ART-RE-P2B2",
+    "DYAD-ART-RE-REVIEWS",
+    "DYAD-ART-RE-REFEREE",
+    "DYAD-ART-RE-SUPPL",
+    "DYAD-ART-NF6-DEG10",
+    "DYAD-ART-OPEN19-SESSION",
+    "DYAD-ART-OPEN19-KERNEL",
+    "DYAD-ART-OPEN19-R0CERT",
+    "DYAD-ART-NU5-P5",
+    "DYAD-ART-LEMMA-F-RECORD",
+    "DYAD-ART-OPEN3-P2",
+    "DYAD-ART-OPEN3-P3",
+    "DYAD-ART-OPEN3-RECORDS",
+    "DYAD-ART-OPEN3-P4",
+    "DYAD-ART-OPEN3-P4-RECORD",
+    "DYAD-ART-OPEN3-P0",
+    "DYAD-ART-OPEN21-P5",
+    "DYAD-ART-OPEN21-P5-RECORDS",
+    "DYAD-ART-OPEN20-BINF-RECORDS",
+    "DYAD-ART-OPEN20-BINF-CHECKS",
+    "DYAD-ART-LPHASE-ROWA",
+    "DYAD-ART-LPHASE-P2B-PROV",
+    "DYAD-ART-LPHASE-ROWA-RECORDS",
+    "DYAD-ART-OPEN16",
+    "DYAD-ART-OPEN17",
+    "DYAD-ART-CYCLOTOMIC-P567",
+    "DYAD-ART-P7-C06",
+    "DYAD-ART-P5-LATTICE",
+    "DYAD-ART-HOM-GEN",
+    "DYAD-ART-ACCUM-GEN",
+    "DYAD-ART-P-AUDIT",
+    "DYAD-ART-P-CORE",
+    "DYAD-ART-P-SUBGROUP",
+    "DYAD-ART-Q403-CERT",
+    "DYAD-ART-Q403-EXTRACT",
+    "DYAD-ART-P-NORMALFORM",
+    "DYAD-ART-P-CERTS",
+    "DYAD-ART-SURGICAL",
+    "DYAD-ART-B5-STEP3",
+    "DYAD-ART-B5-SEFF",
+    "DYAD-ART-B5-ALLP-CERT",
+    "DYAD-ART-B5-DECOMP",
+    "DYAD-ART-FRAW-B5-SWEEP",
+    "DYAD-ART-FRAW7-B5",
+    "DYAD-ART-B5-SECULAR",
+    "DYAD-ART-VANISH-CERT",
+    "DYAD-ART-VANISH-BGRADED",
+    "DYAD-ART-VANISH-B234",
+    "DYAD-ART-CHANNEL-CLASS",
+    "DYAD-ART-BRIDGE-NOTE",
+    "DYAD-ART-ATLAS-P1",
+    "DYAD-ART-ATLAS-P2"
+  ],
+  "derivation": "### [ALG via IA] SESSION — 115 later encounters on a finite outward arc\n\nAssume the primitive map T of DYAD L438–440. Write D=det DT and C₀={D=0}. On the positive unstable branch of P₂, from P₂ up to and including T⁴³γ(10⁻¹⁵) in the outward parametrisation below, there are exactly **116** encounters with C₀. They have disjoint ρ enclosures, hence remain distinct on the cylinder. Every crossing is transverse and every source point is a Whitney fold of T.\n\n| Fundamental segment k | 0–36 | 37 | 38 | 39 | 40 | 41 | 42 |\n|---|---:|---:|---:|---:|---:|---:|---:|\n| Crossings of D=0 | 0 | 2 | 2 | 4 | 4 | 26 | 78 |\n\nThe first enclosure lies inside RECOG-THM-P2-C0-FIRST's B*. The next crossing is isolated by\n\n    1.52809391858 < ρ₂ < 1.52809391862\n    10.7148457971 < η₂ (lifted) < 10.7148457973.\n\nD goes from positive to negative at the first encounter and back to positive at the second. Directions alternate throughout. The 116 fold scalars have 61 negative and 55 positive signs, distinct from the crossing-direction test. These counts concern a continuum of initial points along a branch. They do not count successive hits by one orbit.\n\n### Local graph and outward order\n\nSet a=η−π, φ=(1+√5)/2 and (ρ,a)=s(1,φ)+w(1,−1/φ). The lifted map in these translated coordinates is (ρ+sin a, a+sin a+exp ρ−1). The derivative at zero is invertible with eigenvalues φ² and φ⁻². The local unstable manifold theorem supplies a C¹ graph w=w(s) through zero with w′(0)=0. Denote the corresponding lifted point by γ(s).\n\nLet ε=10⁻¹⁵, c=10⁻¹⁴. On |s|,|w|≤3ε the certificate checks D>0 and for every tangent (1,m), |m|≤c, its image (U,V) in eigen-coordinates satisfies\n\n    2.618 < U < 2.619,    |V| < c U.\n\nIndeed for the transported physical vector (u,v), U=(v+u/φ)/(φ+1/φ) and V=(φu−v)/(φ+1/φ). Start with a sufficiently short positive graph inside this cone. Its image is a graph by U>0, agrees with the old one as a germ and extends it by local invariance (start inside the backward-invariant local arc). Each nested forward image extends the horizontal range by a factor at least 2.618 until truncated at 3ε. No vertical exit is possible before truncation since |w|≤cs by integration. This establishes the required graph size without assuming a numerical local manifold radius.\n\nWrite Tγ(ε)=γ(b). Integration gives 2.618ε<b<2.619ε. The initial arc to γ(ε) is regular. Follow it by the segments Tᵏγ([ε,b]), k=0,…,42. Endpoints agree by construction. This defines outward continuation without any global injectivity assumption. The program covers each k≥1 on the larger interval [ε,2.619ε], with every root strictly below 2.618ε and above ε. The initial arc and k=0 lie entirely in the local box.\n\n### Exhaustion and fold checks\n\nUse z=s/ε. Each integer pair lo,hi in the certificate brackets z after division by 10¹⁵. Enclose w by ±cs and w′ by ±c, transport both state and tangent by the exact recurrence using Arb. For a tangent (u,v) with respect to s, the derivative of D with respect to z is ε[(exp ρ−1)sin(a)v−exp(ρ)cos(a)u].\n\nThe adaptive subdivision verifies consecutive closed intervals by an integer cursor. Exclude intervals where D avoids zero. Group consecutive candidates and require opposite endpoint signs and a strict common derivative sign on each whole group. This proves existence and uniqueness there, and excludes tangencies and endpoint ambiguity. Unresolved tests abort. At each root DT has rank one with kernel direction (cos η,1). The separate scalar dD(kernel)=exp(ρ)cos²η−(exp(ρ)−1)sin η excludes zero, the planar fold criterion used at RECOG L964–973. All pairs of radial enclosures are checked for separation.\n\n### Scope\n\nThe calculation starts from the primitive equations. The imported negative-branch proof and original RECOG certificate were not rerun. No claim concerns the continuation past the stated endpoint, infinite recurrence, the global stable manifold, or a classification of large-amplitude trajectories.",
+  "arithmetic_crosscheck": {
+    "engine": "python-flint 0.9.0 Arb",
+    "script": "evidence/atlas/corpus_review_20261130/g3b9_dyad_open12_session_check_20261214.py",
+    "git_blob": "f959aeed15d85cff24fc4cf6dbb8ad33feeeb46d",
+    "inputs": [
+      {
+        "path": "dsn/RTG_DYADIC_OSCILLATOR_DSN.md",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "1ab27d7fe0e95b2777fa0698e87d3e34782144f3"
+      },
+      {
+        "path": "dsn/RTG_RELATIONAL_RECOGNITION_DSN.md",
+        "ref": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+        "git_blob": "a9f8fe07577fc827a78d4f8ac7b9c6de454f4846",
+        "lines": [
+          [
+            93,
+            106
+          ],
+          [
+            583,
+            585
+          ],
+          [
+            596,
+            600
+          ],
+          [
+            964,
+            973
+          ]
+        ],
+        "role": "comparison only, no RECOG disposition"
+      }
+    ],
+    "result": [
+      {
+        "bits": 128,
+        "rows": [
+          {
+            "k": 0,
+            "boxes": 1,
+            "roots": []
+          },
+          {
+            "k": 1,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 2,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 3,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 4,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 5,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 6,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 7,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 8,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 9,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 10,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 11,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 12,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 13,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 14,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 15,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 16,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 17,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 18,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 19,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 20,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 21,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 22,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 23,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 24,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 25,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 26,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 27,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 28,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 29,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 30,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 31,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 32,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 33,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 34,
+            "boxes": 2,
+            "roots": []
+          },
+          {
+            "k": 35,
+            "boxes": 3,
+            "roots": []
+          },
+          {
+            "k": 36,
+            "boxes": 5,
+            "roots": []
+          },
+          {
+            "k": 37,
+            "boxes": 136,
+            "roots": [
+              {
+                "lo": 1024489072698429,
+                "hi": 1024489072704315,
+                "direction": -1,
+                "rho": "[2.03336443891 +/- 9.13e-12]",
+                "eta": "[8.0051650515 +/- 1.70e-11]",
+                "slope": "[-27.357855737 +/- 5.26e-10]",
+                "fold": "[-6.390719638 +/- 5.80e-10]"
+              },
+              {
+                "lo": 1760985776887262,
+                "hi": 1760985776893148,
+                "direction": 1,
+                "rho": "[1.52809391860 +/- 7.58e-12]",
+                "eta": "[10.7148457972 +/- 3.41e-11]",
+                "slope": "[13.411199943 +/- 5.42e-10]",
+                "fold": "[3.821904745 +/- 4.19e-10]"
+              }
+            ]
+          },
+          {
+            "k": 38,
+            "boxes": 393,
+            "roots": [
+              {
+                "lo": 1171955096300442,
+                "hi": 1171955096315158,
+                "direction": -1,
+                "rho": "[1.2986529027 +/- 7.28e-11]",
+                "eta": "[14.521914394 +/- 6.95e-10]",
+                "slope": "[-15.00382136 +/- 6.41e-9]",
+                "fold": "[-1.95338064 +/- 4.24e-9]"
+              },
+              {
+                "lo": 2246009088381373,
+                "hi": 2246009088396088,
+                "direction": 1,
+                "rho": "[1.297937372 +/- 5.07e-10]",
+                "eta": "[14.522313161 +/- 3.91e-10]",
+                "slope": "[8.84657310 +/- 5.15e-9]",
+                "fold": "[-1.94990551 +/- 2.22e-9]"
+              }
+            ]
+          },
+          {
+            "k": 39,
+            "boxes": 723,
+            "roots": [
+              {
+                "lo": 1402320715654977,
+                "hi": 1402320715672636,
+                "direction": -1,
+                "rho": "[1.477793009 +/- 6.39e-10]",
+                "eta": "[20.72040731 +/- 4.13e-9]",
+                "slope": "[-77.483613 +/- 4.02e-7]",
+                "fold": "[-2.8491617 +/- 2.13e-8]"
+              },
+              {
+                "lo": 1522524985333490,
+                "hi": 1522524985357035,
+                "direction": 1,
+                "rho": "[1.887660171 +/- 8.56e-10]",
+                "eta": "[23.38253681 +/- 2.12e-9]",
+                "slope": "[112.453991 +/- 2.43e-7]",
+                "fold": "[5.7242438 +/- 4.39e-8]"
+              },
+              {
+                "lo": 1933848862299275,
+                "hi": 1933848862308105,
+                "direction": -1,
+                "rho": "[1.690915682 +/- 1.40e-10]",
+                "eta": "[23.333957953 +/- 5.85e-10]",
+                "slope": "[-96.5523175 +/- 4.01e-8]",
+                "fold": "[4.58705640 +/- 3.21e-9]"
+              },
+              {
+                "lo": 2034801231801085,
+                "hi": 2034801231809914,
+                "direction": 1,
+                "rho": "[1.3058145410 +/- 9.08e-11]",
+                "eta": "[20.801139359 +/- 6.10e-10]",
+                "slope": "[69.8091001 +/- 3.73e-8]",
+                "fold": "[-1.98819009 +/- 6.07e-9]"
+              }
+            ]
+          },
+          {
+            "k": 40,
+            "boxes": 1201,
+            "roots": [
+              {
+                "lo": 1465958771396168,
+                "hi": 1465958771416770,
+                "direction": -1,
+                "rho": "[1.87656395 +/- 4.56e-9]",
+                "eta": "[26.88533563 +/- 7.76e-9]",
+                "slope": "[-374.37011 +/- 2.88e-6]",
+                "fold": "[-5.2263888 +/- 6.52e-8]"
+              },
+              {
+                "lo": 1518158897748203,
+                "hi": 1518158897777634,
+                "direction": 1,
+                "rho": "[2.83967369 +/- 3.50e-9]",
+                "eta": "[29.78301773 +/- 7.49e-9]",
+                "slope": "[699.70863 +/- 4.28e-6]",
+                "fold": "[16.1450407 +/- 5.51e-8]"
+              },
+              {
+                "lo": 1907136060915485,
+                "hi": 1907136060933144,
+                "direction": -1,
+                "rho": "[2.707704822 +/- 6.70e-10]",
+                "eta": "[29.77361425 +/- 5.96e-9]",
+                "slope": "[-446.939805 +/- 9.85e-7]",
+                "fold": "[14.0356078 +/- 1.65e-8]"
+              },
+              {
+                "lo": 1967422495492816,
+                "hi": 1967422495501646,
+                "direction": 1,
+                "rho": "[2.078475424 +/- 8.60e-10]",
+                "eta": "[26.84704459 +/- 4.44e-9]",
+                "slope": "[472.848967 +/- 7.00e-7]",
+                "fold": "[-6.7569296 +/- 2.01e-8]"
+              }
+            ]
+          },
+          {
+            "k": 41,
+            "boxes": 11693,
+            "roots": [
+              {
+                "lo": 1183958892453197,
+                "hi": 1183958892470855,
+                "direction": -1,
+                "rho": "[2.02954227 +/- 2.00e-9]",
+                "eta": "[20.57220736 +/- 3.94e-9]",
+                "slope": "[-463.08406 +/- 5.90e-6]",
+                "fold": "[-6.3603727 +/- 5.30e-8]"
+              },
+              {
+                "lo": 1235198220294967,
+                "hi": 1235198220333228,
+                "direction": 1,
+                "rho": "[1.26809641 +/- 4.77e-9]",
+                "eta": "[23.15965080 +/- 9.25e-9]",
+                "slope": "[89.20839 +/- 6.40e-6]",
+                "fold": "[2.8950024 +/- 5.61e-8]"
+              },
+              {
+                "lo": 1434356875413633,
+                "hi": 1434356875510756,
+                "direction": -1,
+                "rho": "[1.3162398 +/- 7.35e-8]",
+                "eta": "[27.078658 +/- 1.20e-7]",
+                "slope": "[-127.1760 +/- 4.19e-5]",
+                "fold": "[-2.038959 +/- 7.73e-7]"
+              },
+              {
+                "lo": 1451828761449386,
+                "hi": 1451828761499419,
+                "direction": 1,
+                "rho": "[0.7585874 +/- 3.84e-8]",
+                "eta": "[28.7674602 +/- 4.77e-8]",
+                "slope": "[104.7426 +/- 1.88e-5]",
+                "fold": "[2.194177 +/- 4.48e-7]"
+              },
+              {
+                "lo": 1473308127235338,
+                "hi": 1473308127258883,
+                "direction": -1,
+                "rho": "[1.25994627 +/- 8.75e-9]",
+                "eta": "[33.3938830 +/- 4.79e-8]",
+                "slope": "[-760.6323 +/- 6.51e-5]",
+                "fold": "[-1.765970 +/- 5.24e-7]"
+              },
+              {
+                "lo": 1481462235659893,
+                "hi": 1481462235686381,
+                "direction": 1,
+                "rho": "[1.8362877 +/- 3.59e-8]",
+                "eta": "[35.9375222 +/- 7.20e-8]",
+                "slope": "[1612.787 +/- 2.92e-4]",
+                "fold": "[5.403120 +/- 6.28e-7]"
+              },
+              {
+                "lo": 1491533062077947,
+                "hi": 1491533062101492,
+                "direction": -1,
+                "rho": "[2.6234283 +/- 4.39e-8]",
+                "eta": "[39.3482177 +/- 5.96e-8]",
+                "slope": "[-4426.779 +/- 3.41e-4]",
+                "fold": "[-12.659370 +/- 3.47e-7]"
+              },
+              {
+                "lo": 1500670305229027,
+                "hi": 1500670305255515,
+                "direction": 1,
+                "rho": "[3.23959422 +/- 9.12e-9]",
+                "eta": "[42.3707121 +/- 6.12e-8]",
+                "slope": "[7658.160 +/- 3.88e-4]",
+                "fold": "[24.545406 +/- 5.47e-7]"
+              },
+              {
+                "lo": 1512068414762836,
+                "hi": 1512068414789324,
+                "direction": -1,
+                "rho": "[3.72339355 +/- 5.61e-9]",
+                "eta": "[45.5778456 +/- 4.97e-8]",
+                "slope": "[-9774.219 +/- 1.90e-4]",
+                "fold": "[-40.366926 +/- 4.19e-7]"
+              },
+              {
+                "lo": 1533317064046960,
+                "hi": 1533317064138197,
+                "direction": 1,
+                "rho": "[3.7688281 +/- 4.01e-8]",
+                "eta": "[48.6710596 +/- 7.57e-8]",
+                "slope": "[1941.867 +/- 3.09e-4]",
+                "fold": "[42.34163 +/- 3.37e-6]"
+              },
+              {
+                "lo": 1543769242571792,
+                "hi": 1543769242718948,
+                "direction": -1,
+                "rho": "[3.5331672 +/- 3.64e-8]",
+                "eta": "[48.664590 +/- 4.62e-7]",
+                "slope": "[-1428.910 +/- 6.48e-4]",
+                "fold": "[33.24816 +/- 5.86e-6]"
+              },
+              {
+                "lo": 1569805918157986,
+                "hi": 1569805918210962,
+                "direction": 1,
+                "rho": "[2.7498110 +/- 3.04e-8]",
+                "eta": "[45.621454 +/- 3.14e-7]",
+                "slope": "[2408.571 +/- 2.96e-4]",
+                "fold": "[-14.532508 +/- 8.85e-7]"
+              },
+              {
+                "lo": 1589919003791081,
+                "hi": 1589919003849944,
+                "direction": -1,
+                "rho": "[2.1726412 +/- 1.99e-8]",
+                "eta": "[42.282634 +/- 4.48e-7]",
+                "slope": "[-1201.087 +/- 1.18e-4]",
+                "fold": "[7.861950 +/- 5.52e-7]"
+              },
+              {
+                "lo": 1609506725418012,
+                "hi": 1609506725482761,
+                "direction": 1,
+                "rho": "[1.6895571 +/- 5.83e-8]",
+                "eta": "[39.498282 +/- 1.12e-7]",
+                "slope": "[554.4263 +/- 7.14e-5]",
+                "fold": "[-4.024747 +/- 7.48e-7]"
+              },
+              {
+                "lo": 1765266665543354,
+                "hi": 1765266665661079,
+                "direction": -1,
+                "rho": "[0.6962964 +/- 4.08e-8]",
+                "eta": "[34.4454886 +/- 9.12e-8]",
+                "slope": "[-19.79509 +/- 3.33e-6]",
+                "fold": "[1.868731 +/- 2.32e-7]"
+              },
+              {
+                "lo": 1820779476747645,
+                "hi": 1820779476818280,
+                "direction": 1,
+                "rho": "[1.6554377 +/- 5.95e-8]",
+                "eta": "[35.8899581 +/- 7.62e-8]",
+                "slope": "[193.0570 +/- 2.66e-5]",
+                "fold": "[4.407478 +/- 4.22e-7]"
+              },
+              {
+                "lo": 1860465967138553,
+                "hi": 1860465967167985,
+                "direction": -1,
+                "rho": "[2.73187811 +/- 4.32e-9]",
+                "eta": "[39.3395941 +/- 6.07e-8]",
+                "slope": "[-1778.7258 +/- 4.33e-5]",
+                "fold": "[-14.252376 +/- 1.48e-7]"
+              },
+              {
+                "lo": 1883154539401506,
+                "hi": 1883154539427994,
+                "direction": 1,
+                "rho": "[3.34073380 +/- 3.15e-9]",
+                "eta": "[42.3747816 +/- 5.52e-8]",
+                "slope": "[3665.1566 +/- 4.15e-5]",
+                "fold": "[27.259538 +/- 5.75e-7]"
+              },
+              {
+                "lo": 1934684702409094,
+                "hi": 1934684702420867,
+                "direction": -1,
+                "rho": "[3.06437967 +/- 4.48e-9]",
+                "eta": "[42.36251244 +/- 5.61e-9]",
+                "slope": "[-4434.1733 +/- 4.52e-5]",
+                "fold": "[20.4480374 +/- 6.02e-8]"
+              },
+              {
+                "lo": 1946043593359137,
+                "hi": 1946043593370910,
+                "direction": 1,
+                "rho": "[2.36281442 +/- 2.27e-9]",
+                "eta": "[39.37403770 +/- 8.14e-9]",
+                "slope": "[2924.5823 +/- 2.55e-5]",
+                "fold": "[-9.4539437 +/- 5.96e-8]"
+              },
+              {
+                "lo": 1957284071624429,
+                "hi": 1957284071636201,
+                "direction": -1,
+                "rho": "[1.59807105 +/- 1.85e-9]",
+                "eta": "[35.87193334 +/- 6.47e-9]",
+                "slope": "[-1119.6451 +/- 3.12e-5]",
+                "fold": "[4.1324764 +/- 5.76e-8]"
+              },
+              {
+                "lo": 1965273091337667,
+                "hi": 1965273091349440,
+                "direction": 1,
+                "rho": "[1.170864933 +/- 9.05e-10]",
+                "eta": "[33.45290881 +/- 8.73e-9]",
+                "slope": "[630.23703 +/- 4.48e-6]",
+                "fold": "[-1.3358553 +/- 5.23e-8]"
+              },
+              {
+                "lo": 1983813683310889,
+                "hi": 1983813683328548,
+                "direction": -1,
+                "rho": "[1.04302915 +/- 5.65e-9]",
+                "eta": "[29.26977981 +/- 9.24e-9]",
+                "slope": "[-288.21597 +/- 4.27e-6]",
+                "fold": "[2.3821224 +/- 4.10e-8]"
+              },
+              {
+                "lo": 2003836715383318,
+                "hi": 2003836715406863,
+                "direction": 1,
+                "rho": "[1.71502763 +/- 6.18e-9]",
+                "eta": "[26.9247891 +/- 2.45e-8]",
+                "slope": "[400.00745 +/- 7.49e-6]",
+                "fold": "[-4.1781403 +/- 8.37e-8]"
+              },
+              {
+                "lo": 2179545896727709,
+                "hi": 2179545896768912,
+                "direction": -1,
+                "rho": "[1.15918367 +/- 7.05e-9]",
+                "eta": "[23.08712495 +/- 8.72e-9]",
+                "slope": "[-50.98086 +/- 1.04e-6]",
+                "fold": "[2.6115473 +/- 5.62e-8]"
+              },
+              {
+                "lo": 2234165082196807,
+                "hi": 2234165082208580,
+                "direction": 1,
+                "rho": "[2.02920133 +/- 3.98e-9]",
+                "eta": "[20.57226744 +/- 1.82e-9]",
+                "slope": "[473.11470 +/- 1.53e-6]",
+                "fold": "[-6.3576709 +/- 3.29e-8]"
+              }
+            ]
+          },
+          {
+            "k": 42,
+            "boxes": 31592,
+            "roots": [
+              {
+                "lo": 1147195895314985,
+                "hi": 1147195895329701,
+                "direction": -1,
+                "rho": "[2.04072249 +/- 4.48e-9]",
+                "eta": "[20.5702521 +/- 5.24e-8]",
+                "slope": "[-1234.0517 +/- 3.66e-5]",
+                "fold": "[-6.4494357 +/- 6.77e-8]"
+              },
+              {
+                "lo": 1163495113556906,
+                "hi": 1163495113580451,
+                "direction": 1,
+                "rho": "[1.54078892 +/- 8.07e-9]",
+                "eta": "[23.2858423 +/- 1.58e-8]",
+                "slope": "[621.5087 +/- 2.06e-5]",
+                "fold": "[3.8762597 +/- 8.45e-8]"
+              },
+              {
+                "lo": 1194601135626662,
+                "hi": 1194601135717899,
+                "direction": -1,
+                "rho": "[1.3528906 +/- 3.26e-8]",
+                "eta": "[27.059618 +/- 2.56e-7]",
+                "slope": "[-193.6379 +/- 7.91e-5]",
+                "fold": "[-2.218519 +/- 7.07e-7]"
+              },
+              {
+                "lo": 1229834879159851,
+                "hi": 1229834879271690,
+                "direction": 1,
+                "rho": "[2.2275353 +/- 6.04e-8]",
+                "eta": "[26.824651 +/- 5.22e-7]",
+                "slope": "[288.1865 +/- 8.35e-5]",
+                "fold": "[-8.080928 +/- 4.67e-7]"
+              },
+              {
+                "lo": 1392497716127801,
+                "hi": 1392497716157233,
+                "direction": -1,
+                "rho": "[2.0344169 +/- 4.12e-8]",
+                "eta": "[26.8545366 +/- 4.49e-8]",
+                "slope": "[-1108.2238 +/- 5.19e-5]",
+                "fold": "[-6.399094 +/- 1.68e-7]"
+              },
+              {
+                "lo": 1413026989329174,
+                "hi": 1413026989402752,
+                "direction": 1,
+                "rho": "[1.1905131 +/- 6.73e-8]",
+                "eta": "[29.392963 +/- 3.38e-7]",
+                "slope": "[201.7454 +/- 7.10e-5]",
+                "fold": "[2.686564 +/- 5.50e-7]"
+              },
+              {
+                "lo": 1478519031517171,
+                "hi": 1478519031537773,
+                "direction": -1,
+                "rho": "[2.0280651 +/- 4.06e-8]",
+                "eta": "[39.4220238 +/- 8.48e-8]",
+                "slope": "[-6784.617 +/- 5.99e-4]",
+                "fold": "[-6.348672 +/- 7.77e-7]"
+              },
+              {
+                "lo": 1481642469058941,
+                "hi": 1481642469082486,
+                "direction": 1,
+                "rho": "[2.8415997 +/- 4.64e-8]",
+                "eta": "[42.349515 +/- 5.07e-7]",
+                "slope": "[13814.061 +/- 7.38e-4]",
+                "fold": "[16.177949 +/- 9.52e-7]"
+              },
+              {
+                "lo": 1485987228565959,
+                "hi": 1485987228613049,
+                "direction": -1,
+                "rho": "[2.434252 +/- 3.41e-7]",
+                "eta": "[45.649328 +/- 7.36e-7]",
+                "slope": "[-7173.55 +/- 5.54e-3]",
+                "fold": "[-10.25381 +/- 3.76e-6]"
+              },
+              {
+                "lo": 1489333839589516,
+                "hi": 1489333839621891,
+                "direction": 1,
+                "rho": "[1.6731912 +/- 7.50e-8]",
+                "eta": "[48.461589 +/- 5.96e-7]",
+                "slope": "[4518.003 +/- 8.81e-4]",
+                "fold": "[4.49642 +/- 3.48e-6]"
+              },
+              {
+                "lo": 1492165140212514,
+                "hi": 1492165140236059,
+                "direction": -1,
+                "rho": "[1.7136049 +/- 4.22e-8]",
+                "eta": "[52.057921 +/- 1.52e-7]",
+                "slope": "[-6938.193 +/- 8.34e-4]",
+                "fold": "[-4.169494 +/- 7.47e-7]"
+              },
+              {
+                "lo": 1493854357621398,
+                "hi": 1493854357644943,
+                "direction": 1,
+                "rho": "[2.1470262 +/- 4.50e-8]",
+                "eta": "[54.845196 +/- 4.94e-7]",
+                "slope": "[12907.36 +/- 4.41e-3]",
+                "fold": "[7.64272 +/- 3.46e-6]"
+              },
+              {
+                "lo": 1495641893032696,
+                "hi": 1495641893056241,
+                "direction": -1,
+                "rho": "[2.8162703 +/- 6.35e-8]",
+                "eta": "[58.183143 +/- 2.30e-7]",
+                "slope": "[-30872.59 +/- 6.43e-3]",
+                "fold": "[-15.61486 +/- 1.93e-6]"
+              },
+              {
+                "lo": 1497187032274790,
+                "hi": 1497187032301278,
+                "direction": 1,
+                "rho": "[3.4206440 +/- 4.35e-8]",
+                "eta": "[61.227254 +/- 3.04e-7]",
+                "slope": "[58250.99 +/- 9.46e-3]",
+                "fold": "[29.60714 +/- 5.56e-6]"
+              },
+              {
+                "lo": 1498813890557056,
+                "hi": 1498813890583544,
+                "direction": -1,
+                "rho": "[3.9346102 +/- 5.68e-8]",
+                "eta": "[64.422594 +/- 2.16e-7]",
+                "slope": "[-97100.56 +/- 8.81e-3]",
+                "fold": "[-50.11190 +/- 6.41e-6]"
+              },
+              {
+                "lo": 1500468945811944,
+                "hi": 1500468945835489,
+                "direction": 1,
+                "rho": "[4.2225036 +/- 4.31e-8]",
+                "eta": "[67.529361 +/- 6.23e-7]",
+                "slope": "[121891.78 +/- 6.76e-3]",
+                "fold": "[67.21169 +/- 1.54e-6]"
+              },
+              {
+                "lo": 1502291822369511,
+                "hi": 1502291822398942,
+                "direction": -1,
+                "rho": "[4.2241794 +/- 6.60e-8]",
+                "eta": "[70.700690 +/- 2.67e-7]",
+                "slope": "[-111964.5 +/- 0.0205]",
+                "fold": "[-67.29592 +/- 4.35e-6]"
+              },
+              {
+                "lo": 1504241019847175,
+                "hi": 1504241019882493,
+                "direction": 1,
+                "rho": "[3.9251542 +/- 4.70e-8]",
+                "eta": "[73.807289 +/- 7.39e-7]",
+                "slope": "[76225.0 +/- 0.0310]",
+                "fold": "[49.67136 +/- 5.49e-6]"
+              },
+              {
+                "lo": 1506395471499711,
+                "hi": 1506395471537971,
+                "direction": -1,
+                "rho": "[3.422232 +/- 3.96e-7]",
+                "eta": "[77.002767 +/- 5.22e-7]",
+                "slope": "[-42607.92 +/- 7.11e-3]",
+                "fold": "[-29.58598 +/- 4.38e-6]"
+              },
+              {
+                "lo": 1508533494714656,
+                "hi": 1508533494747030,
+                "direction": 1,
+                "rho": "[2.9717094 +/- 4.38e-8]",
+                "eta": "[80.056606 +/- 3.47e-7]",
+                "slope": "[26360.28 +/- 7.31e-3]",
+                "fold": "[18.55515 +/- 3.61e-6]"
+              },
+              {
+                "lo": 1510860059511121,
+                "hi": 1510860059540552,
+                "direction": -1,
+                "rho": "[2.7259330 +/- 5.84e-8]",
+                "eta": "[83.322337 +/- 5.30e-7]",
+                "slope": "[-19720.68 +/- 3.08e-3]",
+                "fold": "[-14.16059 +/- 1.01e-6]"
+              },
+              {
+                "lo": 1513073278856818,
+                "hi": 1513073278886249,
+                "direction": 1,
+                "rho": "[2.7833896 +/- 4.41e-8]",
+                "eta": "[86.327847 +/- 2.82e-7]",
+                "slope": "[19853.66 +/- 2.88e-3]",
+                "fold": "[15.21101 +/- 9.85e-7]"
+              },
+              {
+                "lo": 1515702614656066,
+                "hi": 1515702614682554,
+                "direction": -1,
+                "rho": "[3.1409740 +/- 2.23e-8]",
+                "eta": "[89.580601 +/- 1.91e-7]",
+                "slope": "[-25361.79 +/- 5.79e-3]",
+                "fold": "[-22.05653 +/- 5.39e-6]"
+              },
+              {
+                "lo": 1518834595641935,
+                "hi": 1518834595671366,
+                "direction": 1,
+                "rho": "[3.7378142 +/- 7.22e-8]",
+                "eta": "[92.652594 +/- 3.42e-7]",
+                "slope": "[32790.83 +/- 4.45e-3]",
+                "fold": "[41.01886 +/- 4.33e-6]"
+              },
+              {
+                "lo": 1532318324219080,
+                "hi": 1532318324272057,
+                "direction": -1,
+                "rho": "[4.7826178 +/- 1.77e-8]",
+                "eta": "[92.668538 +/- 7.29e-7]",
+                "slope": "[-75767.44 +/- 9.66e-3]",
+                "fold": "[118.42084 +/- 4.78e-6]"
+              },
+              {
+                "lo": 1536499026506464,
+                "hi": 1536499026556498,
+                "direction": 1,
+                "rho": "[4.7053496 +/- 4.60e-8]",
+                "eta": "[89.544520 +/- 4.51e-7]",
+                "slope": "[91478.7 +/- 0.0293]",
+                "fold": "[-109.52315 +/- 4.20e-6]"
+              },
+              {
+                "lo": 1540076636412907,
+                "hi": 1540076636462940,
+                "direction": -1,
+                "rho": "[4.6243319 +/- 4.10e-8]",
+                "eta": "[86.383890 +/- 7.99e-7]",
+                "slope": "[-93015.45 +/- 9.10e-3]",
+                "fold": "[100.93970 +/- 5.92e-6]"
+              },
+              {
+                "lo": 1543387138269993,
+                "hi": 1543387138320026,
+                "direction": 1,
+                "rho": "[4.5432445 +/- 2.60e-8]",
+                "eta": "[83.262959 +/- 6.43e-7]",
+                "slope": "[89134.01 +/- 5.87e-3]",
+                "fold": "[-92.97903 +/- 3.16e-6]"
+              },
+              {
+                "lo": 1546664006908538,
+                "hi": 1546664006958571,
+                "direction": -1,
+                "rho": "[4.4358167 +/- 3.54e-8]",
+                "eta": "[80.098625 +/- 4.30e-7]",
+                "slope": "[-80902.3 +/- 0.0124]",
+                "fold": "[83.42718 +/- 4.93e-6]"
+              },
+              {
+                "lo": 1549870526872467,
+                "hi": 1549870526925443,
+                "direction": 1,
+                "rho": "[4.2691095 +/- 6.77e-8]",
+                "eta": "[76.983213 +/- 8.11e-7]",
+                "slope": "[68533.4 +/- 0.0324]",
+                "fold": "[-70.43648 +/- 5.34e-6]"
+              },
+              {
+                "lo": 1553140578642281,
+                "hi": 1553140578698200,
+                "direction": -1,
+                "rho": "[3.997341 +/- 4.26e-7]",
+                "eta": "[73.808718 +/- 8.15e-7]",
+                "slope": "[-51688.6 +/- 0.0334]",
+                "fold": "[53.46289 +/- 5.94e-6]"
+              },
+              {
+                "lo": 1556346293764571,
+                "hi": 1556346293823433,
+                "direction": 1,
+                "rho": "[3.608654 +/- 5.10e-7]",
+                "eta": "[70.713681 +/- 7.57e-7]",
+                "slope": "[34617.67 +/- 8.00e-3]",
+                "fold": "[-35.87380 +/- 8.85e-6]"
+              },
+              {
+                "lo": 1559737043128834,
+                "hi": 1559737043187697,
+                "direction": -1,
+                "rho": "[3.081739 +/- 5.23e-7]",
+                "eta": "[67.496138 +/- 5.87e-7]",
+                "slope": "[-19214.67 +/- 8.24e-3]",
+                "fold": "[20.82261 +/- 8.78e-6]"
+              },
+              {
+                "lo": 1563047980624318,
+                "hi": 1563047980683180,
+                "direction": 1,
+                "rho": "[2.523697 +/- 2.16e-7]",
+                "eta": "[64.489909 +/- 6.47e-7]",
+                "slope": "[10196.45 +/- 4.43e-3]",
+                "fold": "[-11.33623 +/- 3.43e-6]"
+              },
+              {
+                "lo": 1567196053331112,
+                "hi": 1567196053392917,
+                "direction": -1,
+                "rho": "[1.945841 +/- 5.25e-7]",
+                "eta": "[61.093595 +/- 5.82e-7]",
+                "slope": "[-4323.60 +/- 4.58e-3]",
+                "fold": "[6.11005 +/- 6.40e-6]"
+              },
+              {
+                "lo": 1571301320261727,
+                "hi": 1571301320329418,
+                "direction": 1,
+                "rho": "[1.7200600 +/- 6.72e-8]",
+                "eta": "[58.339340 +/- 9.29e-7]",
+                "slope": "[2627.837 +/- 8.46e-4]",
+                "fold": "[-4.20880 +/- 1.85e-6]"
+              },
+              {
+                "lo": 1579029809500629,
+                "hi": 1579029809621297,
+                "direction": -1,
+                "rho": "[2.376602 +/- 2.48e-7]",
+                "eta": "[54.87532 +/- 1.56e-6]",
+                "slope": "[-3502.48 +/- 7.00e-3]",
+                "fold": "[9.82978 +/- 7.08e-6]"
+              },
+              {
+                "lo": 1587854437072876,
+                "hi": 1587854437149397,
+                "direction": 1,
+                "rho": "[3.2076943 +/- 9.18e-8]",
+                "eta": "[51.878446 +/- 5.83e-7]",
+                "slope": "[9043.19 +/- 3.02e-3]",
+                "fold": "[-23.65700 +/- 3.57e-6]"
+              },
+              {
+                "lo": 1595362254303646,
+                "hi": 1595362254371337,
+                "direction": -1,
+                "rho": "[2.591647 +/- 3.86e-7]",
+                "eta": "[48.613637 +/- 5.72e-7]",
+                "slope": "[-5631.61 +/- 2.99e-3]",
+                "fold": "[12.39872 +/- 6.80e-6]"
+              },
+              {
+                "lo": 1601451897176966,
+                "hi": 1601451897241715,
+                "direction": 1,
+                "rho": "[1.594285 +/- 4.52e-7]",
+                "eta": "[45.810724 +/- 8.09e-7]",
+                "slope": "[1836.47 +/- 3.13e-3]",
+                "fold": "[-3.47557 +/- 2.84e-6]"
+              },
+              {
+                "lo": 1617826549869175,
+                "hi": 1617826550010445,
+                "direction": -1,
+                "rho": "[0.755783 +/- 1.57e-7]",
+                "eta": "[41.323886 +/- 8.60e-7]",
+                "slope": "[-158.972 +/- 4.92e-4]",
+                "fold": "[2.19433 +/- 2.32e-6]"
+              },
+              {
+                "lo": 1641616500198940,
+                "hi": 1641616500369641,
+                "direction": 1,
+                "rho": "[1.972949 +/- 4.90e-7]",
+                "eta": "[39.432121 +/- 5.68e-7]",
+                "slope": "[471.008 +/- 6.63e-4]",
+                "fold": "[-5.92298 +/- 2.88e-6]"
+              },
+              {
+                "lo": 1811259057299799,
+                "hi": 1811259057355718,
+                "direction": -1,
+                "rho": "[2.2015540 +/- 6.18e-8]",
+                "eta": "[39.394624 +/- 1.28e-7]",
+                "slope": "[-1349.038 +/- 2.27e-4]",
+                "fold": "[-7.836744 +/- 8.57e-7]"
+              },
+              {
+                "lo": 1826932192387668,
+                "hi": 1826932192431814,
+                "direction": 1,
+                "rho": "[2.8013874 +/- 3.00e-8]",
+                "eta": "[42.3468039 +/- 8.82e-8]",
+                "slope": "[3240.571 +/- 4.31e-4]",
+                "fold": "[15.503949 +/- 8.91e-7]"
+              },
+              {
+                "lo": 1841298512018443,
+                "hi": 1841298512077306,
+                "direction": -1,
+                "rho": "[2.5544236 +/- 6.47e-8]",
+                "eta": "[45.637483 +/- 1.80e-7]",
+                "slope": "[-2927.567 +/- 6.63e-4]",
+                "fold": "[-11.73027 +/- 1.78e-6]"
+              },
+              {
+                "lo": 1851158079480506,
+                "hi": 1851158079527596,
+                "direction": 1,
+                "rho": "[1.9197838 +/- 6.94e-8]",
+                "eta": "[48.521992 +/- 6.29e-7]",
+                "slope": "[2083.965 +/- 6.26e-4]",
+                "fold": "[5.93429 +/- 4.14e-6]"
+              },
+              {
+                "lo": 1859298465929769,
+                "hi": 1859298465959201,
+                "direction": -1,
+                "rho": "[1.70127645 +/- 7.39e-9]",
+                "eta": "[52.0613415 +/- 8.94e-8]",
+                "slope": "[-2356.461 +/- 5.05e-4]",
+                "fold": "[-4.094959 +/- 3.60e-7]"
+              },
+              {
+                "lo": 1863887422680678,
+                "hi": 1863887422710109,
+                "direction": 1,
+                "rho": "[1.9494338 +/- 5.05e-8]",
+                "eta": "[54.811117 +/- 5.38e-7]",
+                "slope": "[3849.025 +/- 3.13e-4]",
+                "fold": "[6.134671 +/- 5.32e-7]"
+              },
+              {
+                "lo": 1868550010064192,
+                "hi": 1868550010093623,
+                "direction": -1,
+                "rho": "[2.5095801 +/- 6.59e-8]",
+                "eta": "[58.208077 +/- 5.48e-7]",
+                "slope": "[-9016.41 +/- 4.09e-3]",
+                "fold": "[-11.159099 +/- 7.65e-7]"
+              },
+              {
+                "lo": 1872205408608834,
+                "hi": 1872205408638265,
+                "direction": 1,
+                "rho": "[3.0866521 +/- 4.59e-8]",
+                "eta": "[61.213200 +/- 2.29e-7]",
+                "slope": "[17604.40 +/- 4.17e-3]",
+                "fold": "[20.92982 +/- 3.30e-6]"
+              },
+              {
+                "lo": 1875913195020171,
+                "hi": 1875913195046659,
+                "direction": -1,
+                "rho": "[3.6703357 +/- 4.82e-8]",
+                "eta": "[64.428786 +/- 2.42e-7]",
+                "slope": "[-33651.83 +/- 6.14e-3]",
+                "fold": "[-38.22520 +/- 2.72e-6]"
+              },
+              {
+                "lo": 1879471718140929,
+                "hi": 1879471718164474,
+                "direction": 1,
+                "rho": "[4.1073959 +/- 5.77e-8]",
+                "eta": "[67.527516 +/- 5.20e-7]",
+                "slope": "[51300.66 +/- 4.46e-3]",
+                "fold": "[59.79685 +/- 2.72e-6]"
+              },
+              {
+                "lo": 1883259351226442,
+                "hi": 1883259351249987,
+                "direction": -1,
+                "rho": "[4.34297129 +/- 7.26e-9]",
+                "eta": "[70.6990041 +/- 8.29e-8]",
+                "slope": "[-61580.83 +/- 2.67e-3]",
+                "fold": "[-75.915871 +/- 5.37e-7]"
+              },
+              {
+                "lo": 1887270378301482,
+                "hi": 1887270378327970,
+                "direction": 1,
+                "rho": "[4.3074224 +/- 5.13e-8]",
+                "eta": "[73.813775 +/- 2.46e-7]",
+                "slope": "[54302.88 +/- 4.64e-3]",
+                "fold": "[73.25587 +/- 4.48e-6]"
+              },
+              {
+                "lo": 1891813773166339,
+                "hi": 1891813773195770,
+                "direction": -1,
+                "rho": "[4.0036348 +/- 4.79e-8]",
+                "eta": "[76.987609 +/- 5.96e-7]",
+                "slope": "[-35170.26 +/- 3.13e-3]",
+                "fold": "[-53.76873 +/- 5.12e-6]"
+              },
+              {
+                "lo": 1896957344472926,
+                "hi": 1896957344505301,
+                "direction": 1,
+                "rho": "[3.5499304 +/- 6.43e-8]",
+                "eta": "[80.081032 +/- 1.83e-7]",
+                "slope": "[18390.35 +/- 2.03e-3]",
+                "fold": "[33.82655 +/- 3.61e-6]"
+              },
+              {
+                "lo": 1904826877658162,
+                "hi": 1904826877702309,
+                "direction": -1,
+                "rho": "[3.0691721 +/- 6.16e-8]",
+                "eta": "[83.3009479 +/- 9.57e-8]",
+                "slope": "[-4937.093 +/- 5.57e-4]",
+                "fold": "[-20.448603 +/- 7.74e-7]"
+              },
+              {
+                "lo": 1912832360508431,
+                "hi": 1912832360561407,
+                "direction": 1,
+                "rho": "[2.9291487 +/- 3.96e-8]",
+                "eta": "[83.308695 +/- 3.59e-7]",
+                "slope": "[4749.302 +/- 3.93e-4]",
+                "fold": "[-17.623794 +/- 7.63e-7]"
+              },
+              {
+                "lo": 1919341372211944,
+                "hi": 1919341372235489,
+                "direction": -1,
+                "rho": "[3.02946273 +/- 9.50e-9]",
+                "eta": "[80.0597936 +/- 9.05e-8]",
+                "slope": "[-14170.538 +/- 4.03e-4]",
+                "fold": "[19.714078 +/- 5.51e-7]"
+              },
+              {
+                "lo": 1923041806511978,
+                "hi": 1923041806529637,
+                "direction": 1,
+                "rho": "[3.2349663 +/- 2.21e-8]",
+                "eta": "[77.0100058 +/- 7.85e-8]",
+                "slope": "[22358.051 +/- 6.10e-4]",
+                "fold": "[-24.342367 +/- 3.42e-7]"
+              },
+              {
+                "lo": 1926291459615864,
+                "hi": 1926291459630579,
+                "direction": -1,
+                "rho": "[3.53116927 +/- 7.76e-9]",
+                "eta": "[73.7972695 +/- 5.26e-8]",
+                "slope": "[-34941.453 +/- 6.52e-4]",
+                "fold": "[33.179873 +/- 8.01e-7]"
+              },
+              {
+                "lo": 1929106004858363,
+                "hi": 1929106004873078,
+                "direction": 1,
+                "rho": "[3.83365739 +/- 9.62e-9]",
+                "eta": "[70.7079451 +/- 6.04e-8]",
+                "slope": "[51585.37 +/- 9.97e-4]",
+                "fold": "[-45.197662 +/- 6.21e-7]"
+              },
+              {
+                "lo": 1931784759647108,
+                "hi": 1931784759661824,
+                "direction": -1,
+                "rho": "[4.05918553 +/- 9.16e-9]",
+                "eta": "[67.5266748 +/- 7.06e-8]",
+                "slope": "[-70308.02 +/- 3.58e-3]",
+                "fold": "[56.936203 +/- 6.94e-7]"
+              },
+              {
+                "lo": 1934209408014323,
+                "hi": 1934209408026095,
+                "direction": 1,
+                "rho": "[4.08750791 +/- 4.71e-9]",
+                "eta": "[64.4197176 +/- 7.04e-8]",
+                "slope": "[77996.51 +/- 3.94e-3]",
+                "fold": "[-58.565307 +/- 2.68e-7]"
+              },
+              {
+                "lo": 1936515804726920,
+                "hi": 1936515804738692,
+                "direction": -1,
+                "rho": "[3.85849629 +/- 7.51e-9]",
+                "eta": "[61.2395006 +/- 5.35e-8]",
+                "slope": "[-65951.31 +/- 3.20e-3]",
+                "fold": "[46.405271 +/- 6.21e-7]"
+              },
+              {
+                "lo": 1938629498323598,
+                "hi": 1938629498335370,
+                "direction": 1,
+                "rho": "[3.3978659 +/- 9.77e-9]",
+                "eta": "[58.1540728 +/- 4.54e-8]",
+                "slope": "[43223.431 +/- 8.17e-4]",
+                "fold": "[-28.847117 +/- 7.64e-7]"
+              },
+              {
+                "lo": 1940804105319215,
+                "hi": 1940804105330988,
+                "direction": -1,
+                "rho": "[2.7310575 +/- 5.30e-8]",
+                "eta": "[54.9081242 +/- 6.17e-8]",
+                "slope": "[-20885.761 +/- 8.42e-4]",
+                "fold": "[14.388771 +/- 6.59e-7]"
+              },
+              {
+                "lo": 1942829940670317,
+                "hi": 1942829940682089,
+                "direction": 1,
+                "rho": "[2.06903965 +/- 6.85e-9]",
+                "eta": "[51.9813540 +/- 5.83e-8]",
+                "slope": "[9861.378 +/- 5.13e-4]",
+                "fold": "[-6.679085 +/- 4.81e-7]"
+              },
+              {
+                "lo": 1945706183778138,
+                "hi": 1945706183789911,
+                "direction": -1,
+                "rho": "[1.40674231 +/- 3.98e-9]",
+                "eta": "[48.3643110 +/- 5.74e-8]",
+                "slope": "[-3037.3269 +/- 9.23e-5]",
+                "fold": "[3.345559 +/- 1.54e-7]"
+              },
+              {
+                "lo": 1948353107032258,
+                "hi": 1948353107049917,
+                "direction": 1,
+                "rho": "[1.37433150 +/- 8.58e-9]",
+                "eta": "[45.8986322 +/- 6.39e-8]",
+                "slope": "[1989.310 +/- 5.05e-4]",
+                "fold": "[-2.324501 +/- 4.78e-7]"
+              },
+              {
+                "lo": 1954788717092994,
+                "hi": 1954788717110653,
+                "direction": -1,
+                "rho": "[2.6221287 +/- 5.46e-8]",
+                "eta": "[42.3330812 +/- 5.80e-8]",
+                "slope": "[-7010.361 +/- 2.13e-4]",
+                "fold": "[12.810241 +/- 1.92e-7]"
+              },
+              {
+                "lo": 1959109855247684,
+                "hi": 1959109855259457,
+                "direction": 1,
+                "rho": "[2.16364047 +/- 6.79e-9]",
+                "eta": "[39.4000992 +/- 1.71e-8]",
+                "slope": "[6442.608 +/- 1.32e-4]",
+                "fold": "[-7.490897 +/- 2.43e-7]"
+              },
+              {
+                "lo": 2018308626204978,
+                "hi": 2018308626228523,
+                "direction": -1,
+                "rho": "[1.35977242 +/- 8.13e-9]",
+                "eta": "[29.4924796 +/- 5.68e-8]",
+                "slope": "[-516.9778 +/- 3.18e-5]",
+                "fold": "[3.181809 +/- 5.12e-7]"
+              },
+              {
+                "lo": 2031616427583833,
+                "hi": 2031616427595605,
+                "direction": 1,
+                "rho": "[2.02982155 +/- 4.37e-9]",
+                "eta": "[26.85534347 +/- 6.99e-9]",
+                "slope": "[1570.7929 +/- 1.02e-5]",
+                "fold": "[-6.3625866 +/- 6.09e-8]"
+              },
+              {
+                "lo": 2194385065381450,
+                "hi": 2194385065455028,
+                "direction": -1,
+                "rho": "[2.1678127 +/- 2.42e-8]",
+                "eta": "[26.8331130 +/- 6.79e-8]",
+                "slope": "[-299.8249 +/- 4.27e-5]",
+                "fold": "[-7.528360 +/- 2.99e-7]"
+              },
+              {
+                "lo": 2223458878086310,
+                "hi": 2223458878154002,
+                "direction": 1,
+                "rho": "[1.3608478 +/- 4.25e-8]",
+                "eta": "[27.0556563 +/- 9.07e-8]",
+                "slope": "[187.4573 +/- 3.80e-5]",
+                "fold": "[-2.257762 +/- 4.19e-7]"
+              },
+              {
+                "lo": 2254101229553442,
+                "hi": 2254101229571101,
+                "direction": -1,
+                "rho": "[1.54064558 +/- 7.79e-9]",
+                "eta": "[23.28579061 +/- 9.86e-9]",
+                "slope": "[-640.0704 +/- 5.41e-5]",
+                "fold": "[3.8756411 +/- 5.80e-8]"
+              },
+              {
+                "lo": 2269874113720530,
+                "hi": 2269874113735246,
+                "direction": 1,
+                "rho": "[2.04039037 +/- 5.33e-9]",
+                "eta": "[20.57030981 +/- 7.11e-9]",
+                "slope": "[1279.76644 +/- 8.06e-6]",
+                "fold": "[-6.4467769 +/- 8.10e-8]"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "bits": 192,
+        "rows": [
+          {
+            "k": 0,
+            "boxes": 1,
+            "roots": []
+          },
+          {
+            "k": 1,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 2,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 3,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 4,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 5,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 6,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 7,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 8,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 9,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 10,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 11,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 12,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 13,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 14,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 15,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 16,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 17,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 18,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 19,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 20,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 21,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 22,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 23,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 24,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 25,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 26,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 27,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 28,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 29,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 30,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 31,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 32,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 33,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 34,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 35,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 36,
+            "boxes": 8,
+            "roots": []
+          },
+          {
+            "k": 37,
+            "boxes": 133,
+            "roots": [
+              {
+                "lo": 1024489072698425,
+                "hi": 1024489072705152,
+                "direction": -1,
+                "rho": "[2.0333644389 +/- 2.00e-11]",
+                "eta": "[8.0051650515 +/- 2.10e-11]",
+                "slope": "[-27.357855737 +/- 5.93e-10]",
+                "fold": "[-6.390719638 +/- 5.98e-10]"
+              },
+              {
+                "lo": 1760985776885998,
+                "hi": 1760985776892726,
+                "direction": 1,
+                "rho": "[1.52809391860 +/- 8.93e-12]",
+                "eta": "[10.7148457972 +/- 4.00e-11]",
+                "slope": "[13.411199943 +/- 5.73e-10]",
+                "fold": "[3.821904745 +/- 4.43e-10]"
+              }
+            ]
+          },
+          {
+            "k": 38,
+            "boxes": 393,
+            "roots": [
+              {
+                "lo": 1171955096298758,
+                "hi": 1171955096315575,
+                "direction": -1,
+                "rho": "[1.2986529027 +/- 7.78e-11]",
+                "eta": "[14.521914394 +/- 7.19e-10]",
+                "slope": "[-15.00382136 +/- 7.07e-9]",
+                "fold": "[-1.95338064 +/- 4.36e-9]"
+              },
+              {
+                "lo": 2246009088378849,
+                "hi": 2246009088395667,
+                "direction": 1,
+                "rho": "[1.2979373725 +/- 9.77e-11]",
+                "eta": "[14.522313161 +/- 4.04e-10]",
+                "slope": "[8.84657310 +/- 5.62e-9]",
+                "fold": "[-1.94990551 +/- 2.32e-9]"
+              }
+            ]
+          },
+          {
+            "k": 39,
+            "boxes": 715,
+            "roots": [
+              {
+                "lo": 1402320715653713,
+                "hi": 1402320715673894,
+                "direction": -1,
+                "rho": "[1.477793009 +/- 6.87e-10]",
+                "eta": "[20.72040731 +/- 4.29e-9]",
+                "slope": "[-77.483613 +/- 4.15e-7]",
+                "fold": "[-2.8491617 +/- 2.21e-8]"
+              },
+              {
+                "lo": 1522524985333067,
+                "hi": 1522524985356612,
+                "direction": 1,
+                "rho": "[1.887660171 +/- 8.55e-10]",
+                "eta": "[23.38253681 +/- 2.13e-9]",
+                "slope": "[112.453991 +/- 2.43e-7]",
+                "fold": "[5.7242438 +/- 4.39e-8]"
+              },
+              {
+                "lo": 1933848862298010,
+                "hi": 1933848862308101,
+                "direction": -1,
+                "rho": "[1.690915682 +/- 1.49e-10]",
+                "eta": "[23.333957953 +/- 6.16e-10]",
+                "slope": "[-96.5523175 +/- 4.54e-8]",
+                "fold": "[4.58705640 +/- 3.44e-9]"
+              },
+              {
+                "lo": 2034801231802764,
+                "hi": 2034801231809491,
+                "direction": 1,
+                "rho": "[1.3058145410 +/- 7.02e-11]",
+                "eta": "[20.801139359 +/- 5.52e-10]",
+                "slope": "[69.8091001 +/- 3.15e-8]",
+                "fold": "[-1.98819009 +/- 5.79e-9]"
+              }
+            ]
+          },
+          {
+            "k": 40,
+            "boxes": 1203,
+            "roots": [
+              {
+                "lo": 1465958771393223,
+                "hi": 1465958771420132,
+                "direction": -1,
+                "rho": "[1.87656395 +/- 5.09e-9]",
+                "eta": "[26.88533563 +/- 9.26e-9]",
+                "slope": "[-374.37011 +/- 3.51e-6]",
+                "fold": "[-5.2263888 +/- 7.38e-8]"
+              },
+              {
+                "lo": 1518158897746940,
+                "hi": 1518158897780576,
+                "direction": 1,
+                "rho": "[2.83967369 +/- 3.67e-9]",
+                "eta": "[29.78301773 +/- 8.46e-9]",
+                "slope": "[699.70863 +/- 4.76e-6]",
+                "fold": "[16.1450407 +/- 6.08e-8]"
+              },
+              {
+                "lo": 1907136060912959,
+                "hi": 1907136060936505,
+                "direction": -1,
+                "rho": "[2.707704822 +/- 7.95e-10]",
+                "eta": "[29.77361425 +/- 6.53e-9]",
+                "slope": "[-446.93980 +/- 5.64e-6]",
+                "fold": "[14.0356078 +/- 2.03e-8]"
+              },
+              {
+                "lo": 1967422495492392,
+                "hi": 1967422495502483,
+                "direction": 1,
+                "rho": "[2.078475423 +/- 9.12e-10]",
+                "eta": "[26.84704459 +/- 4.57e-9]",
+                "slope": "[472.848967 +/- 7.74e-7]",
+                "fold": "[-6.7569296 +/- 2.10e-8]"
+              }
+            ]
+          },
+          {
+            "k": 41,
+            "boxes": 11632,
+            "roots": [
+              {
+                "lo": 1183958892453195,
+                "hi": 1183958892470013,
+                "direction": -1,
+                "rho": "[2.02954227 +/- 1.96e-9]",
+                "eta": "[20.57220736 +/- 3.81e-9]",
+                "slope": "[-463.08406 +/- 5.83e-6]",
+                "fold": "[-6.3603727 +/- 5.22e-8]"
+              },
+              {
+                "lo": 1235198220292863,
+                "hi": 1235198220336589,
+                "direction": 1,
+                "rho": "[1.26809641 +/- 5.19e-9]",
+                "eta": "[23.1596508 +/- 1.04e-8]",
+                "slope": "[89.20839 +/- 6.64e-6]",
+                "fold": "[2.8950024 +/- 6.15e-8]"
+              },
+              {
+                "lo": 1434356875408587,
+                "hi": 1434356875516221,
+                "direction": -1,
+                "rho": "[1.3162398 +/- 7.66e-8]",
+                "eta": "[27.078658 +/- 1.27e-7]",
+                "slope": "[-127.1760 +/- 4.46e-5]",
+                "fold": "[-2.038959 +/- 8.10e-7]"
+              },
+              {
+                "lo": 1451828761447701,
+                "hi": 1451828761504883,
+                "direction": 1,
+                "rho": "[0.7585874 +/- 4.02e-8]",
+                "eta": "[28.7674602 +/- 5.36e-8]",
+                "slope": "[104.7426 +/- 2.02e-5]",
+                "fold": "[2.194177 +/- 4.68e-7]"
+              },
+              {
+                "lo": 1473308127233234,
+                "hi": 1473308127260143,
+                "direction": -1,
+                "rho": "[1.2599463 +/- 3.30e-8]",
+                "eta": "[33.3938830 +/- 5.14e-8]",
+                "slope": "[-760.6323 +/- 6.79e-5]",
+                "fold": "[-1.765970 +/- 5.40e-7]"
+              },
+              {
+                "lo": 1481462235657789,
+                "hi": 1481462235688061,
+                "direction": 1,
+                "rho": "[1.8362877 +/- 3.70e-8]",
+                "eta": "[35.9375222 +/- 7.67e-8]",
+                "slope": "[1612.787 +/- 2.99e-4]",
+                "fold": "[5.403120 +/- 6.51e-7]"
+              },
+              {
+                "lo": 1491533062078787,
+                "hi": 1491533062105695,
+                "direction": -1,
+                "rho": "[2.6234283 +/- 4.48e-8]",
+                "eta": "[39.3482177 +/- 6.48e-8]",
+                "slope": "[-4426.779 +/- 3.52e-4]",
+                "fold": "[-12.659370 +/- 3.75e-7]"
+              },
+              {
+                "lo": 1500670305229443,
+                "hi": 1500670305256352,
+                "direction": 1,
+                "rho": "[3.23959422 +/- 9.19e-9]",
+                "eta": "[42.3707121 +/- 6.16e-8]",
+                "slope": "[7658.160 +/- 3.90e-4]",
+                "fold": "[24.545406 +/- 5.51e-7]"
+              },
+              {
+                "lo": 1512068414761571,
+                "hi": 1512068414791843,
+                "direction": -1,
+                "rho": "[3.72339355 +/- 6.05e-9]",
+                "eta": "[45.5778456 +/- 5.38e-8]",
+                "slope": "[-9774.219 +/- 2.16e-4]",
+                "fold": "[-40.366926 +/- 4.86e-7]"
+              },
+              {
+                "lo": 1533317064041910,
+                "hi": 1533317064146182,
+                "direction": 1,
+                "rho": "[3.7688281 +/- 4.17e-8]",
+                "eta": "[48.6710596 +/- 8.49e-8]",
+                "slope": "[1941.867 +/- 3.38e-4]",
+                "fold": "[42.34163 +/- 3.47e-6]"
+              },
+              {
+                "lo": 1543769242562959,
+                "hi": 1543769242727775,
+                "direction": -1,
+                "rho": "[3.5331672 +/- 4.00e-8]",
+                "eta": "[48.664590 +/- 4.81e-7]",
+                "slope": "[-1428.910 +/- 6.91e-4]",
+                "fold": "[33.24816 +/- 6.04e-6]"
+              },
+              {
+                "lo": 1569805918152937,
+                "hi": 1569805918216844,
+                "direction": 1,
+                "rho": "[2.7498110 +/- 3.38e-8]",
+                "eta": "[45.621454 +/- 3.30e-7]",
+                "slope": "[2408.571 +/- 3.19e-4]",
+                "fold": "[-14.53251 +/- 2.28e-6]"
+              },
+              {
+                "lo": 1589919003787296,
+                "hi": 1589919003854568,
+                "direction": -1,
+                "rho": "[2.1726412 +/- 2.29e-8]",
+                "eta": "[42.282634 +/- 4.61e-7]",
+                "slope": "[-1201.087 +/- 1.28e-4]",
+                "fold": "[7.861950 +/- 6.20e-7]"
+              },
+              {
+                "lo": 1609506725412542,
+                "hi": 1609506725486541,
+                "direction": 1,
+                "rho": "[1.6895571 +/- 6.13e-8]",
+                "eta": "[39.498282 +/- 1.23e-7]",
+                "slope": "[554.4263 +/- 7.69e-5]",
+                "fold": "[-4.024747 +/- 8.04e-7]"
+              },
+              {
+                "lo": 1765266665534943,
+                "hi": 1765266665669487,
+                "direction": -1,
+                "rho": "[0.6962964 +/- 4.38e-8]",
+                "eta": "[34.445489 +/- 4.29e-7]",
+                "slope": "[-19.79509 +/- 3.53e-6]",
+                "fold": "[1.868731 +/- 2.50e-7]"
+              },
+              {
+                "lo": 1820779476744700,
+                "hi": 1820779476825426,
+                "direction": 1,
+                "rho": "[1.6554377 +/- 6.12e-8]",
+                "eta": "[35.8899581 +/- 8.10e-8]",
+                "slope": "[193.0570 +/- 2.82e-5]",
+                "fold": "[4.407478 +/- 4.48e-7]"
+              },
+              {
+                "lo": 1860465967138131,
+                "hi": 1860465967168403,
+                "direction": -1,
+                "rho": "[2.73187811 +/- 4.42e-9]",
+                "eta": "[39.3395941 +/- 6.11e-8]",
+                "slope": "[-1778.7258 +/- 4.38e-5]",
+                "fold": "[-14.252376 +/- 1.50e-7]"
+              },
+              {
+                "lo": 1883154539399402,
+                "hi": 1883154539429674,
+                "direction": 1,
+                "rho": "[3.34073380 +/- 3.52e-9]",
+                "eta": "[42.3747816 +/- 5.75e-8]",
+                "slope": "[3665.1566 +/- 4.64e-5]",
+                "fold": "[27.259538 +/- 5.93e-7]"
+              },
+              {
+                "lo": 1934684702407408,
+                "hi": 1934684702424226,
+                "direction": -1,
+                "rho": "[3.06437967 +/- 4.97e-9]",
+                "eta": "[42.36251244 +/- 7.64e-9]",
+                "slope": "[-4434.1733 +/- 5.31e-5]",
+                "fold": "[20.4480374 +/- 7.92e-8]"
+              },
+              {
+                "lo": 1946043593361238,
+                "hi": 1946043593371328,
+                "direction": 1,
+                "rho": "[2.36281442 +/- 2.14e-9]",
+                "eta": "[39.37403770 +/- 7.61e-9]",
+                "slope": "[2924.5823 +/- 2.39e-5]",
+                "fold": "[-9.4539437 +/- 5.42e-8]"
+              },
+              {
+                "lo": 1957284071621905,
+                "hi": 1957284071635359,
+                "direction": -1,
+                "rho": "[1.59807105 +/- 2.14e-9]",
+                "eta": "[35.87193334 +/- 7.82e-9]",
+                "slope": "[-1119.6451 +/- 3.27e-5]",
+                "fold": "[4.1324764 +/- 6.19e-8]"
+              },
+              {
+                "lo": 1965273091337243,
+                "hi": 1965273091350697,
+                "direction": 1,
+                "rho": "[1.17086493 +/- 3.89e-9]",
+                "eta": "[33.45290881 +/- 9.40e-9]",
+                "slope": "[630.23703 +/- 5.00e-6]",
+                "fold": "[-1.3358553 +/- 5.59e-8]"
+              },
+              {
+                "lo": 1983813683309625,
+                "hi": 1983813683329806,
+                "direction": -1,
+                "rho": "[1.04302915 +/- 6.00e-9]",
+                "eta": "[29.2697798 +/- 2.04e-8]",
+                "slope": "[-288.21597 +/- 4.75e-6]",
+                "fold": "[2.3821224 +/- 4.63e-8]"
+              },
+              {
+                "lo": 2003836715381213,
+                "hi": 2003836715408122,
+                "direction": 1,
+                "rho": "[1.71502763 +/- 6.59e-9]",
+                "eta": "[26.9247891 +/- 2.56e-8]",
+                "slope": "[400.00745 +/- 8.14e-6]",
+                "fold": "[-4.1781403 +/- 8.99e-8]"
+              },
+              {
+                "lo": 2179545896724763,
+                "hi": 2179545896771853,
+                "direction": -1,
+                "rho": "[1.15918367 +/- 7.35e-9]",
+                "eta": "[23.08712495 +/- 9.55e-9]",
+                "slope": "[-50.98086 +/- 1.17e-6]",
+                "fold": "[2.6115473 +/- 6.02e-8]"
+              },
+              {
+                "lo": 2234165082195542,
+                "hi": 2234165082208996,
+                "direction": 1,
+                "rho": "[2.02920133 +/- 4.06e-9]",
+                "eta": "[20.57226744 +/- 2.10e-9]",
+                "slope": "[473.11470 +/- 1.65e-6]",
+                "fold": "[-6.3576709 +/- 3.44e-8]"
+              }
+            ]
+          },
+          {
+            "k": 42,
+            "boxes": 31352,
+            "roots": [
+              {
+                "lo": 1147195895313301,
+                "hi": 1147195895330120,
+                "direction": -1,
+                "rho": "[2.04072249 +/- 4.76e-9]",
+                "eta": "[20.5702521 +/- 5.33e-8]",
+                "slope": "[-1234.0517 +/- 3.77e-5]",
+                "fold": "[-6.4494357 +/- 7.30e-8]"
+              },
+              {
+                "lo": 1163495113553119,
+                "hi": 1163495113583392,
+                "direction": 1,
+                "rho": "[1.5407889 +/- 2.35e-8]",
+                "eta": "[23.2858423 +/- 1.98e-8]",
+                "slope": "[621.5087 +/- 2.41e-5]",
+                "fold": "[3.876260 +/- 4.06e-7]"
+              },
+              {
+                "lo": 1194601135619511,
+                "hi": 1194601135723781,
+                "direction": -1,
+                "rho": "[1.3528906 +/- 3.58e-8]",
+                "eta": "[27.059618 +/- 2.69e-7]",
+                "slope": "[-193.6379 +/- 8.42e-5]",
+                "fold": "[-2.218519 +/- 7.65e-7]"
+              },
+              {
+                "lo": 1229834879151442,
+                "hi": 1229834879279257,
+                "direction": 1,
+                "rho": "[2.2275353 +/- 6.34e-8]",
+                "eta": "[26.824651 +/- 5.32e-7]",
+                "slope": "[288.1865 +/- 8.92e-5]",
+                "fold": "[-8.080928 +/- 5.27e-7]"
+              },
+              {
+                "lo": 1392497716127377,
+                "hi": 1392497716161013,
+                "direction": -1,
+                "rho": "[2.0344169 +/- 4.22e-8]",
+                "eta": "[26.8545366 +/- 4.85e-8]",
+                "slope": "[-1108.2238 +/- 5.60e-5]",
+                "fold": "[-6.399094 +/- 1.88e-7]"
+              },
+              {
+                "lo": 1413026989323284,
+                "hi": 1413026989407374,
+                "direction": 1,
+                "rho": "[1.1905131 +/- 7.10e-8]",
+                "eta": "[29.392963 +/- 3.48e-7]",
+                "slope": "[201.7454 +/- 7.65e-5]",
+                "fold": "[2.686564 +/- 6.00e-7]"
+              },
+              {
+                "lo": 1478519031513386,
+                "hi": 1478519031540295,
+                "direction": -1,
+                "rho": "[2.0280651 +/- 5.00e-8]",
+                "eta": "[39.422024 +/- 3.10e-7]",
+                "slope": "[-6784.617 +/- 7.74e-4]",
+                "fold": "[-6.34867 +/- 2.93e-6]"
+              },
+              {
+                "lo": 1481642469058519,
+                "hi": 1481642469085428,
+                "direction": 1,
+                "rho": "[2.8415997 +/- 4.89e-8]",
+                "eta": "[42.349515 +/- 5.19e-7]",
+                "slope": "[13814.061 +/- 8.43e-4]",
+                "fold": "[16.17795 +/- 2.03e-6]"
+              },
+              {
+                "lo": 1485987228562173,
+                "hi": 1485987228615990,
+                "direction": -1,
+                "rho": "[2.434252 +/- 3.51e-7]",
+                "eta": "[45.649328 +/- 7.71e-7]",
+                "slope": "[-7173.55 +/- 5.79e-3]",
+                "fold": "[-10.25381 +/- 4.00e-6]"
+              },
+              {
+                "lo": 1489333839585310,
+                "hi": 1489333839625673,
+                "direction": 1,
+                "rho": "[1.6731912 +/- 8.42e-8]",
+                "eta": "[48.461589 +/- 6.43e-7]",
+                "slope": "[4518.00 +/- 4.04e-3]",
+                "fold": "[4.49642 +/- 3.69e-6]"
+              },
+              {
+                "lo": 1492165140209569,
+                "hi": 1492165140236477,
+                "direction": -1,
+                "rho": "[1.7136049 +/- 4.42e-8]",
+                "eta": "[52.057921 +/- 1.70e-7]",
+                "slope": "[-6938.193 +/- 9.20e-4]",
+                "fold": "[-4.169494 +/- 8.23e-7]"
+              },
+              {
+                "lo": 1493854357618031,
+                "hi": 1493854357648304,
+                "direction": 1,
+                "rho": "[2.1470262 +/- 5.38e-8]",
+                "eta": "[54.845196 +/- 5.42e-7]",
+                "slope": "[12907.36 +/- 4.81e-3]",
+                "fold": "[7.64272 +/- 3.69e-6]"
+              },
+              {
+                "lo": 1495641893028489,
+                "hi": 1495641893058762,
+                "direction": -1,
+                "rho": "[2.8162703 +/- 7.36e-8]",
+                "eta": "[58.183143 +/- 2.80e-7]",
+                "slope": "[-30872.59 +/- 7.31e-3]",
+                "fold": "[-15.61486 +/- 2.27e-6]"
+              },
+              {
+                "lo": 1497187032275629,
+                "hi": 1497187032302537,
+                "direction": 1,
+                "rho": "[3.4206440 +/- 4.47e-8]",
+                "eta": "[61.227254 +/- 3.10e-7]",
+                "slope": "[58251.0 +/- 0.0196]",
+                "fold": "[29.60714 +/- 5.60e-6]"
+              },
+              {
+                "lo": 1498813890556214,
+                "hi": 1498813890583123,
+                "direction": -1,
+                "rho": "[3.9346102 +/- 5.73e-8]",
+                "eta": "[64.422594 +/- 2.20e-7]",
+                "slope": "[-97100.56 +/- 8.94e-3]",
+                "fold": "[-50.11190 +/- 6.44e-6]"
+              },
+              {
+                "lo": 1500468945809419,
+                "hi": 1500468945836328,
+                "direction": 1,
+                "rho": "[4.2225036 +/- 4.52e-8]",
+                "eta": "[67.529361 +/- 6.48e-7]",
+                "slope": "[121891.78 +/- 7.51e-3]",
+                "fold": "[67.21169 +/- 1.77e-6]"
+              },
+              {
+                "lo": 1502291822367404,
+                "hi": 1502291822401040,
+                "direction": -1,
+                "rho": "[4.2241794 +/- 6.93e-8]",
+                "eta": "[70.700690 +/- 3.02e-7]",
+                "slope": "[-111964.5 +/- 0.0214]",
+                "fold": "[-67.29592 +/- 4.69e-6]"
+              },
+              {
+                "lo": 1504241019845489,
+                "hi": 1504241019882490,
+                "direction": 1,
+                "rho": "[3.9251542 +/- 4.91e-8]",
+                "eta": "[73.807289 +/- 7.51e-7]",
+                "slope": "[76225.0 +/- 0.0314]",
+                "fold": "[49.67136 +/- 5.64e-6]"
+              },
+              {
+                "lo": 1506395471496763,
+                "hi": 1506395471540490,
+                "direction": -1,
+                "rho": "[3.422232 +/- 4.04e-7]",
+                "eta": "[77.002767 +/- 5.70e-7]",
+                "slope": "[-42607.92 +/- 8.00e-3]",
+                "fold": "[-29.58598 +/- 4.76e-6]"
+              },
+              {
+                "lo": 1508533494712550,
+                "hi": 1508533494749549,
+                "direction": 1,
+                "rho": "[2.9717094 +/- 4.87e-8]",
+                "eta": "[80.056606 +/- 3.86e-7]",
+                "slope": "[26360.28 +/- 7.70e-3]",
+                "fold": "[18.55515 +/- 3.82e-6]"
+              },
+              {
+                "lo": 1510860059508176,
+                "hi": 1510860059541812,
+                "direction": -1,
+                "rho": "[2.7259330 +/- 6.01e-8]",
+                "eta": "[83.322337 +/- 5.59e-7]",
+                "slope": "[-19720.68 +/- 3.23e-3]",
+                "fold": "[-14.16059 +/- 1.12e-6]"
+              },
+              {
+                "lo": 1513073278857658,
+                "hi": 1513073278887929,
+                "direction": 1,
+                "rho": "[2.7833896 +/- 4.46e-8]",
+                "eta": "[86.327847 +/- 2.85e-7]",
+                "slope": "[19853.66 +/- 2.90e-3]",
+                "fold": "[15.21101 +/- 1.01e-6]"
+              },
+              {
+                "lo": 1515702614652698,
+                "hi": 1515702614682971,
+                "direction": -1,
+                "rho": "[3.1409740 +/- 2.55e-8]",
+                "eta": "[89.580601 +/- 2.12e-7]",
+                "slope": "[-25361.79 +/- 6.04e-3]",
+                "fold": "[-22.05653 +/- 5.51e-6]"
+              },
+              {
+                "lo": 1518834595641932,
+                "hi": 1518834595672203,
+                "direction": 1,
+                "rho": "[3.7378142 +/- 7.29e-8]",
+                "eta": "[92.652594 +/- 3.45e-7]",
+                "slope": "[32790.83 +/- 4.53e-3]",
+                "fold": "[41.01886 +/- 4.37e-6]"
+              },
+              {
+                "lo": 1532318324215294,
+                "hi": 1532318324275838,
+                "direction": -1,
+                "rho": "[4.7826178 +/- 1.90e-8]",
+                "eta": "[92.668538 +/- 7.74e-7]",
+                "slope": "[-75767.4 +/- 0.0410]",
+                "fold": "[118.42084 +/- 5.07e-6]"
+              },
+              {
+                "lo": 1536499026502677,
+                "hi": 1536499026559857,
+                "direction": 1,
+                "rho": "[4.7053496 +/- 4.76e-8]",
+                "eta": "[89.544520 +/- 5.03e-7]",
+                "slope": "[91478.7 +/- 0.0300]",
+                "fold": "[-109.52315 +/- 4.53e-6]"
+              },
+              {
+                "lo": 1540076636409540,
+                "hi": 1540076636466721,
+                "direction": -1,
+                "rho": "[4.6243319 +/- 4.27e-8]",
+                "eta": "[86.383890 +/- 8.53e-7]",
+                "slope": "[-93015.45 +/- 9.81e-3]",
+                "fold": "[100.93970 +/- 6.26e-6]"
+              },
+              {
+                "lo": 1543387138267465,
+                "hi": 1543387138324645,
+                "direction": 1,
+                "rho": "[4.5432445 +/- 2.75e-8]",
+                "eta": "[83.262959 +/- 7.01e-7]",
+                "slope": "[89134.01 +/- 6.55e-3]",
+                "fold": "[-92.97903 +/- 3.48e-6]"
+              },
+              {
+                "lo": 1546664006905171,
+                "hi": 1546664006962352,
+                "direction": -1,
+                "rho": "[4.4358167 +/- 3.84e-8]",
+                "eta": "[80.098625 +/- 4.89e-7]",
+                "slope": "[-80902.3 +/- 0.0132]",
+                "fold": "[83.42718 +/- 5.37e-6]"
+              },
+              {
+                "lo": 1549870526867000,
+                "hi": 1549870526927544,
+                "direction": 1,
+                "rho": "[4.2691095 +/- 7.34e-8]",
+                "eta": "[76.983213 +/- 8.80e-7]",
+                "slope": "[68533.4 +/- 0.0335]",
+                "fold": "[-70.43648 +/- 5.96e-6]"
+              },
+              {
+                "lo": 1553140578638917,
+                "hi": 1553140578702824,
+                "direction": -1,
+                "rho": "[3.997341 +/- 4.35e-7]",
+                "eta": "[73.808718 +/- 8.83e-7]",
+                "slope": "[-51688.6 +/- 0.0345]",
+                "fold": "[53.46289 +/- 6.63e-6]"
+              },
+              {
+                "lo": 1556346293762048,
+                "hi": 1556346293825956,
+                "direction": 1,
+                "rho": "[3.608654 +/- 5.17e-7]",
+                "eta": "[70.713681 +/- 8.01e-7]",
+                "slope": "[34617.67 +/- 8.61e-3]",
+                "fold": "[-35.87380 +/- 9.25e-6]"
+              },
+              {
+                "lo": 1559737043124628,
+                "hi": 1559737043191899,
+                "direction": -1,
+                "rho": "[3.081739 +/- 5.37e-7]",
+                "eta": "[67.496138 +/- 6.66e-7]",
+                "slope": "[-19214.67 +/- 8.96e-3]",
+                "fold": "[20.82261 +/- 9.35e-6]"
+              },
+              {
+                "lo": 1563047980622212,
+                "hi": 1563047980686120,
+                "direction": 1,
+                "rho": "[2.523697 +/- 2.24e-7]",
+                "eta": "[64.489909 +/- 6.90e-7]",
+                "slope": "[10196.45 +/- 4.66e-3]",
+                "fold": "[-11.33623 +/- 3.66e-6]"
+              },
+              {
+                "lo": 1567196053325223,
+                "hi": 1567196053399221,
+                "direction": -1,
+                "rho": "[1.945841 +/- 5.37e-7]",
+                "eta": "[61.093595 +/- 6.75e-7]",
+                "slope": "[-4323.60 +/- 4.82e-3]",
+                "fold": "[6.11005 +/- 6.80e-6]"
+              },
+              {
+                "lo": 1571301320258361,
+                "hi": 1571301320335723,
+                "direction": 1,
+                "rho": "[1.7200600 +/- 7.29e-8]",
+                "eta": "[58.33934 +/- 9.92e-7]",
+                "slope": "[2627.837 +/- 9.25e-4]",
+                "fold": "[-4.20880 +/- 2.09e-6]"
+              },
+              {
+                "lo": 1579029809492640,
+                "hi": 1579029809630547,
+                "direction": -1,
+                "rho": "[2.376602 +/- 2.81e-7]",
+                "eta": "[54.87532 +/- 1.69e-6]",
+                "slope": "[-3502.48 +/- 7.38e-3]",
+                "fold": "[9.82978 +/- 7.84e-6]"
+              },
+              {
+                "lo": 1587854437066145,
+                "hi": 1587854437153598,
+                "direction": 1,
+                "rho": "[3.207694 +/- 3.99e-7]",
+                "eta": "[51.878446 +/- 6.36e-7]",
+                "slope": "[9043.19 +/- 3.21e-3]",
+                "fold": "[-23.65700 +/- 3.89e-6]"
+              },
+              {
+                "lo": 1595362254300276,
+                "hi": 1595362254377639,
+                "direction": -1,
+                "rho": "[2.591647 +/- 4.01e-7]",
+                "eta": "[48.613637 +/- 6.22e-7]",
+                "slope": "[-5631.61 +/- 3.24e-3]",
+                "fold": "[12.39872 +/- 7.16e-6]"
+              },
+              {
+                "lo": 1601451897169816,
+                "hi": 1601451897247177,
+                "direction": 1,
+                "rho": "[1.594285 +/- 4.73e-7]",
+                "eta": "[45.810724 +/- 8.70e-7]",
+                "slope": "[1836.47 +/- 3.26e-3]",
+                "fold": "[-3.47557 +/- 3.16e-6]"
+              },
+              {
+                "lo": 1617826549859080,
+                "hi": 1617826550020532,
+                "direction": -1,
+                "rho": "[0.755783 +/- 1.79e-7]",
+                "eta": "[41.323886 +/- 9.26e-7]",
+                "slope": "[-158.972 +/- 5.14e-4]",
+                "fold": "[2.19433 +/- 2.56e-6]"
+              },
+              {
+                "lo": 1641616500187164,
+                "hi": 1641616500382251,
+                "direction": 1,
+                "rho": "[1.972949 +/- 5.06e-7]",
+                "eta": "[39.432121 +/- 6.18e-7]",
+                "slope": "[471.008 +/- 6.93e-4]",
+                "fold": "[-5.92298 +/- 3.16e-6]"
+              },
+              {
+                "lo": 1811259057294752,
+                "hi": 1811259057362023,
+                "direction": -1,
+                "rho": "[2.2015540 +/- 6.84e-8]",
+                "eta": "[39.394624 +/- 1.47e-7]",
+                "slope": "[-1349.038 +/- 2.53e-4]",
+                "fold": "[-7.83674 +/- 4.98e-6]"
+              },
+              {
+                "lo": 1826932192384302,
+                "hi": 1826932192434755,
+                "direction": 1,
+                "rho": "[2.8013874 +/- 3.15e-8]",
+                "eta": "[42.346804 +/- 1.65e-7]",
+                "slope": "[3240.571 +/- 4.48e-4]",
+                "fold": "[15.503949 +/- 9.47e-7]"
+              },
+              {
+                "lo": 1841298512013394,
+                "hi": 1841298512080665,
+                "direction": -1,
+                "rho": "[2.5544236 +/- 7.06e-8]",
+                "eta": "[45.637483 +/- 2.00e-7]",
+                "slope": "[-2927.567 +/- 7.09e-4]",
+                "fold": "[-11.73027 +/- 1.91e-6]"
+              },
+              {
+                "lo": 1851158079475878,
+                "hi": 1851158079529695,
+                "direction": 1,
+                "rho": "[1.9197838 +/- 7.34e-8]",
+                "eta": "[48.521992 +/- 6.47e-7]",
+                "slope": "[2083.965 +/- 6.53e-4]",
+                "fold": "[5.93429 +/- 4.23e-6]"
+              },
+              {
+                "lo": 1859298465925562,
+                "hi": 1859298465962561,
+                "direction": -1,
+                "rho": "[1.70127645 +/- 8.78e-9]",
+                "eta": "[52.061342 +/- 5.91e-7]",
+                "slope": "[-2356.461 +/- 5.29e-4]",
+                "fold": "[-4.094959 +/- 4.38e-7]"
+              },
+              {
+                "lo": 1863887422677311,
+                "hi": 1863887422710947,
+                "direction": 1,
+                "rho": "[1.9494338 +/- 5.24e-8]",
+                "eta": "[54.811117 +/- 5.53e-7]",
+                "slope": "[3849.025 +/- 3.45e-4]",
+                "fold": "[6.134671 +/- 5.89e-7]"
+              },
+              {
+                "lo": 1868550010062508,
+                "hi": 1868550010092780,
+                "direction": -1,
+                "rho": "[2.5095801 +/- 6.66e-8]",
+                "eta": "[58.208077 +/- 5.49e-7]",
+                "slope": "[-9016.41 +/- 4.10e-3]",
+                "fold": "[-11.159099 +/- 7.79e-7]"
+              },
+              {
+                "lo": 1872205408609252,
+                "hi": 1872205408639524,
+                "direction": 1,
+                "rho": "[3.0866521 +/- 4.63e-8]",
+                "eta": "[61.213200 +/- 2.31e-7]",
+                "slope": "[17604.40 +/- 4.20e-3]",
+                "fold": "[20.92982 +/- 3.32e-6]"
+              },
+              {
+                "lo": 1875913195020589,
+                "hi": 1875913195047497,
+                "direction": -1,
+                "rho": "[3.6703357 +/- 4.85e-8]",
+                "eta": "[64.428786 +/- 2.43e-7]",
+                "slope": "[-33651.83 +/- 6.18e-3]",
+                "fold": "[-38.22520 +/- 2.74e-6]"
+              },
+              {
+                "lo": 1879471718137143,
+                "hi": 1879471718167416,
+                "direction": 1,
+                "rho": "[4.1073959 +/- 6.05e-8]",
+                "eta": "[67.527516 +/- 5.45e-7]",
+                "slope": "[51300.66 +/- 4.87e-3]",
+                "fold": "[59.79685 +/- 2.97e-6]"
+              },
+              {
+                "lo": 1883259351226438,
+                "hi": 1883259351253346,
+                "direction": -1,
+                "rho": "[4.34297129 +/- 7.59e-9]",
+                "eta": "[70.6990041 +/- 9.56e-8]",
+                "slope": "[-61580.83 +/- 2.79e-3]",
+                "fold": "[-75.915871 +/- 5.99e-7]"
+              },
+              {
+                "lo": 1887270378299377,
+                "hi": 1887270378329649,
+                "direction": 1,
+                "rho": "[4.3074224 +/- 5.27e-8]",
+                "eta": "[73.813775 +/- 2.60e-7]",
+                "slope": "[54302.88 +/- 4.84e-3]",
+                "fold": "[73.25587 +/- 4.63e-6]"
+              },
+              {
+                "lo": 1891813773164233,
+                "hi": 1891813773197868,
+                "direction": -1,
+                "rho": "[4.0036348 +/- 5.03e-8]",
+                "eta": "[76.987609 +/- 6.10e-7]",
+                "slope": "[-35170.26 +/- 3.34e-3]",
+                "fold": "[-53.76873 +/- 5.30e-6]"
+              },
+              {
+                "lo": 1896957344469138,
+                "hi": 1896957344506138,
+                "direction": 1,
+                "rho": "[3.5499304 +/- 6.68e-8]",
+                "eta": "[80.081032 +/- 1.96e-7]",
+                "slope": "[18390.35 +/- 2.14e-3]",
+                "fold": "[33.82655 +/- 3.75e-6]"
+              },
+              {
+                "lo": 1904826877654374,
+                "hi": 1904826877704827,
+                "direction": -1,
+                "rho": "[3.0691721 +/- 6.38e-8]",
+                "eta": "[83.300948 +/- 2.07e-7]",
+                "slope": "[-4937.093 +/- 6.02e-4]",
+                "fold": "[-20.448603 +/- 8.57e-7]"
+              },
+              {
+                "lo": 1912832360503803,
+                "hi": 1912832360564347,
+                "direction": 1,
+                "rho": "[2.9291487 +/- 4.19e-8]",
+                "eta": "[83.308695 +/- 3.77e-7]",
+                "slope": "[4749.302 +/- 4.34e-4]",
+                "fold": "[-17.623794 +/- 8.60e-7]"
+              },
+              {
+                "lo": 1919341372210680,
+                "hi": 1919341372237589,
+                "direction": -1,
+                "rho": "[3.0294627 +/- 4.07e-8]",
+                "eta": "[80.059794 +/- 5.00e-7]",
+                "slope": "[-14170.538 +/- 4.47e-4]",
+                "fold": "[19.714078 +/- 6.02e-7]"
+              },
+              {
+                "lo": 1923041806511137,
+                "hi": 1923041806531318,
+                "direction": 1,
+                "rho": "[3.2349663 +/- 2.29e-8]",
+                "eta": "[77.0100058 +/- 8.50e-8]",
+                "slope": "[22358.051 +/- 6.66e-4]",
+                "fold": "[-24.342367 +/- 3.84e-7]"
+              },
+              {
+                "lo": 1926291459612496,
+                "hi": 1926291459632678,
+                "direction": -1,
+                "rho": "[3.5311693 +/- 4.00e-8]",
+                "eta": "[73.7972695 +/- 6.92e-8]",
+                "slope": "[-34941.453 +/- 8.39e-4]",
+                "fold": "[33.179873 +/- 9.20e-7]"
+              },
+              {
+                "lo": 1929106004855416,
+                "hi": 1929106004875597,
+                "direction": 1,
+                "rho": "[3.8336574 +/- 2.19e-8]",
+                "eta": "[70.7079451 +/- 7.67e-8]",
+                "slope": "[51585.37 +/- 1.28e-3]",
+                "fold": "[-45.197662 +/- 7.70e-7]"
+              },
+              {
+                "lo": 1931784759648788,
+                "hi": 1931784759662243,
+                "direction": -1,
+                "rho": "[4.05918553 +/- 8.73e-9]",
+                "eta": "[67.5266748 +/- 6.58e-8]",
+                "slope": "[-70308.02 +/- 3.53e-3]",
+                "fold": "[56.936203 +/- 6.56e-7]"
+              },
+              {
+                "lo": 1934209408015581,
+                "hi": 1934209408029035,
+                "direction": 1,
+                "rho": "[4.08750791 +/- 4.83e-9]",
+                "eta": "[64.4197176 +/- 7.21e-8]",
+                "slope": "[77996.513 +/- 9.93e-4]",
+                "fold": "[-58.565307 +/- 2.98e-7]"
+              },
+              {
+                "lo": 1936515804726917,
+                "hi": 1936515804740371,
+                "direction": -1,
+                "rho": "[3.85849629 +/- 8.17e-9]",
+                "eta": "[61.2395006 +/- 5.93e-8]",
+                "slope": "[-65951.31 +/- 3.28e-3]",
+                "fold": "[46.405271 +/- 6.55e-7]"
+              },
+              {
+                "lo": 1938629498323594,
+                "hi": 1938629498337048,
+                "direction": 1,
+                "rho": "[3.3978659 +/- 1.09e-8]",
+                "eta": "[58.1540728 +/- 4.89e-8]",
+                "slope": "[43223.431 +/- 9.32e-4]",
+                "fold": "[-28.847117 +/- 8.08e-7]"
+              },
+              {
+                "lo": 1940804105317951,
+                "hi": 1940804105331405,
+                "direction": -1,
+                "rho": "[2.7310575 +/- 5.42e-8]",
+                "eta": "[54.9081242 +/- 6.57e-8]",
+                "slope": "[-20885.761 +/- 8.94e-4]",
+                "fold": "[14.388771 +/- 6.88e-7]"
+              },
+              {
+                "lo": 1942829940670735,
+                "hi": 1942829940684189,
+                "direction": 1,
+                "rho": "[2.06903965 +/- 8.15e-9]",
+                "eta": "[51.9813540 +/- 6.43e-8]",
+                "slope": "[9861.378 +/- 5.50e-4]",
+                "fold": "[-6.679085 +/- 5.00e-7]"
+              },
+              {
+                "lo": 1945706183776873,
+                "hi": 1945706183790328,
+                "direction": -1,
+                "rho": "[1.40674231 +/- 4.43e-9]",
+                "eta": "[48.3643110 +/- 6.03e-8]",
+                "slope": "[-3037.327 +/- 2.01e-4]",
+                "fold": "[3.345559 +/- 1.67e-7]"
+              },
+              {
+                "lo": 1948353107030152,
+                "hi": 1948353107050333,
+                "direction": 1,
+                "rho": "[1.37433150 +/- 9.79e-9]",
+                "eta": "[45.8986322 +/- 6.98e-8]",
+                "slope": "[1989.310 +/- 5.17e-4]",
+                "fold": "[-2.324501 +/- 5.04e-7]"
+              },
+              {
+                "lo": 1954788717092152,
+                "hi": 1954788717112333,
+                "direction": -1,
+                "rho": "[2.6221287 +/- 5.57e-8]",
+                "eta": "[42.3330812 +/- 6.17e-8]",
+                "slope": "[-7010.361 +/- 2.42e-4]",
+                "fold": "[12.810241 +/- 2.30e-7]"
+              },
+              {
+                "lo": 1959109855247261,
+                "hi": 1959109855260715,
+                "direction": 1,
+                "rho": "[2.16364047 +/- 7.73e-9]",
+                "eta": "[39.4000992 +/- 1.91e-8]",
+                "slope": "[6442.608 +/- 1.50e-4]",
+                "fold": "[-7.490897 +/- 2.58e-7]"
+              },
+              {
+                "lo": 2018308626203714,
+                "hi": 2018308626227259,
+                "direction": -1,
+                "rho": "[1.35977242 +/- 8.03e-9]",
+                "eta": "[29.4924796 +/- 5.66e-8]",
+                "slope": "[-516.9778 +/- 3.17e-5]",
+                "fold": "[3.181809 +/- 5.12e-7]"
+              },
+              {
+                "lo": 2031616427581728,
+                "hi": 2031616427598546,
+                "direction": 1,
+                "rho": "[2.02982155 +/- 5.15e-9]",
+                "eta": "[26.85534347 +/- 9.52e-9]",
+                "slope": "[1570.7929 +/- 1.45e-5]",
+                "fold": "[-6.3625866 +/- 7.60e-8]"
+              },
+              {
+                "lo": 2194385065375560,
+                "hi": 2194385065459650,
+                "direction": -1,
+                "rho": "[2.1678127 +/- 2.58e-8]",
+                "eta": "[26.8331130 +/- 7.27e-8]",
+                "slope": "[-299.8249 +/- 4.52e-5]",
+                "fold": "[-7.528360 +/- 3.29e-7]"
+              },
+              {
+                "lo": 2223458878081261,
+                "hi": 2223458878158624,
+                "direction": 1,
+                "rho": "[1.3608478 +/- 4.42e-8]",
+                "eta": "[27.055656 +/- 3.10e-7]",
+                "slope": "[187.4573 +/- 4.08e-5]",
+                "fold": "[-2.257762 +/- 4.50e-7]"
+              },
+              {
+                "lo": 2254101229551758,
+                "hi": 2254101229575303,
+                "direction": -1,
+                "rho": "[1.54064558 +/- 8.72e-9]",
+                "eta": "[23.2857906 +/- 2.06e-8]",
+                "slope": "[-640.0704 +/- 5.66e-5]",
+                "fold": "[3.8756411 +/- 7.22e-8]"
+              },
+              {
+                "lo": 2269874113721788,
+                "hi": 2269874113735243,
+                "direction": 1,
+                "rho": "[2.04039037 +/- 5.19e-9]",
+                "eta": "[20.57030981 +/- 6.50e-9]",
+                "slope": "[1279.76644 +/- 7.44e-6]",
+                "fold": "[-6.4467769 +/- 7.85e-8]"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "matched_root_pairs": 116
+  },
+  "limitations": "DRAFT_REFERRAL_NOT_SENT. SESSION only. Two runs of one implementation. No independent review or owner closure."
+}

@@ -1,0 +1,1367 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.9a",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN05",
+  "claim": "00143",
+  "parent": "8d5db6cd40abdf5643b188c4a7671df9548a98dd",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "GEN": {
+      "tag": "gen-v2.10",
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "commit": "12bb2b399a742fd08a97b7de8e121d9f817d9b72",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+      "bytes": 169200,
+      "lines_LF": 1420,
+      "manifest_sha256": "63c3b020d9c63a43a2e5e9a43c411fad2d07dfcab33995bd928683435bb13d62",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+    "git_blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+  },
+  "D4A": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+    "git_blob": "824bf4fcb182d5900513cbbec4378db662f8f64f"
+  },
+  "D4B": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+    "git_blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed"
+  },
+  "B6": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_CLAIM_HOME_20261204.md",
+    "git_blob": "71dd7073e60ed34a5bc7f43de703d3789cacdfa8"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_gen_local_routing_20261207.json",
+    "git_blob": "57beb92b012291ed1c33e02c4abf5f8f95f57751"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_uvm_artifact_governance_homes_20261208.json",
+    "git_blob": "4a614812fe965ced7f46cfe3190ed13f53899661"
+  },
+  "scope": {
+    "selected_prior_identities": 10,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 258,
+    "cumulative_B9_dispositions": 268,
+    "remaining_prior_identity_rows": 457,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_aliases": 1,
+    "proposed_shared_subrecords": 2,
+    "proposed_node_homes": 7,
+    "proposed_exclusions": 0,
+    "GEN_prior_rows_with_B9_dispositions": 10,
+    "GEN_remaining_definition_rows": 0,
+    "GEN_remaining_claim_rows": 10,
+    "GEN_remaining_lifecycle_rows": 22,
+    "GEN_remaining_import_rows": 1,
+    "GEN_remaining_artifact_rows": 16,
+    "GEN_remaining_negative_rows": 7
+  },
+  "records": [
+    {
+      "owner": "GEN",
+      "id": "GEN-DEF-PRIMITIVE-MAP",
+      "home": 260,
+      "layer": "D2.L1",
+      "type": "PROPOSED_ALIAS",
+      "grade": "DEF",
+      "action": "REGISTER_OWNER_ALIAS_ONLY",
+      "scope": "`[DEF]` `[RID: GEN-DEF-PRIMITIVE-MAP]` **Primitive generator.** *(v2.8.6: recognized as import/alias of `DYAD-DEF-PRIMITIVE-MAP`, Dyadic v6.4.11 §1, which owns the definition — OFN CUST-O09-01 / Dyadic notice N1. The Genesis RID is retained and resolves to the identical formula; Genesis theorem RIDs are unchanged.)*",
+      "repair": "Retain GEN RID as identical-formula import/alias of DYAD-DEF-PRIMITIVE-MAP at canonical L260. GEN L31 expressly attributes definition custody to Dyad v6.4.11 §1; L101/L856 are references, not competing definitions. Preserve GEN's own theorem RIDs and actual historical import pins.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatment inspected; source-attributed proofs/certificates retain their status, not independently re-proved, authenticated or rerun.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 31,
+        "decl_text": "`[DEF]` `[RID: GEN-DEF-PRIMITIVE-MAP]` **Primitive generator.** *(v2.8.6: recognized as import/alias of `DYAD-DEF-PRIMITIVE-MAP`, Dyadic v6.4.11 §1, which owns the definition — OFN CUST-O09-01 / Dyadic notice N1. The Genesis RID is retained and resolves to the identical formula; Genesis theorem RIDs are unchanged.)*",
+        "statement_ranges": [
+          [
+            31,
+            32
+          ],
+          [
+            650,
+            651
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              31,
+              32
+            ],
+            "text": "`[DEF]` `[RID: GEN-DEF-PRIMITIVE-MAP]` **Primitive generator.** *(v2.8.6: recognized as import/alias of `DYAD-DEF-PRIMITIVE-MAP`, Dyadic v6.4.11 §1, which owns the definition — OFN CUST-O09-01 / Dyadic notice N1. The Genesis RID is retained and resolves to the identical formula; Genesis theorem RIDs are unchanged.)*\n$$T(\\rho,\\eta)=\\bigl(\\rho-\\sin\\eta,\\;\\eta+e^\\rho-1-\\sin\\eta\\bigr).$$"
+          },
+          {
+            "range": [
+              650,
+              651
+            ],
+            "text": "`[DEF]` **RTG dyad generator.** *(Same formula as `GEN-DEF-PRIMITIVE-MAP` = alias of `DYAD-DEF-PRIMITIVE-MAP`; no further RID.)*\n$$\\boxed{T(\\rho,\\eta)=\\bigl(\\rho-\\sin\\eta,\\;\\eta+e^\\rho-1-\\sin\\eta\\bigr).}$$"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D2.L1",
+        "line": 260,
+        "id": "GEN-DEF-PRIMITIVE-MAP",
+        "old_text": "DYAD-DEF-PRIMITIVE-MAP DEF | T(ρ,η)=(ρ−sinη, η+e^ρ−1−sinη); η lifted, η_wrap=wrap_(−π,π](η) | ≡ GEN alias name ≡ PROG P0 map ≡ NUMGEN T (imported \"RID unavailable\", pin v6.4.18) | @DYAD§1",
+        "type": "PROPOSED_ALIAS",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "alias_target": "DYAD-DEF-PRIMITIVE-MAP",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          101,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          856,
+          "D4a.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": "| GEN-DEF-PRIMITIVE-MAP | 31 | 101 (D1.L1), 856 (D4a.L1) | ALIAS | D2.L1 L260 canonical DYAD home; L101/L856 references | Owner L31–32 explicitly retains GEN RID as identical-formula import/alias of DYAD-DEF-PRIMITIVE-MAP. Add exact alias to canonical owner index; no second definition or transfer of GEN theorem custody. |",
+      "reference_only_loci": [
+        {
+          "line": 101,
+          "text": "O-T ≡ PROG-P0-MAP DEF(adopted effective model, not derived) | T(ρ,η)=(ρ−sinη, η+e^ρ−1−sinη) | <DYAD-DEF-PRIMITIVE-MAP (≡ GEN-DEF-PRIMITIVE-MAP alias; OFN IMP-O08-12 at dyad-v6.4.22 §6.1; CUST-O09-01 answered, REQ-O09-04 fulfilled) | selection = OPEN-OFN-1 / RTG-OPEN-GENERATOR-SELECTION @OFN,PROG§5",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 856,
+          "text": "T ≡ DYAD-DEF-PRIMITIVE-MAP (owner D2; aliases GEN-DEF-PRIMITIVE-MAP, RER T_e, ER-2B X-T-JET) | jet T=Ax+q_G+r_G+O(4), q_G=(0,ρ²/2), r_G=(η³/6,(ρ³+η³)/6)",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-THM-LIN-ORDER6",
+      "home": 857,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "THM",
+      "action": "ADD_EXACT_KEYED_THEOREM_HOME",
+      "scope": "`[THM]` `[RID: GEN-THM-LIN-ORDER6]` $\\lambda = e^{\\pm i\\pi/3}$; $A^3 = -I$; $A^6 = I$. Order-6 elliptic resonance at the origin.",
+      "repair": "Exact linear result for A=DT(0), lambda=e^{±iπ/3}, A³=−I, A⁶=I. B6 calls for a distinct D4a.L2 theorem subhome anchored on D4a.L1 L857; L153/261/393/1041 remain references. Not T⁶=id, global nonlinear period, a physical clock, or selection of T.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatment inspected; source-attributed proofs/certificates retain their status, not independently re-proved, authenticated or rerun.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 34,
+        "decl_text": "`[THM]` `[RID: GEN-THM-LIN-ORDER6]` $\\lambda = e^{\\pm i\\pi/3}$; $A^3 = -I$; $A^6 = I$. Order-6 elliptic resonance at the origin.",
+        "statement_ranges": [
+          [
+            34,
+            34
+          ],
+          [
+            653,
+            655
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              34,
+              34
+            ],
+            "text": "`[THM]` `[RID: GEN-THM-LIN-ORDER6]` $\\lambda = e^{\\pm i\\pi/3}$; $A^3 = -I$; $A^6 = I$. Order-6 elliptic resonance at the origin."
+          },
+          {
+            "range": [
+              653,
+              655
+            ],
+            "text": "`[ALG]` Linearization: $DT(0,0) = A = \\begin{pmatrix}1&-1\\\\1&0\\end{pmatrix}$.\n\n`[THM]` $\\lambda = e^{\\pm i\\pi/3}$; $A^3 = -I$; $A^6 = I$."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 857,
+        "id": "GEN-THM-LIN-ORDER6",
+        "old_text": "A=DT(0)=[[1,−1],[1,0]], λ=e^{±iπ/3}, A³=−I, A⁶=I (GEN-THM-LIN-ORDER6 THM: order-6 elliptic resonance at 0) @GEN§6.1",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "alias_target": null,
+        "attachment_note": "Proposed D4a.L2 theorem subhome anchored on D4a.L1 L857"
+      },
+      "prior_candidates": [
+        [
+          153,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          261,
+          "D2.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          393,
+          "D2.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          857,
+          "D4a.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1041,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": "| GEN-THM-LIN-ORDER6 | 34 | 153 (D1.L2), 261 (D2.L1), 393 (D2.L2), 857 (D4a.L1), 1041 (D4a.L2) | SUBHOME | D4a.L2 with L857 linearization object; L153/L261/L393/L1041 references | Separate registered THM for A³=−I,A⁶=I and λ=e^{±iπ/3}, exact linear order six at origin. Not a nonlinear sixth iterate identity, physical clock or new model selection. |",
+      "reference_only_loci": [
+        {
+          "line": 153,
+          "text": "links (edges only): <RECOG-ALG-SHEAR-COCYCLE-CLASSIFICATION (g(rs)=g(r)+r^kg(s), g′(1)=1 ⇒ g_k=(r^k−1)/k, log r at k=0) · <RECOG-ALG-SHEAR-WEIGHT-IDENTIFICATION (μ₆(k)=−k²/2−i(√3/3)(1+k²) = primitive μ iff |k|=1; inverse identification) · <RECOG-ALG-SELECTION-SIN (swap-odd radial + covariance + 2π-periodicity + endpoint stationarity + lowest harmonic ⇒ a₁ sinη; a₁=−1 and shear not selected) · <RECOG-ALG-SWAP-SPLIT (≡ RRF-DYAD-LIFT guard) · <RECOG-ALG-SHEAR-ORIENTATION-CONJUGACY (S∘T_k∘S=T_{−k} ∀k∈ℝ; ⇏ S T₁=T₁ S; family conjugacy, not S_h, not 𝒪_e; also RRF §4.2a) · <RECOG-THM-TWIN-RADIAL-ACCESS (RRF §4.2: T_s=(ρ−sinη, η+sinhρ−sinη): every 0<Q<7/200 reaches |ρ|≥arccosh 2; no exclusion of odd healing (tanh counterexample); Re μ₆=3b−4a² for g=ρ+aρ²+bρ³) · <GEN-THM-LIN-ORDER6 (λ=e^{±iπ/3}, A³=−I, A⁶=I; linear only, ≠ T⁶=id) · <DYAD-THM-PRIM-CTR (0<Q−3/2Q²≤Q(T⁶x)≤Q−½Q²<Q on 0<Q≤1/400; tube U_T=⋃_{j≤5}T^j{0<Q≤1/625}; Q_m≤Q₀/(1+½Q₀m); ¬ exact clock; ≠ q=|z|²; >OPEN-OFN-7; OFN pins dyad-v6.4.22 §6.14, IMP-O08-20) · <NUMGEN-RESULT-N5AS1-L-BACKBONE (RES[from ALG]; q_M=1/M+O(M^{−3/2}), Σ_{m<M}q_m=log M+C_Q+o(1); owner types q_m:=Q_true(T^{6m}x), the block-sampled primitive; REQ-O09-03 fulfilled; no domain inclusion inferred) · <RECOG-THM-R9-MEMORY (C_z track, fixed DYAD-ALG-NF6 chart: rows |z|≤1/20 (0<q₀≤1/400, C₂=517, window q₀<|G|/517) and |z|≤1/40 (q₀≤1/1600, C₂=163, q₀<|G|/163), G=−(43+5611i√3)/1270080; rows not mixable; C_z ≠ C_W^(h) at cubic order; Q_prim=|h(z)|² ≠ q=|z|²)",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 261,
+          "text": "P₁=(0,0) elliptic, A=DT(0)=[[1,−1],[1,0]], eigenvalues λ=e^{±iπ/3} (order 6) | ≡ GEN-THM-LIN-ORDER6 | P₂=(0,π) hyperbolic saddle, λ±=φ^{±2} (φ golden), escape T_esc≈ln(1/ε)/ln φ² | fixed-point scope: lifted chart (ρ,η)∈ℝ² has fixed points {(0,mπ)} (lifts of P₁ m even, P₂ m odd); wrapped cylinder with winding k≥1 has (ln(1+2πk),0),(ln(1+2πk),π), not fixed in the lifted chart (T adds 2πk to η); local results = germs at P₁ under the §6.15 domain convention | ≡ RECOG §6.3 winding inventory | @DYAD§1,§6.1",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 393,
+          "text": "*NUMGEN:imp-DYAD-phase RES[THM] | order-6 linearization, lifted angle with winding ℓ; sin/cos-only quantities insensitive to ℓ | <DYAD §6.1, §6.4 (pin v6.4.18, \"RID unavailable\") ≡ GEN-THM-LIN-ORDER6 | @NUMGEN§1.1",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 1041,
+          "text": "GEN-ALG-P4-DRIFT-IDENTITY ALG (v2.10) | sc: six-step block map Z↦L⁶Z+G₂(Z)+G₃(Z)+O(‖Z‖⁴) of §6.4, Q_d=dᵀBd, d′ the d-component of the image | Q_d(d′)−Q_d(d)=2dᵀBG_{2,d}(Z)+[2dᵀBG_{3,d}(Z)+Q_d(G_{2,d}(Z))]+O(‖Z‖⁵) (cubic term first, quartic bracket second); with L⁶=I (GEN-THM-LIN-ORDER6) and G₂=0 (§6.4) ⇒ 𝒫₄=ΔQ_d^(4)=2dᵀBG_{3,d}, and G_{3,d}(s,c,0)=½B⁻¹∇_d𝒫₄|_{d=0}; the printed ΔQ_d^(4) reproduces the printed seeds Q_{d,1}^[s³]=7/1024Q_s³, Q_{d,1}^[c³]=61/34992Q_c³ ([indep-INB] gates G7a, G7b) | d-mode analogue of GEN-THM-DELTA-QC, distinct from it | ¬ an independent certificate of the ΔQ_d^(4) coefficients (GEN-ART-P4-PRIMITIVE [custody-A]); G₂=0 rests on §6.4 (original source [custody-A], independent route there) | >TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC premise (TRIAD v1.7 still holds the import at gen-v2.8.7; F30) | atlas-checked (3 Nov 2026, by hand; records/gen/ATLAS_ADVISORY_GEN_INBOX_20261103.md §6) | @§6.5",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-THM-K3-PLANAR-FACTOR-NOGO",
+      "home": 929,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_EXACT_TYPED_HEAD",
+      "scope": "`[THM]` `[RID: GEN-THM-K3-PLANAR-FACTOR-NOGO]` **Projected-\\(K_3\\) planar-factor obstruction (v2.8.6).** The projected triad primitive map \\(F_1=P_{\\mathcal C}T^{\\times3}\\) admits no local \\(C^3\\) submersive semiconjugacy \\(E\\circ F_1=T'\\circ E\\) onto any \\(C^3\\) planar dynamics \\(T'\\), and no local \\(C^1\\) one for target dimension \\(1\\) or \\(3\\). Mathematical exclusion only; see §6.3a and SG-15.",
+      "repair": "Named projected K3 F1 on closure C, primitive contract E∘F1=T′∘E at 0: C¹ excludes d=1,3; C³ excludes d=2; arbitrary corresponding regularity target. Preserve SG-15: C¹/C² planar, non-submersive/nonlocal, other networks and physical exchange remain outside theorem. Independent of DYAD local involution. Do not equate primitive and six-step clocks.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-09",
+        "A-GEN-10",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatment inspected; source-attributed proofs/certificates retain their status, not independently re-proved, authenticated or rerun.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 53,
+        "decl_text": "`[THM]` `[RID: GEN-THM-K3-PLANAR-FACTOR-NOGO]` **Projected-\\(K_3\\) planar-factor obstruction (v2.8.6).** The projected triad primitive map \\(F_1=P_{\\mathcal C}T^{\\times3}\\) admits no local \\(C^3\\) submersive semiconjugacy \\(E\\circ F_1=T'\\circ E\\) onto any \\(C^3\\) planar dynamics \\(T'\\), and no local \\(C^1\\) one for target dimension \\(1\\) or \\(3\\). Mathematical exclusion only; see §6.3a and SG-15.",
+        "statement_ranges": [
+          [
+            53,
+            53
+          ],
+          [
+            745,
+            759
+          ],
+          [
+            777,
+            784
+          ],
+          [
+            577,
+            578
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              53,
+              53
+            ],
+            "text": "`[THM]` `[RID: GEN-THM-K3-PLANAR-FACTOR-NOGO]` **Projected-\\(K_3\\) planar-factor obstruction (v2.8.6).** The projected triad primitive map \\(F_1=P_{\\mathcal C}T^{\\times3}\\) admits no local \\(C^3\\) submersive semiconjugacy \\(E\\circ F_1=T'\\circ E\\) onto any \\(C^3\\) planar dynamics \\(T'\\), and no local \\(C^1\\) one for target dimension \\(1\\) or \\(3\\). Mathematical exclusion only; see §6.3a and SG-15."
+          },
+          {
+            "range": [
+              745,
+              759
+            ],
+            "text": "### §6.3a Projected-$K_3$ Planar-Factor Obstruction `[THM]` {#sec-6-3a-k3-factor}\n\n> **[SG-11 applies]** **[SG-15 applies]** *(v2.8.6; source: `K3_CUBIC_FACTOR_OBSTRUCTION_SESSION_RECORD_v0_1_2.md`, Stage A accepted.)*\n\n`[DEF]` **Model.** \\(T\\) is the primitive map (`GEN-DEF-PRIMITIVE-MAP`, alias of `DYAD-DEF-PRIMITIVE-MAP`) written in the eigenframe \\(W=\\mathcal L(\\rho,\\eta)\\). The projected triad carrier is \\(\\mathcal C=\\{(w_1,w_2,w_3):w_1+w_2+w_3=0\\}\\cong\\mathbb C^2\\), and\n\\[\nF_1=P_{\\mathcal C}\\circ T^{\\times3}\n\\]\napplies \\(T\\) to each edge and subtracts the mean. \\(DF_1(0)\\) is multiplication by \\(\\lambda=e^{i\\pi/3}\\).\n\n`[THM]` `[RID: GEN-THM-K3-PLANAR-FACTOR-NOGO]` `[scope: named projected-K3 primitive model; local germs at 0; C^3 for d=2, C^1 for d=1,3]` Let \\(E\\) be a submersion from a neighbourhood of \\(0\\in\\mathcal C\\) onto a manifold of real dimension \\(d\\in\\{1,2,3\\}\\), and let \\(T'\\) satisfy \\(E\\circ F_1=T'\\circ E\\) near \\(0\\). Then:\n- for \\(d=1,3\\) no such \\(C^1\\) pair exists;\n- for \\(d=2\\) no such \\(C^3\\) pair exists.\n\nNo hypothesis is placed on the fixed point, linearization or cubic coefficient of \\(T'\\)."
+          },
+          {
+            "range": [
+              777,
+              784
+            ],
+            "text": "`[DEF]` **Evidence.**\n- Exact source-data certificate: `k3_obstruction_exact_check.py`, SHA-256 `384aaa5f17ecd0786960b3a97fc08a5d332c9e12809a2c92796616f2615a01ee`. It derives \\(f_3\\) from the primitive with no imported jet. Result: 8/8 PASS, and the \\(\\chi=1/4\\) negative control exits 1.\n- Confirmatory checks: `fac.py` (real Gröbner elimination), `exact_chiral.py`, and `k3.py` `[NUM]` (untruncated map; dyad cross-check \\(\\mu_{\\rm num}=\\mu_6\\)).\n- Historical coefficient source: ER-2B Observable Response v1.\n\n`[OPEN]` \\(C^1/C^2\\) planar factors; non-submersive or non-local factor maps; other network or incidence dynamics; other carriers, including the formal odd carrier; the physical node-exchange action and G2 realization (RRF/OFN).\n\n`[INTERP]` Companion contrast: the isolated dyad contracts (\\(\\Re\\mu_6<0\\)), while the projected triad has local radial outflow (ER-2B OBS-1, noncanonical). This theorem shows that no \\(C^3\\) planar factor connects them."
+          },
+          {
+            "range": [
+              577,
+              578
+            ],
+            "text": "**[SG-15]** **Planar-factor scope guard (v2.8.6).** `GEN-THM-K3-PLANAR-FACTOR-NOGO` concerns local semiconjugacy of the named projected-\\(K_3\\) primitive map at the stated regularity. It does not select or exclude a physical node exchange, carrier, network–dyad bridge or OPEN-B/E1 realization; it does not exclude \\(C^1/C^2\\) planar factors, higher-dimensional targets or other network dynamics; and it does not make the factor contracts \\(EF=TE\\) and \\(EF=T^6E\\) equivalent. It is independent of, and only analogous to, `DYAD-THM-LOCAL-INVOLUTION-GERM`.  \nViolation: Reading the no-go as a physical node-exchange or carrier verdict, extending it below \\(C^3\\) for \\(d=2\\), or presenting it as derived from Dyadic §6.15."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 929,
+        "id": "GEN-THM-K3-PLANAR-FACTOR-NOGO",
+        "old_text": "GEN-THM-K3-PLANAR-FACTOR-NOGO THM | no local submersion E with E∘F₁=T′∘E onto dim d: d=1,3 at C¹; d=2 at C³; no hypothesis on T′ | proof pointer: kerℓ λ-invariant ⇒ even dim; leading-term lemma; ℓ∘f₃=Cℓ|ℓ|²; β*≠0 | ¬ C¹/C² planar, non-submersive, other networks/carriers, physical node exchange/G2 (SG-15) | cert k3_obstruction_exact_check.py | ≡ FMS-R1 | >RRF G2-CLOCK, RER-GEN-K3-MODAL, OFN | @GEN§6.3a",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "alias_target": null,
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          929,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          938,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 938,
+          "text": "RER-GEN-K3-MODAL THM(owner import)+ALG(transport)·EXACT_LOCAL nc | 𝒩 has no local C¹ factor of dim 1 or 3 and no local C³ planar factor; ℱ=𝒩⁶ no local C³ submersive factor dim 1,2,3 for any C³ T′ | <GEN-THM-K3-PLANAR-FACTOR-NOGO, GEN-THM-K3-SIXSTEP-FACTOR-NOGO, GEN-THM-CHIRAL-CUBIC-FACTOR-LEMMA, RER-E-CONJ | evidence triad_six_step_factor_burnside_check.py EXECUTED (DX₃ algebra = M₄(ℚ); block-diagonal control exits 1); k3_obstruction_exact_check.py owner-reported, not rerun; E-conjugacy step independently ACCEPT SCOPED (RER-E-CONJ); owner theorems not re-proved in RER | MEANFEEDBACK-SIXSTEP-NOGO context only (RER model = γ=1) | closes RER G5 | OPEN C¹/C² planar d=2, non-submersive, other (h-transported) carriers, physical exchange | distinct from C05/C06 (Q_s-preserving rank), C08/C10 (reachable)",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-THM-K3-SIXSTEP-FACTOR-NOGO",
+      "home": 931,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_EXACT_TYPED_HEAD",
+      "scope": "`[THM]` `[RID: GEN-THM-K3-SIXSTEP-FACTOR-NOGO]` **Projected-\\(K_3\\) six-step factor obstruction (v2.8.7).** The projected triad map \\(F_1=P_{\\mathcal C}T^{\\times3}\\) admits no local \\(C^3\\) submersive semiconjugacy \\(E\\circ F_1^6=T'\\circ E\\) onto any \\(C^3\\) dynamics \\(T'\\) of real dimension \\(d\\in\\{1,2,3\\}\\); no hypothesis is placed on \\(T'\\). Mathematical exclusion only; see §6.3a.1, SG-15 and SG-16.",
+      "repair": "Projected K3, local C³ submersive factor of F1⁶ onto d=1,2,3, any C³ target. The cubic identity uses Lemma S; primitive implies a six-step factor, not conversely. No C¹ six-step odd-dimensional exclusion; D4a clarification C³ Taylor remainder o(|x|³), stronger O(4) needs extra regularity, without withdrawing third-jet result.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-09",
+        "A-GEN-10",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatment inspected; source-attributed proofs/certificates retain their status, not independently re-proved, authenticated or rerun.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 55,
+        "decl_text": "`[THM]` `[RID: GEN-THM-K3-SIXSTEP-FACTOR-NOGO]` **Projected-\\(K_3\\) six-step factor obstruction (v2.8.7).** The projected triad map \\(F_1=P_{\\mathcal C}T^{\\times3}\\) admits no local \\(C^3\\) submersive semiconjugacy \\(E\\circ F_1^6=T'\\circ E\\) onto any \\(C^3\\) dynamics \\(T'\\) of real dimension \\(d\\in\\{1,2,3\\}\\); no hypothesis is placed on \\(T'\\). Mathematical exclusion only; see §6.3a.1, SG-15 and SG-16.",
+        "statement_ranges": [
+          [
+            55,
+            55
+          ],
+          [
+            804,
+            814
+          ],
+          [
+            577,
+            581
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              55,
+              55
+            ],
+            "text": "`[THM]` `[RID: GEN-THM-K3-SIXSTEP-FACTOR-NOGO]` **Projected-\\(K_3\\) six-step factor obstruction (v2.8.7).** The projected triad map \\(F_1=P_{\\mathcal C}T^{\\times3}\\) admits no local \\(C^3\\) submersive semiconjugacy \\(E\\circ F_1^6=T'\\circ E\\) onto any \\(C^3\\) dynamics \\(T'\\) of real dimension \\(d\\in\\{1,2,3\\}\\); no hypothesis is placed on \\(T'\\). Mathematical exclusion only; see §6.3a.1, SG-15 and SG-16."
+          },
+          {
+            "range": [
+              804,
+              814
+            ],
+            "text": "`[THM]` `[RID: GEN-THM-K3-SIXSTEP-FACTOR-NOGO]` `[scope: named projected-K3 model on C; six-step contract E F_1^6 = T' E; local germs at 0; C^3, d=1,2,3]` Let \\(E\\) be a \\(C^3\\) submersion from a neighbourhood of \\(0\\in\\mathcal C\\) onto a manifold of real dimension \\(d\\in\\{1,2,3\\}\\), and let \\(T'\\) be \\(C^3\\) with \\(E\\circ F_1^6=T'\\circ E\\) near \\(0\\). Then no such pair exists. No hypothesis is placed on the fixed point, linearization or cubic coefficients of \\(T'\\).\n\n*Proof.*\n- **(a) Linear part.** \\(\\ell=DE(0)\\) is surjective and \\(\\ell\\,DF_1^6(0)=DT'(E(0))\\,\\ell\\). Since \\(DF_1^6(0)=\\lambda^6=I\\), \\(DT'(E(0))=I\\).\n- **(b) No quadratic terms.** By §6.3a(b), \\(F_1^6=\\mathrm{id}+f_3+O(4)\\). The degree-2 part of \\(E\\circ F_1^6=T'\\circ E\\) gives \\(t_2\\circ\\ell=0\\), so \\(t_2=0\\).\n- **(c) Cubic identity.** At degree 3 the \\(E_2\\) and \\(E_3\\) terms cancel (\\(E_2(x+f_3)-E_2(x)=O(|x|^4)\\)), leaving \\(\\ell\\circ f_3=t_3\\circ\\ell\\).\n- **(d) Elimination.** By §6.3a(d), in the chiral coordinates \\(u,v\\) the cubic \\(f_3\\) has the form of Lemma S with \\((c,\\beta)=(c_0,\\beta_*)\\), where \\(c_0-i\\beta_*=\\tfrac16-i\\tfrac{\\sqrt3}{9}\\neq0\\) and \\(\\beta_*\\neq0\\). Lemma S excludes every \\(d\\). \\(\\square\\)\n\n`[ALG]` **Relation to the primitive clock.** A primitive factor \\(E\\circ F_1=T'\\circ E\\) induces \\(E\\circ F_1^6=T'^6\\circ E\\), so this theorem re-excludes primitive factors at \\(C^3\\). The adopted \\(C^1\\) statement for \\(d=1,3\\) (§6.3a) is stronger and remains the primitive-clock reference. The two contracts are not made equivalent (SG-15).\n\n`[DEF]` **Evidence.** Proof: K3-6S v0.3 §2.2 and §3.1 (`049e313e4f07ffe5e576018426a5776aab9b602b0c5c55ef286c71d750babc9e`). Audit of the identities in Lemma S (ii)–(iv), written there as \\(p=c-i\\beta\\), \\(q=-i\\beta\\): `lemmaS_hand_identities.py` (`af8e79c36f2312c78150c808e5a7a57fc6aeccba9de5355263f5b9c012989674`), 5/5 PASS, independently rerun. Corroboration at sample points: `lemmaS_burnside_check.py` (`2429212d0c8d38c240a03bac66b8157c687697348c9187f596a0dbc71cb6ea9d`; generated algebra \\(M_4(\\mathbb R)\\); \\(\\beta=0\\) control of dimension 8). The branch \\(c-i\\beta=0\\) is not stated here; `k3_six_step_factor_check.py` (`7d761090378781c5c74ec64abc1f215cc951cec21f139a231ee1bd8ed18ad4ff`, hash as reported by FMS v0.5.1, not Genesis-verified) is HISTORICAL / CONFIRMATORY / NOT REPLAYED and is not a proof input."
+          },
+          {
+            "range": [
+              577,
+              581
+            ],
+            "text": "**[SG-15]** **Planar-factor scope guard (v2.8.6).** `GEN-THM-K3-PLANAR-FACTOR-NOGO` concerns local semiconjugacy of the named projected-\\(K_3\\) primitive map at the stated regularity. It does not select or exclude a physical node exchange, carrier, network–dyad bridge or OPEN-B/E1 realization; it does not exclude \\(C^1/C^2\\) planar factors, higher-dimensional targets or other network dynamics; and it does not make the factor contracts \\(EF=TE\\) and \\(EF=T^6E\\) equivalent. It is independent of, and only analogous to, `DYAD-THM-LOCAL-INVOLUTION-GERM`.  \nViolation: Reading the no-go as a physical node-exchange or carrier verdict, extending it below \\(C^3\\) for \\(d=2\\), or presenting it as derived from Dyadic §6.15.\n\n**[SG-16]** **Six-step and mean-feedback scope guard (v2.8.7).** `GEN-THM-K3-SIXSTEP-FACTOR-NOGO` and `GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO` concern local \\(C^3\\) semiconjugacy under the six-step contract \\(E\\circ F^6=T'\\circ E\\). The family theorem is cited only together with \\((H_{\\rm spec})\\); the primitive-clock family statement of §6.3b only with \\((H_{\\rm prim})\\), and \\((H_{\\rm spec})\\) is not transferred to the primitive clock. \\(\\gamma\\) is a model parameter: no physical \\(\\gamma\\), closure condition, carrier, network–dyad bridge or node exchange is selected. \\(\\gamma\\in\\{0,2\\}\\), \\(C^1/C^2\\) planar factors, primitive-clock \\(C^1\\) family statements and targets whose spectrum meets the \\(\\mathcal D\\)-spectrum are not covered. The centre manifold \\(M^c_\\gamma\\) is tangent to \\(\\mathcal C\\), not to the mean mode \\(\\mathcal D\\). The cubic-order decoupling of \\(|u|^2,|v|^2\\) (\\(\\Im\\beta_\\gamma=0\\)) holds only at \\(\\gamma=1\\), so ER-2B shape-sphere results are not transported to \\(\\gamma\\neq1\\). `GEN-THM-K3-PLANAR-FACTOR-NOGO` keeps its adopted scope (SG-15); it is neither widened nor regraded.  \nViolation: Citing the family theorem without \\((H_{\\rm spec})\\); claiming a six-step exclusion of \\(d=1,3\\) at \\(C^1\\); reading \\(\\gamma\\) as a physical parameter or as a selected closure; claiming \\(\\gamma\\in\\{0,2\\}\\) is covered; presenting the centre manifold as tangent to \\(\\mathcal D\\); treating the primitive and six-step contracts as equivalent."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 931,
+        "id": "GEN-THM-K3-SIXSTEP-FACTOR-NOGO",
+        "old_text": "GEN-THM-K3-SIXSTEP-FACTOR-NOGO THM | no local C³ submersion E∘F₁⁶=T′∘E, d∈{1,2,3}, any C³ T′ | <Lemma S with (c₀,β*), c₀−iβ*=⅙−i√3/9≠0 | ¬ C¹ six-step d=1,3; ¬ primitive≡six-step contracts | *GEN:sixstep⇒primitive ALG: primitive factor induces six-step factor ⇒ C³ re-exclusion; §6.3a C¹ (d=1,3) stays primitive reference | @§6.3a.1",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "alias_target": null,
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          106,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          162,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          931,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          938,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 106,
+          "text": "CLASS-C DEF (RTG-OFN-DEF-TRIAD-MODEL-CONTRACT part) ≡ GEN G^N_γ (§6.3c; same declared operation, γ≡κ parameter convention) ≡ FMS \"model C\" ≡ *RRF:class-C-contract; ≠ GEN raw F_γ (§6.3b; GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO covers the raw family only, OFN IMP-O10-01 \"does not cover class C\") | F^N_κ(z)_e=N(z_e)−(κ/3)Σ_jN(z_j), N = λ-equivariant normal form (or 𝓕_{κ,Φ} in Bochner chart) | = different conditional model (reimposed additive mean feedback in transported carrier; RRF §0.3), not passive transport of the raw κ-family, not a native RRF profile, not RRF-NET-W-RAW | contract fields — regularity, one table used at every §5.5 site: all-order formal family (formal algebra and lock geometry; a formal series is not a real germ or a basin theorem) · real polynomial instance C1 (exists independently of smooth J; \"C1\" is the Genesis instance label, not differentiability) · exactly transported C^∞ instance C2, 𝓕_{κ,Φ}=(Φ⁻¹)^{×3}∘P_κ∘N_Φ^{×3}∘Φ^{×3}, exists and is used (IMP-O10-06/07 <DYAD-THM-SMOOTH-EMBEDDING, DYAD-THM-SMOOTH-EQUIVARIANT-CHART; local C^∞ hence C³; qualitative radius; no finite-chart bounds, SG-19; chart-family freedom remains) · exactly transported analytic realization OPEN (DYAD OPEN 20 B-an/B-6) · physical realization or selection OPEN (TRIAD-CLASS); clock primitive T (T⁶ derived sampling); domain local nbhd of 0; readout transported (z or Φ), raw-W readouts carry static offsets; κ values, one OFN table (§5.5.4): κ=0 decoupled reference (raw B), excluded by Q6 · κ=1 flat (raw A1 fails Q4; class C flat; narrow-Q6 (i) via GEN-THM-K3-SIXSTEP-FACTOR-NOGO) · κ=2 closure multiplier −λ on the unit circle, hyperbolic centre reduction does not apply, not a proved Q6 failure (Genesis γ∈{0,2} OPEN) · 0<κ<2, κ≠1 linear closure-mode attraction |1−κ|, the range of the stability statements, not a basin theorem · κ∉{0,1,2} the formal contract; Q6 factor exclusion only via GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO under (H_spec), μ≠0, γ∉{0,2} and RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT; registered by RRF as a reference-only model-contract row with a representation-level ψ-readout entry (rrf-v0.8.4 §6.2a, recorded by OFN v0.11; OPEN-B/E1 stays locked) | >D4a families node @OFN§5.5.4,RRF§6.2a",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 162,
+          "text": "RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT RES(from ALG) (single conclusion status since v0.11, OFN11-C03, METH v1.4 §3.4; Genesis THM premises in Depends on, no promotion) | F not locally C³-conjugate to a product of three planar maps for (i) raw F_κ, κ∈ℝ∖{0,2}; (ii) real C³ class-C germ under GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO hypotheses (C1 real polynomial reps; C2 the exactly transported 𝓕_{κ,Φ} in the real C^∞, hence C³, chart Φ of DYAD-THM-SMOOTH-EQUIVARIANT-CHART, IMP-O10-07) | key: spec DF(0)={λ,λ̄}^{×2}∪{(1−κ)λ,(1−κ)λ̄}; closure pair off unit circle for κ∉{0,2} ⇒ two neutral planar factors ⇒ (H_spec) as (1−κ)⁶≠1 ⇒ contradiction with <GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO (κ≠1) / <GEN-THM-K3-SIXSTEP-FACTOR-NOGO (κ=1) / TRANSPORTED-CHIRAL (ii) (IMP-O10-01/02) | ¬ formal series as such (G-JET), sub-C³, non-planar, closure-mode-only; ¬ distinguishes class C from third-jet equivalents (G-SEL); ¬ analytic or physical realization; GEN v2.8.9 erratum concurs @OFN§5.5.3",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 938,
+          "text": "RER-GEN-K3-MODAL THM(owner import)+ALG(transport)·EXACT_LOCAL nc | 𝒩 has no local C¹ factor of dim 1 or 3 and no local C³ planar factor; ℱ=𝒩⁶ no local C³ submersive factor dim 1,2,3 for any C³ T′ | <GEN-THM-K3-PLANAR-FACTOR-NOGO, GEN-THM-K3-SIXSTEP-FACTOR-NOGO, GEN-THM-CHIRAL-CUBIC-FACTOR-LEMMA, RER-E-CONJ | evidence triad_six_step_factor_burnside_check.py EXECUTED (DX₃ algebra = M₄(ℚ); block-diagonal control exits 1); k3_obstruction_exact_check.py owner-reported, not rerun; E-conjugacy step independently ACCEPT SCOPED (RER-E-CONJ); owner theorems not re-proved in RER | MEANFEEDBACK-SIXSTEP-NOGO context only (RER model = γ=1) | closes RER G5 | OPEN C¹/C² planar d=2, non-submersive, other (h-transported) carriers, physical exchange | distinct from C05/C06 (Q_s-preserving rank), C08/C10 (reachable)",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO",
+      "home": 933,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_CONDITIONAL_HEAD",
+      "scope": "`[THM]` `[RID: GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO]` **Mean-feedback six-step obstruction (v2.8.7; conditional).** For the mean-feedback family \\(F_\\gamma\\) on \\(\\mathbb R^6\\) (§6.3b), \\(\\gamma\\in\\mathbb R\\setminus\\{0,2\\}\\), no local \\(C^3\\) submersive semiconjugacy \\(E\\circ F_\\gamma^6=T'\\circ E\\) with \\(d\\in\\{1,2,3\\}\\) exists under \\((H_{\\rm spec})\\): \\((1-\\gamma)^6\\notin\\operatorname{spec}DT'(E(0))\\). \\(\\gamma\\) is a model parameter, not identified with any physical parameter of this ledger; see SG-16.",
+      "repair": "Raw Fγ on R⁶, γ∈R\\{0,2}, local C³ and d=1,2,3, H_spec:(1−γ)⁶∉spec DT′(E(0)). Closure C centre tangent, mean D in kernel under H_spec; γ=1 mean factor with T′=0 shows condition cannot be dropped. Separate unnumbered primitive ALG under H_prim, not H_spec or FMS's both-clock scope; neither condition transferred. Shape-sphere transport γ≠1, family C¹, boundaries and physical γ excluded. Retain C³ remainder clarification.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-09",
+        "A-GEN-10",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatment inspected; source-attributed proofs/certificates retain their status, not independently re-proved, authenticated or rerun.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 57,
+        "decl_text": "`[THM]` `[RID: GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO]` **Mean-feedback six-step obstruction (v2.8.7; conditional).** For the mean-feedback family \\(F_\\gamma\\) on \\(\\mathbb R^6\\) (§6.3b), \\(\\gamma\\in\\mathbb R\\setminus\\{0,2\\}\\), no local \\(C^3\\) submersive semiconjugacy \\(E\\circ F_\\gamma^6=T'\\circ E\\) with \\(d\\in\\{1,2,3\\}\\) exists under \\((H_{\\rm spec})\\): \\((1-\\gamma)^6\\notin\\operatorname{spec}DT'(E(0))\\). \\(\\gamma\\) is a model parameter, not identified with any physical parameter of this ledger; see SG-16.",
+        "statement_ranges": [
+          [
+            57,
+            57
+          ],
+          [
+            826,
+            859
+          ],
+          [
+            580,
+            581
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              57,
+              57
+            ],
+            "text": "`[THM]` `[RID: GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO]` **Mean-feedback six-step obstruction (v2.8.7; conditional).** For the mean-feedback family \\(F_\\gamma\\) on \\(\\mathbb R^6\\) (§6.3b), \\(\\gamma\\in\\mathbb R\\setminus\\{0,2\\}\\), no local \\(C^3\\) submersive semiconjugacy \\(E\\circ F_\\gamma^6=T'\\circ E\\) with \\(d\\in\\{1,2,3\\}\\) exists under \\((H_{\\rm spec})\\): \\((1-\\gamma)^6\\notin\\operatorname{spec}DT'(E(0))\\). \\(\\gamma\\) is a model parameter, not identified with any physical parameter of this ledger; see SG-16."
+          },
+          {
+            "range": [
+              826,
+              859
+            ],
+            "text": "`[ALG]` **Centre manifold and exact six-step cubic.** For \\(\\gamma\\in\\mathbb R\\setminus\\{0,2\\}\\), \\(|1-\\gamma|\\neq1\\), so there is a local \\(C^3\\) centre manifold \\(M^c_\\gamma\\), a graph over \\(\\mathcal C\\) tangent to \\(\\mathcal C\\) (not to \\(\\mathcal D\\)). Its Taylor coefficients are fixed by the homological equation; their denominators \\(\\lambda^m-(1-\\gamma)\\lambda\\) vanish for real \\(\\gamma\\) only at \\(\\gamma=2\\) (degree 2) and \\(\\gamma=0\\) (degree 3). On \\(M^c_\\gamma\\), \\(F_\\gamma^6=\\mathrm{id}+f_\\gamma+O(4)\\) has no quadratic part and, in the chiral coordinates of §6.3a,\n\\[\nu(f_\\gamma)=c_\\gamma u|u|^2-i\\beta_\\gamma Nu,\\qquad v(f_\\gamma)=c_\\gamma v|v|^2-i\\beta_\\gamma Nv,\n\\]\n\\[\nc_\\gamma=\\frac{3\\gamma^3-7\\gamma^2+5\\gamma-2}{6(\\gamma-2)n}+i\\frac{\\sqrt3(2\\gamma^2-3\\gamma+2)}{9n},\\qquad\n\\beta_\\gamma=\\frac{2\\sqrt3(2\\gamma^2-3\\gamma+2)}{9n}-i\\frac{2(\\gamma-1)^3}{3(\\gamma-2)n},\\qquad n=\\gamma^2-\\gamma+1 .\n\\]\nThese hold as identities in \\(\\mathbb Q(\\gamma)(i\\sqrt3)\\), not only at sample points. \\(c_1=c_0\\) and \\(\\beta_1=\\beta_*\\). Since \\(2\\gamma^2-3\\gamma+2>0\\) and \\(n>0\\): \\(\\Re\\beta_\\gamma>0\\) and \\(\\Im(c_\\gamma-i\\beta_\\gamma)=-\\sqrt3(2\\gamma^2-3\\gamma+2)/(9n)\\neq0\\). Hence Lemma S applies for every \\(\\gamma\\in\\mathbb R\\setminus\\{0,2\\}\\).\n\n`[THM]` `[RID: GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO]` `[scope: F_gamma on R^6, gamma in R minus {0,2}; six-step contract; local germs at 0; C^3, d=1,2,3; conditional on (H_spec)]` Let \\(E\\) be a \\(C^3\\) submersion from a neighbourhood of \\(0\\in\\mathbb R^6\\) onto a manifold of real dimension \\(d\\in\\{1,2,3\\}\\), and let \\(T'\\) be \\(C^3\\) with \\(E\\circ F_\\gamma^6=T'\\circ E\\) near \\(0\\). Assume\n\\[\n(H_{\\rm spec})\\qquad (1-\\gamma)^6\\notin\\operatorname{spec}DT'(E(0)).\n\\]\nThen no such pair exists.\n\n*Proof.*\n- **(a) Mean mode in the kernel.** \\(DF_\\gamma^6(0)=I\\) on \\(\\mathcal C\\) and \\((1-\\gamma)^6I\\) on \\(\\mathcal D\\). For \\(x\\in\\mathcal D\\), \\(\\bigl(DT'(E(0))-(1-\\gamma)^6\\bigr)\\ell x=0\\), so \\((H_{\\rm spec})\\) gives \\(\\mathcal D\\subseteq\\ker\\ell\\).\n- **(b) Reduction.** \\(M^c_\\gamma\\) is locally \\(F_\\gamma\\)-invariant and \\(C^3\\) with \\(T_0M^c_\\gamma=\\mathcal C\\). Since \\(\\ell\\) is onto and \\(\\mathcal D\\subseteq\\ker\\ell\\), \\(\\ell|_{\\mathcal C}\\) is onto. So \\(E|_{M^c_\\gamma}\\) is a \\(C^3\\) submersion with \\(E|_{M^c_\\gamma}\\circ F_\\gamma^6|_{M^c_\\gamma}=T'\\circ E|_{M^c_\\gamma}\\).\n- **(c) Cubic elimination.** Steps (a)–(c) of §6.3a.1 apply on \\(M^c_\\gamma\\) with cubic \\(f_\\gamma\\); Lemma S with \\((c,\\beta)=(c_\\gamma,\\beta_\\gamma)\\) excludes every \\(d\\). \\(\\square\\)\n\n`[ALG]` **Sufficient forms of \\((H_{\\rm spec})\\).** The spectrum of \\(DT'(E(0))\\) lies on the unit circle (then \\(|1-\\gamma|^6\\neq1\\) for \\(\\gamma\\notin\\{0,2\\}\\)); in particular \\(T'=T^6\\), with \\(DT^6(0)=I\\). At \\(\\gamma=1\\), \\((H_{\\rm spec})\\) says that \\(DT'(E(0))\\) is invertible.\n\n`[ALG]` **\\((H_{\\rm spec})\\) cannot be dropped.** At \\(\\gamma=1\\), \\(E(w)=\\sum_ew_e\\) is a submersion \\(\\mathbb R^6\\to\\mathbb R^2\\) with \\(E\\circ F_1=0\\); hence \\(E\\circ F_1^6=T'\\circ E\\) with \\(T'\\equiv0\\), and \\((1-\\gamma)^6=0\\in\\operatorname{spec}(0)\\).\n\n`[ALG]` **Primitive clock (\\(C^3\\) only).** For \\(\\gamma\\in\\mathbb R\\setminus\\{0,2\\}\\) there is no local \\(C^3\\) submersive semiconjugacy \\(E\\circ F_\\gamma=T'\\circ E\\) with \\(d\\in\\{1,2,3\\}\\) under the direct condition\n\\[\n(H_{\\rm prim})\\qquad (1-\\gamma)\\lambda\\notin\\operatorname{spec}DT'(E(0)).\n\\]\n(i) \\(DF_\\gamma(0)|_{\\mathcal D}\\) has spectrum \\(\\{(1-\\gamma)\\lambda,(1-\\gamma)\\bar\\lambda\\}\\); \\(B=DT'(E(0))\\) is real, so \\((H_{\\rm prim})\\) excludes both, and the intertwining \\(\\ell|_{\\mathcal D}DF_\\gamma(0)|_{\\mathcal D}=B\\,\\ell|_{\\mathcal D}\\) forces \\(\\ell|_{\\mathcal D}=0\\). (ii) \\(\\ell|_{\\mathcal C}\\) is onto and \\(\\ell|_{\\mathcal C}\\lambda=B\\,\\ell|_{\\mathcal C}\\), so \\(B\\) is induced by multiplication by \\(\\lambda\\) on a quotient of \\(\\mathcal C\\) and \\(B^6=I\\). (iii) On \\(M^c_\\gamma\\), \\(E\\circ F_\\gamma^6=T'^6\\circ E\\) with \\(DT'^6(E(0))=I\\); steps (b)–(c) of §6.3a.1 and Lemma S apply. \\((H_{\\rm spec})\\) is not used and is not implied: \\((H_{\\rm prim})\\) does not imply \\((1-\\gamma)^6\\notin\\operatorname{spec}(B^6)\\) in general. No \\(C^1\\) statement is made for the family.\n\n`[OPEN]` Factors whose target spectrum meets the \\(\\mathcal D\\)-spectrum for \\(\\gamma\\neq1\\); \\(\\gamma\\in\\{0,2\\}\\); planar factors at \\(C^1/C^2\\) at both clocks; primitive-clock \\(C^1\\) statements for the family; non-submersive or non-local factor maps; other network dynamics; any physical selection of \\(\\gamma\\) or of a closure condition (OFN/RRF).\n\n`[DEF]` **Evidence.** Proof: K3-6S v0.3 §1.2–§1.3, §3.2–§3.4 (`049e313e4f07ffe5e576018426a5776aab9b602b0c5c55ef286c71d750babc9e`). Exact cubic data (load-bearing): `kappa_pq_symbolic.py` (`091a42105cff7965127c55a4a5adffa281021cd71957ed789409de320c5d42b2`), identities in \\(\\mathbb Q(\\gamma)(i\\sqrt3)\\), independently rerun 18 Oct 2026, PASS. Cross-checks: `kappa_pq_independent.py` (`7056b077e30ff498b17cf96737a32366305995283de3e332d38654bbfe4aef97`; own second- and third-order centre manifold, both chiral components, five exact sample points) and `exact_q.py` (`44105683b5da2b57fa9dfbd2f9e05488107c560f7b7fae7ab88b6ae24d4a6001`; independent derivation, PI rerun). The source scripts use the coefficients \\(p=c_\\gamma-i\\beta_\\gamma\\), \\(q=-i\\beta_\\gamma\\)."
+          },
+          {
+            "range": [
+              580,
+              581
+            ],
+            "text": "**[SG-16]** **Six-step and mean-feedback scope guard (v2.8.7).** `GEN-THM-K3-SIXSTEP-FACTOR-NOGO` and `GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO` concern local \\(C^3\\) semiconjugacy under the six-step contract \\(E\\circ F^6=T'\\circ E\\). The family theorem is cited only together with \\((H_{\\rm spec})\\); the primitive-clock family statement of §6.3b only with \\((H_{\\rm prim})\\), and \\((H_{\\rm spec})\\) is not transferred to the primitive clock. \\(\\gamma\\) is a model parameter: no physical \\(\\gamma\\), closure condition, carrier, network–dyad bridge or node exchange is selected. \\(\\gamma\\in\\{0,2\\}\\), \\(C^1/C^2\\) planar factors, primitive-clock \\(C^1\\) family statements and targets whose spectrum meets the \\(\\mathcal D\\)-spectrum are not covered. The centre manifold \\(M^c_\\gamma\\) is tangent to \\(\\mathcal C\\), not to the mean mode \\(\\mathcal D\\). The cubic-order decoupling of \\(|u|^2,|v|^2\\) (\\(\\Im\\beta_\\gamma=0\\)) holds only at \\(\\gamma=1\\), so ER-2B shape-sphere results are not transported to \\(\\gamma\\neq1\\). `GEN-THM-K3-PLANAR-FACTOR-NOGO` keeps its adopted scope (SG-15); it is neither widened nor regraded.  \nViolation: Citing the family theorem without \\((H_{\\rm spec})\\); claiming a six-step exclusion of \\(d=1,3\\) at \\(C^1\\); reading \\(\\gamma\\) as a physical parameter or as a selected closure; claiming \\(\\gamma\\in\\{0,2\\}\\) is covered; presenting the centre manifold as tangent to \\(\\mathcal D\\); treating the primitive and six-step contracts as equivalent."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 933,
+        "id": "GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO",
+        "old_text": "GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO THM·c | F_γ, γ∉{0,2}: no local C³ submersion E∘F_γ⁶=T′∘E, d∈{1,2,3} | if (H_spec) | pointer: (H_spec)⇒𝒟⊆kerℓ; restrict to M^c_γ; Lemma S | ¬ γ∈{0,2}, targets meeting 𝒟-spectrum, physical γ/closure, ER-2B shape-sphere transport to γ≠1 | ≡ FMS-R7 Theorem 6S (both clocks: E∘F_κ=T′∘E or E∘F_κ⁶=T′∘E; disjointness from {(1−κ)λ,(1−κ)λ̄} primitive / {(1−κ)⁶} six-step sufficient not necessary; unit-circle target suffices; pointer Sylvester L_HM_H=BL_H ⇒ L_H=0; κ=1: 0∉spec B excludes E_h; primitive d=2 ⇒ spec B⊆{λ,λ̄}, B~A; six-step: reduced return tangent to id, B=I, t₂=0, Lemma S′) | @GEN§6.3b, FMS§7",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "alias_target": null,
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          106,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          162,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          246,
+          "D1.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          933,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 106,
+          "text": "CLASS-C DEF (RTG-OFN-DEF-TRIAD-MODEL-CONTRACT part) ≡ GEN G^N_γ (§6.3c; same declared operation, γ≡κ parameter convention) ≡ FMS \"model C\" ≡ *RRF:class-C-contract; ≠ GEN raw F_γ (§6.3b; GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO covers the raw family only, OFN IMP-O10-01 \"does not cover class C\") | F^N_κ(z)_e=N(z_e)−(κ/3)Σ_jN(z_j), N = λ-equivariant normal form (or 𝓕_{κ,Φ} in Bochner chart) | = different conditional model (reimposed additive mean feedback in transported carrier; RRF §0.3), not passive transport of the raw κ-family, not a native RRF profile, not RRF-NET-W-RAW | contract fields — regularity, one table used at every §5.5 site: all-order formal family (formal algebra and lock geometry; a formal series is not a real germ or a basin theorem) · real polynomial instance C1 (exists independently of smooth J; \"C1\" is the Genesis instance label, not differentiability) · exactly transported C^∞ instance C2, 𝓕_{κ,Φ}=(Φ⁻¹)^{×3}∘P_κ∘N_Φ^{×3}∘Φ^{×3}, exists and is used (IMP-O10-06/07 <DYAD-THM-SMOOTH-EMBEDDING, DYAD-THM-SMOOTH-EQUIVARIANT-CHART; local C^∞ hence C³; qualitative radius; no finite-chart bounds, SG-19; chart-family freedom remains) · exactly transported analytic realization OPEN (DYAD OPEN 20 B-an/B-6) · physical realization or selection OPEN (TRIAD-CLASS); clock primitive T (T⁶ derived sampling); domain local nbhd of 0; readout transported (z or Φ), raw-W readouts carry static offsets; κ values, one OFN table (§5.5.4): κ=0 decoupled reference (raw B), excluded by Q6 · κ=1 flat (raw A1 fails Q4; class C flat; narrow-Q6 (i) via GEN-THM-K3-SIXSTEP-FACTOR-NOGO) · κ=2 closure multiplier −λ on the unit circle, hyperbolic centre reduction does not apply, not a proved Q6 failure (Genesis γ∈{0,2} OPEN) · 0<κ<2, κ≠1 linear closure-mode attraction |1−κ|, the range of the stability statements, not a basin theorem · κ∉{0,1,2} the formal contract; Q6 factor exclusion only via GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO under (H_spec), μ≠0, γ∉{0,2} and RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT; registered by RRF as a reference-only model-contract row with a representation-level ψ-readout entry (rrf-v0.8.4 §6.2a, recorded by OFN v0.11; OPEN-B/E1 stays locked) | >D4a families node @OFN§5.5.4,RRF§6.2a",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 162,
+          "text": "RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT RES(from ALG) (single conclusion status since v0.11, OFN11-C03, METH v1.4 §3.4; Genesis THM premises in Depends on, no promotion) | F not locally C³-conjugate to a product of three planar maps for (i) raw F_κ, κ∈ℝ∖{0,2}; (ii) real C³ class-C germ under GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO hypotheses (C1 real polynomial reps; C2 the exactly transported 𝓕_{κ,Φ} in the real C^∞, hence C³, chart Φ of DYAD-THM-SMOOTH-EQUIVARIANT-CHART, IMP-O10-07) | key: spec DF(0)={λ,λ̄}^{×2}∪{(1−κ)λ,(1−κ)λ̄}; closure pair off unit circle for κ∉{0,2} ⇒ two neutral planar factors ⇒ (H_spec) as (1−κ)⁶≠1 ⇒ contradiction with <GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO (κ≠1) / <GEN-THM-K3-SIXSTEP-FACTOR-NOGO (κ=1) / TRANSPORTED-CHIRAL (ii) (IMP-O10-01/02) | ¬ formal series as such (G-JET), sub-C³, non-planar, closure-mode-only; ¬ distinguishes class C from third-jet equivalents (G-SEL); ¬ analytic or physical realization; GEN v2.8.9 erratum concurs @OFN§5.5.3",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 246,
+          "text": "RRF.F5 D-LINK (owner-stated convention): class-C κ ≡ GEN γ is OFN's and RRF's parameter convention — OFN v0.11 §11.4 (claim-level import of GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO: γ ≡ κ ∈ ℝ∖{0,2}, under (H_spec)) and its §5.5.4 κ table (\"not a raw/transported model identity\"; attribution wording OFN.O14) and RRF v0.8.4 §6.2a (γ≡κ in the OFN class-C parameter convention); the §11.4 row is the raw-family dictionary and says it does not cover class C; GEN writes γ and states no identification of its own; no owner asserts a model identity raw F_γ ↔ class-C F^N_κ (different conditional model, OFN §5.5.4); FMS model C ≡ class C (CLASS-C node). κ still collides with GEN birth κ, GEN face-lift κ_f (owner notation since GEN v2.9, §6.8), DYAD backbone κ (F1).",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO",
+      "home": 935,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_CONDITIONAL_HEAD",
+      "scope": "`[THM]` `[RID: GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO]` **Transported chiral factor obstruction (v2.8.9; conditional).** For every real \\(C^3\\) germ \\(G\\) on \\(\\mathbb R^6\\) whose third jet, in some \\(C^3\\) coordinates fixing \\(0\\), equals that of the mean-feedback form \\((G^{(n)}_\\gamma w)_e=N_3(w_e)-\\tfrac{\\gamma}{3}\\sum_jN_3(w_j)\\), \\(N_3(z)=\\lambda z+nz^2\\bar z\\), with \\(\\gamma\\in\\mathbb R\\setminus\\{0,2\\}\\) and \\(\\mu=6\\bar\\lambda n\\neq0\\), no local \\(C^3\\) submersive semiconjugacy \\(E\\circ G^6=T'\\circ E\\) with \\(d\\in\\{1,2,3\\}\\) exists under \\((H_{\\rm spec})\\). Mathematical exclusion only; see §6.3c, SG-15 and SG-16.",
+      "repair": "Real C³ germ fixing 0 with exact H-JET in some C³ coordinates, μ=6λ̄n≠0, γ outside {0,2}, H_spec for local C³ six-step factor d=1,2,3. Raw and reimposed transported models distinct; not merely passive conjugacy of raw feedback. C1 polynomial instance exists; C2 smooth chart existence imported at DYAD v6.4.22 in G-20/GC-17; analytic case open; C3 third-jet class not a physical realization. Separate no-RID primitive ALG under H_prim, no theorem promotion. Preserve proof remainder/physical nonselection and source custody limits.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-09",
+        "A-GEN-10",
+        "A-GEN-23",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatment inspected; source-attributed proofs/certificates retain their status, not independently re-proved, authenticated or rerun.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 59,
+        "decl_text": "`[THM]` `[RID: GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO]` **Transported chiral factor obstruction (v2.8.9; conditional).** For every real \\(C^3\\) germ \\(G\\) on \\(\\mathbb R^6\\) whose third jet, in some \\(C^3\\) coordinates fixing \\(0\\), equals that of the mean-feedback form \\((G^{(n)}_\\gamma w)_e=N_3(w_e)-\\tfrac{\\gamma}{3}\\sum_jN_3(w_j)\\), \\(N_3(z)=\\lambda z+nz^2\\bar z\\), with \\(\\gamma\\in\\mathbb R\\setminus\\{0,2\\}\\) and \\(\\mu=6\\bar\\lambda n\\neq0\\), no local \\(C^3\\) submersive semiconjugacy \\(E\\circ G^6=T'\\circ E\\) with \\(d\\in\\{1,2,3\\}\\) exists under \\((H_{\\rm spec})\\). Mathematical exclusion only; see §6.3c, SG-15 and SG-16.",
+        "statement_ranges": [
+          [
+            59,
+            59
+          ],
+          [
+            865,
+            903
+          ],
+          [
+            580,
+            581
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              59,
+              59
+            ],
+            "text": "`[THM]` `[RID: GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO]` **Transported chiral factor obstruction (v2.8.9; conditional).** For every real \\(C^3\\) germ \\(G\\) on \\(\\mathbb R^6\\) whose third jet, in some \\(C^3\\) coordinates fixing \\(0\\), equals that of the mean-feedback form \\((G^{(n)}_\\gamma w)_e=N_3(w_e)-\\tfrac{\\gamma}{3}\\sum_jN_3(w_j)\\), \\(N_3(z)=\\lambda z+nz^2\\bar z\\), with \\(\\gamma\\in\\mathbb R\\setminus\\{0,2\\}\\) and \\(\\mu=6\\bar\\lambda n\\neq0\\), no local \\(C^3\\) submersive semiconjugacy \\(E\\circ G^6=T'\\circ E\\) with \\(d\\in\\{1,2,3\\}\\) exists under \\((H_{\\rm spec})\\). Mathematical exclusion only; see §6.3c, SG-15 and SG-16."
+          },
+          {
+            "range": [
+              865,
+              903
+            ],
+            "text": "`[DEF]` **Model class.** Let \\(\\mathcal N_3\\) be the set of real \\(C^3\\) germs \\(N:(\\mathbb C,0)\\to(\\mathbb C,0)\\) with \\(DN(0)=A\\) (multiplication by \\(\\lambda=e^{i\\pi/3}\\) in the eigenframe of §6.3a), zero quadratic part, and third jet \\(j^3N(0)(z)=\\lambda z+n\\,z^2\\bar z\\). Put \\(\\mu(N):=6\\bar\\lambda n\\); then \\(N^6(z)=z+\\mu(N)z^2\\bar z+o(|z|^3)\\). For \\(\\gamma\\in\\mathbb R\\) let \\(G^N_\\gamma\\) be the family of §6.3b with \\(T\\) replaced by \\(N\\), \\((G^N_\\gamma w)_e=N(w_e)-\\tfrac{\\gamma}{3}\\sum_jN(w_j)\\), and let \\(G^{(n)}_\\gamma:=G^{N_3}_\\gamma\\), \\(N_3(z)=\\lambda z+nz^2\\bar z\\), the real polynomial reference map. \\(\\gamma\\) is a model parameter (SG-16).\n\n`[THM]` `[RID: GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO]` `[scope: real C^3 germs on R^6 with the stated third jet; gamma in R minus {0,2}; mu != 0; six-step contract; local germs at 0; C^3, d=1,2,3; conditional on (H_spec)]` Let \\(\\gamma\\in\\mathbb R\\setminus\\{0,2\\}\\), \\(n\\in\\mathbb C\\), and let \\(G\\) be a real \\(C^3\\) germ on \\(\\mathbb R^6\\) with \\(G(0)=0\\). Assume:\n- **(H-JET)** in some \\(C^3\\) coordinates fixing \\(0\\), \\(j^3G(0)=j^3G^{(n)}_\\gamma(0)\\); explicitly, (i) \\(DG(0)\\) is multiplication by \\(\\lambda\\) on \\(\\mathcal C\\) and by \\((1-\\gamma)\\lambda\\) on \\(\\mathcal D\\); (ii) \\(G\\) has no quadratic part; (iii) the cubic part of \\(G\\) is \\(w\\mapsto\\bigl(n\\,w_e^2\\bar w_e-\\tfrac{\\gamma}{3}\\sum_jn\\,w_j^2\\bar w_j\\bigr)_e\\);\n- **(H-\\(\\mu\\))** \\(\\mu:=6\\bar\\lambda n\\neq0\\).\n\nLet \\(E\\) be a \\(C^3\\) submersion from a neighbourhood of \\(0\\in\\mathbb R^6\\) onto a manifold of real dimension \\(d\\in\\{1,2,3\\}\\), and \\(T'\\) a \\(C^3\\) map with \\(E\\circ G^6=T'\\circ E\\) near \\(0\\). If\n\\[\n(H_{\\rm spec})\\qquad (1-\\gamma)^6\\notin\\operatorname{spec}DT'(E(0)),\n\\]\nno such pair exists. Hypotheses and conclusion are invariant under \\(C^3\\) diffeomorphisms fixing \\(0\\): if \\(E\\) is a factor of \\(\\Psi^{-1}G\\Psi\\), then \\(E\\circ\\Psi^{-1}\\) is a factor of \\(G\\) with the same \\(T'\\).\n\n*Proof.*\n- **(a) Mean mode in the kernel; reduction.** As §6.3b (a)–(b): these use only (i) and the existence of a local \\(C^3\\) centre manifold \\(M^c\\) tangent to \\(\\mathcal C\\), which holds because \\(|1-\\gamma|\\neq1\\). \\(E|_{M^c}\\) is a \\(C^3\\) submersion with \\(E|_{M^c}\\circ G^6|_{M^c}=T'\\circ E|_{M^c}\\).\n- **(b) Third jet of \\(M^c\\).** The Taylor coefficients of \\(M^c=\\{s=\\psi(x)\\}\\) through degree 3 are fixed by the homological equation, whose denominators \\(\\lambda^m-(1-\\gamma)\\lambda\\) do not vanish in degrees 2 and 3 for \\(\\gamma\\notin\\{0,2\\}\\); by (ii), \\(\\psi_2=0\\).\n- **(c) Six-step cubic.** On \\(M^c\\), \\(G^6=\\mathrm{id}+f+o(|x|^3)\\) with no quadratic part, and in the chiral coordinates of §6.3a\n\\[\nu(f)=\\tfrac{\\mu}{3}\\,u|u|^2+\\tfrac{2\\mu}{3}\\,|v|^2u,\\qquad v(f)=\\tfrac{\\mu}{3}\\,v|v|^2+\\tfrac{2\\mu}{3}\\,|u|^2v,\n\\]\nwith no other cubic monomial, identically in \\(\\gamma\\) and \\(n\\) (certificate gate G3).\n- **(d) Lemma S.** Steps (a)–(c) of §6.3a.1 give \\(\\ell\\circ f=t_3\\circ\\ell\\). `GEN-THM-CHIRAL-CUBIC-FACTOR-LEMMA` applies with \\(c=p-q=-\\mu/3\\), \\(\\beta=iq=2i\\mu/3\\), where \\(p=\\mu/3\\), \\(q=2\\mu/3\\): \\(c-i\\beta=p\\neq0\\) and \\(\\beta\\neq0\\) by (H-\\(\\mu\\)). This is the adopted branch, without extension. Every \\(d\\) is excluded. \\(\\square\\)\n\n`[ALG]` **Primitive clock (\\(C^3\\) only; no RID; same grade as the §6.3b primitive statement).** Under (H-JET) and (H-\\(\\mu\\)) there is no local \\(C^3\\) submersive semiconjugacy \\(E\\circ G=T'\\circ E\\) with \\(d\\in\\{1,2,3\\}\\) under\n\\[\n(H_{\\rm prim})\\qquad (1-\\gamma)\\lambda\\notin\\operatorname{spec}B,\\qquad B=DT'(E(0)).\n\\]\nThe argument is the direct primitive-clock argument of §6.3b: (i) \\(DG(0)|_{\\mathcal D}\\) has spectrum \\(\\{(1-\\gamma)\\lambda,(1-\\gamma)\\bar\\lambda\\}\\) and \\(B\\) is real, so \\((H_{\\rm prim})\\) and the intertwining force \\(\\ell|_{\\mathcal D}=0\\); (ii) \\(\\ell|_{\\mathcal C}\\) is onto and \\(\\ell|_{\\mathcal C}\\lambda=B\\,\\ell|_{\\mathcal C}\\), so \\(B^6=I\\); (iii) on \\(M^c\\), \\(E\\circ G^6=T'^6\\circ E\\) with \\(DT'^6(E(0))=I\\), and steps (b)–(c) of §6.3a.1 with the cubic of (c) above and Lemma S exclude every \\(d\\). The six-step theorem above is **not** invoked: \\((H_{\\rm prim})\\) does not imply \\((1-\\gamma)^6\\notin\\operatorname{spec}(B^6)\\) in general, so the two statements share the cubic data but neither is a corollary of the other. \\((H_{\\rm spec})\\) is not used.\n\n`[ALG]` **Instances by existence condition.**\n- **(C1, exists.)** \\(n=n_T=\\tfrac18-\\tfrac{7i\\sqrt3}{72}\\), the Birkhoff cubic of the primitive \\(T\\) (`GEN-DEF-PRIMITIVE-MAP`), with \\(6\\bar\\lambda n_T=\\mu_6=-\\tfrac12-\\tfrac{2i\\sqrt3}{3}\\neq0\\). \\(G^{(n_T)}_\\gamma\\) is a real polynomial map satisfying the theorem (certificate gates G1, G2).\n- **(C2, conditional.)** If \\(\\Phi\\) is a real \\(C^3\\) diffeomorphism with \\(\\Phi(0)=0\\), \\(D\\Phi(0)=I\\) and \\(N_\\Phi:=\\Phi T\\Phi^{-1}\\) commuting with \\(A\\), then \\(N_\\Phi\\in\\mathcal N_3\\) and \\(\\mu(N_\\Phi)=\\mu_6\\), since \\(\\Phi T^6\\Phi^{-1}(z)=z+f_3(z)+o(|z|^3)\\) with \\(f_3=\\mu_6z^2\\bar z\\) unchanged; hence \\((\\Phi^{-1})^{\\times3}\\circ G^{N_\\Phi}_\\gamma\\circ\\Phi^{\\times3}\\) satisfies the theorem. The commutation of \\(\\Phi T\\Phi^{-1}\\) with \\(A\\) is a hypothesis; **existence of such a \\(\\Phi\\) is not asserted here.** No Dyadic generator, centralizer or realization result is imported.\n- **(C3.)** The theorem itself: every real \\(C^3\\) germ with the stated third jet, whether or not it is exactly transported.\n\n**Guards at the point of use** (owner-pass manifest v0.1 §4; not a new scope guard).\n- **G-JET.** Only real \\(C^3\\) germs are covered. Formal and polynomial computations enter as exact third-jet data; no statement is made about a formal power-series map as such.\n- **G-20.** The theorem neither requires nor supplies existence of an exactly transported realization; (C2) would be vacuous without such a \\(\\Phi\\). A real \\(C^\\infty\\) \\(\\Phi\\) is imported (next item); analytic existence is open (Dyadic OPEN 20, B-an/B-6), and no physical or network-level realization is asserted. Preservation under \\(C^3\\) conjugacy is a mathematical statement about an existing diffeomorphism, not a choice of physical network representation.\n- **G-20, existence note (GC-17).** By `DYAD-THM-SMOOTH-EQUIVARIANT-CHART` (Dyadic v6.4.22; §7) a real \\(C^\\infty\\) — hence \\(C^3\\) — \\(\\Phi\\) with \\(\\Phi(0)=0\\), \\(D\\Phi(0)=I\\) and \\(\\Phi T\\Phi^{-1}\\) commuting with \\(A\\) exists, so (C2) is non-vacuous at \\(C^\\infty\\). The analytic case remains Dyadic OPEN 20 (B-an/B-6); no network-level node exchange and no physical realization follows.\n- **G-SEL.** No physical model, carrier, closure condition or \\(\\gamma\\) is selected. The obstruction does not imply uniqueness of any model class, and it does not distinguish an exactly transported model from its third-jet equivalents (C3).\n- **G-OFN.** Use as a coupling certificate in another stream is subject to that stream's own contract (local \\(C^3\\) conjugacy, declared clock, planar targets); wider decoupling notions are not covered and require separate proof."
+          },
+          {
+            "range": [
+              580,
+              581
+            ],
+            "text": "**[SG-16]** **Six-step and mean-feedback scope guard (v2.8.7).** `GEN-THM-K3-SIXSTEP-FACTOR-NOGO` and `GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO` concern local \\(C^3\\) semiconjugacy under the six-step contract \\(E\\circ F^6=T'\\circ E\\). The family theorem is cited only together with \\((H_{\\rm spec})\\); the primitive-clock family statement of §6.3b only with \\((H_{\\rm prim})\\), and \\((H_{\\rm spec})\\) is not transferred to the primitive clock. \\(\\gamma\\) is a model parameter: no physical \\(\\gamma\\), closure condition, carrier, network–dyad bridge or node exchange is selected. \\(\\gamma\\in\\{0,2\\}\\), \\(C^1/C^2\\) planar factors, primitive-clock \\(C^1\\) family statements and targets whose spectrum meets the \\(\\mathcal D\\)-spectrum are not covered. The centre manifold \\(M^c_\\gamma\\) is tangent to \\(\\mathcal C\\), not to the mean mode \\(\\mathcal D\\). The cubic-order decoupling of \\(|u|^2,|v|^2\\) (\\(\\Im\\beta_\\gamma=0\\)) holds only at \\(\\gamma=1\\), so ER-2B shape-sphere results are not transported to \\(\\gamma\\neq1\\). `GEN-THM-K3-PLANAR-FACTOR-NOGO` keeps its adopted scope (SG-15); it is neither widened nor regraded.  \nViolation: Citing the family theorem without \\((H_{\\rm spec})\\); claiming a six-step exclusion of \\(d=1,3\\) at \\(C^1\\); reading \\(\\gamma\\) as a physical parameter or as a selected closure; claiming \\(\\gamma\\in\\{0,2\\}\\) is covered; presenting the centre manifold as tangent to \\(\\mathcal D\\); treating the primitive and six-step contracts as equivalent."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 935,
+        "id": "GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO",
+        "old_text": "GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO THM·c | real C³ germ G on ℝ⁶, G(0)=0, j³G(0)=j³G^{(n)}_γ(0) in some C³ coords (H-JET: DG=λ on 𝒞, (1−γ)λ on 𝒟; no quadratic; cubic (nw_e²w̄_e−(γ/3)Σ_jnw_j²w̄_j)_e), μ=6λ̄n≠0, γ∉{0,2}: no local C³ submersion E∘G⁶=T′∘E, d≤3; invariant under C³ conjugacy | if (H_spec) | on M^c ψ₂=0; u(f)=(μ/3)u|u|²+(2μ/3)|v|²u (same for v) identically in γ,n; Lemma S with c=−μ/3, β=2iμ/3 (c−iβ=μ/3≠0) | ¬ physical model/carrier/closure/γ (incl. class C), ¬ existence of an analytic exactly transported realization or any physical/network-level realization (the C^∞ mathematical existence is imported: DYAD-THM-SMOOTH-EQUIVARIANT-CHART, GEN v2.10 §6.3c G-20 note, scoped DYAD v6.4.22 import), ¬ formal series, ¬ sub-C³/non-planar/d≥4, ¬ γ∈{0,2} | cert d4_transported_cubic_cert.py 6/6 | ≡ FMS-10A-C p=μ/3, q=2μ/3 κ-independent (narrow Q6 via Lemma S′) | >RRF, OFN Q6, FMS | @GEN§6.3c",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "alias_target": null,
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          106,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          162,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          935,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 106,
+          "text": "CLASS-C DEF (RTG-OFN-DEF-TRIAD-MODEL-CONTRACT part) ≡ GEN G^N_γ (§6.3c; same declared operation, γ≡κ parameter convention) ≡ FMS \"model C\" ≡ *RRF:class-C-contract; ≠ GEN raw F_γ (§6.3b; GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO covers the raw family only, OFN IMP-O10-01 \"does not cover class C\") | F^N_κ(z)_e=N(z_e)−(κ/3)Σ_jN(z_j), N = λ-equivariant normal form (or 𝓕_{κ,Φ} in Bochner chart) | = different conditional model (reimposed additive mean feedback in transported carrier; RRF §0.3), not passive transport of the raw κ-family, not a native RRF profile, not RRF-NET-W-RAW | contract fields — regularity, one table used at every §5.5 site: all-order formal family (formal algebra and lock geometry; a formal series is not a real germ or a basin theorem) · real polynomial instance C1 (exists independently of smooth J; \"C1\" is the Genesis instance label, not differentiability) · exactly transported C^∞ instance C2, 𝓕_{κ,Φ}=(Φ⁻¹)^{×3}∘P_κ∘N_Φ^{×3}∘Φ^{×3}, exists and is used (IMP-O10-06/07 <DYAD-THM-SMOOTH-EMBEDDING, DYAD-THM-SMOOTH-EQUIVARIANT-CHART; local C^∞ hence C³; qualitative radius; no finite-chart bounds, SG-19; chart-family freedom remains) · exactly transported analytic realization OPEN (DYAD OPEN 20 B-an/B-6) · physical realization or selection OPEN (TRIAD-CLASS); clock primitive T (T⁶ derived sampling); domain local nbhd of 0; readout transported (z or Φ), raw-W readouts carry static offsets; κ values, one OFN table (§5.5.4): κ=0 decoupled reference (raw B), excluded by Q6 · κ=1 flat (raw A1 fails Q4; class C flat; narrow-Q6 (i) via GEN-THM-K3-SIXSTEP-FACTOR-NOGO) · κ=2 closure multiplier −λ on the unit circle, hyperbolic centre reduction does not apply, not a proved Q6 failure (Genesis γ∈{0,2} OPEN) · 0<κ<2, κ≠1 linear closure-mode attraction |1−κ|, the range of the stability statements, not a basin theorem · κ∉{0,1,2} the formal contract; Q6 factor exclusion only via GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO under (H_spec), μ≠0, γ∉{0,2} and RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT; registered by RRF as a reference-only model-contract row with a representation-level ψ-readout entry (rrf-v0.8.4 §6.2a, recorded by OFN v0.11; OPEN-B/E1 stays locked) | >D4a families node @OFN§5.5.4,RRF§6.2a",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 162,
+          "text": "RTG-OFN-ALG-NARROW-Q6-PLANAR-PRODUCT RES(from ALG) (single conclusion status since v0.11, OFN11-C03, METH v1.4 §3.4; Genesis THM premises in Depends on, no promotion) | F not locally C³-conjugate to a product of three planar maps for (i) raw F_κ, κ∈ℝ∖{0,2}; (ii) real C³ class-C germ under GEN-THM-TRANSPORTED-CHIRAL-FACTOR-NOGO hypotheses (C1 real polynomial reps; C2 the exactly transported 𝓕_{κ,Φ} in the real C^∞, hence C³, chart Φ of DYAD-THM-SMOOTH-EQUIVARIANT-CHART, IMP-O10-07) | key: spec DF(0)={λ,λ̄}^{×2}∪{(1−κ)λ,(1−κ)λ̄}; closure pair off unit circle for κ∉{0,2} ⇒ two neutral planar factors ⇒ (H_spec) as (1−κ)⁶≠1 ⇒ contradiction with <GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO (κ≠1) / <GEN-THM-K3-SIXSTEP-FACTOR-NOGO (κ=1) / TRANSPORTED-CHIRAL (ii) (IMP-O10-01/02) | ¬ formal series as such (G-JET), sub-C³, non-planar, closure-mode-only; ¬ distinguishes class C from third-jet equivalents (G-SEL); ¬ analytic or physical realization; GEN v2.8.9 erratum concurs @OFN§5.5.3",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-DEF-NORM-BNATIVE",
+      "home": 1120,
+      "layer": "D4b.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "RETAIN_EXACT_DEFINITION_SCOPE",
+      "scope": "on the large-positive-\\(g\\) branch, with limit \\(\\{2g/3,\\,2g\\}\\), hence \\(\\|M\\|_B\\to2g\\). Exact real-\\(g\\) sanity anchor: for the covariant block \\(M=gI\\), \\(\\mathrm{spec}(B^{-1}M)=\\{2g,2g/3\\}\\) and \\(\\|gI\\|_B=2|g|\\) (specializing to \\(2g\\) for \\(g\\ge0\\)), since \\(B\\)'s eigenvalues are \\(\\{3/2,1/2\\}\\). The local Euclidean block norm $\\|M\\|_E=g+\\sqrt{D^2+m^2\\Im(w)^2}\\to g$ is a *different, correctly computed object* and must not share the symbol. **Naming guard:** $\\|\\cdot\\|_B$ = B-native generalized-eigenvalue norm; $\\|\\cdot\\|_E$ = local Euclidean block norm. The cascade inequality uses $\\|\\cdot\\|_B$; the target $(\\|H\\|_B/g)|w|\\gtrsim0.024$ stands, and the transient local-Euclidean alternative ($0.012$) is withdrawn as a live reading — it was an artifact of evaluating a B-native inequality with a Euclidean norm. The large-$g$ value is asymptotic; finite-$g$ evaluations must use the exact $\\lambda_\\pm$ above (note the $4Dg$ cross-term). `[RID: GEN-DEF-NORM-BNATIVE]`",
+      "repair": "For real symmetric covariant M and positive B, max |λ| of det(M−λB)=0 is the B-native raised-operator norm; Euclidean block norm distinct. H-index source norm is separate typed formula, not a second definition of M. Exact finite-g spectrum and |g| anchor; carry D4B-G17 general Euclidean |g|+sqrt(D²+m² Im(w)²) and large-positive-g limit only with controlled relative anisotropy (e.g. D/g,m Im(w)/g→0). Added 9C, actual lowering, wrapper/state/window and source bridges remain conditional; no first-principles 0.024 or physical deficit.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-13",
+        "A-GEN-17",
+        "A-GEN-18",
+        "A-GEN-21",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatment inspected; source-attributed proofs/certificates retain their status, not independently re-proved, authenticated or rerun.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 356,
+        "decl_text": "on the large-positive-\\(g\\) branch, with limit \\(\\{2g/3,\\,2g\\}\\), hence \\(\\|M\\|_B\\to2g\\). Exact real-\\(g\\) sanity anchor: for the covariant block \\(M=gI\\), \\(\\mathrm{spec}(B^{-1}M)=\\{2g,2g/3\\}\\) and \\(\\|gI\\|_B=2|g|\\) (specializing to \\(2g\\) for \\(g\\ge0\\)), since \\(B\\)'s eigenvalues are \\(\\{3/2,1/2\\}\\). The local Euclidean block norm $\\|M\\|_E=g+\\sqrt{D^2+m^2\\Im(w)^2}\\to g$ is a *different, correctly computed object* and must not share the symbol. **Naming guard:** $\\|\\cdot\\|_B$ = B-native generalized-eigenvalue norm; $\\|\\cdot\\|_E$ = local Euclidean block norm. The cascade inequality uses $\\|\\cdot\\|_B$; the target $(\\|H\\|_B/g)|w|\\gtrsim0.024$ stands, and the transient local-Euclidean alternative ($0.012$) is withdrawn as a live reading — it was an artifact of evaluating a B-native inequality with a Euclidean norm. The large-$g$ value is asymptotic; finite-$g$ evaluations must use the exact $\\lambda_\\pm$ above (note the $4Dg$ cross-term). `[RID: GEN-DEF-NORM-BNATIVE]`",
+        "statement_ranges": [
+          [
+            352,
+            356
+          ],
+          [
+            395,
+            398
+          ],
+          [
+            411,
+            411
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              352,
+              356
+            ],
+            "text": "**CHECK-GEN-II-7B-NORM — RESOLVED → `[DEF]` `[scope: B-native norm convention]` (v2.7.6).** The $\\|M\\|_{\\rm op}$ in this constraint scoping is the **B-native operator norm**:\n$$\\|M\\|_B=\\max|\\lambda|,\\qquad \\det(M_{\\rm spin2}-\\lambda B)=0,$$\nidentically the spectrum of the raised endomorphism $B^{-1}M_{\\rm spin2}$ — index-consistent with the 9B $(0,2)$-Hessian calculus. For the 9C admissible family the exact $B$-spectrum is\n$$\\lambda_\\pm=\\frac{2D+4g}{3}\\pm\\frac{2}{3}\\sqrt{4D^2+4Dg+g^2+3m^2\\Im(w)^2},$$\non the large-positive-\\(g\\) branch, with limit \\(\\{2g/3,\\,2g\\}\\), hence \\(\\|M\\|_B\\to2g\\). Exact real-\\(g\\) sanity anchor: for the covariant block \\(M=gI\\), \\(\\mathrm{spec}(B^{-1}M)=\\{2g,2g/3\\}\\) and \\(\\|gI\\|_B=2|g|\\) (specializing to \\(2g\\) for \\(g\\ge0\\)), since \\(B\\)'s eigenvalues are \\(\\{3/2,1/2\\}\\). The local Euclidean block norm $\\|M\\|_E=g+\\sqrt{D^2+m^2\\Im(w)^2}\\to g$ is a *different, correctly computed object* and must not share the symbol. **Naming guard:** $\\|\\cdot\\|_B$ = B-native generalized-eigenvalue norm; $\\|\\cdot\\|_E$ = local Euclidean block norm. The cascade inequality uses $\\|\\cdot\\|_B$; the target $(\\|H\\|_B/g)|w|\\gtrsim0.024$ stands, and the transient local-Euclidean alternative ($0.012$) is withdrawn as a live reading — it was an artifact of evaluating a B-native inequality with a Euclidean norm. The large-$g$ value is asymptotic; finite-$g$ evaluations must use the exact $\\lambda_\\pm$ above (note the $4Dg$ cross-term). `[RID: GEN-DEF-NORM-BNATIVE]`"
+          },
+          {
+            "range": [
+              395,
+              398
+            ],
+            "text": "| Numerator norm is $\\lambda_{\\max}(B^{-1}H^\\top B^{-1}H)^{1/2}$ | `[DEF/ALG]` |\n| $H=\\sigma B\\Rightarrow\\|H\\|_B=\\lvert\\sigma\\rvert$ (double root $\\sigma^2$) | `[CERT checksum]` |\n| Euclidean $\\|H\\|$ | `[diagnostic only]` |\n| Vector-valued norm $B^{-1}H^\\top BH$ | `[FAIL as HINDEX norm]` unless OPEN M changes the source index — at $H=\\sigma B$ it gives eigenvalues $\\{\\tfrac94\\sigma^2,\\tfrac14\\sigma^2\\}$, exhibiting the concrete hidden fork (spurious $3/2$, $1/2$ factors) |"
+          },
+          {
+            "range": [
+              411,
+              411
+            ],
+            "text": "Provenance: trace and checksum executed by PI (`independent_hindex_trace.py`); independently re-verified including the `[FAIL]`-alternative eigenvalues and the norm-unification cross-check (`hindex_verification.py`). The norm-convention guard is lifted for objects explicitly defined with the stated lowering; numerical $\\|H\\|_B$ values may enter the $0.024$ target **provided** the source object uses this norm and the physical vector→covector bridge is separately declared. The remaining OPEN M deliverable is exactly the v2.7.5/v2.7.6 statement: derive the actual UV values of $\\|H\\|_B$ and $g$."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L1",
+        "line": 1120,
+        "id": "GEN-DEF-NORM-BNATIVE",
+        "old_text": "GEN-DEF-NORM-BNATIVE DEF | ‖M‖_B=max|λ| over det(M−λB)=0 (=spec B⁻¹M); ‖H‖_B²=λ_max(B⁻¹HᵀB⁻¹H); Euclidean ‖·‖_E ≠ ‖·‖_B (naming guard). 9C-family B-spectrum λ±=(2D+4g)/3±(2/3)√(4D²+4Dg+g²+3m²Im(w)²); large g gives {2g/3,2g}, so ‖M‖_B→2g; ‖gI‖_B=2|g|; ‖M‖_E=g+√(D²+m²Im(w)²)→g; the local-Euclidean 0.012 alternative is withdrawn | ≡ UVM-RESULT-M3B spectrum | @GEN§2",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "alias_target": null,
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1120,
+          "D4b.L1",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1146,
+          "D4b.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 1146,
+          "text": "UVM-RESULT-M3B ALG | sc: conditional 9C | ‖M‖_B→2g only for large positive g; at Im w=0, ‖M‖_B/g=1,2,3 for D/g=−½,0,+½; soft branch D=−m Re w, g_soft=2m|Re w| ⇒ |D|/g=½ ⇒ the 0.024 target is not certified at g=1 | <GEN-DEF-NORM-BNATIVE | @UVM",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-DEF-PRIMITIVE-METRIC",
+      "home": 858,
+      "layer": "D4a.L1",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "grade": "DEF",
+      "action": "ADD_EXACT_KEYED_DEFINITION",
+      "scope": "`[DEF]` `[RID: GEN-DEF-PRIMITIVE-METRIC]` **Quadratic form:** $B = \\begin{pmatrix}1&-\\frac{1}{2}\\\\-\\frac{1}{2}&1\\end{pmatrix}$; $Q(r) = r^\\top Br = \\rho^2 - \\rho\\eta + \\eta^2$.",
+      "repair": "GEN owns B=[[1,−1/2],[−1/2,1]] and Q=rᵀBr. Separate exact keyed DEF within L858; invariant AᵀBA=B is the distinct GEN-THM-PRIMITIVE-METRIC-INVARIANCE reserved for next batch, not this disposition. B_T=2B_G and coefficient change only for typed same-vector conventions. L100/L606 references; no nonlinear Q conservation, selected physical metric or network lowering.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-12",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatment inspected; source-attributed proofs/certificates retain their status, not independently re-proved, authenticated or rerun.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 657,
+        "decl_text": "`[DEF]` `[RID: GEN-DEF-PRIMITIVE-METRIC]` **Quadratic form:** $B = \\begin{pmatrix}1&-\\frac{1}{2}\\\\-\\frac{1}{2}&1\\end{pmatrix}$; $Q(r) = r^\\top Br = \\rho^2 - \\rho\\eta + \\eta^2$.",
+        "statement_ranges": [
+          [
+            657,
+            657
+          ],
+          [
+            659,
+            659
+          ],
+          [
+            665,
+            667
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              657,
+              657
+            ],
+            "text": "`[DEF]` `[RID: GEN-DEF-PRIMITIVE-METRIC]` **Quadratic form:** $B = \\begin{pmatrix}1&-\\frac{1}{2}\\\\-\\frac{1}{2}&1\\end{pmatrix}$; $Q(r) = r^\\top Br = \\rho^2 - \\rho\\eta + \\eta^2$."
+          },
+          {
+            "range": [
+              659,
+              659
+            ],
+            "text": "`[THM]` `[RID: GEN-THM-PRIMITIVE-METRIC-INVARIANCE]` $A^\\top BA = B$."
+          },
+          {
+            "range": [
+              665,
+              667
+            ],
+            "text": "`[ALG]` **Canonical $p=6$ eigenframe.** Complex coordinate $W = \\rho + \\omega\\eta$, $\\omega = e^{2\\pi i/3}$; with $W = s + ic$:\n$$s = \\rho - \\tfrac{1}{2}\\eta, \\quad c = \\tfrac{\\sqrt{3}}{2}\\eta, \\quad v_\\perp = \\bigl(\\tfrac{1}{\\sqrt{3}},\\tfrac{2}{\\sqrt{3}}\\bigr).$$\n*(Source of the frame and \\(v_\\perp\\): `DYAD-DEF-BRIDGE-EXPORT-CONTRACT` item 1, no gauge choice.)*"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L1",
+        "line": 858,
+        "id": "GEN-DEF-PRIMITIVE-METRIC",
+        "old_text": "B ≡ GEN-DEF-PRIMITIVE-METRIC = [[1,−½],[−½,1]], spec{3/2,½}, Q(r)=rᵀBr=ρ²−ρη+η²; AᵀBA=B (GEN-THM-PRIMITIVE-METRIC-INVARIANCE) | producer metric B_T=[[2,−1],[−1,2]]=2B_G (TRIAD T-6a…e): Q_T=2Q_G, I_T=2I_G, Ω_T=−2Ω_G=−√3ω_raw (typed convention only; not generator/mode/event/apex bridge); same-vector transport of Q_c^G=κ²(Q_s^G)³ gives Q_c^T=(κ²/4)(Q_s^T)³ (shear coefficient 4/3→⅓) — obligation recorded, not applied @TRIAD§6.18, ER2B X-OBS",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "alias_target": null,
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          100,
+          "D1.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          606,
+          "D3.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          858,
+          "D4a.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": "| GEN-DEF-PRIMITIVE-METRIC | 657 | 100 (D1.L1), 606 (D3.L1), 858 (D4a.L1) | SUBHOME | D4a.L1 L858 | Named definition B=[[1,−1/2],[−1/2,1]], Q=rᵀBr; distinguish same-vector CN-05 transport (B_T=2B_G) and physical metric/lowering. Use exact owner key and reference from D1/D3. |",
+      "reference_only_loci": [
+        {
+          "line": 100,
+          "text": "O-B-Q DEF(import) | B=[[1,−½],[−½,1]], Q=ρ²−ρη+η²; AᵀBA=B | <GEN-DEF-PRIMITIVE-METRIC, <GEN-THM-PRIMITIVE-METRIC-INVARIANCE (gen-v2.9 §6.1) | ¬ generator-independent physical metric, ¬ nonlinear Q conservation @OFN",
+          "role": "BODY_MENTION_NOT_HOME"
+        },
+        {
+          "line": 606,
+          "text": "imports (edges only): T, DT, det DT=1+(e^ρ−1)cosη, P₁, P₂ <DYAD-DEF-PRIMITIVE-MAP; C₀ <DYAD-DEF-CRITICAL-CURVE; Q_c=(arcsin ln2)² <DYAD-ALG-QC-CRITICAL-AMPLITUDE; ISP <DYAD-ALG-ISP-MAPS (DYAD v6.4.22 §7 import counterparts; statement-level audit, not certificate replay) · A=DT(P₁), B, Q=rᵀBr=ρ²−ρη+η², J_Q, I_ab, ω_ab, 𝒪₀=0 <GEN-DEF-PRIMITIVE-METRIC, GEN-THM-PRIMITIVE-METRIC-INVARIANCE · W=ρ+ωη, ω=½(−1+i√3) ≡ DYAD/GEN 𝓛 · U={0<Q₀≤1/625}, U_T=⋃_{j<6}T^j(U) <DYAD-THM-PRIM-CTR · h, h₂, six-step jet J, F̂=h⁻¹F_Wh, q=|z|², Q_prim=|h(z)|² (q≠Q_prim) <DYAD-ALG-NF6 · μ≡μ₆=c₂₁=−½−i2√3/3, τ=2√3/3, λ_DSI=e^{π√3}, R*=e^{π/τ} <DYAD-THM-C21 · a₃₂=c₃₂^NF=−97/432+197i√3/324, a₀₅=c₀₅^NF=−49/8640−307i√3/25920=6λ̄ν₅^(1,6) <DYAD-ALG-NF6 · Δ₀,Δ₁,Δ₂,D_Θ,Ψ_W,Θ_W,M_W,𝒫₂,P_W2 <DYAD-ALG-OPEN3-PHASE-OFFSET · K_p family, Z-frame <DYAD p-resonance family · NG objects (RECOG pins NUMGEN v1.20.8; governing counterpart v1.21, whose GAP-LOCK/INF-2 RIDs RECOG may cite at its next edition; valid v1.15 producer pins retained where stated; GAP-LOCK v2): B-event predicate η_wrap(x)<0≤η_wrap(Tx), ρ>0 both sides, n_j index of Tx; o_j=φ̂_{n_j}−2π⌊φ̂_{n_j}/2π⌋; Δ_j=2π−Λ₆(x_j); G_n=(π/3)n−(φ̂_n−φ̂₀); n_j=n₀+6j+s_j; slips M_k,r_k with n_{j_k}=6M_k+r_k; lift φ̂_n=θ_n+2πc_n (c_n=B-event count) <NUMGEN-DEF-N5AS1-PRIMITIVE-LIFT, NUMGEN GAP-LOCK",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-THM-CHIRAL-CUBIC-FACTOR-LEMMA",
+      "home": 930,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_NODE",
+      "grade": "THM",
+      "action": "RETAIN_EXACT_TYPED_HEAD",
+      "scope": "`[THM]` `[RID: GEN-THM-CHIRAL-CUBIC-FACTOR-LEMMA]` `[scope: real-linear factors of a homogeneous chiral cubic; branch c-i beta != 0, beta != 0]` **Chiral cubic factor lemma (Lemma S).** On \\(\\mathbb C^2\\cong\\mathbb R^4\\) let",
+      "repair": "Lemma S on C² as R⁴, c,β complex, c−iβ≠0 and β≠0; no real-linear surjection ℓ:R⁴→R^d, d=1,2,3, factoring the homogeneous cubic through a C¹ target. β=0 projection control; c−iβ=0 branch not stated. Preserve analytic invariant-kernel argument separately from 5/5 identity audit and sampled Burnside corroboration, FMS S′ separate producer scope; historical confirmatory checker not proof input.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-10",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatment inspected; source-attributed proofs/certificates retain their status, not independently re-proved, authenticated or rerun.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 790,
+        "decl_text": "`[THM]` `[RID: GEN-THM-CHIRAL-CUBIC-FACTOR-LEMMA]` `[scope: real-linear factors of a homogeneous chiral cubic; branch c-i beta != 0, beta != 0]` **Chiral cubic factor lemma (Lemma S).** On \\(\\mathbb C^2\\cong\\mathbb R^4\\) let",
+        "statement_ranges": [
+          [
+            790,
+            802
+          ],
+          [
+            814,
+            814
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              790,
+              802
+            ],
+            "text": "`[THM]` `[RID: GEN-THM-CHIRAL-CUBIC-FACTOR-LEMMA]` `[scope: real-linear factors of a homogeneous chiral cubic; branch c-i beta != 0, beta != 0]` **Chiral cubic factor lemma (Lemma S).** On \\(\\mathbb C^2\\cong\\mathbb R^4\\) let\n\\[\nf(u,v)=\\bigl(c\\,u|u|^2-i\\beta Nu,\\;c\\,v|v|^2-i\\beta Nv\\bigr),\\qquad N=|u|^2+|v|^2,\n\\]\nwith \\(c,\\beta\\in\\mathbb C\\), \\(c-i\\beta\\neq0\\) and \\(\\beta\\neq0\\). Then no real-linear surjection \\(\\ell:\\mathbb R^4\\to\\mathbb R^d\\), \\(d\\in\\{1,2,3\\}\\), satisfies \\(\\ell\\circ f=t\\circ\\ell\\) for a \\(C^1\\) map \\(t\\).\n\n*Proof.* Write \\(\\mathbb C_u=\\mathbb C\\oplus0\\), \\(\\mathbb C_v=0\\oplus\\mathbb C\\), \\(P_\\alpha\\) for the orthogonal projection of \\(\\mathbb C\\cong\\mathbb R^2\\) onto \\(\\mathbb Re^{i\\alpha}\\), and \\(A(\\alpha)=P_\\alpha-P_0\\).\n- **(i) Invariant kernel.** Differentiating gives \\(\\ell\\,Df(x)=Dt(\\ell x)\\,\\ell\\), so \\(K=\\ker\\ell\\) is a proper nonzero real subspace with \\(Df(x)K\\subseteq K\\) for every \\(x\\).\n- **(ii) Axis Jacobians.** \\(Df(e^{i\\alpha},0)=\\operatorname{diag}\\bigl((c-i\\beta)(I+2P_\\alpha),\\,-i\\beta\\bigr)\\), so \\(Df(e^{i\\alpha},0)-Df(1,0)=\\operatorname{diag}\\bigl(2(c-i\\beta)A(\\alpha),\\,0\\bigr)\\). For \\(\\alpha\\notin\\pi\\mathbb Z\\), \\(A(\\alpha)\\) is invertible (\\(\\det A(\\alpha)=-\\sin^2\\alpha\\)). These operators map \\(K\\) into \\(K\\cap\\mathbb C_u\\); hence \\(K\\cap\\mathbb C_u=0\\) forces \\(K\\subseteq\\mathbb C_v\\). By the \\(u\\leftrightarrow v\\) symmetry, \\(K\\cap\\mathbb C_v=0\\) forces \\(K\\subseteq\\mathbb C_u\\).\n- **(iii) No invariant line.** If \\(L=K\\cap\\mathbb C_u\\) is a real line, every \\(2(c-i\\beta)A(\\alpha)\\) with \\(\\alpha\\notin\\pi\\mathbb Z\\) fixes \\(L\\), hence so does \\(A(\\pi/2)^{-1}A(\\pi/6)=\\tfrac12R_{\\pi/3}\\) (the complex scalar cancels). A rotation by \\(\\pi/3\\) has no real eigenline. So \\(K\\cap\\mathbb C_u\\in\\{0,\\mathbb C_u\\}\\), and likewise \\(K\\cap\\mathbb C_v\\in\\{0,\\mathbb C_v\\}\\).\n- **(iv) Cases.** By (ii)–(iii), \\(K=0\\), \\(K=\\mathbb R^4\\), \\(K=\\mathbb C_u\\oplus0\\) or \\(K=0\\oplus\\mathbb C_v\\). The first two are excluded because \\(K\\) is proper and nonzero. The \\(v\\)-block of \\(Df(1,1)(h,0)\\) and the \\(u\\)-block of \\(Df(1,1)(0,h)\\) both equal \\(-2i\\beta\\,\\Re h\\), so \\(\\beta\\neq0\\) excludes the last two. \\(\\square\\)\n\nThe lemma is sharp: for \\(\\beta=0\\), \\(\\ell=\\) projection to \\(u\\) is a factor with \\(t(u)=c\\,u|u|^2\\)."
+          },
+          {
+            "range": [
+              814,
+              814
+            ],
+            "text": "`[DEF]` **Evidence.** Proof: K3-6S v0.3 §2.2 and §3.1 (`049e313e4f07ffe5e576018426a5776aab9b602b0c5c55ef286c71d750babc9e`). Audit of the identities in Lemma S (ii)–(iv), written there as \\(p=c-i\\beta\\), \\(q=-i\\beta\\): `lemmaS_hand_identities.py` (`af8e79c36f2312c78150c808e5a7a57fc6aeccba9de5355263f5b9c012989674`), 5/5 PASS, independently rerun. Corroboration at sample points: `lemmaS_burnside_check.py` (`2429212d0c8d38c240a03bac66b8157c687697348c9187f596a0dbc71cb6ea9d`; generated algebra \\(M_4(\\mathbb R)\\); \\(\\beta=0\\) control of dimension 8). The branch \\(c-i\\beta=0\\) is not stated here; `k3_six_step_factor_check.py` (`7d761090378781c5c74ec64abc1f215cc951cec21f139a231ee1bd8ed18ad4ff`, hash as reported by FMS v0.5.1, not Genesis-verified) is HISTORICAL / CONFIRMATORY / NOT REPLAYED and is not a proof input."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 930,
+        "id": "GEN-THM-CHIRAL-CUBIC-FACTOR-LEMMA",
+        "old_text": "GEN-THM-CHIRAL-CUBIC-FACTOR-LEMMA THM (Lemma S) | f=(cu|u|²−iβNu, cv|v|²−iβNv); c−iβ≠0 ∧ β≠0 ⇒ no real-linear surjection ℓ:ℝ⁴→ℝ^d, d∈{1,2,3}, ℓ∘f=t∘ℓ, t∈C¹; sharp (β=0 ⇒ ℓ=proj_u factor) | branch c−iβ=0 not stated | pointer: invariant kernel; A(α)=P_α−P_0, det A=−sin²α; A(π/2)⁻¹A(π/6)=½R_{π/3} no real eigenline | cert lemmaS_hand_identities.py 5/5 | ≡ FMS-R6 Lemma S′ (form p≠0,q≠0 ⇒ no real-linear cubic factor rank 1,2,3; K=ker ℓ, Df(x)K⊆K, N_α,N′_α force K∈{0,ℂ_u,ℂ_v,ℂ²}; d=2 forces q=0; Gröbner k3_six_step_factor_check.py 14/14 charts) | @GEN§6.3a.1",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "alias_target": null,
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          930,
+          "D4a.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          938,
+          "D4a.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": null,
+      "reference_only_loci": [
+        {
+          "line": 938,
+          "text": "RER-GEN-K3-MODAL THM(owner import)+ALG(transport)·EXACT_LOCAL nc | 𝒩 has no local C¹ factor of dim 1 or 3 and no local C³ planar factor; ℱ=𝒩⁶ no local C³ submersive factor dim 1,2,3 for any C³ T′ | <GEN-THM-K3-PLANAR-FACTOR-NOGO, GEN-THM-K3-SIXSTEP-FACTOR-NOGO, GEN-THM-CHIRAL-CUBIC-FACTOR-LEMMA, RER-E-CONJ | evidence triad_six_step_factor_burnside_check.py EXECUTED (DX₃ algebra = M₄(ℚ); block-diagonal control exits 1); k3_obstruction_exact_check.py owner-reported, not rerun; E-conjugacy step independently ACCEPT SCOPED (RER-E-CONJ); owner theorems not re-proved in RER | MEANFEEDBACK-SIXSTEP-NOGO context only (RER model = γ=1) | closes RER G5 | OPEN C¹/C² planar d=2, non-submersive, other (h-transported) carriers, physical exchange | distinct from C05/C06 (Q_s-preserving rank), C08/C10 (reachable)",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-DEF-MEANFEEDBACK-FAMILY",
+      "home": 870,
+      "layer": "D4a.L1",
+      "type": "PROPOSED_NODE",
+      "grade": "DEF",
+      "action": "REKEY_EXISTING_DEFINITION_HEAD",
+      "scope": "`[DEF]` `[RID: GEN-DEF-MEANFEEDBACK-FAMILY]` **Model.** For \\(\\gamma\\in\\mathbb R\\), \\(F_\\gamma\\) acts on \\(\\mathbb R^6\\cong\\mathbb C^3\\) (edges \\(w_e\\) in the eigenframe of §6.3a) by",
+      "repair": "Raw Fγ on R⁶ in declared edge eigenframe, γ real; C=sum-zero, D=mean mode, linear eigenactions λ and (1−γ)λ; γ=1 projection/restriction. Retain exact DEF head at L870; FMS/OFN raw counterparts typed references, not identity to transported family or physical κ; restrictions γ≠0,2 and H_spec belong to subsequent theorem, not definition domain.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-09",
+        "A-GEN-10",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source statement and prior Atlas treatment inspected; source-attributed proofs/certificates retain their status, not independently re-proved, authenticated or rerun.",
+      "kind": "DEFINITION_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 820,
+        "decl_text": "`[DEF]` `[RID: GEN-DEF-MEANFEEDBACK-FAMILY]` **Model.** For \\(\\gamma\\in\\mathbb R\\), \\(F_\\gamma\\) acts on \\(\\mathbb R^6\\cong\\mathbb C^3\\) (edges \\(w_e\\) in the eigenframe of §6.3a) by",
+        "statement_ranges": [
+          [
+            820,
+            824
+          ],
+          [
+            826,
+            834
+          ],
+          [
+            580,
+            581
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              820,
+              824
+            ],
+            "text": "`[DEF]` `[RID: GEN-DEF-MEANFEEDBACK-FAMILY]` **Model.** For \\(\\gamma\\in\\mathbb R\\), \\(F_\\gamma\\) acts on \\(\\mathbb R^6\\cong\\mathbb C^3\\) (edges \\(w_e\\) in the eigenframe of §6.3a) by\n\\[\n(F_\\gamma w)_e=T(w_e)-\\tfrac{\\gamma}{3}\\textstyle\\sum_{j}T(w_j),\\qquad e=1,2,3.\n\\]\n\\(\\mathcal C=\\{\\sum_ew_e=0\\}\\) is the carrier of §6.3a and \\(\\mathcal D=\\{w_1=w_2=w_3\\}\\) is the mean mode. \\(DF_\\gamma(0)\\) is multiplication by \\(\\lambda\\) on \\(\\mathcal C\\) and by \\((1-\\gamma)\\lambda\\) on \\(\\mathcal D\\). For \\(\\gamma=1\\), \\(F_1\\) maps \\(\\mathbb R^6\\) into \\(\\mathcal C\\), and its restriction to \\(\\mathcal C\\) is the §6.3a model. \\(\\gamma\\) is a model parameter, not identified with any physical parameter of this ledger (SG-16)."
+          },
+          {
+            "range": [
+              826,
+              834
+            ],
+            "text": "`[ALG]` **Centre manifold and exact six-step cubic.** For \\(\\gamma\\in\\mathbb R\\setminus\\{0,2\\}\\), \\(|1-\\gamma|\\neq1\\), so there is a local \\(C^3\\) centre manifold \\(M^c_\\gamma\\), a graph over \\(\\mathcal C\\) tangent to \\(\\mathcal C\\) (not to \\(\\mathcal D\\)). Its Taylor coefficients are fixed by the homological equation; their denominators \\(\\lambda^m-(1-\\gamma)\\lambda\\) vanish for real \\(\\gamma\\) only at \\(\\gamma=2\\) (degree 2) and \\(\\gamma=0\\) (degree 3). On \\(M^c_\\gamma\\), \\(F_\\gamma^6=\\mathrm{id}+f_\\gamma+O(4)\\) has no quadratic part and, in the chiral coordinates of §6.3a,\n\\[\nu(f_\\gamma)=c_\\gamma u|u|^2-i\\beta_\\gamma Nu,\\qquad v(f_\\gamma)=c_\\gamma v|v|^2-i\\beta_\\gamma Nv,\n\\]\n\\[\nc_\\gamma=\\frac{3\\gamma^3-7\\gamma^2+5\\gamma-2}{6(\\gamma-2)n}+i\\frac{\\sqrt3(2\\gamma^2-3\\gamma+2)}{9n},\\qquad\n\\beta_\\gamma=\\frac{2\\sqrt3(2\\gamma^2-3\\gamma+2)}{9n}-i\\frac{2(\\gamma-1)^3}{3(\\gamma-2)n},\\qquad n=\\gamma^2-\\gamma+1 .\n\\]\nThese hold as identities in \\(\\mathbb Q(\\gamma)(i\\sqrt3)\\), not only at sample points. \\(c_1=c_0\\) and \\(\\beta_1=\\beta_*\\). Since \\(2\\gamma^2-3\\gamma+2>0\\) and \\(n>0\\): \\(\\Re\\beta_\\gamma>0\\) and \\(\\Im(c_\\gamma-i\\beta_\\gamma)=-\\sqrt3(2\\gamma^2-3\\gamma+2)/(9n)\\neq0\\). Hence Lemma S applies for every \\(\\gamma\\in\\mathbb R\\setminus\\{0,2\\}\\)."
+          },
+          {
+            "range": [
+              580,
+              581
+            ],
+            "text": "**[SG-16]** **Six-step and mean-feedback scope guard (v2.8.7).** `GEN-THM-K3-SIXSTEP-FACTOR-NOGO` and `GEN-THM-MEANFEEDBACK-SIXSTEP-NOGO` concern local \\(C^3\\) semiconjugacy under the six-step contract \\(E\\circ F^6=T'\\circ E\\). The family theorem is cited only together with \\((H_{\\rm spec})\\); the primitive-clock family statement of §6.3b only with \\((H_{\\rm prim})\\), and \\((H_{\\rm spec})\\) is not transferred to the primitive clock. \\(\\gamma\\) is a model parameter: no physical \\(\\gamma\\), closure condition, carrier, network–dyad bridge or node exchange is selected. \\(\\gamma\\in\\{0,2\\}\\), \\(C^1/C^2\\) planar factors, primitive-clock \\(C^1\\) family statements and targets whose spectrum meets the \\(\\mathcal D\\)-spectrum are not covered. The centre manifold \\(M^c_\\gamma\\) is tangent to \\(\\mathcal C\\), not to the mean mode \\(\\mathcal D\\). The cubic-order decoupling of \\(|u|^2,|v|^2\\) (\\(\\Im\\beta_\\gamma=0\\)) holds only at \\(\\gamma=1\\), so ER-2B shape-sphere results are not transported to \\(\\gamma\\neq1\\). `GEN-THM-K3-PLANAR-FACTOR-NOGO` keeps its adopted scope (SG-15); it is neither widened nor regraded.  \nViolation: Citing the family theorem without \\((H_{\\rm spec})\\); claiming a six-step exclusion of \\(d=1,3\\) at \\(C^1\\); reading \\(\\gamma\\) as a physical parameter or as a selected closure; claiming \\(\\gamma\\in\\{0,2\\}\\) is covered; presenting the centre manifold as tangent to \\(\\mathcal D\\); treating the primitive and six-step contracts as equivalent."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L1",
+        "line": 870,
+        "id": "GEN-DEF-MEANFEEDBACK-FAMILY",
+        "old_text": "F_γ ≡ GEN-DEF-MEANFEEDBACK-FAMILY ≡ FMS F_κ (raw) ≡ OFN F_κ | (F_γw)_e=T(w_e)−(γ/3)Σ_jT(w_j) on ℝ⁶; split r_e=u_e+h/3: u⁺=P T^{×3}(r), h⁺=(1−γ)ΣT(r); DF_γ(0)=λ on 𝒞, (1−γ)λ on 𝒟; γ model parameter only (GEN SG-16); γ=1 ⇒ F₁",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "alias_target": null,
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          870,
+          "D4a.L1",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B6": "| GEN-DEF-MEANFEEDBACK-FAMILY | 820 | 870 (D4a.L1) | REKEY | D4a.L1 L870 | Use exact owner DEF head for raw F_gamma on R6, closure C and mean D, γ=1 projection; γ real model parameter, not physical κ or transported model equivalence. Retain typed references to FMS/OFN raw formula. |",
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_GEN_ids": [
+    {
+      "id": "GEN-ALG-SCALARM-RESOLVENT",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "GEN-OPEN-PHASE-DIST",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-PHASE-MOMENT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-WPHASE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-WPHASE-GSPLIT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-IMPORT-P0-DYADIC",
+      "kind": "IMPORT_OR_CANDIDATE_ID"
+    },
+    {
+      "id": "GEN-OPEN-CHIRAL-ADMISS",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-TRIAD-PHASE-IMPORT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-TETH-INTERP",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-P-RESONANCE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-KAPPA-PHYS",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-UV-LIFT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-UVJET-ALPHAF",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-CAND-APEX-T6U",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "GEN-OPEN-APEX-SLOT",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-HINDEX",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-GENII-ARCHIVE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-RESOLVENT-SOFTMODE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-SOURCE-PAIRING",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-MSPIN2-ANISO",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-FOAM-NETWORK",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-KAPPA-RTG",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-REGGE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-THM-PRIMITIVE-METRIC-INVARIANCE",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "GEN-ALG-P4-DRIFT-IDENTITY",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "GEN-THM-DELTA-QC",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "GEN-ALG-BIRTH-SYMMETRY-SEED",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "GEN-THM-QH-NOGO",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "GEN-THM-SINGLE-FACE-METRIC",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "GEN-THM-SOURCED-JUNCTION",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "GEN-THM-SCALARM-EIGEN",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID"
+    },
+    {
+      "id": "GEN-ART-SATURATION",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-G3D-SEED",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-DELTA-QS-SHADOW",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-JQ-PHASEDRIFT",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-OPEN-UVJET-SCOPE",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-OPEN-PHASE-MOMENT-C2",
+      "kind": "LIFECYCLE_ID"
+    },
+    {
+      "id": "GEN-ART-REDERIV",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PURE-CHIRAL",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHI-2TO3",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-G2-CHRONO",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-P4-PRIMITIVE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHASE-AVG",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-PHASE-CLOSURE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-QH-NOGO",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-FACE-LIFT",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-SOURCED-JUNCTION",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-WPHASE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-ART-REGGE-BRIDGE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "GEN-FAIL-HYP-A",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-HYP-C",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-INCOHERENT-SEEDING",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-OLD-JQ",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-SMOOTH-CHI-PARAM",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-OLD-BIRTH-SIGN-PHASEDRIFT",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    },
+    {
+      "id": "GEN-FAIL-SINGLE-NEIGHBOR-CASCADE",
+      "kind": "NEGATIVE_OR_HISTORICAL_ID"
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 260,
+      "old_text": "DYAD-DEF-PRIMITIVE-MAP DEF | T(ρ,η)=(ρ−sinη, η+e^ρ−1−sinη); η lifted, η_wrap=wrap_(−π,π](η) | ≡ GEN alias name ≡ PROG P0 map ≡ NUMGEN T (imported \"RID unavailable\", pin v6.4.18) | @DYAD§1",
+      "action": "REGISTER_GEN_ALIAS_OF_DYAD_OWNER_DEFINITION",
+      "reason": "Retain GEN RID as identical-formula import/alias of DYAD-DEF-PRIMITIVE-MAP at canonical L260. GEN L31 expressly attributes definition custody to Dyad v6.4.11 §1; L101/L856 are references, not competing definitions. Preserve GEN's own theorem RIDs and actual historical import pins."
+    },
+    {
+      "line": 857,
+      "old_text": "A=DT(0)=[[1,−1],[1,0]], λ=e^{±iπ/3}, A³=−I, A⁶=I (GEN-THM-LIN-ORDER6 THM: order-6 elliptic resonance at 0) @GEN§6.1",
+      "action": "DISTINCT_KEYED_THM_SUBHOME",
+      "reason": "Exact linear result for A=DT(0), lambda=e^{±iπ/3}, A³=−I, A⁶=I. B6 calls for a distinct D4a.L2 theorem subhome anchored on D4a.L1 L857; L153/261/393/1041 remain references. Not T⁶=id, global nonlinear period, a physical clock, or selection of T."
+    },
+    {
+      "line": 858,
+      "old_text": "B ≡ GEN-DEF-PRIMITIVE-METRIC = [[1,−½],[−½,1]], spec{3/2,½}, Q(r)=rᵀBr=ρ²−ρη+η²; AᵀBA=B (GEN-THM-PRIMITIVE-METRIC-INVARIANCE) | producer metric B_T=[[2,−1],[−1,2]]=2B_G (TRIAD T-6a…e): Q_T=2Q_G, I_T=2I_G, Ω_T=−2Ω_G=−√3ω_raw (typed convention only; not generator/mode/event/apex bridge); same-vector transport of Q_c^G=κ²(Q_s^G)³ gives Q_c^T=(κ²/4)(Q_s^T)³ (shear coefficient 4/3→⅓) — obligation recorded, not applied @TRIAD§6.18, ER2B X-OBS",
+      "action": "DISTINGUISH_DEFINITION_AND_INVARIANCE_KEYS",
+      "reason": "This batch covers the DEF only; THM invariance reserved. Preserve same-vector convention limits."
+    },
+    {
+      "line": 1120,
+      "old_text": "GEN-DEF-NORM-BNATIVE DEF | ‖M‖_B=max|λ| over det(M−λB)=0 (=spec B⁻¹M); ‖H‖_B²=λ_max(B⁻¹HᵀB⁻¹H); Euclidean ‖·‖_E ≠ ‖·‖_B (naming guard). 9C-family B-spectrum λ±=(2D+4g)/3±(2/3)√(4D²+4Dg+g²+3m²Im(w)²); large g gives {2g/3,2g}, so ‖M‖_B→2g; ‖gI‖_B=2|g|; ‖M‖_E=g+√(D²+m²Im(w)²)→g; the local-Euclidean 0.012 alternative is withdrawn | ≡ UVM-RESULT-M3B spectrum | @GEN§2",
+      "action": "PRESERVE_TYPED_FINITE_G_NORM_GUARDS",
+      "reason": "For real symmetric covariant M and positive B, max |λ| of det(M−λB)=0 is the B-native raised-operator norm; Euclidean block norm distinct. H-index source norm is separate typed formula, not a second definition of M. Exact finite-g spectrum and |g| anchor; carry D4B-G17 general Euclidean |g|+sqrt(D²+m² Im(w)²) and large-positive-g limit only with controlled relative anisotropy (e.g. D/g,m Im(w)/g→0). Added 9C, actual lowering, wrapper/state/window and source bridges remain conditional; no first-principles 0.024 or physical deficit."
+    }
+  ],
+  "assertions": [
+    "Eight exact pinned input blobs",
+    "Ten exact registered declarations in inventory order",
+    "4 DEF + 6 THM / 66 prior identities",
+    "Reserved remainder 10+22+1+16+7",
+    "Exact Atlas anchor locators; canonical DYAD alias exception",
+    "B6 four non-head routes retained",
+    "Global previous counts and nonapplication",
+    "Clock, spectral premise and negative-control source locators",
+    "Transported C2 and primitive ALG, Lemma S branch locators",
+    "B-native norm and separate source typing locators",
+    "B8b local/unnumbered and reserved invariance boundary",
+    "All cited D4A finding keys present"
+  ],
+  "limitations": [
+    "Preparation only. No scientific proof, native checker, evidence authentication, applied coverage or independent review.",
+    "GEN retains ownership of its results; DYAD primitive definition alias only. References are not validated actual G4 use edges.",
+    "Original 354 findings and 725 identities unchanged; prior UVM unresolved cases and manifest discrepancy survive; GEN remaining 56 identities, G3-B OPEN_PARTIAL, G8 NOT READY."
+  ]
+}

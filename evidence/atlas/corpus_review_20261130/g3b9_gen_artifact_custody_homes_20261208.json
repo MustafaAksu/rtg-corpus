@@ -1,0 +1,1392 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.9e.2",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN05",
+  "claim": "00155",
+  "parent": "e3727e9ef8efc16a85d0e21892d01c06b9d71203",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "GEN": {
+      "tag": "gen-v2.10",
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "commit": "12bb2b399a742fd08a97b7de8e121d9f817d9b72",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+      "bytes": 169200,
+      "lines_LF": 1420,
+      "manifest_sha256": "63c3b020d9c63a43a2e5e9a43c411fad2d07dfcab33995bd928683435bb13d62",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+    "git_blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+  },
+  "D4A": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+    "git_blob": "824bf4fcb182d5900513cbbec4378db662f8f64f"
+  },
+  "D4B": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4B_20261203.md",
+    "git_blob": "3b1409b98f15f6ff460d323909bf9da9dfc6e8ed"
+  },
+  "B7b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+    "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_gen_local_routing_20261207.json",
+    "git_blob": "57beb92b012291ed1c33e02c4abf5f8f95f57751"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_gen_artifact_core_homes_20261208.json",
+    "git_blob": "05ec2ce301cce90bdf51a6174fc95057dfb54298"
+  },
+  "prior_audit": {
+    "path": "records/atlas/ATLAS_CORPUS_REVIEW_20261130.md",
+    "git_blob": "76d88a7ff987bd94018acecc03cef7434e7d1866"
+  },
+  "source_custody": {
+    "freeze_tree": "485bba647ee80f66ae0494f212ef726fadff34d7",
+    "tree_truncated": false,
+    "verification": "Frozen tree candidate locators inspected this turn; no fresh byte hash, historical certificate authentication or execution.",
+    "historical_custody_receipt": {
+      "path": "records/gen/GEN_UPLOAD_HASH_CHECK_20261024.md",
+      "git_blob": "b43aa7cbd77c3802bc6e3b7d454c4bd7439154c4"
+    },
+    "prior_REDERIV_discrepancy": "OPEN custody/completeness discrepancy: exact frozen candidate independent_rederivation.py (3b25362c…, 3084 bytes) describes C1–C6 in its docstring but its executable body ends after C1/J_Q and omega checks. The accompanying named report (2d6e8f17…) claims C1–C6 confirmations. The located script alone cannot reproduce the full report as written. Historical original identity, missing continuation/other execution and report binding remain UNVERIFIED; owner/G5 reconciliation required. No claim that the historical independent work did not occur, no scientific refutation, no fresh run."
+  },
+  "scope": {
+    "selected_prior_identities": 11,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 313,
+    "cumulative_B9_dispositions": 324,
+    "remaining_prior_identity_rows": 401,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_cert_references": 9,
+    "proposed_provenance_references": 2,
+    "proposed_exclusions": 0,
+    "GEN_prior_rows_with_B9_dispositions": 66,
+    "GEN_remaining_artifact_rows": 0,
+    "prior_B7b_literal_gap_rows": 4,
+    "selected_custody_A": 9
+  },
+  "records": [
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-PURE-CHIRAL",
+      "home": 895,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "THM",
+      "route": "CUSTODY_A_PLACEHOLDER",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "scope": "- [RID: GEN-ART-PURE-CHIRAL] :: pure chiral protection and mixed-longitudinal survival audit :: `[THM]` — `[custody-A]`",
+      "repair": "Exact artifact key supports the named pure-chiral antisymmetric sector: ½(T(c)−T(−c))=Ac+O(c³); mixed longitudinal terms survive. Original proof custody-A, no authenticated original located here; printed argument is not recovered certificate. Retain owner grade and scoped failure of full-triad cancellation, conditional generator T; no new theorem or blanket extension.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-23",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1278,
+        "decl_text": "- [RID: GEN-ART-PURE-CHIRAL] :: pure chiral protection and mixed-longitudinal survival audit :: `[THM]` — `[custody-A]`",
+        "statement_ranges": [
+          [
+            1278,
+            1278
+          ],
+          [
+            36,
+            36
+          ],
+          [
+            696,
+            702
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1278,
+              1278
+            ],
+            "text": "- [RID: GEN-ART-PURE-CHIRAL] :: pure chiral protection and mixed-longitudinal survival audit :: `[THM]` — `[custody-A]`"
+          },
+          {
+            "range": [
+              36,
+              36
+            ],
+            "text": "`[THM]` **Pure chiral protection.** All quadratic terms cancel in the pure chiral antisymmetric channel. With longitudinal background $s \\neq 0$, mixed quadratic terms survive."
+          },
+          {
+            "range": [
+              696,
+              702
+            ],
+            "text": "### §6.3 Triad Birth — $\\Phi_{2\\to3}$ Bridge `[THM / mixed]` {#sec-6-3-triad}\n\n> **[SG-11 applies]**\n\n`[THM]` **Pure chiral protection.** $\\frac{1}{2}(T(c) - T(-c)) = Ac + O(c^3)$. All quadratic terms cancel in the pure chiral sector.\n\n`[FAIL]` Full triad quadratic cancellation with longitudinal background."
+          }
+        ],
+        "original_custody": "SOURCE_REPORTED_CUSTODY_A; HISTORICAL_ORIGINAL_UNVERIFIED",
+        "file_locators": [],
+        "prior_independent_support": []
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 895,
+        "id": "GEN-ART-PURE-CHIRAL",
+        "old_text": "*GEN:pure-chiral THM | ½(T(c)−T(−c))=Ac+O(c³): all quadratics cancel in pure chiral channel | ¬ full-triad cancellation (FAIL, SG-1: with s≠0 mixed quadratics survive) | art GEN-ART-PURE-CHIRAL | @GEN§6.3",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          895,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-PHI-2TO3",
+      "home": 905,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "THM",
+      "route": "CUSTODY_A_PLACEHOLDER",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "scope": "- [RID: GEN-ART-PHI-2TO3] :: $\\Phi_{2\\to3}$ one-dimensional transverse birth theorem and $Q_c \\sim Q_s^3$ derivation :: `[THM]` — `[custody-A]`",
+      "repair": "Leading cubic birth direction c₀^[3]=κQ_sJ_Qs* under the declared generator/representation. Fifth-order child remainder and Q_c correction O(Q_s⁴) require the complete child functional to preserve the cubic and inherit that remainder; raw residual has nonzero quartic and may yield O(Q_s^(7/2)) correction. Historical proof custody-A; no recovery, no physical κ/child/event selection or network bridge. L1535 diagnostic reference only.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-11",
+        "A-GEN-23",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1279,
+        "decl_text": "- [RID: GEN-ART-PHI-2TO3] :: $\\Phi_{2\\to3}$ one-dimensional transverse birth theorem and $Q_c \\sim Q_s^3$ derivation :: `[THM]` — `[custody-A]`",
+        "statement_ranges": [
+          [
+            1279,
+            1279
+          ],
+          [
+            38,
+            42
+          ],
+          [
+            704,
+            743
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1279,
+              1279
+            ],
+            "text": "- [RID: GEN-ART-PHI-2TO3] :: $\\Phi_{2\\to3}$ one-dimensional transverse birth theorem and $Q_c \\sim Q_s^3$ derivation :: `[THM]` — `[custody-A]`"
+          },
+          {
+            "range": [
+              38,
+              42
+            ],
+            "text": "`[THM]` **\\(\\Phi_{2\\to3}\\) leading one-dimensional transverse birth.** The certified cubic birth direction is\n\\[\nc_0^{[3]}=\\kappa Q_sJ_Qs_*.\n\\]\nIf the selected **complete child functional preserves the stated cubic leading term and inherits** a fifth-order absolute remainder from its admitted residual/event input, then \\(c_0=\\kappa Q_sJ_Qs_*+O(|s_*|^5)\\) and \\(Q_c=\\kappa^2Q_s^3+O(Q_s^4)\\). A fifth-order residual remainder alone does not force the child functional to retain that order. The raw six-step residual carries a nonzero quartic term, so the same fifth-order child remainder is **not** asserted for a raw-residual birth; the physical residual/child functional remains OPEN (GCL-06)."
+          },
+          {
+            "range": [
+              704,
+              743
+            ],
+            "text": "`[ALG]` **Dyadic residuals at fracture (GCL-06).** At fracture state \\(s_*\\) with \\(Q_s=s_*^\\top Bs_*\\), put \\(w_*=\\mathcal Ls_*\\) and use the representation-typed residuals\n\\[\nE_{\\rm raw}^{W}(w)=F_W(w)-w,\\qquad\nE_{\\rm odd}^{W}(w)=\\frac{F_W(w)-F_W(-w)}2-w,\n\\]\n\\[\nE_{\\rm NF}(z)=h^{-1}F_Wh(z)-z,\n\\]\nwhere \\(h\\) is the adopted isolated-dyad normalizing chart on its declared domain (`DYAD-ALG-NF6`); no coupled/network normalizer is supplied here. Their **common cubic jet under the linear real/complex identification** is\n\\[\nE_{\\rm real}^{[3]}(s)\n=Q_s\\!\\left(-\\frac12s-\\tau J_Qs\\right),\n\\qquad\n\\mathcal L E_{\\rm real}^{[3]}(s)=\\mu_6Q_s\\mathcal Ls.\n\\]\nThus\n\\[\nE_{\\parallel,*}^{[3]}=-\\tfrac12Q_ss_*,\n\\qquad\nE_{\\perp,*}^{[3]}=-\\tau Q_sJ_Qs_*.\n\\]\nThe longitudinal/transverse labels are **cubic truncations**. \\(E_{\\rm odd}^{W}\\) and \\(E_{\\rm NF}\\) support fifth-order remainders after the cubic term at their declared scopes; \\(E_{\\rm raw}^{W}\\) instead carries a nonzero quartic \\(F_4\\) (real-ray witness \\(F_4(t)=-(5+25i\\sqrt3)t^4/48\\ne0\\)). The physical residual realized by the birth event remains OPEN.\n\n`[THM]` **\\(\\Phi_{2\\to3}\\) leading one-dimensional birth.**\n\\[\nc_0^{[3]}=\\kappa Q_sJ_Qs_*.\n\\]\nIf the selected **complete child functional preserves the specified cubic leading term and inherits** a fifth-order absolute remainder, then \\(c_0=c_0^{[3]}+O(|s_*|^5)\\) and \\(Q_c=\\kappa^2Q_s^3+O(Q_s^4)\\). This remainder is not automatic from the residual input alone. If a raw-residual quartic is retained by the child functional, an \\(O(|s_*|^4)\\) child remainder and \\(O(Q_s^{7/2})\\) amplitude correction are not excluded. No physical residual/child functional is selected here.\n\n`[ALG structure]` **Shear reference policy, homogeneous leading graph:** \\(\\kappa_{\\rm shear}=-2\\sqrt3/3\\); \\(Q(c_{0,\\rm shear}^{[3]})=\\frac43Q_s^3\\).  \n`[ALG structure]` **Recoil reference policy, homogeneous leading graph:** \\(\\kappa_{\\rm recoil}=-\\frac12\\); \\(Q(c_{0,\\rm recoil}^{[3]})=\\frac14Q_s^3\\).  \n`[RESULT]` **Leading homogeneous-graph ratio:** \\(Q(c_{0,\\rm shear}^{[3]})/Q(c_{0,\\rm recoil}^{[3]})=16/3=(\\tau/(1/2))^2\\). These exact coefficients do not by themselves assert exact full-family amplitudes beyond the declared leading birth graph.\n\n`[COR]` Physical $\\kappa$ requires post-birth admissibility or defect-conservation rule; dyad conventions do not uniquely select it.\n\n`[FAIL]` Constant-$\\kappa$ capacity matching to a fixed absolute chiral ceiling $Q_{\\rm cubic}$.\n\n`[FAIL]` **(Resolved v2.2)** Constant perturbative $\\kappa$ via $Q_{c,\\rm safe}(s^+) = C_{\\rm triad}Q_s^3 + O(Q_s^4)$. OPEN 1C is closed: $\\Delta Q_c^{(4)} \\geq 0$ is a universal chiral pump with no quartic safe surface (§6.5), so this branch does not exist. Physical $\\kappa$ selection routes to the NF frame (NF/primitive sign split), higher order, or network/UV policy.\n\n`[OPEN]` $\\lambda_\\parallel$ (longitudinal retention) depends on whether the birth map retains, subtracts, or redistributes the longitudinal residual."
+          }
+        ],
+        "original_custody": "SOURCE_REPORTED_CUSTODY_A; HISTORICAL_ORIGINAL_UNVERIFIED",
+        "file_locators": [],
+        "prior_independent_support": []
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 905,
+        "id": "GEN-ART-PHI-2TO3",
+        "old_text": "*GEN:birth-leading THM | c₀^[3]=κQ_sJ_Qs* | if child functional keeps cubic term ∧ inherits 5th-order remainder: c₀=c₀^[3]+O(|s*|⁵), Q_c=κ²Q_s³+O(Q_s⁴); raw quartic kept: O(|s*|⁴), O(Q_s^{7/2}) not excluded | ¬ physical residual/child functional selected | art GEN-ART-PHI-2TO3 | >TRIAD, RER, OPEN-M | @GEN§6.3",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          905,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ],
+        [
+          1535,
+          "D6.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [
+        {
+          "line": 1535,
+          "text": "LEGACY.Y6 D-SCOPE (minor; owner readings, GEN v2.10 and TRIAD v1.7): SG-L0L1-10 calls Φ_{2→3} \"the current certified birth theorem in the continuous branch\". At current owner scope the certified part is the leading one: Genesis states the leading one-dimensional transverse birth, c₀^[3]=κQ_sJ_Qs_*, as `[THM]` under that name (§1; proof source GEN-ART-PHI-2TO3 [custody-A]; no result RID); the fifth-order remainder c₀=κQ_sJ_Qs_*+O(|s_*|⁵) holds only if the selected complete child functional preserves the cubic term and inherits it, and the physical residual/child functional is OPEN (GCL-06). Triadic §6.1 uses Φ_{2→3} as `[DEF]` notation for the declared continuous birth family, the complete physical event OPEN. The Legacy phrase matches the leading Genesis theorem; it overstates only if read as a certified complete birth or event law, which no owner states (pipes/ATLAS/20261103-TRIAD-atlas-readings-y6-f18.md).",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-G2-CHRONO",
+      "home": 1038,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "THM",
+      "route": "CUSTODY_A_WITH_DISTINCT_INDEPENDENT_ROUTE",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "scope": "- [RID: GEN-ART-G2-CHRONO] :: tetrahedral chronological protection $G_2(Z)=0$ over six-step block :: `[THM]` — `[custody-A]`; independent route: `NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE` (§7) with the §6.4 `[ALG]` application, `[indep-INB]` gate G1 (a new proof, not a recovery); `RECOG-ALG-LEADING-RETURN-EQUIVARIANCE` is a second route, noted only",
+      "repair": "Original G2-CHRONO proof remains custody-A/EV-NOT-RERUN. Retain the adopted independent NUMGEN v1.21 cyclic-average application at L=diag(A,A,A): degree-2 charges 1,−1,−3 nonzero mod 6, all quadratic F₂ on R⁶ including cross terms; owner cites indep-INB G1. This is a new proof of stated cancellation, not recovery. RECOG leading-return route noted only; no automatic use edge or ownership transfer. Prior SESSION E,T reconstruction also separate; no new execution.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-03",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1280,
+        "decl_text": "- [RID: GEN-ART-G2-CHRONO] :: tetrahedral chronological protection $G_2(Z)=0$ over six-step block :: `[THM]` — `[custody-A]`; independent route: `NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE` (§7) with the §6.4 `[ALG]` application, `[indep-INB]` gate G1 (a new proof, not a recovery); `RECOG-ALG-LEADING-RETURN-EQUIVARIANCE` is a second route, noted only",
+        "statement_ranges": [
+          [
+            1280,
+            1280
+          ],
+          [
+            917,
+            921
+          ],
+          [
+            1256,
+            1256
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1280,
+              1280
+            ],
+            "text": "- [RID: GEN-ART-G2-CHRONO] :: tetrahedral chronological protection $G_2(Z)=0$ over six-step block :: `[THM]` — `[custody-A]`; independent route: `NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE` (§7) with the §6.4 `[ALG]` application, `[indep-INB]` gate G1 (a new proof, not a recovery); `RECOG-ALG-LEADING-RETURN-EQUIVARIANCE` is a second route, noted only"
+          },
+          {
+            "range": [
+              917,
+              921
+            ],
+            "text": "`[THM]` **Tetrahedral chronological protection.** Let $L = \\operatorname{diag}(A,A,A)$; $G_2(Z) = \\sum_{j=0}^5 L^{5-j}F_2(L^j Z) = 0$. All one-step quadratic forcing cancels over one 6-step block.\n\n`[ALG]` **Independent route (application of `NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE`, §7).** For $L=\\operatorname{diag}(A,A,A)$ with $A=DT(0)$, $A^6=I$, the first nonlinear degree is quadratic and the degree-2 vector charges $a-b-1\\in\\{1,-1,-3\\}$ are nonzero mod 6, so the resonant projection of $F_2$ vanishes and $G_2=0$; this holds for every quadratic $F_2:\\mathbb R^6\\to\\mathbb R^6$, cross-component terms included. Exact check: `[indep-INB]` gate G1. This is a new proof of the §6.4 statement, not a recovery of its original source (`GEN-ART-G2-CHRONO`, `[custody-A]`).\n\n`[THM]` Amplitude drift begins at quartic order: $\\Delta Q_u = O(\\|Z\\|^4)$, $u \\in \\{s,c,d\\}$."
+          },
+          {
+            "range": [
+              1256,
+              1256
+            ],
+            "text": "- `[indep-INB]` :: independent contribution, not a rerun of missing original code and not a recovery of the original source (Methodology §12.3): `evidence/gen/scripts/gen_inbox_checks.py` (`4b9f0a3c…5415`), exact sympy gates T0, CONV, G1, G7a, G7b, G8 on the printed Genesis data — `EV-CODE`, `EV-RUN`, `EV-INDEP`."
+          }
+        ],
+        "original_custody": "SOURCE_REPORTED_CUSTODY_A; HISTORICAL_ORIGINAL_UNVERIFIED",
+        "file_locators": [],
+        "prior_independent_support": [
+          {
+            "path": "evidence/gen/scripts/gen_inbox_checks.py",
+            "git_blob": "5c25c44290f7ed5ee87c2dc9902be9db0d1d6b41",
+            "output": {
+              "path": "evidence/gen/inbox/gen_inbox_checks_output.txt",
+              "git_blob": "877cca618d8bbf020be4d223cece16639f1d6135"
+            },
+            "source_reported_digest": "4b9f0a3c…5415",
+            "state": "OWNER_REPORTED_INDEPENDENT_CONTRIBUTION; FROZEN_TREE_LOCATORS_ONLY",
+            "gates": [
+              "G1"
+            ]
+          },
+          {
+            "path": "records/atlas/ATLAS_CORPUS_REVIEW_20261130.md",
+            "git_blob": "76d88a7ff987bd94018acecc03cef7434e7d1866",
+            "state": "PRIOR_SESSION_INDEPENDENT_CHECK_REPORTED; NOT_RERUN_OR_ADOPTED",
+            "section": "7.2A; named E,T quadratic residual"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1038,
+        "id": "GEN-ART-G2-CHRONO",
+        "old_text": "*GEN:chrono-protection THM | L=diag(A,A,A): G₂(Z)=Σ_{j=0}^5L^{5−j}F₂(L^jZ)=0; ΔQ_u=O(‖Z‖⁴), u∈{s,c,d}; G₃ survives parity filter (ALG; magnitude needs hexagonal-orbit evaluation) | art GEN-ART-G2-CHRONO [custody-A] | independent route (GEN v2.10 §6.4, ALG): application of NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE — first nonlinear degree quadratic, degree-2 vector charges a−b−1∈{1,−1,−3}≢0 mod 6 ⇒ resonant projection of F₂ vanishes ⇒ G₂=0, for every quadratic F₂:ℝ⁶→ℝ⁶, cross-component terms included; exact check [indep-INB] gate G1; a new proof, not a recovery of the original source; RECOG-ALG-LEADING-RETURN-EQUIVARIANCE a second route, noted only (RECOG.R-L2) | >TRIAD (T-6u premise G₂=0), GEN-ALG-P4-DRIFT-IDENTITY | @§6.4",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          47,
+          "L0_INDEX",
+          "EVIDENCE_ID_MENTION"
+        ],
+        [
+          842,
+          "D3.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ],
+        [
+          1038,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [
+        {
+          "line": 47,
+          "text": "H5 D-LINK high — explicit-domain phase existence is owner science: RECOG-THM-A1A-PHASE-EXISTENCE-U proves C_D^ext on U without R9 or INF-1, and RECOG v0.3.24 adds on the same U the slip-schedule theorem RECOG-THM-A1B-SLIP-SCHEDULE-U (events = lift crossings; gaps {6,7}; digamma schedule) and the infinite-record readout RECOG-RESULT-A1C-RECORD-PHASE-READOUT (D3; NUMGEN informed, no custody change); RECOG v0.3.25 adds the known-a sharpened schedule RECOG-THM-A1C-SHARPENED-SCHEDULE, a record-only outer enclosure of (a, L, a−b, Θ₀) by an interval contractor (RECOG-ALG-A1C-JOINT-CONTRACTOR; windows, not identification, no uniqueness) and the record-fiber result (fibers on one C¹ level curve of Ψ_∞; A1c-Q1′ stays OPEN), plus the sharpened R9 rows (259.2, 1/400), (81.49, 1/1600); since v0.3.27 the known-a chain (sharpened schedule, start offset, decoder blocks, log-free envelope) rests on imported Dyadic theorem rows — DYAD-THM-LPHASE-ROWA-BRIDGE (c′_Q=0.36916, with the owner rerun of the eight A1c certificates) and DYAD-THM-OPEN3-SPIRAL-REM — and on RECOG-ALG-A1C-JET-REMAINDER-BOUNDS (c_J, c₇ bounded from DYAD-ALG-NF6 and DYAD-THM-NF-REM alone), with no [assuming:] on Dyadic proof constants; the C₇ rows import DYAD-THM-NF-REM-C7-SHARP; grades unchanged. RECOG v0.3.26 corrects the v0.3.25 asymptotic-order sentences about the closed-form majorants ([COR]; two Appendix B retractions — they hold for the corrected forms Lg_corr with the M-dependent bracket; every inequality, E'≤0.31, grade, RID and OPEN status unchanged) and adds the chart reciprocal drift RECOG-ALG-A1C-RECIPROCAL-DRIFT (adopted Dyadic rows only; log-free K_ε) and the log-free envelope RECOG-ALG-A1C-LOGFREE-ENVELOPE (E^(5)≤C(a,r)/(a+M) term by term). NUMGEN v1.21 §9.1 records the RECOG v0.3.24 A1a/A1b comparisons (RECOG-THM-A1A-RECIPROCAL-AMPLITUDE, RECOG-THM-A1A-LIFT-ALIGNMENT, RECOG-THM-A1A-PHASE-EXISTENCE-U with RECOG-RESULT-A1A-CD-AGREEMENT, RECOG-THM-A1B-SLIP-SCHEDULE-U) statement by statement as consumer-side confirmations in its acceptance matrix — independent agreement, nothing imported, custody of GAP-LOCK 1–3 and INF-1 unchanged; for GAP-LOCK 3 the agreement covers the ratio limit and the digamma schedule is not adopted; the matrix carries no consumer acceptance of the v0.3.25/v0.3.26 additions (sharpened R9 rows, decoder and fiber results, DRIFT, ENV) (15/2 typed as the per-block increment, not an L-BACKBONE constant — NUMGEN.N-B) and imports the explicit L-PHASE constant from DYAD-THM-LPHASE-ROWA-REMAINDER at §6.6 while its own L-PHASE keeps the existential tube (NUMGEN.N-A). C_D^ext is a candidate comparison source for φ*, not its owner or an established identification (NUMGEN.N-D, RECOG.R-L1b). GEN chrono-protection G₂=0 has an independent [ALG] route in GEN v2.10 §6.4 through NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE (a new proof, not a recovery of GEN-ART-G2-CHRONO, which stays [custody-A]) and a second route through RECOG-ALG-LEADING-RETURN-EQUIVARIANCE, noted only (RECOG.R-L2); explicit GAP-LOCK inequality is NUMGEN.N-E. These remaining cross-owner identifications are ~ and require their own scope checks.",
+          "role": "EVIDENCE_ID_MENTION"
+        },
+        {
+          "line": 842,
+          "text": "RECOG.R-L2 ~ D-LINK (GEN D3 proof route) | RECOG-ALG-LEADING-RETURN-EQUIVARIANCE plus the charge rule gives six-step quadratic vanishing for every multi-mode germ with L=diag(A,…,A): F⁶=id+G₂+… ⇒ LG₂=G₂∘L; degree-2 charges ∈{2,0,−2}, none ≡1 mod 6 ⇒ G₂=0. This is GEN *GEN:chrono-protection (G₂(Z)=Σ_jL^{5−j}F₂(L^jZ)=0 for L=diag(A,A,A)), whose proof source GEN-ART-G2-CHRONO is listed missing (GEN D3). RECOG records only the degree-4 instance (GEN ΔQ_d^(4)). GEN v2.10 §8 names it as a second route to G₂=0, noted only; the NUMGEN cyclic-average route is the one Genesis applies as its own [ALG] line (§6.4; IF38).",
+          "role": "DIAGNOSTIC_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-P4-PRIMITIVE",
+      "home": 1039,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "THM",
+      "route": "CUSTODY_A_WITH_NAME_CANDIDATE_AND_INDEPENDENT_ROUTE",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "scope": "- [RID: GEN-ART-P4-PRIMITIVE] :: primitive tetrahedral $\\mathcal{P}_4(s,c,d)$ derivation / certificate :: `[THM]` — `[custody-A]`; certifying script `genesis_k4_route_census.py` not in the repository",
+      "repair": "Original P4/census proof identity UNVERIFIED. Name-only census candidate frozen locator and prior audit §7.3 actual candidate hash/read do not authenticate historical executed original. Prior SESSION §7.2A exact degree-separated six-composition reconstruction reproduces full P4 and shadow/standalone quartic coefficients on named incidence E,T; independent from owner indep-INB G7a/G7b consistency using printed P4. Preserve scope of each; neither replaces custody or adopts a physical generator. Pure-d −Q_d², not −½Q_d²; radial zero not vector equilibrium (A-GEN-04). TRIAD historical pin retained, no fresh replay or new acceptance.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-02",
+        "A-GEN-03",
+        "A-GEN-04",
+        "A-GEN-11",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1281,
+        "decl_text": "- [RID: GEN-ART-P4-PRIMITIVE] :: primitive tetrahedral $\\mathcal{P}_4(s,c,d)$ derivation / certificate :: `[THM]` — `[custody-A]`; certifying script `genesis_k4_route_census.py` not in the repository",
+        "statement_ranges": [
+          [
+            1281,
+            1281
+          ],
+          [
+            933,
+            951
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1281,
+              1281
+            ],
+            "text": "- [RID: GEN-ART-P4-PRIMITIVE] :: primitive tetrahedral $\\mathcal{P}_4(s,c,d)$ derivation / certificate :: `[THM]` — `[custody-A]`; certifying script `genesis_k4_route_census.py` not in the repository"
+          },
+          {
+            "range": [
+              933,
+              951
+            ],
+            "text": "`[FAIL]` $-\\frac{1}{2}Q_d^2$ as one-step / unintegrated artifact.\n\n`[THM]` **Full primitive $Q_d$-quartic drift.**\n$$\\boxed{\n\\begin{aligned}\n\\Delta Q_d^{(4)} ={}& -Q_d^2 \\\\\n&-\\tfrac{1}{8}Q_sI_{ds} - \\tfrac{3}{32}Q_s\\omega_{ds} \\\\\n&-\\tfrac{1}{27}Q_cI_{dc} + \\tfrac{7}{108}Q_c\\omega_{dc} \\\\\n&-\\tfrac{5}{12}\\omega_{ds}I_{ds} - \\tfrac{1}{8}\\omega_{ds}^2 \\\\\n&-\\tfrac{5}{9}\\omega_{dc}I_{dc} - \\tfrac{1}{6}\\omega_{dc}^2 \\\\\n&+\\tfrac{1}{36}Q_sI_{dc} - \\tfrac{7}{48}Q_s\\omega_{dc} + \\tfrac{1}{18}I_{ds}I_{sc} + \\tfrac{7}{72}I_{ds}\\omega_{sc} \\\\\n&+\\tfrac{1}{6}Q_cI_{ds} + \\tfrac{3}{8}Q_c\\omega_{ds} + \\tfrac{1}{3}I_{dc}I_{sc} + \\tfrac{1}{4}I_{dc}\\omega_{sc}.\n\\end{aligned}}$$\n\n`[THM]` Vanishing channels: $d^2s$, $d^2c$, $scd$ — by direct incidence cancellation and quadratic route sparsity.\n\n`[ALG]` [RID: GEN-ALG-P4-DRIFT-IDENTITY] **Quartic drift identity (d-mode).** For the six-step block map $Z\\mapsto L^6Z+G_2(Z)+G_3(Z)+O(\\|Z\\|^4)$ of §6.4 and $Q_d=d^\\top Bd$, with $d'$ the $d$-component of the image, $Q_d(d')-Q_d(d)=2d^\\top B\\,G_{2,d}(Z)+\\bigl[2d^\\top B\\,G_{3,d}(Z)+Q_d(G_{2,d}(Z))\\bigr]+O(\\|Z\\|^5)$, the cubic term first and the quartic bracket second. With $L^6=I$ (`GEN-THM-LIN-ORDER6`) and $G_2=0$ (§6.4) the cubic term and $Q_d(G_{2,d})$ vanish, so\n$$\\mathcal P_4(s,c,d)=\\Delta Q_d^{(4)}=2d^\\top B\\,G_{3,d}(s,c,d),\\qquad G_{3,d}(s,c,0)=\\tfrac12B^{-1}\\nabla_d\\mathcal P_4\\big|_{d=0}.$$\nThrough this identity the printed $\\Delta Q_d^{(4)}$ above reproduces the printed seed values $Q_{d,1}^{[s^3]}=\\tfrac{7}{1024}Q_s^3$ and $Q_{d,1}^{[c^3]}=\\tfrac{61}{34992}Q_c^3$ below (exact: `[indep-INB]` gates G7a, G7b). Depends on: `GEN-THM-LIN-ORDER6`; §6.4 $G_2=0$ (original source `GEN-ART-G2-CHRONO`, `[custody-A]`; independent route in §6.4); $Q_u=u^\\top Bu$. It is the $d$-mode analogue of `GEN-THM-DELTA-QC` and distinct from it. Not supplied: an independent certificate of the $\\Delta Q_d^{(4)}$ coefficients (`GEN-ART-P4-PRIMITIVE`, `[custody-A]`)."
+          }
+        ],
+        "original_custody": "SOURCE_REPORTED_CUSTODY_A; HISTORICAL_ORIGINAL_UNVERIFIED",
+        "file_locators": [
+          {
+            "path": "upload/corpus-originals-20261123/genesis_k4_route_census.py",
+            "git_blob": "20ea96629e7daed31633dc6a120c03b1b9eda7ff",
+            "size": 14650,
+            "locator_state": "FROZEN_TREE_NAME_CANDIDATE_ONLY",
+            "historical_identity": "UNVERIFIED",
+            "prior_audit_sha256": "580bf807595769655f4579c40a46fdfad577d06be75b13fef4d714d333a77b2a",
+            "verification": "Prior audit §7.3 hash/read; not authenticated historical original or rerun."
+          }
+        ],
+        "prior_independent_support": [
+          {
+            "path": "records/atlas/ATLAS_CORPUS_REVIEW_20261130.md",
+            "git_blob": "76d88a7ff987bd94018acecc03cef7434e7d1866",
+            "state": "PRIOR_SESSION_INDEPENDENT_CHECK_REPORTED; NOT_RERUN_OR_ADOPTED",
+            "section": "7.2A/7.3"
+          },
+          {
+            "path": "evidence/gen/scripts/gen_inbox_checks.py",
+            "git_blob": "5c25c44290f7ed5ee87c2dc9902be9db0d1d6b41",
+            "output": {
+              "path": "evidence/gen/inbox/gen_inbox_checks_output.txt",
+              "git_blob": "877cca618d8bbf020be4d223cece16639f1d6135"
+            },
+            "source_reported_digest": "4b9f0a3c…5415",
+            "state": "OWNER_REPORTED_INDEPENDENT_CONTRIBUTION; FROZEN_TREE_LOCATORS_ONLY",
+            "gates": [
+              "G7a",
+              "G7b"
+            ]
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1039,
+        "id": "GEN-ART-P4-PRIMITIVE",
+        "old_text": "*GEN:P4 THM | ΔQ_d^(4)=−Q_d²−⅛Q_sI_ds−3/32Q_sω_ds−1/27Q_cI_dc+7/108Q_cω_dc−5/12ω_dsI_ds−⅛ω_ds²−5/9ω_dcI_dc−⅙ω_dc²+1/36Q_sI_dc−7/48Q_sω_dc+1/18I_dsI_sc+7/72I_dsω_sc+⅙Q_cI_ds+⅜Q_cω_ds+⅓I_dcI_sc+¼I_dcω_sc; vanishing channels d²s, d²c, scd; torque ratios (5/12)/(1/8)=(5/9)/(1/6)=10/3; incidence (1/6)/(1/8)=4/3; RES chiral-torque engine, not scalar-capacity engine | art GEN-ART-P4-PRIMITIVE | SG-2: pure-d six-step coefficient −Q_d² (THM checksum); −½Q_d² one-step artifact FAIL; old scalar quartic law FAIL | >TRIAD T-6u, OPEN-M | @§6.5",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          865,
+          "D4a.L1",
+          "EVIDENCE_ID_MENTION"
+        ],
+        [
+          1039,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ],
+        [
+          1041,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [
+        {
+          "line": 865,
+          "text": "𝒫₄(s,c,d) = primitive tetrahedral Q_d-quartic drift polynomial (GEN-ART-P4-PRIMITIVE); G_{3,u} cubic drift blocks; V_d=½B⁻¹∇_d𝒫₄|_{d=0}",
+          "role": "EVIDENCE_ID_MENTION"
+        },
+        {
+          "line": 1041,
+          "text": "GEN-ALG-P4-DRIFT-IDENTITY ALG (v2.10) | sc: six-step block map Z↦L⁶Z+G₂(Z)+G₃(Z)+O(‖Z‖⁴) of §6.4, Q_d=dᵀBd, d′ the d-component of the image | Q_d(d′)−Q_d(d)=2dᵀBG_{2,d}(Z)+[2dᵀBG_{3,d}(Z)+Q_d(G_{2,d}(Z))]+O(‖Z‖⁵) (cubic term first, quartic bracket second); with L⁶=I (GEN-THM-LIN-ORDER6) and G₂=0 (§6.4) ⇒ 𝒫₄=ΔQ_d^(4)=2dᵀBG_{3,d}, and G_{3,d}(s,c,0)=½B⁻¹∇_d𝒫₄|_{d=0}; the printed ΔQ_d^(4) reproduces the printed seeds Q_{d,1}^[s³]=7/1024Q_s³, Q_{d,1}^[c³]=61/34992Q_c³ ([indep-INB] gates G7a, G7b) | d-mode analogue of GEN-THM-DELTA-QC, distinct from it | ¬ an independent certificate of the ΔQ_d^(4) coefficients (GEN-ART-P4-PRIMITIVE [custody-A]); G₂=0 rests on §6.4 (original source [custody-A], independent route there) | >TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC premise (TRIAD v1.7 still holds the import at gen-v2.8.7; F30) | atlas-checked (3 Nov 2026, by hand; records/gen/ATLAS_ADVISORY_GEN_INBOX_20261103.md §6) | @§6.5",
+          "role": "EVIDENCE_ID_MENTION"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-PHASE-AVG",
+      "home": 1048,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ALG",
+      "route": "CUSTODY_A_MISSING_LITERAL",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "scope": "- [RID: GEN-ART-PHASE-AVG] :: uniform independent phase-average reduction of $\\mathcal{P}_4$ :: `[ALG]` — `[custody-A]`",
+      "repair": "Add exact missing artifact key to uniform independent phase average context L1048; original custody-A, no named original inferred. Retain sink −Q_d²−Q_dQ_s/12−Q_dQ_c/9 ≤0 at fixed/conditioned amplitudes and declared uniform independent absolute phases or independent compatible relative torus coordinates. Prior A-GEN-06 check distinct from original proof. Three pair phases are constrained, not mutually independent physical variables; no claim over arbitrary correlated distributions, no dynamic phase selection.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-05",
+        "A-GEN-06",
+        "A-GEN-07",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1282,
+        "decl_text": "- [RID: GEN-ART-PHASE-AVG] :: uniform independent phase-average reduction of $\\mathcal{P}_4$ :: `[ALG]` — `[custody-A]`",
+        "statement_ranges": [
+          [
+            1282,
+            1282
+          ],
+          [
+            974,
+            977
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1282,
+              1282
+            ],
+            "text": "- [RID: GEN-ART-PHASE-AVG] :: uniform independent phase-average reduction of $\\mathcal{P}_4$ :: `[ALG]` — `[custody-A]`"
+          },
+          {
+            "range": [
+              974,
+              977
+            ],
+            "text": "\n`[ALG]` **Uniform independent phase average.** $\\langle\\mathcal{P}_4\\rangle_{\\rm ind.phase} = -Q_d^2 - \\frac{1}{12}Q_dQ_s - \\frac{1}{9}Q_dQ_c \\leq 0$. Always a sink.\n\n`[RESULT]` Cascade requires nonuniform, birth-correlated, plateau-attractor, or network-gluing phase moments."
+          }
+        ],
+        "original_custody": "SOURCE_REPORTED_CUSTODY_A; HISTORICAL_ORIGINAL_UNVERIFIED",
+        "file_locators": [],
+        "prior_independent_support": [
+          {
+            "path": "records/atlas/ATLAS_CORPUS_REVIEW_20261130.md",
+            "git_blob": "76d88a7ff987bd94018acecc03cef7434e7d1866",
+            "state": "PRIOR_SESSION_INDEPENDENT_CHECK_REPORTED; NOT_RERUN_OR_ADOPTED",
+            "finding": "A-GEN-06",
+            "scope": "fixed/conditioned amplitudes and compatible torus"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1048,
+        "id": "GEN-ART-PHASE-AVG",
+        "old_text": "*GEN:uniform-phase-sink ALG | ⟨𝒫₄⟩_ind.phase=−Q_d²−1/12Q_dQ_s−1/9Q_dQ_c≤0; cascade needs nonuniform/birth-correlated/plateau/network moments (SG-3) | @GEN§6.6",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "owner": "GEN",
+        "artifact_id": "GEN-ART-PHASE-AVG",
+        "prior_source_line": 1282,
+        "prior_plan": "— | ADD typed evidence link to L1048; rederive fixed-amplitude average",
+        "source_registration": [
+          {
+            "line": 1282,
+            "text": "- [RID: GEN-ART-PHASE-AVG] :: uniform independent phase-average reduction of $\\mathcal{P}_4$ :: `[ALG]` — `[custody-A]`"
+          }
+        ],
+        "source_other_id_occurrences": [],
+        "source_printed_filenames": [],
+        "tree_locator_state": "NO_EXTRACTED_FILENAME",
+        "atlas_filename_mentions": [],
+        "proposed_atlas_loci": [
+          {
+            "line": 1048,
+            "excerpt": "*GEN:uniform-phase-sink ALG | ⟨𝒫₄⟩_ind.phase=−Q_d²−1/12Q_dQ_s−1/9Q_dQ_c≤0; cascade needs nonuniform/birth-correlated/plateau/network moments (SG-3) | @GEN§6.6"
+          }
+        ],
+        "evidence_route": "CUSTODY_GAP",
+        "scope_note": "Source custody-A; uniform independent phase average at fixed amplitudes. Preserve written algebra/independent route separate from original certificate.",
+        "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-PHASE-CLOSURE",
+      "home": 1049,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ALG structure",
+      "route": "CUSTODY_A_MISSING_LITERAL",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "scope": "- [RID: GEN-ART-PHASE-CLOSURE] :: phase-moment closure and plateau shear bridge derivation :: `[ALG structure]` — `[custody-A]`",
+      "repair": "Add exact missing artifact key at L1049; L1050/L1051 distinct contexts. Six-member coarse closure ansatz is not a basis of 13-moment functions, no rank/map claimed between the two; prior A-GEN-06 rank-13 check concerns only named compatible-torus functions at fixed amplitudes. Preserve weighted joint moments for correlated amplitudes, leading plateau shear bridge as reduced interpolation, physical phase distribution and full-map/observable retest OPEN. Original custody-A, no recovered certificate or general closure.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-05",
+        "A-GEN-06",
+        "A-GEN-07",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1283,
+        "decl_text": "- [RID: GEN-ART-PHASE-CLOSURE] :: phase-moment closure and plateau shear bridge derivation :: `[ALG structure]` — `[custody-A]`",
+        "statement_ranges": [
+          [
+            1283,
+            1283
+          ],
+          [
+            979,
+            987
+          ],
+          [
+            137,
+            153
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1283,
+              1283
+            ],
+            "text": "- [RID: GEN-ART-PHASE-CLOSURE] :: phase-moment closure and plateau shear bridge derivation :: `[ALG structure]` — `[custody-A]`"
+          },
+          {
+            "range": [
+              979,
+              987
+            ],
+            "text": "`[ALG structure]` **Phase-moment closure.** Macroscopic scalar closure requires specifying:\n$$\\mathcal{M}_{\\rm phase} = \\{m^C, m^S, m^{CS}, m^{S2}, m^{CC}_{\\rm transfer}, m^{CS}_{\\rm transfer}\\}.$$\nCascade condition: $\\langle\\mathcal{P}_4\\rangle > 0$. This six-member set is a coarse closure ansatz; it is not a basis of the 13-moment space of OPEN 1A (§2), and no rank or linear map between the two is asserted.\n\n`[ALG structure]` **Plateau shear bridge.** Six-step coefficient $\\mu_6$ supports leading plateau interpolation $\\dot Q_k = -Q_k^2$, giving $Q_k(t) = q_k/(1+q_kt)$ and phase memory:\n$$\\Phi_{ab}(\\infty) = \\Phi_{ab}(0) - \\tfrac{2\\sqrt{3}}{3}\\log\\frac{q_a}{q_b}.$$\nPlateau does not randomize phases; maps birth phases to amplitude-ratio memory.\n\n`[OPEN]` Physical plateau phase moments and whether the trajectory crosses $\\mathcal{P}_4^{\\rm shear}(t) > 0$."
+          },
+          {
+            "range": [
+              137,
+              153
+            ],
+            "text": "**OPEN 1A — Phase-moment reduction** [RID: GEN-OPEN-PHASE-MOMENT]\n\nStatus: ACTIVE (reduces OPEN 1 to a finite moment problem) | v2.7.4  \nResult: averaging the certified primitive $\\mathcal{P}_4$ over any phase distribution $\\mathcal{M}_{\\rm phase}$ on $(\\phi_{ds},\\phi_{dc},\\phi_{sc})$ yields $\\langle\\mathcal{P}_4\\rangle$ as a **linear form in exactly 13 trigonometric phase moments**: $\\{1, c_{dc}, c_{dc}c_{sc}, c_{dc}s_{dc}, c_{dc}s_{sc}, c_{ds}, c_{ds}c_{sc}, c_{ds}s_{ds}, c_{ds}s_{sc}, s_{dc}, s_{dc}^2, s_{ds}, s_{ds}^2\\}$. No higher moments enter. The cascade condition $\\langle\\mathcal{P}_4\\rangle>0$ is therefore a **finite linear inequality**, not a functional over arbitrary measures.\n\nLeading-order dominant lever (birth gauge $I_{sc}=0$, $\\phi_{dc}=0$; $Q_c=\\kappa^2Q_s^3$, $Q_d=bQ_s^3$): the first $d$-$s$ phase moments enter at $Q_s^3$, one order below the constant drift and all other moments ($Q_s^4$):\n$$\\langle\\mathcal{P}_4\\rangle \\sim -Q_s^3\\sqrt{b}\\left[\\tfrac18\\langle\\cos\\phi_{ds}\\rangle + \\tfrac{\\sqrt3}{16}\\langle\\sin\\phi_{ds}\\rangle\\right] + O(Q_s^4).$$\nCascade-necessary (leading order):\n$$\\boxed{\\langle\\cos\\phi_{ds}\\rangle + \\tfrac{\\sqrt3}{2}\\langle\\sin\\phi_{ds}\\rangle < 0}\\quad\\text{i.e. }\\langle\\cos(\\phi_{ds}-\\delta)\\rangle<0,\\ \\tan\\delta=\\tfrac{\\sqrt3}{2}\\ (\\delta\\approx40.9°).$$\n\n| Claim | Status |\n|---|---|\n| $\\langle\\mathcal{P}_4\\rangle$ linear in 13 phase moments | `[ALG]` |\n| Cascade condition is a finite linear moment inequality | `[RESULT]` |\n| Leading lever is the $d$-$s$ first moment (at $Q_s^3$) | `[ALG]` |\n| Criterion $\\langle\\cos\\phi_{ds}\\rangle+\\tfrac{\\sqrt3}{2}\\langle\\sin\\phi_{ds}\\rangle<0$ | `[RESULT]` `[scope: primitive $\\mathcal{P}_4$, birth gauge, leading order]` |\n"
+          }
+        ],
+        "original_custody": "SOURCE_REPORTED_CUSTODY_A; HISTORICAL_ORIGINAL_UNVERIFIED",
+        "file_locators": [],
+        "prior_independent_support": [
+          {
+            "path": "records/atlas/ATLAS_CORPUS_REVIEW_20261130.md",
+            "git_blob": "76d88a7ff987bd94018acecc03cef7434e7d1866",
+            "state": "PRIOR_SESSION_INDEPENDENT_CHECK_REPORTED; NOT_RERUN_OR_ADOPTED",
+            "finding": "A-GEN-06",
+            "scope": "13-function check, not six-member closure proof"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1049,
+        "id": "GEN-ART-PHASE-CLOSURE",
+        "old_text": "*GEN:moment-closure ALG·s | scalar closure needs ℳ_phase={m^C,m^S,m^CS,m^S2,m^CC_transfer,m^CS_transfer}; cascade ⇔ ⟨𝒫₄⟩>0 | GEN v2.10 §6.6: coarse closure ansatz, not a basis of the 13-moment space (no map asserted) | @§6.6",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "owner": "GEN",
+        "artifact_id": "GEN-ART-PHASE-CLOSURE",
+        "prior_source_line": 1283,
+        "prior_plan": "— | ADD typed evidence link to L1049/L1050; actual moment support/closure OPEN",
+        "source_registration": [
+          {
+            "line": 1283,
+            "text": "- [RID: GEN-ART-PHASE-CLOSURE] :: phase-moment closure and plateau shear bridge derivation :: `[ALG structure]` — `[custody-A]`"
+          }
+        ],
+        "source_other_id_occurrences": [],
+        "source_printed_filenames": [],
+        "tree_locator_state": "NO_EXTRACTED_FILENAME",
+        "atlas_filename_mentions": [],
+        "proposed_atlas_loci": [
+          {
+            "line": 1049,
+            "excerpt": "*GEN:moment-closure ALG·s | scalar closure needs ℳ_phase={m^C,m^S,m^CS,m^S2,m^CC_transfer,m^CS_transfer}; cascade ⇔ ⟨𝒫₄⟩>0 | GEN v2.10 §6.6: coarse closure ansatz, not a basis of the 13-moment space (no map asserted) | @§6.6"
+          },
+          {
+            "line": 1050,
+            "excerpt": "GEN-OPEN-PHASE-MOMENT ALG/RES | ⟨𝒫₄⟩ linear in exactly 13 moments {1,c_dc,c_dcc_sc,c_dcs_dc,c_dcs_sc,c_ds,c_dsc_sc,c_dss_ds,c_dss_sc,s_dc,s_dc²,s_ds,s_ds²}; birth gauge (I_sc=0, φ_dc=0, Q_c=κ²Q_s³, Q_d=bQ_s³): ⟨𝒫₄⟩∼−Q_s³√b[⅛⟨cosφ_ds⟩+√3/16⟨sinφ_ds⟩]+O(Q_s⁴); cascade-necessary ⟨cosφ_ds⟩+(√3/2)⟨sinφ_ds⟩<0 ⇔ ⟨cos(φ_ds−δ)⟩<0, tanδ=√3/2 (δ≈40.9°) | sc: primitive 𝒫₄, birth gauge, leading order | @§2 OPEN 1A"
+          },
+          {
+            "line": 1051,
+            "excerpt": "*GEN:plateau-bridge ALG·s | Q̇_k=−Q_k² ⇒ Q_k(t)=q_k/(1+q_kt); Φ_ab(∞)=Φ_ab(0)−(2√3/3)log(q_a/q_b); plateau maps birth phases to amplitude-ratio memory, does not randomize | <μ6 | @§6.6"
+          }
+        ],
+        "evidence_route": "CUSTODY_GAP",
+        "scope_note": "Source custody-A; phase-moment closure/plateau structure, not completeness of moment basis or full physical closure.",
+        "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+      },
+      "reference_only_loci": [
+        {
+          "line": 1050,
+          "text": "GEN-OPEN-PHASE-MOMENT ALG/RES | ⟨𝒫₄⟩ linear in exactly 13 moments {1,c_dc,c_dcc_sc,c_dcs_dc,c_dcs_sc,c_ds,c_dsc_sc,c_dss_ds,c_dss_sc,s_dc,s_dc²,s_ds,s_ds²}; birth gauge (I_sc=0, φ_dc=0, Q_c=κ²Q_s³, Q_d=bQ_s³): ⟨𝒫₄⟩∼−Q_s³√b[⅛⟨cosφ_ds⟩+√3/16⟨sinφ_ds⟩]+O(Q_s⁴); cascade-necessary ⟨cosφ_ds⟩+(√3/2)⟨sinφ_ds⟩<0 ⇔ ⟨cos(φ_ds−δ)⟩<0, tanδ=√3/2 (δ≈40.9°) | sc: primitive 𝒫₄, birth gauge, leading order | @§2 OPEN 1A",
+          "role": "B7B_REFERENCE_ONLY"
+        },
+        {
+          "line": 1051,
+          "text": "*GEN:plateau-bridge ALG·s | Q̇_k=−Q_k² ⇒ Q_k(t)=q_k/(1+q_kt); Φ_ab(∞)=Φ_ab(0)−(2√3/3)log(q_a/q_b); plateau maps birth phases to amplitude-ratio memory, does not randomize | <μ6 | @§6.6",
+          "role": "B7B_REFERENCE_ONLY"
+        }
+      ],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-QH-NOGO",
+      "home": 1129,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "THM",
+      "route": "CUSTODY_A_PLACEHOLDER",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "scope": "- [RID: GEN-ART-QH-NOGO] :: block-diagonal quaternionic no-go proof ($T_{\\mathbb{H}}=T\\oplus T \\Rightarrow w=0$) :: `[THM]` — `[custody-A]`",
+      "repair": "Retain source proof custody-A under exact GEN-THM-QH-NOGO, block-diagonal lift T_H=T⊕T gives w=0 only in stated model. No original proof identity authenticated, no exclusion of generic UV lift or selected metric. Prior B9.9b verified UVM v0.7.2 L64/L358 import of GEN v2.10 at exact RID; remove only stale no-repin clause in later anchored operation, not a proof recovery or graph acceptance. Keep owner grade and current source scope.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-13",
+        "A-GEN-19",
+        "A-GEN-21",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1284,
+        "decl_text": "- [RID: GEN-ART-QH-NOGO] :: block-diagonal quaternionic no-go proof ($T_{\\mathbb{H}}=T\\oplus T \\Rightarrow w=0$) :: `[THM]` — `[custody-A]`",
+        "statement_ranges": [
+          [
+            1284,
+            1284
+          ],
+          [
+            1006,
+            1009
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1284,
+              1284
+            ],
+            "text": "- [RID: GEN-ART-QH-NOGO] :: block-diagonal quaternionic no-go proof ($T_{\\mathbb{H}}=T\\oplus T \\Rightarrow w=0$) :: `[THM]` — `[custody-A]`"
+          },
+          {
+            "range": [
+              1006,
+              1009
+            ],
+            "text": "`[THM]` `[RID: GEN-THM-QH-NOGO]` **Universal no-go.** $T_{\\mathbb{H}} = T \\oplus T \\Rightarrow w = 0$. No smooth local metric branch from block-diagonal extension. Proof source: GEN-ART-QH-NOGO (§8; not in the repository).\n\n`[DEF]` **Minimal UV completion.** $P_\\perp T_{\\mathbb{H}}^{\\rm UV}(x+y) = H(x) + M_{\\rm spin2}(x)y + O(|y|^2)$.\n"
+          }
+        ],
+        "original_custody": "SOURCE_REPORTED_CUSTODY_A; HISTORICAL_ORIGINAL_UNVERIFIED",
+        "file_locators": [],
+        "prior_independent_support": []
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1129,
+        "id": "GEN-ART-QH-NOGO",
+        "old_text": "GEN-THM-QH-NOGO THM | T_ℍ=T⊕T ⇒ w=0: a block-diagonal quaternionic extension gives no smooth 3D metric branch | RID assigned v2.9 (statement unchanged); art GEN-ART-QH-NOGO [custody-A] | ≡ UVM-BLOCK-DIAG (imported at \"RID unavailable\"; OPEN M has not repinned to the RID, OPENM.U3) | >SG-7 | @GEN§6.7",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1129,
+          "D4b.L2",
+          "EVIDENCE_ID_MENTION"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-FACE-LIFT",
+      "home": 1117,
+      "layer": "D4b.L1",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ALG",
+      "route": "CUSTODY_A_WITH_SCOPED_INDEPENDENT_ALGEBRA",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "scope": "- [RID: GEN-ART-FACE-LIFT] :: canonical face lift matrix $\\Delta M_f(w)$ and constrained lift secular equation :: `[ALG]` — `[custody-A]`; the algebra is re-derived: `[indep-AC]` gates K1, S3; the UV derivation is not re-derived ($B_*$ undefined, §6.8)",
+      "repair": "Original face-lift UV derivation custody-A. Owner cites indep-AC K1/S3 only for matrix and secular algebra under declared canonical Euclidean face gauge. Preserve m=2Q_sB_*, B_* undefined/sign unknown, κ_f=|m||w| and sign(m); distinct local τ_L and K_− vs K_+, numerator cross-term sign, inverse away from poles and compatibility plus norm at singularity. Independent algebra does not establish physical lowering, source/energy sign or UV derivation. No source repin or original recovery.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-13",
+        "A-GEN-14",
+        "A-GEN-16",
+        "A-GEN-17",
+        "A-GEN-18",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1285,
+        "decl_text": "- [RID: GEN-ART-FACE-LIFT] :: canonical face lift matrix $\\Delta M_f(w)$ and constrained lift secular equation :: `[ALG]` — `[custody-A]`; the algebra is re-derived: `[indep-AC]` gates K1, S3; the UV derivation is not re-derived ($B_*$ undefined, §6.8)",
+        "statement_ranges": [
+          [
+            1285,
+            1285
+          ],
+          [
+            1019,
+            1057
+          ],
+          [
+            1255,
+            1255
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1285,
+              1285
+            ],
+            "text": "- [RID: GEN-ART-FACE-LIFT] :: canonical face lift matrix $\\Delta M_f(w)$ and constrained lift secular equation :: `[ALG]` — `[custody-A]`; the algebra is re-derived: `[indep-AC]` gates K1, S3; the UV derivation is not re-derived ($B_*$ undefined, §6.8)"
+          },
+          {
+            "range": [
+              1019,
+              1057
+            ],
+            "text": "$$\\Delta M_f(w) = m\\begin{pmatrix}\\Im w & -\\Re w \\\\ -\\Re w & -\\Im w\\end{pmatrix}, \\quad m = 2Q_s B_*, \\quad (\\Delta M_f)^2 = \\kappa_f^2 I, \\quad \\kappa_f = |m||w|.$$\n\n`[DEF]` **Face-lift magnitude, sign and $B_*$.** $\\kappa_f:=|m||w|\\ge0$ is the face-lift magnitude. It is distinct from the triadic birth coefficient of §6.1, from $\\kappa_{\\rm phys}$ and $\\kappa_{\\rm RTG}$, and from the $\\gamma$ of §6.3b–§6.3c; no parameter identification is made. For $w\\neq0$ write $N(w)$ for the matrix above, so $\\Delta M_f=m\\,N(w)$, and $\\hat N:=N(w)/|w|$, so $\\Delta M_f=\\operatorname{sgn}(m)\\,\\kappa_f\\hat N$. $B_*$ is not defined in the current owner text and its sign is unknown; every statement below that depends on $\\operatorname{sgn}(m)$ carries that dependence explicitly. $B_*$ is not identified with any quantity of another stream.\n\n`[ALG]` $a(\\phi) = r_\\phi^\\top \\Delta M_f r_\\phi = m(\\Im w\\cos 2\\phi - \\Re w\\sin 2\\phi)$; $|a(\\phi)| \\leq \\kappa_f$.\n\n`[DEF]` Source amplitude: $\\sigma_f = |\\alpha_f|(\\Delta\\mathcal{E}_c^{(f)})^p\\sqrt{Q_c^{(f)}}$.  \n`[HYP]` `[scope: reduced birth-race model]` **UV-jet amplitude threshold.** The cascade estimate $|\\alpha_f|\\gtrsim0.012$ derives from the reduced-model source coefficient $\\sigma_{\\rm min}\\approx0.048$ (for $\\varepsilon=\\sigma\\sqrt{Q_dQ_s}$) translated through this convention. Confirming it against full UV dynamics and the $\\Delta\\mathcal{E}_c^{(f)}$ normalization is OPEN-GEN-II-7B.\n`[CONVENTION]` Primitive fracture smoothness: $p=1$.\n\n`[COR]` **Constrained-lift sign reconciliation (GCL-02).** The v2.8.4 display\n\\[\n(\\Delta M_f+\\tau I)d_\\perp+S_f=0\n\\]\nwas printed beside a secular numerator with \\(+2a\\tau\\). Exact reconstruction shows that the printed numerator belongs to\n\\[\nK_-=\\tau I-\\Delta M_f,\\qquad K_-d_\\perp+S_f=0,\n\\]\nwhereas \\(K_+=\\tau I+\\Delta M_f\\) gives the opposite cross-term sign. The determinant factor \\((\\tau^2-\\kappa_f^2)^2\\) is common to both signs and cannot select the physical branch.\n\n`[ALG]` **Conditional secular reconstruction.** Work in the declared Euclidean canonical face gauge with\n\\[\nd_\\perp^\\top d_\\perp=\\Delta_3,\\qquad\nS_f=\\sigma_f r_\\phi,\\qquad\nr_\\phi^\\top r_\\phi=1.\n\\]\nUnder the selected algebraic branch \\(K_-=\\tau I-\\Delta M_f\\), stationarity\n\\[\nK_-d_\\perp+S_f=0\n\\]\ngives\n\\[\n\\Delta_3(\\tau^2-\\kappa_f^2)^2\n=\\sigma_f^2(\\tau^2+2a(\\phi)\\tau+\\kappa_f^2)\n\\]\nexactly at the declared scalar-M / canonical-face-gauge scope. These premises reconstruct the algebraic minus branch; they do **not** identify a physical sign or lowering rule.\n\n`[OPEN]` The physical \\(\\pm\\Delta M_f\\) sign, energy branch and minimizer selection must be re-derived from one typed energy/constraint equation. The prior reduced-energy and weak-stiffness “stable branch” formulas are retained only as historical/conditional calculations (baseline locator: v2.8.4 §6.8, lines 734–736) until that sign derivation is supplied; they are not used in this release to select the physical branch.\n"
+          },
+          {
+            "range": [
+              1255,
+              1255
+            ],
+            "text": "- `[indep-AC]` :: independent contribution, not a rerun of missing original code and not a recovery of the original source (Methodology §12.3): `evidence/gen/scripts/gen_owner_advisory_checks.py` (`0ba256be…bf99`), exact sympy gates K1–K4 and S1–S3 (S4 is numerical and supports no live text) — `EV-CODE`, `EV-RUN`, `EV-INDEP`."
+          }
+        ],
+        "original_custody": "SOURCE_REPORTED_CUSTODY_A; HISTORICAL_ORIGINAL_UNVERIFIED",
+        "file_locators": [],
+        "prior_independent_support": [
+          {
+            "path": "evidence/gen/scripts/gen_owner_advisory_checks.py",
+            "git_blob": "f00ff47fa59fe3d7105a6954afa79d2dfa34e75a",
+            "output": {
+              "path": "evidence/gen/advisory/gen_owner_advisory_checks_output.txt",
+              "git_blob": "cead1344173849a99b4cc4b10f4699fc1935531d"
+            },
+            "source_reported_digest": "0ba256be…bf99",
+            "state": "OWNER_REPORTED_INDEPENDENT_CONTRIBUTION; FROZEN_TREE_LOCATORS_ONLY",
+            "gates": [
+              "K1",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L1",
+        "line": 1117,
+        "id": "GEN-ART-FACE-LIFT",
+        "old_text": "FACE-LIFT GEN-ART-FACE-LIFT ALG | ΔM_f(w)=m N(w), N(w)=[[Im w,−Re w],[−Re w,−Im w]], m=2Q_sB_*, (ΔM_f)²=κ_f²I, κ_f:=|m||w|≥0 (GEN v2.10 §6.8 DEF: face-lift magnitude, distinct from the birth κ of §6.1, κ_phys, κ_RTG and the γ of §6.3b–c); for w≠0 N̂=N/|w|, ΔM_f=sgn(m)κ_f N̂; a(φ)=r_φᵀΔM_f r_φ=m(Im w cos2φ−Re w sin2φ), |a|≤κ_f | proof source [custody-A] (GEN.D3); algebra re-derived independently [indep-AC] gates K1, S3 | B_* undefined and its sign unknown — owner declaration (GEN.D6) | ≡ UVM-R2 2θ law | @GEN§6.8",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1117,
+          "D4b.L1",
+          "EVIDENCE_ID_MENTION"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-SOURCED-JUNCTION",
+      "home": 1134,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "THM",
+      "route": "CUSTODY_A_WITH_SCOPED_INDEPENDENT_ALGEBRA",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "scope": "- [RID: GEN-ART-SOURCED-JUNCTION] :: local sourced-junction theorem proof :: `[THM]` — `[custody-A]`; the corrected algebraic statement is proved independently: `[indep-AC]` gates S1–S2",
+      "repair": "Original sourced-junction proof custody-A. Owner cites indep-AC S1/S2 for corrected algebraic assertion at w=0, nonzero source and Δ3>0: exactly two antipodal stationary solutions with unknown local τ_L, none at Δ3=0. Distinguish original proof, scoped independent algebra and withdrawn physical minimizer clause; physical birth energy/second variation, metric and network gluing remain OPEN. No physical minimum or UV bridge established, no proof substitution.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-13",
+        "A-GEN-14",
+        "A-GEN-19",
+        "A-GEN-20",
+        "A-GEN-23"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1286,
+        "decl_text": "- [RID: GEN-ART-SOURCED-JUNCTION] :: local sourced-junction theorem proof :: `[THM]` — `[custody-A]`; the corrected algebraic statement is proved independently: `[indep-AC]` gates S1–S2",
+        "statement_ranges": [
+          [
+            1286,
+            1286
+          ],
+          [
+            1065,
+            1065
+          ],
+          [
+            1255,
+            1255
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1286,
+              1286
+            ],
+            "text": "- [RID: GEN-ART-SOURCED-JUNCTION] :: local sourced-junction theorem proof :: `[THM]` — `[custody-A]`; the corrected algebraic statement is proved independently: `[indep-AC]` gates S1–S2"
+          },
+          {
+            "range": [
+              1065,
+              1065
+            ],
+            "text": "`[THM]` `[RID: GEN-THM-SOURCED-JUNCTION]` **Local sourced-junction theorem.** If $w=0$, $\\sigma_f\\neq0$ and $\\Delta_3>0$: vacuum gluing fails ($S_f=0$ is impossible). Since $\\Delta M_f(0)=0$, the two branches of §6.8 coincide, $K_\\pm=\\tau I$, and the constrained birth equation $\\tau d_\\perp+S_f=0$, $|d_\\perp|^2=\\Delta_3$, has exactly the two antipodal solutions $d_\\perp=\\mp\\sqrt{\\Delta_3}\\,S_f/|S_f|$, with $\\tau=\\pm|S_f|/\\sqrt{\\Delta_3}$; for $\\Delta_3=0$ it has none. Which solution is the physical birth requires the birth energy and its constrained second variation, which are OPEN (GCL-02, §6.8); no minimizer is selected here. Proof of the algebraic statement: `[indep-AC]` gates S1–S2 (§8); the original source GEN-ART-SOURCED-JUNCTION is not recovered. Corrected-claim record: Appendix B."
+          },
+          {
+            "range": [
+              1255,
+              1255
+            ],
+            "text": "- `[indep-AC]` :: independent contribution, not a rerun of missing original code and not a recovery of the original source (Methodology §12.3): `evidence/gen/scripts/gen_owner_advisory_checks.py` (`0ba256be…bf99`), exact sympy gates K1–K4 and S1–S3 (S4 is numerical and supports no live text) — `EV-CODE`, `EV-RUN`, `EV-INDEP`."
+          }
+        ],
+        "original_custody": "SOURCE_REPORTED_CUSTODY_A; HISTORICAL_ORIGINAL_UNVERIFIED",
+        "file_locators": [],
+        "prior_independent_support": [
+          {
+            "path": "evidence/gen/scripts/gen_owner_advisory_checks.py",
+            "git_blob": "f00ff47fa59fe3d7105a6954afa79d2dfa34e75a",
+            "output": {
+              "path": "evidence/gen/advisory/gen_owner_advisory_checks_output.txt",
+              "git_blob": "cead1344173849a99b4cc4b10f4699fc1935531d"
+            },
+            "source_reported_digest": "0ba256be…bf99",
+            "state": "OWNER_REPORTED_INDEPENDENT_CONTRIBUTION; FROZEN_TREE_LOCATORS_ONLY",
+            "gates": [
+              "S1",
+              "S2"
+            ]
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1134,
+        "id": "GEN-ART-SOURCED-JUNCTION",
+        "old_text": "GEN-THM-SOURCED-JUNCTION THM | w=0, σ_f≠0, Δ₃>0: vacuum gluing fails (S_f=0 is impossible); since ΔM_f(0)=0 the two §6.8 branches coincide, K±=τI, and the constrained birth equation τd⊥+S_f=0 on |d⊥|²=Δ₃ has exactly the two antipodal solutions d⊥=∓√Δ₃ S_f/|S_f|, τ=±|S_f|/√Δ₃ (none at Δ₃=0); which is the physical birth needs the birth energy and its constrained second variation — OPEN (GCL-02); the foam branch is sourced birth | RET (GEN Appendix B, v2.9): \"has a valid minimizer\" | proof of the algebraic statement [indep-AC] gates S1–S2; original source GEN-ART-SOURCED-JUNCTION [custody-A] | export carries the same scope (GEN §7); OPEN M-foam downstream | @GEN§1,§6.9",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": null
+      },
+      "prior_candidates": [
+        [
+          1134,
+          "D4b.L2",
+          "EVIDENCE_ID_MENTION"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-WPHASE",
+      "home": 911,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "HISTORICAL",
+      "route": "HISTORICAL_ONLY",
+      "action": "ATTACH_EXACT_PROVENANCE_ONLY",
+      "scope": "- [RID: GEN-ART-WPHASE] :: historical free \\(F_W(\\eta_*)\\) target — **withdrawn as a live parametrization** for the certified \\(J_Q\\) birth. Current diagnostic uses \\(F_{\\rm face}\\) with GCL-01/GCL-06 scope; artifact history retained.",
+      "repair": "Add exact missing historical key as provenance-only nonuse pointer. Withdrawn free F_W(η*) parametrization and old unit-ratio physical reading cannot support live diagnostic; F_face and six-step return F_W distinct. Current WPHASE retains fixed-nonzero κ and conditional complete-child remainder, GCL-01/06; historical artifact identity not authenticated. No new active task or scientific certificate, no archive deletion.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-11",
+        "A-GEN-24",
+        "A-GEN-26"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1287,
+        "decl_text": "- [RID: GEN-ART-WPHASE] :: historical free \\(F_W(\\eta_*)\\) target — **withdrawn as a live parametrization** for the certified \\(J_Q\\) birth. Current diagnostic uses \\(F_{\\rm face}\\) with GCL-01/GCL-06 scope; artifact history retained.",
+        "statement_ranges": [
+          [
+            1287,
+            1287
+          ],
+          [
+            173,
+            207
+          ],
+          [
+            217,
+            217
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1287,
+              1287
+            ],
+            "text": "- [RID: GEN-ART-WPHASE] :: historical free \\(F_W(\\eta_*)\\) target — **withdrawn as a live parametrization** for the certified \\(J_Q\\) birth. Current diagnostic uses \\(F_{\\rm face}\\) with GCL-01/GCL-06 scope; artifact history retained."
+          },
+          {
+            "range": [
+              173,
+              207
+            ],
+            "text": "**OPEN 5/2B — Face W-phase / gap functional** [RID: GEN-OPEN-WPHASE]\n\nStatus: ACTIVE (algebraically corrected; interpretation/UV use remains OPEN) | v2.8.5 adopted\n\n`[ALG, exact]` **Unit quarter-turn identity.**\n\\[\n\\frac{W(J_Qs)}{W(s)}=i\\qquad(s\\ne0).\n\\]\nThis is an identity for the unit \\(J_Q\\) direction; it is **not** the physical child/parent amplitude ratio.\n\n`[ALG, exact]` **Leading physical child ratio.**\n\\[\nc_0^{[3]}=\\kappa Q_sJ_Qs_*,\n\\qquad\n\\frac{W(c_0^{[3]})}{W(s_*)}=i\\kappa Q_s.\n\\]\nBoth retained reference policies have \\(\\kappa<0\\), so the leading child/parent phase is \\(-\\pi/2\\). Define the face-phase diagnostic separately from the six-step return map:\n\\[\nF_{\\rm face}^{(0)}\n=-\\frac{\\pi}{2}+\\arg\\mu_6\n=-3.550230508687\\ldots\n\\equiv2.732954798492\\ldots\\pmod{2\\pi}.\n\\]\nThe leading phase is shared by policies with the same sign of \\(\\kappa\\); the magnitude \\(|\\kappa|Q_s\\) is policy-dependent.\n\n**Remainder-order guard (GCL-06).** If\n\\[\nc(s)=\\kappa Q_sJ_Qs+r(s),\\qquad r(s)=O(\\|s\\|^p),\\quad p>3,\n\\]\nthen on a continuous local phase branch the phase perturbation is bounded by\n\\[\n\\delta\\theta=O(\\|s\\|^{p-3})=O\\!\\left(Q_s^{(p-3)/2}\\right),\n\\]\nprovided the leading child is nonzero. Thus \\(p=5\\) permits \\(O(Q_s)\\), while a raw-residual quartic transmitted into the child (\\(p=4\\)) permits \\(O(Q_s^{1/2})\\). This is an upper-order bound, not a claim of nonzero phase motion. The physical residual/child functional remains OPEN.\n"
+          },
+          {
+            "range": [
+              217,
+              217
+            ],
+            "text": "The historical free \\(F_W(\\eta_*)\\) parametrization and old unit-ratio physical reading are retained only in version history/artifact provenance. Live text uses \\(F_{\\rm face}\\) for this diagnostic to avoid collision with the Dyadic/RECOG/RRF six-step return \\(F_W\\)."
+          }
+        ],
+        "original_custody": "HISTORICAL_OR_SCAFFOLD_PROVENANCE_ONLY",
+        "file_locators": [],
+        "prior_independent_support": []
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 911,
+        "id": "GEN-ART-WPHASE",
+        "old_text": "GEN-OPEN-WPHASE ALG | W(J_Qs)/W(s)=i (unit identity, not physical ratio); child W(c₀^[3])/W(s*)=iκQ_s; κ<0 (both policies) ⇒ leading child phase −π/2 (only unit direction has +π/2); F_face^(0)=−π/2+arg μ6; remainder guard c(s)=κQ_sJ_Qs+r, r=O(‖s‖^p), p>3 ⇒ δθ=O(Q_s^{(p−3)/2}) (p=5: O(Q_s); p=4: O(Q_s^{1/2})) | magnitude |κ|Q_s policy-dependent; physical residual OPEN (GCL-06, SG-12b) | ≡ TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN | @GEN§2",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": "Provenance/nonuse or OPEN scaffold reference only; not a new scientific node."
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "owner": "GEN",
+        "artifact_id": "GEN-ART-WPHASE",
+        "prior_source_line": 1287,
+        "prior_plan": "— | ADD historical provenance link to L911; old free parameter withdrawn",
+        "source_registration": [
+          {
+            "line": 1287,
+            "text": "- [RID: GEN-ART-WPHASE] :: historical free \\(F_W(\\eta_*)\\) target — **withdrawn as a live parametrization** for the certified \\(J_Q\\) birth. Current diagnostic uses \\(F_{\\rm face}\\) with GCL-01/GCL-06 scope; artifact history retained."
+          }
+        ],
+        "source_other_id_occurrences": [],
+        "source_printed_filenames": [],
+        "tree_locator_state": "NO_EXTRACTED_FILENAME",
+        "atlas_filename_mentions": [],
+        "proposed_atlas_loci": [
+          {
+            "line": 911,
+            "excerpt": "GEN-OPEN-WPHASE ALG | W(J_Qs)/W(s)=i (unit identity, not physical ratio); child W(c₀^[3])/W(s*)=iκQ_s; κ<0 (both policies) ⇒ leading child phase −π/2 (only unit direction has +π/2); F_face^(0)=−π/2+arg μ6; remainder guard c(s)=κQ_sJ_Qs+r, r=O(‖s‖^p), p>3 ⇒ δθ=O(Q_s^{(p−3)/2}) (p=5: O(Q_s); p=4: O(Q_s^{1/2})) | magnitude |κ|Q_s policy-dependent; physical residual OPEN (GCL-06, SG-12b) | ≡ TRIAD-ALG-T6M-REFERENCE-QUART"
+          }
+        ],
+        "evidence_route": "HISTORICAL_ONLY",
+        "scope_note": "Withdrawn live free F_W(eta*) parametrization; current F_face GCL01/06 and historical artifacts distinct.",
+        "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "GEN",
+      "id": "GEN-ART-REGGE-BRIDGE",
+      "home": 1204,
+      "layer": "D4b.L2",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "OPEN",
+      "route": "OPEN_SCAFFOLD",
+      "action": "ATTACH_EXACT_PROVENANCE_ONLY",
+      "scope": "- [RID: GEN-ART-REGGE-BRIDGE] :: minimal curvature cluster / RTG-to-Regge map scaffold :: `[OPEN]`",
+      "repair": "Add exact missing scaffold key at OPEN-REGGE L1204, not separate theorem/task. Minimal hinge-star closed fan, face-adapted gluing, nonzero deficit and explicit RTG edge-length dictionary remain OPEN. Metric signature/positive-definiteness, simplex and shared-length consistency, physical bridge separately required; preparatory work permitted before final coupling. No proof, source recovery or Programme P3 adoption; no artifact filename invented.",
+      "findings": [
+        "A-GEN-01",
+        "A-GEN-19",
+        "A-GEN-20",
+        "A-GEN-23",
+        "A-GEN-25"
+      ],
+      "evidence": "Frozen source/Atlas and earlier preparation/evidence locators inspected; no fresh execution, historical authentication, scientific review or proof.",
+      "evidence_binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+        "tag": "gen-v2.10",
+        "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+        "decl_line": 1288,
+        "decl_text": "- [RID: GEN-ART-REGGE-BRIDGE] :: minimal curvature cluster / RTG-to-Regge map scaffold :: `[OPEN]`",
+        "statement_ranges": [
+          [
+            1288,
+            1288
+          ],
+          [
+            523,
+            526
+          ],
+          [
+            1138,
+            1142
+          ],
+          [
+            559,
+            560
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              1288,
+              1288
+            ],
+            "text": "- [RID: GEN-ART-REGGE-BRIDGE] :: minimal curvature cluster / RTG-to-Regge map scaffold :: `[OPEN]`"
+          },
+          {
+            "range": [
+              523,
+              526
+            ],
+            "text": "**OPEN 0-Regge — Minimal curvature cluster** [RID: GEN-OPEN-REGGE]\n\nStatus: ACTIVE | **BLOCKS** OPEN 0  \nQuestion: Construct the minimal holonomy-consistent hinge-star cluster $\\mathcal{C}_{\\rm ref}$ with closed fan, face-adapted gluing, nonzero deficit angle, and explicit RTG-to-edge-length map."
+          },
+          {
+            "range": [
+              1138,
+              1142
+            ],
+            "text": "`[OPEN]` **Minimal curvature cluster.** Construct $\\mathcal{C}_{\\rm ref}$: closed fan around a hinge, face-adapted gluing, nonzero deficit angle, explicit RTG-to-edge-length map.\n\n`[OPEN]` **Emergent coupling.** After $\\mathcal{C}_{\\rm ref}$ and smooth metric branch: $\\kappa_{\\rm RTG} = \\mathcal{G}_e/J_e$.\n\n`[FAIL]` $\\kappa_{\\rm RTG}$ as a free parameter."
+          },
+          {
+            "range": [
+              559,
+              560
+            ],
+            "text": "**[SG-10]** $\\kappa_{\\rm RTG}$ cannot be defined before the smooth metric branch (OPEN M) and RTG-to-Regge map (OPEN 0-Regge) are established.  \nViolation: Asserting a value for $\\kappa_{\\rm RTG}$ before OPEN M and OPEN 0-Regge are closed."
+          }
+        ],
+        "original_custody": "HISTORICAL_OR_SCAFFOLD_PROVENANCE_ONLY",
+        "file_locators": [],
+        "prior_independent_support": []
+      },
+      "candidate_home": {
+        "layer": "D4b.L2",
+        "line": 1204,
+        "id": "GEN-ART-REGGE-BRIDGE",
+        "old_text": "GEN-OPEN-REGGE OPEN | minimal holonomy-consistent hinge-star cluster 𝒞_ref: closed fan, face-adapted gluing, nonzero deficit angle, explicit RTG→edge-length map; blocks OPEN 0 | >RTG-OPEN-REGGE-BRIDGE (P3, D1) | @GEN§6.11",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION",
+        "attachment_note": "Provenance/nonuse or OPEN scaffold reference only; not a new scientific node."
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "owner": "GEN",
+        "artifact_id": "GEN-ART-REGGE-BRIDGE",
+        "prior_source_line": 1288,
+        "prior_plan": "— | ADD artifact scaffold link to L1204; no metric/Regge proof",
+        "source_registration": [
+          {
+            "line": 1288,
+            "text": "- [RID: GEN-ART-REGGE-BRIDGE] :: minimal curvature cluster / RTG-to-Regge map scaffold :: `[OPEN]`"
+          }
+        ],
+        "source_other_id_occurrences": [],
+        "source_printed_filenames": [],
+        "tree_locator_state": "NO_EXTRACTED_FILENAME",
+        "atlas_filename_mentions": [],
+        "proposed_atlas_loci": [
+          {
+            "line": 1204,
+            "excerpt": "GEN-OPEN-REGGE OPEN | minimal holonomy-consistent hinge-star cluster 𝒞_ref: closed fan, face-adapted gluing, nonzero deficit angle, explicit RTG→edge-length map; blocks OPEN 0 | >RTG-OPEN-REGGE-BRIDGE (P3, D1) | @GEN§6.11"
+          }
+        ],
+        "evidence_route": "OPEN_SCAFFOLD",
+        "scope_note": "Curvature cluster/map scaffold OPEN, not metric/Regge theorem.",
+        "disposition": "EVIDENCE_OR_PROVENANCE_RECORD_NOT_NEW_SCIENTIFIC_NODE; PROPOSED_ONLY; G5_BINDING_AND_CUSTODY_REVIEW_OPEN"
+      },
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G5_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_GEN_ids": [],
+  "related_shared_operations": [
+    {
+      "line": 895,
+      "old_text": "*GEN:pure-chiral THM | ½(T(c)−T(−c))=Ac+O(c³): all quadratics cancel in pure chiral channel | ¬ full-triad cancellation (FAIL, SG-1: with s≠0 mixed quadratics survive) | art GEN-ART-PURE-CHIRAL | @GEN§6.3",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "reason": "Exact artifact key supports the named pure-chiral antisymmetric sector: ½(T(c)−T(−c))=Ac+O(c³); mixed longitudinal terms survive. Original proof custody-A, no authenticated original located here; printed argument is not recovered certificate. Retain owner grade and scoped failure of full-triad cancellation, conditional generator T; no new theorem or blanket extension."
+    },
+    {
+      "line": 905,
+      "old_text": "*GEN:birth-leading THM | c₀^[3]=κQ_sJ_Qs* | if child functional keeps cubic term ∧ inherits 5th-order remainder: c₀=c₀^[3]+O(|s*|⁵), Q_c=κ²Q_s³+O(Q_s⁴); raw quartic kept: O(|s*|⁴), O(Q_s^{7/2}) not excluded | ¬ physical residual/child functional selected | art GEN-ART-PHI-2TO3 | >TRIAD, RER, OPEN-M | @GEN§6.3",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "reason": "Leading cubic birth direction c₀^[3]=κQ_sJ_Qs* under the declared generator/representation. Fifth-order child remainder and Q_c correction O(Q_s⁴) require the complete child functional to preserve the cubic and inherit that remainder; raw residual has nonzero quartic and may yield O(Q_s^(7/2)) correction. Historical proof custody-A; no recovery, no physical κ/child/event selection or network bridge. L1535 diagnostic reference only."
+    },
+    {
+      "line": 1038,
+      "old_text": "*GEN:chrono-protection THM | L=diag(A,A,A): G₂(Z)=Σ_{j=0}^5L^{5−j}F₂(L^jZ)=0; ΔQ_u=O(‖Z‖⁴), u∈{s,c,d}; G₃ survives parity filter (ALG; magnitude needs hexagonal-orbit evaluation) | art GEN-ART-G2-CHRONO [custody-A] | independent route (GEN v2.10 §6.4, ALG): application of NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE — first nonlinear degree quadratic, degree-2 vector charges a−b−1∈{1,−1,−3}≢0 mod 6 ⇒ resonant projection of F₂ vanishes ⇒ G₂=0, for every quadratic F₂:ℝ⁶→ℝ⁶, cross-component terms included; exact check [indep-INB] gate G1; a new proof, not a recovery of the original source; RECOG-ALG-LEADING-RETURN-EQUIVARIANCE a second route, noted only (RECOG.R-L2) | >TRIAD (T-6u premise G₂=0), GEN-ALG-P4-DRIFT-IDENTITY | @§6.4",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "reason": "Original G2-CHRONO proof remains custody-A/EV-NOT-RERUN. Retain the adopted independent NUMGEN v1.21 cyclic-average application at L=diag(A,A,A): degree-2 charges 1,−1,−3 nonzero mod 6, all quadratic F₂ on R⁶ including cross terms; owner cites indep-INB G1. This is a new proof of stated cancellation, not recovery. RECOG leading-return route noted only; no automatic use edge or ownership transfer. Prior SESSION E,T reconstruction also separate; no new execution."
+    },
+    {
+      "line": 1039,
+      "old_text": "*GEN:P4 THM | ΔQ_d^(4)=−Q_d²−⅛Q_sI_ds−3/32Q_sω_ds−1/27Q_cI_dc+7/108Q_cω_dc−5/12ω_dsI_ds−⅛ω_ds²−5/9ω_dcI_dc−⅙ω_dc²+1/36Q_sI_dc−7/48Q_sω_dc+1/18I_dsI_sc+7/72I_dsω_sc+⅙Q_cI_ds+⅜Q_cω_ds+⅓I_dcI_sc+¼I_dcω_sc; vanishing channels d²s, d²c, scd; torque ratios (5/12)/(1/8)=(5/9)/(1/6)=10/3; incidence (1/6)/(1/8)=4/3; RES chiral-torque engine, not scalar-capacity engine | art GEN-ART-P4-PRIMITIVE | SG-2: pure-d six-step coefficient −Q_d² (THM checksum); −½Q_d² one-step artifact FAIL; old scalar quartic law FAIL | >TRIAD T-6u, OPEN-M | @§6.5",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "reason": "Original P4/census proof identity UNVERIFIED. Name-only census candidate frozen locator and prior audit §7.3 actual candidate hash/read do not authenticate historical executed original. Prior SESSION §7.2A exact degree-separated six-composition reconstruction reproduces full P4 and shadow/standalone quartic coefficients on named incidence E,T; independent from owner indep-INB G7a/G7b consistency using printed P4. Preserve scope of each; neither replaces custody or adopts a physical generator. Pure-d −Q_d², not −½Q_d²; radial zero not vector equilibrium (A-GEN-04). TRIAD historical pin retained, no fresh replay or new acceptance."
+    },
+    {
+      "line": 1048,
+      "old_text": "*GEN:uniform-phase-sink ALG | ⟨𝒫₄⟩_ind.phase=−Q_d²−1/12Q_dQ_s−1/9Q_dQ_c≤0; cascade needs nonuniform/birth-correlated/plateau/network moments (SG-3) | @GEN§6.6",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "reason": "Add exact missing artifact key to uniform independent phase average context L1048; original custody-A, no named original inferred. Retain sink −Q_d²−Q_dQ_s/12−Q_dQ_c/9 ≤0 at fixed/conditioned amplitudes and declared uniform independent absolute phases or independent compatible relative torus coordinates. Prior A-GEN-06 check distinct from original proof. Three pair phases are constrained, not mutually independent physical variables; no claim over arbitrary correlated distributions, no dynamic phase selection."
+    },
+    {
+      "line": 1049,
+      "old_text": "*GEN:moment-closure ALG·s | scalar closure needs ℳ_phase={m^C,m^S,m^CS,m^S2,m^CC_transfer,m^CS_transfer}; cascade ⇔ ⟨𝒫₄⟩>0 | GEN v2.10 §6.6: coarse closure ansatz, not a basis of the 13-moment space (no map asserted) | @§6.6",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "reason": "Add exact missing artifact key at L1049; L1050/L1051 distinct contexts. Six-member coarse closure ansatz is not a basis of 13-moment functions, no rank/map claimed between the two; prior A-GEN-06 rank-13 check concerns only named compatible-torus functions at fixed amplitudes. Preserve weighted joint moments for correlated amplitudes, leading plateau shear bridge as reduced interpolation, physical phase distribution and full-map/observable retest OPEN. Original custody-A, no recovered certificate or general closure."
+    },
+    {
+      "line": 1129,
+      "old_text": "GEN-THM-QH-NOGO THM | T_ℍ=T⊕T ⇒ w=0: a block-diagonal quaternionic extension gives no smooth 3D metric branch | RID assigned v2.9 (statement unchanged); art GEN-ART-QH-NOGO [custody-A] | ≡ UVM-BLOCK-DIAG (imported at \"RID unavailable\"; OPEN M has not repinned to the RID, OPENM.U3) | >SG-7 | @GEN§6.7",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "reason": "Retain source proof custody-A under exact GEN-THM-QH-NOGO, block-diagonal lift T_H=T⊕T gives w=0 only in stated model. No original proof identity authenticated, no exclusion of generic UV lift or selected metric. Prior B9.9b verified UVM v0.7.2 L64/L358 import of GEN v2.10 at exact RID; remove only stale no-repin clause in later anchored operation, not a proof recovery or graph acceptance. Keep owner grade and current source scope."
+    },
+    {
+      "line": 1117,
+      "old_text": "FACE-LIFT GEN-ART-FACE-LIFT ALG | ΔM_f(w)=m N(w), N(w)=[[Im w,−Re w],[−Re w,−Im w]], m=2Q_sB_*, (ΔM_f)²=κ_f²I, κ_f:=|m||w|≥0 (GEN v2.10 §6.8 DEF: face-lift magnitude, distinct from the birth κ of §6.1, κ_phys, κ_RTG and the γ of §6.3b–c); for w≠0 N̂=N/|w|, ΔM_f=sgn(m)κ_f N̂; a(φ)=r_φᵀΔM_f r_φ=m(Im w cos2φ−Re w sin2φ), |a|≤κ_f | proof source [custody-A] (GEN.D3); algebra re-derived independently [indep-AC] gates K1, S3 | B_* undefined and its sign unknown — owner declaration (GEN.D6) | ≡ UVM-R2 2θ law | @GEN§6.8",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "reason": "Original face-lift UV derivation custody-A. Owner cites indep-AC K1/S3 only for matrix and secular algebra under declared canonical Euclidean face gauge. Preserve m=2Q_sB_*, B_* undefined/sign unknown, κ_f=|m||w| and sign(m); distinct local τ_L and K_− vs K_+, numerator cross-term sign, inverse away from poles and compatibility plus norm at singularity. Independent algebra does not establish physical lowering, source/energy sign or UV derivation. No source repin or original recovery."
+    },
+    {
+      "line": 1134,
+      "old_text": "GEN-THM-SOURCED-JUNCTION THM | w=0, σ_f≠0, Δ₃>0: vacuum gluing fails (S_f=0 is impossible); since ΔM_f(0)=0 the two §6.8 branches coincide, K±=τI, and the constrained birth equation τd⊥+S_f=0 on |d⊥|²=Δ₃ has exactly the two antipodal solutions d⊥=∓√Δ₃ S_f/|S_f|, τ=±|S_f|/√Δ₃ (none at Δ₃=0); which is the physical birth needs the birth energy and its constrained second variation — OPEN (GCL-02); the foam branch is sourced birth | RET (GEN Appendix B, v2.9): \"has a valid minimizer\" | proof of the algebraic statement [indep-AC] gates S1–S2; original source GEN-ART-SOURCED-JUNCTION [custody-A] | export carries the same scope (GEN §7); OPEN M-foam downstream | @GEN§1,§6.9",
+      "action": "ATTACH_EXACT_CUSTODY_LIMITED_EVIDENCE_KEY",
+      "reason": "Original sourced-junction proof custody-A. Owner cites indep-AC S1/S2 for corrected algebraic assertion at w=0, nonzero source and Δ3>0: exactly two antipodal stationary solutions with unknown local τ_L, none at Δ3=0. Distinguish original proof, scoped independent algebra and withdrawn physical minimizer clause; physical birth energy/second variation, metric and network gluing remain OPEN. No physical minimum or UV bridge established, no proof substitution."
+    },
+    {
+      "line": 911,
+      "old_text": "GEN-OPEN-WPHASE ALG | W(J_Qs)/W(s)=i (unit identity, not physical ratio); child W(c₀^[3])/W(s*)=iκQ_s; κ<0 (both policies) ⇒ leading child phase −π/2 (only unit direction has +π/2); F_face^(0)=−π/2+arg μ6; remainder guard c(s)=κQ_sJ_Qs+r, r=O(‖s‖^p), p>3 ⇒ δθ=O(Q_s^{(p−3)/2}) (p=5: O(Q_s); p=4: O(Q_s^{1/2})) | magnitude |κ|Q_s policy-dependent; physical residual OPEN (GCL-06, SG-12b) | ≡ TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN | @GEN§2",
+      "action": "ATTACH_EXACT_PROVENANCE_ONLY",
+      "reason": "Add exact missing historical key as provenance-only nonuse pointer. Withdrawn free F_W(η*) parametrization and old unit-ratio physical reading cannot support live diagnostic; F_face and six-step return F_W distinct. Current WPHASE retains fixed-nonzero κ and conditional complete-child remainder, GCL-01/06; historical artifact identity not authenticated. No new active task or scientific certificate, no archive deletion."
+    },
+    {
+      "line": 1204,
+      "old_text": "GEN-OPEN-REGGE OPEN | minimal holonomy-consistent hinge-star cluster 𝒞_ref: closed fan, face-adapted gluing, nonzero deficit angle, explicit RTG→edge-length map; blocks OPEN 0 | >RTG-OPEN-REGGE-BRIDGE (P3, D1) | @GEN§6.11",
+      "action": "ATTACH_EXACT_PROVENANCE_ONLY",
+      "reason": "Add exact missing scaffold key at OPEN-REGGE L1204, not separate theorem/task. Minimal hinge-star closed fan, face-adapted gluing, nonzero deficit and explicit RTG edge-length dictionary remain OPEN. Metric signature/positive-definiteness, simplex and shared-length consistency, physical bridge separately required; preparatory work permitted before final coupling. No proof, source recovery or Programme P3 adoption; no artifact filename invented."
+    }
+  ],
+  "assertions": [
+    "Eight exact pinned input blobs",
+    "Eleven exact artifact declarations in inventory order",
+    "Complete GEN inventory remainder; no duplicate identity",
+    "Nine custody-A rows and two distinct historical/scaffold rows",
+    "Seven exact Atlas literal routes and four B7b missing-literal routes",
+    "Four exact prior B7b source/anchor records",
+    "Global previous counts and nonapplication",
+    "Distinct G2 independent proof and P4 name-only candidate",
+    "Exact scoped independent AC and physical-open guards",
+    "Phase closure, history and scaffold scope",
+    "Prior REDERIV discrepancy retained unchanged",
+    "All cited D4A finding keys present",
+    "Nine qualified evidence references and two provenance references"
+  ],
+  "limitations": [
+    "All custody-A source claims retained with exact historical provenance; original identity remains unverified. Source-located census candidate and prior independent work are distinct; no fresh hash, proof or replay.",
+    "No new scientific node, grade, owner action, source repin, G4 edge acceptance, applied coverage or independent review. Historical/scaffold references do not close physics.",
+    "GEN66/66 documented row dispositions, not semantic coverage; prior REDERIV and UVM count/statement gaps remain. Original 354 findings and 725 identities unchanged. G3-B OPEN_PARTIAL, G8 NOT READY."
+  ]
+}

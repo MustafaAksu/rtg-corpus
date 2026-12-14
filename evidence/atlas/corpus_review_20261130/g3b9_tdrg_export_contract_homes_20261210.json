@@ -1,0 +1,532 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.10e",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN06",
+  "claim": "00183",
+  "parent": "8c5526ef7669a97fa99444ece2f7ad639e0aeb8b",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "TDRG": {
+      "tag": "tdrg-v2.13",
+      "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+      "commit": "4e6bac05c2559716af8dde8d6cefafb6447447dd",
+      "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+      "bytes": 157863,
+      "lines_LF": 1199,
+      "manifest_sha256": "98b4cba5ecb30f23f9dd97be27a7896191aa514ddefc402fd129ea673f0357f6",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "receiver_readback": {
+    "programme_frozen": {
+      "path": "dsn/RTG_PROGRAMME_OVERVIEW.md",
+      "tag": "programme-v1.5",
+      "git_blob": "08bf37c38ef162f4e5b57d2654bf6b47d11d61ec",
+      "passages": [
+        {
+          "range": [
+            178,
+            191
+          ],
+          "text": "### OPEN-P1 — Discrete–continuous bridge\n\n**RID:** `RTG-OPEN-DISCRETE-BRIDGE`  \n**Status:** ACTIVE  \n**Owner study:** Programme Overview for coordination; a dedicated physical bridge study has not been opened (§6.6).  \n**Question:** Does a specified discrete family admit a controlled continuous description, and what relation does that description have to the selected continuous programme?\n\n`[HYP]` A limit or effective description of suitably scaled TDR-G dynamics may be related to a continuous RTG model. The limit and effective-description readings can overlap; they are not assumed mutually exclusive. Successful representation alone would not decide ontological primacy.\n\n**Closure criterion:** specify the discrete policy and state/gauge data, limiting parameters, any simultaneous time/node-count scaling, source/target observables, maps between them, convergence notion and error/domain control. Prove the resulting relation at the claimed scope and register its permitted physical uses. Numerical agreement is evidence for the candidate, not the completed bridge theorem.\n\n**Dependencies:** branch-local owner definitions and results required by the selected limit. TDR-G TDR-22/TDR-24 and Dyadic transport/backbone results are relevant possible inputs, not universal prerequisites of every conceivable bridge route.\n\n**Negative outcome:** a failed specified scaling/policy/observable comparison rejects or constrains that regime; it does not automatically reject every bridge hypothesis.  "
+        },
+        {
+          "range": [
+            318,
+            320
+          ],
+          "text": "TDR-24A -> TDR-24B -> TDR-24C -> TDR-T: pending launch chain\n```\nTDR-G's §7 export `TDRG-EXPORT-DISCRETE-TRIAD` now names TDR-24A → TDR-24B → TDR-24C and TDR-T0, consistent with the owner gate; R3–R10 remain reserved in Appendix C for post-launch work. TDR-24D/F are mechanism-level closures with analytic constants open. This overview does not authorize a launch. `TDRG-EXPORT-POLICY-PHASE` remains separately blocked by TDR-19 and a named bridge (IF25). BIND3 and already-scoped three-node/no-birth diagnostics are not equated with launch of the full birth programme."
+        },
+        {
+          "range": [
+            420,
+            420
+          ],
+          "text": "Each row names the consumer section that declares the interface and the consumer's own pin where it is not the source's governing edition. A pin older than the governing edition is the consumer's declared state, not a defect; repinning is the consumer's decision. Rows IF01–IF25 keep their v1.2 identifiers; IF26–IF36 are new in v1.3; IF37–IF38 are new in v1.4 (IF37 records an import that predates v1.3 and was not listed there); a retired row says so."
+        },
+        {
+          "range": [
+            448,
+            448
+          ],
+          "text": "| IF25 | TDRG → GEN | blocked-cross-branch | possible native phase moments or selector evidence | GEN §2 OPEN 1, §7 | v2.12.14; blocked pending a named P1 bridge |"
+        },
+        {
+          "range": [
+            476,
+            477
+          ],
+          "text": "**[SG-PROG-1] — Cross-branch physical use.** No physical dynamical law, coefficient, observable identification or evidential strengthening may pass between discrete and continuous branches without a named bridge proved at the required `[ALG]` or `[THM]` scope, including a suitable rigorous-IA form where applicable. The importing owner must state the bridge's source/target objects, assumptions, permitted use and exact version/RID in its Import Ledger. Reference-only discussion and standard-mathematics reuse do not discharge this requirement.  \nViolation: the cross-branch physical inference is unsupported; the guard alone does not prove its conclusion false or authorize an automatic `[FAIL]` verdict."
+        },
+        {
+          "range": [
+            485,
+            485
+          ],
+          "text": "**[SG-PROG-4] — Document location does not create transfer authority.** A tier label, shared infrastructure home, representation theorem or legacy provenance link may not be used to bypass the branch/layer restrictions of SG-PROG-1–3 or an owner's scope guards. Physical promotion requires the actual proved object-level identification, wherever the documents are filed.  "
+        }
+      ]
+    },
+    "programme_historical": {
+      "tag": "programme-v1.4",
+      "git_blob": "2e78ea684d3a2ff9934f02e55d32d556db022ed5",
+      "path": "dsn/RTG_PROGRAMME_OVERVIEW.md",
+      "locators": [
+        320,
+        445,
+        473
+      ],
+      "role": "Historical account of earlier owner export, IF25 pin and bridge guard; do not overwrite history."
+    },
+    "tdrg_historical": {
+      "tag": "tdrg-v2.12.14",
+      "git_blob": "efd9461334e6781a4a86f90a985da67d4427cacf",
+      "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+      "locators": [
+        927,
+        928,
+        1347
+      ],
+      "role": "Historical export D/A/B + T0 differs from its A→B→C Appendix C gate; current export corrected."
+    },
+    "gen_frozen": {
+      "tag": "gen-v2.10",
+      "git_blob": "400a7f27af3bc2822e8532ba98e69d662f3a6be2",
+      "path": "dsn/RTG_GENESIS_GEOMETRY_DSN.md",
+      "locators": [
+        116,
+        120,
+        122,
+        129,
+        167,
+        1199,
+        1201,
+        1221,
+        1244
+      ],
+      "declared_tdrg_pin": "tdrg-v2.12.14",
+      "status": "BLOCKED_NO_IMPORT",
+      "scope": "OPEN1 native TDR-T input, TDR19 and named bridge; §2 retains earlier D/A/B wording. Do not silently repin or alter prerequisites."
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_discrete_historical.json",
+    "git_blob": "1562d515132d5d99a7d9a307f79dd338ed84bb86"
+  },
+  "D5": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D5_20261203.md",
+    "git_blob": "37eae49a33bd744ff5bf4fb58428d83da72eccec"
+  },
+  "B8b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_tdrg_local_routing_20261207.json",
+    "git_blob": "60173942dcbd3017240f15d98f4e54adbbddb83c"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_tdrg_bind3_spectrum_lifecycle_homes_20261210.json",
+    "git_blob": "66f3d81fa2d1598264173d302d19a24b34dbcddd"
+  },
+  "scope": {
+    "selected_prior_identities": 2,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 389,
+    "cumulative_B9_dispositions": 391,
+    "remaining_prior_identity_rows": 334,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 0,
+    "proposed_shared_subrecords": 2,
+    "proposed_exclusions": 0,
+    "selected_BLOCKED": 2,
+    "TDRG_prior_rows_with_B9_dispositions": 67,
+    "TDRG_remaining_definition_rows": 0,
+    "TDRG_remaining_claim_rows": 0,
+    "TDRG_remaining_lifecycle_rows": 0,
+    "TDRG_remaining_export_rows": 0,
+    "TDRG_remaining_artifact_rows": 14
+  },
+  "records": [
+    {
+      "owner": "TDRG",
+      "id": "TDRG-EXPORT-POLICY-PHASE",
+      "home": 1376,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "contract_status": "BLOCKED",
+      "contract_subtype": "CROSS_BRANCH_BLOCKED",
+      "action": "RETAIN_BLOCKED_GEN_CONSUMER_CONTRACT",
+      "scope": "- [RID: TDRG-EXPORT-POLICY-PHASE] :: TDR-G policy-induced phase/orientation statistics for Genesis phase-moment distribution $\\mathcal{M}_{\\rm phase}$ :: blocked by OPEN TDR-19 and an explicit discrete-continuous bridge theorem.",
+      "repair": "Retain TDR-G policy-induced phase/orientation statistics as a prospective input to GEN physical phase-moment distribution, not an available observable, coefficient, selector or scientific import. Producer requires TDR-19 and explicit discrete–continuous bridge. GEN v2.10 §2 L116/129 additionally names TDR-24D/A/B and native TDR-T phase/orientation statistics; §7 L1199–1201 requires native input and named bridge, L1244 declares tdrg-v2.12.14 blocked/no import. Preserve this actual historical consumer pin, do not silently repin or rewrite its prerequisite list. Current producer v2.13 A→B→C launch gate and TDR-T0 are relevant to the native input it would need; a receiver alignment question, not a new unconditional OPEN-P1 dependency. Programme v1.5 IF25 L448 still records v2.12.14 and blocked pending named P1 bridge; IF25 is an interface row referring to the contract, not identity of owner RIDs or an accepted use edge. OPEN-P1/RTG-OPEN-DISCRETE-BRIDGE ACTIVE; source/target objects, policy/state/gauge, limiting parameters and time/node-count scaling, observable maps, convergence/error/domain and permitted uses require a proved bridge and receiver Import Ledger. No replacement by abstract isomorphism, NUM agreement, historical T-6m quarter-turn or withdrawn Triadic wedge/phase chain. Model convention and finite policy statistics do not select a physical policy. Preserve SG-PROG-1/4, SG-10, blocked status, no launch or import authorization.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-02",
+        "A-TDRG-05",
+        "A-TDRG-18",
+        "A-TDRG-22",
+        "A-TDRG-23"
+      ],
+      "evidence": "EV-SRC-READ for exact frozen owner/receiver statements and dated historical references; no proof, import, bridge, campaign or use-edge acceptance in this package.",
+      "kind": "EXPORT_CONTRACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 937,
+        "decl_text": "- [RID: TDRG-EXPORT-POLICY-PHASE] :: TDR-G policy-induced phase/orientation statistics for Genesis phase-moment distribution $\\mathcal{M}_{\\rm phase}$ :: blocked by OPEN TDR-19 and an explicit discrete-continuous bridge theorem.",
+        "statement_ranges": [
+          [
+            931,
+            938
+          ],
+          [
+            104,
+            114
+          ],
+          [
+            449,
+            449
+          ],
+          [
+            879,
+            889
+          ],
+          [
+            931,
+            938
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              931,
+              938
+            ],
+            "text": "**Exports.**\n\n### Bridge-required export candidates\n\nThese are not active exports. All are blocked until a named bridge theorem exists.\n\n- [RID: TDRG-EXPORT-POLICY-PHASE] :: TDR-G policy-induced phase/orientation statistics for Genesis phase-moment distribution $\\mathcal{M}_{\\rm phase}$ :: blocked by OPEN TDR-19 and an explicit discrete-continuous bridge theorem.\n- [RID: TDRG-EXPORT-DISCRETE-TRIAD] :: Native discrete triad orientation / survival statistics for TDR-T :: blocked by TDR-24A → TDR-24B → TDR-24C and TDR-T0 (TDR-24D and TDR-24F are closed at the mechanism level, §1)."
+          },
+          {
+            "range": [
+              104,
+              114
+            ],
+            "text": "**OPEN TDR-19 — Multistar axiom derivation** [RID: TDRG-OPEN-MULTISTAR-AXIOM]\n\nStatus: ACTIVE  \nQuestion: What principle selects the canonical multistar resolution policy?\n\nActive sub-items:\n- Physical selection principle (minimal information / closure preservation / relational extremum): `[OPEN]`\n- Derivation of `bound_symmetric` as canonical: `[OPEN]`\n\nCurrent state: Three policies are characterized and physically distinct (`[NUM]`). No first-principles derivation selects among them. See §6.3.  \nConnection: OPEN-OFN-2 (RTG-OFN-OPEN-DISC-INTERACTION) in `RTG_ONTOLOGICAL_FOUNDATIONS` v0.12 (`ofn-v0.12`)."
+          },
+          {
+            "range": [
+              449,
+              449
+            ],
+            "text": "**[SG-10]** Cross-branch firewall (Programme-level SG-PROG-1 applies). No result from the continuous RTG programme (dyadic, triadic, Genesis) may be imported into TDR-G without a named bridge theorem tagged `[ALG]` or stronger. Sine coupling, continuous coordinates, $P_{\\rm floor}$, and fixed-motif $K_3/K_4$ structures are `[FAIL]` as TDR-G primitives. Conversely, TDR-G coefficients must not flow to the continuous $\\Phi_{2\\to3}$ bridge without an explicit asymptotic limit derivation.  "
+          },
+          {
+            "range": [
+              879,
+              889
+            ],
+            "text": "**Consumers** (from the consumers' own records; adopted use is read only from a consumer's Import Ledger or release record):\n\n| Consumer (edition) | What it uses | Current use |\n|---|---|---|\n| NUMGEN v1.21 (`numgen-v1.21`) | state, recurrence and event conventions for DISC-1/DISC-2; TDRG-DEF-ORIENT | its orientation request is answered by TDRG-DEF-ORIENT; its panels ran on the event domain TDRG-DEF-STAR states |\n| OFN v0.12 (`ofn-v0.12`) | IMP-O08-02 to IMP-O08-16 (owner RIDs), among them TDRG-ALG-LEM-NOANNIHIL (IMP-O08-06) and TDRG-DEF-CONV-TICK (IMP-O08-14); Finding A (above) | Finding A statement accepted and imported above; custody transfer XFER-O08-01 open |\n| AZ v0.10 (`az-v0.10`) | its §8 (IMP-B) cites the TDR-G state, LEM-REACH, LEM-RETRIG, LEM-SPECCONS, the BIND3 items, the N-scaling, TDR-26 and TDR-24 at TDR-G v2.12.15; it follows the LEM-SPECCONS generalization and adds the TDRG-ALG-EVENT-INVENTORY / TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE rows, with their owner scopes | the token laws of §6.13 are TDR-G results credited to AZ. AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 remain AZ-owned numerical diagnostics (AZ's grades) computed on the pinned TDR-G engine, not TDR-G results or a demonstrated growth mechanism; no TDR-G adoption of their numerical conclusions is made here. The two AZ identifiers that carry a `TDRG-` prefix are AZ's (AZ owner map), not TDR-G RIDs |\n| Programme v1.4 (`programme-v1.4`) | §6.4 TDRG entry and launch gate; IF03, IF13, IF25 | `TDRG-EXPORT-DISCRETE-TRIAD` names the A → B → C gate |\n| Genesis (Programme IF25) | `TDRG-EXPORT-POLICY-PHASE` | blocked (below) |\n\n**Pins.** Verified source editions used by this release: Programme Overview v1.4, OFN v0.12, AZ v0.10, DSN Methodology v1.4 (declared). Each claim-level citation above carries the edition it uses; no claim-specific historical pin remains in the live sections."
+          },
+          {
+            "range": [
+              931,
+              938
+            ],
+            "text": "**Exports.**\n\n### Bridge-required export candidates\n\nThese are not active exports. All are blocked until a named bridge theorem exists.\n\n- [RID: TDRG-EXPORT-POLICY-PHASE] :: TDR-G policy-induced phase/orientation statistics for Genesis phase-moment distribution $\\mathcal{M}_{\\rm phase}$ :: blocked by OPEN TDR-19 and an explicit discrete-continuous bridge theorem.\n- [RID: TDRG-EXPORT-DISCRETE-TRIAD] :: Native discrete triad orientation / survival statistics for TDR-T :: blocked by TDR-24A → TDR-24B → TDR-24C and TDR-T0 (TDR-24D and TDR-24F are closed at the mechanism level, §1)."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1376,
+        "id": "TDRG-EXPORT-POLICY-PHASE",
+        "old_text": "exports BLOCKED (SG-PROG-1): TDRG-EXPORT-POLICY-PHASE (policy phase statistics → GEN ℳ_phase; needs TDR-19 + P1 bridge; = PROG IF25) · TDRG-EXPORT-DISCRETE-TRIAD (native discrete triad orientation / survival statistics for TDR-T; blocked by 24A → 24B → 24C and TDR-T0)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Separate blocked RID-keyed export contract, not a live import or claim result."
+      },
+      "prior_candidates": [
+        [
+          1376,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [],
+      "coverage_state": "PENDING_G4_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TDRG",
+      "id": "TDRG-EXPORT-DISCRETE-TRIAD",
+      "home": 1376,
+      "layer": "D5.L3",
+      "type": "PROPOSED_SHARED_SUBRECORD",
+      "contract_status": "BLOCKED",
+      "contract_subtype": "NATIVE_BLOCKED",
+      "action": "RETAIN_NATIVE_LAUNCH_AND_EXPORT_GATE",
+      "scope": "- [RID: TDRG-EXPORT-DISCRETE-TRIAD] :: Native discrete triad orientation / survival statistics for TDR-T :: blocked by TDR-24A → TDR-24B → TDR-24C and TDR-T0 (TDR-24D and TDR-24F are closed at the mechanism level, §1).",
+      "repair": "Retain native TDR-T orientation/survival-statistics candidate blocked by TDR-24A→B→C and TDR-T0. D/F resolved at mechanism level, analytic constants OPEN; no new unconditional prerequisite or scientific closure. Distinguish launch of full discrete triadic dynamics from export/readiness (T0 definition), and from already scoped three-node birth-free BIND3 diagnostics. R3–R10 reserved, not active registry entries. Prior Programme v1.4 L320 accurately describes tdrg-v2.12.14 export L928 D/A/B + T0 while that edition's Appendix C L1347 already states A→B→C; frozen tdrg-v2.13 L938 corrects export to A→B→C + T0. Programme v1.5 L320 explicitly aligns the current owner gate, D/F mechanism-only, no launch. Propose update of D1.L2 L187 dated navigation to record both historical and frozen accounts; no producer or consumer repin. TDR-G §7 umbrella L933–935 says all exports blocked until named bridge; specific native L938 and Programme v1.5 distinguish a branch-local launch contract from IF25 cross-branch use. Preserve both exact statements, refer clarification of generic umbrella to owner: do not infer a new discrete–continuous bridge prerequisite for native TDR-T, and do not infer any bridge exemption for later physical cross-branch use. R0 coefficients require native derivation; historical continuous wedge/CN-05 reference not permission, and P3 subgraph not necessarily full active classified component. No launch, export, adopted use edge, or additional closure.",
+      "findings": [
+        "A-TDRG-01",
+        "A-TDRG-05",
+        "A-TDRG-22",
+        "A-TDRG-23"
+      ],
+      "evidence": "EV-SRC-READ for exact frozen owner/receiver statements and dated historical references; no proof, import, bridge, campaign or use-edge acceptance in this package.",
+      "kind": "EXPORT_CONTRACT_ID",
+      "source": {
+        "path": "dsn/RTG_DISCRETE_GENESIS_DSN.md",
+        "tag": "tdrg-v2.13",
+        "git_blob": "77b11fdb6f88ad2609968f658e89e231a43bb689",
+        "decl_line": 938,
+        "decl_text": "- [RID: TDRG-EXPORT-DISCRETE-TRIAD] :: Native discrete triad orientation / survival statistics for TDR-T :: blocked by TDR-24A → TDR-24B → TDR-24C and TDR-T0 (TDR-24D and TDR-24F are closed at the mechanism level, §1).",
+        "statement_ranges": [
+          [
+            931,
+            938
+          ],
+          [
+            48,
+            48
+          ],
+          [
+            165,
+            176
+          ],
+          [
+            449,
+            449
+          ],
+          [
+            879,
+            889
+          ],
+          [
+            931,
+            938
+          ],
+          [
+            1160,
+            1183
+          ]
+        ],
+        "exact_scope_text": [
+          {
+            "range": [
+              931,
+              938
+            ],
+            "text": "**Exports.**\n\n### Bridge-required export candidates\n\nThese are not active exports. All are blocked until a named bridge theorem exists.\n\n- [RID: TDRG-EXPORT-POLICY-PHASE] :: TDR-G policy-induced phase/orientation statistics for Genesis phase-moment distribution $\\mathcal{M}_{\\rm phase}$ :: blocked by OPEN TDR-19 and an explicit discrete-continuous bridge theorem.\n- [RID: TDRG-EXPORT-DISCRETE-TRIAD] :: Native discrete triad orientation / survival statistics for TDR-T :: blocked by TDR-24A → TDR-24B → TDR-24C and TDR-T0 (TDR-24D and TDR-24F are closed at the mechanism level, §1)."
+          },
+          {
+            "range": [
+              48,
+              48
+            ],
+            "text": "`[DEF]` **Frontier gate:** before discrete triadic dynamics (TDR-T), TDR-24A → TDR-24B → TDR-24C (§2)."
+          },
+          {
+            "range": [
+              165,
+              176
+            ],
+            "text": "### TDR-24 Dependency Chain\n\n$$\\boxed{\\text{TDR-24D (closed)} \\;\\to\\; \\text{TDR-24F (closed)} \\;\\to\\; \\text{TDR-24A} \\;\\to\\; \\text{TDR-24B} \\;\\to\\; \\text{TDR-24C} \\;\\to\\; \\text{TDR-T}}$$\n\nTDR-24D and TDR-24F are closed at the mechanism level. TDR-24A current residual: the clean-star supply cap has been decomposed into an N-independent shedding-burst hazard and an N-dependent clean-exposure conditional. The remaining analytic target is to derive $P(\\text{clean exposure}\\,|\\,\\text{other-channel burst})\\sim N^{-0.6}$ from debris-recapture competition against the multistar absorption zone in the stationary locked measure.\n\n| OPEN | Closure criterion |\n|---|---|\n| TDR-24D | $\\epsilon_{\\rm slot}$ machine-small and $\\psi_{\\rm slot}^{\\rm bulk}$ approximately N-independent across the N-scan |\n| TDR-24A | Derived or certified scaling law for $C_{\\rm component}^{\\rm bulk}$ from multistar embedding statistics |\n| TDR-24B | Derived or certified scaling law for the clean-star-count collapse $\\texttt{clean\\_star\\_components}/\\text{row}\\sim N^{-0.73}$ (the $\\chi$ denominator; the composite $\\chi$ exponent is not a power law — v2.12.1) |\n| TDR-24C | Combine A/B/D to show $C_{\\rm birth}(N)\\to0$ or identify the obstruction |"
+          },
+          {
+            "range": [
+              449,
+              449
+            ],
+            "text": "**[SG-10]** Cross-branch firewall (Programme-level SG-PROG-1 applies). No result from the continuous RTG programme (dyadic, triadic, Genesis) may be imported into TDR-G without a named bridge theorem tagged `[ALG]` or stronger. Sine coupling, continuous coordinates, $P_{\\rm floor}$, and fixed-motif $K_3/K_4$ structures are `[FAIL]` as TDR-G primitives. Conversely, TDR-G coefficients must not flow to the continuous $\\Phi_{2\\to3}$ bridge without an explicit asymptotic limit derivation.  "
+          },
+          {
+            "range": [
+              879,
+              889
+            ],
+            "text": "**Consumers** (from the consumers' own records; adopted use is read only from a consumer's Import Ledger or release record):\n\n| Consumer (edition) | What it uses | Current use |\n|---|---|---|\n| NUMGEN v1.21 (`numgen-v1.21`) | state, recurrence and event conventions for DISC-1/DISC-2; TDRG-DEF-ORIENT | its orientation request is answered by TDRG-DEF-ORIENT; its panels ran on the event domain TDRG-DEF-STAR states |\n| OFN v0.12 (`ofn-v0.12`) | IMP-O08-02 to IMP-O08-16 (owner RIDs), among them TDRG-ALG-LEM-NOANNIHIL (IMP-O08-06) and TDRG-DEF-CONV-TICK (IMP-O08-14); Finding A (above) | Finding A statement accepted and imported above; custody transfer XFER-O08-01 open |\n| AZ v0.10 (`az-v0.10`) | its §8 (IMP-B) cites the TDR-G state, LEM-REACH, LEM-RETRIG, LEM-SPECCONS, the BIND3 items, the N-scaling, TDR-26 and TDR-24 at TDR-G v2.12.15; it follows the LEM-SPECCONS generalization and adds the TDRG-ALG-EVENT-INVENTORY / TDRG-ALG-TOKEN-CENSUS-LAW and TDRG-ALG-PARENT-CHILD-PHASE rows, with their owner scopes | the token laws of §6.13 are TDR-G results credited to AZ. AZ-NUM-TOKRES-S1 and AZ-NUM-TOKRES-S2 remain AZ-owned numerical diagnostics (AZ's grades) computed on the pinned TDR-G engine, not TDR-G results or a demonstrated growth mechanism; no TDR-G adoption of their numerical conclusions is made here. The two AZ identifiers that carry a `TDRG-` prefix are AZ's (AZ owner map), not TDR-G RIDs |\n| Programme v1.4 (`programme-v1.4`) | §6.4 TDRG entry and launch gate; IF03, IF13, IF25 | `TDRG-EXPORT-DISCRETE-TRIAD` names the A → B → C gate |\n| Genesis (Programme IF25) | `TDRG-EXPORT-POLICY-PHASE` | blocked (below) |\n\n**Pins.** Verified source editions used by this release: Programme Overview v1.4, OFN v0.12, AZ v0.10, DSN Methodology v1.4 (declared). Each claim-level citation above carries the edition it uses; no claim-specific historical pin remains in the live sections."
+          },
+          {
+            "range": [
+              931,
+              938
+            ],
+            "text": "**Exports.**\n\n### Bridge-required export candidates\n\nThese are not active exports. All are blocked until a named bridge theorem exists.\n\n- [RID: TDRG-EXPORT-POLICY-PHASE] :: TDR-G policy-induced phase/orientation statistics for Genesis phase-moment distribution $\\mathcal{M}_{\\rm phase}$ :: blocked by OPEN TDR-19 and an explicit discrete-continuous bridge theorem.\n- [RID: TDRG-EXPORT-DISCRETE-TRIAD] :: Native discrete triad orientation / survival statistics for TDR-T :: blocked by TDR-24A → TDR-24B → TDR-24C and TDR-T0 (TDR-24D and TDR-24F are closed at the mechanism level, §1)."
+          },
+          {
+            "range": [
+              1160,
+              1183
+            ],
+            "text": "> **Gate condition:** Do not begin full discrete triadic dynamics until TDR-24A → TDR-24B → TDR-24C close (TDR-24D and TDR-24F are closed at the mechanism level, §1). *(v2.12.14 `[COR]`; aligned with §1 and §2.)*\n\n### Module Ladder\n\n| ID | Module | Purpose | Prerequisite |\n|---|---|---|---|\n| TDR-24D | Slot-volume identity | Derive candidate-pool scaling | closed (mechanism level) |\n| TDR-24A | Topological filtering | Derive multistar suppression | Immediate |\n| TDR-24B | Geometric compression | Derive component compression | Immediate |\n| TDR-T0 | Discrete triad definition | Classify clean/embedded/degenerate | TDR-24 closed |\n| TDR-T1 | Discrete chirality | Derive $\\theta_{\\rm disc}$ analog | TDR-T0 |\n| TDR-T2 | Birth-policy orientation | Compute $\\theta_{\\rm birth}^{\\rm TDR}$ | TDR-T1 |\n| TDR-T3 | Safe-wedge reachability *(historical continuous reference: the sector/wedge imports were withdrawn by TRIAD v1.6.1 CN-05; to be restated natively before use)* | Determine if safe orientation reachable | TDR-T2 |\n| TDR-T4 | Triad survival scaling | Large-N survival laws | TDR-T3 |\n\n### Structural Requirements\n\n**R0** `[ALG structure]` Continuous tensors and coefficients ($1/3$, $3/4$, $x_*$, $-32r^4$, Plücker constants) cannot be used in TDR-G unless reproduced by a native $\\mathbb{Z}_N$ derivation. *(v2.12.14: $x_*$ is a historical root of the continuous T-6 chain, and TRIAD v1.6.1 withdraws its safe-wedge reading (CN-05); it is listed here only as a historical example.)*\n\n**R1** `[DEF]` Native state space: $\\mathbb{Z}_N$, $k$, $\\mathcal{D}_k$, $E_{\\rm def}$, component map. Discrete closure: $\\Delta_{AB}+\\Delta_{BC}+\\Delta_{CA}\\equiv0\\pmod{N}$ already certified `[THM]`.\n\n**R2** `[OPEN]` Multistar vacuum prerequisite: TDR-24A → TDR-24B → TDR-24C must close before discrete triadic dynamics (TDR-24D and TDR-24F are closed at the mechanism level).\n\n**R3–R10** `[OPEN reserved]` Reserved for the future `RTG_DISCRETE_BIRTH_DSN` / TDR-T document. Do not cite as active OPEN Registry entries until TDR-T0 is opened."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D5.L3",
+        "line": 1376,
+        "id": "TDRG-EXPORT-DISCRETE-TRIAD",
+        "old_text": "exports BLOCKED (SG-PROG-1): TDRG-EXPORT-POLICY-PHASE (policy phase statistics → GEN ℳ_phase; needs TDR-19 + P1 bridge; = PROG IF25) · TDRG-EXPORT-DISCRETE-TRIAD (native discrete triad orientation / survival statistics for TDR-T; blocked by 24A → 24B → 24C and TDR-T0)",
+        "type": "PROPOSED_SHARED_SUBRECORD",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "attachment_note": "Separate blocked RID-keyed export contract, not a live import or claim result."
+      },
+      "prior_candidates": [
+        [
+          187,
+          "D1.L2",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1376,
+          "D5.L3",
+          "SHARED_FRONTIER_MENTION"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 187,
+          "text": "*PROG:TDRG-launch-gate | owner §§1–2 and App. C gate condition: TDR-24D/F closed at the mechanism level (analytic constants OPEN); 24A→24B→24C before TDR-T; App. C reserves R3–R10 post-TDR-T0; Programme v1.4 §6.4 records that one owner §7 export row (TDRG-EXPORT-DISCRETE-TRIAD) names the earlier D/A/B gate, which describes the edition it read (tdrg-v2.12.14): at this snapshot the owner's row names 24A → 24B → 24C and TDR-T0, so that Programme sentence describes an earlier owner edition, not this one; no launch authorized; v1.1 \"all R0–R11 before launch\" withdrawn @PROG§6.4",
+          "role": "BODY_MENTION_NOT_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G4_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "remaining_TDRG_ids": [
+    {
+      "id": "TDRG-ART-GENESIS-MC",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-GENESIS-MC-V18",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V6",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V4",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V17-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-MOTIF-V16-DATA",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-KINEMATIC-CERTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SPECCONS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-N24K1",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-BIND3-SUITE",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-SESSION-SCRIPTS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-V2-12-14",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-ORIENT-COVARIANCE-CHECKS",
+      "kind": "ARTIFACT_ID"
+    },
+    {
+      "id": "TDRG-ART-TOKEN-LAW-CHECKS",
+      "kind": "ARTIFACT_ID"
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 184,
+      "old_text": "*PROG:IF-register | IF01 METH→PROG normative · IF02 OFN→DYAD constraint (commitments, not derivation of T; DYAD pin v0.12, programme context) · IF03 OFN→TDRG constraint and declared import (RTG-OFN-ALG-STAR-TOKEN-SHIFT for SG-14; claim pin v0.10, v0.6/v0.7 historical) · IF04 DYAD→TRIAD (fracture state, local return, frame; v6.4.23 claim by claim) · IF05 DYAD→GEN (v6.4.13 historical proof pins; v6.4.22 §6.3c (C2); v6.4.23 DYAD-ALG-NU5-P5) · IF06 GEN→TRIAD (tetrahedral seed, metric conventions; v2.9 claim by claim, radial polynomial held at v2.8.7) · IF07 TRIAD→GEN (T-6 scoped exports; v1.7 claim by claim) · IF08 GEN→UVM (secular frame, norms, cascade test; GEN keeps verdict custody; v2.8.5) · IF09 UVM→GEN requested UV blocks (open; no cascade implied) · IF10 DYAD→UVM · IF11 TRIAD→UVM (chirality, seed comparison; OPEN M's own pin v1.6) · IF12 DYAD→NUMGEN continuous (v6.4.18; v6.4.22 for the L-PHASE row-A remainder) · IF13 TDRG→NUMGEN DISC · IF14 NUMGEN→RECOG by RID at v1.21 (N5AS1 DEFECT/INF1, L1, N1C, GAP-LOCK Lemma 3 by NUMGEN-RESULT-N5AS1-GAPLOCK-SLIP-RATIO; v1.15 producer pins retained where load-bearing) · IF15 GEN→RECOG (B, J_Q, pairings, phase memory) · IF16 DYAD→RECOG (map, return coefficients, normal form, chart laws, row-A bridge and C₇ rows; v6.4.23 by RID and section) · IF17 RECOG↔DYAD mutual citation (bridge-lemma statement RID Dyadic's, general-p proof RECOG's; retired as transfer-proposal; settled) · IF18 DYAD→DZT · IF19 DZT→DYAD feedback-proposal (open) · IF20 DYAD→AZ-A reference-only · IF21 TDRG→AZ-B/C · IF22 LEGACY→PREL historical · IF23 PREL→UVM historical-hypothesis (harmonic/log-frustration, ladder priors) · IF24 NUMGEN→OFN reference-only feedback (OFN §11.3: RF-O08-09, -10, RF-O09-04) · IF25 TDRG→GEN blocked-cross-branch (consumer pin v2.12.14; blocked until a named P1 bridge) · IF26 RECOG→DYAD (R9 memory as `[assuming:]` of OPEN 3/21; reciprocal amplitude; v0.3.22 claim-level) · IF27 NUMGEN records RECOG as consumer and RECOG's explicit-domain A1a/A1b theorems as independent agreement, not inputs (v0.3.24) · IF28 RECOG→OFN claim-level IMP-O08-17–19, IMP-O09-01–03 (further RECOG feedback reference-only) · IF29 RRF→DYAD/TRIAD/RECOG/OFN standard reference (all v0.8.4) · IF30 owners→RRF verbatim import with RID · IF31 OFN↔RRF class-C contract (OFN N-O10-3 / RRF §6.2a; RRF pins OFN v0.10, OFN pins RRF v0.8.4) · IF32 DYAD/GEN/TDRG→OFN claim-level imports (IMP-O08-01–16, -20; IMP-O10-01–07), TRIAD/UVM→OFN reference-only · IF33 RER, IF34 FMS, IF35 ER2B noncanonical records (RER RECOG pin v0.3.20 frozen) · IF36 owners→ATLAS derived map · IF37 GEN→NUMGEN (GEN-ART-SATURATION, NG-10 only; v2.9) · IF38 NUMGEN→GEN (NUMGEN-RESULT-N3CP-CYCLIC-AVERAGE route row; v1.21); consumer pins per row @PROG§7.2",
+      "action": "IF25_INTERFACE_REFERENCE_NOT_CLAIM_IDENTITY"
+    },
+    {
+      "line": 187,
+      "old_text": "*PROG:TDRG-launch-gate | owner §§1–2 and App. C gate condition: TDR-24D/F closed at the mechanism level (analytic constants OPEN); 24A→24B→24C before TDR-T; App. C reserves R3–R10 post-TDR-T0; Programme v1.4 §6.4 records that one owner §7 export row (TDRG-EXPORT-DISCRETE-TRIAD) names the earlier D/A/B gate, which describes the edition it read (tdrg-v2.12.14): at this snapshot the owner's row names 24A → 24B → 24C and TDR-T0, so that Programme sentence describes an earlier owner edition, not this one; no launch authorized; v1.1 \"all R0–R11 before launch\" withdrawn @PROG§6.4",
+      "action": "RETAIN_HISTORICAL_V1_4_ACCOUNT_AND_ADD_FROZEN_V1_5_ALIGNMENT"
+    },
+    {
+      "line": 1369,
+      "old_text": "TDR-T launch chain (blocking, in order): TDR-24D CLOSED → TDR-24F CLOSED (mechanism) → TDRG-OPEN-TOPO-FILTER (24A) → TDRG-OPEN-CHI-SCALING (24B) → TDRG-OPEN-THERMO-SUPPRESS (24C: does C_birth→0 at fixed k/N, hence B_bulk/step→0?) → TDR-T | the owner's §1, Appendix C and §7 export row state this one gate (*PROG:TDRG-launch-gate, D1); no launch authorized",
+      "action": "PRESERVE_CURRENT_OWNER_GATE_AND_T0_EXPORT_CONDITION"
+    },
+    {
+      "line": 1370,
+      "old_text": "policy/selection: TDR-19 TDRG-OPEN-MULTISTAR-AXIOM (select policy; derive bound_symmetric; needed by EXPORT-POLICY-PHASE) · TDR-1 TDRG-OPEN-INTERACTION-ONSET (derive 𝒟_k, swap, blow-up from distinguishability; only HEUR bounded-distinguishability motivation) ≡ OFN OPEN-OFN-2 · *TDRG:OPEN-POLICY-GEOMETRY (4 runs, compute-gated) · P2 antipodal-endpoint ruling requested by NUMGEN (NG_TO_TDRG_REPRODUCIBILITY_GAP v3) — blocks NUMGEN C7C M-4 realization search and future DISC campaigns",
+      "action": "TDR19_AND_PRIOR_A_TDRG20_UPDATE_PRESERVED"
+    },
+    {
+      "line": 1375,
+      "old_text": "TDR-T ladder (App C, gated): T0 discrete triad definition → T1 discrete chirality → T2 birth-policy orientation → T3 \"safe-wedge reachability\" (historical continuous reference: TRIAD v1.6.1 wedge / x*, CN-05) → T4 survival scaling; native triad classes under k<N/6: fully defective K₃ forbidden (null class), active P₃, clean P₃, embedded P₃, star-supported germ (K_{1,3} in K₄), degenerate orientation, multistar-shell triad; R0 continuous coefficients (1/3, 3/4, x*, −32r⁴, Plücker) need native ℤ_N derivation",
+      "action": "RESERVED_NATIVE_LADDER_NO_LAUNCH"
+    },
+    {
+      "line": 1376,
+      "old_text": "exports BLOCKED (SG-PROG-1): TDRG-EXPORT-POLICY-PHASE (policy phase statistics → GEN ℳ_phase; needs TDR-19 + P1 bridge; = PROG IF25) · TDRG-EXPORT-DISCRETE-TRIAD (native discrete triad orientation / survival statistics for TDR-T; blocked by 24A → 24B → 24C and TDR-T0)",
+      "action": "TWO_DISTINCT_BLOCKED_RID_KEYED_CONTRACTS"
+    },
+    {
+      "line": 1387,
+      "old_text": "validity of any discrete→continuous use: blocked until named P1 bridge (PROG IF25, RTG-OPEN-DISCRETE-BRIDGE); AZ-2 removes angular spectrum from candidate pool",
+      "action": "KEEP_CROSS_BRANCH_P1_GUARD"
+    }
+  ],
+  "open_referrals": [
+    {
+      "id": "TDRG-EXPORT-DISCRETE-TRIAD",
+      "status": "OPEN_OWNER_CLARIFICATION",
+      "source_lines": [
+        933,
+        935,
+        938
+      ],
+      "issue": "Generic all-exports bridge umbrella versus explicitly native branch-local gate. Preserve both; no extra native bridge gate or cross-branch exemption inferred."
+    },
+    {
+      "id": "TDRG-EXPORT-POLICY-PHASE",
+      "status": "OPEN_RECEIVER_ALIGNMENT",
+      "source_pin": "tdrg-v2.12.14",
+      "issue": "GEN v2.10 retains historical D/A/B plus native TDR-T and named bridge. Record current owner gate and Programme v1.5 alignment alongside, no repin or import."
+    }
+  ],
+  "assertions": [
+    "Six exact publication input blobs",
+    "Two exact registered blocked export declarations and shared keyed home L1376",
+    "Exact remaining partition and inherited global counts",
+    "Exact generic export umbrella, specific native/GEN conditions and reserved-ladder guard",
+    "Frozen Programme P1 ACTIVE, bridge contract, aligned launch and IF25 blocked historical pin",
+    "Exact Atlas historical navigation and producer context pin; no repin",
+    "Exact consolidation entry anchors",
+    "Separate preceding query in this turn verified 81 unique TDR-G IDs and exact disjoint nine-shard prior union65, residual16 and selected two exports.",
+    "Separate preceding reads verified TDR-G tagged/frozen equality, D5, B8b.10 requirements, manifest, historical Programme and TDR-G pins, frozen GEN blocked interface and absent output paths at parent.",
+    "Current main README and CONVENTIONS blobs unchanged in this turn; no new governance instruction inferred."
+  ],
+  "limitations": [
+    "No new scientific identity, proof adoption, native engine/campaign replay, bridge theorem, export clearance, use-edge acceptance, applied coverage or independent review. Document/locator checks only.",
+    "Prior 389 global count inherited from exact preceding package; exact TDR-G partition rechecked. Original354 unchanged. Prior N720 provenance ambiguity, BIND3 missing originals and UVM/GEN discrepancies retained."
+  ]
+}

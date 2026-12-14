@@ -1,0 +1,41 @@
+test_bad_finding_link (__main__.Tests.test_bad_finding_link) ... ok
+test_bad_headline_link (__main__.Tests.test_bad_headline_link) ... ok
+test_capture_refuses_overwrite (__main__.Tests.test_capture_refuses_overwrite) ... ok
+test_count_report_not_abort (__main__.Tests.test_count_report_not_abort) ... ok
+test_cross_duplicate (__main__.Tests.test_cross_duplicate) ... ok
+test_detached_changed_identity (__main__.Tests.test_detached_changed_identity) ... ok
+test_detached_missing_identity (__main__.Tests.test_detached_missing_identity) ... ok
+test_detached_valid_identity (__main__.Tests.test_detached_valid_identity) ... ok
+test_domain_use_key (__main__.Tests.test_domain_use_key) ... ok
+test_duplicate (__main__.Tests.test_duplicate) ... ok
+test_empty_hash (__main__.Tests.test_empty_hash) ... ok
+test_fence (__main__.Tests.test_fence) ... ok
+test_hash_failure (__main__.Tests.test_hash_failure) ... ok
+test_heads (__main__.Tests.test_heads) ... ok
+test_legacy_use_key (__main__.Tests.test_legacy_use_key) ... ok
+test_long_fence (__main__.Tests.test_long_fence) ... ok
+test_malformed (__main__.Tests.test_malformed) ... ok
+test_missing_inputs_fail (__main__.Tests.test_missing_inputs_fail) ... ok
+test_probe_count_mismatch_exit3 (__main__.Tests.test_probe_count_mismatch_exit3) ... ok
+test_probe_matching_fixture_still_not_ready (__main__.Tests.test_probe_matching_fixture_still_not_ready) ... ok
+test_probe_partial_is_not_pass (__main__.Tests.test_probe_partial_is_not_pass) ... ok
+test_raw_line_hash (__main__.Tests.test_raw_line_hash) ... ok
+test_reference_not_row (__main__.Tests.test_reference_not_row) ... ok
+test_serial_gap (__main__.Tests.test_serial_gap) ... ok
+test_shared_conflict (__main__.Tests.test_shared_conflict) ... ok
+test_shared_extra (__main__.Tests.test_shared_extra) ... ok
+test_shared_missing (__main__.Tests.test_shared_missing) ... ok
+test_shared_ok (__main__.Tests.test_shared_ok) ... ok
+test_source_only (__main__.Tests.test_source_only) ... ok
+test_treatment_only (__main__.Tests.test_treatment_only) ... ok
+test_unclosed_fence (__main__.Tests.test_unclosed_fence) ... ok
+test_unknown_head (__main__.Tests.test_unknown_head) ... ok
+test_unterminated_row (__main__.Tests.test_unterminated_row) ... ok
+test_use_keys_are_path_qualified (__main__.Tests.test_use_keys_are_path_qualified) ... ok
+test_utf8_failure (__main__.Tests.test_utf8_failure) ... ok
+test_valid (__main__.Tests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.013s
+
+OK

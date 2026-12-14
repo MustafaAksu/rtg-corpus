@@ -1,0 +1,843 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.1",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN04",
+  "claim": "00108",
+  "parent": "6da58f43f163c1ee2f917bafff2d5858ba8e9c7b",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "PREL": {
+      "tag": "prelegacy-v0.8",
+      "path": "dsn/RTG_PRE_LEGACY_DSN.md",
+      "commit": "d7d661c0b89c6f3d9ceea2e205bf75fccfcfbf8d",
+      "git_blob": "b8187f457becb0a5a6bdb591407986c1f8cc3ec3",
+      "bytes": 70805,
+      "lines_LF": 838,
+      "manifest_sha256": "22ecf37869cd1192b7fc3a13efe364d6cc2644928f4ecf5afe38e0ad8b95a446",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    },
+    "LEGACY": {
+      "tag": "legacy-v0.7",
+      "path": "dsn/RTG_L0_L1_L2_BRIDGE_LEGACY_DSN.md",
+      "commit": "d7d661c0b89c6f3d9ceea2e205bf75fccfcfbf8d",
+      "git_blob": "e3ada31d86d7a0a5d33b39f96f22ddb80b6b79d1",
+      "bytes": 138141,
+      "lines_LF": 1851,
+      "manifest_sha256": "3b707c90eb5e048717513c6ba161b738d0d1d4cd341eb0a125fb15779afd7e13",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_discrete_historical.json",
+    "git_blob": "1562d515132d5d99a7d9a307f79dd338ed84bb86"
+  },
+  "D6": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D6_20261203.md",
+    "git_blob": "bfa352a3611e21b7e0f34dde2161ced86221707f"
+  },
+  "scope": {
+    "selected_prior_identities": 9,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "remaining_prior_identity_rows": 716,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_node_homes": 9,
+    "proposed_exclusions": 0
+  },
+  "records": [
+    {
+      "owner": "PREL",
+      "id": "PL-HEUR-K4-SELECTION-BY-ELIMINATION",
+      "range": [
+        591,
+        591
+      ],
+      "home": 1489,
+      "grade": "HEUR",
+      "action": "RETAIN_HEAD_SCOPE_AND_RETYPE_LINKS",
+      "scope": "Historical selection-by-elimination argument under the four stated criteria; rejected substrate choices do not establish uniqueness, attained embedding rank, nonlinear torus or physical graph selection.",
+      "repair": "Retain HEUR and explicit non-uniqueness. Replace unverified used-by implication with related-question references unless G4 establishes actual use. O7 and PL-3 remain separate tasks; do not imply an adopted bridge or closure.",
+      "refs": [
+        1401,
+        1532
+      ],
+      "related": [
+        1511,
+        1515
+      ],
+      "findings": [
+        "A-PREL-14",
+        "A-PREL-21",
+        "A-LEG-16"
+      ],
+      "evidence": "Source ledger inspected; missing original article/release evidence and SAT secondary report remain distinct. No external proof/physical selection.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_PRE_LEGACY_DSN.md",
+        "tag": "prelegacy-v0.8",
+        "git_blob": "b8187f457becb0a5a6bdb591407986c1f8cc3ec3",
+        "decl_line": 591,
+        "decl_text": "`[HEUR]` **Why K₄ survives** (selection-by-elimination). After removing Cartesian preference and hidden center, the requirement is a graph that is (1) background-independent, (2) $b_1\\geq3$, (3) admits non-trivial SU(2) holonomy ($\\geq4$ nodes), (4) fully symmetric. $K_4$ is the minimum satisfying all four by elimination. **This is not a uniqueness proof** — it is the argument that remained after the two substrate failures. A positive first-principles derivation that $K_4$ is the unique or canonical minimal graph is OPEN-OFN-3C. `[RID: PL-HEUR-K4-SELECTION-BY-ELIMINATION]`",
+        "statement_ranges": [
+          [
+            591,
+            591
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D6.L2",
+        "line": 1489,
+        "id": "PL-HEUR-K4-SELECTION-BY-ELIMINATION",
+        "old_text": "PL-HEUR-K4-SELECTION-BY-ELIMINATION HEUR | after removing Cartesian preference and hidden centre: background-independent, b₁≥3, non-trivial SU(2) holonomy (≥4 nodes), fully symmetric ⇒ K₄ minimal by elimination (not uniqueness) | >OPEN-PL-3, OPEN-L0L1-O7 @PREL",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1401,
+          "DOMAIN_HEADER",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          1489,
+          "D6.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1532,
+          "D6.L5",
+          "DIAGNOSTIC_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1401,
+          "text": "(owners: L0/L1/L2 Bridge Legacy v0.7 adopted 2026-09-22, Tier 2 historical/provenance ledger + limited diagnostic-mathematics module (three local ALG identities, custody L07-D3-ALG-CUSTODY); history supplement RTG_L0_L1_L2_BRIDGE_LEGACY_HISTORY_ARCHIVE_v0_7.md e46e17cc…3b47; toolkit ZIP cb732e21… (SHA c9b2865c…be75, 3,915 entries); pins OFN v0.8, Programme v1.2, PREL v0.8, GEN v2.8.4, OPEN-M v0.6, RECOG v0.3.1, METH v1.3 · Pre-Legacy v0.8 June 2026, knowledge-distillation ledger of everything before L0_MASTER_DSN_v2_2: Phase 0 all-to-all node resonance → 1 cubic L³ → 2 spherical (Fibonacci shells) → 3 tetrahedral ESM (K₄ grown from 4-node dipole seed) → Legacy; sources 68 rtgtheory.org articles, core_notes_v1.19.md, findings_v1_14.yaml (v12.2 freeze 2026-01-14); pins Legacy v0.5, OFN v0.3, Programme v1.1, METH v1.2; only RID PL-HEUR-K4-SELECTION-BY-ELIMINATION)",
+          "role": "NOT_A_COVERAGE_HOME"
+        },
+        {
+          "line": 1532,
+          "text": "PREL.P5 D-RID: one RID in the whole PREL (PL-HEUR-K4-SELECTION-BY-ELIMINATION); all imports into Legacy/OPEN-M (lift objective, Wilson gap, Δω* ladder, K_vac) carry \"RID unavailable\".",
+          "role": "NOT_A_COVERAGE_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1511,
+          "text": " ontology OPEN-L0L1-O1 carrier · O2 recognition (→ RTG-OFN-OPEN-EVENT) · O3 emergent child · O4 feedback · O5 K, dt, γ status · O6 triad closure (→ RTG-OFN-OPEN-PRIMACY-3C, P2A/P2B) · O7 tetrahedral selection (≡ OPEN-PL-3; → PRIMACY-3C)",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1515,
+          "text": "Pre-Legacy: OPEN-PL-1 kernel derivation (= OPEN-P0) · PL-2 Δω* scheme independence · PL-3 K₄ natural selection (≡ OPEN-L0L1-O7; → PRIMACY-3C; dead locator \"Genesis OPEN-GEN-TETH-SELECT\" shared with Legacy REQ-L07-06; GEN-OPEN-TETH-INTERP is unrelated Q_d drift) · PL-4 continuum limit of log force (→ OPEN-P3) · PL-5 meaning of decoherence threshold · PL-6 SU(3)-analog robustness · PL-7 coupling-proxy exponent C₁₂(α)=r^{−α}ℛ, α=1 or 2 · PL-8 Regge/LQG (= OPEN-P3) · PL-9 full SU(2) extension of kernel · PL-10 UV cutoff vs Planck · PL-11 CHSH multi-node, asymmetric noise · PL-12 gauging 4D corridors (GVT-1–4) · PL-13 Lorentzian signature and 3+1D from NS bifurcation (Post-v2 Roadmap 1A/1B \"highest priority\")",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "LEGACY",
+      "id": "L0L1-ALG-SEED-PHASE-INDEPENDENCE",
+      "range": [
+        231,
+        238
+      ],
+      "home": 1434,
+      "grade": "ALG",
+      "action": "RETAIN_HEAD_SCOPE_AND_NONCLAIM",
+      "scope": "Fixed sigma3 axis, coherent real node lifts, fixed directed face: exponent telescope gives phase-independent normalized seed trace gap; reversal requires the stated 4pi convention.",
+      "repair": "Keep the displayed identity and lift/reversal condition. Explicitly separate per-face phase independence from a fixed-universe Hodge/percentage falsifier: alpha, lifts, weights, selection and Hodge operators held fixed. No phase-dependent gating, arbitrary SU(2) lift or historical campaign identification.",
+      "refs": [],
+      "related": [
+        1422,
+        1529
+      ],
+      "findings": [
+        "A-LEG-03",
+        "A-LEG-05"
+      ],
+      "evidence": "Local adopted diagnostic-mathematics custody L07-D3-ALG-CUSTODY; source proof inspected, no original campaign or percentage estimator replay.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_L0_L1_L2_BRIDGE_LEGACY_DSN.md",
+        "tag": "legacy-v0.7",
+        "git_blob": "e3ada31d86d7a0a5d33b39f96f22ddb80b6b79d1",
+        "decl_line": 231,
+        "decl_text": "`[ALG]` [RID: L0L1-ALG-SEED-PHASE-INDEPENDENCE] [scope: registered local diagnostic consequence; fixed sigma_3 frame and coherent real node lifts] **Substrate-only seed holonomy.** Set $a_{ij}=(\\theta_j-\\theta_i)-\\alpha_{ij}$ and $\\Phi_\\alpha(f)=\\alpha_{ij}+\\alpha_{jk}+\\alpha_{ki}$. All generators commute and the node differences telescope, so",
+        "statement_ranges": [
+          [
+            231,
+            238
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D6.L2",
+        "line": 1434,
+        "id": "L0L1-ALG-SEED-PHASE-INDEPENDENCE",
+        "old_text": "L0L1-ALG-SEED-PHASE-INDEPENDENCE ALG | sc: fixed σ₃ frame, coherent real node lifts | a_ij=(θ_j−θ_i)−α_ij, Φ_α(f)=α_ij+α_jk+α_ki ⇒ H_f=exp((i/2)Φ_α(f)σ₃), Δ_f^(0)=1−cos(Φ_α/2) — phase-independent (node differences telescope) | orientation: U_ji=U_ij⁻¹ iff α_ji+α_ij∈4πℤ; reversal H_{f⁻¹}=H_f⁻¹ (same trace); independent 2π edge wrapping can add central −1 | ¬ arbitrary SU(2) lifts, ¬ historical campaign @LEGACY",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1434,
+          "D6.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1422,
+          "text": "SU2-SEED node DEF (Legacy ≡ PREL base lift) | U_ij=exp(−i((θ_j−θ_i)−α_ij)σ₃/2), H_f=U_ijU_jkU_ki, Δ_f^(0)=1−½Tr H_f; PREL general lift Ĵ_i=cosθ_iσ₁+sinθ_iσ₂, U^base_ij=exp(−i((θ_j−θ_i)−α_ij)σ₃/2) (identical base) @LEGACY,PREL",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1529,
+          "text": "LEGACY.Y3 + PREL.P3 ~ D-LINK: Legacy v1.3 label \"Hodge ≈75.2% curvature variance topological\" coincides with PREL N=14 seed floor η_irr=75.2% (coexact+harmonic variance fraction); PREL assigns 75.2% to small-seed geometric floor, mature ESM 0.403 ⇒ atlas reading: Legacy 75.2% = PREL seed-floor η_irr unless Legacy producer shows otherwise. Recovery route: OPEN-M certified Hodge script (hodge_decomposition_audit.py, z=z_exact+z_curl+z_harm) on recovered input field — not asserted equal.",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "LEGACY",
+      "id": "L0L1-ALG-TRACE-GAP-DICTIONARY",
+      "range": [
+        240,
+        248
+      ],
+      "home": 1435,
+      "grade": "ALG",
+      "action": "CONSOLIDATE_STATEMENT_AT_REGISTERED_HEAD",
+      "scope": "Same holonomy and target: t=Re Tr(H)/2, signed delta_P=t−cos(F/2), absolute gap=|delta_P|, delta_L=1−t; signed sum rule. Matching trace is not matrix or ensemble identity.",
+      "repair": "Make L1435 the single substantive registered ALG claim home; move the signed sum rule, limiting cases and scope from L1423 into it in the later anchored G6 edit. L1423 remains only the typed object/readout definitions and a reference to L1435. Change L74 index equivalence of dictionary and PREL delta_P to a typed pointer; do not identify formula, variable and result. Preserve PREL v0.8 §1.8 IMP-L07-04 actual pin (RID unavailable), signed versus absolute and no fitted-lift equality.",
+      "refs": [
+        74,
+        1423
+      ],
+      "related": [
+        1470,
+        1530
+      ],
+      "findings": [
+        "A-LEG-04",
+        "A-PREL-13"
+      ],
+      "evidence": "Three local ALG module identities authorized; imported PREL convention not a new Legacy proof of physical realization. No source-specific experiment replay.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_L0_L1_L2_BRIDGE_LEGACY_DSN.md",
+        "tag": "legacy-v0.7",
+        "git_blob": "e3ada31d86d7a0a5d33b39f96f22ddb80b6b79d1",
+        "decl_line": 244,
+        "decl_text": "`[ALG]` [RID: L0L1-ALG-TRACE-GAP-DICTIONARY] [scope: registered observable dictionary, not equivalence of ensembles] **Two different deficits.** PREL v0.8 §1.8 records $\\delta_{\\rm P}=t-\\cos(F_f/2)$ (and absolute gap $|\\delta_{\\rm P}|$); Legacy records $\\delta_{\\rm L}=1-t$, where $t=\\operatorname{Re}\\operatorname{Tr}H_f/2$. For the **same** holonomy and target,",
+        "statement_ranges": [
+          [
+            240,
+            248
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D6.L2",
+        "line": 1435,
+        "id": "L0L1-ALG-TRACE-GAP-DICTIONARY",
+        "old_text": "L0L1-ALG-TRACE-GAP-DICTIONARY ALG | = HOLONOMY-DEFICIT node | <IMP-L07-04 PREL §1.8 @LEGACY",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          74,
+          "L0_INDEX",
+          "INDEX_MENTION_NOT_HOME"
+        ],
+        [
+          1423,
+          "D6.L1",
+          "BODY_MENTION_NOT_HOME"
+        ],
+        [
+          1435,
+          "D6.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 74,
+          "text": "holonomy deficit · HOLONOMY-DEFICIT (D6) ≡ L0L1-ALG-TRACE-GAP-DICTIONARY ≡ PREL δ_P",
+          "role": "NOT_A_COVERAGE_HOME"
+        },
+        {
+          "line": 1423,
+          "text": "HOLONOMY-DEFICIT node (Legacy-owned dictionary L0L1-ALG-TRACE-GAP-DICTIONARY) | H_f=∏e^{iA_e}, t=tr_f=Re Tr H_f/2; PREL signed δ_P=gap_f=t−cos(F_f/2) (absolute |δ_P|); Legacy δ_L=1−t ⇒ δ_L+δ_P=1−cos(F_f/2) for the same holonomy (signed δ_P only); F_f=2π/3: t=1 ⇒ (δ_L,δ_P)=(0,½), t=½ ⇒ (½,0) — \"0.5\" means opposite conditions; trace match ≠ matrix equality | PREL result *PL:holonomy-deficit = δ_P=0.5 (trivialized holonomy) = δ_L=0 @LEGACY,PREL§1.8",
+          "role": "NOT_A_COVERAGE_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1470,
+          "text": "  *LEG:su2-lift-file NUM (finite-file inspection) | data/su2_lift.npz: 321 edge records (1 nonfinite: index 9, edge 1–2), 200 faces (199 finite loops); U=exp(+iX·σ/2) to 1.6×10⁻¹⁶, unitarity <3.2×10⁻¹⁶; mean |axis_z|=0.50985; 597 within-face edge-pair commutators mean 0.211520, median 0.118109 vs fixed-incidence random-axis control (256 draws, seed 20260922) mean 0.208833 ± 0.003747, upper-tail fraction 0.245; loops mean normalized trace 0.790915 ⇒ δ_L=0.209085, δ_P=0.290915 at hypothetical F=2π/3 | no seed/run label; edge-pair commutators not frame-invariant | ENG: recovered exp_su2 opposite sign; su2_log sign and Kappa3Diagnostic ordered-sum issues recorded, producer use unestablished",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1530,
+          "text": "PREL.P4 D-CONV: \"Δ=tr−cos(F/2)=0.5\" uses signed δ_P; Legacy δ_L=1−t gives 0 for the same trivial holonomy; every downstream \"0.5\" must carry the convention (HOLONOMY-DEFICIT node; su2_lift.npz gives δ_L=0.209085 vs δ_P=0.290915 for one file).",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "LEGACY",
+      "id": "L2-ALG-DENSITY-DENOMINATOR-NULL",
+      "range": [
+        732,
+        737
+      ],
+      "home": 1436,
+      "grade": "ALG",
+      "action": "RETAIN_HEAD_ADD_EXPLICIT_PREMISES",
+      "scope": "Nonempty bottleneck/rest groups within Type-I, identical nonzero raw energy e, unweighted arithmetic mean of densities; harmonic rest-count null H_R(n)/2. Ratio-of-sums and population covariance distinct.",
+      "repair": "State e≠0 and nonempty groups explicitly. Preserve synthetic 75/25 and 80/20 examples, alternative ratio-of-sums, covariance and signed-order qualification. L1469 historical 1.60 is only a comparison target; no causal-only normalization inference or producer match.",
+      "refs": [
+        1469
+      ],
+      "related": [
+        1427,
+        1466
+      ],
+      "findings": [
+        "A-LEG-09",
+        "A-LEG-10",
+        "A-LEG-13"
+      ],
+      "evidence": "Exact local ALG at stated estimand; historical 1.60 producer/aggregation unresolved.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_L0_L1_L2_BRIDGE_LEGACY_DSN.md",
+        "tag": "legacy-v0.7",
+        "git_blob": "e3ada31d86d7a0a5d33b39f96f22ddb80b6b79d1",
+        "decl_line": 732,
+        "decl_text": "`[ALG]` [RID: L2-ALG-DENSITY-DENOMINATOR-NULL] [scope: registered local control; Type-I faces and explicitly defined averaging] **Denominator-only null.** Within Type-I, $n_{\\rm active}\\ge2$, so the fallback $\\max(1,n)$ never binds. Bottlenecks have the minimum admissible denominator, 2. Let $B$ denote bottlenecks and $R$ the non-bottleneck Type-I rest. For identical nonzero raw energy $\\Delta E=e$ on both groups and **unweighted arithmetic means of face densities**,",
+        "statement_ranges": [
+          [
+            732,
+            737
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D6.L2",
+        "line": 1436,
+        "id": "L2-ALG-DENSITY-DENOMINATOR-NULL",
+        "old_text": "L2-ALG-DENSITY-DENOMINATOR-NULL ALG | in Type-I n≥2 so max(1,n) never binds; bottleneck n=2; identical raw ΔE=e and unweighted mean densities ⇒ R_dens=1/(2·mean_R(1/n))=H_R(n)/2 (harmonic); 1.60 ⇐ H_R=3.2 (e.g. 75% n=3 / 25% n=4; arithmetic 3.25), 80/20 gives 30/19; ratio-of-sums null uses n̄_R/2; mean(ΔE/n)=mean ΔE·mean(1/n)+Cov(ΔE,1/n) @LEGACY",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1436,
+          "D6.L2",
+          "NODE_HEAD_CANDIDATE"
+        ],
+        [
+          1469,
+          "D6.L2",
+          "BODY_MENTION_NOT_HOME"
+        ]
+      ],
+      "reference_only_loci": [
+        {
+          "line": 1469,
+          "text": "  *LEG:v1.3-locked-labels NUM legacy-report (recovery only; downgraded SG-L2-4) | κ₃ localization at bottlenecks (R1); seed-to-seed cluster variation intrinsic; seven large vertex clusters, possible β₁≈8 (R0) (~ PREL β₁=8); Hodge ≈75.2% curvature variance topological (~ SEVENTY-FIVE node); bottleneck stress ratio ≈1.60 (null explanation L2-ALG-DENSITY-DENOMINATOR-NULL)",
+          "role": "NOT_A_COVERAGE_HOME"
+        }
+      ],
+      "related_scope_loci": [
+        {
+          "line": 1427,
+          "text": "LEG-L2-DEFS DEF | Type-I (D_TYPEI_GATE_PI2_v1): n_active≥2 ∧ percolation_ratio_E≥2.6 ∧ gap_ref_opp≤10⁻² (inherited thresholds) · raw κ₃ ΔE=E_ref_opp−E_ref_same · κ₃^dens=ΔE/max(1,n_active) · backbone = 2-core of Type-I adjacency graph (edge-adj ≥2 shared vertices / vertex-adj ≥1; mode mandatory) · bottleneck = in 2-core ∧ n_active=2 (confounded with n=2 by definition) · Φ_nat=median|Δφ_edge|, kicks as dφ/Φ_nat · commutator C=‖U_aU_b−U_bU_a‖_F, \"non-Abelian\" forbidden unless above noise · invariants TypeI=bottleneck+rest, bottleneck≤#{n=2}, #{n=2}+#{n≥3}=TypeI @LEGACY",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1466,
+          "text": "  L2-NUM-STRESS-ANATOMY NUM (+ accepted addendum L07-D3-R2-NUM) | pooled boundary/core and bottleneck/rest κ₃^dens differences, descriptive | addendum: 1,200 raw probes reproduce 283 Type-I keys (566 rows = 283 × 2 adjacency modes, not 566 faces); boundary = n_active≤2 (=2 inside Type-I): 169 boundary / 114 count-core; bottleneck from stored is_core ∧ n=2: edge 137 (rest 146, mean n 3.082192, mean 1/n 0.347032, harmonic null 1.440789, observed density B/R 1.390103, raw B/R 0.922742), vertex 154 (rest 129, 3.224806, 0.326873, 1.529644, 1.388486, 0.876507); boundary/count-core median ratio density 1.317077, raw 0.831162; seedwise density higher at boundary 10/10, raw lower 9/10 (exception seed 20) ⇒ normalization-confounded / density-only reading (not proved sole cause); historical 1.60 and 209 producers unidentified",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "LEGACY",
+      "id": "L2-NUM-TYPEI-PREVALENCE",
+      "range": [
+        805,
+        811
+      ],
+      "home": 1462,
+      "grade": "NUM strong legacy-report",
+      "action": "RETAIN_HEAD_EXPLICIT_SCOPE",
+      "scope": "R2 N=10 seeds17–26, ringdiag substrate, low-mu gate KS=0.40, Type-I definition; mean 0.2358, sd 0.0614, range≈[0.133,0.325].",
+      "repair": "Make low-mu-gated R2 and Type-I protocol scope explicit at use (typed reference to LEG-L2-ENSEMBLE/DEFS), not inherited from the ambiguous PREL/Legacy grouping. Historical NUM strong report only.",
+      "refs": [],
+      "related": [
+        1427,
+        1428,
+        1461,
+        1520
+      ],
+      "findings": [
+        "A-LEG-01",
+        "A-LEG-13",
+        "A-LEG-17"
+      ],
+      "evidence": "Historical report in source, original generation not rerun by this audit.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_L0_L1_L2_BRIDGE_LEGACY_DSN.md",
+        "tag": "legacy-v0.7",
+        "git_blob": "e3ada31d86d7a0a5d33b39f96f22ddb80b6b79d1",
+        "decl_line": 811,
+        "decl_text": "Conditional on low-$\\mu$ growth selection (KS=0.40) and ringdiag substrate. `[RID: L2-NUM-TYPEI-PREVALENCE]`",
+        "statement_ranges": [
+          [
+            805,
+            811
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D6.L2",
+        "line": 1462,
+        "id": "L2-NUM-TYPEI-PREVALENCE",
+        "old_text": "  L2-NUM-TYPEI-PREVALENCE NUM strong legacy-report | prevalence mean 0.2358, sd 0.0614, range≈[0.133,0.325]",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1462,
+          "D6.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1427,
+          "text": "LEG-L2-DEFS DEF | Type-I (D_TYPEI_GATE_PI2_v1): n_active≥2 ∧ percolation_ratio_E≥2.6 ∧ gap_ref_opp≤10⁻² (inherited thresholds) · raw κ₃ ΔE=E_ref_opp−E_ref_same · κ₃^dens=ΔE/max(1,n_active) · backbone = 2-core of Type-I adjacency graph (edge-adj ≥2 shared vertices / vertex-adj ≥1; mode mandatory) · bottleneck = in 2-core ∧ n_active=2 (confounded with n=2 by definition) · Φ_nat=median|Δφ_edge|, kicks as dφ/Φ_nat · commutator C=‖U_aU_b−U_bU_a‖_F, \"non-Abelian\" forbidden unless above noise · invariants TypeI=bottleneck+rest, bottleneck≤#{n=2}, #{n=2}+#{n≥3}=TypeI @LEGACY",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1428,
+          "text": "LEG-L2-ENSEMBLE DEF | R2_ENSEMBLE seeds 17–26 (N=10), ESM_TETRA directed ringdiag, ε_asym=0.25, flux_grow v13.2, symmetric π/2 shear; conditioned on low-μ growth-stiffness gate (KS=0.40 vs base) — not emergent RTG physics @LEGACY",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1461,
+          "text": "KAPPA3-ACTIVE-MATTER node (PREL summary ≡ Legacy L2 results) | PREL NUM: R2, N=10, stress on bottleneck hinges (n_active=2, k-core≥2); quartic E_def∝Q_opp θ⁴, Q_opp<0 (Type-I yielding); Betti-1 z~8–11 above null · Legacy detail:",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1520,
+          "text": "Legacy: SG-L0L1-1 pure L0 excludes dynamics · -2 weight convention part of claim · -3 brackets not points · -4 solver failure ≠ nonexistence · -5 re-entry not grid-robust · -7 ontology = design hypothesis · -8 K, dt, γ effective · -9 OPEN-P0 provenance, not resolution · -10 emergent C ≠ Φ_{2→3} · -11 no promotion before L0L1-0 · -12 recognition event ≠ interaction law · -13 L2 conditioned on low-μ selection · -14 no \"non-Abelian\" before commutator gate · SG-L2-3 L2 geometry ≠ Genesis/Regge/κ_RTG · SG-L2-4 v1.3 \"locked/validated/R1/R2\" labels downgraded",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "LEGACY",
+      "id": "L2-NUM-TYPEI-TOPOLOGY",
+      "range": [
+        813,
+        820
+      ],
+      "home": 1463,
+      "grade": "NUM strong legacy-report",
+      "action": "RETAIN_HEAD_EXPLICIT_SCOPE",
+      "scope": "Same selected R2/low-mu population; separate edge- and vertex-adjacency definitions and statistics.",
+      "repair": "Preserve both triples exactly (6.5,12.1,0.428) and (3.9,16.3,0.580); attach named adjacency and selection scope. No PREL or other graph identity.",
+      "refs": [],
+      "related": [
+        1427,
+        1428,
+        1461
+      ],
+      "findings": [
+        "A-LEG-13",
+        "A-LEG-17"
+      ],
+      "evidence": "Source-reported finite historical topology; not a new graph reconstruction.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_L0_L1_L2_BRIDGE_LEGACY_DSN.md",
+        "tag": "legacy-v0.7",
+        "git_blob": "e3ada31d86d7a0a5d33b39f96f22ddb80b6b79d1",
+        "decl_line": 820,
+        "decl_text": "Adjacency mode must always be specified in claims derived from this result. `[RID: L2-NUM-TYPEI-TOPOLOGY]`",
+        "statement_ranges": [
+          [
+            813,
+            820
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D6.L2",
+        "line": 1463,
+        "id": "L2-NUM-TYPEI-TOPOLOGY",
+        "old_text": "  L2-NUM-TYPEI-TOPOLOGY NUM strong legacy-report | edge-adj n_comp 6.5, max comp 12.1, max frac 0.428; vertex-adj 3.9, 16.3, 0.580",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1463,
+          "D6.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1427,
+          "text": "LEG-L2-DEFS DEF | Type-I (D_TYPEI_GATE_PI2_v1): n_active≥2 ∧ percolation_ratio_E≥2.6 ∧ gap_ref_opp≤10⁻² (inherited thresholds) · raw κ₃ ΔE=E_ref_opp−E_ref_same · κ₃^dens=ΔE/max(1,n_active) · backbone = 2-core of Type-I adjacency graph (edge-adj ≥2 shared vertices / vertex-adj ≥1; mode mandatory) · bottleneck = in 2-core ∧ n_active=2 (confounded with n=2 by definition) · Φ_nat=median|Δφ_edge|, kicks as dφ/Φ_nat · commutator C=‖U_aU_b−U_bU_a‖_F, \"non-Abelian\" forbidden unless above noise · invariants TypeI=bottleneck+rest, bottleneck≤#{n=2}, #{n=2}+#{n≥3}=TypeI @LEGACY",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1428,
+          "text": "LEG-L2-ENSEMBLE DEF | R2_ENSEMBLE seeds 17–26 (N=10), ESM_TETRA directed ringdiag, ε_asym=0.25, flux_grow v13.2, symmetric π/2 shear; conditioned on low-μ growth-stiffness gate (KS=0.40 vs base) — not emergent RTG physics @LEGACY",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1461,
+          "text": "KAPPA3-ACTIVE-MATTER node (PREL summary ≡ Legacy L2 results) | PREL NUM: R2, N=10, stress on bottleneck hinges (n_active=2, k-core≥2); quartic E_def∝Q_opp θ⁴, Q_opp<0 (Type-I yielding); Betti-1 z~8–11 above null · Legacy detail:",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "LEGACY",
+      "id": "L2-NUM-QUARTIC-YIELDING",
+      "range": [
+        822,
+        829
+      ],
+      "extra": [
+        [
+          869,
+          869
+        ]
+      ],
+      "home": 1464,
+      "grade": "NUM strong legacy-report",
+      "action": "RETAIN_HEAD_EXPLICIT_SCOPE_AND_EVIDENCE",
+      "scope": "Selected R2/low-mu symmetric pi/2 shear, finite probed alpha window; 100/100 qualifying fits and 94/100 negative Q. Archived refits preserved classifications, not coefficient identity.",
+      "repair": "Attach protocol/selection and fit window; distinguish owner-reported historical campaign from 100 archived fit rows/1400 samples and independent archival refit, max |delta Q|≤1.69e−4. Original driver absent in reported evidence. Not mobility, dynamical yielding theorem or new NUM strong acceptance.",
+      "refs": [],
+      "related": [
+        1428,
+        1461,
+        1520
+      ],
+      "findings": [
+        "A-LEG-11",
+        "A-LEG-13"
+      ],
+      "evidence": "Owner archival refit report at L869; no fresh execution or original generation replay.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_L0_L1_L2_BRIDGE_LEGACY_DSN.md",
+        "tag": "legacy-v0.7",
+        "git_blob": "e3ada31d86d7a0a5d33b39f96f22ddb80b6b79d1",
+        "decl_line": 829,
+        "decl_text": "Interpretation: constitutive yielding under probed $\\alpha$-window. Does **not** imply mobility. `[RID: L2-NUM-QUARTIC-YIELDING]`",
+        "statement_ranges": [
+          [
+            822,
+            829
+          ],
+          [
+            869,
+            869
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D6.L2",
+        "line": 1464,
+        "id": "L2-NUM-QUARTIC-YIELDING",
+        "old_text": "  L2-NUM-QUARTIC-YIELDING NUM strong legacy-report | E(α)=E₀+½Kα²+(1/24)Qα⁴; fit 100/100 R²≥0.95; Q_opp<0 in 94/100 (constitutive yielding, not mobility) | archive check 1,400 samples refit, classifications preserved, |ΔQ|≤1.69×10⁻⁴",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1464,
+          "D6.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1428,
+          "text": "LEG-L2-ENSEMBLE DEF | R2_ENSEMBLE seeds 17–26 (N=10), ESM_TETRA directed ringdiag, ε_asym=0.25, flux_grow v13.2, symmetric π/2 shear; conditioned on low-μ growth-stiffness gate (KS=0.40 vs base) — not emergent RTG physics @LEGACY",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1461,
+          "text": "KAPPA3-ACTIVE-MATTER node (PREL summary ≡ Legacy L2 results) | PREL NUM: R2, N=10, stress on bottleneck hinges (n_active=2, k-core≥2); quartic E_def∝Q_opp θ⁴, Q_opp<0 (Type-I yielding); Betti-1 z~8–11 above null · Legacy detail:",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1520,
+          "text": "Legacy: SG-L0L1-1 pure L0 excludes dynamics · -2 weight convention part of claim · -3 brackets not points · -4 solver failure ≠ nonexistence · -5 re-entry not grid-robust · -7 ontology = design hypothesis · -8 K, dt, γ effective · -9 OPEN-P0 provenance, not resolution · -10 emergent C ≠ Φ_{2→3} · -11 no promotion before L0L1-0 · -12 recognition event ≠ interaction law · -13 L2 conditioned on low-μ selection · -14 no \"non-Abelian\" before commutator gate · SG-L2-3 L2 geometry ≠ Genesis/Regge/κ_RTG · SG-L2-4 v1.3 \"locked/validated/R1/R2\" labels downgraded",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "LEGACY",
+      "id": "L2-NUM-DIST-TO-CORE",
+      "range": [
+        831,
+        838
+      ],
+      "home": 1465,
+      "grade": "NUM strong legacy-report",
+      "action": "RETAIN_HEAD_EXPLICIT_SCOPE",
+      "scope": "R2 low-mu gate and Type-I adjacency-specific distance-to-core density gradient. Edge: 2.643/2.113/2.205/2.004 nonmonotone; vertex: 2.452/2.009/1.841/1.754 monotone.",
+      "repair": "Explicitly preserve both adjacency modes and finite density estimand; no general monotonicity, raw-energy gradient or physical localization.",
+      "refs": [],
+      "related": [
+        1427,
+        1428,
+        1461
+      ],
+      "findings": [
+        "A-LEG-09",
+        "A-LEG-13"
+      ],
+      "evidence": "Source-reported historical result; not full producer reproduction.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_L0_L1_L2_BRIDGE_LEGACY_DSN.md",
+        "tag": "legacy-v0.7",
+        "git_blob": "e3ada31d86d7a0a5d33b39f96f22ddb80b6b79d1",
+        "decl_line": 838,
+        "decl_text": "Do not claim monotonicity without specifying adjacency mode. `[RID: L2-NUM-DIST-TO-CORE]`",
+        "statement_ranges": [
+          [
+            831,
+            838
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D6.L2",
+        "line": 1465,
+        "id": "L2-NUM-DIST-TO-CORE",
+        "old_text": "  L2-NUM-DIST-TO-CORE NUM strong legacy-report | κ₃^dens dist0/1/2/3+: edge-adj 2.643/2.113/2.205/2.004 (non-monotone); vertex-adj 2.452/2.009/1.841/1.754 (monotone)",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1465,
+          "D6.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1427,
+          "text": "LEG-L2-DEFS DEF | Type-I (D_TYPEI_GATE_PI2_v1): n_active≥2 ∧ percolation_ratio_E≥2.6 ∧ gap_ref_opp≤10⁻² (inherited thresholds) · raw κ₃ ΔE=E_ref_opp−E_ref_same · κ₃^dens=ΔE/max(1,n_active) · backbone = 2-core of Type-I adjacency graph (edge-adj ≥2 shared vertices / vertex-adj ≥1; mode mandatory) · bottleneck = in 2-core ∧ n_active=2 (confounded with n=2 by definition) · Φ_nat=median|Δφ_edge|, kicks as dφ/Φ_nat · commutator C=‖U_aU_b−U_bU_a‖_F, \"non-Abelian\" forbidden unless above noise · invariants TypeI=bottleneck+rest, bottleneck≤#{n=2}, #{n=2}+#{n≥3}=TypeI @LEGACY",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1428,
+          "text": "LEG-L2-ENSEMBLE DEF | R2_ENSEMBLE seeds 17–26 (N=10), ESM_TETRA directed ringdiag, ε_asym=0.25, flux_grow v13.2, symmetric π/2 shear; conditioned on low-μ growth-stiffness gate (KS=0.40 vs base) — not emergent RTG physics @LEGACY",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1461,
+          "text": "KAPPA3-ACTIVE-MATTER node (PREL summary ≡ Legacy L2 results) | PREL NUM: R2, N=10, stress on bottleneck hinges (n_active=2, k-core≥2); quartic E_def∝Q_opp θ⁴, Q_opp<0 (Type-I yielding); Betti-1 z~8–11 above null · Legacy detail:",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "LEGACY",
+      "id": "L2-NUM-STRESS-ANATOMY",
+      "range": [
+        840,
+        841
+      ],
+      "extra": [
+        [
+          858,
+          867
+        ]
+      ],
+      "home": 1466,
+      "grade": "NUM legacy-report; accepted archival NUM addendum",
+      "action": "RETAIN_HEAD_EXPLICIT_ESTIMAND_AND_PROVENANCE",
+      "scope": "Finite selected R2 ensemble, pooled descriptive; accepted archive refinement retains existing NUM RID. 283 selected seed-face keys, 566 two-mode rows, stored masks, unweighted mean-density/raw ratios and separately medians.",
+      "repair": "Keep all printed counts/ratios and 10/10 density versus 9/10 raw seed signs. Distinguish 169/114 count-based boundary/core from graph is_core, 137/146 edge and 154/129 vertex bottleneck/rest. Prior D6 historical 209/74 and median-ratio locator is separate; recover producer and same universe. Attribute 1200-probe reconstruction to source-reported archival work; D6's earlier 566-row replay was derived-table only. No raw-probe/core rerun here, no stronger grade or sole cause; OPEN-L2-DELTAE/NULLS stay open.",
+      "refs": [],
+      "related": [
+        1427,
+        1428,
+        1461,
+        1469,
+        1512
+      ],
+      "findings": [
+        "A-LEG-09",
+        "A-LEG-10",
+        "A-LEG-11",
+        "A-LEG-13"
+      ],
+      "evidence": "L07-D3-R2-NUM accepted archived refinement, not a new registered result; later custody/producers and matching estimand remain G5.",
+      "kind": "CLAIM_OR_LOCAL_RESULT_ID",
+      "source": {
+        "path": "dsn/RTG_L0_L1_L2_BRIDGE_LEGACY_DSN.md",
+        "tag": "legacy-v0.7",
+        "git_blob": "e3ada31d86d7a0a5d33b39f96f22ddb80b6b79d1",
+        "decl_line": 841,
+        "decl_text": "$\\kappa_3^{\\rm dens}$ shows boundary/core and bottleneck/rest differences in pooled analyses. Pooled $p$-values are descriptive only. Seed-level inference, null models, and $\\Delta E$ analysis required before this becomes `[NUM strong]`. `[RID: L2-NUM-STRESS-ANATOMY]`",
+        "statement_ranges": [
+          [
+            840,
+            841
+          ],
+          [
+            858,
+            867
+          ]
+        ]
+      },
+      "candidate_home": {
+        "layer": "D6.L2",
+        "line": 1466,
+        "id": "L2-NUM-STRESS-ANATOMY",
+        "old_text": "  L2-NUM-STRESS-ANATOMY NUM (+ accepted addendum L07-D3-R2-NUM) | pooled boundary/core and bottleneck/rest κ₃^dens differences, descriptive | addendum: 1,200 raw probes reproduce 283 Type-I keys (566 rows = 283 × 2 adjacency modes, not 566 faces); boundary = n_active≤2 (=2 inside Type-I): 169 boundary / 114 count-core; bottleneck from stored is_core ∧ n=2: edge 137 (rest 146, mean n 3.082192, mean 1/n 0.347032, harmonic null 1.440789, observed density B/R 1.390103, raw B/R 0.922742), vertex 154 (rest 129, 3.224806, 0.326873, 1.529644, 1.388486, 0.876507); boundary/count-core median ratio density 1.317077, raw 0.831162; seedwise density higher at boundary 10/10, raw lower 9/10 (exception seed 20) ⇒ normalization-confounded / density-only reading (not proved sole cause); historical 1.60 and 209 producers unidentified",
+        "type": "PROPOSED_NODE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      },
+      "prior_candidates": [
+        [
+          1466,
+          "D6.L2",
+          "NODE_HEAD_CANDIDATE"
+        ]
+      ],
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1427,
+          "text": "LEG-L2-DEFS DEF | Type-I (D_TYPEI_GATE_PI2_v1): n_active≥2 ∧ percolation_ratio_E≥2.6 ∧ gap_ref_opp≤10⁻² (inherited thresholds) · raw κ₃ ΔE=E_ref_opp−E_ref_same · κ₃^dens=ΔE/max(1,n_active) · backbone = 2-core of Type-I adjacency graph (edge-adj ≥2 shared vertices / vertex-adj ≥1; mode mandatory) · bottleneck = in 2-core ∧ n_active=2 (confounded with n=2 by definition) · Φ_nat=median|Δφ_edge|, kicks as dφ/Φ_nat · commutator C=‖U_aU_b−U_bU_a‖_F, \"non-Abelian\" forbidden unless above noise · invariants TypeI=bottleneck+rest, bottleneck≤#{n=2}, #{n=2}+#{n≥3}=TypeI @LEGACY",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1428,
+          "text": "LEG-L2-ENSEMBLE DEF | R2_ENSEMBLE seeds 17–26 (N=10), ESM_TETRA directed ringdiag, ε_asym=0.25, flux_grow v13.2, symmetric π/2 shear; conditioned on low-μ growth-stiffness gate (KS=0.40 vs base) — not emergent RTG physics @LEGACY",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1461,
+          "text": "KAPPA3-ACTIVE-MATTER node (PREL summary ≡ Legacy L2 results) | PREL NUM: R2, N=10, stress on bottleneck hinges (n_active=2, k-core≥2); quartic E_def∝Q_opp θ⁴, Q_opp<0 (Type-I yielding); Betti-1 z~8–11 above null · Legacy detail:",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1469,
+          "text": "  *LEG:v1.3-locked-labels NUM legacy-report (recovery only; downgraded SG-L2-4) | κ₃ localization at bottlenecks (R1); seed-to-seed cluster variation intrinsic; seven large vertex clusters, possible β₁≈8 (R0) (~ PREL β₁=8); Hodge ≈75.2% curvature variance topological (~ SEVENTY-FIVE node); bottleneck stress ratio ≈1.60 (null explanation L2-ALG-DENSITY-DENOMINATOR-NULL)",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        },
+        {
+          "line": 1512,
+          "text": " L2 (priority P0→P6) OPEN-L2-BOTTLENECK-MISMATCH (historical boundary 169 vs bottleneck 209; recovered 137/154 ⊂ 169; 209 producer missing) [P0] · OPEN-L2-PIPELINE / OPEN-L2-0 [P1] · OPEN-L2-DELTAE [P2] · OPEN-L2-NULLS (Null A n-matched, Null B topology-matched; \"exceptional\" needs ≥7/10 seeds >95th pct under Null B) [P3] · OPEN-L2-NONABELIAN [P4] · OPEN-L2-SEEDLEVEL / OPEN-L2-DEF [P5] · OPEN-L2-MOBILITY (IMMEDIATE: true ω,φ evolution, ≥4 seeds, Jaccard+Spearman+cosine) · OPEN-L2-PROBETOUCH · OPEN-L2-PHINAT · OPEN-L2-SEXTIC (LOW, α_max×2)",
+          "role": "DEPENDENCY_SCOPE_OR_CORRECTION_CONTEXT_NOT_ANOTHER_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 1461,
+      "old_text": "KAPPA3-ACTIVE-MATTER node (PREL summary ≡ Legacy L2 results) | PREL NUM: R2, N=10, stress on bottleneck hinges (n_active=2, k-core≥2); quartic E_def∝Q_opp θ⁴, Q_opp<0 (Type-I yielding); Betti-1 z~8–11 above null · Legacy detail:",
+      "action": "RETYPE_GROUP_CONTEXT",
+      "reason": "PREL summary is not identical to Legacy producer/estimand. Keep separate historical PREL observations and a Legacy R2 group header/typed context referencing five NUM RIDs; no second scientific node."
+    },
+    {
+      "line": 1511,
+      "old_text": " ontology OPEN-L0L1-O1 carrier · O2 recognition (→ RTG-OFN-OPEN-EVENT) · O3 emergent child · O4 feedback · O5 K, dt, γ status · O6 triad closure (→ RTG-OFN-OPEN-PRIMACY-3C, P2A/P2B) · O7 tetrahedral selection (≡ OPEN-PL-3; → PRIMACY-3C)",
+      "action": "RETYPE_RELATED_QUESTIONS",
+      "reason": "Legacy O7 and PREL OPEN-PL-3 related questions, distinct criteria and lifecycle obligations; no equality edge."
+    },
+    {
+      "line": 1515,
+      "old_text": "Pre-Legacy: OPEN-PL-1 kernel derivation (= OPEN-P0) · PL-2 Δω* scheme independence · PL-3 K₄ natural selection (≡ OPEN-L0L1-O7; → PRIMACY-3C; dead locator \"Genesis OPEN-GEN-TETH-SELECT\" shared with Legacy REQ-L07-06; GEN-OPEN-TETH-INTERP is unrelated Q_d drift) · PL-4 continuum limit of log force (→ OPEN-P3) · PL-5 meaning of decoherence threshold · PL-6 SU(3)-analog robustness · PL-7 coupling-proxy exponent C₁₂(α)=r^{−α}ℛ, α=1 or 2 · PL-8 Regge/LQG (= OPEN-P3) · PL-9 full SU(2) extension of kernel · PL-10 UV cutoff vs Planck · PL-11 CHSH multi-node, asymmetric noise · PL-12 gauging 4D corridors (GVT-1–4) · PL-13 Lorentzian signature and 3+1D from NS bifurcation (Post-v2 Roadmap 1A/1B \"highest priority\")",
+      "action": "RETYPE_RELATED_QUESTIONS",
+      "reason": "Reciprocal correction of O7=PL-3; maintain historical missing GEN locator separately."
+    }
+  ],
+  "assertions": [
+    "exact frozen PREL/LEGACY source blobs and prior inventory",
+    "Atlas and L0 index at same exact freeze",
+    "D6 and entry exact blobs",
+    "exact nine prior identities, no duplication",
+    "all nine registered source declaration locators",
+    "unique existing registered head candidates in D6 slice",
+    "prior lexical home and reference loci reconciled",
+    "all source statement range and related scope anchors",
+    "D6 existing finding links resolve",
+    "dictionary split and index ambiguity present",
+    "denominator and archive distinctions preserved",
+    "no acceptance, exclusion or applied coverage inferred",
+    "entry insertion anchors"
+  ],
+  "limitations": [
+    "This is a draft coverage-map precursor, not the edition-specific checker input or a semantic coverage PASS.",
+    "Only nine prior registered rows; unnumbered/local/OPEN alias/guard/reference populations outside this slice remain separately routed, not counted as resolved.",
+    "Other owners, unresolved custody and alternative syntax remain open. No original archive byte hash, native checker, evidence replay or independent review.",
+    "Actual use edges require G4; exact anchored edits, deduplication and proof-detail/history movement require G6; no edits to adopted Atlas or sources."
+  ]
+}

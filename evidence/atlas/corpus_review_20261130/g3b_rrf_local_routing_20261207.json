@@ -1,0 +1,396 @@
+{
+  "schema": "atlas-g3-b8b-rrf-local-routing/1",
+  "status": "DRAFT_UNAPPLIED",
+  "date": "2026-12-07",
+  "preparer": "GPTATLASOWN03",
+  "claim": "00087",
+  "draft_parent": "37c56d75a458e1396dd292032c4f772da841d8ec",
+  "freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "inputs": {
+    "source": {
+      "path": "dsn/RTG_RRF_REPRESENTATION_REGISTRY.md",
+      "blob": "99e99b50b29ea24fabd03d710013b638c64576ef",
+      "tag": "rrf-v0.9",
+      "tag_commit": "0d79defef39d8fa87ba3c84bf5d13b6d55739615"
+    },
+    "atlas": {
+      "path": "atlas/RTG_STATE_ATLAS.md",
+      "blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb"
+    },
+    "inventory": {
+      "path": "evidence/atlas/corpus_review_20261130/g3a_governance.json",
+      "blob": "737684f4552d6cce1abd34ad9f0bbda6dac88b4d"
+    },
+    "d1": {
+      "path": "records/atlas/ATLAS_CONSOLIDATION_D1_20261203.md",
+      "blob": "3f089280811944d601b8b415da54d3cc3ca82798"
+    },
+    "b4": {
+      "path": "records/atlas/ATLAS_CONSOLIDATION_G3B_RRF_20261204.md",
+      "blob": "8c517afcf1d26b34b89872c9772a7af2e275321b"
+    }
+  },
+  "checks": {
+    "description": "Exact frozen blobs and bounded structural/locator assertions, no native or scientific replay.",
+    "assertions": 11
+  },
+  "counts": {
+    "line_start_provisional": 10,
+    "inline_readout": 1,
+    "prior_local_ids": 6,
+    "prior_lifecycle_ids": 4,
+    "nonclaims": 19,
+    "unregistered_rows": 5,
+    "selected_history_rows": 3
+  },
+  "heads": [
+    {
+      "atlas_line": 158,
+      "slug": "*RRF:passive-vs-reimposed",
+      "source_loci": "74–77,430–432",
+      "role": "REKEY_EXISTING_DEF",
+      "scope": "RRF-DEF-PASSIVE-TRANSPORT; preserve simultaneous state/action/update/constraint transport. Non-identification of iterated projected map and projected return, not literal inequality without a scoped witness. A-RRF-07."
+    },
+    {
+      "atlas_line": 166,
+      "slug": "*RRF:odd-chart-root-equivalence",
+      "source_loci": "204–207",
+      "role": "REKEY_EXISTING_CONDITIONAL_ALG",
+      "scope": "RRF-ALG-ODD-ROOT-EQUIVALENCE, each regularity class separately. Equivalence is not existence; actual smooth receipt distinct, analytic OPEN."
+    },
+    {
+      "atlas_line": 167,
+      "slug": "*RRF:smooth-existence-receipt",
+      "source_loci": "198–219",
+      "role": "IMPORT_REFERENCE",
+      "scope": "DYAD-THM-SMOOTH-EMBEDDING E1/E3/E4 and smooth chart are owner theorems; E2 restricted to DX'(0)=0. Old convergence route unproved; historical/current pins distinct. No physical factor or exact finite-C^r claim."
+    },
+    {
+      "atlas_line": 175,
+      "slug": "*RRF:covariance-pair",
+      "source_loci": "289–291,338–339",
+      "role": "SPLIT_DEF_IMPORT",
+      "scope": "RRF-DEF-TYPED-COVARIANCE criterion is not the related RECOG R11 computation. Preserve paired action/observable defect versus native chart comparator; historical v0.3.14 receipt. No new owner ALG."
+    },
+    {
+      "atlas_line": 176,
+      "slug": "*RRF:S-decomposition",
+      "source_loci": "293–296",
+      "role": "REKEY_EXISTING_LOCAL_ALG",
+      "scope": "RRF-ALG-S-DECOMPOSITION; nonzero common domain and compatible branches. D1 A-RRF-05 common S-invariant domain/normalization referral remains. BR-Q2 later work not inferred as v0.9 adoption or reopened."
+    },
+    {
+      "atlas_line": 177,
+      "slug": "*RRF:symmetrisation-order",
+      "source_loci": "298",
+      "role": "IMPORT_SCOPE_GUARD",
+      "scope": "Odd iterate vs iterate of odd generator different at stated coefficient; no one-step to return transfer; historical textual DYAD use, exact current endpoint G4."
+    },
+    {
+      "atlas_line": 178,
+      "slug": "*RRF:swap-identity",
+      "source_loci": "321–339,198–219",
+      "role": "REKEY_EXISTING_ALG_SPLIT",
+      "scope": "RRF-ALG-FINITE-SWAP-TRANSPORT exact involutivity through T-h/T-L, finite commutation separate; S6, R0, smooth R and WRAPPED inversion distinct. OPEN-A has two questions, no physical action selected."
+    },
+    {
+      "atlas_line": 179,
+      "slug": "*RRF:event-transport",
+      "source_loci": "355–368",
+      "role": "SPLIT_DEF_OWNER_ALG",
+      "scope": "RRF-DEF-EVENT-TRANSPORT convention and RECOG-ALG-BTOKEN-TRANSPORT owner result distinct. Full crossing predicate, common exact map/domain and primitive clock. Native ray is reselection, smooth R shadow not established."
+    },
+    {
+      "atlas_line": 180,
+      "slug": "*RRF:alignment≠composition",
+      "source_loci": "393–399",
+      "role": "IMPORT_SCOPE_GUARD",
+      "scope": "M2-1 historical v1.20.7 pin, current v1.22 guard; no separate RID. Count-defect transport does not supply outer admissibility. Census-1 INCONCLUSIVE/INCONCLUSIVE; P2 answered, M4 design HOLD."
+    },
+    {
+      "atlas_line": 181,
+      "slug": "*RRF:F4-interface",
+      "source_loci": "450–468",
+      "role": "SPLIT_OWNER_RESULT_OPEN",
+      "scope": "RECOG-RESULT-F4-NETWORK-WELLPOSEDNESS from DEF: registry-relative not well-posed, not disproved. W1–W5 required; W3 same space, j± common-space extension separate unregistered RRF OPEN obligation, no map or birth law."
+    }
+  ],
+  "inline": [
+    {
+      "atlas_line": 173,
+      "slug": "*RRF:psi-readout",
+      "source_loci": "444–448",
+      "role": "SPLIT_SHARED_HOME",
+      "scope": "RRF DEF/readout is not OFN/FMS SESSION modulus theorem. Reduced-map classification; only not-conjugate direction transfers to full model within stated κ scope. Universal P4 proof text unreviewed by OFN; sampled κ={1,1/2,3}. |c| reflection ambiguity, phase representation-dependent, not a physical chirality/gauge selector."
+    }
+  ],
+  "local": [
+    {
+      "source_line": 74,
+      "index_line": 579,
+      "atlas_line": 158,
+      "id": "RRF-DEF-PASSIVE-TRANSPORT",
+      "role": "DEF",
+      "prior": "G3-B4 retained"
+    },
+    {
+      "source_line": 204,
+      "index_line": 583,
+      "atlas_line": 166,
+      "id": "RRF-ALG-ODD-ROOT-EQUIVALENCE",
+      "role": "ALG_CONDITIONAL",
+      "prior": "G3-B4 retained"
+    },
+    {
+      "source_line": 293,
+      "index_line": 580,
+      "atlas_line": 176,
+      "id": "RRF-ALG-S-DECOMPOSITION",
+      "role": "ALG_LOCAL",
+      "prior": "G3-B4 retained"
+    },
+    {
+      "source_line": 331,
+      "index_line": 581,
+      "atlas_line": 178,
+      "id": "RRF-ALG-FINITE-SWAP-TRANSPORT",
+      "role": "ALG",
+      "prior": "G3-B4 retained"
+    },
+    {
+      "source_line": 338,
+      "index_line": 582,
+      "atlas_line": 175,
+      "id": "RRF-DEF-TYPED-COVARIANCE",
+      "role": "DEF_DISTINCT_FROM_EXAMPLE",
+      "prior": "G3-B4 retained"
+    },
+    {
+      "source_line": 357,
+      "index_line": 584,
+      "atlas_line": 179,
+      "id": "RRF-DEF-EVENT-TRANSPORT",
+      "role": "DEF_DISTINCT_FROM_OWNER_RESULT",
+      "prior": "G3-B4 retained"
+    }
+  ],
+  "lifecycle": [
+    {
+      "source_line": 481,
+      "alias": "OPEN-A",
+      "id": "RRF-OPEN-POLE-RELABELING",
+      "status": "ACTIVE",
+      "prerequisites": [],
+      "atlas_line": 222,
+      "scope": "Both physical-identification questions; smooth existence alone insufficient."
+    },
+    {
+      "source_line": 482,
+      "alias": "OPEN-B",
+      "id": "RRF-OPEN-IDENTIFICATION-PRIMITIVE",
+      "status": "ACTIVE",
+      "prerequisites": [],
+      "atlas_line": 222,
+      "scope": "Node vs pole-role identity before canonical variables."
+    },
+    {
+      "source_line": 483,
+      "alias": "OPEN-E1",
+      "id": "RRF-OPEN-NETWORK-VARIABLES",
+      "status": "ACTIVE",
+      "prerequisites": [
+        "OPEN-B"
+      ],
+      "atlas_line": 222,
+      "scope": "Carrier/transport obligations and variables; no physical realization by registration."
+    },
+    {
+      "source_line": 484,
+      "alias": "OPEN-E2",
+      "id": "RRF-OPEN-JOINT-NF",
+      "status": "ACTIVE",
+      "prerequisites": [
+        "OPEN-E1",
+        "OPEN-B (transitive)"
+      ],
+      "atlas_line": 222,
+      "scope": "Joint constrained normal form; isolated h6 not answer."
+    }
+  ],
+  "nonclaims": [
+    {
+      "source_line": 620,
+      "atlas_route": "L109–114,222",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "No physical/primordial carrier selected."
+    },
+    {
+      "source_line": 621,
+      "atlas_route": "L178,222",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "Physical pole identification and WRAPPED match remain OPEN; bookkeeping reorientation not a candidate."
+    },
+    {
+      "source_line": 622,
+      "atlas_route": "L117",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "Cycle/history objects H_times,H2,k not identified or coupled."
+    },
+    {
+      "source_line": 623,
+      "atlas_route": "L114–115,222",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "Provisional network lock and T-net not scientific results or available transport."
+    },
+    {
+      "source_line": 624,
+      "atlas_route": "L175; G5",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "Source inspection distinct from rerun; check9 limited, verified subset not degree-ten/all pairwise/physical scope."
+    },
+    {
+      "source_line": 625,
+      "atlas_route": "L177; DYAD owner home",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "E_odd physical/consumer meaning OPEN, not resolved by odd projection."
+    },
+    {
+      "source_line": 626,
+      "atlas_route": "L112–113,166–178",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "Fixed finite h6 maps lack asserted all-order naive symmetry; VF1 degree ten scoped contrary result for Fhat. No universal other-involution no-go."
+    },
+    {
+      "source_line": 627,
+      "atlas_route": "L112–113; RECOG owner home",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "chi1 not exactly sign-invariant; m>=2 unasserted; one-return bound only."
+    },
+    {
+      "source_line": 628,
+      "atlas_route": "L115",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "Single-sheet local NF→WRAPPED domain has no deck-sheet data to reconstruct/discard."
+    },
+    {
+      "source_line": 629,
+      "atlas_route": "L179–181; RECOG owner homes",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "R_ind/R_log/E distinctions; no token/child write-through, ontological erasure or cross-branch birth."
+    },
+    {
+      "source_line": 630,
+      "atlas_route": "L178; RECOG twin home",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "Specific sinh twin not all odd healing; tanh counterexample retained; OPEN-A active."
+    },
+    {
+      "source_line": 631,
+      "atlas_route": "L166–167,178",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "Formal uniqueness vs smooth existence/uniqueness vs analytic and physical OPEN; degree-six equality only."
+    },
+    {
+      "source_line": 637,
+      "atlas_route": "L157,222",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "Proposed CND-01 not physical coincidence/merge axiom or universal exclusion."
+    },
+    {
+      "source_line": 638,
+      "atlas_route": "L153,178,222",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "Family conjugacy not identification of physical pole actions."
+    },
+    {
+      "source_line": 639,
+      "atlas_route": "L158,168; ER2B owner homes",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "Conditional additive carrier continuum not passive gauge of one physical triad; no physical threshold."
+    },
+    {
+      "source_line": 640,
+      "atlas_route": "L181",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "W1–W5 prerequisites, not registered network-memory map."
+    },
+    {
+      "source_line": 641,
+      "atlas_route": "RER reference / G5",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "Finite jet not global remainder/certificate; Stage-2 global/regional pending at frozen scope, no rerun."
+    },
+    {
+      "source_line": 642,
+      "atlas_route": "RER reference",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "F3/candidate families and factors not owner theorem imports or profiles."
+    },
+    {
+      "source_line": 643,
+      "atlas_route": "L114–115,181,222",
+      "role": "SCOPED_NONCLAIM",
+      "scope": "Provisional network profile; bridge and dependency lock OPEN; OFN/NG7B/GEN/TRIAD/UVM physical selection unresolved."
+    }
+  ],
+  "unregistered": [
+    {
+      "source_line": 588,
+      "key": "DISCRETE_PROFILE",
+      "atlas_route": "L222",
+      "role": "NOT_REGISTERED",
+      "scope": "OPEN-B identity question; no native TDR-G profile."
+    },
+    {
+      "source_line": 589,
+      "key": "MULTIPLICATIVE_REALIZATION",
+      "atlas_route": "L114–117",
+      "role": "NOT_REGISTERED",
+      "scope": "H_times native network invariant needs actual multiplicative realization and bridge."
+    },
+    {
+      "source_line": 590,
+      "key": "EFFECTIVE_GEOMETRY_PROFILE",
+      "atlas_route": "L222",
+      "role": "NOT_REGISTERED",
+      "scope": "No representation decision; deliberately last."
+    },
+    {
+      "source_line": 591,
+      "key": "INHERITANCE_FIELDS",
+      "atlas_route": "L181,222",
+      "role": "NOT_REGISTERED",
+      "scope": "Recovered GIIL v0.19 DRAFT historical, no inheritance or PRR substitution."
+    },
+    {
+      "source_line": 592,
+      "key": "ARCHIVAL_AND_PROJECTED_OBJECTS",
+      "atlas_route": "L113",
+      "role": "NOT_REGISTERED",
+      "scope": "Two distinct non-profile objects; neither is finite NF or smooth chart."
+    }
+  ],
+  "history": [
+    {
+      "source_line": 647,
+      "role": "RELEASE_HISTORY",
+      "scope": "v0.9 adopted working standard only; prior S1/S2a content and S2b structural migration; no owner result, BR-Q2 verdict or OPEN closure."
+    },
+    {
+      "source_line": 651,
+      "role": "CORRECTION_ROUTING",
+      "scope": "S2a accepted delta, S2b compaction not a scientific correction. Historical rejected/limited claims in predecessor and owner records; current operative refusals §8; no new negative inventory."
+    },
+    {
+      "source_line": 486,
+      "role": "FROZEN_BR_Q2_REFERENCE",
+      "scope": "At v0.9 freeze separately authorized question not-yet-dispositioned; not a current queue verdict. Later reconciliation belongs G7/G5; no independent action in this package."
+    }
+  ],
+  "limits": [
+    "G3-B4 profile/arrow/index inventory retained, not repeated. Local and lifecycle rows join the ten existing G3-A identities.",
+    "No exhaustive unnumbered statement scan, no new historical negative census of predecessor. §8 limits are nonclaims, not nineteen scientific FAILs.",
+    "BR-Q2 frozen reference is not live disposition; no BR-Q2 conclusion or new registration. G4 actual use, G5 proof/custody and G7 divergence remain separate.",
+    "Original 354 findings/725 identities unchanged. No applied typed-home acceptance, proof replay, independent review, canonical change, source repin, merge or adoption."
+  ]
+}

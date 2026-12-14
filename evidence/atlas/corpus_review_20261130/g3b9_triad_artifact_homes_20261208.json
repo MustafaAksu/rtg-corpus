@@ -1,0 +1,2154 @@
+{
+  "schema": "atlas-typed-home-reconciliation/1",
+  "batch": "G3-B9.7c",
+  "status": "SESSION_NONCANONICAL_DRAFT_UNAPPLIED",
+  "identity": "GPTATLASOWN04",
+  "claim": "00131",
+  "parent": "b7e1cb4eb0d9d92ce0f5e359e660c3d89b1f354f",
+  "scientific_freeze": "41f14723bd7dab301a1e2f541476e76eadadfa99",
+  "atlas": {
+    "path": "atlas/RTG_STATE_ATLAS.md",
+    "git_blob": "76755bc1f9f29d38277dd8bcc8d0ceb48b7b96cb",
+    "edition": "atlas-v0.15"
+  },
+  "sources": {
+    "TRIAD": {
+      "tag": "triad-v1.7",
+      "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+      "commit": "7568941d3d30a9091af2b63a28be9abf5d916d8a",
+      "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+      "bytes": 148551,
+      "lines_LF": 1117,
+      "manifest_sha256": "506f3403628ca01d5a904f885df055d9bfbdf1ef5e474e24e83d4797c122e64a",
+      "verification": "RECOMPUTED_GIT_BLOB"
+    }
+  },
+  "prior_inventory": {
+    "path": "evidence/atlas/corpus_review_20261130/g3a_models.json",
+    "git_blob": "f288eb6118e448bd20ef9b2cacdce4d362935bf9"
+  },
+  "D4A": {
+    "path": "records/atlas/ATLAS_CONSOLIDATION_D4A_20261203.md",
+    "git_blob": "824bf4fcb182d5900513cbbec4378db662f8f64f"
+  },
+  "B7b": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b_artifact_gap_routing_20261204.json",
+    "git_blob": "eb688de5ce6f7a79efca12aac82431e8fff293ee"
+  },
+  "prior_B9": {
+    "path": "evidence/atlas/corpus_review_20261130/g3b9_triad_lifecycle_homes_20261208.json",
+    "git_blob": "ddc9b903eb2381585e290a6f3640722f691adf5a"
+  },
+  "scope": {
+    "selected_prior_identities": 22,
+    "global_prior_identities": 725,
+    "original_findings": 354,
+    "prior_B9_rows": 179,
+    "cumulative_B9_dispositions": 201,
+    "remaining_prior_identity_rows": 524,
+    "reviewed_homes": 0,
+    "applied_homes": 0,
+    "proposed_cert_references": 11,
+    "proposed_provenance_references": 2,
+    "proposed_exclusions": 9,
+    "TRIAD_prior_rows_with_B9_dispositions": 46,
+    "TRIAD_remaining_artifact_rows": 0,
+    "route_counts": {
+      "CERT_BUNDLE": 2,
+      "HISTORICAL_ONLY": 9,
+      "PROOF_SOURCE_PLACEHOLDER": 5,
+      "SCOPED_NUM_SUPPORT": 2,
+      "SCOPED_PRODUCER": 2,
+      "SESSION_PROVENANCE": 2
+    },
+    "prior_B7b_literal_gap_rows": 16,
+    "prior_literal_evidence_mentions": 6
+  },
+  "records": [
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6U-APEX-SEED-DIAGNOSTIC-V16",
+      "home": 1031,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "CERT_BUNDLE",
+      "action": "ATTACH_EXACT_EVIDENCE_ID_WITH_LIMITS",
+      "scope": "Source-reported primary 47 exact assertions (not 47 theorems), including two policy sign checks and a domain counterexample; separate r2 point-use suite and written derivation. Historical recovered scripts and executions are separate. B7b basename candidate for manifest only, primary/companion files not located loose; exact bundle/manifest binding UNVERIFIED. Attach to leading four-case diagnostic, with scoped T6S/T6T references; not HINDEX or finite-amplitude proof, not acceptance of current consumer changes.",
+      "repair": "Retain or add exact artifact reference at named anchor with source status and evidence-role limitation. G5 actual binding, expected identity and execution checks remain pending.",
+      "findings": [
+        "A-TRIAD-03",
+        "A-TRIAD-08",
+        "A-TRIAD-11",
+        "A-TRIAD-18",
+        "A-TRIAD-23"
+      ],
+      "evidence": "Source-reported primary 47 exact assertions (not 47 theorems), including two policy sign checks and a domain counterexample; separate r2 point-use suite and written derivation. Historical recovered scripts and executions are separate. B7b basename candidate for manifest only, primary/companion files not located loose; exact bundle/manifest binding UNVERIFIED. Attach to leading four-case diagnostic, with scoped T6S/T6T references; not HINDEX or finite-amplitude proof, not acceptance of current consumer changes.",
+      "evidence_binding_state": "BUNDLE_BINDING_UNVERIFIED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 640,
+        "decl_text": "**Proof evidence:** [RID: TRIAD-ART-T6U-APEX-SEED-DIAGNOSTIC-V16], `triad_t6u_apex_source_v1_6.py`: 47 exact executable assertions, including two reference-policy sign checks and one domain counterexample; these are not 47 independent theorems. The arithmetic/assertion bodies are unchanged from reviewed r1. A separate `triad_v1_6_r2_point_use_checks.py` supports the consumer sign/GSPLIT/turn statements. Recovered historical scripts and fresh reruns have separate byte identities and limitations in §8; review findings through r4.1 remain historical; exact r4.2 sign-off is accepted and owner publication is recorded separately. Consumer state: §7.4.",
+        "statement_ranges": [
+          [
+            640,
+            640
+          ],
+          [
+            945,
+            945
+          ]
+        ],
+        "registration": [
+          {
+            "line": 640,
+            "text": "**Proof evidence:** [RID: TRIAD-ART-T6U-APEX-SEED-DIAGNOSTIC-V16], `triad_t6u_apex_source_v1_6.py`: 47 exact executable assertions, including two reference-policy sign checks and one domain counterexample; these are not 47 independent theorems. The arithmetic/assertion bodies are unchanged from reviewed r1. A separate `triad_v1_6_r2_point_use_checks.py` supports the consumer sign/GSPLIT/turn statements. Recovered historical scripts and fresh reruns have separate byte identities and limitations in §8; review findings through r4.1 remain historical; exact r4.2 sign-off is accepted and owner publication is recorded separately. Consumer state: §7.4."
+          },
+          {
+            "line": 945,
+            "text": "- [RID: TRIAD-ART-T6U-APEX-SEED-DIAGNOSTIC-V16] :: `triad_t6u_apex_source_v1_6.py` plus `triad_v1_6_r2_point_use_checks.py` and the written derivation :: **new v1.6 evidence bundle**, distinct from the three recovered historical artifacts. The primary checker retains its 47 mathematical assertions unchanged from reviewed r1; only docstring/evidence metadata are revised. Two assertions check reference-policy signs; another is an explicit domain counterexample. The companion checks the changed phase/GSPLIT/turn statements separately; exact measured counts and hashes are in `evidence/EXECUTION_MANIFEST.json` and `evidence/FILE_IDENTITIES.json`."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1031,
+        "id": "TRIAD-ART-T6U-APEX-SEED-DIAGNOSTIC-V16",
+        "old_text": "TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC ALG | sc: leading coefficients, fixed real κ≠0 | Q(V_s)=7/1024Q_s³, Q(V_c)=61/34992Q_c³ (from V_d=½B⁻¹∇_d𝒫₄, premises G₂=0, 𝒫₄=2dᵀBG_{3,d}; GEN v2.10 prints the identity as GEN-ALG-P4-DRIFT-IDENTITY; TRIAD v1.7 §7.2 still holds its gen-v2.8.7 claim-level pin — the consumer's decision, F30); I_{V_s,s}=ω_{V_s,s}=−Q_s²/16; D_birth^[s³]=−⅛Q_sI−3/32Q_sω=7/512Q_s³=2Q(V_s) (increment diagnostic ≠ seed amplitude; 𝒫₄(s,c,0)=0 while V_d≠0); Q_{d,1}^[c³]=61/34992κ⁶Q_s⁹ (O(Q_s⁶) relative); exact trial c=κQ_sJ_Qs: Q(G_{3,d}(s,c,0))=7/1024Q_s³−(5√3κ/1728)Q_s⁴+O(Q_s⁵); R_vec=√7/(32|κ|), R_Δ=√2R_vec; four cases: shear/vec √21/64≈0.0716027452 (shortfall √2/R≈19.751), shear/Δ √42/64≈0.1012615734 (13.966), recoil/vec √7/16≈0.1653594569 (8.552), recoil/Δ √14/16≈0.2338535867 (6.047); max R=√14/16, min shortfall 16/√7>6 ((16/√7)²−36=4/7) | ¬ HINDEX ratio (R_seed≢‖H_apex‖_B/‖H_in‖_B), ¬ finite amplitude, ¬ OPEN-M closure or no-cascade verdict; B₃-isometric 1.488=√((4+√7)/3) not an established source estimate; source self-sink −Q_d² does not fix every weak seed | cert triad_t6u_apex_source_v1_6.py (47 assertions) + point-use checks | >GEN-CAND-APEX-T6U (V_s=G_{3,d}^[s³](s,0,0); R_apex=√21/64 vs Q_c^seed=4/3Q_s³ — shear policy, vector-seed reading; GEN v2.10 §8 labels the case and cites the four-case maximum √14/16; GEN imports the diagnostic at [ALG], triad-v1.7 §6.17) | @§6.17",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION"
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6U-APEX-SEED-DIAGNOSTIC-V16",
+        "source_registration": [
+          {
+            "line": 640,
+            "text": "**Proof evidence:** [RID: TRIAD-ART-T6U-APEX-SEED-DIAGNOSTIC-V16], `triad_t6u_apex_source_v1_6.py`: 47 exact executable assertions, including two reference-policy sign checks and one domain counterexample; these are not 47 independent theorems. The arithmetic/assertion bodies are unchanged from reviewed r1. A separate `triad_v1_6_r2_point_use_checks.py` supports the consumer sign/GSPLIT/turn statements. Recovered historical scripts and fresh reruns have separate byte identities and limitations in §8; review findings through r4.1 remain historical; exact r4.2 sign-off is accepted and owner publication is recorded separately. Consumer state: §7.4."
+          },
+          {
+            "line": 945,
+            "text": "- [RID: TRIAD-ART-T6U-APEX-SEED-DIAGNOSTIC-V16] :: `triad_t6u_apex_source_v1_6.py` plus `triad_v1_6_r2_point_use_checks.py` and the written derivation :: **new v1.6 evidence bundle**, distinct from the three recovered historical artifacts. The primary checker retains its 47 mathematical assertions unchanged from reviewed r1; only docstring/evidence metadata are revised. Two assertions check reference-policy signs; another is an explicit domain counterexample. The companion checks the changed phase/GSPLIT/turn statements separately; exact measured counts and hashes are in `evidence/EXECUTION_MANIFEST.json` and `evidence/FILE_IDENTITIES.json`."
+          }
+        ],
+        "route": "SCOPED_CERTIFICATE",
+        "scope_note": "47 exact assertions, not 47 independent theorems; reference-policy signs and domain negative; use successor scope.",
+        "tree_locator_state": "SOME_EXTRACTED_NAMES_HAVE_CANDIDATES",
+        "source_printed_filenames": [
+          {
+            "printed_filename": "triad_t6u_apex_source_v1_6.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [],
+            "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+          },
+          {
+            "printed_filename": "triad_v1_6_r2_point_use_checks.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [],
+            "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+          },
+          {
+            "printed_filename": "evidence/EXECUTION_MANIFEST.json",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/EXECUTION_MANIFEST.json",
+                "git_blob": "cc36f9fd5e0bf6c365e5bb4f5fadb63514f442f1",
+                "size": 5382
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          },
+          {
+            "printed_filename": "evidence/FILE_IDENTITIES.json",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [],
+            "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+          }
+        ],
+        "proposed_atlas_loci": [
+          1031
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1029,
+          "text": "TRIAD-ALG-T6S-COHERENT-CONJUGATE-FAMILY ALG | J_Q facts (L1); W(J_Qs)/W(s)=i, W(c₀^[3])/W(s*)=iκQ_s; both policies leading child phase −π/2; ‖H_total‖_B=|1−g₂|; g₂∈ℝ: ‖H_total‖_B≤1 ⇔ 0≤g₂≤2 (max 1 at endpoints, 0 at g₂=1) | ¬ selection of interval; ¬ lowering; RET \"any coherent source cannot raise the norm\" | <GEN-OPEN-HINDEX (definition, D4b) | >GEN (imported as CAND), OPEN-M | @TRIAD§6.15",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1030,
+          "text": "TRIAD-ALG-T6T-JACOBI-MODE-SIGNS ALG | node-mediated edge realization Δ_AB+Δ_BC+Δ_CA=0 (telescopes, independent of 4th node); K₄: E−V+1=3 cycles, F−1=3 face constraints ⇒ three relative mode labels with independent signs (coordinate choices, not physical gauge symmetries); det[s,J_Qs]=(2√3/3)Q_s≠0 ⇒ s, J_Qs span the 2-dim B-carrier | ¬ physical transverse/third direction; ¬ source normalization | >GEN (imported as CAND; apex-slot retraction CN-01) | @§6.16",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6-ORIENTATION-NORMALIZATION-V16",
+      "home": 1021,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "CERT_BUNDLE",
+      "action": "ATTACH_EXACT_EVIDENCE_ID_WITH_LIMITS",
+      "scope": "Source reports 25 producer scripts checked against manifest, fresh T6c2/T6e outputs, audit 15/15, separate r4.2 torsion object check. Exact ZIP and output members UNVERIFIED here; B7b loose candidates for audit, torsion check and manifest only. N4a is numerator coefficient, not angular-rate coefficient; archived radial ledgers not regenerated. Preserve first-variation vs exact finite map and separate v1.7 checks. No full producer package, corrected trajectory or physical carrier verification.",
+      "repair": "Retain or add exact artifact reference at named anchor with source status and evidence-role limitation. G5 actual binding, expected identity and execution checks remain pending.",
+      "findings": [
+        "A-TRIAD-03",
+        "A-TRIAD-11",
+        "A-TRIAD-12",
+        "A-TRIAD-14",
+        "A-TRIAD-19"
+      ],
+      "evidence": "Source reports 25 producer scripts checked against manifest, fresh T6c2/T6e outputs, audit 15/15, separate r4.2 torsion object check. Exact ZIP and output members UNVERIFIED here; B7b loose candidates for audit, torsion check and manifest only. N4a is numerator coefficient, not angular-rate coefficient; archived radial ledgers not regenerated. Preserve first-variation vs exact finite map and separate v1.7 checks. No full producer package, corrected trajectory or physical carrier verification.",
+      "evidence_binding_state": "BUNDLE_BINDING_UNVERIFIED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 745,
+        "decl_text": "Evidence artifact: [RID: TRIAD-ART-T6-ORIENTATION-NORMALIZATION-V16]",
+        "statement_ranges": [
+          [
+            745,
+            745
+          ],
+          [
+            938,
+            938
+          ]
+        ],
+        "registration": [
+          {
+            "line": 745,
+            "text": "Evidence artifact: [RID: TRIAD-ART-T6-ORIENTATION-NORMALIZATION-V16]"
+          },
+          {
+            "line": 938,
+            "text": "- [RID: TRIAD-ART-T6-ORIENTATION-NORMALIZATION-V16] :: `triad_t6_producers.zip` SHA-256 `8ad574ff97938b3dac8f79f68bca0458bc0e768b3fdf5a12c46a28fafd98de69`; 25 producer scripts verified against `SHA256_MANIFEST.csv`; fresh `t6c2_out.json` SHA-256 `82451781d45e2af2bff311656b2046b02fad767ed1c2e2f5901766bd507aa414`; fresh `t6e_out.json` SHA-256 `288cd77da617a12022350f7902c01a1f4d02565298b84e101becb108f6e241db`; `triad_orientation_normalization_audit.py` SHA-256 `d5c0f698232cca6c2fe5d8321249e5d93f9bfe2c5288c7f918c3ef55d89a0e29`, 15/15 PASS, exit 0. Scope: recovered producer convention/output-type correction and corrected leading algebra; no historical trajectory rerun or physical model selection. Evidence-object clarification: N4a certifies the leading numerator coefficient (the scaled $K\\dot\\theta$ numerator), not $A_\\theta=[u^1](\\dot\\theta/Q_s)$. The pinned audit bytes remain unchanged. Its Gram test consumes the archived T-6a2/T-6c radial ledgers; the named fresh T-6c2/T-6e executions do not regenerate those radial ledgers. The separate `scripts/triad_torsion_object_check_r4_2.py` (SHA-256 `bd9ae5d5bf8ecc598b99a12f1a061d04715e5abe7a971e7ff96aa0b6930b773e`; exact count/command/exit in `evidence/EXECUTION_MANIFEST_R4_2.json`) checks numerator versus angular-rate coefficient from the recovered T-6l coefficient assignments. It is a subfile of this evidence bundle, not a new scientific RID, microscopic extraction or numerical campaign."
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1021,
+        "id": "TRIAD-ART-T6-ORIENTATION-NORMALIZATION-V16",
+        "old_text": "TRIAD-ALG-T6E-ORIENTATION-NORMALIZATION ALG·dx | producer conventions (s_η=0, s_ρ=√(Q_s/2), c_η=Ω/(√3s_ρ), c_ρ=½(c_η+I/s_ρ)): Q_sQ_c−I²=Ω², ω_raw=−Ω/√3 ⇒ ΔΩ=−√3Σ_{j≤2}r^jH_j (T-6e polynomials), not factor 1; Gram identity 2ΩΔΩ=Q_cΔQ_s+Q_sΔQ_c−2IΔI forces −√3 at r⁰,r¹,r² and rejects factor 1 at every order | typed (v1.7): the Gram relation is the first-variation (degree-3) coefficient of the exact identity Δ𝒢≡0 for actual planar pairs (weights Q_s,Q_c,I,Ω 1 and r ½; every retained r^j increment homogeneous of degree 2); the exact finite increment adds the degree-4 terms ΔQ_sΔQ_c−(ΔI)²−(ΔΩ)² and Q×(next-order increments), discarded by the retained six-step expansion; a coefficient-level identity, not an exact discrete conservation law of the six-step map; RID kept | uses archived T-6a2/T-6c radial ledgers (not regenerated) | cert triad_orientation_normalization_audit.py 15/15 | @TRIAD§6.18",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION"
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6-ORIENTATION-NORMALIZATION-V16",
+        "source_registration": [
+          {
+            "line": 745,
+            "text": "Evidence artifact: [RID: TRIAD-ART-T6-ORIENTATION-NORMALIZATION-V16]"
+          },
+          {
+            "line": 938,
+            "text": "- [RID: TRIAD-ART-T6-ORIENTATION-NORMALIZATION-V16] :: `triad_t6_producers.zip` SHA-256 `8ad574ff97938b3dac8f79f68bca0458bc0e768b3fdf5a12c46a28fafd98de69`; 25 producer scripts verified against `SHA256_MANIFEST.csv`; fresh `t6c2_out.json` SHA-256 `82451781d45e2af2bff311656b2046b02fad767ed1c2e2f5901766bd507aa414`; fresh `t6e_out.json` SHA-256 `288cd77da617a12022350f7902c01a1f4d02565298b84e101becb108f6e241db`; `triad_orientation_normalization_audit.py` SHA-256 `d5c0f698232cca6c2fe5d8321249e5d93f9bfe2c5288c7f918c3ef55d89a0e29`, 15/15 PASS, exit 0. Scope: recovered producer convention/output-type correction and corrected leading algebra; no historical trajectory rerun or physical model selection. Evidence-object clarification: N4a certifies the leading numerator coefficient (the scaled $K\\dot\\theta$ numerator), not $A_\\theta=[u^1](\\dot\\theta/Q_s)$. The pinned audit bytes remain unchanged. Its Gram test consumes the archived T-6a2/T-6c radial ledgers; the named fresh T-6c2/T-6e executions do not regenerate those radial ledgers. The separate `scripts/triad_torsion_object_check_r4_2.py` (SHA-256 `bd9ae5d5bf8ecc598b99a12f1a061d04715e5abe7a971e7ff96aa0b6930b773e`; exact count/command/exit in `evidence/EXECUTION_MANIFEST_R4_2.json`) checks numerator versus angular-rate coefficient from the recovered T-6l coefficient assignments. It is a subfile of this evidence bundle, not a new scientific RID, microscopic extraction or numerical campaign."
+          }
+        ],
+        "route": "SCOPED_CERTIFICATE",
+        "scope_note": "Registry L938: producer ZIP, fresh T6c2/T6e, 15/15 audit; N4a numerator not angular rate, archived radial ledgers distinct, r4.2 check; no trajectory rerun or selection.",
+        "tree_locator_state": "SOME_EXTRACTED_NAMES_HAVE_CANDIDATES",
+        "source_printed_filenames": [
+          {
+            "printed_filename": "triad_t6_producers.zip",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [],
+            "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+          },
+          {
+            "printed_filename": "SHA256_MANIFEST.csv",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [],
+            "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+          },
+          {
+            "printed_filename": "t6c2_out.json",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [],
+            "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+          },
+          {
+            "printed_filename": "t6e_out.json",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [],
+            "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+          },
+          {
+            "printed_filename": "triad_orientation_normalization_audit.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/triad_orientation_normalization_audit.py",
+                "git_blob": "f9d28e5e71ec4edc7b8a55714e4d14f2de67fc00",
+                "size": 5007
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          },
+          {
+            "printed_filename": "scripts/triad_torsion_object_check_r4_2.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/triad_torsion_object_check_r4_2.py",
+                "git_blob": "68f00e245a13f43905bc54f1eea4d8302ae2a5fe",
+                "size": 6259
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          },
+          {
+            "printed_filename": "evidence/EXECUTION_MANIFEST_R4_2.json",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/EXECUTION_MANIFEST_R4_2.json",
+                "git_blob": "d61303db04215fe2cb579e454cd02c235d70cfad",
+                "size": 5704
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          }
+        ],
+        "proposed_atlas_loci": [
+          1021,
+          1023
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1023,
+          "text": "TRIAD-ALG-T6L-NORMALIZED-TORSION-SIGN ALG | r=0, I=μ√uQ_s, Ω=ν√uQ_s: B_θ^corr=[u¹](μΔΩ−νΔI)/(Q_s²√u)=3K(√3μ²+2μν+3√3ν²); θ̇/Q_s=(μΔΩ−νΔI)/(KQ_s²√u); A_θ^corr=3√3μ²+6μν+9√3ν²=3√3(μ+ν/√3)²+8√3ν²>0 for (μ,ν)≠0 (any K>0); coercive (v1.7, leading coefficient only): A_θ^corr=(μ,ν)M_θ(μ,ν)ᵀ, M_θ=[[3√3,3],[3,9√3]], eigenvalues 6√3±6 ⇒ 6(√3−1)K≤A_θ^corr≤6(√3+1)K; no sign persistence at finite u or r≠0, and no trajectory, basin or global statement, without a proved uniform remainder below 6(√3−1)K; zero polynomial 9√3x²+6x+3√3, disc −288 ⇒ no real replacement of x* at leading order | ¬ finite-u, r-dependent, global flow or basin | historical mis-scaled −3μ²+(21+5√3)μν+9√3ν² ⇒ 9√3x²+(21+5√3)x−3, x*≈0.0962741296 (not a current threshold) | @§6.9",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T1-K3-PUMP",
+      "home": 1003,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "PROOF_SOURCE_PLACEHOLDER",
+      "action": "RETAIN_EXACT_EVIDENCE_ID_WITH_LIMITS",
+      "scope": "Owner requests proof-source reference, not an available certified producer. Limited isolated quartic pump extraction +1/4 Q_s² and full-return healing comparison; original source UNVERIFIED. Prior D4A F11/F12 correspondence open; matching coefficient or recovered different graph-force producer does not identify T1 with full return or establish 96:1/global K3 explosiveness.",
+      "repair": "Retain or add exact artifact reference at named anchor with source status and evidence-role limitation. G5 actual binding, expected identity and execution checks remain pending.",
+      "findings": [
+        "A-TRIAD-01",
+        "A-TRIAD-03",
+        "A-TRIAD-21"
+      ],
+      "evidence": "Owner requests proof-source reference, not an available certified producer. Limited isolated quartic pump extraction +1/4 Q_s² and full-return healing comparison; original source UNVERIFIED. Prior D4A F11/F12 correspondence open; matching coefficient or recovered different graph-force producer does not identify T1 with full return or establish 96:1/global K3 explosiveness.",
+      "evidence_binding_state": "PROOF_SOURCE_REQUIRED_UNVERIFIED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 919,
+        "decl_text": "- [RID: TRIAD-ART-T1-K3-PUMP] :: T-1 quartic secular pump extraction and full-return healing comparison :: `[ALG]` `[scope: limited]` — proof-source reference required",
+        "statement_ranges": [
+          [
+            919,
+            919
+          ]
+        ],
+        "registration": [
+          {
+            "line": 919,
+            "text": "- [RID: TRIAD-ART-T1-K3-PUMP] :: T-1 quartic secular pump extraction and full-return healing comparison :: `[ALG]` `[scope: limited]` — proof-source reference required"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1003,
+        "id": "TRIAD-ART-T1-K3-PUMP",
+        "old_text": "*TRIAD:T1-pump ALG | sc: limited extraction | isolated quartic pump coefficient +¼Q_s²; global K₃ explosiveness withdrawn/not established | art TRIAD-ART-T1-K3-PUMP | ~ GEN-ART-DELTA-QS-SHADOW leading ¼Q_s² (L5 F12) | @TRIAD§6.1",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION"
+      },
+      "prior_candidates": [
+        [
+          1003,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T2B-DIAG-BIRTH",
+      "home": 910,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "PROOF_SOURCE_PLACEHOLDER",
+      "action": "RETAIN_EXACT_EVIDENCE_ID_WITH_LIMITS",
+      "scope": "Owner requests proof-source reference; rigid diagonal birth gauge and implemented loading family only. Initial lift positivity not a general full birth law, physical selection, or proof of global escape. Exact original proof-source UNVERIFIED.",
+      "repair": "Retain or add exact artifact reference at named anchor with source status and evidence-role limitation. G5 actual binding, expected identity and execution checks remain pending.",
+      "findings": [
+        "A-TRIAD-01",
+        "A-TRIAD-15",
+        "A-TRIAD-23"
+      ],
+      "evidence": "Owner requests proof-source reference; rigid diagonal birth gauge and implemented loading family only. Initial lift positivity not a general full birth law, physical selection, or proof of global escape. Exact original proof-source UNVERIFIED.",
+      "evidence_binding_state": "PROOF_SOURCE_REQUIRED_UNVERIFIED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 920,
+        "decl_text": "- [RID: TRIAD-ART-T2B-DIAG-BIRTH] :: T-2b rigid diagonal birth-gauge lift audit :: `[ALG]` `[scope: rigid diagonal birth gauge / implemented loading family]` — proof-source reference required",
+        "statement_ranges": [
+          [
+            920,
+            920
+          ]
+        ],
+        "registration": [
+          {
+            "line": 920,
+            "text": "- [RID: TRIAD-ART-T2B-DIAG-BIRTH] :: T-2b rigid diagonal birth-gauge lift audit :: `[ALG]` `[scope: rigid diagonal birth gauge / implemented loading family]` — proof-source reference required"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 910,
+        "id": "TRIAD-ART-T2B-DIAG-BIRTH",
+        "old_text": "*TRIAD:T2b ALG | sc: rigid diagonal birth gauge / implemented loading family | initial lift positive; Healing Valley obstruction removed at initial-lift level | art TRIAD-ART-T2B-DIAG-BIRTH | @TRIAD§6.1",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION"
+      },
+      "prior_candidates": [
+        [
+          910,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 880,
+          "text": "TRIAD models (SG-3; never mixed without explicit transport) | M_root: state (Q_s,Q_c,I_sc,r), branch σ=±1, Ω=σ√(Q_sQ_c−I_sc²) derived ⇒ K≡1; guards Q_s=0, Q_c=0, r=0, ℬ_root: Q_sQ_c−I_sc²=0 (branch event, not annihilation) · M_orient^hist independent orientation with raw determinant increment as normalized rate (mis-scaled, historical) · M_orient^corr Ω̇=−√3ω̇_raw, formal 5-variable extension, coefficient level, no physical K<1 carrier; the off-root extension is not unique — (a) literal ΔQ_c^(1)=Q_cq₁ with independent Q_c, (b) Q_c-free (Q_c replaced by Q̂_c=(I_sc²+Ω²)/Q_s) — root-equivalent, fixed only by the T-6r contract C3; time = continuous coefficient-ODE time in six-step-block units, not the exact discrete six-step map · M_j2^hist root-reclosed K≡1 session sweep (script/log lost) · Race-A reduced apex model, T-2b diagonal birth gauge d_ρ=−r/√21, d_η=2r/√21, d_z=r/√3, Q_d=r²",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T4H-ESCAPE",
+      "home": 1005,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "PROOF_SOURCE_PLACEHOLDER",
+      "action": "RETAIN_EXACT_EVIDENCE_ID_WITH_LIMITS",
+      "scope": "Owner requests proof-source reference for NUM reduced Race-A finite-Q_d escape computation. Reported threshold is model-bound, not pump/healing crossing, universal physical boundary or analytically proven threshold; original script/output UNVERIFIED.",
+      "repair": "Retain or add exact artifact reference at named anchor with source status and evidence-role limitation. G5 actual binding, expected identity and execution checks remain pending.",
+      "findings": [
+        "A-TRIAD-01",
+        "A-TRIAD-19",
+        "A-TRIAD-21"
+      ],
+      "evidence": "Owner requests proof-source reference for NUM reduced Race-A finite-Q_d escape computation. Reported threshold is model-bound, not pump/healing crossing, universal physical boundary or analytically proven threshold; original script/output UNVERIFIED.",
+      "evidence_binding_state": "PROOF_SOURCE_REQUIRED_UNVERIFIED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 921,
+        "decl_text": "- [RID: TRIAD-ART-T4H-ESCAPE] :: T-4h reduced Race-A finite-$Q_d$ escape-threshold computation :: `[NUM]` — proof-source reference required",
+        "statement_ranges": [
+          [
+            921,
+            921
+          ]
+        ],
+        "registration": [
+          {
+            "line": 921,
+            "text": "- [RID: TRIAD-ART-T4H-ESCAPE] :: T-4h reduced Race-A finite-$Q_d$ escape-threshold computation :: `[NUM]` — proof-source reference required"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1005,
+        "id": "TRIAD-ART-T4H-ESCAPE",
+        "old_text": "*TRIAD:T4h-escape NUM | Q_{s,*}^escape≈0.6594477844 in reduced Race-A model; not pump/healing crossing (SG-2) | art TRIAD-ART-T4H-ESCAPE | @§6.1",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION"
+      },
+      "prior_candidates": [
+        [
+          1005,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6A-RETURN",
+      "home": 1008,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "PROOF_SOURCE_PLACEHOLDER",
+      "action": "RETAIN_EXACT_EVIDENCE_ID_WITH_LIMITS",
+      "scope": "Owner requests proof-source reference for six-step diagonal return and orthogonal Race-A reduction. Prior axis-restricted independent quartic/Gram reconstruction is separate from original producer/radial ledger recovery. Exact original source/output UNVERIFIED. 961/75 threshold only displayed r³ coefficient on positive-Omega orthogonal axis, not whole root carrier or net forcing.",
+      "repair": "Retain or add exact artifact reference at named anchor with source status and evidence-role limitation. G5 actual binding, expected identity and execution checks remain pending.",
+      "findings": [
+        "A-TRIAD-01",
+        "A-TRIAD-09",
+        "A-TRIAD-10",
+        "A-TRIAD-11",
+        "A-TRIAD-12"
+      ],
+      "evidence": "Owner requests proof-source reference for six-step diagonal return and orthogonal Race-A reduction. Prior axis-restricted independent quartic/Gram reconstruction is separate from original producer/radial ledger recovery. Exact original source/output UNVERIFIED. 961/75 threshold only displayed r³ coefficient on positive-Omega orthogonal axis, not whole root carrier or net forcing.",
+      "evidence_binding_state": "PROOF_SOURCE_REQUIRED_UNVERIFIED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 922,
+        "decl_text": "- [RID: TRIAD-ART-T6A-RETURN] :: T-6a0/T-6a1/T-6a2 six-step diagonal return and orthogonal Race-A reduction :: `[ALG]` `[scope: diagnostic]` — proof-source reference required",
+        "statement_ranges": [
+          [
+            922,
+            922
+          ]
+        ],
+        "registration": [
+          {
+            "line": 922,
+            "text": "- [RID: TRIAD-ART-T6A-RETURN] :: T-6a0/T-6a1/T-6a2 six-step diagonal return and orthogonal Race-A reduction :: `[ALG]` `[scope: diagnostic]` — proof-source reference required"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1008,
+        "id": "TRIAD-ART-T6A-RETURN",
+        "old_text": "*TRIAD:T6a1 ALG·dx | ΔQ_i=ΔQ_i^(0)+rΔQ_i^(1)+r²ΔQ_i^(2); r¹ parity-breaking channel survives six steps; ΔQ_d=r²D₂+r³D₃+r⁴D₄, D₄=−32; r³ coefficient positive iff u>961/75≈12.8133 (necessary only) | art TRIAD-ART-T6A-RETURN | @§6.3",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION"
+      },
+      "prior_candidates": [
+        [
+          1008,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1011,
+          "text": "*TRIAD:T6d-ledger ALG·dx (M_root, Ω derived, I≡I_sc) | ΔQ_s^(0)=−18I²+18IQ_s−12√3IΩ−24Q_s²+6√3Q_sΩ−6Ω²; ΔQ_s^(1)=−(6√42/7)Q_s^{3/2}; ΔQ_s^(2)=−(26/7)Q_s; ΔQ_c^(0)=(6/Q_s²)[−4I⁴−8I²Ω²+Q_s²(−3I²+2√3IΩ−Ω²)+Q_s(3I³−√3I²Ω+3IΩ²−√3Ω³)−4Ω⁴]; ΔQ_c^(1)=(6Q_c/(7√Q_s))(5√14Ω−√42I); ΔQ_c^(2)=(2/(7Q_s))(−13I²+20√3IΩ−57Ω²); ΔI^(0)=(3/Q_s)[−7I³−3√3I²Ω−7IΩ²+Q_s(6I²−7IQ_s+3√3Q_sΩ+2Ω²)−3√3Ω³]; ΔI^(1)=(−3√42I²−6√14IΩ+3Q_s(−√42I+7√14Ω)+7√42Ω²)/(7√Q_s); ΔI^(2)=−(26/7)I+(20√3/7)Ω; ΔQ_d^(2)=(8/(7Q_s))(−17I²+3√3IΩ−17Q_s²−4Ω²); ΔQ_d^(3)=(2/(21√Q_s))(−31√42I−31√42Q_s+15√14Ω); D₄=−32 | ODE Q̇=ΔQ, İ=ΔI, ṙ=ΔQ_d/(2r), Ω reclosed each step; no independent Ω̇ | @§6.4",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1021,
+          "text": "TRIAD-ALG-T6E-ORIENTATION-NORMALIZATION ALG·dx | producer conventions (s_η=0, s_ρ=√(Q_s/2), c_η=Ω/(√3s_ρ), c_ρ=½(c_η+I/s_ρ)): Q_sQ_c−I²=Ω², ω_raw=−Ω/√3 ⇒ ΔΩ=−√3Σ_{j≤2}r^jH_j (T-6e polynomials), not factor 1; Gram identity 2ΩΔΩ=Q_cΔQ_s+Q_sΔQ_c−2IΔI forces −√3 at r⁰,r¹,r² and rejects factor 1 at every order | typed (v1.7): the Gram relation is the first-variation (degree-3) coefficient of the exact identity Δ𝒢≡0 for actual planar pairs (weights Q_s,Q_c,I,Ω 1 and r ½; every retained r^j increment homogeneous of degree 2); the exact finite increment adds the degree-4 terms ΔQ_sΔQ_c−(ΔI)²−(ΔΩ)² and Q×(next-order increments), discarded by the retained six-step expansion; a coefficient-level identity, not an exact discrete conservation law of the six-step map; RID kept | uses archived T-6a2/T-6c radial ledgers (not regenerated) | cert triad_orientation_normalization_audit.py 15/15 | @TRIAD§6.18",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6C-CROSSPHASE",
+      "home": 1011,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "SCOPED_PRODUCER",
+      "action": "ATTACH_EXACT_EVIDENCE_ID_WITH_LIMITS",
+      "scope": "Owner reports recovered T6c2 patched source at evidence/triad/scripts from 9df0319, expected SHA-256 printed; not rerun in v1.7. Prior B7b exact path locator and D4A prior hash observations retained, not new authentication. Normalized Ω and ΔI extraction only; independent restricted calculation and source-reported earlier fresh output distinct. No arbitrary-carrier descent, complete radial regeneration or trajectory certificate.",
+      "repair": "Retain or add exact artifact reference at named anchor with source status and evidence-role limitation. G5 actual binding, expected identity and execution checks remain pending.",
+      "findings": [
+        "A-TRIAD-03",
+        "A-TRIAD-10",
+        "A-TRIAD-11",
+        "A-TRIAD-12"
+      ],
+      "evidence": "Owner reports recovered T6c2 patched source at evidence/triad/scripts from 9df0319, expected SHA-256 printed; not rerun in v1.7. Prior B7b exact path locator and D4A prior hash observations retained, not new authentication. Normalized Ω and ΔI extraction only; independent restricted calculation and source-reported earlier fresh output distinct. No arbitrary-carrier descent, complete radial regeneration or trajectory certificate.",
+      "evidence_binding_state": "SOURCE_REPORTED_RECOVERY_PRIOR_LOCATORS_ONLY",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 923,
+        "decl_text": "- [RID: TRIAD-ART-T6C-CROSSPHASE] :: `tetrahedral_six_step_cross_phase_t6c2_patched.py` :: recovered bytes SHA-256 `afb4525ccc2f459964fc3e9acade004f2aa61c03be2366f125cef63fc466d80e`; in the repository at `evidence/triad/scripts/` (recovered from commit `9df0319`; hash equal; not rerun in v1.7); T-6c2 $\\Delta I_{sc}$ extraction in normalized producer variable $\\Omega$ :: `[ALG]` `[scope: diagnostic]`",
+        "statement_ranges": [
+          [
+            923,
+            923
+          ]
+        ],
+        "registration": [
+          {
+            "line": 923,
+            "text": "- [RID: TRIAD-ART-T6C-CROSSPHASE] :: `tetrahedral_six_step_cross_phase_t6c2_patched.py` :: recovered bytes SHA-256 `afb4525ccc2f459964fc3e9acade004f2aa61c03be2366f125cef63fc466d80e`; in the repository at `evidence/triad/scripts/` (recovered from commit `9df0319`; hash equal; not rerun in v1.7); T-6c2 $\\Delta I_{sc}$ extraction in normalized producer variable $\\Omega$ :: `[ALG]` `[scope: diagnostic]`"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1011,
+        "id": "TRIAD-ART-T6C-CROSSPHASE",
+        "old_text": "*TRIAD:T6d-ledger ALG·dx (M_root, Ω derived, I≡I_sc) | ΔQ_s^(0)=−18I²+18IQ_s−12√3IΩ−24Q_s²+6√3Q_sΩ−6Ω²; ΔQ_s^(1)=−(6√42/7)Q_s^{3/2}; ΔQ_s^(2)=−(26/7)Q_s; ΔQ_c^(0)=(6/Q_s²)[−4I⁴−8I²Ω²+Q_s²(−3I²+2√3IΩ−Ω²)+Q_s(3I³−√3I²Ω+3IΩ²−√3Ω³)−4Ω⁴]; ΔQ_c^(1)=(6Q_c/(7√Q_s))(5√14Ω−√42I); ΔQ_c^(2)=(2/(7Q_s))(−13I²+20√3IΩ−57Ω²); ΔI^(0)=(3/Q_s)[−7I³−3√3I²Ω−7IΩ²+Q_s(6I²−7IQ_s+3√3Q_sΩ+2Ω²)−3√3Ω³]; ΔI^(1)=(−3√42I²−6√14IΩ+3Q_s(−√42I+7√14Ω)+7√42Ω²)/(7√Q_s); ΔI^(2)=−(26/7)I+(20√3/7)Ω; ΔQ_d^(2)=(8/(7Q_s))(−17I²+3√3IΩ−17Q_s²−4Ω²); ΔQ_d^(3)=(2/(21√Q_s))(−31√42I−31√42Q_s+15√14Ω); D₄=−32 | ODE Q̇=ΔQ, İ=ΔI, ṙ=ΔQ_d/(2r), Ω reclosed each step; no independent Ω̇ | @§6.4",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION"
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6C-CROSSPHASE",
+        "source_registration": [
+          {
+            "line": 923,
+            "text": "- [RID: TRIAD-ART-T6C-CROSSPHASE] :: `tetrahedral_six_step_cross_phase_t6c2_patched.py` :: recovered bytes SHA-256 `afb4525ccc2f459964fc3e9acade004f2aa61c03be2366f125cef63fc466d80e`; in the repository at `evidence/triad/scripts/` (recovered from commit `9df0319`; hash equal; not rerun in v1.7); T-6c2 $\\Delta I_{sc}$ extraction in normalized producer variable $\\Omega$ :: `[ALG]` `[scope: diagnostic]`"
+          }
+        ],
+        "route": "SCOPED_CERTIFICATE",
+        "scope_note": "Recovered producer script, normalized Omega extraction, no v1.7 rerun.",
+        "tree_locator_state": "ALL_EXTRACTED_NAMES_HAVE_CANDIDATES",
+        "source_printed_filenames": [
+          {
+            "printed_filename": "tetrahedral_six_step_cross_phase_t6c2_patched.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "evidence/triad/scripts/tetrahedral_six_step_cross_phase_t6c2_patched.py",
+                "git_blob": "3a652e08888fdd75c8473e89bcddcef7104f0f20",
+                "size": 6219
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          }
+        ],
+        "proposed_atlas_loci": [
+          1011,
+          1021
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1021,
+          "text": "TRIAD-ALG-T6E-ORIENTATION-NORMALIZATION ALG·dx | producer conventions (s_η=0, s_ρ=√(Q_s/2), c_η=Ω/(√3s_ρ), c_ρ=½(c_η+I/s_ρ)): Q_sQ_c−I²=Ω², ω_raw=−Ω/√3 ⇒ ΔΩ=−√3Σ_{j≤2}r^jH_j (T-6e polynomials), not factor 1; Gram identity 2ΩΔΩ=Q_cΔQ_s+Q_sΔQ_c−2IΔI forces −√3 at r⁰,r¹,r² and rejects factor 1 at every order | typed (v1.7): the Gram relation is the first-variation (degree-3) coefficient of the exact identity Δ𝒢≡0 for actual planar pairs (weights Q_s,Q_c,I,Ω 1 and r ½; every retained r^j increment homogeneous of degree 2); the exact finite increment adds the degree-4 terms ΔQ_sΔQ_c−(ΔI)²−(ΔΩ)² and Q×(next-order increments), discarded by the retained six-step expansion; a coefficient-level identity, not an exact discrete conservation law of the six-step map; RID kept | uses archived T-6a2/T-6c radial ledgers (not regenerated) | cert triad_orientation_normalization_audit.py 15/15 | @TRIAD§6.18",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6E-OMEGA",
+      "home": 1021,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "SCOPED_PRODUCER",
+      "action": "ATTACH_EXACT_EVIDENCE_ID_WITH_LIMITS",
+      "scope": "Owner reports recovered raw determinant script with expected SHA-256. Prior B7b upload path locator and D4A prior recovery retained; no fresh hash or execution. Raw ω increment, not normalized Ω rate (−√3 factor); original output identity/package separate from recovered script. No historical factor-1 interpretation or corrected trajectory.",
+      "repair": "Retain or add exact artifact reference at named anchor with source status and evidence-role limitation. G5 actual binding, expected identity and execution checks remain pending.",
+      "findings": [
+        "A-TRIAD-03",
+        "A-TRIAD-11",
+        "A-TRIAD-12",
+        "A-TRIAD-14"
+      ],
+      "evidence": "Owner reports recovered raw determinant script with expected SHA-256. Prior B7b upload path locator and D4A prior recovery retained; no fresh hash or execution. Raw ω increment, not normalized Ω rate (−√3 factor); original output identity/package separate from recovered script. No historical factor-1 interpretation or corrected trajectory.",
+      "evidence_binding_state": "SOURCE_REPORTED_RECOVERY_PRIOR_LOCATORS_ONLY",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 924,
+        "decl_text": "- [RID: TRIAD-ART-T6E-OMEGA] :: `tetrahedral_six_step_omega_t6e.py` :: recovered bytes SHA-256 `98e4b0b033c2592b6a084006ab51283092238f291f5b455f1aa2e23b7af82d59`; raw determinant extraction retained, downstream normalized-rate interpretation corrected :: `[ALG]` `[scope: diagnostic]`",
+        "statement_ranges": [
+          [
+            924,
+            924
+          ]
+        ],
+        "registration": [
+          {
+            "line": 924,
+            "text": "- [RID: TRIAD-ART-T6E-OMEGA] :: `tetrahedral_six_step_omega_t6e.py` :: recovered bytes SHA-256 `98e4b0b033c2592b6a084006ab51283092238f291f5b455f1aa2e23b7af82d59`; raw determinant extraction retained, downstream normalized-rate interpretation corrected :: `[ALG]` `[scope: diagnostic]`"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1021,
+        "id": "TRIAD-ART-T6E-OMEGA",
+        "old_text": "TRIAD-ALG-T6E-ORIENTATION-NORMALIZATION ALG·dx | producer conventions (s_η=0, s_ρ=√(Q_s/2), c_η=Ω/(√3s_ρ), c_ρ=½(c_η+I/s_ρ)): Q_sQ_c−I²=Ω², ω_raw=−Ω/√3 ⇒ ΔΩ=−√3Σ_{j≤2}r^jH_j (T-6e polynomials), not factor 1; Gram identity 2ΩΔΩ=Q_cΔQ_s+Q_sΔQ_c−2IΔI forces −√3 at r⁰,r¹,r² and rejects factor 1 at every order | typed (v1.7): the Gram relation is the first-variation (degree-3) coefficient of the exact identity Δ𝒢≡0 for actual planar pairs (weights Q_s,Q_c,I,Ω 1 and r ½; every retained r^j increment homogeneous of degree 2); the exact finite increment adds the degree-4 terms ΔQ_sΔQ_c−(ΔI)²−(ΔΩ)² and Q×(next-order increments), discarded by the retained six-step expansion; a coefficient-level identity, not an exact discrete conservation law of the six-step map; RID kept | uses archived T-6a2/T-6c radial ledgers (not regenerated) | cert triad_orientation_normalization_audit.py 15/15 | @TRIAD§6.18",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION"
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6E-OMEGA",
+        "source_registration": [
+          {
+            "line": 924,
+            "text": "- [RID: TRIAD-ART-T6E-OMEGA] :: `tetrahedral_six_step_omega_t6e.py` :: recovered bytes SHA-256 `98e4b0b033c2592b6a084006ab51283092238f291f5b455f1aa2e23b7af82d59`; raw determinant extraction retained, downstream normalized-rate interpretation corrected :: `[ALG]` `[scope: diagnostic]`"
+          }
+        ],
+        "route": "SCOPED_CERTIFICATE",
+        "scope_note": "Recovered raw determinant script, corrected interpretation; not proof of factor1 rate.",
+        "tree_locator_state": "ALL_EXTRACTED_NAMES_HAVE_CANDIDATES",
+        "source_printed_filenames": [
+          {
+            "printed_filename": "tetrahedral_six_step_omega_t6e.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/tetrahedral_six_step_omega_t6e.py",
+                "git_blob": "de83f3d821f0c1f4bdcdb0492612cfb1510a820b",
+                "size": 6014
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          }
+        ],
+        "proposed_atlas_loci": [
+          1021
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1011,
+          "text": "*TRIAD:T6d-ledger ALG·dx (M_root, Ω derived, I≡I_sc) | ΔQ_s^(0)=−18I²+18IQ_s−12√3IΩ−24Q_s²+6√3Q_sΩ−6Ω²; ΔQ_s^(1)=−(6√42/7)Q_s^{3/2}; ΔQ_s^(2)=−(26/7)Q_s; ΔQ_c^(0)=(6/Q_s²)[−4I⁴−8I²Ω²+Q_s²(−3I²+2√3IΩ−Ω²)+Q_s(3I³−√3I²Ω+3IΩ²−√3Ω³)−4Ω⁴]; ΔQ_c^(1)=(6Q_c/(7√Q_s))(5√14Ω−√42I); ΔQ_c^(2)=(2/(7Q_s))(−13I²+20√3IΩ−57Ω²); ΔI^(0)=(3/Q_s)[−7I³−3√3I²Ω−7IΩ²+Q_s(6I²−7IQ_s+3√3Q_sΩ+2Ω²)−3√3Ω³]; ΔI^(1)=(−3√42I²−6√14IΩ+3Q_s(−√42I+7√14Ω)+7√42Ω²)/(7√Q_s); ΔI^(2)=−(26/7)I+(20√3/7)Ω; ΔQ_d^(2)=(8/(7Q_s))(−17I²+3√3IΩ−17Q_s²−4Ω²); ΔQ_d^(3)=(2/(21√Q_s))(−31√42I−31√42Q_s+15√14Ω); D₄=−32 | ODE Q̇=ΔQ, İ=ΔI, ṙ=ΔQ_d/(2r), Ω reclosed each step; no independent Ω̇ | @§6.4",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1023,
+          "text": "TRIAD-ALG-T6L-NORMALIZED-TORSION-SIGN ALG | r=0, I=μ√uQ_s, Ω=ν√uQ_s: B_θ^corr=[u¹](μΔΩ−νΔI)/(Q_s²√u)=3K(√3μ²+2μν+3√3ν²); θ̇/Q_s=(μΔΩ−νΔI)/(KQ_s²√u); A_θ^corr=3√3μ²+6μν+9√3ν²=3√3(μ+ν/√3)²+8√3ν²>0 for (μ,ν)≠0 (any K>0); coercive (v1.7, leading coefficient only): A_θ^corr=(μ,ν)M_θ(μ,ν)ᵀ, M_θ=[[3√3,3],[3,9√3]], eigenvalues 6√3±6 ⇒ 6(√3−1)K≤A_θ^corr≤6(√3+1)K; no sign persistence at finite u or r≠0, and no trajectory, basin or global statement, without a proved uniform remainder below 6(√3−1)K; zero polynomial 9√3x²+6x+3√3, disc −288 ⇒ no real replacement of x* at leading order | ¬ finite-u, r-dependent, global flow or basin | historical mis-scaled −3μ²+(21+5√3)μν+9√3ν² ⇒ 9√3x²+(21+5√3)x−3, x*≈0.0962741296 (not a current threshold) | @§6.9",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6G-SQUARES",
+      "home": 1024,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "PROOF_SOURCE_PLACEHOLDER",
+      "action": "RETAIN_EXACT_EVIDENCE_ID_WITH_LIMITS",
+      "scope": "Owner requests proof-source reference for diagnostic fixed-expression squares A₂≤0, B₁≤0. Printed identities retained under stated free-Q_c/large-u reading; original proof-source UNVERIFIED. No stable K4 self-limitation, finite-u corrected-flow or full stability from the squares.",
+      "repair": "Retain or add exact artifact reference at named anchor with source status and evidence-role limitation. G5 actual binding, expected identity and execution checks remain pending.",
+      "findings": [
+        "A-TRIAD-01",
+        "A-TRIAD-12",
+        "A-TRIAD-19",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Owner requests proof-source reference for diagnostic fixed-expression squares A₂≤0, B₁≤0. Printed identities retained under stated free-Q_c/large-u reading; original proof-source UNVERIFIED. No stable K4 self-limitation, finite-u corrected-flow or full stability from the squares.",
+      "evidence_binding_state": "PROOF_SOURCE_REQUIRED_UNVERIFIED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 925,
+        "decl_text": "- [RID: TRIAD-ART-T6G-SQUARES] :: T-6g large-$u$ self-limiting square identities $A_2\\le0$, $B_1\\le0$ :: `[ALG]` `[scope: diagnostic]` — proof-source reference required",
+        "statement_ranges": [
+          [
+            925,
+            925
+          ]
+        ],
+        "registration": [
+          {
+            "line": 925,
+            "text": "- [RID: TRIAD-ART-T6G-SQUARES] :: T-6g large-$u$ self-limiting square identities $A_2\\le0$, $B_1\\le0$ :: `[ALG]` `[scope: diagnostic]` — proof-source reference required"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1024,
+        "id": "TRIAD-ART-T6G-SQUARES",
+        "old_text": "*TRIAD:T6g ALG·dx | free-Q_c large-u squares A₂=−6(μ−√3ν)²≤0, B₁=−6(√3μ+ν)²≤0; role in corrected dynamics not drawn | art TRIAD-ART-T6G-SQUARES | @§6.8",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION"
+      },
+      "prior_candidates": [
+        [
+          1024,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1075,
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6B-ODE",
+      "home": 1010,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "SCOPED_NUM_SUPPORT",
+      "action": "ATTACH_EXACT_EVIDENCE_ID_WITH_LIMITS",
+      "scope": "Orthogonal Race-A axis-reduced Radau ODE diagnostic. No loose filename match in prior B7b, archive members uninspected, original producer/output UNVERIFIED. Tested decay near-origin and no positive fixed point found in tested slice, not proved nonexistence or a result for general root or corrected model.",
+      "repair": "Retain or add exact artifact reference at named anchor with source status and evidence-role limitation. G5 actual binding, expected identity and execution checks remain pending.",
+      "findings": [
+        "A-TRIAD-09",
+        "A-TRIAD-19",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Orthogonal Race-A axis-reduced Radau ODE diagnostic. No loose filename match in prior B7b, archive members uninspected, original producer/output UNVERIFIED. Tested decay near-origin and no positive fixed point found in tested slice, not proved nonexistence or a result for general root or corrected model.",
+      "evidence_binding_state": "ORIGINAL_RUN_UNVERIFIED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 928,
+        "decl_text": "- [RID: TRIAD-ART-T6B-ODE] :: `t6b_orthogonal_ode.py` :: Radau ODE for orthogonal Race-A axis-reduced system; T-6b protocol :: `[NUM]` `[scope: diagnostic]`",
+        "statement_ranges": [
+          [
+            928,
+            928
+          ]
+        ],
+        "registration": [
+          {
+            "line": 928,
+            "text": "- [RID: TRIAD-ART-T6B-ODE] :: `t6b_orthogonal_ode.py` :: Radau ODE for orthogonal Race-A axis-reduced system; T-6b protocol :: `[NUM]` `[scope: diagnostic]`"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1010,
+        "id": "TRIAD-ART-T6B-ODE",
+        "old_text": "*TRIAD:T6b NUM·dx | orthogonal-axis ODE: tested trajectories decay to near-origin boundary; no positive finite fixed point in that slice | @§6.3",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION"
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6B-ODE",
+        "source_registration": [
+          {
+            "line": 928,
+            "text": "- [RID: TRIAD-ART-T6B-ODE] :: `t6b_orthogonal_ode.py` :: Radau ODE for orthogonal Race-A axis-reduced system; T-6b protocol :: `[NUM]` `[scope: diagnostic]`"
+          }
+        ],
+        "route": "NUMERICAL_SUPPORT",
+        "scope_note": "Orthogonal Race-A ODE diagnostic only.",
+        "tree_locator_state": "NO_EXTRACTED_NAME_HAS_CANDIDATE",
+        "source_printed_filenames": [
+          {
+            "printed_filename": "t6b_orthogonal_ode.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [],
+            "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+          }
+        ],
+        "proposed_atlas_loci": [
+          1010
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6D-ODE",
+      "home": 1018,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_CERT_REFERENCE",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "SCOPED_NUM_SUPPORT",
+      "action": "ATTACH_EXACT_EVIDENCE_ID_WITH_LIMITS",
+      "scope": "Generalized four-variable root-closed Radau ODE with event guards (T6d/T6d2). Original producer/output UNVERIFIED; prior B7b no loose match. Retain positive-amplitude root-contact and tested naive-flip rejection, not branch-switching theorem, independent-orientation flow, annihilation or historical terminal-event certification.",
+      "repair": "Retain or add exact artifact reference at named anchor with source status and evidence-role limitation. G5 actual binding, expected identity and execution checks remain pending.",
+      "findings": [
+        "A-TRIAD-12",
+        "A-TRIAD-19",
+        "A-TRIAD-24"
+      ],
+      "evidence": "Generalized four-variable root-closed Radau ODE with event guards (T6d/T6d2). Original producer/output UNVERIFIED; prior B7b no loose match. Retain positive-amplitude root-contact and tested naive-flip rejection, not branch-switching theorem, independent-orientation flow, annihilation or historical terminal-event certification.",
+      "evidence_binding_state": "ORIGINAL_RUN_UNVERIFIED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 929,
+        "decl_text": "- [RID: TRIAD-ART-T6D-ODE] :: `t6d_generalized_ode.py` :: Radau ODE for generalized four-variable system with event guards; T-6d/T-6d2 protocol :: `[NUM]` `[scope: diagnostic]`",
+        "statement_ranges": [
+          [
+            929,
+            929
+          ]
+        ],
+        "registration": [
+          {
+            "line": 929,
+            "text": "- [RID: TRIAD-ART-T6D-ODE] :: `t6d_generalized_ode.py` :: Radau ODE for generalized four-variable system with event guards; T-6d/T-6d2 protocol :: `[NUM]` `[scope: diagnostic]`"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1018,
+        "id": "TRIAD-ART-T6D-ODE",
+        "old_text": "*TRIAD:T6d-records NUM·dx | fixed-branch M_root runs hit radicand guard with positive amplitudes; T-6d2: Ẇ²<0 at root contact ⇒ naive branch flip FAIL (not branch-switching theorem) | @§6.7",
+        "type": "PROPOSED_CERT_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION"
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6D-ODE",
+        "source_registration": [
+          {
+            "line": 929,
+            "text": "- [RID: TRIAD-ART-T6D-ODE] :: `t6d_generalized_ode.py` :: Radau ODE for generalized four-variable system with event guards; T-6d/T-6d2 protocol :: `[NUM]` `[scope: diagnostic]`"
+          }
+        ],
+        "route": "NUMERICAL_SUPPORT",
+        "scope_note": "Root-closed ODE with event guards; no independent orientation theorem.",
+        "tree_locator_state": "NO_EXTRACTED_NAME_HAS_CANDIDATE",
+        "source_printed_filenames": [
+          {
+            "printed_filename": "t6d_generalized_ode.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [],
+            "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+          }
+        ],
+        "proposed_atlas_loci": [
+          1011,
+          1018
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1011,
+          "text": "*TRIAD:T6d-ledger ALG·dx (M_root, Ω derived, I≡I_sc) | ΔQ_s^(0)=−18I²+18IQ_s−12√3IΩ−24Q_s²+6√3Q_sΩ−6Ω²; ΔQ_s^(1)=−(6√42/7)Q_s^{3/2}; ΔQ_s^(2)=−(26/7)Q_s; ΔQ_c^(0)=(6/Q_s²)[−4I⁴−8I²Ω²+Q_s²(−3I²+2√3IΩ−Ω²)+Q_s(3I³−√3I²Ω+3IΩ²−√3Ω³)−4Ω⁴]; ΔQ_c^(1)=(6Q_c/(7√Q_s))(5√14Ω−√42I); ΔQ_c^(2)=(2/(7Q_s))(−13I²+20√3IΩ−57Ω²); ΔI^(0)=(3/Q_s)[−7I³−3√3I²Ω−7IΩ²+Q_s(6I²−7IQ_s+3√3Q_sΩ+2Ω²)−3√3Ω³]; ΔI^(1)=(−3√42I²−6√14IΩ+3Q_s(−√42I+7√14Ω)+7√42Ω²)/(7√Q_s); ΔI^(2)=−(26/7)I+(20√3/7)Ω; ΔQ_d^(2)=(8/(7Q_s))(−17I²+3√3IΩ−17Q_s²−4Ω²); ΔQ_d^(3)=(2/(21√Q_s))(−31√42I−31√42Q_s+15√14Ω); D₄=−32 | ODE Q̇=ΔQ, İ=ΔI, ṙ=ΔQ_d/(2r), Ω reclosed each step; no independent Ω̇ | @§6.4",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1067,
+          "text": "TRIAD: T6R corrected orientation model/domain — acceptance contract (TRIAD v1.7 §2; all six required): C1 carrier, metric and coefficient group (RTG-OFN-ALG-REF-CLOSURE-COMPARISON enters as an interface constraint: the K₃ reference comparison is an iso over ℝ^d, not over U(1), ℤ_N with 3|N, or ℤ; the Triadic planar carrier is real) · C2 encoding and reduction maps to (Q_s,Q_c,I_sc,Ω,r) and back · C3 full evolution including how each coefficient extends off the root (fixes f_s, f_c and the fate of D) · C4 primitive or six-step clock and phase convention · C5 event and contact predicates, event guards, regularity · C6 covariance under the declared complete-state action (T6Q); RRF and OFN model classes are interface constraints, not an identification with the physical birth carrier; only then decide whether a basin/escape calculation is meaningful; no rescaling of historical trajectories; no corrected-field trajectory campaign is decisive before the contract · T6Q coordinate sign table recorded (TRIAD v1.7 §2, ALG, coordinate bookkeeping on an identified planar pair): (s,c)↦(c,s) Q_s↔Q_c, I_sc kept, Ω negated, (μ,−ν), σ flips · (s,c)↦(−s,c) I_sc and Ω negated, (−μ,−ν), σ flips · (s,c)↦(−s,−c) all kept; K invariant under each; not a node-exchange gauge action, dynamical symmetry, carrier isomorphism or branch continuation; open: a typed action on the complete state of the chosen corrected model, intertwining with its dynamics · T6M2 Race-A apex correction to producer-frame turn r₀=√(7/1024)Q_s^{3/2}, ϱ₀=√(7/1024)Q_s (local robustness) · T6N branch switching from root contact (Ω→−Ω) and independent-orientation continuation (gates annihilation claims) · T6O full stability of r² equilibrium (reopened) · 96:1 same-object correspondence",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6F-ODE",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "HISTORICAL_ONLY",
+      "action": "EXCLUDE_CURRENT_CERT_SUBSTITUTION_KEEP_HISTORY",
+      "scope": "Recovered historical executed-model orientation chart per source; B7b name-only candidate. Mis-scaled rate and constrained Q_c chart; preserve historical output and scoped chart negative, exclude as current corrected-flow or free-Q_c theorem evidence. No rescaling/replay or new custody authentication.",
+      "repair": "Preserve exact historical key, source/previous execution and named links; exclude only current certificate substitution or withdrawn interpretation. G5 retains actual custody/claim binding.",
+      "findings": [
+        "A-TRIAD-12",
+        "A-TRIAD-19",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Recovered historical executed-model orientation chart per source; B7b name-only candidate. Mis-scaled rate and constrained Q_c chart; preserve historical output and scoped chart negative, exclude as current corrected-flow or free-Q_c theorem evidence. No rescaling/replay or new custody authentication.",
+      "evidence_binding_state": "HISTORICAL_ONLY_NOT_ACTIVE_CERT",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 930,
+        "decl_text": "- [RID: TRIAD-ART-T6F-ODE] :: `triad_direct_orientation_ode_t6f_v2.py` :: recovered historical executed-model orientation chart; current corrected-model interpretation withdrawn :: `[NUM]` `[scope: historical diagnostic]`",
+        "statement_ranges": [
+          [
+            930,
+            930
+          ]
+        ],
+        "registration": [
+          {
+            "line": 930,
+            "text": "- [RID: TRIAD-ART-T6F-ODE] :: `triad_direct_orientation_ode_t6f_v2.py` :: recovered historical executed-model orientation chart; current corrected-model interpretation withdrawn :: `[NUM]` `[scope: historical diagnostic]`"
+          }
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6F-ODE",
+        "source_registration": [
+          {
+            "line": 930,
+            "text": "- [RID: TRIAD-ART-T6F-ODE] :: `triad_direct_orientation_ode_t6f_v2.py` :: recovered historical executed-model orientation chart; current corrected-model interpretation withdrawn :: `[NUM]` `[scope: historical diagnostic]`"
+          }
+        ],
+        "route": "HISTORICAL_ONLY",
+        "scope_note": "Executed mis-scaled orientation model, no corrected-model inference.",
+        "tree_locator_state": "ALL_EXTRACTED_NAMES_HAVE_CANDIDATES",
+        "source_printed_filenames": [
+          {
+            "printed_filename": "triad_direct_orientation_ode_t6f_v2.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/triad_direct_orientation_ode_t6f_v2.py",
+                "git_blob": "87ad28ff343b0f4263d8dbb10bccdc7263d40113",
+                "size": 6261
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          }
+        ],
+        "proposed_atlas_loci": [
+          1075
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 880,
+          "text": "TRIAD models (SG-3; never mixed without explicit transport) | M_root: state (Q_s,Q_c,I_sc,r), branch σ=±1, Ω=σ√(Q_sQ_c−I_sc²) derived ⇒ K≡1; guards Q_s=0, Q_c=0, r=0, ℬ_root: Q_sQ_c−I_sc²=0 (branch event, not annihilation) · M_orient^hist independent orientation with raw determinant increment as normalized rate (mis-scaled, historical) · M_orient^corr Ω̇=−√3ω̇_raw, formal 5-variable extension, coefficient level, no physical K<1 carrier; the off-root extension is not unique — (a) literal ΔQ_c^(1)=Q_cq₁ with independent Q_c, (b) Q_c-free (Q_c replaced by Q̂_c=(I_sc²+Ω²)/Q_s) — root-equivalent, fixed only by the T-6r contract C3; time = continuous coefficient-ODE time in six-step-block units, not the exact discrete six-step map · M_j2^hist root-reclosed K≡1 session sweep (script/log lost) · Race-A reduced apex model, T-2b diagonal birth gauge d_ρ=−r/√21, d_η=2r/√21, d_z=r/√3, Q_d=r²",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Recovered historical executed-model orientation chart per source; B7b name-only candidate. Mis-scaled rate and constrained Q_c chart; preserve historical output and scoped chart negative, exclude as current corrected-flow or free-Q_c theorem evidence. No rescaling/replay or new custody authentication.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6H-ODE",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "HISTORICAL_ONLY",
+      "action": "EXCLUDE_CURRENT_CERT_SUBSTITUTION_KEEP_HISTORY",
+      "scope": "Recovered historical independent-orientation/free-Q_c model per source; prior B7b name-only candidate. Used mis-scaled rate; historical output/provenance only, not corrected finite-u/r dynamics. No rescaling or full stability/basin claim.",
+      "repair": "Preserve exact historical key, source/previous execution and named links; exclude only current certificate substitution or withdrawn interpretation. G5 retains actual custody/claim binding.",
+      "findings": [
+        "A-TRIAD-12",
+        "A-TRIAD-19",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Recovered historical independent-orientation/free-Q_c model per source; prior B7b name-only candidate. Used mis-scaled rate; historical output/provenance only, not corrected finite-u/r dynamics. No rescaling or full stability/basin claim.",
+      "evidence_binding_state": "HISTORICAL_ONLY_NOT_ACTIVE_CERT",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 931,
+        "decl_text": "- [RID: TRIAD-ART-T6H-ODE] :: `triad_free_qc_dimensionless_ode_t6h_v2.py` :: recovered historical executed-model independent-orientation flow; current corrected-model interpretation withdrawn :: `[NUM]` `[scope: historical diagnostic]`",
+        "statement_ranges": [
+          [
+            931,
+            931
+          ]
+        ],
+        "registration": [
+          {
+            "line": 931,
+            "text": "- [RID: TRIAD-ART-T6H-ODE] :: `triad_free_qc_dimensionless_ode_t6h_v2.py` :: recovered historical executed-model independent-orientation flow; current corrected-model interpretation withdrawn :: `[NUM]` `[scope: historical diagnostic]`"
+          }
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6H-ODE",
+        "source_registration": [
+          {
+            "line": 931,
+            "text": "- [RID: TRIAD-ART-T6H-ODE] :: `triad_free_qc_dimensionless_ode_t6h_v2.py` :: recovered historical executed-model independent-orientation flow; current corrected-model interpretation withdrawn :: `[NUM]` `[scope: historical diagnostic]`"
+          }
+        ],
+        "route": "HISTORICAL_ONLY",
+        "scope_note": "Historical free-Qc orientation flow, no corrected-model inference.",
+        "tree_locator_state": "ALL_EXTRACTED_NAMES_HAVE_CANDIDATES",
+        "source_printed_filenames": [
+          {
+            "printed_filename": "triad_free_qc_dimensionless_ode_t6h_v2.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/triad_free_qc_dimensionless_ode_t6h_v2.py",
+                "git_blob": "f688986be889595815c7a0a5139c2138a2bfbd73",
+                "size": 7533
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          }
+        ],
+        "proposed_atlas_loci": [
+          1075
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 880,
+          "text": "TRIAD models (SG-3; never mixed without explicit transport) | M_root: state (Q_s,Q_c,I_sc,r), branch σ=±1, Ω=σ√(Q_sQ_c−I_sc²) derived ⇒ K≡1; guards Q_s=0, Q_c=0, r=0, ℬ_root: Q_sQ_c−I_sc²=0 (branch event, not annihilation) · M_orient^hist independent orientation with raw determinant increment as normalized rate (mis-scaled, historical) · M_orient^corr Ω̇=−√3ω̇_raw, formal 5-variable extension, coefficient level, no physical K<1 carrier; the off-root extension is not unique — (a) literal ΔQ_c^(1)=Q_cq₁ with independent Q_c, (b) Q_c-free (Q_c replaced by Q̂_c=(I_sc²+Ω²)/Q_s) — root-equivalent, fixed only by the T-6r contract C3; time = continuous coefficient-ODE time in six-step-block units, not the exact discrete six-step map · M_j2^hist root-reclosed K≡1 session sweep (script/log lost) · Race-A reduced apex model, T-2b diagonal birth gauge d_ρ=−r/√21, d_η=2r/√21, d_z=r/√3, Q_d=r²",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Recovered historical independent-orientation/free-Q_c model per source; prior B7b name-only candidate. Used mis-scaled rate; historical output/provenance only, not corrected finite-u/r dynamics. No rescaling or full stability/basin claim.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6I-MAP",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "HISTORICAL_ONLY",
+      "action": "EXCLUDE_CURRENT_CERT_SUBSTITUTION_KEEP_HISTORY",
+      "scope": "Source reports recovered T6i/T6i2 mis-scaled K=1 sector-map producers; no extracted exact filename in B7b, custody UNVERIFIED here. Old sectors withdrawn as current evidence; preserve recorded provenance, no corrected sectors by reflection/rescaling.",
+      "repair": "Preserve exact historical key, source/previous execution and named links; exclude only current certificate substitution or withdrawn interpretation. G5 retains actual custody/claim binding.",
+      "findings": [
+        "A-TRIAD-19",
+        "A-TRIAD-20",
+        "A-TRIAD-24"
+      ],
+      "evidence": "Source reports recovered T6i/T6i2 mis-scaled K=1 sector-map producers; no extracted exact filename in B7b, custody UNVERIFIED here. Old sectors withdrawn as current evidence; preserve recorded provenance, no corrected sectors by reflection/rescaling.",
+      "evidence_binding_state": "HISTORICAL_ONLY_NOT_ACTIVE_CERT",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 932,
+        "decl_text": "- [RID: TRIAD-ART-T6I-MAP] :: recovered T-6i/T-6i2 sector-map producers :: historical mis-scaled $K=1$ sector artifact; not current corrected-model evidence :: `[NUM]` `[scope: historical diagnostic]`",
+        "statement_ranges": [
+          [
+            932,
+            932
+          ]
+        ],
+        "registration": [
+          {
+            "line": 932,
+            "text": "- [RID: TRIAD-ART-T6I-MAP] :: recovered T-6i/T-6i2 sector-map producers :: historical mis-scaled $K=1$ sector artifact; not current corrected-model evidence :: `[NUM]` `[scope: historical diagnostic]`"
+          }
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6I-MAP",
+        "source_registration": [
+          {
+            "line": 932,
+            "text": "- [RID: TRIAD-ART-T6I-MAP] :: recovered T-6i/T-6i2 sector-map producers :: historical mis-scaled $K=1$ sector artifact; not current corrected-model evidence :: `[NUM]` `[scope: historical diagnostic]`"
+          }
+        ],
+        "route": "HISTORICAL_ONLY",
+        "scope_note": "Sector-map producers, mis-scaled K=1 outputs, no current corrected evidence.",
+        "tree_locator_state": "NO_EXTRACTED_FILENAME",
+        "source_printed_filenames": [],
+        "proposed_atlas_loci": [
+          1075
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 880,
+          "text": "TRIAD models (SG-3; never mixed without explicit transport) | M_root: state (Q_s,Q_c,I_sc,r), branch σ=±1, Ω=σ√(Q_sQ_c−I_sc²) derived ⇒ K≡1; guards Q_s=0, Q_c=0, r=0, ℬ_root: Q_sQ_c−I_sc²=0 (branch event, not annihilation) · M_orient^hist independent orientation with raw determinant increment as normalized rate (mis-scaled, historical) · M_orient^corr Ω̇=−√3ω̇_raw, formal 5-variable extension, coefficient level, no physical K<1 carrier; the off-root extension is not unique — (a) literal ΔQ_c^(1)=Q_cq₁ with independent Q_c, (b) Q_c-free (Q_c replaced by Q̂_c=(I_sc²+Ω²)/Q_s) — root-equivalent, fixed only by the T-6r contract C3; time = continuous coefficient-ODE time in six-step-block units, not the exact discrete six-step map · M_j2^hist root-reclosed K≡1 session sweep (script/log lost) · Race-A reduced apex model, T-2b diagonal birth gauge d_ρ=−r/√21, d_η=2r/√21, d_z=r/√3, Q_d=r²",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1067,
+          "text": "TRIAD: T6R corrected orientation model/domain — acceptance contract (TRIAD v1.7 §2; all six required): C1 carrier, metric and coefficient group (RTG-OFN-ALG-REF-CLOSURE-COMPARISON enters as an interface constraint: the K₃ reference comparison is an iso over ℝ^d, not over U(1), ℤ_N with 3|N, or ℤ; the Triadic planar carrier is real) · C2 encoding and reduction maps to (Q_s,Q_c,I_sc,Ω,r) and back · C3 full evolution including how each coefficient extends off the root (fixes f_s, f_c and the fate of D) · C4 primitive or six-step clock and phase convention · C5 event and contact predicates, event guards, regularity · C6 covariance under the declared complete-state action (T6Q); RRF and OFN model classes are interface constraints, not an identification with the physical birth carrier; only then decide whether a basin/escape calculation is meaningful; no rescaling of historical trajectories; no corrected-field trajectory campaign is decisive before the contract · T6Q coordinate sign table recorded (TRIAD v1.7 §2, ALG, coordinate bookkeeping on an identified planar pair): (s,c)↦(c,s) Q_s↔Q_c, I_sc kept, Ω negated, (μ,−ν), σ flips · (s,c)↦(−s,c) I_sc and Ω negated, (−μ,−ν), σ flips · (s,c)↦(−s,−c) all kept; K invariant under each; not a node-exchange gauge action, dynamical symmetry, carrier isomorphism or branch continuation; open: a typed action on the complete state of the chosen corrected model, intertwining with its dynamics · T6M2 Race-A apex correction to producer-frame turn r₀=√(7/1024)Q_s^{3/2}, ϱ₀=√(7/1024)Q_s (local robustness) · T6N branch switching from root contact (Ω→−Ω) and independent-orientation continuation (gates annihilation claims) · T6O full stability of r² equilibrium (reopened) · 96:1 same-object correspondence",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Source reports recovered T6i/T6i2 mis-scaled K=1 sector-map producers; no extracted exact filename in B7b, custody UNVERIFIED here. Old sectors withdrawn as current evidence; preserve recorded provenance, no corrected sectors by reflection/rescaling.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6J-BASIN",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "HISTORICAL_ONLY",
+      "action": "EXCLUDE_CURRENT_CERT_SUBSTITUTION_KEEP_HISTORY",
+      "scope": "Owner reports recovered basin-search script and expected SHA-256; B7b upload candidate only, no fresh hash. Historical executed-model basin search, not corrected-model basin or no-basin evidence. Preserve old outputs and withdrawn interpretation; no inferred opposite verdict.",
+      "repair": "Preserve exact historical key, source/previous execution and named links; exclude only current certificate substitution or withdrawn interpretation. G5 retains actual custody/claim binding.",
+      "findings": [
+        "A-TRIAD-19",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Owner reports recovered basin-search script and expected SHA-256; B7b upload candidate only, no fresh hash. Historical executed-model basin search, not corrected-model basin or no-basin evidence. Preserve old outputs and withdrawn interpretation; no inferred opposite verdict.",
+      "evidence_binding_state": "HISTORICAL_ONLY_NOT_ACTIVE_CERT",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 933,
+        "decl_text": "- [RID: TRIAD-ART-T6J-BASIN] :: `triad_safe_arc_basin_search_t6j.py` :: recovered historical executed-model basin search, SHA-256 `5b75db2d7c4663402a7bd068d141e49ae49aac705e1c3d29024f75af29bbf697`; current interpretation withdrawn :: `[NUM]` `[scope: historical diagnostic]`",
+        "statement_ranges": [
+          [
+            933,
+            933
+          ]
+        ],
+        "registration": [
+          {
+            "line": 933,
+            "text": "- [RID: TRIAD-ART-T6J-BASIN] :: `triad_safe_arc_basin_search_t6j.py` :: recovered historical executed-model basin search, SHA-256 `5b75db2d7c4663402a7bd068d141e49ae49aac705e1c3d29024f75af29bbf697`; current interpretation withdrawn :: `[NUM]` `[scope: historical diagnostic]`"
+          }
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6J-BASIN",
+        "source_registration": [
+          {
+            "line": 933,
+            "text": "- [RID: TRIAD-ART-T6J-BASIN] :: `triad_safe_arc_basin_search_t6j.py` :: recovered historical executed-model basin search, SHA-256 `5b75db2d7c4663402a7bd068d141e49ae49aac705e1c3d29024f75af29bbf697`; current interpretation withdrawn :: `[NUM]` `[scope: historical diagnostic]`"
+          }
+        ],
+        "route": "HISTORICAL_ONLY",
+        "scope_note": "Recovered historical basin search, interpretation withdrawn.",
+        "tree_locator_state": "ALL_EXTRACTED_NAMES_HAVE_CANDIDATES",
+        "source_printed_filenames": [
+          {
+            "printed_filename": "triad_safe_arc_basin_search_t6j.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/triad_safe_arc_basin_search_t6j.py",
+                "git_blob": "aec27bd3cbd9eccadbc1f77a242b0bd3067db2e8",
+                "size": 7137
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          }
+        ],
+        "proposed_atlas_loci": [
+          1075
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 880,
+          "text": "TRIAD models (SG-3; never mixed without explicit transport) | M_root: state (Q_s,Q_c,I_sc,r), branch σ=±1, Ω=σ√(Q_sQ_c−I_sc²) derived ⇒ K≡1; guards Q_s=0, Q_c=0, r=0, ℬ_root: Q_sQ_c−I_sc²=0 (branch event, not annihilation) · M_orient^hist independent orientation with raw determinant increment as normalized rate (mis-scaled, historical) · M_orient^corr Ω̇=−√3ω̇_raw, formal 5-variable extension, coefficient level, no physical K<1 carrier; the off-root extension is not unique — (a) literal ΔQ_c^(1)=Q_cq₁ with independent Q_c, (b) Q_c-free (Q_c replaced by Q̂_c=(I_sc²+Ω²)/Q_s) — root-equivalent, fixed only by the T-6r contract C3; time = continuous coefficient-ODE time in six-step-block units, not the exact discrete six-step map · M_j2^hist root-reclosed K≡1 session sweep (script/log lost) · Race-A reduced apex model, T-2b diagonal birth gauge d_ρ=−r/√21, d_η=2r/√21, d_z=r/√3, Q_d=r²",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Owner reports recovered basin-search script and expected SHA-256; B7b upload candidate only, no fresh hash. Historical executed-model basin search, not corrected-model basin or no-basin evidence. Preserve old outputs and withdrawn interpretation; no inferred opposite verdict.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6K-STEER",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "HISTORICAL_ONLY",
+      "action": "EXCLUDE_CURRENT_CERT_SUBSTITUTION_KEEP_HISTORY",
+      "scope": "Source reports recovered T6k/T6k2 steering producers, B7b no extracted filename. Historical percentages belong to mis-scaled model; no current phase-steering, wedge or physical route inference. Exact source/output UNVERIFIED here.",
+      "repair": "Preserve exact historical key, source/previous execution and named links; exclude only current certificate substitution or withdrawn interpretation. G5 retains actual custody/claim binding.",
+      "findings": [
+        "A-TRIAD-19",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Source reports recovered T6k/T6k2 steering producers, B7b no extracted filename. Historical percentages belong to mis-scaled model; no current phase-steering, wedge or physical route inference. Exact source/output UNVERIFIED here.",
+      "evidence_binding_state": "HISTORICAL_ONLY_NOT_ACTIVE_CERT",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 934,
+        "decl_text": "- [RID: TRIAD-ART-T6K-STEER] :: recovered T-6k/T-6k2 phase-steering producers :: historical mis-scaled orientation model; current interpretation withdrawn :: `[NUM]` `[scope: historical diagnostic]`",
+        "statement_ranges": [
+          [
+            934,
+            934
+          ]
+        ],
+        "registration": [
+          {
+            "line": 934,
+            "text": "- [RID: TRIAD-ART-T6K-STEER] :: recovered T-6k/T-6k2 phase-steering producers :: historical mis-scaled orientation model; current interpretation withdrawn :: `[NUM]` `[scope: historical diagnostic]`"
+          }
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6K-STEER",
+        "source_registration": [
+          {
+            "line": 934,
+            "text": "- [RID: TRIAD-ART-T6K-STEER] :: recovered T-6k/T-6k2 phase-steering producers :: historical mis-scaled orientation model; current interpretation withdrawn :: `[NUM]` `[scope: historical diagnostic]`"
+          }
+        ],
+        "route": "HISTORICAL_ONLY",
+        "scope_note": "Historical phase-steering producers, no present threshold or basin.",
+        "tree_locator_state": "NO_EXTRACTED_FILENAME",
+        "source_printed_filenames": [],
+        "proposed_atlas_loci": [
+          1075
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1023,
+          "text": "TRIAD-ALG-T6L-NORMALIZED-TORSION-SIGN ALG | r=0, I=μ√uQ_s, Ω=ν√uQ_s: B_θ^corr=[u¹](μΔΩ−νΔI)/(Q_s²√u)=3K(√3μ²+2μν+3√3ν²); θ̇/Q_s=(μΔΩ−νΔI)/(KQ_s²√u); A_θ^corr=3√3μ²+6μν+9√3ν²=3√3(μ+ν/√3)²+8√3ν²>0 for (μ,ν)≠0 (any K>0); coercive (v1.7, leading coefficient only): A_θ^corr=(μ,ν)M_θ(μ,ν)ᵀ, M_θ=[[3√3,3],[3,9√3]], eigenvalues 6√3±6 ⇒ 6(√3−1)K≤A_θ^corr≤6(√3+1)K; no sign persistence at finite u or r≠0, and no trajectory, basin or global statement, without a proved uniform remainder below 6(√3−1)K; zero polynomial 9√3x²+6x+3√3, disc −288 ⇒ no real replacement of x* at leading order | ¬ finite-u, r-dependent, global flow or basin | historical mis-scaled −3μ²+(21+5√3)μν+9√3ν² ⇒ 9√3x²+(21+5√3)x−3, x*≈0.0962741296 (not a current threshold) | @§6.9",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Source reports recovered T6k/T6k2 steering producers, B7b no extracted filename. Historical percentages belong to mis-scaled model; no current phase-steering, wedge or physical route inference. Exact source/output UNVERIFIED here.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6L-TORSION",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "HISTORICAL_ONLY",
+      "action": "EXCLUDE_CURRENT_CERT_SUBSTITUTION_KEEP_HISTORY",
+      "scope": "Owner reports recovered patched script from 9df0319, expected SHA-256, unchanged rerun 30 Oct 2026 with named JSON output. Prior B7b path locators for both. Preserve historical ratio polynomial/x* exact within executed convention, with L1023 historical reference; exclude as current corrected sign certificate, no new run or proof of safety threshold.",
+      "repair": "Preserve exact historical key, source/previous execution and named links; exclude only current certificate substitution or withdrawn interpretation. G5 retains actual custody/claim binding.",
+      "findings": [
+        "A-TRIAD-12",
+        "A-TRIAD-19",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Owner reports recovered patched script from 9df0319, expected SHA-256, unchanged rerun 30 Oct 2026 with named JSON output. Prior B7b path locators for both. Preserve historical ratio polynomial/x* exact within executed convention, with L1023 historical reference; exclude as current corrected sign certificate, no new run or proof of safety threshold.",
+      "evidence_binding_state": "HISTORICAL_ONLY_NOT_ACTIVE_CERT",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 935,
+        "decl_text": "- [RID: TRIAD-ART-T6L-TORSION] :: `triad_analytic_phase_steering_t6l_patched.py` :: recovered historical algebra, SHA-256 `2e0317bf90332d1fe0ab7489710a3c8c67b772e3031dd7ef95b3163f7d7a11cd`; in the repository at `evidence/triad/scripts/` (recovered from commit `9df0319`; hash equal); rerun unchanged 30 Oct 2026, output `evidence/triad/v1.7/t6l_patched_rerun_output_20261030.json` reproduces the historical ratio polynomial and $x_*$ (historical algebra only; no regrade); old $x_*$ retained as historical mis-scaled algebra only :: `[ALG]` `[scope: historical diagnostic]`",
+        "statement_ranges": [
+          [
+            935,
+            935
+          ]
+        ],
+        "registration": [
+          {
+            "line": 935,
+            "text": "- [RID: TRIAD-ART-T6L-TORSION] :: `triad_analytic_phase_steering_t6l_patched.py` :: recovered historical algebra, SHA-256 `2e0317bf90332d1fe0ab7489710a3c8c67b772e3031dd7ef95b3163f7d7a11cd`; in the repository at `evidence/triad/scripts/` (recovered from commit `9df0319`; hash equal); rerun unchanged 30 Oct 2026, output `evidence/triad/v1.7/t6l_patched_rerun_output_20261030.json` reproduces the historical ratio polynomial and $x_*$ (historical algebra only; no regrade); old $x_*$ retained as historical mis-scaled algebra only :: `[ALG]` `[scope: historical diagnostic]`"
+          }
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6L-TORSION",
+        "source_registration": [
+          {
+            "line": 935,
+            "text": "- [RID: TRIAD-ART-T6L-TORSION] :: `triad_analytic_phase_steering_t6l_patched.py` :: recovered historical algebra, SHA-256 `2e0317bf90332d1fe0ab7489710a3c8c67b772e3031dd7ef95b3163f7d7a11cd`; in the repository at `evidence/triad/scripts/` (recovered from commit `9df0319`; hash equal); rerun unchanged 30 Oct 2026, output `evidence/triad/v1.7/t6l_patched_rerun_output_20261030.json` reproduces the historical ratio polynomial and $x_*$ (historical algebra only; no regrade); old $x_*$ retained as historical mis-scaled algebra only :: `[ALG]` `[scope: historical diagnostic]`"
+          }
+        ],
+        "route": "HISTORICAL_ONLY",
+        "scope_note": "Recovered historical algebra rerun 30 Oct; old x* retained as mis-scaled only, separate from corrected coefficient.",
+        "tree_locator_state": "ALL_EXTRACTED_NAMES_HAVE_CANDIDATES",
+        "source_printed_filenames": [
+          {
+            "printed_filename": "triad_analytic_phase_steering_t6l_patched.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "evidence/triad/scripts/triad_analytic_phase_steering_t6l_patched.py",
+                "git_blob": "c62ffc30c6f5e44f80f83f400f28e57942892ceb",
+                "size": 3603
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          },
+          {
+            "printed_filename": "evidence/triad/v1.7/t6l_patched_rerun_output_20261030.json",
+            "match_mode": "EXACT_PATH",
+            "candidates": [
+              {
+                "path": "evidence/triad/v1.7/t6l_patched_rerun_output_20261030.json",
+                "git_blob": "7a35a56148c93e2d78dfde3345572c130df0376b",
+                "size": 1193
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          }
+        ],
+        "proposed_atlas_loci": [
+          1023,
+          1075
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1023,
+          "text": "TRIAD-ALG-T6L-NORMALIZED-TORSION-SIGN ALG | r=0, I=μ√uQ_s, Ω=ν√uQ_s: B_θ^corr=[u¹](μΔΩ−νΔI)/(Q_s²√u)=3K(√3μ²+2μν+3√3ν²); θ̇/Q_s=(μΔΩ−νΔI)/(KQ_s²√u); A_θ^corr=3√3μ²+6μν+9√3ν²=3√3(μ+ν/√3)²+8√3ν²>0 for (μ,ν)≠0 (any K>0); coercive (v1.7, leading coefficient only): A_θ^corr=(μ,ν)M_θ(μ,ν)ᵀ, M_θ=[[3√3,3],[3,9√3]], eigenvalues 6√3±6 ⇒ 6(√3−1)K≤A_θ^corr≤6(√3+1)K; no sign persistence at finite u or r≠0, and no trajectory, basin or global statement, without a proved uniform remainder below 6(√3−1)K; zero polynomial 9√3x²+6x+3√3, disc −288 ⇒ no real replacement of x* at leading order | ¬ finite-u, r-dependent, global flow or basin | historical mis-scaled −3μ²+(21+5√3)μν+9√3ν² ⇒ 9√3x²+(21+5√3)x−3, x*≈0.0962741296 (not a current threshold) | @§6.9",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Owner reports recovered patched script from 9df0319, expected SHA-256, unchanged rerun 30 Oct 2026 with named JSON output. Prior B7b path locators for both. Preserve historical ratio polynomial/x* exact within executed convention, with L1023 historical reference; exclude as current corrected sign certificate, no new run or proof of safety threshold.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6M-BIRTH",
+      "home": 1025,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "SESSION_PROVENANCE",
+      "action": "RETAIN_OR_ATTACH_PROVENANCE_ONLY",
+      "scope": "Source session-certified computation without standalone script; session log not archived. Exact reference angle and producer-frame polynomial/root retained as written ALG diagnostic; numerical session values corroboration only. Proposed provenance pointer, not verified cert; prior T6M2 local independent calculation is separate, not original recovery. No wedge or physical route closure.",
+      "repair": "Retain or attach exact session-provenance reference without proof certification. G5 missing log/producer remains explicit.",
+      "findings": [
+        "A-TRIAD-13",
+        "A-TRIAD-15",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Source session-certified computation without standalone script; session log not archived. Exact reference angle and producer-frame polynomial/root retained as written ALG diagnostic; numerical session values corroboration only. Proposed provenance pointer, not verified cert; prior T6M2 local independent calculation is separate, not original recovery. No wedge or physical route closure.",
+      "evidence_binding_state": "SESSION_SOURCE_MISSING_UNVERIFIED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 936,
+        "decl_text": "- [RID: TRIAD-ART-T6M-BIRTH] :: session-certified T-6m computation (no standalone script; canonical computation in session log) :: Birth angle, branch assignment, finite-$u$ torsion turn; T-6m :: `[ALG]` `[scope: diagnostic]` for the exact reference angle and the producer-frame turn polynomial/root; numerical session values are `[NUM]` `[scope: diagnostic]` corroboration only; session log not archived",
+        "statement_ranges": [
+          [
+            936,
+            936
+          ]
+        ],
+        "registration": [
+          {
+            "line": 936,
+            "text": "- [RID: TRIAD-ART-T6M-BIRTH] :: session-certified T-6m computation (no standalone script; canonical computation in session log) :: Birth angle, branch assignment, finite-$u$ torsion turn; T-6m :: `[ALG]` `[scope: diagnostic]` for the exact reference angle and the producer-frame turn polynomial/root; numerical session values are `[NUM]` `[scope: diagnostic]` corroboration only; session log not archived"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1025,
+        "id": "TRIAD-ART-T6M-BIRTH",
+        "old_text": "TRIAD-ALG-T6M-REFERENCE-QUARTER-TURN ALG·dx PARTIAL | sc: reference initialization Φ_sc(0)=−π/2 ((μ₀,ν₀,K₀)=(0,−1,1) in T-6d convention); producer-frame ansatz ΔI_sc^(0)|birth=Q_s³(24Q_s²+8Q_s−18), turn root Q_s^turn=(2√7−1)/6≈0.71525; 0.6194 raw-reading alternative withdrawn | ¬ wedge/∼15× obstruction, ¬ physical-route closure; complete birth law need not preserve the angle | ≡ GEN-OPEN-WPHASE leading child phase −π/2 (κ<0) | art TRIAD-ART-T6M-BIRTH (session-only, no script) | @§6.12",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION"
+      },
+      "prior_candidates": [
+        [
+          1025,
+          "D4a.L2",
+          "EVIDENCE_ID_MENTION"
+        ]
+      ],
+      "prior_B7b": null,
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1067,
+          "text": "TRIAD: T6R corrected orientation model/domain — acceptance contract (TRIAD v1.7 §2; all six required): C1 carrier, metric and coefficient group (RTG-OFN-ALG-REF-CLOSURE-COMPARISON enters as an interface constraint: the K₃ reference comparison is an iso over ℝ^d, not over U(1), ℤ_N with 3|N, or ℤ; the Triadic planar carrier is real) · C2 encoding and reduction maps to (Q_s,Q_c,I_sc,Ω,r) and back · C3 full evolution including how each coefficient extends off the root (fixes f_s, f_c and the fate of D) · C4 primitive or six-step clock and phase convention · C5 event and contact predicates, event guards, regularity · C6 covariance under the declared complete-state action (T6Q); RRF and OFN model classes are interface constraints, not an identification with the physical birth carrier; only then decide whether a basin/escape calculation is meaningful; no rescaling of historical trajectories; no corrected-field trajectory campaign is decisive before the contract · T6Q coordinate sign table recorded (TRIAD v1.7 §2, ALG, coordinate bookkeeping on an identified planar pair): (s,c)↦(c,s) Q_s↔Q_c, I_sc kept, Ω negated, (μ,−ν), σ flips · (s,c)↦(−s,c) I_sc and Ω negated, (−μ,−ν), σ flips · (s,c)↦(−s,−c) all kept; K invariant under each; not a node-exchange gauge action, dynamical symmetry, carrier isomorphism or branch continuation; open: a typed action on the complete state of the chosen corrected model, intertwining with its dynamics · T6M2 Race-A apex correction to producer-frame turn r₀=√(7/1024)Q_s^{3/2}, ϱ₀=√(7/1024)Q_s (local robustness) · T6N branch switching from root contact (Ω→−Ω) and independent-orientation continuation (gates annihilation claims) · T6O full stability of r² equilibrium (reopened) · 96:1 same-object correspondence",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        },
+        {
+          "line": 1075,
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6J2-PROXY",
+      "home": 1026,
+      "layer": "D4a.L2",
+      "type": "PROPOSED_PROVENANCE_REFERENCE",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "SESSION_PROVENANCE",
+      "action": "RETAIN_OR_ATTACH_PROVENANCE_ONLY",
+      "scope": "Source historical root-closed session-only observation, script/event log unavailable. Author-reported excursion 99–101 degrees survives with normalization qualification; terminal event UNVERIFIED, safe/fatal/impact/no-basin labels withdrawn. Proposed provenance pointer only; no interior K<1 proxy, corrected-model evidence or export permission.",
+      "repair": "Retain or attach exact session-provenance reference without proof certification. G5 missing log/producer remains explicit.",
+      "findings": [
+        "A-TRIAD-19",
+        "A-TRIAD-20",
+        "A-TRIAD-22"
+      ],
+      "evidence": "Source historical root-closed session-only observation, script/event log unavailable. Author-reported excursion 99–101 degrees survives with normalization qualification; terminal event UNVERIFIED, safe/fatal/impact/no-basin labels withdrawn. Proposed provenance pointer only; no interior K<1 proxy, corrected-model evidence or export permission.",
+      "evidence_binding_state": "SESSION_SOURCE_MISSING_UNVERIFIED",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 937,
+        "decl_text": "- [RID: TRIAD-ART-T6J2-PROXY] :: historical session-only T-6j2 record; script/event log unavailable :: retained torsional-excursion provenance only; safe/fatal/impact classification withdrawn :: `[NUM]` `[scope: historical root-closed session]`",
+        "statement_ranges": [
+          [
+            937,
+            937
+          ]
+        ],
+        "registration": [
+          {
+            "line": 937,
+            "text": "- [RID: TRIAD-ART-T6J2-PROXY] :: historical session-only T-6j2 record; script/event log unavailable :: retained torsional-excursion provenance only; safe/fatal/impact classification withdrawn :: `[NUM]` `[scope: historical root-closed session]`"
+          }
+        ]
+      },
+      "candidate_home": {
+        "layer": "D4a.L2",
+        "line": 1026,
+        "id": "TRIAD-ART-T6J2-PROXY",
+        "old_text": "TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION NUM PARTIAL | sc: author-reported historical root-closed K≡1 session | torsional excursion from tested initial wedge to θ_max≈99°–101° | RET: 0/120 safe, 120/120 fatal, K̇ impact labels, 59°–60° terminal angle as Plücker impact; terminal event unresolved; ¬ proxy for interior K<1; ¬ basin theorem | @§6.13",
+        "type": "PROPOSED_PROVENANCE_REFERENCE",
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED",
+        "binding_state": "PENDING_G5; NO_FRESH_AUTHENTICATION"
+      },
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6J2-PROXY",
+        "source_registration": [
+          {
+            "line": 937,
+            "text": "- [RID: TRIAD-ART-T6J2-PROXY] :: historical session-only T-6j2 record; script/event log unavailable :: retained torsional-excursion provenance only; safe/fatal/impact classification withdrawn :: `[NUM]` `[scope: historical root-closed session]`"
+          }
+        ],
+        "route": "CUSTODY_GAP",
+        "scope_note": "Historical session-only, missing script/event log; excursion provenance only, withdrawn safe/fatal/impact labels.",
+        "tree_locator_state": "NO_EXTRACTED_FILENAME",
+        "source_printed_filenames": [],
+        "proposed_atlas_loci": [
+          1026
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1075,
+          "text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": null
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6S-CHIRALITY",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "HISTORICAL_ONLY",
+      "action": "EXCLUDE_CURRENT_CERT_SUBSTITUTION_KEEP_HISTORY",
+      "scope": "Source reports recovered original bytes/expected SHA-256 and 11/11 rerun 30 Sep 2026; B7b basename candidate, separate log/manifest not newly authenticated. Historical narrowed algebra supports unit +i and squared (1−g₂), not scaled child or unrestricted inequality. Preserve scoped historical link to L1029, not substitute for adopted successor bundle.",
+      "repair": "Preserve exact historical key, source/previous execution and named links; exclude only current certificate substitution or withdrawn interpretation. G5 retains actual custody/claim binding.",
+      "findings": [
+        "A-TRIAD-03",
+        "A-TRIAD-15",
+        "A-TRIAD-16",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Source reports recovered original bytes/expected SHA-256 and 11/11 rerun 30 Sep 2026; B7b basename candidate, separate log/manifest not newly authenticated. Historical narrowed algebra supports unit +i and squared (1−g₂), not scaled child or unrestricted inequality. Preserve scoped historical link to L1029, not substitute for adopted successor bundle.",
+      "evidence_binding_state": "HISTORICAL_ONLY_NOT_ACTIVE_CERT",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 942,
+        "decl_text": "- [RID: TRIAD-ART-T6S-CHIRALITY] :: `triad_t6s_chirality.py` :: recovered original bytes, SHA-256 `0eb2fd1bf5ff3d44612b42428ee3285637ed09fbedc0585621daa55b69f325dc`; **11 executed checks, 11 PASS, exit 0**, rerun 30 September 2026. Original upload name `triad_t6s_chirality (2).py`; the archival basename copy is byte-identical. Bundle: `inputs/historical/triad_t6s_chirality.py`; command `python -B inputs/historical/triad_t6s_chirality.py`; separate logs and `RECOVERED_HISTORICAL_RUNS.json` in `evidence/`. **Historical evidence only:** Its $+i$ calculation tests the unit quarter-turn, not the scaled child. The code derives $(1-g_2)^2$ but does not prove an unrestricted no-gain inequality.",
+        "statement_ranges": [
+          [
+            942,
+            942
+          ]
+        ],
+        "registration": [
+          {
+            "line": 942,
+            "text": "- [RID: TRIAD-ART-T6S-CHIRALITY] :: `triad_t6s_chirality.py` :: recovered original bytes, SHA-256 `0eb2fd1bf5ff3d44612b42428ee3285637ed09fbedc0585621daa55b69f325dc`; **11 executed checks, 11 PASS, exit 0**, rerun 30 September 2026. Original upload name `triad_t6s_chirality (2).py`; the archival basename copy is byte-identical. Bundle: `inputs/historical/triad_t6s_chirality.py`; command `python -B inputs/historical/triad_t6s_chirality.py`; separate logs and `RECOVERED_HISTORICAL_RUNS.json` in `evidence/`. **Historical evidence only:** Its $+i$ calculation tests the unit quarter-turn, not the scaled child. The code derives $(1-g_2)^2$ but does not prove an unrestricted no-gain inequality."
+          }
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6S-CHIRALITY",
+        "source_registration": [
+          {
+            "line": 942,
+            "text": "- [RID: TRIAD-ART-T6S-CHIRALITY] :: `triad_t6s_chirality.py` :: recovered original bytes, SHA-256 `0eb2fd1bf5ff3d44612b42428ee3285637ed09fbedc0585621daa55b69f325dc`; **11 executed checks, 11 PASS, exit 0**, rerun 30 September 2026. Original upload name `triad_t6s_chirality (2).py`; the archival basename copy is byte-identical. Bundle: `inputs/historical/triad_t6s_chirality.py`; command `python -B inputs/historical/triad_t6s_chirality.py`; separate logs and `RECOVERED_HISTORICAL_RUNS.json` in `evidence/`. **Historical evidence only:** Its $+i$ calculation tests the unit quarter-turn, not the scaled child. The code derives $(1-g_2)^2$ but does not prove an unrestricted no-gain inequality."
+          }
+        ],
+        "route": "HISTORICAL_ONLY",
+        "scope_note": "11/11 source-reported historical checks, +i unit only, no unrestricted no-gain.",
+        "tree_locator_state": "SOME_EXTRACTED_NAMES_HAVE_CANDIDATES",
+        "source_printed_filenames": [
+          {
+            "printed_filename": "triad_t6s_chirality.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/triad_t6s_chirality.py",
+                "git_blob": "19bbbe204a09601bb7ba93116a40b08ef39b7ce5",
+                "size": 3952
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          },
+          {
+            "printed_filename": "triad_t6s_chirality (2).py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [],
+            "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+          },
+          {
+            "printed_filename": "inputs/historical/triad_t6s_chirality.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/triad_t6s_chirality.py",
+                "git_blob": "19bbbe204a09601bb7ba93116a40b08ef39b7ce5",
+                "size": 3952
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          },
+          {
+            "printed_filename": "python -B inputs/historical/triad_t6s_chirality.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/triad_t6s_chirality.py",
+                "git_blob": "19bbbe204a09601bb7ba93116a40b08ef39b7ce5",
+                "size": 3952
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          },
+          {
+            "printed_filename": "RECOVERED_HISTORICAL_RUNS.json",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [],
+            "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+          }
+        ],
+        "proposed_atlas_loci": [
+          1029,
+          1075
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1029,
+          "text": "TRIAD-ALG-T6S-COHERENT-CONJUGATE-FAMILY ALG | J_Q facts (L1); W(J_Qs)/W(s)=i, W(c₀^[3])/W(s*)=iκQ_s; both policies leading child phase −π/2; ‖H_total‖_B=|1−g₂|; g₂∈ℝ: ‖H_total‖_B≤1 ⇔ 0≤g₂≤2 (max 1 at endpoints, 0 at g₂=1) | ¬ selection of interval; ¬ lowering; RET \"any coherent source cannot raise the norm\" | <GEN-OPEN-HINDEX (definition, D4b) | >GEN (imported as CAND), OPEN-M | @TRIAD§6.15",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Source reports recovered original bytes/expected SHA-256 and 11/11 rerun 30 Sep 2026; B7b basename candidate, separate log/manifest not newly authenticated. Historical narrowed algebra supports unit +i and squared (1−g₂), not scaled child or unrestricted inequality. Preserve scoped historical link to L1029, not substitute for adopted successor bundle.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6T-CHIRALITY",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "HISTORICAL_ONLY",
+      "action": "EXCLUDE_CURRENT_CERT_SUBSTITUTION_KEEP_HISTORY",
+      "scope": "Source reports recovered original bytes/expected SHA-256 and 13/13 rerun 30 Sep 2026, not 14 (terminal message not check). B7b basename candidate; historical node-label rows only, not three physical directions or source normalization. Preserve scoped history reference to L1030, not successor proof substitution.",
+      "repair": "Preserve exact historical key, source/previous execution and named links; exclude only current certificate substitution or withdrawn interpretation. G5 retains actual custody/claim binding.",
+      "findings": [
+        "A-TRIAD-03",
+        "A-TRIAD-17",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Source reports recovered original bytes/expected SHA-256 and 13/13 rerun 30 Sep 2026, not 14 (terminal message not check). B7b basename candidate; historical node-label rows only, not three physical directions or source normalization. Preserve scoped history reference to L1030, not successor proof substitution.",
+      "evidence_binding_state": "HISTORICAL_ONLY_NOT_ACTIVE_CERT",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 943,
+        "decl_text": "- [RID: TRIAD-ART-T6T-CHIRALITY] :: `triad_thread4_chirality_count.py` :: recovered original bytes, SHA-256 `e0718a25fa8d18338cb55d8fd84b13b17d72ecf6d1f5bd06a79b4b36a7afc909`; **13 executed checks, 13 PASS, exit 0**, rerun 30 September 2026. Original upload name `triad_thread4_chirality_count (2).py`; the archival basename copy is byte-identical. Bundle: `inputs/historical/triad_thread4_chirality_count.py`; command `python -B inputs/historical/triad_thread4_chirality_count.py`; separate logs and `RECOVERED_HISTORICAL_RUNS.json` in `evidence/`. **Historical evidence only:** The Gram rows are node-label coefficient rows. The historical physical-source/three-direction narrative is not reinstated. The prior 14-count was a reporting error: the concluding PROOF PASSED line is not a check.",
+        "statement_ranges": [
+          [
+            943,
+            943
+          ]
+        ],
+        "registration": [
+          {
+            "line": 943,
+            "text": "- [RID: TRIAD-ART-T6T-CHIRALITY] :: `triad_thread4_chirality_count.py` :: recovered original bytes, SHA-256 `e0718a25fa8d18338cb55d8fd84b13b17d72ecf6d1f5bd06a79b4b36a7afc909`; **13 executed checks, 13 PASS, exit 0**, rerun 30 September 2026. Original upload name `triad_thread4_chirality_count (2).py`; the archival basename copy is byte-identical. Bundle: `inputs/historical/triad_thread4_chirality_count.py`; command `python -B inputs/historical/triad_thread4_chirality_count.py`; separate logs and `RECOVERED_HISTORICAL_RUNS.json` in `evidence/`. **Historical evidence only:** The Gram rows are node-label coefficient rows. The historical physical-source/three-direction narrative is not reinstated. The prior 14-count was a reporting error: the concluding PROOF PASSED line is not a check."
+          }
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6T-CHIRALITY",
+        "source_registration": [
+          {
+            "line": 943,
+            "text": "- [RID: TRIAD-ART-T6T-CHIRALITY] :: `triad_thread4_chirality_count.py` :: recovered original bytes, SHA-256 `e0718a25fa8d18338cb55d8fd84b13b17d72ecf6d1f5bd06a79b4b36a7afc909`; **13 executed checks, 13 PASS, exit 0**, rerun 30 September 2026. Original upload name `triad_thread4_chirality_count (2).py`; the archival basename copy is byte-identical. Bundle: `inputs/historical/triad_thread4_chirality_count.py`; command `python -B inputs/historical/triad_thread4_chirality_count.py`; separate logs and `RECOVERED_HISTORICAL_RUNS.json` in `evidence/`. **Historical evidence only:** The Gram rows are node-label coefficient rows. The historical physical-source/three-direction narrative is not reinstated. The prior 14-count was a reporting error: the concluding PROOF PASSED line is not a check."
+          }
+        ],
+        "route": "HISTORICAL_ONLY",
+        "scope_note": "13/13 checks not14, node-label rows, no physical direction claim.",
+        "tree_locator_state": "SOME_EXTRACTED_NAMES_HAVE_CANDIDATES",
+        "source_printed_filenames": [
+          {
+            "printed_filename": "triad_thread4_chirality_count.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/triad_thread4_chirality_count.py",
+                "git_blob": "dfd30414a32b6adacb1ad73c04746121da08a921",
+                "size": 4534
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          },
+          {
+            "printed_filename": "triad_thread4_chirality_count (2).py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [],
+            "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+          },
+          {
+            "printed_filename": "inputs/historical/triad_thread4_chirality_count.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/triad_thread4_chirality_count.py",
+                "git_blob": "dfd30414a32b6adacb1ad73c04746121da08a921",
+                "size": 4534
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          },
+          {
+            "printed_filename": "python -B inputs/historical/triad_thread4_chirality_count.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/triad_thread4_chirality_count.py",
+                "git_blob": "dfd30414a32b6adacb1ad73c04746121da08a921",
+                "size": 4534
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          },
+          {
+            "printed_filename": "RECOVERED_HISTORICAL_RUNS.json",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [],
+            "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+          }
+        ],
+        "proposed_atlas_loci": [
+          1030,
+          1075
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1030,
+          "text": "TRIAD-ALG-T6T-JACOBI-MODE-SIGNS ALG | node-mediated edge realization Δ_AB+Δ_BC+Δ_CA=0 (telescopes, independent of 4th node); K₄: E−V+1=3 cycles, F−1=3 face constraints ⇒ three relative mode labels with independent signs (coordinate choices, not physical gauge symmetries); det[s,J_Qs]=(2√3/3)Q_s≠0 ⇒ s, J_Qs span the 2-dim B-carrier | ¬ physical transverse/third direction; ¬ source normalization | >GEN (imported as CAND; apex-slot retraction CN-01) | @§6.16",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Source reports recovered original bytes/expected SHA-256 and 13/13 rerun 30 Sep 2026, not 14 (terminal message not check). B7b basename candidate; historical node-label rows only, not three physical directions or source normalization. Preserve scoped history reference to L1030, not successor proof substitution.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    },
+    {
+      "owner": "TRIAD",
+      "id": "TRIAD-ART-T6U-APEX-SOURCE",
+      "home": 1075,
+      "layer": "D4a.L4",
+      "type": "PROPOSED_EXCLUSION",
+      "grade": "ARTIFACT_ID; not scientific grade",
+      "route": "HISTORICAL_ONLY",
+      "action": "EXCLUDE_CURRENT_CERT_SUBSTITUTION_KEEP_HISTORY",
+      "scope": "Source reports recovered original bytes/expected SHA-256 and 8/8 rerun 30 Sep 2026, includes numerical U5/U6; not all-exact. B7b basename candidate; preserve shear/vector specialization historical link to L1031, not replacement of 47-check successor bundle or HINDEX/universal deficit theorem.",
+      "repair": "Preserve exact historical key, source/previous execution and named links; exclude only current certificate substitution or withdrawn interpretation. G5 retains actual custody/claim binding.",
+      "findings": [
+        "A-TRIAD-03",
+        "A-TRIAD-18",
+        "A-TRIAD-20"
+      ],
+      "evidence": "Source reports recovered original bytes/expected SHA-256 and 8/8 rerun 30 Sep 2026, includes numerical U5/U6; not all-exact. B7b basename candidate; preserve shear/vector specialization historical link to L1031, not replacement of 47-check successor bundle or HINDEX/universal deficit theorem.",
+      "evidence_binding_state": "HISTORICAL_ONLY_NOT_ACTIVE_CERT",
+      "kind": "ARTIFACT_ID",
+      "source": {
+        "path": "dsn/RTG_TRIADIC_BIRTH_LIFT_DSN.md",
+        "tag": "triad-v1.7",
+        "git_blob": "1f9eb93ac729cd5fff6757befd45170e7ea0a957",
+        "decl_line": 944,
+        "decl_text": "- [RID: TRIAD-ART-T6U-APEX-SOURCE] :: `triad_t6u_apex_source.py` :: recovered original bytes, SHA-256 `435cf09964850626b08c6d7c59f6f93401cced554eff0cb023ce8f27cc96762f`; **8 executed checks, 8 PASS, exit 0**, rerun 30 September 2026. Original upload name `triad_t6u_apex_source (2).py`; the archival basename copy is byte-identical. Bundle: `inputs/historical/triad_t6u_apex_source.py`; command `python -B inputs/historical/triad_t6u_apex_source.py`; separate logs and `RECOVERED_HISTORICAL_RUNS.json` in `evidence/`. **Historical evidence only:** The shear/vector specialization is retained. U5/U6 contain numerical comparisons; this historical run is not relabeled an all-exact general certificate. Source-norm and universal-deficit narration is superseded by the typed successor diagnostic.",
+        "statement_ranges": [
+          [
+            944,
+            944
+          ]
+        ],
+        "registration": [
+          {
+            "line": 944,
+            "text": "- [RID: TRIAD-ART-T6U-APEX-SOURCE] :: `triad_t6u_apex_source.py` :: recovered original bytes, SHA-256 `435cf09964850626b08c6d7c59f6f93401cced554eff0cb023ce8f27cc96762f`; **8 executed checks, 8 PASS, exit 0**, rerun 30 September 2026. Original upload name `triad_t6u_apex_source (2).py`; the archival basename copy is byte-identical. Bundle: `inputs/historical/triad_t6u_apex_source.py`; command `python -B inputs/historical/triad_t6u_apex_source.py`; separate logs and `RECOVERED_HISTORICAL_RUNS.json` in `evidence/`. **Historical evidence only:** The shear/vector specialization is retained. U5/U6 contain numerical comparisons; this historical run is not relabeled an all-exact general certificate. Source-norm and universal-deficit narration is superseded by the typed successor diagnostic."
+          }
+        ]
+      },
+      "candidate_home": null,
+      "prior_candidates": [],
+      "prior_B7b": {
+        "artifact_id": "TRIAD-ART-T6U-APEX-SOURCE",
+        "source_registration": [
+          {
+            "line": 944,
+            "text": "- [RID: TRIAD-ART-T6U-APEX-SOURCE] :: `triad_t6u_apex_source.py` :: recovered original bytes, SHA-256 `435cf09964850626b08c6d7c59f6f93401cced554eff0cb023ce8f27cc96762f`; **8 executed checks, 8 PASS, exit 0**, rerun 30 September 2026. Original upload name `triad_t6u_apex_source (2).py`; the archival basename copy is byte-identical. Bundle: `inputs/historical/triad_t6u_apex_source.py`; command `python -B inputs/historical/triad_t6u_apex_source.py`; separate logs and `RECOVERED_HISTORICAL_RUNS.json` in `evidence/`. **Historical evidence only:** The shear/vector specialization is retained. U5/U6 contain numerical comparisons; this historical run is not relabeled an all-exact general certificate. Source-norm and universal-deficit narration is superseded by the typed successor diagnostic."
+          }
+        ],
+        "route": "HISTORICAL_ONLY",
+        "scope_note": "8/8 historical checks include numerical U5/U6, not all-exact or HINDEX source norm.",
+        "tree_locator_state": "SOME_EXTRACTED_NAMES_HAVE_CANDIDATES",
+        "source_printed_filenames": [
+          {
+            "printed_filename": "triad_t6u_apex_source.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/triad_t6u_apex_source.py",
+                "git_blob": "f3b1c1436adc51e300b7f849d0103fbeb3176d05",
+                "size": 4646
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          },
+          {
+            "printed_filename": "triad_t6u_apex_source (2).py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [],
+            "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+          },
+          {
+            "printed_filename": "inputs/historical/triad_t6u_apex_source.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/triad_t6u_apex_source.py",
+                "git_blob": "f3b1c1436adc51e300b7f849d0103fbeb3176d05",
+                "size": 4646
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          },
+          {
+            "printed_filename": "python -B inputs/historical/triad_t6u_apex_source.py",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [
+              {
+                "path": "upload/corpus-originals-20261123/triad_t6u_apex_source.py",
+                "git_blob": "f3b1c1436adc51e300b7f849d0103fbeb3176d05",
+                "size": 4646
+              }
+            ],
+            "state": "TREE_LOCATOR_ONLY"
+          },
+          {
+            "printed_filename": "RECOVERED_HISTORICAL_RUNS.json",
+            "match_mode": "BASENAME_CANDIDATES_ONLY",
+            "candidates": [],
+            "state": "NO_LOOSE_FILE_MATCH_ARCHIVE_MEMBERS_UNINSPECTED"
+          }
+        ],
+        "proposed_atlas_loci": [
+          1031,
+          1075
+        ],
+        "locator_boundary": "PRIOR_TREE_LOCATOR_ONLY_NOT_FRESH_HASH_OR_EXECUTION"
+      },
+      "reference_only_loci": [],
+      "related_scope_loci": [
+        {
+          "line": 1031,
+          "text": "TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC ALG | sc: leading coefficients, fixed real κ≠0 | Q(V_s)=7/1024Q_s³, Q(V_c)=61/34992Q_c³ (from V_d=½B⁻¹∇_d𝒫₄, premises G₂=0, 𝒫₄=2dᵀBG_{3,d}; GEN v2.10 prints the identity as GEN-ALG-P4-DRIFT-IDENTITY; TRIAD v1.7 §7.2 still holds its gen-v2.8.7 claim-level pin — the consumer's decision, F30); I_{V_s,s}=ω_{V_s,s}=−Q_s²/16; D_birth^[s³]=−⅛Q_sI−3/32Q_sω=7/512Q_s³=2Q(V_s) (increment diagnostic ≠ seed amplitude; 𝒫₄(s,c,0)=0 while V_d≠0); Q_{d,1}^[c³]=61/34992κ⁶Q_s⁹ (O(Q_s⁶) relative); exact trial c=κQ_sJ_Qs: Q(G_{3,d}(s,c,0))=7/1024Q_s³−(5√3κ/1728)Q_s⁴+O(Q_s⁵); R_vec=√7/(32|κ|), R_Δ=√2R_vec; four cases: shear/vec √21/64≈0.0716027452 (shortfall √2/R≈19.751), shear/Δ √42/64≈0.1012615734 (13.966), recoil/vec √7/16≈0.1653594569 (8.552), recoil/Δ √14/16≈0.2338535867 (6.047); max R=√14/16, min shortfall 16/√7>6 ((16/√7)²−36=4/7) | ¬ HINDEX ratio (R_seed≢‖H_apex‖_B/‖H_in‖_B), ¬ finite amplitude, ¬ OPEN-M closure or no-cascade verdict; B₃-isometric 1.488=√((4+√7)/3) not an established source estimate; source self-sink −Q_d² does not fix every weak seed | cert triad_t6u_apex_source_v1_6.py (47 assertions) + point-use checks | >GEN-CAND-APEX-T6U (V_s=G_{3,d}^[s³](s,0,0); R_apex=√21/64 vs Q_c^seed=4/3Q_s³ — shear policy, vector-seed reading; GEN v2.10 §8 labels the case and cites the four-case maximum √14/16; GEN imports the diagnostic at [ALG], triad-v1.7 §6.17) | @§6.17",
+          "role": "SCOPED_PROVENANCE_OR_REFERENCE_NOT_ADDITIONAL_HOME"
+        }
+      ],
+      "coverage_state": "PENDING_G6_AND_INDEPENDENT_REVIEW",
+      "exclusion": {
+        "type": "HISTORICAL_NONUSE",
+        "reason": "Source reports recovered original bytes/expected SHA-256 and 8/8 rerun 30 Sep 2026, includes numerical U5/U6; not all-exact. B7b basename candidate; preserve shear/vector specialization historical link to L1031, not replacement of 47-check successor bundle or HINDEX/universal deficit theorem.",
+        "registry_reference": {
+          "line": 1075,
+          "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14"
+        },
+        "exact_key_required": true,
+        "review_state": "UNREVIEWED",
+        "application_state": "UNAPPLIED"
+      }
+    }
+  ],
+  "related_shared_operations": [
+    {
+      "line": 1031,
+      "old_text": "TRIAD-ALG-T6U-APEX-SEED-DIAGNOSTIC ALG | sc: leading coefficients, fixed real κ≠0 | Q(V_s)=7/1024Q_s³, Q(V_c)=61/34992Q_c³ (from V_d=½B⁻¹∇_d𝒫₄, premises G₂=0, 𝒫₄=2dᵀBG_{3,d}; GEN v2.10 prints the identity as GEN-ALG-P4-DRIFT-IDENTITY; TRIAD v1.7 §7.2 still holds its gen-v2.8.7 claim-level pin — the consumer's decision, F30); I_{V_s,s}=ω_{V_s,s}=−Q_s²/16; D_birth^[s³]=−⅛Q_sI−3/32Q_sω=7/512Q_s³=2Q(V_s) (increment diagnostic ≠ seed amplitude; 𝒫₄(s,c,0)=0 while V_d≠0); Q_{d,1}^[c³]=61/34992κ⁶Q_s⁹ (O(Q_s⁶) relative); exact trial c=κQ_sJ_Qs: Q(G_{3,d}(s,c,0))=7/1024Q_s³−(5√3κ/1728)Q_s⁴+O(Q_s⁵); R_vec=√7/(32|κ|), R_Δ=√2R_vec; four cases: shear/vec √21/64≈0.0716027452 (shortfall √2/R≈19.751), shear/Δ √42/64≈0.1012615734 (13.966), recoil/vec √7/16≈0.1653594569 (8.552), recoil/Δ √14/16≈0.2338535867 (6.047); max R=√14/16, min shortfall 16/√7>6 ((16/√7)²−36=4/7) | ¬ HINDEX ratio (R_seed≢‖H_apex‖_B/‖H_in‖_B), ¬ finite amplitude, ¬ OPEN-M closure or no-cascade verdict; B₃-isometric 1.488=√((4+√7)/3) not an established source estimate; source self-sink −Q_d² does not fix every weak seed | cert triad_t6u_apex_source_v1_6.py (47 assertions) + point-use checks | >GEN-CAND-APEX-T6U (V_s=G_{3,d}^[s³](s,0,0); R_apex=√21/64 vs Q_c^seed=4/3Q_s³ — shear policy, vector-seed reading; GEN v2.10 §8 labels the case and cites the four-case maximum √14/16; GEN imports the diagnostic at [ALG], triad-v1.7 §6.17) | @§6.17",
+      "action": "ATTACH_CURRENT_BUNDLE_AND_DISTINGUISH_HISTORICAL_CHECKS",
+      "reason": "47 exact assertions plus companion point-use suite distinct from old eight-check historical artifact; retain L1029/L1030 related scope. No fresh binding or authentication."
+    },
+    {
+      "line": 1021,
+      "old_text": "TRIAD-ALG-T6E-ORIENTATION-NORMALIZATION ALG·dx | producer conventions (s_η=0, s_ρ=√(Q_s/2), c_η=Ω/(√3s_ρ), c_ρ=½(c_η+I/s_ρ)): Q_sQ_c−I²=Ω², ω_raw=−Ω/√3 ⇒ ΔΩ=−√3Σ_{j≤2}r^jH_j (T-6e polynomials), not factor 1; Gram identity 2ΩΔΩ=Q_cΔQ_s+Q_sΔQ_c−2IΔI forces −√3 at r⁰,r¹,r² and rejects factor 1 at every order | typed (v1.7): the Gram relation is the first-variation (degree-3) coefficient of the exact identity Δ𝒢≡0 for actual planar pairs (weights Q_s,Q_c,I,Ω 1 and r ½; every retained r^j increment homogeneous of degree 2); the exact finite increment adds the degree-4 terms ΔQ_sΔQ_c−(ΔI)²−(ΔΩ)² and Q×(next-order increments), discarded by the retained six-step expansion; a coefficient-level identity, not an exact discrete conservation law of the six-step map; RID kept | uses archived T-6a2/T-6c radial ledgers (not regenerated) | cert triad_orientation_normalization_audit.py 15/15 | @TRIAD§6.18",
+      "action": "SEPARATE_PRODUCER_SCRIPT_BUNDLE_AND_OUTPUT_BINDINGS",
+      "reason": "Raw determinant producer, normalized crossphase extraction and orientation bundle have distinct artifact keys and custody obligations. Prior axis-limited independent check is not original output; no radial ledger regeneration or trajectory replay."
+    },
+    {
+      "line": 1075,
+      "old_text": "TRIAD rejected/withdrawn (live): RET global K₃ explosiveness · universal smooth K₄ explosion · stable smooth K₄ self-limitation from A₂≤0 · annihilation from Plücker contact alone · theorem-grade completion from constrained T-6f chart (Q_c enslaved) | FAIL orthogonal slice invariant · naive σ flip at contact · T-6f runaway as free-Q_c theorem · neutral ray 30° · 22° arc as sufficient criterion | withdrawn current use (historical mis-scaled only; never rescale): T-6f/h/i/i2/j/k/k2/l outputs, ~22° arc, 5.5° wedge, x*, TRIAD-ALG-SAFETY-WEDGE, TRIAD-ALG-VERDICT, TRIAD-ALG-ISC-ATTRACTOR, TRIAD-ALG-T6M-BIRTH-OBSTRUCTION, TRIAD-NUM-T6J2-NO-BASIN, TRIAD-EXPORT-PROTOCOL-1; predecessors T6S-INPLANE-CHIRALITY, T6T-CHIRALITY-COUNT, T6U-APEX-SOURCE replaced; Thread-4 check count 13 not 14",
+      "action": "ATTACH_NINE_HISTORICAL_ARTIFACT_KEYS_WITH_NONUSE",
+      "reason": "Retain historical scoped algebra/provenance and references to distinct current successors; no use of historical outputs as corrected-model cert or rescaled trajectory. Coordinate with B9.7a/b history registry, not new science."
+    },
+    {
+      "line": 1026,
+      "old_text": "TRIAD-NUM-T6J2-ROOT-CLOSED-EXCURSION NUM PARTIAL | sc: author-reported historical root-closed K≡1 session | torsional excursion from tested initial wedge to θ_max≈99°–101° | RET: 0/120 safe, 120/120 fatal, K̇ impact labels, 59°–60° terminal angle as Plücker impact; terminal event unresolved; ¬ proxy for interior K<1; ¬ basin theorem | @§6.13",
+      "action": "ATTACH_SESSION_PROVENANCE_NOT_CERTIFIED_EVENT",
+      "reason": "Missing session script/event log; preserve author-reported excursion only, no terminal event, basin or current permission."
+    }
+  ],
+  "assertions": [
+    "exact frozen source/Atlas identities",
+    "exact G3-A/D4A/B7b/B9.7b/entry blobs",
+    "22 exact remaining artifact identities and no non-artifact recount",
+    "prior cumulative 179 and TRIAD24/46",
+    "B7b exact missing-ID set at same frozen source/Atlas",
+    "all declaration and registry locators exact",
+    "all 16 gap registration texts retained against frozen source",
+    "six present literal evidence references and 16 absent keys",
+    "all primary/reference and related scope anchors exist",
+    "partition 11 cert reference routes +2 provenance +9 historical exclusions",
+    "all B7b historical routes preserved and no current cert substitution",
+    "source-specific placeholder and evidence-count guards",
+    "D4A finding links and evidence boundaries retained",
+    "entry insertion anchors"
+  ],
+  "limitations": [
+    "Draft coverage-map precursor; not edition-specific checker input or reviewed/applied semantic coverage. All 46 prior TRIAD identities assigned disjoint B9 dispositions; broader unnumbered/local/archival scope separate.",
+    "Proposed cert reference includes unresolved proof-source placeholders and scoped numerical support, not authenticated evidence. Two session provenance-only routes do not supply a proof/valid cert. Nine historical exclusions concern active certificate substitution only; keep historical records and valid narrowed evidence links.",
+    "Prior B7b basename/tree locators retained, no fresh artifact hash/execution, archive member extraction or authentication of complete bundle/output. D4A prior eight hash checks and source-reported executions remain attributed; no original replay.",
+    "No new scientific node/RID, owner adoption, source repin, governance change, independent review or applied coverage. Original 354 findings/725 identities and RER 18+2 unchanged; G3-B OPEN_PARTIAL, G8 NOT READY."
+  ]
+}
