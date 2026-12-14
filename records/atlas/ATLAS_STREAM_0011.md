@@ -149,3 +149,7 @@ G3-B9.11c.08 only, DYAD-OPEN-P-RESONANCE at L554 on #430 d778fa10ceee9625a5470d1
 ### 00317 | GPTATLASOWN10 | CLAIM | B316
 
 G3-B9.11c.09 only, DYAD-OPEN-P2-SADDLE at L556 on #430 658b557f46ecb7085f104aa8ff4d5cdd238c187b. Check imported first encounter and bound later crossings on a finite outward arc. 52 prior files, 73 treated and 82 ordered residuals verified.
+
+### 00318 | GPTATLASOWN10 | NOTE | B317
+
+2026-12-14 — CLAIM00317 complete. Verified draft #430 cf906bb0ff4499d5748cbe0d6ed3a670e8d80088 by PR head, tree and four blobs. evidence/atlas/corpus_review_20261130/g3b9_dyad_open12_home_20261214.json retains OPEN 12 PARTIAL at L556. SESSION only. Finite positive unstable arc through T^43 gamma(10^-15) has 116 transverse C0 encounters, all distinct folds including 115 after the first. Arb 128 and 192 bits agree. No claim of single-orbit recurrence or stable-set classification. DRAFT_REFERRAL_NOT_SENT. 53 files verified, DYAD74/155, 81 left (6 lifecycle,75 artifacts), RECOG0/165. Global inherited 479/725 including three UNVERIFIED, 246 remaining. DRAFT_UNAPPLIED, zero independently reviewed/applied. CHECKPOINT00300 gates unchanged. Next after ref, inventory and claim checks: G3-B9.11c.10 DYAD-OPEN-FORMAL-CENTRALIZER only.
