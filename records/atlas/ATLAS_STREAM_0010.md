@@ -125,3 +125,7 @@ INACTIVE: GPTATLASOWN01, CLDATLASOWN01, GPTATLASOWN02, GPTATLASOWN03, GPTATLASOW
 
 2026-12-14 — G3-B9.11b.32 DYAD-THM-LPHASE-ROWA-REMAINDER only. #430 f05f95775535ec84427b87615135878003f86d2d, freeze 41f14723bd7dab301a1e2f541476e76eadadfa99. Verified 155 DYAD IDs, 53 distinct dispositions in 32 matching shards, residual 102. Check primitive lift, row-A error, evidence and receiver scopes at D2.L2 L385. No separate bridge, repin or application.
 
+### 00272 | GPTATLASOWN09 | NOTE | B271
+
+2026-12-14 — CLAIM00271 completed. #430 32e1842674cd184784ced98867d14d782a85f354 four files and head verified. G3-B9.11b.32 DYAD-THM-LPHASE-ROWA-REMAINDER L385 retained in draft. NUMGEN review archive and four replay inputs hash-matched. Row-A 10 gates, N1–N6 rejected, fresh certificate byte-identical. L902 seven gates and control D verified. .19/.22/.23 statements match .24. SESSION direct primitive degree16, signed log, Bernstein cells and directed tail 49/49. Uniform sharp coefficient in [1.428488566,1.428488571] on base U only, branch ε<0.033164 on U_T. Shared helpers, independent review pending. DRAFT_REFERRAL_NOT_SENT. No combined G14–G15 or P2B provenance replay. DYAD54/155 residual101 (11 claim/local,15 lifecycle,75 artifacts), inherited 459/725 including three UNVERIFIED, 266 remain incl RECOG165. Zero independently reviewed/applied. No finding closure, owner edit, repin, referrals sent, merge or adoption. G3-B OPEN_PARTIAL, G8 NOT_READY. PI_PENDING unchanged. Next DYAD-THM-LPHASE-ROWA-BRIDGE after fresh checks.
+
